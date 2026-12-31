@@ -10487,6 +10487,8 @@ Informes `core-observer.md` y `core-joining.md`, que lo corrige; programas repet
 
 ## 608. El paso 1 por choques y por el tirón de la gravedad, sin usar (R15000 a R15009, R15020 a R15027, R15040 a R15049, R15060 a R15068, R15080 a R15090)
 
+> *31 de diciembre, integración 94:* el camino corto (R15080 a R15082) ha pasado una lectura hostil, con correcciones: sección 613.
+
 Informes `core-loop12.md`, `core-lightspin.md`, `core-onecharge.md`, `core-review15.md` (segundo lector del primero) y `core-partner.md` (segundo lector del tercero, con camino propio), todos de la misma línea; programas repetidos, misma salida. *Heurístico en conjunto. La ley no cambia. `core-review18` (R15180 a R15199) lee `core-partner`.*
 
 - **El lazo (R15000 a R15004):** con campos de superficie solo bosones o fermiones, la diferencia de contenidos es 0 o 12. Fuera 24 + 6 y 12 + 6. Un espectro 6 + 6 explícito en D = 4 cierra el lazo hasta el nivel 14 (segundo programa, hasta el 10); sus uniones de cuatro cuerdas, sin mirar. R15003 pide además que el dilatón y el axión sean estados de la cuerda (R15061).
@@ -10536,9 +10538,67 @@ Informe `core-lighthiggs.md`. *Un autor, un código, coeficientes uno. El progra
 - **CORRECCIÓN a la sección 604 (R14908):** permitido por la simetría no garantiza que exista el producto.
 - **Sin choque de principio** entre top y Higgs ligero. Nada medido se reproduce. *Línea cerrada; M1 no se mueve.*
 
+## 613. El paso 1 por el tirón de la gravedad, tras una lectura hostil (R15180 a R15187, R15240 a R15247)
+
+Informes `core-review18.md` (segundo lector de `core-partner`, misma línea y mismo modelo) y `core-lasttwo.md`; programas repetidos, misma salida. *Heurístico en conjunto. La ley en vigor no cambia.*
+
+- **Aguanta con hipótesis (R15187).** Lista de 69 operadores de peso total 3 (modos hasta 2, un plano transversal): a primer orden quedan ∂X⁺∂̄X⁺K, con K giro propio o fase, y partes de un solo lado (R15180). Cae el más serio, ∂̄X⁺∂X⁻C⁺⁺, porque deja un elemento sin p⁺.
+- **CORRECCIÓN a R15081 y R15082.** La parte sin oscilador no puede mezclar los lados. Y no es «solo la gravedad»: ella lee la suma de los dos giros; el reparto por lados sale de la unión en un punto (R15182).
+- **Cierre (R15183):** (c/12 + k + κ − 2) n³ = (c/12 − 2a) n. Con normas positivas, s² ≤ 4a(1 − a): 3/2 + 1/2 y 2 + 0 quedan fuera (R15184). El 6 + 6 falla en su primer nivel pesado, 3 frente a 2 (R15185).
+- **P5′, sin segundo giro conservado: deducido con hipótesis (R15240, R15241).** Un T′ conservado que no cambia el momento da, en H H → H H, que la suma de trazas de (T′)² se conserva; la relatividad solo deja α + β p_⊥²; el ángulo da β = 0 y las normas positivas, α = 0. Basta un número finito de estados de cada masa. *Entran como heurísticos, por debajo de lo propuesto:* el programa solo comprueba la covariancia.
+- **Unión en un punto (R15243, R15244):** no sale de la 2a de `core-law`; en la clase covariante es 2b y 2c. Con un solo observador rápido se queda impuesta. Peso 6 − C/8 = 6 − 3A, segunda derivación (R15246).
+- **Recuento (R15247):** nueve condiciones, siete impuestas y dos extrapoladas.
+- **Dónde atacarlo:** la lista de `core-review18` 2.1; en `core-lasttwo`, 1.2 paso 1 (que la matriz del choque sea invertible) y 2.2 paso 4 (que lo del punto no dependa de q).
+
+## 614. Cuerdas publicadas contra las premisas nuevas (R15280 a R15289)
+
+Informe `core-attack2.md`; programa repetido, misma salida. *Un autor; la mayoría de las fuentes, solo el resumen. No es una prueba.*
+
+- **Dieciocho clases más, sin contraejemplo.** La más cercana: la cuerda a orden árbol por debajo de la dimensión crítica, con su torre longitudinal, (D − 2) + (26 − D) = 24, coste 1 (R15280). «24» es contenido, no número de direcciones.
+- **Green-Schwarz en D = 4, 6, 10 (R15281):** 2a + k = (D − 2)/4; solo D = 10 da 2.
+- **Trabajan solas:** D ≥ 4 (R15282), «el gravitón es vibración de esa misma cuerda» (R15283, tubos de color) y el tirón universal. *No echan a nadie solas* el observador rápido, la unión en un punto y P5′; las dos primeras hacen falta en la prueba (R15285).
+
+## 615. Borrador condicional de la ley sin imponer la premisa 3 (R15200 a R15206)
+
+Informe `core-law4.md`, con el texto de `core-lasttwo` 5 y de `core-attack2` 5 ya puesto. **BORRADOR. La referencia sigue siendo `core-law.md`, tercera edición.**
+
+- **12 condiciones, 9 impuestas y 3 extrapoladas**, contra 17, 15 y 2. *La cuenta depende de cómo se agrupen.* R15128 queda viejo.
+- **Sobran en 24 + 12:** la supervivencia de J, G y S a los descartes, P4, la no mezcla, «linealmente» y las reglas de superficie (R15201).
+- **La premisa 3 pasa a consecuencia,** en la forma del cono de luz. Lo que queda de ella está en «longitud = p⁺» y «un punto» (R15204, R15247).
+- *Aplicable a la tercera edición, sin hacer:* en D = 8 con 24 + 12 basta 4 > 3 (R15205).
+- **Espera** a un lector de otro modelo.
+
+## 616. Doce ideas para el 4, y «una sola manera de unirse» (R15140 a R15146, R15220 a R15229)
+
+Informes `core-newidea.md` y `core-oneway.md`, que lo corrige; programas repetidos, misma salida.
+
+- **Ninguna es una causa.** La tabla de doce está en el informe: no repetirlas.
+- **Tres ondas de gravedad:** un lado de coste 1 da E + (α′/2)K; uno de coste 1/2, E. Entre ondas, EK es cero en D = 4 y no en D ≥ 5.
+- **CORRECCIÓN:** la cuenta 3, 2, 1 no acompaña a 26, 10, 4. Con dilatón y axión es 3, 2, 1 por parejas de lados, igual en D = 4 y en D = 5: en 24 + 12 hay siempre dos maneras (R15221, R15222).
+- **El tirón igual está forzado a órdenes 0 y 1 y libre a orden 2** (arXiv:1611.07534): ningún principio único encontrado para 26, 10 y 4 (R15225, R15227). Queda un segundo selector, impuesto (R15229). *Cerrado.*
+
+## 617. 12 + 12 no lleva nuestros quarks, se repartan como se repartan las fuerzas (R15260 a R15266)
+
+Informe `core-split12.md`; programa repetido, misma salida. *D = 4 es literatura: SLAC-PUB-4282, 2.2 a 2.4. El resto, a mano, un autor.*
+
+- **Lema (R15260):** en el lado Ramond del quark, sin masa es G₀|s⟩ = 0; con {G₀, χ₀} = J₀, J₀|s⟩ = 0; en una fuerza no abeliana queda χ₀|s⟩ = 0, imposible. Color y débil van en el otro lado, y vale R11000 (R15261).
+- **Por pesos solos no bastaba (R15262):** débil en el lado del giro y color en el otro pasa en D = 4, 5 y 6. El rincón de R15164 se cierra con R15263.
+- **El 4 no necesita 24 + 12 (R15265):** solo dice qué cuerda es la nuestra.
+- *Sin comprobar:* {G, G} = 2T en cada lado, en la versión sin la premisa 3.
+
+## 618. Los costes 1, 1/2 y 1/6: dos forzados y uno optativo (R15300 a R15308)
+
+Informe `core-threepulls.md`; programa repetido, misma salida. *Un autor. Hipótesis H: una onda sin masa de giro 3/2, no observada; es supersimetría.*
+
+- **Con H:** S libre de peso 1/2, carga común de nivel 3, precio 1/8 + (2/3)(giro medio)²: 1/6 materia, 1/2 fuerza (R15300 a R15302). Reparte 1/2 = 1/6 + 1/3; no cambia el tope.
+- **D = 8, 6, 4:** 1/2, 1/4, 1/6. El 1/6 no selecciona el 4 (R15304). En D = 5 sale 1/4, no 1/5 (R15305).
+- **1/72 y 1/144** son contabilidad del giro (1, 1, 2)/6 (R15306). *Línea cerrada otra vez.*
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-review18` (R15180 a R15199), 1.2, pasos 3 a 8 de `core-partner` (sección 608); `core-law4` (R15200 a R15219), borrador condicional de la ley sin la premisa 3. `core-newidea` (R15140 a R15146) está acabado y espera a la próxima integración. *Solo si aguanta esa lectura* se decide si la premisa 3 sale de `core-law`. **(Fundamentos, revisión de fuera)** `core-law` entera, y la sección 1 de `core-partner`. *Cerrado:* D = 8 (sección 609), el orden ocho y la cota (sección 611), el Higgs de M1 por muchos valores (sección 612).
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-review19` (R15320 a R15339), lectura del borrador entero (sección 615); `core-lean1` (R15340 a R15359), la aritmética y la lógica de la ley en Lean, con cada premisa física como hipótesis escrita; `core-four66` (R15360 a R15379). **(Fundamentos, revisión de fuera)** La lista de operadores de `core-review18` 2.1 y la prueba de `core-lasttwo` 1.2, sobre todo su paso 1 (sección 613). *Solo si aguantan* se decide si el borrador sustituye a `core-law`. **(Fundamentos, corta)** ¿Sale {G, G} = 2T con un solo observador rápido y unión en un punto? (sección 617). *Cerrado:* el paso 1 salvo esa lectura, «una sola manera» (616), 12 + 12 (617) y el 1/6 (618).
+
+Anteriores (31 de diciembre, cuarta entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-review18` (R15180 a R15199), 1.2, pasos 3 a 8 de `core-partner` (sección 608); `core-law4` (R15200 a R15219), borrador condicional de la ley sin la premisa 3. `core-newidea` (R15140 a R15146) está acabado y espera a la próxima integración. *Solo si aguanta esa lectura* se decide si la premisa 3 sale de `core-law`. **(Fundamentos, revisión de fuera)** `core-law` entera, y la sección 1 de `core-partner`. *Cerrado:* D = 8 (sección 609), el orden ocho y la cota (sección 611), el Higgs de M1 por muchos valores (sección 612).
 
 Anteriores (31 de diciembre, tercera entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-loop12` (R15000 a R15019), si un lazo y los hechos observados dan 24 + 12; `core-lightspin` (R15020 a R15039), si puede haber un segundo campo de giro 1 que lleve la luz (sección 607, R14945). M1: `core-lighthiggs` (R14900 a R14919), con cuántos valores aparece la primera masa del Higgs en los conjuntos guardados (sección 604). **(Fundamentos, revisión de fuera)** El paso 3 de 1.3 en `core-law`, que S sobreviva a los descartes (R14967), y el paso «canal a canal» de 2.2. *Cerrado:* el camino corto (sección 606), salvo prueba de la hipótesis que falta; el 1/6 (sección 600).
 

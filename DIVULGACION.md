@@ -1,6 +1,110 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, cuarta entrada): dos gravitones chocan y nos dicen cómo puede ser la cuerda
+## Lo último (31 de diciembre, quinta entrada): qué nos dice sobre la cuerda que todo caiga igual
+
+**En una frase.** Si la gravedad tira de una cuerda pesada como tira de una piedra, cada lado de la cuerda solo puede tener sitio 24 o sitio 12. De esos dos números salen el 26 y el 10.
+
+### 1. Suelta dos cosas
+
+Suelta a la vez una bola de acero y una de madera. Sin aire, llegan juntas al suelo. En la Luna lo hicieron con un martillo y una pluma. *La gravedad no pregunta de qué estás hecho.* Solo mira cuánta energía llevas y, mucho más flojo, cuánto giras.
+
+Eso es lo medido. Ahora damos un salto: **suponemos que tira igual de una cuerda pesada**, una que vibra mucho y que nadie ha visto. Es una extrapolación, y conviene no olvidarlo.
+
+### 2. Una cuerda larga y una muy corta
+
+La gravedad también viaja en paquetes, los *gravitones*. En nuestra idea, un gravitón es una cuerda que vibra.
+
+1. Coge una cuerda larga. Ya está vibrando.
+2. Acércale un gravitón cada vez más corto: la mitad de largo, la mitad de la mitad…
+3. *Sigue tú.* Al final es tan corto que la toca en **un solo punto**.
+
+Es como tocar una cuerda de guitarra con la punta de un alfiler. No abarcas la cuerda. Solo sabes lo que pasa donde pinchas.
+
+### 3. El giro tiene que estar repartido
+
+Pero la gravedad también tiene que notar el *giro* de la cuerda larga. Y puede tocarla en cualquier sitio.
+
+Si el giro fuera una propiedad del conjunto, sin nada en cada trozo, el alfiler no lo encontraría. Como sí lo nota, **cada trozo lleva su parte de giro**. Sumas los trozos y sale el total.
+
+Un detalle que habíamos contado mal. Una cuerda cerrada tiene dos lados: las ondas que corren hacia un sentido y las que corren hacia el otro. *La gravedad no distingue los dos lados. Solo nota la suma.* Lo que separa los lados es el punto: lo que vive en un solo punto de la cuerda, y pesa lo que tiene que pesar, viaja por un lado o por el otro, no a medias.
+
+### 4. La cuenta
+
+Repartir giro ocupa sitio. Cada lado tiene dos números:
+
+- **el coste:** la energía de su primera vibración sin masa;
+- **el nivel:** cuánto giro propio reparte.
+
+Y la relatividad pone esta regla:
+
+> 2 × coste + nivel = 2
+
+El sitio va con el coste: sitio = 24 × coste. Probemos.
+
+1. **Sitio 24.** Coste 24 ÷ 24 = 1. No reparte giro propio, nivel 0. Suma: 2 × 1 + 0 = **2**. Vale.
+2. **Sitio 12.** Coste 12 ÷ 24 = 1/2. Nivel 1. Suma: 2 × 1/2 + 1 = **2**. Vale.
+3. **Sitio 18.** Coste 18 ÷ 24 = 3/4. Para hacer un gravitón junto a un lado de 6, su nivel sería 3/2. Suma: 3/2 + 3/2 = **3**. No vale.
+4. **Sitio 6.** Coste 6 ÷ 24 = 1/4. En el ejemplo que teníamos, su nivel es 5/2. Suma: 1/2 + 5/2 = **3**. No vale.
+
+*Quedan 24 y 12.* Y de ahí, lo de siempre. En 24 caben 24 direcciones; con el tiempo y la dirección del vuelo, 24 + 2 = **26**. En 12, cada dirección lleva pareja y ocupa 1 + 1/2 = 3/2; caben 12 ÷ 3/2 = 8, y 8 + 2 = **10**.
+
+### 5. Hemos intentado romperlo
+
+Un segundo lector ha buscado fallos a propósito. Encontró una frase que usábamos sin decirla: *la gravedad no lee un segundo giro escondido.* ¿Y si lo hubiera?
+
+1. Un giro así tendría que conservarse: su total sería igual antes y después de un choque.
+2. Haz chocar dos cuerdas iguales de frente. Salen en otra dirección.
+3. Pero el total depende de la dirección de vuelo. En el ejemplo más pequeño vale 2 hacia un lado y 2,83 hacia otro.
+4. *Dos números distintos no pueden ser el mismo.* La única salida es que ese giro valga cero.
+
+Así que la frase no hace falta ponerla: se deduce. Con cuidado, porque es una prueba a mano, de un solo autor, y nadie más la ha repasado todavía.
+
+También hemos probado con cuerdas que ya están publicadas, 28 clases en total. Ninguna lo contradice. *Que nadie haya visto un cisne negro no demuestra que no los haya.*
+
+**¿Cuánta confianza?** Es un argumento físico, con suposiciones escritas, repasado solo por lectores de nuestra propia línea. Falta alguien de fuera.
+
+### 6. Una ley con menos cosas puestas a mano
+
+Nuestra ley se apoya en una frase incómoda: que la superficie de la cuerda es igual para todos los observadores. Hemos escrito un **borrador** donde esa frase no se pone, porque sale de la gravedad.
+
+Contando a nuestra manera, pasa de 15 condiciones puestas a mano a 9. *Pero no es gratis.* Hay que seguir diciendo que las cuerdas se unen en un punto, y que alguien muy rápido las ve como una fila de trozos. Eso es, más o menos, lo que significa «cuerda».
+
+La ley que vale sigue siendo la de antes. Y ni una ni otra explican *por qué* vivimos en 4 dimensiones: dicen que, con quarks como los nuestros, no puede ser otro número.
+
+### 7. La idea bonita que no era
+
+Probamos doce ideas para explicar el 4. La mejor decía: *en nuestro mundo, tres ondas de gravedad solo saben unirse de una manera.* En 10 dimensiones saben de dos. Parecía redondo.
+
+El problema es una partícula que nadie invita y siempre viene: el **dilatón**. Nace en la misma cuerda que la gravedad, no gira y nunca se ha visto. En 4 dimensiones, dos ondas de gravedad pueden unirse y dar un dilatón. *Ahí está la segunda manera.* No había desaparecido: había cambiado de salida.
+
+Así que la idea sirve para elegir el 4 si miras solo a la gravedad. **No lo explica.** Y ninguna de las otras once tampoco.
+
+### 8. ¿Y si los dos lados fueran de 12?
+
+Nuestros quarks sienten el color y la fuerza débil. Si las dos fuerzas van en el mismo lado de 12, el quark pesa demasiado. ¿Y una en cada lado?
+
+1. El quark gira 1/2, y ese medio giro lo pone uno de los lados.
+2. En ese lado, el quark sin masa está en el fondo de un pozo de energía. Más abajo no hay nada.
+3. Una fuerza como el color, puesta en ese mismo lado, levanta el fondo del pozo. El quark ya no puede tener masa cero.
+4. Las dos fuerzas tienen que ir en el otro lado. Y vuelve a pesar demasiado.
+
+*No hay reparto que valga.* Para 4 dimensiones lo publicaron Dixon, Kaplunovsky y Vafa en 1987. Nosotros lo hemos extendido a las demás. Por eso nuestra cuerda es de 24 + 12.
+
+### 9. El 1/6 es optativo
+
+Los tres pasos tienen costes 1, 1/2 y 1/6. Los dos primeros los obliga la gravedad. El tercero, no. Aparece si existe otra onda, de giro 3/2, que nadie ha visto. Solo parte el 1/2 en dos trozos:
+
+> 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2
+
+Con esa onda, la materia cuesta 1/2 en 8 dimensiones, 1/4 en 6 y 1/6 en 4. La regla es 1 ÷ (10 − dimensiones): 10 − 8 = 2, 10 − 6 = 4, 10 − 4 = 6. *Parece que el 6 señala nuestro 4, pero solo está en la lista, como los demás.* Y en 5 dimensiones la regla falla: tocaría 1/5 y sale 1/4.
+
+### 10. Qué miramos ahora
+
+Alguien va a leer el borrador entero buscando fallos. Otro va a escribir la parte de cuentas y de lógica en Lean, un programa que comprueba demostraciones paso a paso. *Lean no puede decir si las suposiciones físicas son ciertas. Solo si lo demás se sigue de ellas.*
+
+## 31 de diciembre (cuarta entrada): dos gravitones chocan y nos dicen cómo puede ser la cuerda
+
+*Correcciones, 31 de diciembre, quinta entrada: el atajo del gravitón corto ha pasado una lectura que quería romperlo; además de la gravedad, necesita que las cuerdas se unan en un punto.*
 
 **En una frase.** Nuestra ley supone algo que nadie ha visto sobre la superficie de la cuerda, y estamos probando a cambiarlo por la manera en que tira la gravedad. Va bien, pero no está terminado.
 

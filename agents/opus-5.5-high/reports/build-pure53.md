@@ -212,3 +212,5 @@ Reproducir: `build_pure53.py half | grade | lists | check | tables | cand | one 
 | (29,90,254,0,445) | en reserva, sin nombre | fuerzas y freno cierran; no tiene paridad |
 | M72 | viva por poco | paridad con B − L, fuerzas a 0,5 |
 | M71 | sigue | un top confirmado |
+
+**Nota posterior (build-lepton, 31 de diciembre):** el encuentro de las fuerzas de esta cuerda a 0,01 dejaba libre la masa de cada pareja. Con un solo tamaño de valores falla por 9 a 10 unidades de 1/α. Ver [build-lepton](build-lepton.md).

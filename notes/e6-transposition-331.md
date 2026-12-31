@@ -11588,9 +11588,42 @@ Informes `build-m1world`, `build-m1p76`, `build-m73`, `build-pure53`, `build-m74
 - Esa U(1) es L: L 1, e −1, Q, u, d, H 0, tres N netos, sin anomalía; dos dobletes de carga 1/2 con −3/2 quedan sin pareja (R18054).
 - Una regla de orden tres pide un neutro de carga 3, con dirección de longitud 9/2; aquí hay 3,52 (R18055, *symbolic*). *Una fuerza de más no es un defecto: falta ver si se rompe abajo.*
 
+## 678. Un solo tamaño x; media carga como número impar de ochos; el giro (1, 2, 3)/6; juegos 1, 1, 1 (R17939 a R18160)
+
+Informes `build-lepton`, `build-m72vac`, `build-fewloose`, `build-turn123`, `build-noexo`, `build-count74`, `build-lock3`, `build-b74`, `build-eight` y `build-cube`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. F = 0 sin resolver en todas. La ley sigue congelada.* Cuenta común: masa = M xⁿ, un x, coeficiente 1, un lazo, freno bueno a un factor 5; margen 0,5 en 1/α.
+
+**1. Un solo tamaño.** Con x = 0,06 y un campo caben unas 20 parejas de carga 1/2 a k_Y = 13/6 y 43 a 5/3 (R18041).
+
+- Fuerza oculta pura y un top, ninguna pasa; M71 falla por 2,1 y el resto por 2,7 o más, con parejas ligeras de hasta seis campos (R18042).
+- (29, 90, 254, 0, 445): 44 parejas de 1/2 y ocho tripletes, casi todas con dos campos; 8,9 a 10,5 en 4 · 10¹⁰ GeV, 7,6 o más entre 10⁸ y 10¹² (R18058). *Corrige la lectura de R18050.* Una U(1) guardada más, 2,7; con la de leptones, 3,9 (R18080, búsqueda con límite de tiempo). *Aparcada.*
+- L se rompe con valores v de carga 1 y −1: las parejas quirales de 1/2 pesan con tres valores (R18056). Ventana de v de 10⁸ a 4 · 10¹⁰ GeV (R18057, *heuristic*).
+- (69, 31, 24, 2, 3) de (13, 26, 31): bajo dos U(1) enteras su materia visible sin las sueltas son tres 27 de E₆ (R18043, R18044). 45 sueltas: 3,8, y 2,9 con los signos de F = 0 (R18045, R18047); 0,19 si se quitan a mano (R18048). u e D a primer orden y Q Q D con tres neutros: *descartada* (R18094, R18095).
+- 904 lugares: media vuelta en 776, 10 sueltas o más y nada protegido; fase de orden tres o seis, 39 o más y tres y tres protegidos (R18090, R18091). Los 40 con un top por Higgs son los 40 con tres y tres (R18092, sin razón conocida).
+- M72: H_d 76, 28 y 29 son leptones en las ocho paridades (R18049, *corrige R17978*).
+
+**2. Carga fraccionaria.** A k_Y = 5/3 y nivel uno, p·x = a V·x + b W·x mod 1 (R18100). Sector girado: n(1) = 81 + 9 n(2/3) − 27 n(1/3) para el orden tres; deuda 36 para (1, 1, 2)/6 (R18102, R18103). En E₈ × E₈ × E₆, 1797 parejas (V, W) de orden dos y 137 de orden tres sin fracción sin masa, *ninguna con familias* (R18104, R18105); con ellas, 64 vectores izquierdos o más (R18106).
+
+- 94 cuerdas con toda la fracción sin masa en el 8 de SU(8); en todas, 2Q ≡ número de ochos mod 2 a toda masa (R18108, R18109).
+- SU(8) con una 28 y cuatro 8̄: direcciones planas a Sp(4) puro, 28 + 32 − (63 − 10) = 7 (R18112); W ∝ exp(−8π² s ÷ 6), como SO(8) (R18113, con el superpotencial de hep-th/9507169). Media carga = número impar de cuartetos (R18114).
+- (10, 15, 52): tres Q u H, parejas 3 Q, 2 (4, 1, 2), 5 (6, 1, 1) (R18110). Ningún campo par rompe SU(4) × SU(2)_R (R18116, 8191 reglas de orden dos). *Apartada.*
+- (10, 21, 37): 29 de 48 paridades aguantan y prohíben u d d a todo orden; los términos del triplete de (6, 1, 1) no (R18117). La anomalía pide x ≥ 0,20, y 0,45 en la otra (R18118). A x = 1: color 30,4, débil 26,4, Y 26,8, freno 26,5; media separación 2,0 (R18119, *heuristic*). *Abierta;* 58 de las 94, sin contar.
+
+**3. Giro (1, 2, 3)/6.** Cada Higgs sin girar tiene una unión Q u H, y H_u y H_d van en el plano de media vuelta (R17939). Redes derechas A5 + A1, D4 + A2 y E₆ (R18010). E₈ + E₈ + D4 + A2: 604 desplazamientos, cuatro clases con nueve familias (R18011). (9, 5) con una línea: 38 lugares con 9 ÷ 3 (R18012).
+
+- M74 = (49, 38, 2): H_u y H_d ligeros no son conjugados (R18019, *corrige la segunda mitad de R18013*); V_tb = |n| ÷ √(n² + a²) si n ∥ m (R18070), alineación elegida.
+- Regla de momento derecho plano a plano: deja 15 de 125 masas de dos campos (R18096). `build-m72vac` y `build-fewloose` no la usaron. M74 falla por 5,6 y los once contenidos por 3,4 o más (R18097, R18098). *Apartadas.* Pasaría con 0,09 si las sueltas pidieran un campo y las demás dos más (R18099, tabla cambiada a mano).
+- Cierre de los tercios: (9, 5) con E₆ oculta a SU(3)³ da 16 cuerdas donde la fracción es la suma de trialidades ÷ 3 (R18134); queda en la SU(3) conjunta (R18135), que ata entre 10⁻⁵ y 1 GeV (R18137, *heuristic*). Fallo 2,9 (R18138).
+
+**4. Juegos 1, 1, 1.** Un triplete de cada SU(3) de E₆ pesa igual en las tres fuerzas. Madre E₆ (6, 14, 0, 5): 504 lugares limpios, 324 con 14 o 17 juegos (R18076, R18077). Madre SO(10): 144 limpios, fallo 3,5 o más (R18074). Con la regla de signos de los quarks, 3,9 pasa a 6,2 (R18078).
+
+- SU(3)³ con seis dobletes y supercompañeras en M₃: 0,42 en 7 · 10¹³ GeV (R18140); los tres pares de Higgs, elegidos. Con tres 27 y ninguna opuesta, M₃ = m (R18141, *heuristic*); SO(8) da 7 · 10⁴ GeV como mucho (R18144). *En reserva.*
+- El intercambio de las tres SU(3) une tres cuerdas; no es simetría de una (R18142).
+
 ## Siguiente paso
 
-**Lo primero.** La fuerza de leptones de (29, 90, 254, 0, 445) (sección 677, punto 4). *Pregunta exacta:* si la rompe un neutrino derecho a una escala v baja, ¿pueden pesar más de 1000 GeV los dos dobletes de carga eléctrica 1/2 con carga −3/2, sin que Q L d pase del límite del protón? Es lo que mira `build-lepton`. En marcha también `build-m72vac` (un punto de M72 con H_d 76 y los signos de F = 0 en el programa) y `build-turn123` (el giro (1, 2, 3)/6). *Antes de cualquier cuerda:* quién es la copia sola, qué H_d acompaña al del top, y si las parejas de carga 1/2 y las que deben quedar ligeras aceptan un mismo x. *En reserva o apartado:* M1 con este freno, M72 hasta tener una regla de orden cuatro o mayor o un punto, M73. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** El color de (10, 21, 37) (sección 678, punto 2). *Pregunta exacta:* con x entre 0,20 y 1 y una paridad de materia exacta, ¿qué parejas de más de esa cuerda, o de las 58 de la lista sin contar, bajan 1/α del color de 30,4 hasta quedar a menos de 1 de las otras tres, sin dejar ligero el triplete de (6, 1, 1)? En marcha y sin conclusiones aquí: `build-twosizes`, `build-six2` y `build-colour`; en cola, `build-four27` (cuatro 27 y una opuesta). *Antes de cualquier cuerda:* un solo x para lo pesado y lo ligero, contado con la regla de momento derecho plano a plano (R18096). *En reserva:* las tres SU(3) iguales. *Apartadas:* M74, (10, 15, 52) y (29, 90, 254, 0, 445), con su fuerza de leptones guardada como pieza. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (31 de diciembre, vigésima quinta entrada): **Lo primero.** La fuerza de leptones de (29, 90, 254, 0, 445) (sección 677, punto 4). *Pregunta exacta:* si la rompe un neutrino derecho a una escala v baja, ¿pueden pesar más de 1000 GeV los dos dobletes de carga eléctrica 1/2 con carga −3/2, sin que Q L d pase del límite del protón? Es lo que mira `build-lepton`. En marcha también `build-m72vac` (un punto de M72 con H_d 76 y los signos de F = 0 en el programa) y `build-turn123` (el giro (1, 2, 3)/6). *Antes de cualquier cuerda:* quién es la copia sola, qué H_d acompaña al del top, y si las parejas de carga 1/2 y las que deben quedar ligeras aceptan un mismo x. *En reserva o apartado:* M1 con este freno, M72 hasta tener una regla de orden cuatro o mayor o un punto, M73. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 678: sí, con valores de carga 1 y −1, pero las fuerzas fallan y la cuerda se aparca.)*
 
 Anteriores (31 de diciembre, vigésima cuarta entrada): **Lo primero.** M1 en otra paridad (sección 676, punto 2). *Pregunta exacta:* en las paridades 2, 72, 76 y 77, ¿hay un punto con D = F = 0, la SU(3) oculta entera y el quark d pesado en el mismo doblete que el top? Se mira antes con cargas: qué Higgs de tipo d acompaña al del top, y si se une a su doblete. Por integrar: `build-m1world` y `build-m73`, y `build-pureworld` (una fuerza oculta sin materia). *Por comprobar:* `build-m73` habla de dos tops en M71 y `build-nine31` da uno (R17935). *Idea sin calcular:* el giro (1, 2, 3)/6, con tres planos distintos. *Cerrado o apartado:* la cuerda (6, 14, 119) con una línea de orden tres, M73, los doce puntos de M1, las tres-branas en Z₃ y Δ(27), y el área libre como origen de la constante. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 677: M1, a la reserva con este freno.)*
 

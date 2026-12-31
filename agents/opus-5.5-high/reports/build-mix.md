@@ -35,6 +35,8 @@ Cuando los quarks o los Higgs vienen en copias iguales, ese número se reparte e
 - **Quarks down.** El camino va por el nivel 1/3. Una sola combinación recibe masa, con y entre 0 y 0,0093 según la dirección del Higgs; la mitad de las direcciones queda por encima de 0,0069.
 - **El problema.** Ese quark down pesado se empareja sobre todo con los dos Q ligeros. La parte que comparte con el top es 0,28 de 1. En la naturaleza, el quark pesado de abajo y el top son pareja casi perfecta: ese número es casi 1.
 
+**Segunda parte (sección 9).** Con otros campos encendidos M30 sí puede usarlo, pero el polo de 1/6 solo da charm = up. En M56, la cuerda de trabajo, un campo apagado (el 25) da una segunda masa up.
+
 **Conclusión.** El mecanismo existe y su número está fijado. En S1a no explica los quarks ligeros. Un vacío que lo use necesita que el Higgs ligero contenga a 103 o a 129. *Esa condición es nueva y se comprueba sin conocer ningún coeficiente.*
 
 ## 2. ¿Existe el acoplo? (encargo 1)
@@ -132,8 +134,88 @@ R17126 y R17167 a R17176 quedan libres. Precisión propuesta para R10322 y para 
 
 Buscar en M30, por cargas y rango exacto, si hay una elección de campos encendidos en la que el Higgs ligero contenga a la vez a 245 o 246 (el top) y a 103 o 129 (los Q ligeros, por el polo de 1/6), con 443 encendido. Es una pregunta de sí o no sobre la matriz de ocho por ocho de los Higgs, sin ajustar masas. Si la respuesta es no, M30 no puede usar el 1/6 para sus quarks ligeros.
 
-## 9. Archivos
+## 9. Tercera pasada: elegir los campos encendidos, y elegir la cuerda (R17126 y R17167 a R17172)
+
+**Respuesta a la pregunta de la sección 8: sí.** El Higgs ligero de M30 puede contener a la vez 245 o 246 y 103 o 129, con 443 encendido. *Cuenta exacta de cargas; las soluciones son ejemplos, no vacíos.*
+
+### 9.1. Por pasos
+
+1. **D = 0.** Los 70 campos neutros pares no tienen traza de ningún U(1). Encender 443 pide solo otros dos: 18 y 428.
+2. **Dos filas, un mismo compañero.** Los Higgs 103 y 129 pueden acoplarse, con dos valores, a los mismos H_d que 245 y 246 (154 y 155; el 103 y el 245 también al 234 con uno y dos valores). La masa se lleva una combinación, y la ligera lleva los dos trozos.
+3. **F = 0.** Pido además que ningún término de tres campos empuje solo a otro campo (24 parejas prohibidas). Las cuatro combinaciones siguen siendo posibles. La solución más corta que he visto tiene diez campos: 81, 96, 136, 183, 263, 273, 380, 383, 429 y 443.
+
+*No comprobado:* F = 0 con términos de cuatro campos o más, y la D de las fuerzas ocultas fuera de sus cargas.
+
+### 9.2. Qué masa sale
+
+**El polo de 1/6 solo da dos masas exactamente iguales.** Los dos Q ligeros son copias, los dos u también, y H y S son únicos. La matriz es un número por una rotación:
+
+y₂ = y₃ = 3,983 × g² √X / (4π) × (parte de 103 o 129 en el Higgs).
+
+Con α = 1/25, X = 1 y una parte de 0,29 (primera solución con D = 0, de diez campos) son 0,046 y 0,046, junto a un top de 0,678. **Es charm = up. En la naturaleza el charm pesa cientos de veces más que el up.** Es la regla de las copias de `core-pairs`, ahora con su número.
+
+**Hay un camino más simple, por 1/3 y con el propio Higgs del top.** Los Q ligeros se unen a u228 y u229 con H245 o H246 si está encendido 379 o 380. No hace falta mezclar Higgs ni encender 443. Una solución de seis campos cumple D = 0 y F = 0 de tres campos: 92, 263, 277, 379, 383 y 429.
+
+| Solución (valores de su punto, el mayor X = 1) | Higgs ligero | top | segunda | tercera |
+|---|---|---|---|---|
+| diez campos, con 443 y 380 | 0,95 de 245; 0,24 de 103; 0,15 de 246; 0,11 de 129 | 0,683 | 0,079 | 0,032 |
+| seis campos, con 379 | 245 | 0,709 | 0,146 | 0,083 |
+| seis campos, con 379 | 246 | 0,709 | 0,108 | 0,090 |
+
+- La tabla usa una sola orientación de las copias. Con una segunda orientación, la de seis campos da 0,128 y 0,033 (H245) o 0,136 y 0,109 (H246), y la de diez da 0,102 y 0,035 con otro Higgs, casi todo 245.
+- Quedan siete parejas de Higgs ligeras en las dos. La tabla da las direcciones que tocan al top; cuál sobrevive no está decidido.
+- Los tamaños dependen de los valores, que he tomado del punto más corto. La segunda y la tercera dependen además de la orientación elegida para las copias. Lo exacto es que hay tres masas, no una.
+- En la primera solución se suman los dos caminos. Por eso ya no son iguales.
+
+**La pareja del down pesado.**
+
+- En la solución de diez campos el H155 queda ligero. Con él, el down pesado comparte doblete con el top del todo: 1,0. Es lo observado, y su acoplo es g.
+- Con los otros Higgs ligeros (330, 332; y 328, 332 en la de seis campos) el down pesado es de los Q ligeros: 0,0.
+- Así que ese número lo decide qué Higgs queda ligero, no el polo.
+
+**Veredicto para M30.** El camino de 1/6 no se cierra por cargas. Se cierra como explicación única: solo, deja charm = up. El de 1/3 con el Higgs del top es mejor y no necesita mezcla.
+
+### 9.3. La misma pregunta en las otras cuerdas
+
+Criterio, solo por cargas: ¿hay un Q sin masa a primer orden y un u, distinto del u del top, que se unan al **mismo** Higgs del top con un solo campo neutro? El nivel es el del primer polo. No impongo paridad, ni D = 0, ni F = 0.
+
+| Cuerda | Q sin masa a primer orden | ¿Se une al Higgs del top? | Nivel |
+|---|---|---|---|
+| **M56** | los dos de la pareja (220, 221) | **sí**, con u132, H182 y H183, y el campo 25 | 1/3 |
+| **M35** | el único (298) | **sí**, con u18, u19, H165 y H166 | **1/6** |
+| M30 | los dos de la pareja (45, 71) | **sí**, con u228, u229, H245 y H246, y 379 o 380 | 1/3 |
+| M33, M34 | uno; dos | no | – |
+| M43 | uno | no | – |
+| M44 | ninguno: los cuatro tienen masa | no se aplica | – |
+| M41, M42, M46, M47 | los tres: no hay top a primer orden con la hipercarga guardada que he leído | no se aplica | – |
+| 334 cuerdas de `guarded-build` | – | 143 sí, 191 no | 1/3 en 107; 1/6 en 31; los dos en 5 |
+
+En 63 de las 334 se unen dos tipos distintos de Q o más; en 80, uno solo. Esa lista se eligió de antemano por tener tres familias y top: no es una muestra neutral. M43 y M44 están en ella. No he mirado M58, M59, M61 ni M62.
+
+**Qué elección cambia.** M56 es la cuerda de trabajo propuesta y pasa el criterio. Hay **un solo** campo, el 25, que da una segunda masa up a primer valor, y está **apagado** en todos los conjuntos guardados de `core_m56.json`. Como el u132 no tiene copia, da una masa y no dos iguales: el tercer up queda ligero. Es el dibujo observado. M35 tiene el mismo dibujo por el nivel 1/6, pero su k_Y es 2,73.
+
+### 9.4. Registro propuesto
+
+| ID | Estado | Título |
+|---|---|---|
+| R17126 | numerical | *In M30 the light H_u can contain 245 or 246 together with 103 or 129 with field 443 on: allowed by charges, D = 0 and F = 0 of cubic terms taken one by one* |
+| R17167 | symbolic | *In M30 the level-1/6 path alone (paired Q, paired u, single H, single value) gives two exactly equal up-type masses* |
+| R17168 | numerical | *In M30 the light Q couple to the top's own doublets 245 and 246 with u228, u229 through one value, 379 or 380, at level 1/3; a six-field solution has D = 0 and no lone cubic F term* |
+| R17169 | numerical | *In M30 the heaviest down-type quark shares the top's doublet completely if H155 is light, and not at all, through four fields, for the other light doublets of the two example solutions* |
+| R17170 | numerical | *In M56 one neutral field, number 25, joins the two light Q with u132 to the top's doublets 182 and 183 at level 1/3; it is off in every stored set* |
+| R17171 | numerical | *Of 334 stored guarded-build strings, 143 join a Q without first-order mass and another u to the top's Higgs with one neutral value: 107 at level 1/3, 31 at 1/6, 5 at both* |
+| R17172 | numerical | *Among the named strings the criterion holds in M30, M35 (level 1/6) and M56, and fails in M33, M34 and M43* |
+
+R17173 a R17176 quedan libres.
+
+### 9.5. Siguiente paso exacto
+
+En M56, encender el campo 25: ¿hay D = 0 y F = 0 hasta cuatro campos con el 25 encendido y las demás masas intactas? Es una pregunta de sí o no con el programa guardado (`core_m56.py`). El acoplo ya está fijado: 3,161 × g² √X / (4π) en suma cuadrática sobre las copias de Q.
+
+## 10. Archivos
+
+`scripts/build_mix_higgs.py` (`higgs`, `down` y `census`: entre uno y dos minutos cada uno).
 
 `scripts/build_mix.py` (lista de acoplos: medio minuto; `matrix`: menos de un minuto), `scripts/build_amp.py quartic` (dos segundos), salida en `data/build_mix.txt`. Usa `m30_quartic.py` y `m30_masses.py` sin cambiarlos. `ruff` limpio. No he corrido pytest ni Lean.
 
-**Para el mapa:** M30: **sin cambio de estado**; S1a deja sin masa up a los dos Q ligeros y empareja mal el down pesado.
+**Para el mapa:** M30: **sin cambio de estado**; M56: **sin cambio de estado**, con un campo concreto que encender; S1a deja sin masa up a los dos Q ligeros y empareja mal el down pesado.

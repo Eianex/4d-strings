@@ -10978,7 +10978,7 @@ Informe `core-blind6.md`. *Mismo modelo; no del todo a ciegas.*
 
 ## Siguiente paso
 
-**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 461cbfb6 entero (sección 650). En marcha, sin conclusiones: `core-review36` (R16550 a R16569), lectura hostil de la propuesta de la sección 652, por su apartado 2.2; `core-twocuts` (R16530 a R16549), si «no 8» se sostiene solo con la vuelta cerrada (651); y `core-ratio62` (R15900 a R15919), sección 638. Para atacar: (O) y su −2. *Cerrado:* el paso por confirmar (650) y las cuerdas de D = 8 (653).
+**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 461cbfb6 entero (sección 650). En marcha, sin conclusiones: `core-review36` (R16550 a R16569), lectura hostil de la propuesta de la sección 652, por su apartado 2.2. Acabados, para la 102 y sin conclusiones aquí: `core-twocuts` (R16530 a R16536), si «no 8» se sostiene solo con la vuelta cerrada (651), y `core-ratio62` (R15900 a R15905), sección 638. Para atacar: (O) y su −2. *Cerrado:* el paso por confirmar (650) y las cuerdas de D = 8 (653).
 
 Anteriores (31 de diciembre, undécima entrada): **Lo primero.** Fundamentos: `core-final` @ 4a434eb2, con las precisiones de Astra al lema 5, paso 2 (R16292 a R16295, sección 645), entra en la integración 101; después, un lector del texto entero. Acabados, para la 101 y sin conclusiones aquí: `core-short5` (R16360 a R16367), `core-review33` (R16400 a R16409) y `core-real8` (R16380 a R16383). En marcha: `core-review34` (R16420 a R16439), lectura en frío, y `core-ratio62` (R15900 a R15919), sección 638. Para atacar: (O) y su −2. *Cerrado:* una sola frase en lugar de ocho (648) y la antipartícula como condición (646).
 

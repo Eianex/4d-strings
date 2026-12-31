@@ -63,7 +63,7 @@ Hay además una propuesta para pedir algo más débil en su lugar (R16517). *No 
 - Si las ocho suposiciones son ciertas. *No conocemos una cuerda que las rompa; eso no es una prueba.*
 - Que otro modelo lea el texto entero. Astra ha leído partes, versión a versión, y no certifica. La versión final, montada, no la ha leído.
 
-**Qué viene.** Siguen en marcha `core-review36`, que intenta tumbar la propuesta del punto 4; `core-twocuts`, sobre la segunda salida del 8; y `core-ratio62`, la pareja de M62. *De ninguno hay conclusiones aquí.* Las candidatas a ser nuestro mundo no cambian: M1 sigue de referencia.
+**Qué viene.** Sigue en marcha `core-review36`, que intenta tumbar la propuesta del punto 4. Acaban de cerrarse `core-twocuts`, sobre la segunda salida del 8, y `core-ratio62`, la pareja de M62: entran en la próxima integración. *De ninguno hay conclusiones aquí.* Las candidatas a ser nuestro mundo no cambian: M1 sigue de referencia.
 
 ## 31 de diciembre de 2026 (undécima entrada) · La ley, quinta edición: sale 4, y queda un paso por confirmar
 

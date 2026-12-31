@@ -35,7 +35,7 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17987 a R17996, s
 
 **6. Lo primero que puede matarla.** El encuentro de las fuerzas. La SO(8) pide un acoplamiento grande, 1/α ≈ 18. Para llegar, *casi todos* los tripletes de color de más (los cuatro pares d y los tres de carga 1/6) deben pesar lo mismo que las supercompañeras. Aun así falta 0,5 en 1/α; aceptamos 0,3. Solo cierra si el freno es unas cinco veces más fuerte que la estimación, que es justo su margen. M72 está viva por poco.
 
-**7. Qué decisión permite.** La fuerza pura ya no es un sueño: existe con nuestras fuerzas al lado. El precio está en otro sitio: cuando la escala es buena aparecen dos quarks pesados. No es la enfermedad de M71, donde los dos tops vienen de dos planos copia. Aquí las dos uniones viven en el sector de *un tercio de vuelta*, en puntos fijos. Allí la fuerza de una unión puede bajar con la distancia entre los puntos. Si una de las dos puede bajar unas cien veces, la cuerda de k_Y = 5/3 pasa por delante de M72. *Es una idea por calcular.*
+**7. Qué decisión permite.** La fuerza pura ya no es un sueño: existe con nuestras fuerzas al lado. El precio está en otro sitio: cuando la escala es buena aparecen dos quarks pesados. No es el caso de las cuerdas 9 → 3 de build-nine31, donde los dos tops vienen de dos planos copia. (Aquí decía M71: era un error, M71 tiene un solo top. Y las dos uniones de M73 resultaron iguales: ver build-m73.) Aquí las dos uniones viven en el sector de *un tercio de vuelta*, en puntos fijos. Allí la fuerza de una unión puede bajar con la distancia entre los puntos. Si una de las dos puede bajar unas cien veces, la cuerda de k_Y = 5/3 pasa por delante de M72. *Es una idea por calcular.*
 
 # Cálculo
 

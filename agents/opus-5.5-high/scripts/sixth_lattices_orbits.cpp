@@ -30,6 +30,7 @@ int main(int argc, char** argv) {
     VI V(n); V[a] = x; V[b] = y;
     for (auto& w : W) { if (w[a] != cl[a][x] || w[b] != cl[b][y]) continue;
       vector<VI> C(n); for (int i = 2; i < n; i++) for (int k = 0; k < nl[ord[i]]; k++) if (cl[ord[i]][k] == w[ord[i]]) C[i].push_back(k);
+      bool none = false; for (int i = 2; i < n; i++) none |= C[i].empty(); if (none) continue;   // no allowed label in one block
       VI it(n, 0); 
       while (true) {
         double z = q[a][x] + q[b][y]; bool weak = wk[a][x] > 0 || wk[b][y] > 0;

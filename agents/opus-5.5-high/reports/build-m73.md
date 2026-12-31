@@ -39,7 +39,7 @@ Una sola u no puede dar masa a dos Q. Sale un top, y el charm vale cero al prime
 - Si el campo solo es el Higgs: dos tops iguales.
 - Si el campo solo es Q o u: un top.
 
-La misma cuenta explica los dos tops de M71: allí el Higgs era del plano 3, el que no tiene compañero.
+La misma cuenta explica los dos tops iguales de las 20 cuerdas con el reparto 9 → 3 de build-nine31: allí el Higgs es del plano 3, el que no tiene compañero. *Corregido en build-pure53:* aquí decía M71, y era un error. M71 es otra cuerda y tiene un solo top.
 
 **8. Qué decisión permite.** M73 se cierra. En la lista completa de cuerdas con SO(8) pura hasta k_Y = 2,7, *ninguna* lectura con k_Y por debajo de 19/9 tiene el Higgs en el papel bueno. El siguiente intento debe pedir de entrada «Higgs con dos copias» y k_Y = 5/3.
 

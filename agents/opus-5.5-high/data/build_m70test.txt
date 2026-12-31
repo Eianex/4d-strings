@@ -1,0 +1,129 @@
+== brake
+SU(2) {'1e+06': 18.0, '1e+07': 16.6, '1e+08': 15.2} ; hidden matter that gives P = 0.1, 0.01: {'1e+06': [16.6, 15.2], '1e+07': [15.2, 13.8], '1e+08': [13.8, 12.4]}
+SU(3) {'1e+06': 26.3, '1e+07': 24.1, '1e+08': 22.0} ; hidden matter that gives P = 0.1, 0.01: {'1e+06': [24.1, 22.0], '1e+07': [22.0, 19.9], '1e+08': [19.9, 17.8]}
+SU(4) {'1e+06': 34.3, '1e+07': 31.5, '1e+08': 28.7} ; hidden matter that gives P = 0.1, 0.01: {'1e+06': [31.5, 28.7], '1e+07': [28.7, 25.9], '1e+08': [25.9, 23.1]}
+== control
+n = 0, no octet or triplet, m_S 1e+06: top 179.8 (build-topbottom 180), share 1.41, 1/alpha of each [24.3 29.3 31.7]
+n = 0, no octet or triplet, m_S 1e+08: top 175.6 (build-topbottom 176), share 1.11, 1/alpha of each [26.3 32.5 34.7]
+with octet and triplet, 1e7: {'top': '178', 'share': '1.12', 'alpha': '25.2', 'octet': '6.21e+10', 'triplet': '1.51e+10', 's': '5.27e+17', 'ytS': '0.872', 'g3S': '0.762', 'yb': '0.00849', 'turns': 0, 'off': '0'} each [25.177 25.177 25.177] ; window of build-sixthree, hypercharge alone: about 25, octet and triplet 2-5e12
+steps 60 against 400: 1.0415568407751152e-10
+== table 1e6
+m_S 1e+06 n 0 M 1e+16: top 180.3 share 1.30 Higgs off +0.0 1/alpha 24.1 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.891 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 6.1, 3: -2.1, 4: -10.2}
+m_S 1e+06 n 1 M 1e+06: top 180.8 share 1.19 Higgs off +0.0 1/alpha 19.6 octet 2e+11 triplet 9e+10 y_t, g3 at m_S 0.926 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 1.6, 3: -6.7, 4: -14.7}
+m_S 1e+06 n 1 M 1e+10: top 180.6 share 1.25 Higgs off +0.0 1/alpha 21.2 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.907 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 3.2, 3: -5.1, 4: -13.1}
+m_S 1e+06 n 1 M 1e+12: top 180.5 share 1.26 Higgs off +0.0 1/alpha 21.9 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.901 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 3.9, 3: -4.3, 4: -12.4}
+m_S 1e+06 n 1 M 1e+14: top 180.4 share 1.28 Higgs off +0.0 1/alpha 22.7 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.897 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 4.7, 3: -3.6, 4: -11.6}
+m_S 1e+06 n 1 M 1e+16: top 180.4 share 1.29 Higgs off +0.0 1/alpha 23.5 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.893 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 5.5, 3: -2.8, 4: -10.8}
+m_S 1e+06 n 2 M 1e+06: top 181.2 share 1.09 Higgs off +0.0 1/alpha 15.0 octet 2e+11 triplet 9e+10 y_t, g3 at m_S 0.963 0.812 | passes ['higgs', 'sure'] brake SU [] {2: -3.0, 3: -11.3, 4: -19.3}
+m_S 1e+06 n 2 M 1e+10: top 180.8 share 1.20 Higgs off +0.0 1/alpha 18.2 octet 2e+11 triplet 9e+10 y_t, g3 at m_S 0.923 0.812 | passes ['higgs', 'sure'] brake SU [2] {2: 0.1, 3: -8.1, 4: -16.2}
+m_S 1e+06 n 2 M 1e+12: top 180.7 share 1.23 Higgs off +0.0 1/alpha 19.7 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.912 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 1.7, 3: -6.5, 4: -14.6}
+m_S 1e+06 n 2 M 1e+14: top 180.5 share 1.26 Higgs off +0.0 1/alpha 21.3 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.902 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 3.3, 3: -5.0, 4: -13.0}
+m_S 1e+06 n 2 M 1e+16: top 180.4 share 1.28 Higgs off +0.0 1/alpha 22.8 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.896 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 4.8, 3: -3.5, 4: -11.5}
+m_S 1e+06 n 3 M 1e+06: top 181.3 share 1.01 Higgs off +0.0 1/alpha 10.2 octet 3e+11 triplet 1e+11 y_t, g3 at m_S 1.002 0.812 | passes ['higgs', 'sure'] brake SU [] {2: -7.8, 3: -16.1, 4: -24.1}
+m_S 1e+06 n 3 M 1e+10: top 181.0 share 1.15 Higgs off +0.0 1/alpha 15.1 octet 2e+11 triplet 9e+10 y_t, g3 at m_S 0.941 0.812 | passes ['higgs', 'sure'] brake SU [] {2: -2.9, 3: -11.2, 4: -19.2}
+m_S 1e+06 n 3 M 1e+12: top 180.8 share 1.20 Higgs off +0.0 1/alpha 17.5 octet 2e+11 triplet 9e+10 y_t, g3 at m_S 0.922 0.812 | passes ['higgs', 'sure'] brake SU [2] {2: -0.5, 3: -8.8, 4: -16.8}
+m_S 1e+06 n 3 M 1e+14: top 180.6 share 1.24 Higgs off +0.0 1/alpha 19.8 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.908 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 1.8, 3: -6.5, 4: -14.5}
+m_S 1e+06 n 3 M 1e+16: top 180.5 share 1.27 Higgs off +0.0 1/alpha 22.1 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.898 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 4.1, 3: -4.1, 4: -12.2}
+m_S 1e+06 n 4 M 1e+06: top 185.7 share 1.00 Higgs off +7.2 1/alpha 4.8 octet 4e+11 triplet 1e+11 y_t, g3 at m_S 1.044 0.812 | passes [] brake SU [] {2: -13.2, 3: -21.5, 4: -29.5}
+m_S 1e+06 n 4 M 1e+10: top 181.1 share 1.10 Higgs off +0.0 1/alpha 11.9 octet 2e+11 triplet 9e+10 y_t, g3 at m_S 0.958 0.812 | passes ['higgs', 'sure'] brake SU [] {2: -6.1, 3: -14.3, 4: -22.4}
+m_S 1e+06 n 4 M 1e+12: top 180.9 share 1.17 Higgs off +0.0 1/alpha 15.2 octet 2e+11 triplet 9e+10 y_t, g3 at m_S 0.933 0.812 | passes ['higgs', 'sure'] brake SU [] {2: -2.8, 3: -11.1, 4: -19.1}
+m_S 1e+06 n 4 M 1e+14: top 180.7 share 1.22 Higgs off +0.0 1/alpha 18.3 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.915 0.812 | passes ['higgs', 'sure'] brake SU [2] {2: 0.3, 3: -7.9, 4: -16.0}
+m_S 1e+06 n 4 M 1e+16: top 180.5 share 1.27 Higgs off +0.0 1/alpha 21.5 octet 2e+11 triplet 8e+10 y_t, g3 at m_S 0.900 0.812 | passes ['higgs', 'sure'] brake SU [] {2: 3.4, 3: -4.8, 4: -12.9}
+== table 1e7
+m_S 1e+07 n 0 M 1e+16: top 177.7 share 1.12 Higgs off +0.0 1/alpha 25.2 octet 6e+10 triplet 2e+10 y_t, g3 at m_S 0.872 0.762 | passes ['higgs', 'sure'] brake SU [3] {2: 8.6, 3: 1.0, 4: -6.3}
+m_S 1e+07 n 1 M 1e+07: top 177.9 share 1.04 Higgs off +0.0 1/alpha 21.1 octet 7e+10 triplet 2e+10 y_t, g3 at m_S 0.904 0.762 | passes ['higgs', 'sure'] brake SU [] {2: 4.5, 3: -3.1, 4: -10.4}
+m_S 1e+07 n 1 M 1e+10: top 177.8 share 1.07 Higgs off +0.0 1/alpha 22.2 octet 7e+10 triplet 2e+10 y_t, g3 at m_S 0.890 0.762 | passes ['higgs', 'sure'] brake SU [3] {2: 5.6, 3: -1.9, 4: -9.3}
+m_S 1e+07 n 1 M 1e+12: top 177.8 share 1.09 Higgs off +0.0 1/alpha 23.0 octet 6e+10 triplet 2e+10 y_t, g3 at m_S 0.884 0.762 | passes ['higgs', 'sure'] brake SU [3] {2: 6.4, 3: -1.2, 4: -8.5}
+m_S 1e+07 n 1 M 1e+14: top 177.8 share 1.10 Higgs off +0.0 1/alpha 23.8 octet 6e+10 triplet 2e+10 y_t, g3 at m_S 0.879 0.762 | passes ['higgs', 'sure'] brake SU [3] {2: 7.2, 3: -0.4, 4: -7.7}
+m_S 1e+07 n 1 M 1e+16: top 177.8 share 1.11 Higgs off +0.0 1/alpha 24.5 octet 6e+10 triplet 1e+10 y_t, g3 at m_S 0.875 0.762 | passes ['higgs', 'sure'] brake SU [3] {2: 7.9, 3: 0.4, 4: -7.0}
+m_S 1e+07 n 2 M 1e+07: top 179.9 share 1.00 Higgs off +3.4 1/alpha 16.8 octet 7e+10 triplet 1e+10 y_t, g3 at m_S 0.938 0.762 | passes ['sure'] brake SU [2] {2: 0.2, 3: -7.3, 4: -14.7}
+m_S 1e+07 n 2 M 1e+10: top 177.9 share 1.03 Higgs off +0.0 1/alpha 19.2 octet 7e+10 triplet 2e+10 y_t, g3 at m_S 0.909 0.762 | passes ['higgs', 'sure'] brake SU [] {2: 2.6, 3: -4.9, 4: -12.3}
+m_S 1e+07 n 2 M 1e+12: top 177.8 share 1.06 Higgs off +0.0 1/alpha 20.8 octet 7e+10 triplet 2e+10 y_t, g3 at m_S 0.895 0.762 | passes ['higgs', 'sure'] brake SU [] {2: 4.2, 3: -3.4, 4: -10.7}
+m_S 1e+07 n 2 M 1e+14: top 177.8 share 1.09 Higgs off +0.0 1/alpha 22.3 octet 6e+10 triplet 2e+10 y_t, g3 at m_S 0.885 0.762 | passes ['higgs', 'sure'] brake SU [3] {2: 5.7, 3: -1.8, 4: -9.2}
+m_S 1e+07 n 2 M 1e+16: top 177.8 share 1.11 Higgs off +0.0 1/alpha 23.9 octet 6e+10 triplet 1e+10 y_t, g3 at m_S 0.877 0.762 | passes ['higgs', 'sure'] brake SU [3] {2: 7.3, 3: -0.3, 4: -7.6}
+m_S 1e+07 n 3 M 1e+07: top 184.3 share 1.00 Higgs off +11.1 1/alpha 12.4 octet 7e+10 triplet 1e+10 y_t, g3 at m_S 0.976 0.762 | passes ['sure'] brake SU [] {2: -4.2, 3: -11.8, 4: -19.1}
+m_S 1e+07 n 3 M 1e+10: top 178.7 share 1.00 Higgs off +1.4 1/alpha 16.2 octet 8e+10 triplet 2e+10 y_t, g3 at m_S 0.928 0.762 | passes ['higgs', 'sure'] brake SU [2] {2: -0.4, 3: -8.0, 4: -15.3}
+m_S 1e+07 n 3 M 1e+12: top 177.9 share 1.03 Higgs off +0.0 1/alpha 18.5 octet 7e+10 triplet 2e+10 y_t, g3 at m_S 0.908 0.762 | passes ['higgs', 'sure'] brake SU [] {2: 2.0, 3: -5.6, 4: -12.9}
+m_S 1e+07 n 3 M 1e+14: top 177.8 share 1.07 Higgs off +0.0 1/alpha 20.9 octet 7e+10 triplet 2e+10 y_t, g3 at m_S 0.892 0.762 | passes ['higgs', 'sure'] brake SU [] {2: 4.3, 3: -3.3, 4: -10.6}
+m_S 1e+07 n 3 M 1e+16: top 177.8 share 1.10 Higgs off +0.0 1/alpha 23.2 octet 6e+10 triplet 1e+10 y_t, g3 at m_S 0.880 0.762 | passes ['higgs', 'sure'] brake SU [3] {2: 6.6, 3: -1.0, 4: -8.3}
+m_S 1e+07 n 4 M 1e+07: top 188.7 share 1.00 Higgs off +19.4 1/alpha 7.7 octet 7e+10 triplet 9e+09 y_t, g3 at m_S 1.016 0.762 | passes ['sure'] brake SU [] {2: -8.9, 3: -16.5, 4: -23.8}
+m_S 1e+07 n 4 M 1e+10: top 181.2 share 1.00 Higgs off +5.6 1/alpha 13.0 octet 7e+10 triplet 1e+10 y_t, g3 at m_S 0.949 0.762 | passes ['sure'] brake SU [] {2: -3.6, 3: -11.2, 4: -18.5}
+m_S 1e+07 n 4 M 1e+12: top 177.9 share 1.00 Higgs off +0.0 1/alpha 16.3 octet 8e+10 triplet 2e+10 y_t, g3 at m_S 0.920 0.762 | passes ['higgs', 'sure'] brake SU [2] {2: -0.3, 3: -7.9, 4: -15.2}
+m_S 1e+07 n 4 M 1e+14: top 177.8 share 1.05 Higgs off +0.0 1/alpha 19.4 octet 7e+10 triplet 2e+10 y_t, g3 at m_S 0.899 0.762 | passes ['higgs', 'sure'] brake SU [] {2: 2.8, 3: -4.7, 4: -12.1}
+m_S 1e+07 n 4 M 1e+16: top 177.8 share 1.09 Higgs off +0.0 1/alpha 22.5 octet 6e+10 triplet 1e+10 y_t, g3 at m_S 0.883 0.762 | passes ['higgs', 'sure'] brake SU [3] {2: 5.9, 3: -1.6, 4: -9.0}
+== table 1e8
+m_S 1e+08 n 0 M 1e+16: top 176.2 share 1.00 Higgs off +0.8 1/alpha 26.2 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.860 0.720 | passes ['top_ok', 'higgs', 'sure'] brake SU [4] {2: 11.0, 3: 4.1, 4: -2.5}
+m_S 1e+08 n 1 M 1e+08: top 179.8 share 1.00 Higgs off +7.2 1/alpha 22.3 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.890 0.720 | passes ['sure'] brake SU [3] {2: 7.2, 3: 0.3, 4: -6.3}
+m_S 1e+08 n 1 M 1e+10: top 178.7 share 1.00 Higgs off +5.1 1/alpha 23.2 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.880 0.720 | passes ['sure'] brake SU [3] {2: 8.0, 3: 1.1, 4: -5.5}
+m_S 1e+08 n 1 M 1e+12: top 177.8 share 1.00 Higgs off +3.6 1/alpha 24.0 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.873 0.720 | passes ['sure'] brake SU [3] {2: 8.8, 3: 1.9, 4: -4.7}
+m_S 1e+08 n 1 M 1e+14: top 177.1 share 1.00 Higgs off +2.4 1/alpha 24.7 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.867 0.720 | passes ['sure'] brake SU [] {2: 9.6, 3: 2.7, 4: -3.9}
+m_S 1e+08 n 1 M 1e+16: top 176.6 share 1.00 Higgs off +1.4 1/alpha 25.5 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.863 0.720 | passes ['top_ok', 'higgs', 'sure'] brake SU [] {2: 10.3, 3: 3.5, 4: -3.2}
+m_S 1e+08 n 2 M 1e+08: top 183.6 share 1.00 Higgs off +14.2 1/alpha 18.5 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.923 0.720 | passes ['sure'] brake SU [] {2: 3.3, 3: -3.6, 4: -10.2}
+m_S 1e+08 n 2 M 1e+10: top 181.3 share 1.00 Higgs off +9.8 1/alpha 20.1 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.902 0.720 | passes ['sure'] brake SU [3] {2: 4.9, 3: -1.9, 4: -8.6}
+m_S 1e+08 n 2 M 1e+12: top 179.5 share 1.00 Higgs off +6.5 1/alpha 21.7 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.887 0.720 | passes ['sure'] brake SU [3] {2: 6.5, 3: -0.3, 4: -7.0}
+m_S 1e+08 n 2 M 1e+14: top 178.0 share 1.00 Higgs off +4.0 1/alpha 23.3 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.875 0.720 | passes ['sure'] brake SU [3] {2: 8.1, 3: 1.2, 4: -5.4}
+m_S 1e+08 n 2 M 1e+16: top 177.0 share 1.00 Higgs off +2.1 1/alpha 24.8 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.866 0.720 | passes ['sure'] brake SU [] {2: 9.7, 3: 2.8, 4: -3.8}
+m_S 1e+08 n 3 M 1e+08: top 187.5 share 1.00 Higgs off +21.9 1/alpha 14.5 octet 2e+10 triplet 1e+09 y_t, g3 at m_S 0.958 0.720 | passes ['sure'] brake SU [2] {2: -0.7, 3: -7.6, 4: -14.2}
+m_S 1e+08 n 3 M 1e+10: top 183.9 share 1.00 Higgs off +14.7 1/alpha 17.0 octet 2e+10 triplet 1e+09 y_t, g3 at m_S 0.925 0.720 | passes ['sure'] brake SU [] {2: 1.8, 3: -5.1, 4: -11.7}
+m_S 1e+08 n 3 M 1e+12: top 181.1 share 1.00 Higgs off +9.5 1/alpha 19.4 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.901 0.720 | passes ['sure'] brake SU [] {2: 4.2, 3: -2.6, 4: -9.3}
+m_S 1e+08 n 3 M 1e+14: top 179.0 share 1.00 Higgs off +5.6 1/alpha 21.8 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.883 0.720 | passes ['sure'] brake SU [3] {2: 6.6, 3: -0.2, 4: -6.9}
+m_S 1e+08 n 3 M 1e+16: top 177.3 share 1.00 Higgs off +2.7 1/alpha 24.2 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.869 0.720 | passes ['sure'] brake SU [] {2: 9.0, 3: 2.1, 4: -4.5}
+m_S 1e+08 n 4 M 1e+08: top 191.5 share 1.00 Higgs off +30.3 1/alpha 10.3 octet 1e+10 triplet 1e+09 y_t, g3 at m_S 0.996 0.720 | passes ['sure'] brake SU [] {2: -4.9, 3: -11.7, 4: -18.3}
+m_S 1e+08 n 4 M 1e+10: top 186.6 share 1.00 Higgs off +20.0 1/alpha 13.8 octet 2e+10 triplet 1e+09 y_t, g3 at m_S 0.950 0.720 | passes ['sure'] brake SU [] {2: -1.4, 3: -8.3, 4: -14.9}
+m_S 1e+08 n 4 M 1e+12: top 182.8 share 1.00 Higgs off +12.7 1/alpha 17.1 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.916 0.720 | passes ['sure'] brake SU [] {2: 1.9, 3: -4.9, 4: -11.6}
+m_S 1e+08 n 4 M 1e+14: top 179.9 share 1.00 Higgs off +7.4 1/alpha 20.3 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.891 0.720 | passes ['sure'] brake SU [3] {2: 5.1, 3: -1.7, 4: -8.4}
+m_S 1e+08 n 4 M 1e+16: top 177.7 share 1.00 Higgs off +3.4 1/alpha 23.5 octet 2e+10 triplet 2e+09 y_t, g3 at m_S 0.872 0.720 | passes ['sure'] brake SU [3] {2: 8.3, 3: 1.5, 4: -5.2}
+== below
+m_S 1e+06 n 4 M 1e+06: share 0.93 top 181.2 Higgs off +0.0 1/alpha 5.0 brake SU [] {2: -13.0, 3: -21.3, 4: -29.3} 
+m_S 1e+07 n 2 M 1e+07: share 0.97 top 177.8 Higgs off +0.0 1/alpha 16.9 brake SU [2] {2: 0.3, 3: -7.3, 4: -14.6} 
+m_S 1e+07 n 3 M 1e+07: share 0.90 top 177.7 Higgs off +0.0 1/alpha 12.6 brake SU [] {2: -4.0, 3: -11.6, 4: -18.9} 
+m_S 1e+07 n 3 M 1e+10: share 0.99 top 177.9 Higgs off +0.0 1/alpha 16.2 brake SU [2] {2: -0.4, 3: -8.0, 4: -15.3} 
+m_S 1e+07 n 4 M 1e+07: share 0.84 top 177.5 Higgs off +0.0 1/alpha 8.1 brake SU [] {2: -8.5, 3: -16.1, 4: -23.4} 
+m_S 1e+07 n 4 M 1e+10: share 0.94 top 177.8 Higgs off +0.0 1/alpha 13.1 brake SU [] {2: -3.5, 3: -11.1, 4: -18.4} 
+m_S 1e+08 n 0 M 1e+16: share 0.99 top 175.7 Higgs off +0.0 1/alpha 26.2 brake SU [4] {2: 11.0, 3: 4.2, 4: -2.5} ALL
+m_S 1e+08 n 1 M 1e+08: share 0.93 top 175.7 Higgs off +0.0 1/alpha 22.5 brake SU [3] {2: 7.3, 3: 0.5, 4: -6.2} ALL
+m_S 1e+08 n 1 M 1e+10: share 0.95 top 175.7 Higgs off +0.0 1/alpha 23.3 brake SU [3] {2: 8.1, 3: 1.2, 4: -5.4} ALL
+m_S 1e+08 n 1 M 1e+12: share 0.96 top 175.8 Higgs off +0.0 1/alpha 24.0 brake SU [3] {2: 8.8, 3: 2.0, 4: -4.7} ALL
+m_S 1e+08 n 1 M 1e+14: share 0.97 top 175.7 Higgs off +0.0 1/alpha 24.8 brake SU [] {2: 9.6, 3: 2.7, 4: -3.9} 
+m_S 1e+08 n 1 M 1e+16: share 0.98 top 175.7 Higgs off +0.0 1/alpha 25.5 brake SU [] {2: 10.4, 3: 3.5, 4: -3.1} 
+m_S 1e+08 n 2 M 1e+08: share 0.87 top 175.6 Higgs off +0.0 1/alpha 18.7 brake SU [] {2: 3.5, 3: -3.3, 4: -10.0} 
+m_S 1e+08 n 2 M 1e+10: share 0.91 top 175.7 Higgs off +0.0 1/alpha 20.3 brake SU [3] {2: 5.1, 3: -1.8, 4: -8.4} ALL
+m_S 1e+08 n 2 M 1e+12: share 0.94 top 175.7 Higgs off +0.0 1/alpha 21.8 brake SU [3] {2: 6.6, 3: -0.2, 4: -6.9} ALL
+m_S 1e+08 n 2 M 1e+14: share 0.96 top 175.7 Higgs off +0.0 1/alpha 23.4 brake SU [3] {2: 8.2, 3: 1.3, 4: -5.3} ALL
+m_S 1e+08 n 2 M 1e+16: share 0.98 top 175.7 Higgs off +0.0 1/alpha 24.9 brake SU [] {2: 9.7, 3: 2.9, 4: -3.8} 
+m_S 1e+08 n 3 M 1e+08: share 0.82 top 175.3 Higgs off +0.0 1/alpha 14.9 brake SU [2] {2: -0.3, 3: -7.1, 4: -13.8} ALL
+m_S 1e+08 n 3 M 1e+10: share 0.87 top 175.6 Higgs off +0.0 1/alpha 17.3 brake SU [] {2: 2.1, 3: -4.8, 4: -11.4} 
+m_S 1e+08 n 3 M 1e+12: share 0.91 top 175.7 Higgs off +0.0 1/alpha 19.6 brake SU [] {2: 4.4, 3: -2.4, 4: -9.1} 
+m_S 1e+08 n 3 M 1e+14: share 0.94 top 175.7 Higgs off +0.0 1/alpha 21.9 brake SU [3] {2: 6.7, 3: -0.1, 4: -6.8} ALL
+m_S 1e+08 n 3 M 1e+16: share 0.97 top 175.7 Higgs off +0.0 1/alpha 24.2 brake SU [] {2: 9.0, 3: 2.2, 4: -4.4} 
+m_S 1e+08 n 4 M 1e+08: share 0.76 top 175.0 Higgs off +0.0 1/alpha 10.9 brake SU [] {2: -4.3, 3: -11.1, 4: -17.8} 
+m_S 1e+08 n 4 M 1e+10: share 0.83 top 175.4 Higgs off +0.0 1/alpha 14.2 brake SU [2] {2: -1.0, 3: -7.9, 4: -14.5} ALL
+m_S 1e+08 n 4 M 1e+12: share 0.88 top 175.6 Higgs off +0.0 1/alpha 17.3 brake SU [] {2: 2.2, 3: -4.7, 4: -11.3} 
+m_S 1e+08 n 4 M 1e+14: share 0.93 top 175.7 Higgs off +0.0 1/alpha 20.5 brake SU [3] {2: 5.3, 3: -1.6, 4: -8.2} ALL
+m_S 1e+08 n 4 M 1e+16: share 0.96 top 175.7 Higgs off +0.0 1/alpha 23.6 brake SU [3] {2: 8.4, 3: 1.5, 4: -5.1} ALL
+== pushes
+base {'top': 176.21, 'share': 1.0, 'off': 0.79, 'alpha': 26.18}
+   alpha_3 +0.0009                      {'top': 0.5, 'share': 0.0, 'off': 0.34, 'alpha': -0.02}
+   alpha_3 -0.0009                      {'top': -0.5, 'share': 0.0, 'off': -0.34, 'alpha': 0.02}
+   coupling x 0.9                       {'top': -0.5, 'share': 0.05, 'off': -0.79, 'alpha': 0.01}
+   coupling x 1.1                       {'top': 2.44, 'share': 0.0, 'off': 4.26, 'alpha': -0.07}
+   coupling of one copy, g              {'top': -1.06, 'share': 0.26, 'off': -0.79, 'alpha': 0.0}
+   stop mixing in the top +             {'top': 1.16, 'share': 0.0, 'off': 2.0, 'alpha': -0.04}
+   stop mixing in the top -             {'top': -0.47, 'share': 0.01, 'off': -0.79, 'alpha': 0.02}
+   stop mixing in the Higgs, largest    {'top': 0.0, 'share': 0.0, 'off': 2.43, 'alpha': 0.0}
+   Higgs +2                             {'top': 0.7, 'share': 0.01, 'off': -0.79, 'alpha': -0.02}
+   Higgs -2                             {'top': 0.0, 'share': 0.0, 'off': 2.0, 'alpha': 0.0}
+   gauginos at m_S / 20, forces only    {'top': 0.7, 'share': 0.0, 'off': 1.2, 'alpha': -0.22}
+   no octet or triplet                  {'top': -0.59, 'share': 0.11, 'off': -0.79, 'alpha': 4.68}
+== high 1e8
+m_S 1e+08 n 0 M 1e+16: top 175.7 share 0.99 Higgs off +0.0 1/alpha 26.2 asked {2: 15.2, 3: 22.0, 4: 28.7}
+m_S 1e+08 n 3 M 1e+12: top 175.7 share 0.91 Higgs off +0.0 1/alpha 19.6 asked {2: 15.2, 3: 22.0, 4: 28.7}
+== high 3e8
+m_S 3e+08 n 0 M 1e+16: top 174.9 share 0.94 Higgs off +0.0 1/alpha 26.7 asked {2: 14.5, 3: 21.0, 4: 27.3}
+m_S 3e+08 n 3 M 1e+12: top 174.8 share 0.86 Higgs off +0.0 1/alpha 20.1 asked {2: 14.5, 3: 21.0, 4: 27.3}
+== high 1e9
+m_S 1e+09 n 0 M 1e+16: top 174.2 share 0.89 Higgs off +0.0 1/alpha 27.2 asked {2: 13.8, 3: 19.9, 4: 25.9}
+m_S 1e+09 n 3 M 1e+12: top 173.9 share 0.81 Higgs off +0.0 1/alpha 20.6 asked {2: 13.8, 3: 19.9, 4: 25.9}
+== high 3e9
+m_S 3e+09 n 0 M 1e+16: top 173.5 share 0.85 Higgs off +0.0 1/alpha 27.7 asked {2: 13.1, 3: 18.9, 4: 24.5}
+m_S 3e+09 n 3 M 1e+12: top 173.1 share 0.77 Higgs off +0.0 1/alpha 21.1 asked {2: 13.1, 3: 18.9, 4: 24.5}

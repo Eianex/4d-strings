@@ -1,0 +1,591 @@
+build-const, 31 Dec 2026: outputs of build_const.py, in the order of the report. Runs of 53-1, 53-5, 70-0, 53-4, M68, M67 use build_sixthree.py @ 20d182e5; M69 @ 82813a8f.
+
+#### log run
+== points 53-5 900
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+lattice signs that do not close 0
+53-5 types 8 done 8 with a point 8
+== gate 53-5 1500
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-5 1 light 2 extra 1 {'on': 53, 'miss': 4e-17, 'gauge': 5e-17, 'letters': 40, 'dead': 82, 'orders': [6, 6, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 12], 'breaks': 12, 'proved': True, 'massless': 15, 'second': 14, 'size': 2.7e-13, 'order': 12} 8
+53-5 1 light 2 extra 1 {'on': 45, 'miss': 9e-14, 'gauge': 8e-14, 'letters': 35, 'dead': 9, 'orders': [6, 16, 18, 20], 'breaks': 20, 'proved': True, 'massless': 15, 'second': 20, 'size': 1.8e-17, 'order': 20} 9
+53-5 1 light 2 extra 1 {'on': 48, 'miss': 5e-14, 'gauge': 5e-14, 'letters': 36, 'dead': 26, 'orders': [6, 9, 12, 15, 15, 18], 'breaks': 18, 'proved': True, 'massless': 20, 'second': 21, 'size': 1.2e-16, 'order': 18} 9
+53-5 2 light 2 extra 1 {'on': 50, 'miss': 8e-14, 'gauge': 2e-14, 'letters': 47, 'dead': 32, 'orders': [7, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 13, 13, 14, 16], 'breaks': 16, 'proved': True, 'massless': 17, 'second': 19, 'size': 5e-18, 'order': 16} 20
+53-5 2 light 2 extra 1 {'on': 49, 'miss': 4e-14, 'gauge': 4e-14, 'letters': 39, 'dead': 85, 'orders': [9, 9, 9, 9, 9, 9, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 13, 13, 13, 13, 14, 14, 14, 18], 'breaks': 18, 'proved': True, 'massless': 19, 'second': 24, 'size': 4.3e-18, 'order': 23} 26
+53-5 2 light 2 extra 1 {'on': 50, 'miss': 3e-12, 'gauge': 4e-12, 'letters': 45, 'dead': 22, 'orders': [7, 9, 11, 11, 12, 13, 14, 14, 15, 20], 'breaks': 20, 'proved': True, 'massless': 17, 'second': 20, 'size': 1.2e-19, 'order': 20} 29
+53-5 3 light 2 extra 1 {'on': 48, 'miss': 7e-17, 'gauge': 5e-17, 'letters': 41, 'dead': 28, 'orders': [6, 10, 10, 10, 12, 12, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 14, 14, 15, 16, 16, 16, 16, 16], 'breaks': 16, 'proved': True, 'massless': 15, 'second': 18, 'size': 2.3e-14, 'order': 16} 35
+53-5 3 light 2 extra 1 {'on': 51, 'miss': 3e-14, 'gauge': 2e-14, 'letters': 53, 'dead': 57, 'orders': [6, 10, 10, 10, 10, 12, 12, 12, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 14, 14, 14, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16], 'breaks': 16, 'proved': True, 'massless': 16, 'second': 16, 'size': 2.8e-12, 'order': 16} 44
+53-5 3 light 2 extra 1 {'on': 47, 'miss': 1e-13, 'gauge': 3e-14, 'letters': 38, 'dead': 17, 'orders': [6, 19, 19, 19, 19, 21, 21, 21, 24, 24], 'breaks': 24, 'proved': True, 'massless': 18, 'second': 34, 'size': 3.6e-17, 'order': 24} 44
+53-5 8 light 2 extra 2 {'on': 36, 'miss': 3e-17, 'gauge': 4e-17, 'letters': 30, 'dead': 25, 'orders': [6, 9, 12, 12, 12, 12, 12, 12, 13, 16, 17, 17, 18, 18, 18, 18, 19], 'breaks': 19, 'proved': True, 'massless': 13, 'second': 20, 'size': 2e-20, 'order': 23} 48
+53-5 8 light 2 extra 2 {'on': 43, 'miss': 1e-15, 'gauge': 3e-16, 'letters': 40, 'dead': 96, 'orders': [6, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 13], 'breaks': 13, 'proved': True, 'massless': 14, 'second': 13, 'size': 5.9e-16, 'order': 16} 57
+53-5 8 light 2 extra 2 {'on': 45, 'miss': 3e-17, 'gauge': 3e-17, 'letters': 39, 'dead': 93, 'orders': [6, 6, 8, 8, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12], 'breaks': 12, 'proved': True, 'massless': 14, 'second': 12, 'size': 8.3e-09, 'order': 14} 63
+53-5 9 light 2 extra 2 {'on': 41, 'miss': 4e-17, 'gauge': 2e-17, 'letters': 39, 'dead': 75, 'orders': [4, 6, 6, 7, 8, 8, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 14, 14], 'breaks': 14, 'proved': True, 'massless': 13, 'second': 15, 'size': 8.3e-18, 'order': 14} 71
+53-5 9 light 2 extra 2 {'on': 39, 'miss': 6e-15, 'gauge': 5e-15, 'letters': 32, 'dead': 18, 'orders': [6, 24], 'breaks': 24, 'proved': True, 'massless': 17, 'second': None, 'size': 2e-34, 'order': 24} 71
+53-5 9 light 2 extra 2 {'on': 38, 'miss': 7e-14, 'gauge': 1e-14, 'letters': 30, 'dead': 33, 'orders': [6, 8, 9, 24], 'breaks': 24, 'proved': True, 'massless': 19, 'second': None, 'size': 1.6e-17, 'order': 24} 72
+53-5 10 light 2 extra 2 {'on': 47, 'miss': 3e-17, 'gauge': 7e-18, 'letters': 49, 'dead': 189, 'orders': [6, 6, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 11], 'breaks': 11, 'proved': True, 'massless': 14, 'second': 11, 'size': 1.2e-11, 'order': 12} 82
+53-5 10 light 2 extra 2 {'on': 40, 'miss': 7e-15, 'gauge': 2e-16, 'letters': 37, 'dead': 24, 'orders': [6, 7, 7, 7, 7, 7, 8, 8, 9, 9, 9, 9, 10, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12], 'breaks': 12, 'proved': True, 'massless': 16, 'second': 12, 'size': 1.9e-10, 'order': 13} 89
+53-5 10 light 2 extra 2 {'on': 41, 'miss': 4e-14, 'gauge': 6e-15, 'letters': 41, 'dead': 127, 'orders': [6, 6, 6, 7, 8, 8, 8, 8, 9, 9, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 12, 13, 14], 'breaks': 14, 'proved': True, 'massless': 18, 'second': 23, 'size': 5.3e-15, 'order': 16} 99
+53-5 11 light 2 extra 2 {'on': 43, 'miss': 3e-17, 'gauge': 1e-17, 'letters': 44, 'dead': 92, 'orders': [6, 6, 8, 8, 8, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 13, 13, 13], 'breaks': 13, 'proved': True, 'massless': 14, 'second': 18, 'size': 4.5e-10, 'order': 13} 106
+53-5 11 light 2 extra 2 {'on': 47, 'miss': 1e-13, 'gauge': 6e-14, 'letters': 55, 'dead': 206, 'orders': [6, 6, 6, 8, 8, 8, 8, 9, 10, 10, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12], 'breaks': 12, 'proved': True, 'massless': 16, 'second': 12, 'size': 9.4e-10, 'order': 13} 121
+53-5 11 light 2 extra 2 {'on': 43, 'miss': 9e-15, 'gauge': 1e-14, 'letters': 41, 'dead': 17, 'orders': [6, 9, 21, 21, 21, 21, 21, 21, 21, 24], 'breaks': 24, 'proved': True, 'massless': 18, 'second': None, 'size': 1.3e-18, 'order': 24} 122
+== points 70-0 900
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+lattice signs that do not close 0
+70-0 types 4 done 4 with a point 2
+== gate 70-0 1500
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+70-0 4 light 3 extra 0 {'on': 36, 'miss': 3e-14, 'gauge': 5e-17, 'letters': 38, 'dead': 4, 'orders': [10, 10, 10, 13, 13, 17, 17, 17, 18, 18, 23, 23, 27, 30, 40], 'breaks': 40, 'proved': True, 'massless': 10, 'second': None, 'size': 4.3e-41, 'order': 40} 1
+70-0 4 light 3 extra 0 {'on': 32, 'miss': 4e-14, 'gauge': 6e-17, 'letters': 30, 'dead': 0, 'orders': [], 'breaks': None, 'proved': True, 'massless': 11} 1
+70-0 4 light 3 extra 0 {'on': 34, 'miss': 5e-14, 'gauge': 4e-17, 'letters': 27, 'dead': 11, 'orders': [8, 11, 24, 24, 25, 25, 28, 28], 'breaks': 28, 'proved': True, 'massless': 10, 'second': 32, 'size': 7.3e-35, 'order': 28} 2
+70-0 5 light 3 extra 0 {'on': 41, 'miss': 8e-14, 'gauge': 5e-17, 'letters': 59, 'dead': 4, 'orders': [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 13, 13, 13, 13, 13, 13, 17, 17, 17, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 20, 21, 23, 25, 25, 40], 'breaks': 40, 'proved': True, 'massless': 11, 'second': None, 'size': 2.1e-26, 'order': 40} 5
+70-0 5 light 3 extra 0 {'on': 42, 'miss': 7e-14, 'gauge': 2e-17, 'letters': 63, 'dead': 4, 'orders': [8, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 11, 11, 13, 13, 13, 13, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 18, 24, 32], 'breaks': 32, 'proved': True, 'massless': 11, 'second': 34, 'size': 2.3e-24, 'order': 32} 10
+70-0 5 light 3 extra 0 {'on': 44, 'miss': 5e-14, 'gauge': 8e-17, 'letters': 75, 'dead': 4, 'orders': [6, 6, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 16, 16, 18, 18, 19, 24], 'breaks': 24, 'proved': True, 'massless': 11, 'second': 24, 'size': 1.7e-19, 'order': 24} 22
+== points 53-1 900
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+lattice signs that do not close 0
+53-1 types 18 done 18 with a point 16
+== gate 53-1 1500
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-1 0 light 3 extra 1 {'on': 23, 'miss': 5e-14, 'gauge': 2e-14, 'letters': 22, 'dead': 0, 'orders': [8, 18, 18, 18, 24, 25], 'breaks': 25, 'proved': True, 'massless': 7, 'second': 27, 'size': 1.4e-12, 'order': 25} 2
+53-1 0 light 3 extra 1 {'on': 27, 'miss': 1e-16, 'gauge': 3e-19, 'letters': 26, 'dead': 1, 'orders': [8, 18, 18, 24, 25], 'breaks': 25, 'proved': True, 'massless': 7, 'second': 26, 'size': 2.1e-15, 'order': 25} 3
+53-1 0 light 4 extra 1 {'on': 25, 'miss': 4e-14, 'gauge': 2e-16, 'letters': 23, 'dead': 1, 'orders': [8, 18, 18, 24, 25], 'breaks': 25, 'proved': True, 'massless': 7, 'second': 26, 'size': 2.6e-12, 'order': 25} 3
+53-1 1 light 3 extra 1 {'on': 25, 'miss': 8e-17, 'gauge': 2e-17, 'letters': 22, 'dead': 1, 'orders': [6, 8, 18, 18, 21], 'breaks': 21, 'proved': True, 'massless': 7, 'second': 22, 'size': 1e-13, 'order': 21} 4
+53-1 1 light 3 extra 1 {'on': 23, 'miss': 4e-14, 'gauge': 8e-15, 'letters': 16, 'dead': 1, 'orders': [12, 14, 16, 18, 25, 28], 'breaks': 28, 'proved': True, 'massless': 7, 'second': 38, 'size': 4.4e-17, 'order': 28} 4
+53-1 1 light 4 extra 1 {'on': 22, 'miss': 5e-14, 'gauge': 4e-14, 'letters': 19, 'dead': 0, 'orders': [6, 8, 22, 24], 'breaks': 24, 'proved': True, 'massless': 7, 'second': None, 'size': 3.2e-16, 'order': 24} 5
+53-1 2 light 3 extra 0 {'on': 22, 'miss': 8e-17, 'gauge': 7e-19, 'letters': 19, 'dead': 0, 'orders': [19, 22, 25, 25, 25, 34, 37, 40], 'breaks': 40, 'proved': True, 'massless': 7, 'second': None, 'size': 2.8e-24, 'order': 40} 6
+53-1 2 light 3 extra 1 {'on': 25, 'miss': 3e-16, 'gauge': 4e-18, 'letters': 22, 'dead': 1, 'orders': [6, 8, 18, 18, 21], 'breaks': 21, 'proved': True, 'massless': 8, 'second': 22, 'size': 2.2e-15, 'order': 25} 6
+53-1 2 light 4 extra 1 {'on': 24, 'miss': 6e-14, 'gauge': 2e-15, 'letters': 21, 'dead': 1, 'orders': [6, 8, 18, 18, 21], 'breaks': 21, 'proved': True, 'massless': 8, 'second': 24, 'size': 6e-19, 'order': 21} 6
+53-1 18 light 2 extra 0 {'on': 34, 'miss': 9e-14, 'gauge': 6e-14, 'letters': 24, 'dead': 6, 'orders': [8, 10, 18, 18, 24, 25], 'breaks': 25, 'proved': True, 'massless': 8, 'second': 26, 'size': 1.7e-12, 'order': 25} 7
+53-1 18 light 2 extra 0 {'on': 33, 'miss': 7e-17, 'gauge': 2e-19, 'letters': 28, 'dead': 3, 'orders': [8, 10, 18, 18, 18, 19, 19, 20, 23, 23, 23, 23, 24], 'breaks': 24, 'proved': True, 'massless': 8, 'second': 24, 'size': 1.4e-13, 'order': 25} 10
+53-1 18 light 2 extra 0 {'on': 35, 'miss': 7e-16, 'gauge': 7e-17, 'letters': 25, 'dead': 6, 'orders': [8, 10, 18, 18, 24, 25], 'breaks': 25, 'proved': True, 'massless': 8, 'second': 26, 'size': 2.5e-12, 'order': 25} 11
+53-1 19 light 2 extra 0 {'on': 35, 'miss': 5e-17, 'gauge': 1e-18, 'letters': 28, 'dead': 4, 'orders': [6, 8, 8, 18, 18, 18, 18, 21], 'breaks': 21, 'proved': True, 'massless': 7, 'second': 22, 'size': 6.5e-16, 'order': 22} 12
+53-1 19 light 2 extra 0 {'on': 34, 'miss': 8e-17, 'gauge': 2e-18, 'letters': 23, 'dead': 6, 'orders': [6, 8, 8, 18, 18, 21], 'breaks': 21, 'proved': True, 'massless': 8, 'second': 22, 'size': 3.5e-13, 'order': 25} 13
+53-1 19 light 2 extra 0 {'on': 33, 'miss': 8e-17, 'gauge': 3e-18, 'letters': 26, 'dead': 4, 'orders': [6, 8, 8, 18, 18, 18, 18, 21], 'breaks': 21, 'proved': True, 'massless': 7, 'second': 22, 'size': 1.1e-14, 'order': 21} 13
+53-1 20 light 2 extra 0 {'on': 32, 'miss': 7e-17, 'gauge': 2e-17, 'letters': 25, 'dead': 1, 'orders': [6, 8, 16, 18, 18, 21], 'breaks': 21, 'proved': True, 'massless': 8, 'second': 22, 'size': 5.4e-14, 'order': 24} 14
+53-1 20 light 2 extra 0 {'on': 35, 'miss': 5e-17, 'gauge': 1e-17, 'letters': 26, 'dead': 6, 'orders': [6, 8, 8, 16, 18, 18, 21], 'breaks': 21, 'proved': True, 'massless': 8, 'second': 22, 'size': 1.7e-14, 'order': 21} 16
+53-1 20 light 2 extra 0 {'on': 38, 'miss': 2e-14, 'gauge': 2e-14, 'letters': 29, 'dead': 6, 'orders': [6, 8, 8, 8, 8, 8, 8, 8, 8, 9, 12, 15, 15, 16, 17, 18, 18], 'breaks': 18, 'proved': True, 'massless': 8, 'second': 18, 'size': 2e-09, 'order': 18} 18
+53-1 24 light 3 extra 0 {'on': 24, 'miss': 9e-14, 'gauge': 1e-14, 'letters': 18, 'dead': 1, 'orders': [7, 27, 27, 28], 'breaks': 28, 'proved': True, 'massless': 8, 'second': 36, 'size': 1.4e-19, 'order': 28} 19
+53-1 24 light 3 extra 1 {'on': 23, 'miss': 7e-14, 'gauge': 4e-14, 'letters': 20, 'dead': 0, 'orders': [7, 28], 'breaks': 28, 'proved': True, 'massless': 7, 'second': None, 'size': 1.5e-16, 'order': 28} 19
+53-1 24 light 3 extra 1 {'on': 25, 'miss': 3e-15, 'gauge': 1e-18, 'letters': 20, 'dead': 1, 'orders': [7, 28], 'breaks': 28, 'proved': True, 'massless': 7, 'second': None, 'size': 7.2e-19, 'order': 28} 20
+53-1 25 light 2 extra 3 {'on': 24, 'miss': 8e-14, 'gauge': 7e-18, 'letters': 22, 'dead': 0, 'orders': [7, 8, 8, 8, 10, 10, 14, 17, 18, 22], 'breaks': 22, 'proved': True, 'massless': 12, 'second': 24, 'size': 9.1e-13, 'order': 24} 22
+53-1 25 light 3 extra 1 {'on': 31, 'miss': 5e-14, 'gauge': 4e-16, 'letters': 25, 'dead': 1, 'orders': [6, 6, 7, 8, 8, 8, 11, 13, 13, 13, 14, 14, 15, 17], 'breaks': 17, 'proved': True, 'massless': 10, 'second': 18, 'size': 1.8e-11, 'order': 18} 26
+53-1 25 light 3 extra 1 {'on': 29, 'miss': 6e-14, 'gauge': 2e-18, 'letters': 24, 'dead': 1, 'orders': [6, 6, 7, 11, 11, 13, 13, 13, 14, 14, 15, 16, 18, 18], 'breaks': 18, 'proved': True, 'massless': 11, 'second': 24, 'size': 7.1e-15, 'order': 24} 32
+53-1 26 light 3 extra 0 {'on': 30, 'miss': 1e-13, 'gauge': 1e-13, 'letters': 23, 'dead': 8, 'orders': [7, 17, 17, 17, 23, 24, 25, 26, 26, 26, 27], 'breaks': 27, 'proved': True, 'massless': 10, 'second': 28, 'size': 4.1e-15, 'order': 28} 35
+53-1 26 light 3 extra 1 {'on': 26, 'miss': 6e-14, 'gauge': 2e-20, 'letters': 19, 'dead': 1, 'orders': [6, 6, 7, 8, 8, 14, 15, 17, 19], 'breaks': 19, 'proved': True, 'massless': 12, 'second': 24, 'size': 4.8e-11, 'order': 24} 36
+53-1 26 light 3 extra 1 {'on': 30, 'miss': 3e-14, 'gauge': 1e-17, 'letters': 25, 'dead': 2, 'orders': [6, 6, 7, 11, 11, 11, 11, 11, 11, 12, 12, 13, 15, 16, 16], 'breaks': 16, 'proved': True, 'massless': 12, 'second': 24, 'size': 4.7e-14, 'order': 24} 38
+53-1 27 light 3 extra 0 {'on': 27, 'miss': 7e-17, 'gauge': 9e-20, 'letters': 23, 'dead': 1, 'orders': [7, 14, 14, 14, 19, 20, 23, 25, 26, 28], 'breaks': 28, 'proved': True, 'massless': 9, 'second': 31, 'size': 4e-15, 'order': 28} 42
+53-1 27 light 3 extra 1 {'on': 32, 'miss': 6e-14, 'gauge': 6e-18, 'letters': 28, 'dead': 1, 'orders': [7, 8, 8, 8, 11, 11, 11, 12, 13, 13, 13, 13, 14, 14, 14, 15, 19], 'breaks': 19, 'proved': True, 'massless': 13, 'second': 19, 'size': 1.3e-16, 'order': 21} 46
+53-1 27 light 3 extra 1 {'on': 28, 'miss': 4e-14, 'gauge': 2e-18, 'letters': 24, 'dead': 1, 'orders': [7, 11, 11, 12, 13, 13, 13, 14, 14, 14, 15, 16, 19], 'breaks': 19, 'proved': True, 'massless': 13, 'second': 19, 'size': 3.6e-15, 'order': 20} 48
+53-1 29 light 3 extra 0 {'on': 35, 'miss': 3e-16, 'gauge': 2e-17, 'letters': 37, 'dead': 3, 'orders': [6, 8, 8, 8, 8, 8, 8, 8, 9, 12, 12, 12, 12, 14, 23, 24], 'breaks': 24, 'proved': True, 'massless': 9, 'second': 27, 'size': 4.3e-13, 'order': 34} 49
+53-1 29 light 3 extra 1 {'on': 33, 'miss': 8e-14, 'gauge': 8e-15, 'letters': 33, 'dead': 1, 'orders': [6, 8, 8, 8, 8, 8, 8, 8, 9, 12, 15, 15, 15, 15, 15, 15, 16, 17, 17, 17, 18, 18], 'breaks': 18, 'proved': True, 'massless': 7, 'second': 18, 'size': 1.3e-11, 'order': 18} 51
+53-1 29 light 3 extra 1 {'on': 31, 'miss': 3e-16, 'gauge': 2e-17, 'letters': 33, 'dead': 0, 'orders': [6, 8, 8, 8, 8, 8, 8, 9, 12, 12, 13, 13, 13, 13, 14, 15, 15, 17, 17, 17, 18], 'breaks': 18, 'proved': True, 'massless': 7, 'second': 18, 'size': 3.6e-11, 'order': 18} 55
+53-1 60 light 2 extra 0 {'on': 34, 'miss': 1e-16, 'gauge': 2e-17, 'letters': 21, 'dead': 6, 'orders': [7, 9, 24, 24, 28], 'breaks': 28, 'proved': True, 'massless': 8, 'second': 29, 'size': 1.9e-13, 'order': 28} 56
+53-1 60 light 3 extra 0 {'on': 32, 'miss': 6e-14, 'gauge': 9e-16, 'letters': 19, 'dead': 6, 'orders': [7, 24, 24, 28], 'breaks': 28, 'proved': True, 'massless': 9, 'second': 33, 'size': 4.7e-15, 'order': 28} 56
+53-1 60 light 3 extra 0 {'on': 37, 'miss': 4e-16, 'gauge': 4e-17, 'letters': 30, 'dead': 6, 'orders': [7, 12, 12, 12, 12, 15, 15, 15, 15, 15, 16, 16, 17, 18, 18, 20, 20, 20, 22], 'breaks': 22, 'proved': True, 'massless': 9, 'second': 28, 'size': 1.1e-15, 'order': 28} 59
+53-1 61 light 2 extra 1 {'on': 34, 'miss': 3e-14, 'gauge': 1e-17, 'letters': 23, 'dead': 1, 'orders': [6, 7, 8, 8, 8, 10, 10, 12, 14, 16, 16, 18], 'breaks': 18, 'proved': True, 'massless': 10, 'second': 18, 'size': 4e-11, 'order': 18} 60
+53-1 61 light 2 extra 1 {'on': 39, 'miss': 5e-14, 'gauge': 8e-15, 'letters': 26, 'dead': 6, 'orders': [6, 6, 7, 8, 8, 8, 9, 9, 10, 15, 16, 17, 17], 'breaks': 17, 'proved': True, 'massless': 10, 'second': 18, 'size': 1.2e-12, 'order': 17} 61
+53-1 61 light 2 extra 1 {'on': 36, 'miss': 4e-14, 'gauge': 3e-14, 'letters': 23, 'dead': 6, 'orders': [6, 6, 7, 8, 8, 9, 10, 15, 17, 17], 'breaks': 17, 'proved': True, 'massless': 10, 'second': 21, 'size': 8.7e-11, 'order': 20} 62
+53-1 62 light 3 extra 0 {'on': 34, 'miss': 7e-14, 'gauge': 1e-14, 'letters': 20, 'dead': 7, 'orders': [7, 12, 12, 18, 18, 20, 22, 23], 'breaks': 23, 'proved': True, 'massless': 10, 'second': 27, 'size': 1.2e-12, 'order': 28} 63
+53-1 62 light 3 extra 0 {'on': 37, 'miss': 9e-14, 'gauge': 9e-16, 'letters': 24, 'dead': 6, 'orders': [7, 16, 17, 17, 17, 23, 24, 24, 26, 26, 26, 27], 'breaks': 27, 'proved': True, 'massless': 10, 'second': 28, 'size': 2e-12, 'order': 28} 65
+53-1 62 light 3 extra 1 {'on': 35, 'miss': 5e-14, 'gauge': 2e-17, 'letters': 22, 'dead': 6, 'orders': [7, 8, 8, 8, 14, 15, 16, 17, 18, 21], 'breaks': 21, 'proved': True, 'massless': 13, 'second': 24, 'size': 8.1e-13, 'order': 21} 66
+53-1 63 light 3 extra 0 {'on': 39, 'miss': 8e-17, 'gauge': 3e-18, 'letters': 35, 'dead': 6, 'orders': [7, 11, 11, 11, 12, 12, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 16, 16, 17, 22], 'breaks': 22, 'proved': True, 'massless': 9, 'second': 28, 'size': 6e-17, 'order': 23} 69
+53-1 63 light 3 extra 0 {'on': 41, 'miss': 6e-17, 'gauge': 4e-17, 'letters': 28, 'dead': 6, 'orders': [7, 11, 16, 18, 18, 18, 18, 18, 24, 24, 26, 26, 27], 'breaks': 27, 'proved': True, 'massless': 10, 'second': 28, 'size': 9.5e-11, 'order': 28} 70
+53-1 63 light 3 extra 1 {'on': 32, 'miss': 7e-14, 'gauge': 9e-18, 'letters': 20, 'dead': 2, 'orders': [7, 8, 8, 8, 14, 15, 17, 18, 21], 'breaks': 21, 'proved': True, 'massless': 13, 'second': 28, 'size': 7.3e-19, 'order': 29} 70
+53-1 65 light 2 extra 0 {'on': 32, 'miss': 7e-17, 'gauge': 1e-17, 'letters': 25, 'dead': 1, 'orders': [6, 8, 18, 18, 21], 'breaks': 21, 'proved': True, 'massless': 8, 'second': 24, 'size': 2e-13, 'order': 21} 71
+53-1 65 light 2 extra 0 {'on': 40, 'miss': 6e-17, 'gauge': 7e-18, 'letters': 30, 'dead': 6, 'orders': [6, 8, 8, 9, 9, 10, 12, 15, 15, 15, 15, 15, 15, 15, 15, 16, 17, 18], 'breaks': 18, 'proved': True, 'massless': 8, 'second': 18, 'size': 7.2e-10, 'order': 18} 73
+53-1 65 light 2 extra 0 {'on': 42, 'miss': 1e-16, 'gauge': 8e-17, 'letters': 34, 'dead': 6, 'orders': [6, 8, 8, 8, 8, 8, 8, 8, 8, 9, 12, 15, 15, 15, 15, 15, 15, 16, 17, 17, 17, 18], 'breaks': 18, 'proved': True, 'massless': 8, 'second': 18, 'size': 2.2e-09, 'order': 18} 75
+== points 53-4 900
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+lattice signs that do not close 0
+
+#### log run2
+== wholes 53-1 8 14
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-1/0 fields 43 even 46 letters 51 products by length {6: 4, 7: 4, 8: 35} seconds 1
+   {'on': 17, 'miss': 3e-14, 'gauge': 3e-07, 'letters': 21, 'dead': 7, 'breaks': None, 'proved': True, 'massless': 12, 'W': '3e-31', 'free': (8, [5e-08, 4e-08, 4e-08]), 'look': {'largest': 0.64, 'on': 17, 'joins': 2, 'extra': 3, 'eaten': [0, 0], 'masses': [0.3, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'on': 17, 'miss': 2e-14, 'gauge': 3e-08, 'letters': 17, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 11, 'W': '5e-24', 'free': (7, [5e-08, 4e-08, 4e-08]), 'look': {'largest': 0.64, 'on': 17, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.4, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 15, 'miss': 2e-14, 'gauge': 1e-10, 'letters': 16, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 15, 'W': '2e-39', 'free': (9, [3e-08, 3e-08, 2e-08]), 'look': {'largest': 0.64, 'on': 15, 'joins': 2, 'extra': 4, 'eaten': [0, 0], 'masses': [0.3, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'products': {6: 4, 7: 4, 8: 35}, 'starts': 12, 'solved': 3, 'fails': {'D': 5, 'F': 4}, 'least': [2e-14, 2e-14, 3e-14, 9e-07], 'points': 3}
+53-1/1 fields 44 even 46 letters 51 products by length {6: 4, 7: 4, 8: 35} seconds 1
+   {'on': 20, 'miss': 2e-14, 'gauge': 1e-08, 'letters': 15, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 7, 'W': '3e-36', 'free': (4, [2e-07, 2e-07, 1e-09]), 'look': {'largest': 0.64, 'on': 20, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 3e-19, 7e-37, 0.0, 0.0], 'light': 4, 'check': 0.0}}
+   {'on': 21, 'miss': 1e-15, 'gauge': 8e-06, 'letters': 17, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 8, 'W': '8e-29', 'free': (4, [6e-07, 4e-08, 4e-08]), 'look': {'largest': 0.64, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 1e-18, 9e-35, 0.0, 0.0], 'light': 4, 'check': 0.0}}
+   {'on': 22, 'miss': 7e-14, 'gauge': 8e-07, 'letters': 18, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 6, 'W': '1e-34', 'free': (4, [0.04, 0.04, 6e-08]), 'look': {'largest': 0.64, 'on': 22, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.1, 0.04, 4e-18, 3e-19, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 27, 'miss': 6e-15, 'gauge': 7e-05, 'letters': 26, 'dead': 9, 'breaks': None, 'proved': True, 'massless': 6, 'W': '5e-35', 'free': (4, [0.003, 0.003, 6e-05]), 'look': {'largest': 0.64, 'on': 27, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.3, 0.04, 6e-18, 5e-19, 0.0], 'light': 3, 'check': 2e-12}}
+   {'on': 20, 'miss': 8e-14, 'gauge': 4e-09, 'letters': 15, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 7, 'W': '9e-36', 'free': (4, [3e-07, 3e-07, 6e-10]), 'look': {'largest': 0.64, 'on': 20, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 6e-18, 7e-35, 0.0, 0.0], 'light': 4, 'check': 0.0}}
+   {'on': 21, 'miss': 4e-14, 'gauge': 8e-06, 'letters': 16, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 7, 'W': '7e-24', 'free': (3, [2e-07, 2e-07, 2e-10]), 'look': {'largest': 0.64, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 6e-18, 1e-34, 0.0, 0.0], 'light': 4, 'check': 0.0}}
+   {'on': 26, 'miss': 3e-16, 'gauge': 3e-06, 'letters': 28, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 6, 'W': '6e-36', 'free': (4, [0.005, 0.005, 0.005]), 'look': {'largest': 0.64, 'on': 26, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.3, 0.3, 0.03, 1e-17, 5e-19, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 22, 'miss': 7e-13, 'gauge': 5e-07, 'letters': 17, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 8, 'W': '3e-29', 'free': (4, [7e-08, 7e-08, 3e-08]), 'look': {'largest': 0.64, 'on': 22, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 7e-18, 1e-18, 0.0, 0.0], 'light': 4, 'check': 3e-18}}
+   {'on': 26, 'miss': 3e-15, 'gauge': 4e-08, 'letters': 28, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 6, 'W': '8e-31', 'free': (4, [0.002, 0.001, 0.001]), 'look': {'largest': 0.64, 'on': 26, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.3, 0.1, 0.002, 4e-18, 2e-19, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 22, 'miss': 3e-14, 'gauge': 1e-08, 'letters': 17, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 7, 'W': '2e-27', 'free': (4, [2e-07, 2e-07, 1e-09]), 'look': {'largest': 0.64, 'on': 22, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 5e-18, 5e-20, 0.0, 0.0], 'light': 4, 'check': 2e-19}}
+   {'on': 21, 'miss': 7e-14, 'gauge': 2e-06, 'letters': 17, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 8, 'W': '4e-26', 'free': (4, [1e-07, 6e-08, 6e-08]), 'look': {'largest': 0.64, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 8e-19, 8e-35, 0.0, 0.0], 'light': 4, 'check': 0.0}}
+   {'on': 22, 'miss': 1e-14, 'gauge': 0.0002, 'letters': 18, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 7, 'W': '1e-34', 'free': (4, [3e-05, 1e-07, 1e-07]), 'look': {'largest': 0.64, 'on': 22, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 2e-18, 2e-35, 0.0, 0.0], 'light': 4, 'check': 0.0}}
+   {'on': 23, 'miss': 6e-12, 'gauge': 1e-06, 'letters': 19, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 8, 'W': '8e-27', 'free': (4, [1e-07, 2e-08, 2e-08]), 'look': {'largest': 0.64, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 7e-18, 1e-18, 0.0, 0.0], 'light': 4, 'check': 3e-18}}
+   {'on': 22, 'miss': 2e-16, 'gauge': 1e-07, 'letters': 18, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 7, 'W': '1e-36', 'free': (4, [0.003, 0.003, 8e-09]), 'look': {'largest': 0.64, 'on': 22, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.3, 0.04, 2e-18, 2e-20, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 20, 'miss': 1e-13, 'gauge': 8e-10, 'letters': 15, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 7, 'W': '1e-33', 'free': (4, [4e-07, 4e-07, 1e-10]), 'look': {'largest': 0.64, 'on': 20, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 3e-18, 1e-34, 0.0, 0.0], 'light': 4, 'check': 0.0}}
+   {'on': 23, 'miss': 1e-14, 'gauge': 6e-07, 'letters': 21, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 6, 'W': '3e-37', 'free': (4, [0.04, 0.04, 4e-08]), 'look': {'largest': 0.64, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.2, 0.04, 2e-17, 8e-18, 0.0], 'light': 3, 'check': 9e-06}}
+   {'products': {6: 4, 7: 4, 8: 35}, 'starts': 20, 'solved': 16, 'fails': {'F': 4}, 'least': [2e-16, 3e-16, 1e-15, 3e-15], 'points': 16}
+53-1/2 fields 43 even 46 letters 51 products by length {6: 4, 7: 4, 8: 35} seconds 1
+   {'on': 24, 'miss': 9e-14, 'gauge': 4e-11, 'letters': 22, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 9, 'W': '2e-23', 'free': (5, [1e-06, 2e-07, 2e-07]), 'look': {'largest': 0.64, 'on': 24, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 5e-18, 2e-19, 0.0, 0.0], 'light': 4, 'check': 4e-19}}
+   {'on': 24, 'miss': 1e-14, 'gauge': 0.0001, 'letters': 20, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 9, 'W': '1e-22', 'free': (4, [1e-07, 1e-07, 7e-09]), 'look': {'largest': 0.64, 'on': 24, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.04, 7e-18, 2e-18, 0.0, 0.0], 'light': 4, 'check': 7e-18}}
+   {'on': 22, 'miss': 4e-14, 'gauge': 0.007, 'letters': 16, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 12, 'W': '4e-21', 'free': (1, [2e-08, 5e-09, 4e-09]), 'look': {'largest': 0.7, 'on': 22, 'joins': 2, 'extra': 2, 'eaten': [2, 2], 'masses': [0.5, 0.01, 2e-18, 1e-19, 0.0, 0.0], 'light': 4, 'check': 2e-12}}
+   {'products': {6: 4, 7: 4, 8: 35}, 'starts': 13, 'solved': 3, 'fails': {'F': 10}, 'least': [1e-14, 4e-14, 9e-14, 3e-10], 'points': 3}
+53-1/18 fields 47 even 50 letters 42 products by length {6: 4, 7: 1, 8: 30} seconds 0
+   {'on': 18, 'miss': 6e-14, 'gauge': 1e-06, 'letters': 23, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 16, 'W': '1e-27', 'free': (10, [4e-08, 4e-08, 4e-08]), 'look': {'largest': 0.64, 'on': 18, 'joins': 2, 'extra': 3, 'eaten': [0, 0], 'masses': [0.3, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'products': {6: 4, 7: 1, 8: 30}, 'starts': 11, 'solved': 1, 'fails': {'F': 8, 'D': 2}, 'least': [6e-14, 9e-05, 0.002, 0.003], 'points': 1}
+53-1/19 fields 48 even 50 letters 42 products by length {6: 4, 7: 1, 8: 30} seconds 0
+   {'on': 34, 'miss': 7e-17, 'gauge': 3e-06, 'letters': 31, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 6, 'W': '1e-37', 'free': (4, [0.002, 0.001, 0.001]), 'look': {'largest': 0.64, 'on': 34, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.3, 0.1, 0.002, 1e-17, 1e-19, 6e-22], 'light': 3, 'check': 3e-06}}
+   {'on': 34, 'miss': 1e-16, 'gauge': 3e-05, 'letters': 31, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 6, 'W': '1e-35', 'free': (4, [0.01, 0.006, 0.006]), 'look': {'largest': 0.64, 'on': 34, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.4, 0.3, 0.03, 1e-17, 7e-19, 2e-21], 'light': 3, 'check': 1e-06}}
+   {'on': 27, 'miss': 2e-12, 'gauge': 1e-07, 'letters': 19, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 9, 'W': '6e-36', 'free': (4, [0.006, 0.006, 7e-08]), 'look': {'largest': 0.64, 'on': 27, 'joins': 2, 'extra': 0, 'eaten': [2, 3], 'masses': [0.06, 0.04, 5e-13, 2e-19, 4e-22], 'light': 3, 'check': 4e-06}}
+   {'on': 32, 'miss': 8e-17, 'gauge': 3e-07, 'letters': 31, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 8, 'W': '6e-36', 'free': (4, [0.004, 0.004, 0.002]), 'look': {'largest': 0.64, 'on': 32, 'joins': 2, 'extra': 0, 'eaten': [2, 3], 'masses': [0.3, 0.04, 1e-13, 4e-18, 5e-20], 'light': 3, 'check': 3e-05}}
+   {'on': 27, 'miss': 5e-17, 'gauge': 2e-07, 'letters': 17, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 9, 'W': '7e-36', 'free': (4, [0.006, 0.006, 4e-08]), 'look': {'largest': 0.64, 'on': 27, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.4, 0.2, 0.04, 4e-17, 7e-18, 2e-19], 'light': 3, 'check': 0.0}}
+   {'on': 30, 'miss': 9e-14, 'gauge': 1e-09, 'letters': 20, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 9, 'W': '1e-27', 'free': (4, [3e-06, 3e-06, 4e-08]), 'look': {'largest': 0.64, 'on': 30, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.4, 0.3, 0.04, 2e-17, 8e-19, 2e-21], 'light': 3, 'check': 1e-18}}
+   {'on': 31, 'miss': 8e-17, 'gauge': 0.0006, 'letters': 21, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 9, 'W': '2e-37', 'free': (4, [0.009, 0.009, 3e-05]), 'look': {'largest': 0.66, 'on': 31, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.4, 0.3, 0.06, 3e-17, 1e-18, 8e-20], 'light': 3, 'check': 1e-17}}
+   {'on': 34, 'miss': 6e-17, 'gauge': 1e-07, 'letters': 30, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 6, 'W': '5e-36', 'free': (4, [0.004, 0.003, 0.003]), 'look': {'largest': 0.64, 'on': 34, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.3, 0.3, 0.03, 2e-17, 1e-19, 1e-20], 'light': 3, 'check': 1e-07}}
+   {'on': 30, 'miss': 7e-17, 'gauge': 9e-08, 'letters': 20, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 8, 'W': '2e-35', 'free': (4, [0.006, 0.006, 5e-07]), 'look': {'largest': 0.64, 'on': 30, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.4, 0.06, 0.04, 6e-18, 2e-18, 7e-20], 'light': 3, 'check': 1e-19}}
+   {'on': 29, 'miss': 9e-14, 'gauge': 2e-07, 'letters': 18, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 9, 'W': '1e-35', 'free': (4, [0.006, 0.006, 4e-08]), 'look': {'largest': 0.64, 'on': 29, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.4, 0.2, 0.04, 2e-17, 6e-18, 2e-20], 'light': 3, 'check': 4e-19}}
+   {'on': 29, 'miss': 8e-16, 'gauge': 0.0001, 'letters': 17, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 10, 'W': '2e-26', 'free': (4, [5e-07, 5e-07, 4e-10]), 'look': {'largest': 0.65, 'on': 29, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.4, 0.3, 0.04, 1e-17, 9e-19, 4e-21], 'light': 3, 'check': 1e-18}}
+   {'on': 27, 'miss': 7e-17, 'gauge': 2e-06, 'letters': 18, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 8, 'W': '9e-36', 'free': (4, [0.007, 0.007, 1e-05]), 'look': {'largest': 0.65, 'on': 27, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.4, 0.3, 0.04, 2e-18, 5e-20, 9e-34], 'light': 3, 'check': 0.0}}
+   {'on': 28, 'miss': 8e-14, 'gauge': 2e-08, 'letters': 19, 'dead': 1, 'breaks': None, 'proved': True, 'massless': 9, 'W': '8e-37', 'free': (4, [0.006, 0.006, 9e-08]), 'look': {'largest': 0.64, 'on': 28, 'joins': 2, 'extra': 0, 'eaten': [2, 3], 'masses': [0.04, 0.04, 2e-12, 1e-20, 4e-21], 'light': 3, 'check': 8e-06}}
+   {'on': 30, 'miss': 2e-16, 'gauge': 1e-05, 'letters': 19, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 9, 'W': '4e-35', 'free': (4, [0.007, 0.007, 3e-06]), 'look': {'largest': 0.65, 'on': 30, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.4, 0.2, 0.05, 9e-18, 2e-18, 3e-20], 'light': 3, 'check': 2e-17}}
+   {'products': {6: 4, 7: 1, 8: 30}, 'starts': 17, 'solved': 14, 'fails': {'F': 3}, 'least': [5e-17, 6e-17, 7e-17, 7e-17], 'points': 14}
+53-1/20 fields 47 even 50 letters 42 products by length {6: 4, 7: 1, 8: 30} seconds 0
+   {'on': 32, 'miss': 8e-17, 'gauge': 9e-05, 'letters': 23, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 7, 'W': '6e-35', 'free': (3, [2e-05, 6e-06, 6e-06]), 'look': {'largest': 0.65, 'on': 32, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.4, 0.3, 0.05, 2e-17, 1e-18, 4e-20], 'light': 3, 'check': 5e-11}}
+   {'products': {6: 4, 7: 1, 8: 30}, 'starts': 10, 'solved': 1, 'fails': {'F': 5, 'D': 4}, 'least': [8e-17, 1e-11, 1e-07, 3e-07], 'points': 1}
+53-1/24 fields 47 even 52 letters 59 products by length {6: 7, 7: 5, 8: 40} seconds 1
+   {'on': 15, 'miss': 2e-14, 'gauge': 1e-17, 'letters': 13, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 15, 'W': '2e-30', 'free': (9, [4e-08, 3e-08, 3e-08]), 'look': {'largest': 0.64, 'on': 15, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 20, 'miss': 5e-14, 'gauge': 0.0001, 'letters': 31, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 14, 'W': '7e-24', 'free': (9, [5e-08, 4e-08, 4e-08]), 'look': {'largest': 0.64, 'on': 20, 'joins': 2, 'extra': 3, 'eaten': [0, 0], 'masses': [9e-06, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'on': 19, 'miss': 5e-14, 'gauge': 7e-05, 'letters': 18, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 15, 'W': '2e-22', 'free': (9, [4e-08, 4e-08, 8e-10]), 'look': {'largest': 0.65, 'on': 19, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.5, 3e-18, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 8e-18}}
+   {'products': {6: 7, 7: 5, 8: 40}, 'starts': 10, 'solved': 3, 'fails': {'F': 4, 'D': 3}, 'least': [2e-14, 5e-14, 5e-14, 0.0002], 'points': 3}
+53-1/25 fields 46 even 52 letters 59 products by length {6: 7, 7: 5, 8: 40} seconds 1
+   {'on': 15, 'miss': 3e-14, 'gauge': 6e-19, 'letters': 13, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 15, 'W': '3e-23', 'free': (8, [4e-08, 4e-08, 3e-10]), 'look': {'largest': 0.64, 'on': 15, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.05, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 15, 'miss': 8e-14, 'gauge': 2e-19, 'letters': 13, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 15, 'W': '2e-33', 'free': (9, [9e-08, 7e-08, 7e-08]), 'look': {'largest': 0.64, 'on': 15, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'products': {6: 7, 7: 5, 8: 40}, 'starts': 10, 'solved': 2, 'fails': {'D': 7, 'join': 1}, 'least': [3e-14, 8e-14, 0.0004, 0.0004], 'points': 2}
+53-1/26 fields 50 even 52 letters 59 products by length {6: 7, 7: 5, 8: 40} seconds 1
+   {'on': 16, 'miss': 1e-13, 'gauge': 3e-16, 'letters': 15, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 17, 'second': None, 'size': 1.1e-15, 'order': 35, 'W': '2e-25', 'free': (11, [1e-07, 7e-08, 7e-08]), 'look': {'largest': 0.65, 'on': 16, 'joins': 2, 'extra': 4, 'eaten': [0, 0], 'masses': [0.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'on': 13, 'miss': 7e-14, 'gauge': 5e-18, 'letters': 12, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 17, 'W': '4e-26', 'free': (11, [9e-08, 6e-08, 6e-08]), 'look': {'largest': 0.64, 'on': 13, 'joins': 2, 'extra': 4, 'eaten': [0, 0], 'masses': [0.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'on': 15, 'miss': 3e-14, 'gauge': 1e-17, 'letters': 13, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 17, 'W': '9e-37', 'free': (11, [6e-08, 4e-08, 4e-08]), 'look': {'largest': 0.64, 'on': 15, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.05, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 22, 'miss': 2e-14, 'gauge': 0.0005, 'letters': 31, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 15, 'W': '2e-22', 'free': (8, [2e-08, 1e-09, 4e-10]), 'look': {'largest': 0.64, 'on': 22, 'joins': 2, 'extra': 3, 'eaten': [0, 0], 'masses': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 8, 'check': 0.0}}
+   {'on': 22, 'miss': 1e-14, 'gauge': 0.0002, 'letters': 21, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 17, 'second': None, 'size': 1.3e-16, 'order': 35, 'W': '6e-29', 'free': (15, [2e-07, 2e-08, 2e-08]), 'look': {'largest': 0.74, 'on': 22, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.5, 7e-19, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 7e-19}}
+   {'on': 22, 'miss': 3e-14, 'gauge': 9e-06, 'letters': 21, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 17, 'second': None, 'size': 1.6e-13, 'order': 35, 'W': '2e-21', 'free': (9, [3e-09, 3e-09, 2e-10]), 'look': {'largest': 0.69, 'on': 22, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.3, 4e-20, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 4e-20}}
+   {'on': 16, 'miss': 6e-14, 'gauge': 2e-17, 'letters': 15, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 17, 'second': None, 'size': 1.1e-15, 'order': 35, 'W': '3e-30', 'free': (11, [8e-08, 6e-08, 6e-08]), 'look': {'largest': 0.65, 'on': 16, 'joins': 2, 'extra': 4, 'eaten': [0, 0], 'masses': [0.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'products': {6: 7, 7: 5, 8: 40}, 'starts': 11, 'solved': 7, 'fails': {'D': 4}, 'least': [1e-14, 2e-14, 3e-14, 3e-14], 'points': 7}
+53-1/27 fields 51 even 52 letters 59 products by length {6: 7, 7: 5, 8: 40} seconds 1
+   {'on': 15, 'miss': 3e-14, 'gauge': 4e-18, 'letters': 13, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 17, 'W': '1e-37', 'free': (11, [7e-08, 5e-08, 5e-08]), 'look': {'largest': 0.64, 'on': 15, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.05, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 18, 'miss': 7e-14, 'gauge': 7e-17, 'letters': 16, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 17, 'second': None, 'size': 1.2e-26, 'order': 35, 'W': '8e-24', 'free': (11, [1e-07, 7e-08, 7e-08]), 'look': {'largest': 0.64, 'on': 18, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.05, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 15, 'miss': 2e-14, 'gauge': 2e-17, 'letters': 13, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 17, 'W': '9e-27', 'free': (11, [7e-08, 5e-08, 5e-08]), 'look': {'largest': 0.64, 'on': 15, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 18, 'miss': 5e-14, 'gauge': 5e-17, 'letters': 16, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 17, 'second': None, 'size': 1.1e-15, 'order': 35, 'W': '1e-27', 'free': (11, [9e-08, 6e-08, 6e-08]), 'look': {'largest': 0.65, 'on': 18, 'joins': 2, 'extra': 3, 'eaten': [1, 1], 'masses': [0.07, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 25, 'miss': 3e-14, 'gauge': 0.0001, 'letters': 31, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 11, 'W': '7e-32', 'free': (7, [5e-08, 3e-08, 3e-08]), 'look': {'largest': 0.64, 'on': 25, 'joins': 2, 'extra': 2, 'eaten': [1, 1], 'masses': [0.06, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'products': {6: 7, 7: 5, 8: 40}, 'starts': 10, 'solved': 5, 'fails': {'D': 4, 'F': 1}, 'least': [2e-14, 3e-14, 3e-14, 5e-14], 'points': 5}
+53-1/29 fields 47 even 52 letters 59 products by length {6: 7, 7: 5, 8: 40} seconds 1
+   {'products': {6: 7, 7: 5, 8: 40}, 'starts': 8, 'solved': 0, 'fails': {'D': 8}, 'least': [0.0004, 0.01, 0.01, 0.01], 'points': 0}
+53-1/60 fields 51 even 56 letters 50 products by length {6: 6, 7: 2, 8: 35} seconds 0
+   {'products': {6: 6, 7: 2, 8: 35}, 'starts': 7, 'solved': 0, 'fails': {'F': 6, 'D': 1}, 'least': [0.0001, 0.004, 0.005, 0.005], 'points': 0}
+53-1/61 fields 50 even 56 letters 50 products by length {6: 6, 7: 2, 8: 35} seconds 0
+   {'products': {6: 6, 7: 2, 8: 35}, 'starts': 8, 'solved': 0, 'fails': {'D': 8}, 'least': [6e-05, 6e-05, 0.0004, 0.001], 'points': 0}
+53-1/62 fields 54 even 56 letters 50 products by length {6: 6, 7: 2, 8: 35} seconds 0
+   {'on': 16, 'miss': 4e-14, 'gauge': 9e-16, 'letters': 15, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 22, 'second': None, 'size': 1.1e-15, 'order': 35, 'W': '2e-24', 'free': (12, [5e-08, 2e-09, 2e-09]), 'look': {'largest': 0.65, 'on': 16, 'joins': 2, 'extra': 4, 'eaten': [0, 0], 'masses': [0.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'products': {6: 6, 7: 2, 8: 35}, 'starts': 6, 'solved': 1, 'fails': {'D': 5}, 'least': [4e-14, 5e-05, 0.0005, 0.0005], 'points': 1}
+53-1/63 fields 55 even 56 letters 50 products by length {6: 6, 7: 2, 8: 35} seconds 0
+   {'on': 15, 'miss': 9e-14, 'gauge': 1e-16, 'letters': 14, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 22, 'second': None, 'size': 2.9e-29, 'order': 35, 'W': '6e-23', 'free': (9, [2e-10, 2e-10, 2e-10]), 'look': {'largest': 0.64, 'on': 15, 'joins': 2, 'extra': 4, 'eaten': [0, 0], 'masses': [0.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'products': {6: 6, 7: 2, 8: 35}, 'starts': 8, 'solved': 1, 'fails': {'F': 2, 'join': 1, 'D': 4}, 'least': [9e-14, 0.0005, 0.003, 0.007], 'points': 1}
+53-1/65 fields 51 even 56 letters 50 products by length {6: 6, 7: 2, 8: 35} seconds 1
+   {'products': {6: 6, 7: 2, 8: 35}, 'starts': 7, 'solved': 0, 'fails': {'F': 2, 'D': 5}, 'least': [0.0004, 0.0004, 0.0004, 0.0004], 'points': 0}
+Traceback (most recent call last):
+  File "agents/opus-5.5-high/scripts/build_const.py", line 25, in <module>
+    STRICT = os.environ.get("STRICT", "0") == "1"                     # 1: also ask that the right momentum of every plane adds up to one modulo three, whatever the classes (R symmetry with the same phase for the three classes)
+             ^^
+NameError: name 'os' is not defined. Did you forget to import 'os'?
+
+#### log run3
+== m67 24
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+fields 24 even 24 charged under a hidden group 8 signs that do not close 0
+every field on: orders [3, 3, 3, 6, 6, 9, 12, 12] breaks 12 proved True second 15
+joins allowed [['weak', 2], ['colour', 3]]
+both joins asked products {6: 4, 9: 7, 12: 17} starts 18 solved 2 least miss 2e-16
+    {'on': 19, 'breaks': None, 'proved': True, 'massless': 5} W 2e-36 largest 0.94 joins on 2
+joins not asked products {6: 4, 9: 7, 12: 17} starts 16 solved 4 least miss 4e-14
+    {'on': 14, 'breaks': None, 'proved': True, 'massless': 8} W 2e-30 largest 0.94 joins on 1
+    {'on': 15, 'breaks': None, 'proved': True, 'massless': 8} W 6e-219 largest 0.93 joins on 1
+== wholes 53-5 8 14
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-5/0 fields 67 even 72 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 2
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 0, 'fails': {'F': 2}, 'least': [8e-07, 4e-06], 'points': 0}
+53-5/1 fields 67 even 72 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 2
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 0, 'fails': {'F': 2}, 'least': [1e-10, 1e-05], 'points': 0}
+53-5/2 fields 70 even 72 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 2
+   {'on': 47, 'miss': 7e-15, 'gauge': 2e-05, 'letters': 42, 'dead': 11, 'breaks': 28, 'proved': True, 'massless': 17, 'second': 31, 'size': 8e-44, 'order': 28, 'W': '4e-23', 'free': (15, [0.0007, 0.0002, 0.0002]), 'look': {'largest': 0.44, 'on': 47, 'joins': 2, 'extra': 1, 'eaten': [3, 3], 'masses': [0.4, 0.04, 0.001, 5e-18, 5e-19], 'light': 2, 'check': 7e-15}}
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 1, 'fails': {'F': 1}, 'least': [7e-15, 2e-05], 'points': 1}
+53-5/3 fields 70 even 72 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 2
+   {'on': 38, 'miss': 7e-14, 'gauge': 1e-05, 'letters': 27, 'dead': 12, 'breaks': 30, 'proved': True, 'massless': 23, 'second': None, 'size': 4.8e-25, 'order': 30, 'W': '4e-31', 'free': (16, [0.0004, 1e-09, 1e-09]), 'look': {'largest': 0.56, 'on': 38, 'joins': 2, 'extra': 2, 'eaten': [2, 3], 'masses': [0.3, 0.07, 0.0003, 5e-18, 1e-18], 'light': 2, 'check': 2e-11}}
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 3, 'solved': 1, 'fails': {'F': 2}, 'least': [7e-14, 1e-06, 2e-05], 'points': 1}
+53-5/8 fields 55 even 60 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 2
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 0, 'fails': {'F': 2}, 'least': [9e-10, 1e-05], 'points': 0}
+53-5/9 fields 55 even 60 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 2
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 0, 'fails': {'F': 2}, 'least': [3e-05, 9e-05], 'points': 0}
+53-5/10 fields 58 even 60 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 2
+   {'on': 41, 'miss': 5e-17, 'gauge': 0.0005, 'letters': 37, 'dead': 14, 'breaks': None, 'proved': True, 'massless': 18, 'W': '3e-43', 'free': (16, [0.004, 0.0002, 0.0002]), 'look': {'largest': 0.45, 'on': 41, 'joins': 2, 'extra': 2, 'eaten': [2, 2], 'masses': [0.4, 0.09, 0.01, 0.0003, 1e-17, 7e-21], 'light': 2, 'check': 3e-18}}
+   {'on': 32, 'miss': 1e-13, 'gauge': 2e-08, 'letters': 37, 'dead': 44, 'breaks': 23, 'proved': True, 'massless': 18, 'second': 24, 'size': 3.7e-28, 'order': 23, 'W': '5e-17', 'free': (12, [1e-08, 4e-10, 4e-10]), 'look': {'largest': 0.46, 'on': 32, 'joins': 2, 'extra': 2, 'eaten': [2, 2], 'masses': [0.4, 0.09, 0.005, 6e-18, 3e-20, 4e-39], 'light': 3, 'check': 4e-06}}
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 2, 'fails': {}, 'least': [5e-17, 1e-13], 'points': 2}
+53-5/11 fields 58 even 60 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 4
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 1, 'solved': 0, 'fails': {'F': 1}, 'least': [4e-05], 'points': 0}
+== wholes 70-0 8 14
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+70-0/4 fields 54 even 56 letters 64 products by length {6: 75, 7: 36, 8: 31} seconds 1
+   {'on': 31, 'miss': 4e-14, 'gauge': 5e-10, 'letters': 30, 'dead': 4, 'breaks': 32, 'proved': True, 'massless': 10, 'second': None, 'size': 2.1e-34, 'order': 32, 'W': '6e-19', 'free': (10, [0.05, 0.05, 0.04]), 'look': {'largest': 0.53, 'on': 31, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.4, 0.4, 0.3, 0.2, 1e-17, 5e-35, 0.0], 'light': 3, 'check': 5e-17}}
+   {'on': 42, 'miss': 6e-14, 'gauge': 3e-05, 'letters': 56, 'dead': 3, 'breaks': 21, 'proved': True, 'massless': 11, 'second': 22, 'size': 1.5e-13, 'order': 24, 'W': '4e-43', 'free': (11, [0.1, 0.08, 0.07]), 'look': {'largest': 0.71, 'on': 42, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.6, 0.4, 1e-16, 0.0, 0.0, 0.0, 0.0], 'light': 5, 'check': 0.0}}
+   {'on': 29, 'miss': 4e-17, 'gauge': 2e-12, 'letters': 20, 'dead': 2, 'breaks': 32, 'proved': True, 'massless': 10, 'second': None, 'size': 2.1e-35, 'order': 32, 'W': '2e-18', 'free': (10, [0.06, 0.05, 0.05]), 'look': {'largest': 0.55, 'on': 29, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.4, 0.4, 0.08, 0.0, 0.0, 0.0, 0.0], 'light': 4, 'check': 4e-17}}
+   {'products': {6: 75, 7: 36, 8: 31}, 'starts': 3, 'solved': 3, 'fails': {}, 'least': [4e-17, 4e-14, 6e-14], 'points': 3}
+70-0/5 fields 53 even 56 letters 64 products by length {6: 75, 7: 36, 8: 31} seconds 1
+   {'on': 41, 'miss': 8e-15, 'gauge': 0.0005, 'letters': 58, 'dead': 5, 'breaks': 40, 'proved': True, 'massless': 11, 'second': None, 'size': 4.8e-37, 'order': 40, 'W': '3e-19', 'free': (11, [0.05, 0.03, 0.01]), 'look': {'largest': 0.52, 'on': 41, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.4, 0.4, 0.4, 0.2, 2e-17, 4e-34, 0.0], 'light': 3, 'check': 2e-17}}
+   {'on': 43, 'miss': 8e-15, 'gauge': 0.001, 'letters': 67, 'dead': 12, 'breaks': 24, 'proved': True, 'massless': 11, 'second': 24, 'size': 2.3e-19, 'order': 24, 'W': '8e-20', 'free': (11, [0.07, 0.05, 0.04]), 'look': {'largest': 0.56, 'on': 43, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.4, 0.3, 0.3, 0.2, 1e-17, 1e-33, 0.0], 'light': 3, 'check': 2e-17}}
+   {'products': {6: 75, 7: 36, 8: 31}, 'starts': 2, 'solved': 2, 'fails': {}, 'least': [8e-15, 8e-15], 'points': 2}
+== points 53-1 200
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+lattice signs that do not close 0
+53-1 types 18 done 18 with a point 16
+== wholes 53-1 8 12
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-1/0 fields 43 even 46 letters 3 products by length {6: 1} seconds 0
+   {'on': 33, 'miss': 7e-17, 'gauge': 2e-05, 'letters': 34, 'dead': 1, 'breaks': 24, 'proved': False, 'massless': 13, 'second': 24, 'size': 4.6e-17, 'order': 24, 'W': '8e-65', 'free': (13, [0.4, 0.1, 0.1]), 'look': {'largest': 0.67, 'on': 33, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.1, 0.1, 2e-17, 6e-18, 4e-18], 'light': 3, 'check': 0.01}}
+   {'products': {6: 1}, 'starts': 1, 'solved': 1, 'fails': {}, 'least': [7e-17], 'points': 1}
+53-1/1 fields 44 even 46 letters 3 products by length {6: 1} seconds 1
+   {'on': 33, 'miss': 7e-14, 'gauge': 0.003, 'letters': 37, 'dead': 1, 'breaks': 24, 'proved': False, 'massless': 12, 'second': 24, 'size': 1e-16, 'order': 24, 'W': '1e-55', 'free': (12, [0.3, 0.1, 0.1]), 'look': {'largest': 0.71, 'on': 33, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.4, 0.4, 7e-17, 2e-17, 4e-18], 'light': 3, 'check': 0.03}}
+   {'products': {6: 1}, 'starts': 1, 'solved': 1, 'fails': {}, 'least': [7e-14], 'points': 1}
+53-1/2 fields 43 even 46 letters 3 products by length {6: 1} seconds 1
+   {'on': 31, 'miss': 2e-15, 'gauge': 1e-18, 'letters': 31, 'dead': 2, 'breaks': 24, 'proved': True, 'massless': 15, 'second': 24, 'size': 1.1e-21, 'order': 27, 'W': '1e-34', 'free': (13, [0.3, 0.06, 0.06]), 'look': {'largest': 0.64, 'on': 31, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.4, 0.3, 2e-17, 4e-18, 3e-19], 'light': 3, 'check': 0.01}}
+   {'products': {6: 1}, 'starts': 1, 'solved': 1, 'fails': {}, 'least': [2e-15], 'points': 1}
+53-1/18 fields 47 even 50 letters 3 products by length {6: 1} seconds 1
+   {'on': 40, 'miss': 4e-17, 'gauge': 0.0002, 'letters': 39, 'dead': 6, 'breaks': 24, 'proved': False, 'massless': 11, 'second': 24, 'size': 7e-17, 'order': 24, 'W': '9e-21', 'free': (11, [0.3, 0.3, 0.3]), 'look': {'largest': 0.64, 'on': 40, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.3, 0.03, 0.0007, 8e-18, 3e-18], 'light': 2, 'check': 7e-18}}
+   {'products': {6: 1}, 'starts': 1, 'solved': 1, 'fails': {}, 'least': [4e-17], 'points': 1}
+53-1/19 fields 48 even 50 letters 3 products by length {6: 1} seconds 1
+   {'on': 25, 'miss': 2e-14, 'gauge': 2e-20, 'letters': 19, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 13, 'W': '1e-27', 'free': (11, [0.08, 0.05, 0.05]), 'look': {'largest': 0.64, 'on': 25, 'joins': 2, 'extra': 0, 'eaten': [2, 3], 'masses': [0.4, 0.3, 0.04, 6e-19, 4e-29], 'light': 2, 'check': 0.0}}
+   {'on': 35, 'miss': 2e-14, 'gauge': 2e-05, 'letters': 32, 'dead': 2, 'breaks': 36, 'proved': True, 'massless': 10, 'second': None, 'size': 6.6e-25, 'order': 36, 'W': '6e-24', 'free': (10, [0.2, 0.05, 0.05]), 'look': {'largest': 0.64, 'on': 35, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.4, 0.04, 0.005, 4e-19, 7e-21], 'light': 2, 'check': 4e-18}}
+   {'products': {6: 1}, 'starts': 2, 'solved': 2, 'fails': {}, 'least': [2e-14, 2e-14], 'points': 2}
+53-1/20 fields 47 even 50 letters 3 products by length {6: 1} seconds 1
+   {'on': 40, 'miss': 5e-17, 'gauge': 1e-17, 'letters': 41, 'dead': 7, 'breaks': 30, 'proved': True, 'massless': 12, 'second': 30, 'size': 5.4e-19, 'order': 33, 'W': '3e-19', 'free': (11, [0.2, 0.1, 0.04]), 'look': {'largest': 0.68, 'on': 40, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.4, 0.2, 0.04, 8e-18, 6e-18], 'light': 2, 'check': 1e-17}}
+   {'products': {6: 1}, 'starts': 1, 'solved': 1, 'fails': {}, 'least': [5e-17], 'points': 1}
+53-1/24 fields 47 even 52 letters 3 products by length {6: 1} seconds 2
+
+#### log run5
+== exact 53-1
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+   53-1/0 8 0 breaks None can break at some length | vacua 3
+   53-1/1 8 0 breaks None zero for ever | vacua 3
+   53-1/1 8 0 breaks None can break at some length | vacua 13
+   53-1/2 8 0 breaks None can break at some length | vacua 3
+   53-1/18 8 0 breaks None can break at some length | vacua 1
+   53-1/19 8 0 breaks None can break at some length | vacua 14
+   53-1/20 8 0 breaks None can break at some length | vacua 1
+   53-1/24 8 0 breaks None can break at some length | vacua 2
+   53-1/24 8 0 breaks None zero for ever | vacua 1
+   53-1/25 8 0 breaks None can break at some length | vacua 2
+   53-1/26 8 0 breaks 35 can break at some length | vacua 4
+   53-1/26 8 0 breaks None zero for ever | vacua 2
+   53-1/26 8 0 breaks None can break at some length | vacua 1
+   53-1/27 8 0 breaks None can break at some length | vacua 3
+   53-1/27 8 0 breaks 35 can break at some length | vacua 2
+   53-1/62 8 0 breaks 35 can break at some length | vacua 1
+   53-1/63 8 0 breaks 35 can break at some length | vacua 1
+== wholes 53-5 8 25
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-5/0 fields 67 even 72 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 5
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 0, 'fails': {'F': 2}, 'least': [8e-07, 4e-06], 'points': 0}
+53-5/1 fields 67 even 72 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 7
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 0, 'fails': {'F': 2}, 'least': [1e-10, 1e-05], 'points': 0}
+53-5/2 fields 70 even 72 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 6
+   {'on': 47, 'miss': 7e-15, 'gauge': 2e-05, 'letters': 42, 'dead': 11, 'breaks': 28, 'proved': True, 'massless': 17, 'second': 31, 'size': 8e-44, 'order': 28, 'W': '4e-23', 'free': (15, [0.0007, 0.0002, 0.0002]), 'look': {'largest': 0.44, 'on': 47, 'joins': 2, 'extra': 1, 'eaten': [3, 3], 'masses': [0.4, 0.04, 0.001, 5e-18, 5e-19], 'light': 2, 'check': 7e-15}}
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 1, 'fails': {'F': 1}, 'least': [7e-15, 2e-05], 'points': 1}
+53-5/3 fields 70 even 72 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 11
+   {'on': 38, 'miss': 7e-14, 'gauge': 1e-05, 'letters': 27, 'dead': 12, 'breaks': 30, 'proved': True, 'massless': 23, 'second': None, 'size': 4.8e-25, 'order': 30, 'W': '4e-31', 'free': (16, [0.0004, 1e-09, 1e-09]), 'look': {'largest': 0.56, 'on': 38, 'joins': 2, 'extra': 2, 'eaten': [2, 3], 'masses': [0.3, 0.07, 0.0003, 5e-18, 1e-18], 'light': 2, 'check': 2e-11}}
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 3, 'solved': 1, 'fails': {'F': 2}, 'least': [7e-14, 1e-06, 2e-05], 'points': 1}
+53-5/8 fields 55 even 60 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 7
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 0, 'fails': {'F': 2}, 'least': [9e-10, 1e-05], 'points': 0}
+53-5/9 fields 55 even 60 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 6
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 0, 'fails': {'F': 2}, 'least': [3e-05, 9e-05], 'points': 0}
+53-5/10 fields 58 even 60 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 6
+   {'on': 41, 'miss': 5e-17, 'gauge': 0.0005, 'letters': 37, 'dead': 14, 'breaks': None, 'proved': True, 'massless': 18, 'W': '3e-43', 'free': (16, [0.004, 0.0002, 0.0002]), 'look': {'largest': 0.45, 'on': 41, 'joins': 2, 'extra': 2, 'eaten': [2, 2], 'masses': [0.4, 0.09, 0.01, 0.0003, 1e-17, 7e-21], 'light': 2, 'check': 3e-18}}
+   {'on': 32, 'miss': 1e-13, 'gauge': 2e-08, 'letters': 37, 'dead': 44, 'breaks': 23, 'proved': False, 'massless': 18, 'second': 24, 'size': 3.7e-28, 'order': 23, 'W': '5e-17', 'free': (12, [1e-08, 4e-10, 4e-10]), 'look': {'largest': 0.46, 'on': 32, 'joins': 2, 'extra': 2, 'eaten': [2, 2], 'masses': [0.4, 0.09, 0.005, 6e-18, 3e-20, 4e-39], 'light': 3, 'check': 4e-06}}
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 2, 'solved': 2, 'fails': {}, 'least': [5e-17, 1e-13], 'points': 2}
+53-5/11 fields 58 even 60 letters 99 products by length {6: 69, 7: 102, 8: 430} seconds 31
+   {'products': {6: 69, 7: 102, 8: 430}, 'starts': 1, 'solved': 0, 'fails': {'F': 1}, 'least': [4e-05], 'points': 0}
+== wholes 70-0 8 60
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+70-0/4 fields 54 even 56 letters 81 products by length {6: 80, 7: 48, 8: 33} seconds 15
+   {'products': {6: 80, 7: 48, 8: 33}, 'starts': 3, 'solved': 0, 'fails': {'F': 3}, 'least': [4e-06, 6e-06, 1e-05], 'points': 0}
+70-0/5 fields 53 even 56 letters 81 products by length {6: 80, 7: 48, 8: 33} seconds 11
+   {'on': 29, 'miss': 2e-15, 'gauge': 0.0001, 'letters': 27, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 11, 'W': '1e-38', 'free': (9, [0.003, 0.0004, 7e-05]), 'look': {'largest': 0.58, 'on': 29, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.4, 0.4, 0.4, 0.2, 3e-17, 4e-33, 0.0], 'light': 3, 'check': 3e-17}}
+   {'on': 36, 'miss': 4e-15, 'gauge': 0.002, 'letters': 44, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '9e-46', 'free': (8, [0.06, 0.02, 8e-05]), 'look': {'largest': 0.5, 'on': 36, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.4, 0.3, 0.3, 0.1, 2e-17, 3e-34, 0.0], 'light': 3, 'check': 2e-17}}
+   {'on': 34, 'miss': 8e-15, 'gauge': 0.0002, 'letters': 38, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '1e-37', 'free': (8, [0.008, 0.006, 7e-06]), 'look': {'largest': 0.48, 'on': 34, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.4, 0.3, 0.3, 0.2, 3e-17, 2e-33, 0.0], 'light': 3, 'check': 7e-18}}
+   {'on': 36, 'miss': 9e-15, 'gauge': 0.0006, 'letters': 44, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '3e-52', 'free': (8, [0.02, 0.01, 1e-05]), 'look': {'largest': 0.55, 'on': 36, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.4, 0.4, 0.4, 0.2, 9e-18, 8e-34, 0.0], 'light': 3, 'check': 5e-17}}
+   {'products': {6: 80, 7: 48, 8: 33}, 'starts': 6, 'solved': 4, 'fails': {'F': 2}, 'least': [2e-15, 4e-15, 8e-15, 9e-15], 'points': 4}
+== twins
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-0 strings 3 different signatures 1 [(3, 30, (4, 0, 0))] 14
+53-1 strings 6 different signatures 1 [(6, 99, (64, 18, 147))] 26
+53-2 strings 6 different signatures 1 [(6, 83, (37, 11, 70))] 33
+53-3 strings 6 different signatures 1 [(6, 81, (31, 7, 46))] 40
+53-4 strings 12 different signatures 2 [(6, 87, (45, 9, 119)), (6, 87, (46, 5, 86))] 52
+53-5 strings 6 different signatures 1 [(6, 85, (50, 5, 129))] 60
+53-6 strings 6 different signatures 2 [(3, 57, (20, 0, 0)), (3, 57, (22, 0, 0))] 67
+53-7 strings 18 different signatures 2 [(9, 81, (24, 0, 0)), (9, 81, (36, 0, 0))] 90
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+
+#### log reach
+== reach 70-0/4 1 10
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+miss 5e-14 largest 0.71
+orders [6, 6, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 16, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 18, 21] proved True
+letters 55 neutral combinations 43 fixed by the terms up to the break 31
+largest that breaks: 24 values, size 1.5e-13 [(['131:t021k0'], 4, '0.71'), (['247:wtt102k0'], 4, '0.26'), (['48:U1', '122:t021k0', '126:t021k0', '246:wtt102k0'], 4, '0.0033')]
+first that breaks: 21 3.0e-14 [(['131:t021k0'], 4, '0.71'), (['247:wtt102k0'], 2, '0.26'), (['319:wtt100k1'], 1, '0.37'), (['337:wtt001k1/2'], 1, '0.011'), (['352:wtt202k1/2'], 1, '0.26'), (['48:U1', '126:t021k0', '288:w010k1', '291:w010k1'], 1, '0.00015'), (['48:U1', '122:t021k0', '126:t021k0', '246:wtt102k0'], 2, '0.0033')]
+  term of 24 values, size asked 1e-12 miss 1e-14 reached 1.0e-12 {'largest': 0.71, 'breaks': 21, 'second': 22, 'top_size': 1e-12, 'W': '1e-48', 'extra': 0, 'light': 5, 'masses': [0.6, 0.4, 1e-16, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+  term of 24 values, size asked 1e-11 miss 4e-15 reached 1.0e-11 {'largest': 0.71, 'breaks': 21, 'second': 22, 'top_size': 1e-11, 'W': '1e-48', 'extra': 0, 'light': 5, 'masses': [0.6, 0.4, 4e-17, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+  term of 24 values, size asked 1e-10 miss 2e-14 reached 1.0e-10 {'largest': 0.72, 'breaks': 21, 'second': 22, 'top_size': 1e-10, 'W': '7e-39', 'extra': 0, 'light': 5, 'masses': [0.6, 0.4, 1e-17, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+  term of 24 values, size asked 1e-09 miss 3e-15 reached 1.0e-09 {'largest': 0.73, 'breaks': 21, 'second': 22, 'top_size': 1e-09, 'W': '2e-41', 'extra': 0, 'light': 5, 'masses': [0.6, 0.4, 4e-17, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+  term of 24 values, size asked 1e-08 miss 3e-15 reached 1.0e-08 {'largest': 0.75, 'breaks': 21, 'second': 22, 'top_size': 1e-08, 'W': '1e-42', 'extra': 0, 'light': 5, 'masses': [0.7, 0.5, 1e-17, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+  term of 21 values, size asked 1e-12 miss 2e-14 reached 1.0e-12 {'largest': 0.71, 'breaks': 21, 'second': 22, 'top_size': 3.7e-12, 'W': '1e-41', 'extra': 0, 'light': 5, 'masses': [0.6, 0.4, 2e-17, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+  term of 21 values, size asked 1e-11 miss 5e-15 reached 1.0e-11 {'largest': 0.72, 'breaks': 21, 'second': 22, 'top_size': 3.5e-11, 'W': '5e-46', 'extra': 0, 'light': 5, 'masses': [0.6, 0.4, 1e-17, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+  term of 21 values, size asked 1e-10 miss 4e-15 reached 1.0e-10 {'largest': 0.74, 'breaks': 21, 'second': 26, 'top_size': 3.5e-10, 'W': '4e-36', 'extra': 0, 'light': 5, 'masses': [0.6, 0.4, 1e-17, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+  term of 21 values, size asked 1e-09 miss 4e-15 reached 1.0e-09 {'largest': 0.76, 'breaks': 21, 'second': 22, 'top_size': 3.7e-09, 'W': '3e-38', 'extra': 0, 'light': 5, 'masses': [0.7, 0.4, 7e-18, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+  term of 21 values, size asked 1e-08 miss 3e-15 reached 1.0e-08 {'largest': 0.8, 'breaks': 21, 'second': 22, 'top_size': 4.2e-08, 'W': '8e-37', 'extra': 0, 'light': 5, 'masses': [0.7, 0.5, 4e-18, 0.0, 0.0, 0.0, 0.0], 'massless': 11}
+
+#### log last
+== last 20 1e-4 1e-9 2
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+round 0 half products 44553 added {11: 2} miss before 2.7e-09 seconds 7
+   miss 4e-15 W 7.7e-40 {'on': 41, 'miss': 4e-15, 'gauge': 3e-05, 'letters': 56, 'dead': 2, 'breaks': 21, 'proved': True, 'massless': 11, 'second': 22, 'size': 3.5e-11, 'order': 24} largest 0.72 joins 2 extra 0 light 5 free (11, [0.1, 0.1, 0.09]) seconds 17
+round 1 half products 44553 added {11: 2} miss before 4.2e-15 seconds 25
+   miss 1e-15 W 3.8e-50 {'on': 41, 'miss': 1e-15, 'gauge': 3e-05, 'letters': 56, 'dead': 2, 'breaks': 21, 'proved': True, 'massless': 11, 'second': 22, 'size': 3.5e-11, 'order': 24} largest 0.72 joins 2 extra 0 light 5 free (11, [0.1, 0.1, 0.09]) seconds 36
+
+#### log last4
+== last 24 1e-5 1e-10 2 8
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+round 0 half products 1231897 added {9: 42, 10: 198, 11: 82, 12: 91, 13: 270, 14: 611, 15: 248, 16: 627, 17: 676, 18: 987, 19: 438, 20: 1017, 21: 765, 22: 637, 23: 487, 24: 624} miss before 6.9e-02 seconds 78
+
+#### log m69_first
+== m69 8 20 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+loaded 54
+53-5 0 0 with terms up to five fields: {'on': 50, 'miss': 7e-17, 'gauge': 6e-17, 'letters': 46, 'dead': 48, 'orders': [7, 7, 7, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 14], 'breaks': 14, 'proved': False, 'massless': 16, 'second': 14, 'size': 1.4e-10, 'order': 15}
+   products {6: 69, 7: 102, 8: 430} miss of F with them 2e-04
+   misses [2e-07]
+53-5 2 0 with terms up to five fields: {'on': 48, 'miss': 8e-06, 'gauge': 6e-06, 'letters': 40, 'dead': 50, 'orders': [7, 7, 7, 7, 9, 9, 10, 10, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 13, 13, 16, 16, 16, 24], 'breaks': 24, 'proved': False, 'massless': 17, 'second': 16, 'size': 4.3e-17, 'order': 14}
+   products {6: 69, 7: 102, 8: 430} miss of F with them 3e-04
+   solved: {'on': 44, 'miss': 4e-14, 'gauge': 2e-06, 'letters': 34, 'dead': 27, 'breaks': 23, 'proved': True, 'massless': 17, 'second': 34, 'size': 1.8e-51, 'order': 40} W 2e-26 light 2 extra 1 largest 0.39
+   misses [4e-14]
+53-5 0 1 with terms up to five fields: {'on': 45, 'miss': 5e-16, 'gauge': 1e-16, 'letters': 38, 'dead': 21, 'orders': [10, 10, 10, 10, 10, 10, 12, 12, 12, 12, 12, 12, 13, 13, 13, 14, 15, 15, 15, 15, 15, 16, 16, 16, 17, 17, 17, 18], 'breaks': 18, 'proved': False, 'massless': 15, 'second': 21, 'size': 3e-21, 'order': 18}
+   products {6: 69, 7: 102, 8: 430} miss of F with them 3e-05
+   solved: {'on': 42, 'miss': 2e-14, 'gauge': 4e-05, 'letters': 36, 'dead': 14, 'breaks': 16, 'proved': True, 'massless': 15, 'second': 16, 'size': 7.4e-20, 'order': 17} W 4e-34 light 2 extra 2 largest 0.5
+   misses [2e-14]
+53-5 2 1 with terms up to five fields: {'on': 46, 'miss': 7e-06, 'gauge': 4e-06, 'letters': 38, 'dead': 30, 'orders': [7, 7, 7, 9, 9, 9, 9, 9, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 13, 13, 14], 'breaks': 14, 'proved': True, 'massless': 17, 'second': 14, 'size': 2.5e-11, 'order': 16}
+   products {6: 69, 7: 102, 8: 430} miss of F with them 2e-04
+
+#### log m69b
+== m69 8 5 4 9 1
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-5 0 1 with terms up to five fields: {'on': 45, 'miss': 5e-16, 'gauge': 1e-16, 'letters': 38, 'dead': 21, 'orders': [10, 10, 10, 10, 10, 10, 12, 12, 12, 12, 12, 12, 13, 13, 13, 14, 15, 15, 15, 15, 15, 16, 16, 16, 17, 17, 17, 18], 'breaks': 18, 'proved': True, 'massless': 15, 'second': 21, 'size': 3e-21, 'order': 18}
+   products {6: 69, 7: 102, 8: 430} miss of F with them 3e-05
+   solved: {'on': 42, 'miss': 2e-14, 'gauge': 4e-05, 'letters': 36, 'dead': 14, 'breaks': 16, 'proved': True, 'massless': 15, 'second': 16, 'size': 7.4e-20, 'order': 17} W 4e-34 light 2 extra 2 largest 0.5
+   misses [2e-14]
+miss 2e-14 largest 0.5
+orders [10, 10, 10, 10, 10, 10, 12, 12, 12, 13, 13, 13, 14, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16] proved True
+letters 36 neutral combinations 25 fixed by the terms up to the break 24
+largest that breaks: 17 values, size 7.4e-20 [(['170:w021k0'], 2, '0.0027'), (['258:t211k1'], 2, '0.5'), (['331:wt220k1'], 2, '0.00096'), (['350:t212k2'], 1, '0.49'), (['377:t110k2'], 2, '0.47'), (['152:t102k0', '356:t020k2'], 1, '0.092'), (['44:U0', '66:U2', '157:t102k0'], 1, '0.00014'), (['44:U0', '117:t021k0', '157:t102k0'], 1, '0.031')]
+first that breaks: 16 6.7e-23 [(['170:w021k0'], 2, '0.0027'), (['258:t211k1'], 2, '0.5'), (['282:t010k1'], 2, '0.38'), (['331:wt220k1'], 2, '0.00096'), (['377:t110k2'], 4, '0.47'), (['50:U2', '356:t020k2'], 2, '7.4e-05')]
+  term of 17 values, size asked 1e-12 miss 2e-11 reached 1.0e-12 {'largest': 0.51, 'breaks': 15, 'second': 15, 'top_size': 9.9e-13, 'W': '2e-31', 'extra': 2, 'light': 2, 'masses': [0.7, 0.6, 0.08, 1e-16, 5e-19], 'massless': 12}
+  term of 17 values, size asked 1e-11 miss 1e-10 reached 1.0e-11 {'largest': 0.51, 'breaks': 15, 'second': 15, 'top_size': 9.9e-12, 'W': '1e-29', 'extra': 2, 'light': 2, 'masses': [0.7, 0.6, 0.08, 4e-17, 1e-17], 'massless': 12}
+  term of 17 values, size asked 1e-10 miss 3e-10 reached 1.0e-10 
+  term of 16 values, size asked 1e-12 miss 3e-10 reached 1.0e-12 
+
+#### log last5
+== last 20 1e-6 1e-13 2 8
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+round 0 half products 3050855 added {9: 67, 10: 157, 11: 156, 12: 514, 13: 503, 14: 1138, 15: 866, 16: 1366, 17: 1130, 18: 1183, 19: 930, 20: 616} miss before 2.3e-05 seconds 101
+   miss 1e-07 W 2.1e-09 {'on': 46, 'miss': 1e-07, 'gauge': 0.0005, 'letters': 42, 'dead': 0, 'breaks': 15, 'proved': True, 'massless': 15, 'second': 15, 'size': 5.9e-12, 'order': 17} largest 0.51 joins 2 extra 2 light 2 free (-18, [5e-09, 3e-09, 5e-10]) seconds 592
+round 1 half products 2886302 added {9: 64, 10: 126, 11: 141, 12: 421, 13: 469, 14: 912, 15: 812, 16: 1219, 17: 1015, 18: 1114, 19: 831, 20: 546} miss before 2.0e-05 seconds 668
+
+#### log run6_first
+== wholes 53-4
+== wholes 53-4 8 8 300
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-4/0 fields 43 even 46 letters 49 products by length {6: 21, 7: 17, 8: 10} seconds 9
+   {'on': 29, 'miss': 1e-15, 'gauge': 6e-09, 'letters': 28, 'dead': 0, 'breaks': 24, 'proved': True, 'massless': 12, 'second': 24, 'size': 3.7e-16, 'order': 24, 'W': '2e-28', 'free': (8, [0.002, 2e-05, 3e-10]), 'look': {'largest': 0.71, 'on': 29, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.4, 0.06, 6e-18, 9e-20, 1e-50], 'light': 3, 'check': 3e-16}}
+   {'products': {6: 21, 7: 17, 8: 10}, 'starts': 2, 'solved': 1, 'fails': {'D': 1}, 'least': [1e-15, 3e-09], 'points': 1}
+
+#### log run6
+== wholes 53-4
+== wholes 53-4 8 8 300
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-4/1 fields 42 even 46 letters 49 products by length {6: 21, 7: 17, 8: 10} seconds 9
+   {'on': 23, 'miss': 5e-14, 'gauge': 0.009, 'letters': 20, 'dead': 11, 'breaks': None, 'proved': True, 'massless': 12, 'W': '3e-27', 'free': (8, [2e-08, 2e-08, 2e-08]), 'look': {'largest': 0.57, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 28, 'miss': 9e-14, 'gauge': 4e-16, 'letters': 31, 'dead': 21, 'breaks': 21, 'proved': True, 'massless': 11, 'second': 23, 'size': 9.6e-16, 'order': 24, 'W': '1e-26', 'free': (8, [0.002, 2e-06, 2e-10]), 'look': {'largest': 0.64, 'on': 28, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.06, 0.002, 6e-19, 2e-26, 0.0], 'light': 3, 'check': 0.0}}
+   {'products': {6: 21, 7: 17, 8: 10}, 'starts': 3, 'solved': 2, 'fails': {'F': 1}, 'least': [5e-14, 9e-14, 2e-08], 'points': 2}
+53-4/2 fields 41 even 46 letters 49 products by length {6: 21, 7: 17, 8: 10} seconds 1
+   {'on': 14, 'miss': 5e-14, 'gauge': 0.01, 'letters': 15, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 14, 'W': '5e-90', 'free': (12, [1e-07, 7e-08, 7e-08]), 'look': {'largest': 0.58, 'on': 14, 'joins': 2, 'extra': 4, 'eaten': [0, 0], 'masses': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 8, 'check': 0.0}}
+   {'on': 24, 'miss': 6e-17, 'gauge': 0.02, 'letters': 25, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 5, 'W': '0e+00', 'free': (5, [0.003, 0.001, 0.001]), 'look': {'largest': 0.63, 'on': 24, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.4, 0.003, 4e-19, 5e-37, 9e-68], 'light': 3, 'check': 7e-19}}
+   {'on': 26, 'miss': 5e-14, 'gauge': 0.009, 'letters': 29, 'dead': 0, 'breaks': 25, 'proved': True, 'massless': 8, 'second': 25, 'size': 1.2e-21, 'order': 25, 'W': '4e-61', 'free': (8, [0.1, 0.03, 0.03]), 'look': {'largest': 0.53, 'on': 26, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.2, 0.1, 4e-18, 5e-26, 0.0, 0.0], 'light': 4, 'check': 0.0}}
+   {'products': {6: 21, 7: 17, 8: 10}, 'starts': 3, 'solved': 3, 'fails': {}, 'least': [6e-17, 5e-14, 5e-14], 'points': 3}
+53-4/3 fields 44 even 46 letters 49 products by length {6: 21, 7: 17, 8: 10} seconds 2
+   {'on': 30, 'miss': 2e-16, 'gauge': 1e-16, 'letters': 31, 'dead': 0, 'breaks': 40, 'proved': True, 'massless': 11, 'second': None, 'size': 8.4e-32, 'order': 40, 'W': '4e-44', 'free': (10, [0.02, 2e-05, 2e-05]), 'look': {'largest': 0.8, 'on': 30, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.1, 0.02, 3e-18, 6e-21, 1e-50], 'light': 3, 'check': 6e-17}}
+   {'products': {6: 21, 7: 17, 8: 10}, 'starts': 1, 'solved': 1, 'fails': {}, 'least': [2e-16], 'points': 1}
+53-4/8 fields 43 even 46 letters 34 products by length {6: 18, 7: 12, 8: 2} seconds 0
+   {'on': 37, 'miss': 5e-17, 'gauge': 1e-05, 'letters': 33, 'dead': 0, 'breaks': 18, 'proved': True, 'massless': 11, 'second': 19, 'size': 1.3e-16, 'order': 20, 'W': '5e-42', 'free': (11, [0.2, 0.002, 0.002]), 'look': {'largest': 0.52, 'on': 37, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.1, 0.05, 5e-18, 2e-20, 0.0], 'light': 3, 'check': 0.0}}
+   {'products': {6: 18, 7: 12, 8: 2}, 'starts': 1, 'solved': 1, 'fails': {}, 'least': [5e-17], 'points': 1}
+53-4/9 fields 42 even 46 letters 34 products by length {6: 18, 7: 12, 8: 2} seconds 0
+   {'on': 32, 'miss': 5e-17, 'gauge': 2e-20, 'letters': 29, 'dead': 19, 'breaks': 27, 'proved': True, 'massless': 11, 'second': 34, 'size': 6.1e-22, 'order': 27, 'W': '1e-51', 'free': (9, [0.02, 0.02, 0.02]), 'look': {'largest': 0.65, 'on': 32, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.09, 0.05, 2e-18, 2e-21, 0.0], 'light': 3, 'check': 0.0}}
+   {'products': {6: 18, 7: 12, 8: 2}, 'starts': 1, 'solved': 1, 'fails': {}, 'least': [5e-17], 'points': 1}
+53-4/10 fields 41 even 46 letters 34 products by length {6: 18, 7: 12, 8: 2} seconds 1
+   {'on': 28, 'miss': 7e-14, 'gauge': 2e-08, 'letters': 25, 'dead': 0, 'breaks': 38, 'proved': True, 'massless': 9, 'second': None, 'size': 1.5e-23, 'order': 38, 'W': '6e-21', 'free': (6, [2e-07, 1e-07, 4e-08]), 'look': {'largest': 0.65, 'on': 28, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.5, 0.05, 1e-18, 6e-22, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 31, 'miss': 5e-17, 'gauge': 0.002, 'letters': 27, 'dead': 0, 'breaks': 30, 'proved': True, 'massless': 9, 'second': None, 'size': 1.7e-33, 'order': 30, 'W': '1e-48', 'free': (7, [0.3, 0.2, 0.2]), 'look': {'largest': 0.64, 'on': 31, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.02, 0.0004, 7e-19, 1e-21, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 31, 'miss': 9e-16, 'gauge': 0.0005, 'letters': 27, 'dead': 0, 'breaks': 18, 'proved': True, 'massless': 9, 'second': 19, 'size': 3.5e-10, 'order': 18, 'W': '8e-37', 'free': (7, [0.08, 0.01, 0.01]), 'look': {'largest': 0.55, 'on': 31, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.5, 0.0004, 1e-18, 5e-22, 0.0], 'light': 3, 'check': 0.0}}
+   {'products': {6: 18, 7: 12, 8: 2}, 'starts': 3, 'solved': 3, 'fails': {}, 'least': [5e-17, 9e-16, 7e-14], 'points': 3}
+53-4/11 fields 44 even 46 letters 34 products by length {6: 18, 7: 12, 8: 2} seconds 0
+   {'on': 38, 'miss': 4e-17, 'gauge': 1e-05, 'letters': 37, 'dead': 0, 'breaks': 18, 'proved': True, 'massless': 12, 'second': 19, 'size': 1.3e-15, 'order': 23, 'W': '1e-49', 'free': (12, [0.1, 0.1, 0.02]), 'look': {'largest': 0.52, 'on': 38, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.2, 0.0009, 1e-18, 7e-22, 0.0], 'light': 3, 'check': 0.0}}
+   {'products': {6: 18, 7: 12, 8: 2}, 'starts': 1, 'solved': 1, 'fails': {}, 'least': [4e-17], 'points': 1}
+53-4/12 fields 43 even 46 letters 50 products by length {6: 22, 7: 17, 8: 10} seconds 2
+   {'on': 31, 'miss': 1e-14, 'gauge': 1e-05, 'letters': 28, 'dead': 23, 'breaks': 20, 'proved': True, 'massless': 9, 'second': 22, 'size': 5.6e-18, 'order': 21, 'W': '2e-31', 'free': (8, [0.002, 0.002, 0.0001]), 'look': {'largest': 0.54, 'on': 31, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.2, 0.1, 2e-17, 1e-18, 3e-33], 'light': 3, 'check': 4e-17}}
+   {'products': {6: 22, 7: 17, 8: 10}, 'starts': 3, 'solved': 1, 'fails': {'F': 1, 'D': 1}, 'least': [1e-14, 4e-08, 2e-07], 'points': 1}
+53-4/13 fields 42 even 46 letters 50 products by length {6: 22, 7: 17, 8: 10} seconds 1
+   {'on': 19, 'miss': 1e-14, 'gauge': 0.009, 'letters': 21, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 11, 'W': '2e-22', 'free': (5, [3e-08, 2e-08, 2e-08]), 'look': {'largest': 0.56, 'on': 19, 'joins': 2, 'extra': 2, 'eaten': [1, 1], 'masses': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'on': 20, 'miss': 1e-14, 'gauge': 9e-15, 'letters': 27, 'dead': 0, 'breaks': 32, 'proved': True, 'massless': 12, 'second': None, 'size': 2.8e-24, 'order': 32, 'W': '3e-23', 'free': (7, [1e-06, 9e-09, 9e-09]), 'look': {'largest': 0.51, 'on': 20, 'joins': 2, 'extra': 2, 'eaten': [1, 1], 'masses': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'on': 23, 'miss': 4e-12, 'gauge': 2e-12, 'letters': 23, 'dead': 1, 'breaks': 40, 'proved': True, 'massless': 12, 'second': None, 'size': 4e-33, 'order': 40, 'W': '1e-16', 'free': (2, [4e-10, 4e-10, 4e-10]), 'look': {'largest': 0.49, 'on': 23, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.0007, 1e-19, 0.0, 0.0, 0.0, 0.0], 'light': 5, 'check': 0.0}}
+   {'products': {6: 22, 7: 17, 8: 10}, 'starts': 4, 'solved': 3, 'fails': {'F': 1}, 'least': [1e-14, 1e-14, 4e-12, 2e-11], 'points': 3}
+53-4/14 fields 41 even 46 letters 50 products by length {6: 22, 7: 17, 8: 10} seconds 2
+   {'on': 13, 'miss': 8e-14, 'gauge': 0.01, 'letters': 13, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 13, 'W': '4e-32', 'free': (11, [7e-07, 1e-07, 1e-07]), 'look': {'largest': 0.58, 'on': 13, 'joins': 2, 'extra': 4, 'eaten': [0, 0], 'masses': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 8, 'check': 0.0}}
+   {'on': 17, 'miss': 9e-14, 'gauge': 0.01, 'letters': 20, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '2e-45', 'free': (8, [7e-07, 7e-07, 7e-07]), 'look': {'largest': 0.58, 'on': 17, 'joins': 2, 'extra': 4, 'eaten': [0, 0], 'masses': [0.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 7, 'check': 0.0}}
+   {'on': 21, 'miss': 6e-17, 'gauge': 0.01, 'letters': 17, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 6, 'W': '4e-44', 'free': (6, [0.07, 0.05, 0.05]), 'look': {'largest': 0.57, 'on': 21, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.2, 2e-17, 7e-18, 0.0, 0.0, 0.0], 'light': 5, 'check': 5e-18}}
+   {'on': 21, 'miss': 1e-13, 'gauge': 0.01, 'letters': 17, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 5, 'W': '3e-51', 'free': (5, [0.07, 0.05, 0.05]), 'look': {'largest': 0.57, 'on': 21, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.2, 5e-17, 1e-18, 0.0, 0.0, 0.0], 'light': 5, 'check': 6e-18}}
+   {'on': 26, 'miss': 3e-17, 'gauge': 0.02, 'letters': 20, 'dead': 21, 'breaks': None, 'proved': True, 'massless': 5, 'W': '3e-47', 'free': (5, [0.07, 0.004, 0.004]), 'look': {'largest': 0.63, 'on': 26, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.4, 0.01, 1e-16, 4e-19, 4e-35], 'light': 3, 'check': 9e-19}}
+   {'products': {6: 22, 7: 17, 8: 10}, 'starts': 7, 'solved': 5, 'fails': {'F': 2}, 'least': [3e-17, 6e-17, 8e-14, 9e-14], 'points': 5}
+53-4/15 fields 44 even 46 letters 50 products by length {6: 22, 7: 17, 8: 10} seconds 1
+   {'on': 28, 'miss': 8e-14, 'gauge': 5e-09, 'letters': 22, 'dead': 3, 'breaks': 26, 'proved': True, 'massless': 13, 'second': 36, 'size': 9.2e-32, 'order': 27, 'W': '1e-29', 'free': (13, [0.02, 0.02, 0.009]), 'look': {'largest': 0.64, 'on': 28, 'joins': 2, 'extra': 1, 'eaten': [3, 3], 'masses': [0.5, 0.03, 1e-18, 1e-19, 3e-36], 'light': 3, 'check': 3e-15}}
+   {'on': 30, 'miss': 7e-14, 'gauge': 0.005, 'letters': 27, 'dead': 2, 'breaks': None, 'proved': True, 'massless': 10, 'W': '8e-31', 'free': (10, [0.03, 7e-05, 7e-05]), 'look': {'largest': 0.64, 'on': 30, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.3, 0.1, 5e-18, 1e-18, 0.0], 'light': 3, 'check': 1e-08}}
+   {'on': 31, 'miss': 2e-12, 'gauge': 1e-11, 'letters': 32, 'dead': 35, 'breaks': 40, 'proved': True, 'massless': 11, 'second': None, 'size': 1.3e-38, 'order': 40, 'W': '1e-22', 'free': (10, [0.02, 1e-07, 6e-08]), 'look': {'largest': 0.69, 'on': 31, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.3, 0.04, 2e-17, 8e-19, 6e-35], 'light': 3, 'check': 4e-18}}
+   {'products': {6: 22, 7: 17, 8: 10}, 'starts': 3, 'solved': 3, 'fails': {}, 'least': [7e-14, 8e-14, 2e-12], 'points': 3}
+53-4/20 fields 43 even 46 letters 40 products by length {6: 19, 7: 9, 8: 6} seconds 1
+   {'on': 19, 'miss': 4e-14, 'gauge': 2e-05, 'letters': 22, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '2e-22', 'free': (4, [8e-09, 2e-09, 1e-09]), 'look': {'largest': 0.52, 'on': 19, 'joins': 2, 'extra': 3, 'eaten': [0, 0], 'masses': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 8, 'check': 0.0}}
+   {'products': {6: 19, 7: 9, 8: 6}, 'starts': 4, 'solved': 1, 'fails': {'F': 3}, 'least': [4e-14, 3e-11, 3e-09, 3e-07], 'points': 1}
+53-4/21 fields 42 even 46 letters 40 products by length {6: 19, 7: 9, 8: 6} seconds 0
+   {'on': 17, 'miss': 6e-14, 'gauge': 0.01, 'letters': 20, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 12, 'W': '4e-23', 'free': (9, [3e-09, 3e-09, 2e-10]), 'look': {'largest': 0.56, 'on': 17, 'joins': 2, 'extra': 3, 'eaten': [0, 0], 'masses': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 8, 'check': 0.0}}
+   {'on': 32, 'miss': 1e-16, 'gauge': 0.02, 'letters': 29, 'dead': 18, 'breaks': 40, 'proved': True, 'massless': 5, 'second': None, 'size': 8.6e-56, 'order': 40, 'W': '4e-47', 'free': (5, [0.02, 0.02, 0.02]), 'look': {'largest': 0.61, 'on': 32, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.3, 0.02, 3e-19, 1e-19, 5e-34, 0.0], 'light': 4, 'check': 6e-20}}
+   {'on': 18, 'miss': 4e-14, 'gauge': 3e-14, 'letters': 26, 'dead': 0, 'breaks': 36, 'proved': True, 'massless': 14, 'second': None, 'size': 5.8e-30, 'order': 36, 'W': '5e-22', 'free': (4, [2e-08, 1e-08, 1e-08]), 'look': {'largest': 0.5, 'on': 18, 'joins': 2, 'extra': 3, 'eaten': [0, 0], 'masses': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 8, 'check': 0.0}}
+   {'on': 31, 'miss': 6e-16, 'gauge': 0.02, 'letters': 26, 'dead': 15, 'breaks': None, 'proved': True, 'massless': 5, 'W': '2e-33', 'free': (5, [0.02, 0.02, 0.02]), 'look': {'largest': 0.63, 'on': 31, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.2, 0.02, 8e-18, 2e-19, 1e-33, 0.0], 'light': 4, 'check': 1e-16}}
+   {'on': 23, 'miss': 3e-14, 'gauge': 0.02, 'letters': 21, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '1e-24', 'free': (6, [4e-07, 1e-09, 1e-09]), 'look': {'largest': 0.58, 'on': 23, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.2, 4e-34, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 23, 'miss': 6e-14, 'gauge': 0.01, 'letters': 21, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '9e-27', 'free': (8, [2e-06, 2e-06, 2e-06]), 'look': {'largest': 0.56, 'on': 23, 'joins': 2, 'extra': 0, 'eaten': [1, 1], 'masses': [0.08, 4e-34, 0.0, 0.0, 0.0, 0.0, 0.0], 'light': 6, 'check': 0.0}}
+   {'on': 32, 'miss': 6e-17, 'gauge': 0.002, 'letters': 29, 'dead': 18, 'breaks': 40, 'proved': True, 'massless': 5, 'second': None, 'size': 1.2e-43, 'order': 40, 'W': '3e-41', 'free': (5, [0.09, 0.007, 0.007]), 'look': {'largest': 0.48, 'on': 32, 'joins': 2, 'extra': 0, 'eaten': [2, 2], 'masses': [0.1, 0.06, 5e-18, 2e-19, 6e-33, 0.0], 'light': 4, 'check': 1e-18}}
+   {'products': {6: 19, 7: 9, 8: 6}, 'starts': 9, 'solved': 7, 'fails': {'F': 2}, 'least': [6e-17, 1e-16, 6e-16, 3e-14], 'points': 7}
+== points M68
+== points M68 100
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+lattice signs that do not close 0
+
+#### log l534
+== last 20 1e-6 1e-13 2 8 53-4/10 2
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+round 0 half products 591597 added {9: 2, 10: 6, 11: 2, 12: 10, 13: 33, 14: 26, 15: 5, 16: 42, 17: 34, 18: 29, 19: 57, 20: 20} miss before 5.1e-04 seconds 3
+   miss 8e-06 W 5.0e-09 {'on': 34, 'miss': 8e-06, 'gauge': 0.0001, 'letters': 29, 'dead': 16, 'breaks': 24, 'proved': True, 'massless': 7, 'second': 37, 'size': 2.7e-24, 'order': 24} largest 0.63 joins 2 extra 0 light 3 free (-20, [3e-09, 2e-09, 1e-10]) seconds 13
+round 1 half products 348505 added {9: 7, 10: 5, 11: 2, 12: 10, 13: 6, 14: 7, 19: 4} miss before 1.4e-05 seconds 14
+   miss 2e-06 W 2.0e-10 {'on': 33, 'miss': 2e-06, 'gauge': 8e-05, 'letters': 25, 'dead': 12, 'breaks': None, 'proved': True, 'massless': 7} largest 0.64 joins 2 extra 0 light 3 free (-18, [6e-10, 6e-10, 3e-10]) seconds 19
+
+#### log w12
+== whole 53-4/10 12
+== whole 53-4/10 12 90
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-4/10 fields 41 even 46 letters 54 products by length {6: 18, 7: 12, 8: 2, 9: 175, 10: 165, 11: 308, 12: 2018} seconds 9
+   {'on': 28, 'miss': 8e-17, 'gauge': 1e-06, 'letters': 19, 'dead': 10, 'breaks': 37, 'proved': True, 'massless': 9, 'second': 40, 'size': 1.1e-34, 'order': 37, 'W': '3e-27', 'free': (5, [0.01, 0.0008, 0.0008]), 'look': {'largest': 0.64, 'on': 28, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.5, 0.02, 1e-19, 4e-21, 0.0], 'light': 3, 'check': 0.0}}
+   {'products': {6: 18, 7: 12, 8: 2, 9: 175, 10: 165, 11: 308, 12: 2018}, 'starts': 6, 'solved': 1, 'fails': {'F': 5}, 'least': [8e-17, 5e-10, 1e-09, 4e-08], 'points': 1}
+== whole 53-4/11 12
+== whole 53-4/11 12 90
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-4/11 fields 44 even 46 letters 54 products by length {6: 18, 7: 12, 8: 2, 9: 175, 10: 165, 11: 308, 12: 2018} seconds 9
+   {'products': {6: 18, 7: 12, 8: 2, 9: 175, 10: 165, 11: 308, 12: 2018}, 'starts': 6, 'solved': 0, 'fails': {'F': 6}, 'least': [1e-09, 9e-09, 2e-08, 4e-06], 'points': 0}
+== whole 53-4/8 12
+== whole 53-4/8 12 90
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+53-4/8 fields 43 even 46 letters 54 products by length {6: 18, 7: 12, 8: 2, 9: 175, 10: 165, 11: 308, 12: 2018} seconds 9
+   {'on': 35, 'miss': 5e-14, 'gauge': 6e-05, 'letters': 31, 'dead': 0, 'breaks': 25, 'proved': True, 'massless': 10, 'second': 28, 'size': 1.4e-13, 'order': 28, 'W': '1e-25', 'free': (10, [0.0008, 7e-05, 6e-05]), 'look': {'largest': 0.66, 'on': 35, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.5, 0.001, 1e-18, 6e-21, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 36, 'miss': 2e-14, 'gauge': 4e-05, 'letters': 32, 'dead': 0, 'breaks': 25, 'proved': True, 'massless': 10, 'second': 25, 'size': 3.8e-10, 'order': 26, 'W': '9e-33', 'free': (10, [0.005, 0.005, 6e-05]), 'look': {'largest': 0.72, 'on': 36, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.6, 0.05, 6e-18, 2e-19, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 36, 'miss': 1e-16, 'gauge': 7e-05, 'letters': 29, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 11, 'W': '9e-28', 'free': (10, [0.0003, 8e-07, 5e-07]), 'look': {'largest': 0.53, 'on': 36, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.09, 0.05, 5e-18, 1e-20, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 34, 'miss': 1e-14, 'gauge': 0.002, 'letters': 28, 'dead': 0, 'breaks': 31, 'proved': True, 'massless': 10, 'second': 33, 'size': 1.2e-18, 'order': 31, 'W': '3e-25', 'free': (10, [0.02, 1e-05, 1e-05]), 'look': {'largest': 0.66, 'on': 34, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.4, 0.002, 1e-17, 3e-21, 0.0], 'light': 3, 'check': 0.0}}
+   {'on': 36, 'miss': 2e-14, 'gauge': 0.0006, 'letters': 29, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 11, 'W': '2e-27', 'free': (10, [0.002, 0.002, 0.0001]), 'look': {'largest': 0.53, 'on': 36, 'joins': 2, 'extra': 0, 'eaten': [3, 3], 'masses': [0.1, 0.04, 5e-19, 3e-21, 0.0], 'light': 3, 'check': 0.0}}
+   {'products': {6: 18, 7: 12, 8: 2, 9: 175, 10: 165, 11: 308, 12: 2018}, 'starts': 9, 'solved': 5, 'fails': {'F': 4}, 'least': [1e-16, 1e-14, 2e-14, 2e-14], 'points': 5}
+
+#### log l5348
+== last 20 1e-6 1e-12 2 12 53-4/8 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+round 0 half products 764313 added {13: 5, 14: 8, 15: 23, 16: 21, 17: 9, 18: 9, 19: 22, 20: 2} miss before 5.8e-05 seconds 12
+   miss 6e-06 W 1.4e-07 {'on': 38, 'miss': 6e-06, 'gauge': 0.0005, 'letters': 34, 'dead': 0, 'breaks': 18, 'proved': True, 'massless': -1, 'second': 19, 'size': 5.6e-14, 'order': 26} largest 0.61 joins 2 extra 0 light 3 free (-22, [4e-07, 1e-07, 1e-07]) seconds 50
+round 1 half products 1091101 added {13: 18, 14: 14, 15: 1, 16: 9, 17: 23, 18: 9, 20: 2} miss before 1.8e-05 seconds 62
+   miss 1e-06 W 2.5e-09 {'on': 37, 'miss': 1e-06, 'gauge': 0.0004, 'letters': 33, 'dead': 0, 'breaks': 18, 'proved': True, 'massless': -1, 'second': 19, 'size': 3.4e-17, 'order': 26} largest 0.58 joins 2 extra 0 light 3 free (-22, [1e-08, 9e-09, 9e-09]) seconds 101
+
+#### log run7
+== points M68
+== points M68 100
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+lattice signs that do not close 0
+M68 types 39 done 39 with a point 2
+== wholes M68
+== wholes M68 8 12 150
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M68/48 fields 40 even 44 letters 37 products by length {6: 15, 7: 3, 8: 10} seconds 2
+   {'on': 23, 'miss': 1e-16, 'gauge': 0.0005, 'letters': 17, 'dead': 0, 'breaks': 27, 'proved': True, 'massless': 9, 'second': 36, 'size': 3.8e-13, 'order': 29, 'W': '2e-45', 'free': (7, [0.2, 0.1, 0.1]), 'look': {'largest': 0.65, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 0.008, 2e-19, 0.0, 0.0], 'light': 3, 'check': 0.0007}}
+   {'on': 24, 'miss': 5e-14, 'gauge': 1e-05, 'letters': 17, 'dead': 3, 'breaks': 29, 'proved': True, 'massless': 9, 'second': 40, 'size': 2.6e-19, 'order': 38, 'W': '4e-51', 'free': (7, [0.2, 0.09, 0.09]), 'look': {'largest': 0.74, 'on': 24, 'joins': 2, 'extra': 1, 'eaten': [3, 3], 'masses': [0.5, 0.2, 0.0002, 2e-17, 0.0], 'light': 2, 'check': 3e-05}}
+   {'on': 23, 'miss': 6e-14, 'gauge': 1e-05, 'letters': 19, 'dead': 0, 'breaks': 27, 'proved': True, 'massless': 9, 'second': 40, 'size': 1.9e-16, 'order': 29, 'W': '2e-54', 'free': (7, [0.2, 0.1, 0.1]), 'look': {'largest': 0.64, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 3], 'masses': [0.7, 0.2, 0.0002, 4e-19, 0.0], 'light': 2, 'check': 3e-05}}
+   {'on': 26, 'miss': 4e-14, 'gauge': 0.0006, 'letters': 21, 'dead': 1, 'breaks': 25, 'proved': True, 'massless': 9, 'second': 36, 'size': 3.6e-13, 'order': 29, 'W': '6e-54', 'free': (7, [0.2, 0.1, 0.1]), 'look': {'largest': 0.7, 'on': 26, 'joins': 2, 'extra': 1, 'eaten': [3, 3], 'masses': [0.7, 0.2, 0.01, 8e-18, 0.0], 'light': 2, 'check': 0.0009}}
+   {'on': 21, 'miss': 3e-14, 'gauge': 0.002, 'letters': 15, 'dead': 0, 'breaks': 36, 'proved': True, 'massless': 9, 'second': None, 'size': 6.4e-16, 'order': 40, 'W': '2e-51', 'free': (7, [0.2, 0.1, 0.1]), 'look': {'largest': 0.64, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 0.03, 6e-20, 0.0, 0.0], 'light': 3, 'check': 0.003}}
+   {'on': 21, 'miss': 6e-14, 'gauge': 2e-05, 'letters': 15, 'dead': 0, 'breaks': 38, 'proved': True, 'massless': 9, 'second': 40, 'size': 6e-20, 'order': 38, 'W': '7e-51', 'free': (7, [0.2, 0.09, 0.09]), 'look': {'largest': 0.74, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.5, 0.2, 0.0003, 6e-20, 0.0, 0.0], 'light': 3, 'check': 4e-05}}
+   {'on': 24, 'miss': 3e-14, 'gauge': 0.0002, 'letters': 18, 'dead': 0, 'breaks': 27, 'proved': True, 'massless': 10, 'second': 36, 'size': 1.2e-13, 'order': 29, 'W': '1e-36', 'free': (8, [0.2, 0.1, 0.1]), 'look': {'largest': 0.67, 'on': 24, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 0.003, 2e-19, 0.0, 0.0], 'light': 3, 'check': 0.0003}}
+   {'on': 24, 'miss': 1e-14, 'gauge': 5e-06, 'letters': 20, 'dead': 0, 'breaks': 27, 'proved': True, 'massless': 9, 'second': 40, 'size': 2e-17, 'order': 27, 'W': '3e-43', 'free': (7, [0.2, 0.1, 0.1]), 'look': {'largest': 0.69, 'on': 24, 'joins': 2, 'extra': 1, 'eaten': [2, 3], 'masses': [0.7, 0.2, 7e-05, 3e-19, 0.0], 'light': 2, 'check': 1e-05}}
+   {'on': 22, 'miss': 4e-14, 'gauge': 0.0003, 'letters': 16, 'dead': 0, 'breaks': 36, 'proved': True, 'massless': 9, 'second': 36, 'size': 1.5e-15, 'order': 36, 'W': '6e-52', 'free': (7, [0.2, 0.1, 0.1]), 'look': {'largest': 0.65, 'on': 22, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 0.004, 4e-20, 0.0, 0.0], 'light': 3, 'check': 0.0004}}
+   {'products': {6: 15, 7: 3, 8: 10}, 'starts': 9, 'solved': 9, 'fails': {}, 'least': [1e-16, 1e-14, 3e-14, 3e-14], 'points': 9}
+M68/57 fields 40 even 44 letters 39 products by length {6: 16, 7: 4, 8: 10} seconds 1
+   {'on': 23, 'miss': 4e-14, 'gauge': 2e-13, 'letters': 16, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '7e-26', 'free': (6, [0.1, 3e-07, 3e-07]), 'look': {'largest': 0.74, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.5, 0.2, 2e-18, 2e-20, 4e-21, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 23, 'miss': 9e-14, 'gauge': 5e-17, 'letters': 16, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '5e-34', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.73, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.5, 0.2, 2e-18, 1e-19, 9e-20, 0.0], 'light': 4, 'check': 2e-16}}
+   {'on': 21, 'miss': 3e-14, 'gauge': 6e-14, 'letters': 14, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '2e-28', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.7, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 2e-17, 7e-18, 2e-18, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 21, 'miss': 6e-14, 'gauge': 6e-14, 'letters': 14, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '1e-27', 'free': (6, [0.1, 6e-08, 6e-08]), 'look': {'largest': 0.72, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.5, 0.2, 7e-18, 4e-18, 2e-18, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 21, 'miss': 6e-14, 'gauge': 2e-12, 'letters': 14, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '5e-27', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.72, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 7e-18, 1e-18, 3e-19, 0.0], 'light': 4, 'check': 3e-16}}
+   {'on': 23, 'miss': 3e-14, 'gauge': 6e-14, 'letters': 16, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '1e-28', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.72, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.7, 0.2, 2e-17, 6e-18, 1e-18, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 21, 'miss': 3e-14, 'gauge': 2e-14, 'letters': 14, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '2e-31', 'free': (6, [0.1, 3e-07, 3e-07]), 'look': {'largest': 0.72, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 2e-17, 1e-17, 2e-18, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 23, 'miss': 1e-14, 'gauge': 2e-11, 'letters': 16, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '9e-25', 'free': (6, [0.1, 2e-07, 2e-07]), 'look': {'largest': 0.72, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 8e-18, 5e-18, 7e-19, 0.0], 'light': 4, 'check': 3e-16}}
+   {'on': 23, 'miss': 6e-14, 'gauge': 1e-14, 'letters': 16, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '2e-27', 'free': (6, [0.1, 3e-07, 3e-07]), 'look': {'largest': 0.74, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.5, 0.2, 2e-18, 2e-18, 4e-19, 0.0], 'light': 4, 'check': 3e-16}}
+   {'on': 24, 'miss': 8e-14, 'gauge': 7e-12, 'letters': 20, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 10, 'second': None, 'size': 7e-29, 'order': 39, 'W': '2e-26', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.71, 'on': 24, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 7e-18, 5e-18, 1e-18, 0.0], 'light': 4, 'check': 3e-16}}
+   {'on': 23, 'miss': 4e-14, 'gauge': 2e-13, 'letters': 16, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '6e-28', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.73, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.7, 0.2, 1e-17, 2e-18, 1e-18, 0.0], 'light': 4, 'check': 3e-16}}
+   {'on': 24, 'miss': 3e-14, 'gauge': 4e-14, 'letters': 20, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 10, 'second': None, 'size': 1.1e-23, 'order': 39, 'W': '2e-29', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.71, 'on': 24, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 1e-17, 2e-18, 1e-18, 0.0], 'light': 4, 'check': 2e-16}}
+   {'on': 21, 'miss': 2e-14, 'gauge': 3e-12, 'letters': 14, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '9e-25', 'free': (6, [0.09, 2e-07, 2e-07]), 'look': {'largest': 0.73, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.5, 0.2, 5e-18, 1e-18, 4e-19, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 22, 'miss': 4e-14, 'gauge': 3e-15, 'letters': 15, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '8e-32', 'free': (6, [0.1, 3e-07, 3e-07]), 'look': {'largest': 0.73, 'on': 22, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.7, 0.2, 5e-18, 1e-18, 3e-19, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 21, 'miss': 3e-14, 'gauge': 1e-15, 'letters': 14, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 10, 'W': '4e-30', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.72, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 2e-17, 6e-18, 7e-19, 0.0], 'light': 4, 'check': 3e-16}}
+   {'on': 24, 'miss': 6e-14, 'gauge': 2e-11, 'letters': 20, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 10, 'second': None, 'size': 3.4e-17, 'order': 35, 'W': '8e-26', 'free': (5, [3e-08, 3e-08, 1e-10]), 'look': {'largest': 0.73, 'on': 24, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.7, 0.2, 1e-17, 3e-18, 1e-18, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 24, 'miss': 3e-14, 'gauge': 4e-13, 'letters': 20, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 10, 'second': None, 'size': 1e-26, 'order': 35, 'W': '7e-28', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.72, 'on': 24, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 8e-18, 4e-18, 2e-18, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 21, 'miss': 3e-14, 'gauge': 1e-14, 'letters': 14, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '8e-28', 'free': (6, [0.09, 1e-07, 1e-07]), 'look': {'largest': 0.74, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.5, 0.2, 4e-18, 1e-19, 3e-20, 0.0], 'light': 4, 'check': 4e-16}}
+   {'on': 23, 'miss': 1e-14, 'gauge': 1e-14, 'letters': 19, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 8, 'second': None, 'size': 3.2e-19, 'order': 35, 'W': '4e-31', 'free': (6, [0.1, 1e-07, 1e-07]), 'look': {'largest': 0.73, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.7, 0.2, 8e-18, 7e-18, 2e-18, 0.0], 'light': 4, 'check': 5e-16}}
+   {'on': 23, 'miss': 4e-14, 'gauge': 2e-14, 'letters': 19, 'dead': 0, 'breaks': 35, 'proved': True, 'massless': 10, 'second': None, 'size': 2.4e-21, 'order': 39, 'W': '7e-29', 'free': (6, [0.1, 2e-08, 2e-08]), 'look': {'largest': 0.73, 'on': 23, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.7, 0.2, 1e-17, 7e-18, 2e-18, 0.0], 'light': 4, 'check': 5e-16}}
+   {'on': 21, 'miss': 2e-14, 'gauge': 2e-14, 'letters': 14, 'dead': 0, 'breaks': None, 'proved': True, 'massless': 8, 'W': '1e-34', 'free': (6, [0.1, 3e-07, 3e-07]), 'look': {'largest': 0.72, 'on': 21, 'joins': 2, 'extra': 1, 'eaten': [2, 2], 'masses': [0.6, 0.2, 2e-17, 1e-17, 1e-18, 0.0], 'light': 4, 'check': 3e-16}}
+   {'products': {6: 16, 7: 4, 8: 10}, 'starts': 21, 'solved': 21, 'fails': {}, 'least': [1e-14, 1e-14, 2e-14, 2e-14], 'points': 21}
+
+#### log t2
+## M68/48 0
+== last 24 1e-6 1e-13 2 8 M68/48 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+round 0 half products 972081 added {9: 2, 10: 1, 12: 7, 13: 1, 15: 1, 16: 3, 18: 4, 20: 1, 21: 11, 22: 13, 23: 10, 24: 13} miss before 2.9e-02 seconds 7
+   miss 4e-03 W 2.7e-09 {'on': 25, 'miss': 0.004, 'gauge': 0.02, 'letters': 23, 'dead': 0, 'breaks': 27, 'proved': True, 'massless': 1, 'second': 40, 'size': 4.9e-23, 'order': 33} largest 0.63 joins 2 extra 1 light 4 free (-8, [2e-08, 1e-08, 7e-09]) seconds 11
+round 1 half products 728966 added {9: 1, 10: 5, 11: 1, 12: 11, 14: 3, 15: 4, 16: 7, 18: 10, 20: 2, 21: 2, 23: 4} miss before 2.6e-02 seconds 15
+   miss 9e-05 W 8.0e-08 {'on': 22, 'miss': 9e-05, 'gauge': 0.001, 'letters': 16, 'dead': 0, 'breaks': 27, 'proved': True, 'massless': 1, 'second': 36, 'size': 3.7e-17, 'order': 36} largest 0.74 joins 2 extra 1 light 4 free (-8, [7e-07, 4e-07, 2e-08]) seconds 18
+## 53-4/8 1
+== last 20 1e-6 1e-12 2 12 53-4/8 1
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+round 0 half products 1365943 added {13: 5, 14: 9, 15: 24, 16: 23, 17: 9, 18: 9, 19: 43, 20: 6} miss before 5.5e-04 seconds 14
+   miss 3e-05 W 1.2e-07 {'on': 34, 'miss': 3e-05, 'gauge': 0.001, 'letters': 30, 'dead': 0, 'breaks': 12, 'proved': True, 'massless': 0, 'second': 13, 'size': 1.2e-07, 'order': 13} largest 0.64 joins 2 extra 0 light 3 free (-21, [6e-09, 2e-09, 2e-09]) seconds 51
+round 1 half products 860097 added {13: 1, 14: 4, 15: 1, 16: 9, 17: 1, 18: 6, 19: 1, 20: 1} miss before 3.2e-05 seconds 61
+   miss 5e-06 W 5.3e-10 {'on': 31, 'miss': 5e-06, 'gauge': 0.002, 'letters': 28, 'dead': 0, 'breaks': 18, 'proved': True, 'massless': 0, 'second': 18, 'size': 2.5e-17, 'order': 26} largest 0.61 joins 2 extra 0 light 5 free (-21, [7e-09, 4e-09, 2e-09]) seconds 97
+## M68 whole 12
+== whole M68/48 12 60
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M68/48 fields 40 even 44 letters 62 products by length {6: 15, 7: 3, 8: 10, 9: 121, 10: 83, 11: 279, 12: 1775} seconds 6
+   {'products': {6: 15, 7: 3, 8: 10, 9: 121, 10: 83, 11: 279, 12: 1775}, 'starts': 4, 'solved': 0, 'fails': {'D': 4}, 'least': [0.008, 0.008, 0.008, 0.009], 'points': 0}
+
+#### log phases
+== phases
+twice the weight of the twisted fields [0.2222, 0.2222, 0.2222] (2/9) ; sum of the three momenta 0.0 ; difference of two, in roots [-0.667, -0.333]
+phase of the turn on each class, in turns [0.2222, -0.1111, -0.1111] = 2/9, -1/9, -1/9
+products of one plane allowed by the rule, up to eight fields 230 ; not invariant under the turn with those phases 0 ; not invariant if the three phases were equal 132

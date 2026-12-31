@@ -12134,3 +12134,298 @@ def test_r17313_r17503_integration_107() -> None:
     leptons = sorted(mass(lepton, e, hd, x) for x in ((1, 2, 0), (2, 1, 0)))
     assert ups[0] < 1e-12 > downs[0] and math.isclose(ups[1], 3) and math.isclose(downs[1], 3)
     assert math.isclose(leptons[0] / leptons[1], 1 / math.sqrt(3))
+
+
+def test_r17447_r17558_integration_108() -> None:
+    """Integration 108: one force and a constant, the two labels, bottom over tau, 5 - 2 string."""
+    import cmath
+    import json
+    import math
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17514: W = W0 + P e^{-aS}, K = -ln(S + Sbar) + |phi|^2; both F conditions at the closed point
+    n, power, s = 3, 12.0, 0.7
+    a, x = power / s, math.sqrt(n / (2 * power))
+    wave = x**n * math.exp(-power)
+    w = -2 * power * wave
+    assert math.isclose(-a * wave - w / (2 * s), 0, abs_tol=1e-15)
+    assert math.isclose(n * wave / x + x * w, 0, abs_tol=1e-15)
+    assert math.isclose(w - wave, -(1 + 2 * power) * wave)  # the constant
+    # R17515 and R17558: a s = pi x / 4, and the long product
+    assert math.isclose(math.pi * 20 / 4, 15.7, abs_tol=0.05)
+    assert 6e-6 < 0.37**12 < 8e-6 and (26 + 10) / 4 == 9
+
+    # R17489 to R17496 and R17507 to R17512
+    half = text("build_half6.txt")
+    assert "send it to its inverse up to the first turn: 9" in half
+    locks = re.findall(r"lock \d+ separation of colour and weak (\d+) .*hypercharge: (\d+)", half)
+    assert len(locks) == 54 and sum(x[1] != "0" for x in locks) == 18
+    assert all(x[0] == "0" for x in locks if x[1] != "0")
+    assert "level matched 512" in half and "odd net number of Q 0" in half and 3 * 512 == 1536
+    pairs = half.split("== two_forces 70 SU(3)xSU(4)")[1].split("==")[0]
+    shared = [int(x) for x in re.findall(r"two hidden charges (\d+)", pairs)]
+    assert len(shared) == 16 and (min(shared), max(shared)) == (18, 24)
+    four = half.split("== two_forces 53 SU(4)")[1].split("==")[0]
+    assert re.findall(r"SU\(4\): (\d+) (\d+) (\d+) (\d+);", four) == [
+        ("12", "0", "0", "0"),
+        ("12", "0", "0", "0"),
+        ("24", "0", "0", "0"),
+        ("24", "0", "0", "0"),
+    ]
+    # R17547, R17552 to R17557
+    su4 = text("build_su4.txt")
+    assert "closed charges 1566 1566 ; allowed 1224 1224 ; the same term by term True" in su4
+    proved = {
+        k: [tuple(map(int, x)) for x in re.findall(r"\((\d+), (\d+)\)$", b, re.M)]
+        for k, b in re.findall(r"== heavy (M6\d) \d+\n(.*?)(?=\n== )", su4, re.S)
+    }
+    assert min(x[1] for x in proved["M66"]) == 14 and min(x[1] for x in proved["M67"]) == 13
+    assert "((0, 1), 1.1): 32" in su4 and "((0, 1), 0.37): 16" in su4
+    misses = [float(x) for x in re.findall(r"size free, miss (\d+\.\d+)", su4)]
+    assert len(misses) == 3 and 67 < min(misses) < max(misses) < 71
+    assert len(json.loads(text("build_su4_points.json"))["A"]["fields"]) == 14
+
+    # R17517, R17523 to R17526: the two labels
+    near, labels = text("build_lr10.txt"), text("build_wr.txt")
+    assert "(True, True, True): 462" in near and 3 * 1953 == 5859
+    assert len(json.loads(text("build_lr10.json"))) == 23
+    assert "lr10 {'label 1 is chiral': 23}" in labels and "scalars: labels s {0: 222}" in labels
+    assert "n138 {'label 1 is balanced': 11}" in labels
+    old = dict(re.findall(r"nosusytop (\d+) \| s = 1: (\{.*\})", labels))
+    assert len(old) == 18 and [k for k, v in old.items() if v == "{}"] == [
+        "7",
+        "8",
+        "14",
+        "15",
+        "16",
+        "17",
+    ]
+    rows = re.findall(r"phases 0, 1, 2: \[\((\d), (-?\d)\), \((\d), .*?\), \((\d), .*?\)\]", labels)
+    assert len(rows) == 23 and all(r[0] == "0" and -int(r[1]) == int(r[2]) for r in rows)
+    assert 144 + 246 + 72 == 462
+
+    # R17447, R17450, R17451, R17455
+    btau = text("build_btau.txt")
+    needed = [float(x) for x in re.findall(r"central .*y_b/y_tau (\d\.\d+)", btau)]
+    assert [round(x, 3) for x in needed] == [0.754, 0.717]
+    lam = 3.1611
+    assert math.isclose(math.sqrt(2) * lam, 4.4705, abs_tol=1e-3)
+    assert math.isclose(math.sqrt(2) * lam**3, 44.67, abs_tol=0.02)
+    assert [round(x / 4.186 - 1, 2) for x in (5.32, 5.56)] == [0.27, 0.33]
+    # R17538, R17544, R17545
+    points = json.loads(text("build_btau_mix_points.json"))
+    assert [len(p["on_field"]) for p in points] == [27, 26]
+    assert all(p["sets_on"] == [[179, 208, 253]] for p in points)
+    mix = text("build_btau_mix.txt")
+    blow = re.findall(r"m_S 1e\+06 point (\w), estimated .*reaches (\S+) GeV BLOWS UP", mix)
+    assert blow == [("A", "3.7e+14"), ("B", "7.5e+12")]
+    assert len(re.findall(r"none lighter than 1e\+14 +reaches \S+ GeV BLOWS UP", mix)) == 4
+    safe = re.findall(r"than 1e\+15 +reaches 5\.2e\+17 GeV \|.*needed y_b/y_tau (\S+)", mix)
+    assert len(safe) == 4 and all(0.71 < float(x) < 0.74 for x in safe)
+
+    # R17470 to R17474
+    five = text("build_five2.txt")
+    seen = five.split("stat 40 1 dflat")[1].split("==")[0]
+    count = {0: 0, 2: 0}
+    for many, k in re.findall(r"(\d+) \('up values (\d)'", seen):
+        count[int(k)] += int(many)
+    assert count == {0: 2, 2: 34}
+    assert "7 ('up values 1', 'light Hu 1', 'light triplets 1'" in five
+    turn = cmath.exp(2j * math.pi / 3)
+    assert math.isclose(abs(1 - turn), abs(1 - turn**2)) and math.isclose(abs(1 - turn), 3**0.5)
+
+
+def test_r17531_r17690_integration_109() -> None:
+    """Integration 109: no superpartners against the forces, the lifted brake, the two trios."""
+    import itertools
+    import json
+    import math
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17631: three phases of order three that add to zero leave three, one or none of a trio
+    kept = {p.count(0) for p in itertools.product(range(3), repeat=3) if sum(p) % 3 == 0}
+    assert kept == {0, 1, 3}
+    six = text("build_sixthree.txt")
+    trios = six.split("== fifteen")[1].split("==")[0]
+    assert (
+        len(re.findall(r"15 15 15 allowed: \[\]", trios)) == 4
+    )  # M68 and the three other daughters
+    # R17573: three fields of one class put 0 in the plane that stays still
+    lost = re.findall(r"^(\S+) closed charges:.*'one still plane'\): (\d+)", six, re.M)
+    assert dict(lost) == {
+        "M65": "171",
+        "53-1": "81",
+        "M68": "81",
+        "53-4": "81",
+        "53-5": "81",
+        "70-0": "81",
+    }
+    # R17574 to R17576
+    table = six.split("== table")[1].split("==")[0]
+    for name in ("53-5", "53-4", "53-1"):
+        row = re.search(rf"^{name} types.*without mass \{{(\d+):", table, re.M)
+        assert row and int(row[1]) == 2
+    assert "octet 6e-10" in six and "sum [27.2, 25.2, 32.5]" in six
+
+    # R17611 to R17617: masses of the brake
+    a, n = 31.4, 3
+    m = a + n + n / a
+    brake = text("build_brake.txt")
+    first_case = json.loads(next(x for x in brake.splitlines() if x.startswith("{")))
+    assert first_case["A"] == a and sum(first_case["n"]) == n
+    for got, want in zip(first_case["formula"], (m * m - m - 2, m * m + m - 2), strict=True):
+        assert math.isclose(got, want, rel_tol=1e-12)
+    assert math.isclose(first_case["masses^2"][5], m * m - m - 2, rel_tol=1e-6)
+    lift = [
+        json.loads(x)
+        for x in brake.split("== lift")[1].split("==")[0].splitlines()
+        if x.startswith("{")
+    ]
+    neutral = [x for x in lift if x["lift"] == "field Z of charge 0"]
+    assert len(neutral) == 5 and all(0.003 < x["shift of s"] < 0.011 for x in neutral)
+    assert all(
+        math.isclose(-2 * x["shift of sizes"][0], x["shift of s"], rel_tol=0.02)
+        for x in neutral[:4]
+    )
+    assert "0.368 sqrt(T)" in brake
+
+    # R17630 and the states of the withdrawn point of M68
+    import tomllib
+
+    registry = tomllib.loads(
+        (data.parents[2] / "results/registry.toml").read_text(encoding="utf-8")
+    )
+    state = {x["id"]: x["state"] for x in registry["result"]}
+    fallen = (17566, 17567, 17568, 17570, 17626, 17627, 17628, 17629)
+    assert all(state[f"R{i}"] == "refuted" for i in fallen)
+    assert all(state[f"R{i}"] == "superseded" for i in (17563, 17580, 17660))
+
+    # R17531, R17577: depth of the blocks, 72 asked in each door
+    deep = text("build_deep.txt")
+    found = re.search(r"depth of the blocks in the doors w, wt, wtt: (\[\[.*?\]\])", deep)
+    assert found
+    blocks = json.loads(found[1])
+    assert [sum(x) for x in zip(*blocks, strict=True)] == [84, 84, 84]
+    assert "{20: 111, 22: 69, 24: 36, 26: 21, 28: 10, 30: 2, 32: 6, 36: 1}" in deep
+    # R17582: terms admitted wrongly
+    color = text("build_color.txt")
+    pattern = r"'kept'\): (\d+), \('old rule', 'momentum lost'\): (\d+)"
+    counts = [tuple(map(int, x)) for x in re.findall(pattern, color)]
+    assert [sum(x) for x in zip(*counts, strict=True)] == [8578, 252]
+
+    # R17665, R17670, R17667: the forces of D17, margin 1 written before
+    tie = text("build_tie6.txt")
+    first = tie.split("## tie\n")[1].split("## charge")[0]
+    miss = {e: float(x) for e, x in re.findall(r"^  e (\S+): rest.*?off (\S+) ", first, re.M)}
+    assert miss["0.17"] == 4.7 and min(miss.values()) > 1
+    second = tie.split("## tied")[1].split("## proton")[0]
+    assert re.findall(r"^  e 0\.17 n \d: .*off (\S+) ", second, re.M) == ["+3.8", "+3.4"]
+    assert "(4, True): 28, (5, True): 20, (7, True): 4" in tie and 28 + 20 + 4 == 52
+
+    # R17684, R17687: the gate and the eight vacua of D18
+    few = text("build_few2.txt")
+    gate = re.findall(r"^  ([+-]\d+\.\d) (low|PASS|no) ", few, re.M)
+    assert [sum(k == w for _, k in gate) for w in ("PASS", "low", "no")] == [5, 5, 15]
+    off = [float(x) for x in re.findall(r"^   e: \{.*0\.17: '(\S+) ", few, re.M)]
+    assert len(off) == 8 and (min(off), max(off)) == (-9.8, -3.7)
+
+
+def test_r17632_r17735_integration_110() -> None:
+    """Integration 110: M70 and its right-handed SU(3), the constant, D19, the cost rule."""
+    import json
+    import math
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17636: the products that make the proton decay are absent at any order
+    trio, two = text("build_trio.txt"), text("build_m70two.txt")
+    decay = trio.split("== proton 3 48")[1].split("==")[0]
+    for name in ("Dc u d", "Dc Q L", "D Q Q"):
+        assert re.search(rf"{name} least orders \{{'none': \d+\}}", decay)
+    # R17634: both trios whole in M70 (content 3)
+    row = next(x for x in trio.splitlines() if x.startswith("content 3 ; 15s"))
+    assert "15 15 15 allowed 2" in row and row.count(":U") == 3 and row.count(":t") == 3
+
+    # R17644: S and the neutrinos have first weights of one sign: no positive sum is zero
+    weights = re.search(r"weights of those \{(.*?)\} ;", two)
+    assert weights
+    first = [float(x) for x in re.findall(r"\((-?[\d.]+), ", weights[1])]
+    assert len(first) == 2 and min(first) > 0
+    assert "bosons (6 = one unit) [0, 6, -6, 6, -6, 0]" in two
+    # R17700: four bosons of hypercharge one move b_1 by 36/5 below the string
+    miss = re.search(r"1/alpha 12.0, broken at 1e\+07 GeV: hypercharge misses by ([\d.]+)", two)
+    assert miss and float(miss[1]) == 28.7
+    assert abs(36 / 5 * math.log(10) / (2 * math.pi) - (31.4 - 26.1) / 2) < 0.05
+    # R17704: every stored point of M69 leaves a whole force that touches our charges
+    left = re.findall(r"^M69 53-5 \d \d \{\((\d), True\): 1\}", two, re.M)
+    assert sorted(left) == ["2"] * 5 + ["6"] * 3
+    # R17705: allowed products of M70 come in multiples of three fields
+    assert "products 3: 128, 4: 0, 5: 0, 6: 24432" in two
+
+    # R17652: W = X (a - b) + a^6 + c b^9 has W = a^6 / 3 at F = 0; without b^9 only a = 0
+    c = 1.3
+    a = math.copysign(abs(2 / (3 * c)) ** (1 / 3), -1)
+    x = -6 * a**5  # dW/da = 0
+    assert abs(-x + 9 * c * a**8) < 1e-12  # dW/db = 0 at a = b
+    assert abs(a**6 + c * a**9 - a**6 / 3) < 1e-12
+    # R17654: the phases of the three classes are allowed by every product, equal ones are not
+    phases = text("build_const.txt").split("== phases")[1]
+    assert "allowed by the rule, up to eight fields 230" in phases
+    assert "with those phases 0" in phases and "equal 132" in phases
+
+    # R17680 to R17682: one point of 63, twelve with the share free, and the cost rule
+    table = json.loads(text("build_m70test.json"))
+    below = table["below"]
+
+    def passes(r: dict) -> bool:
+        return bool(r["top_ok"] and r["higgs"] and r["sure"] and r["brake"])
+
+    points = {k: v for k, v in table.items() if re.fullmatch(r"1e\+0[678] \d 1e\+\d\d", k)}
+    assert len(points) == 63
+    assert [k for k, v in points.items() if v and passes(v)] == ["1e+08 0 1e+16"]
+    wide = {k: v for k, v in below.items() if passes(v)}
+    assert len(wide) == 12 and all(k.startswith("1e+08") for k in wide)
+    groups = [n for v in wide.values() for n in v["brake"]]
+    assert (groups.count(2), groups.count(3), groups.count(4)) == (2, 9, 1)
+    assert abs(math.log(10) / (2 * math.pi) - 0.37) < 0.005
+    cost = {2: [], 3: []}  # type: dict[int, list[float]]
+    for k, v in (points | below).items():
+        n, mass = int(k.split()[1]), float(k.split()[2])
+        if v and k.startswith("1e+08") and n:
+            for group in v["brake"]:
+                if group in cost:
+                    cost[group].append(n * math.log10(5e17 / mass))
+    assert 5.5 < min(cost[3]) and max(cost[3]) < 16
+    assert 25 < min(cost[2]) and max(cost[2]) < 31
+
+    # R17691: a ten opens as (6) of matter with a scalar Higgs exactly when d.h = 1/2
+    for phase, matter, scalar in ((0.5, "6", "22"), (0.0, "22", "6")):
+        half = {"6": phase % 1, "22": (phase + 0.5) % 1}
+        assert half[matter] == 0.5 and half[scalar] == 0
+    # R17710 to R17712: the window by content and the test with the exact orders
+    ten = text("build_ten.txt")
+    gate = ten.split("## gate3")[1].split("## forces")[0]
+    rows = re.findall(r"^\d (\d+) \d \| \(6\) (\d+) \|.*5: (\S+)", gate, re.M)
+    assert len(rows) == 18
+    near = [n for n, _, off in rows if off != "none" and abs(float(off)) <= 1]
+    assert near == ["393"]
+    exact = ten.split("## forces19")[1].split("## look19")[0]
+    offs = [float(v) for v in re.findall(r"all on, \(6\) at 3, 3, 5, 5: (\+[\d.]+)", exact)]
+    assert min(offs) > 5 and "e 0.17: all on, (6) at 3, 3, 5, 5: +7.7" in exact

@@ -538,6 +538,8 @@ def vacuum(path, which, cubic=1, limit=12):
             u = [x for x in (a, b, c) if U[x]]
             if ((s.sec[a] + s.sec[b] + s.sec[c]) % 3).any() or len(u) == 3 and len({s.ph[x, 1] for x in u}) < 3:
                 continue
+            if not u and s.nm[a] != "t" and len({s.nm[x] for x in (a, b, c)}) == 1:
+                continue                                                 # 31 Dec 2026: three fields of one class leave its still plane without right-moving momentum
             if len(u) == 1 and s.sec[next(x for x in (a, b, c) if not U[x])] @ s.ph[u[0]] % 3:
                 continue                                                 # a field of a plane joins a class only if the class leaves that plane still
             out.append(c)

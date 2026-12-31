@@ -1,0 +1,525 @@
+== turns
+W(E6) 51840 ; commute with the turn (1,1,1)/3: 648 ; of order two among them 9 with trace {-2: 9}
+   of those, commute with (0,1,2)/3 too: 0 ; send it to its inverse up to the first turn: 9
+   det(1 - t) = 27 is odd: no translation of order two of the right side is fixed by t
+== half_turn
+forces SU(6) commute with colour and weak; its symmetries 720 ; keep V1 36 ; keep the hypercharge 120 ; both 12
+   lock 0 separation of colour and weak 0 ; invert V2 up to V1: 18 ; and keep the hypercharge: 6
+   lock 1 separation of colour and weak 0 ; invert V2 up to V1: 18 ; and keep the hypercharge: 6
+   lock 2 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 3 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 4 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 5 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 6 separation of colour and weak 1 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 7 separation of colour and weak 1 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 8 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 9 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 10 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 11 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 12 separation of colour and weak 2 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 13 separation of colour and weak 2 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 14 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 15 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 16 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 17 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 18 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 19 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 20 separation of colour and weak 2 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 21 separation of colour and weak 2 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 22 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 23 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 24 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 25 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 26 separation of colour and weak 0 ; invert V2 up to V1: 18 ; and keep the hypercharge: 6
+   lock 27 separation of colour and weak 0 ; invert V2 up to V1: 18 ; and keep the hypercharge: 6
+   lock 28 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 29 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 30 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 31 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 32 separation of colour and weak 1 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 33 separation of colour and weak 1 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 34 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 35 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 36 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 37 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 38 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 39 separation of colour and weak 1 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 40 separation of colour and weak 1 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 41 separation of colour and weak 1 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 42 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 43 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 44 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 45 separation of colour and weak 2 ; invert V2 up to V1: 3 ; and keep the hypercharge: 0
+   lock 46 separation of colour and weak 2 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 47 separation of colour and weak 2 ; invert V2 up to V1: 0 ; and keep the hypercharge: 0
+   lock 48 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 49 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 50 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 51 separation of colour and weak 0 ; invert V2 up to V1: 3 ; and keep the hypercharge: 3
+   lock 52 separation of colour and weak 0 ; invert V2 up to V1: 18 ; and keep the hypercharge: 6
+   lock 53 separation of colour and weak 0 ; invert V2 up to V1: 18 ; and keep the hypercharge: 6
+== halves
+M65 and content 24 SU(6)
+  phase 0 net (Q,u,d,L,e) (3, 3, 3, 3, 3) {'U': {'1': (3, 3, 3, 3, 3)}, 't': {'1': (3, 3, 3, 3, 3)}, 'w': {'1+2': (-1, -1, -1, -1, -1)}, 'wt': {'1+2': (-1, -1, -1, -1, -1)}, 'wtt': {'1+2': (-1, -1, -1, -1, -1)}}
+  phase 1 net (Q,u,d,L,e) (12, 12, 12, 12, 12) {'U': {'1': (3, 3, 3, 3, 3)}, 't': {'1': (3, 3, 3, 3, 3)}, 'w': {'1+2': (2, 2, 2, 2, 2)}, 'wt': {'1+2': (2, 2, 2, 2, 2)}, 'wtt': {'1+2': (2, 2, 2, 2, 2)}}
+  phase 2 net (Q,u,d,L,e) (3, 3, 3, 3, 3) {'U': {'1': (3, 3, 3, 3, 3)}, 't': {'1': (3, 3, 3, 3, 3)}, 'w': {'1+2': (-1, -1, -1, -1, -1)}, 'wt': {'1+2': (-1, -1, -1, -1, -1)}, 'wtt': {'1+2': (-1, -1, -1, -1, -1)}}
+SO(8) x SU(3) sister SO(8) x SU(3)
+  phase 0 net (Q,u,d,L,e) (6, 6, 6, 6, 6) {'U': {'1': (3, 3, 3, 3, 3)}, 't': {'1': (3, 3, 3, 3, 3)}, 'w': {'1+2': (-1, -1, -1, -1, -1)}, 'wt': {'1+2': (-1, -1, -1, -1, -1)}, 'wtt': {'1+2': (2, 2, 2, 2, 2)}}
+  phase 1 net (Q,u,d,L,e) (6, 6, 6, 6, 6) {'U': {'1': (3, 3, 3, 3, 3)}, 't': {'1': (3, 3, 3, 3, 3)}, 'w': {'1+2': (2, 2, 2, 2, 2)}, 'wt': {'1+2': (-1, -1, -1, -1, -1)}, 'wtt': {'1+2': (-1, -1, -1, -1, -1)}}
+  phase 2 net (Q,u,d,L,e) (6, 6, 6, 6, 6) {'U': {'1': (3, 3, 3, 3, 3)}, 't': {'1': (3, 3, 3, 3, 3)}, 'w': {'1+2': (-1, -1, -1, -1, -1)}, 'wt': {'1+2': (2, 2, 2, 2, 2)}, 'wtt': {'1+2': (-1, -1, -1, -1, -1)}}
+== shifts
+hidden forces kept SO(8) x SU(3) ; independent conditions 12 ; shifts of order two that keep all of it whole 1024
+level matched 512 ; colour cubed or universality violated 0 ; hypercharge anomalous 618 ; three families 0 seconds 6
+cases with an odd net number of Q 0
+(net (Q,u,d,L,e), (joins colour, joins weak), hypercharge healthy): cases
+   81 ((0, 0, 0, 0, 0), (True, True), True) one: 0000101101 phase 0
+   78 ((6, 6, 6, 6, 6), (True, True), True) one: 0000000000 phase 0
+   48 ((4, 4, 4, 4, 4), (False, True), True) one: 0001110011 phase 1
+   45 ((2, 2, 2, 2, 2), (False, True), True) one: 0001011101 phase 1
+   45 ((2, 2, 2, 2, 2), (True, True), True) one: 0001110011 phase 0
+   36 ((4, 2, 2, 4, 2), (False, True), True) one: 0001000010 phase 1
+   36 ((4, 2, 2, 4, 2), (False, True), False) one: 0001001010 phase 1
+   36 ((2, 2, 2, 2, 2), (False, True), False) one: 0101000011 phase 1
+   30 ((-6, -6, -6, -6, -6), (True, True), True) one: 1000000000 phase 0
+   24 ((6, 6, -6, -6, 6), (True, True), True) one: 0000100010 phase 0
+   24 ((0, 6, -6, 12, 6), (True, True), False) one: 0100100011 phase 0
+   24 ((2, 2, 2, 2, 2), (True, True), False) one: 1001000010 phase 0
+   24 ((0, 2, 2, 0, 2), (True, True), True) one: 1001000010 phase 2
+   24 ((0, 2, 2, 0, 2), (True, True), False) one: 1001010010 phase 2
+   24 ((6, 0, 0, 6, 0), (True, True), True) one: 1100000101 phase 0
+   24 ((4, 0, 0, 4, 0), (True, True), True) one: 1101000000 phase 0
+   24 ((4, 2, 2, 4, 2), (True, False), True) one: 1101000000 phase 2
+   24 ((4, 2, 2, 4, 2), (True, True), False) one: 1101000011 phase 0
+   24 ((6, 2, 2, 6, 2), (True, True), True) one: 1101000011 phase 2
+   24 ((4, 2, 2, 4, 2), (True, True), True) one: 1101001011 phase 0
+   24 ((6, 2, 2, 6, 2), (True, True), False) one: 1101001011 phase 2
+   18 ((4, 4, 4, 4, 4), (True, False), True) one: 0000001011 phase 1
+   18 ((2, 4, 4, 2, 4), (False, True), True) one: 0001000100 phase 1
+   18 ((2, 4, 4, 2, 4), (False, True), False) one: 0001001100 phase 1
+   18 ((2, 2, 2, 2, 2), (True, False), True) one: 0001001101 phase 2
+   15 ((4, 8, 0, 12, 0), (True, True), False) one: 0001111011 phase 0
+   12 ((6, 6, 6, 6, 6), (True, False), True) one: 0000000001 phase 0
+   12 ((6, 6, -6, -6, 6), (True, False), True) one: 0000100100 phase 0
+   12 ((4, 6, 6, 4, 6), (True, True), True) one: 0001000010 phase 0
+   12 ((4, 4, 4, 4, 4), (True, True), True) one: 0001000100 phase 0
+   12 ((4, 6, 6, 4, 6), (True, True), False) one: 0001001010 phase 0
+   12 ((4, 4, 4, 4, 4), (True, False), False) one: 0001010010 phase 2
+   12 ((4, 8, 8, 4, 7), (True, True), True) one: 0001010101 phase 0
+   12 ((0, 6, 6, 0, 6), (True, False), True) one: 0100000101 phase 0
+   12 ((2, 4, 4, 2, 4), (True, True), True) one: 0101000000 phase 0
+   12 ((0, 4, 4, 0, 4), (True, True), True) one: 0101000000 phase 2
+   12 ((2, 6, 6, 2, 6), (True, True), True) one: 0101000011 phase 0
+   12 ((2, 4, 4, 2, 4), (True, False), False) one: 0101000011 phase 2
+   12 ((2, 6, 6, 2, 6), (True, True), False) one: 0101001011 phase 0
+   12 ((2, 4, 4, 2, 4), (True, False), True) one: 0101001011 phase 2
+   12 ((4, 4, 0, 8, 4), (False, True), False) one: 0101100101 phase 1
+   12 ((0, 4, 0, 12, 4), (True, True), False) one: 0101100101 phase 2
+   12 ((0, 0, 0, 0, 0), (True, True), False) one: 1000001001 phase 1
+   12 ((2, 0, 0, 2, 0), (True, True), True) one: 1001000100 phase 0
+   12 ((2, 2, 2, 2, 2), (True, False), False) one: 1001000100 phase 2
+   12 ((2, 0, 0, 2, 0), (True, True), False) one: 1001010100 phase 0
+   12 ((12, 0, 0, 12, 3), (True, True), True) one: 1100001010 phase 1
+   9 ((4, 0, 8, -4, 8), (True, True), False) one: 0001001101 phase 0
+   9 ((6, 10, 2, 14, 2), (False, True), False) one: 0001001101 phase 1
+   9 ((4, 4, 0, 8, 4), (True, True), False) one: 0001100001 phase 0
+   9 ((6, 4, 0, -6, 4), (True, True), False) one: 0001100001 phase 2
+   9 ((4, 4, -4, -4, 4), (True, True), True) one: 0001100011 phase 2
+   9 ((4, 0, 0, 4, 1), (True, True), True) one: 0001101000 phase 0
+   9 ((6, 2, 2, 6, 3), (True, False), True) one: 0001110000 phase 2
+   9 ((4, 4, 12, -4, 11), (True, True), False) one: 0001111011 phase 1
+   9 ((0, 6, -6, 12, 6), (True, False), False) one: 0100101000 phase 0
+   9 ((2, 6, 6, 2, 5), (True, True), True) one: 0101000001 phase 1
+   9 ((0, 4, -4, 8, -4), (True, True), False) one: 0101001001 phase 2
+   9 ((2, 4, 0, -2, 4), (True, True), False) one: 0101100101 phase 0
+   9 ((2, 10, -6, 18, -6), (True, True), False) one: 0101101010 phase 2
+   6 ((12, 8, 8, 12, 9), (True, False), True) one: 0000001011 phase 0
+   6 ((8, 12, 12, 8, 11), (True, False), True) one: 0000001011 phase 2
+   6 ((6, 4, 4, 6, 4), (True, True), True) one: 0001000100 phase 2
+   6 ((6, 4, 4, 6, 4), (True, True), False) one: 0001001100 phase 2
+   6 ((4, 4, 4, 4, 4), (True, True), False) one: 0001010100 phase 0
+   6 ((2, 4, 0, -2, 4), (False, True), False) one: 0001100001 phase 1
+   6 ((2, 6, -10, 2, -2), (True, True), False) one: 0001100011 phase 0
+   6 ((0, -4, -4, -16, 4), (True, True), False) one: 0001100011 phase 1
+   6 ((6, 10, 2, 14, 2), (True, True), False) one: 0001101011 phase 0
+   6 ((-2, -6, 2, -10, 2), (False, True), False) one: 0001101011 phase 1
+   6 ((8, 8, 8, 8, 8), (True, True), True) one: 0001101011 phase 2
+   6 ((2, 4, 0, -2, 4), (False, True), True) one: 0001110001 phase 1
+   6 ((0, 0, 0, 0, 0), (True, False), True) one: 0100000010 phase 0
+   6 ((6, 10, 10, 6, 9), (True, False), True) one: 0100001010 phase 0
+   6 ((-2, 2, 2, -2, 1), (True, False), True) one: 0100001010 phase 1
+   6 ((2, 6, 6, 2, 5), (True, False), True) one: 0100001010 phase 2
+   6 ((-6, 6, -18, 18, -18), (True, True), False) one: 0100101001 phase 0
+   6 ((2, -2, 6, -6, 6), (False, True), False) one: 0101100010 phase 1
+   6 ((-2, 2, -6, 6, -6), (True, True), False) one: 0101100010 phase 2
+   6 ((0, 4, -12, 0, -4), (True, True), False) one: 0101110010 phase 0
+   6 ((0, 4, 4, 16, -4), (True, True), False) one: 0101110010 phase 2
+   6 ((2, 10, 2, 10, 1), (True, True), False) one: 0101111010 phase 0
+   6 ((6, 2, 2, 6, 3), (False, True), True) one: 0101111010 phase 1
+   6 ((-2, 6, -10, 14, -10), (True, True), False) one: 0101111010 phase 2
+   6 ((0, 4, 4, 0, 3), (True, False), True) one: 1000001000 phase 0
+   6 ((-4, -4, -4, -4, -4), (True, False), True) one: 1000001000 phase 1
+   6 ((4, 0, 0, 4, 1), (True, False), True) one: 1000001000 phase 2
+   6 ((0, -4, 4, -8, 4), (True, True), False) one: 1001000101 phase 0
+   6 ((2, 6, -2, 10, -2), (False, False), False) one: 1001000101 phase 1
+   6 ((-2, -2, -2, -2, -2), (True, True), True) one: 1001000101 phase 2
+   6 ((0, -8, 0, -8, 1), (True, True), False) one: 1001010101 phase 0
+   6 ((6, 6, 6, 6, 6), (False, True), True) one: 1001010101 phase 1
+   6 ((0, 8, 0, 8, -1), (True, True), False) one: 1001010101 phase 2
+   6 ((6, 6, -2, 14, -1), (False, True), False) one: 1001011101 phase 1
+   6 ((-2, -6, 2, -10, 2), (True, True), False) one: 1001011101 phase 2
+   6 ((2, -2, -2, 2, -1), (True, False), True) one: 1100001100 phase 1
+   6 ((10, 6, 6, 10, 7), (True, False), True) one: 1100001100 phase 2
+   6 ((2, -2, -2, 2, -1), (True, True), True) one: 1101000001 phase 0
+   6 ((0, 0, -8, 8, -7), (True, True), False) one: 1101000001 phase 1
+   6 ((4, -4, 4, -4, 5), (True, True), False) one: 1101000001 phase 2
+   6 ((-2, 2, -6, 6, -6), (False, True), False) one: 1101001001 phase 1
+   6 ((8, 4, 12, 0, 12), (True, True), False) one: 1101001001 phase 2
+   6 ((4, 0, 8, 12, 1), (True, True), True) one: 1101011001 phase 0
+   6 ((4, 12, 4, 12, 3), (True, True), False) one: 1101011001 phase 1
+   6 ((4, 0, 0, -12, 8), (True, True), False) one: 1101011001 phase 2
+   3 ((12, 12, -12, -12, 12), (True, True), True) one: 0000101101 phase 1
+   3 ((4, 8, 8, 4, 7), (False, False), True) one: 0001000101 phase 1
+   3 ((8, 4, 4, 8, 5), (True, True), True) one: 0001000101 phase 2
+   3 ((6, -2, 6, -2, 7), (False, True), False) one: 0001010101 phase 1
+   3 ((2, 6, -2, 10, -2), (True, True), False) one: 0001010101 phase 2
+   3 ((4, 4, -4, 12, -3), (True, True), False) one: 0001011101 phase 0
+   3 ((6, 6, 14, -2, 13), (True, False), False) one: 0001011101 phase 2
+   3 ((8, 4, 4, 8, 5), (False, True), True) one: 0001100000 phase 1
+   3 ((6, 10, 10, 6, 9), (False, True), True) one: 0001101000 phase 1
+   3 ((4, 4, 0, 8, 4), (True, True), True) one: 0001110001 phase 0
+   3 ((6, 4, 0, -6, 4), (True, True), True) one: 0001110001 phase 2
+   3 ((0, 12, 12, 0, 9), (True, True), True) one: 0100001100 phase 1
+   3 ((0, 6, -6, 12, 6), (True, False), True) one: 0100100000 phase 0
+   3 ((0, 12, -12, 24, -12), (True, True), False) one: 0100100001 phase 0
+   3 ((6, 14, 6, 14, 5), (True, False), False) one: 0101000001 phase 2
+   3 ((2, -1, 6, -14, -2), (True, True), False) one: 0101001001 phase 0
+   3 ((4, 3, 4, 12, 12), (False, True), True) one: 0101001001 phase 1
+   3 ((2, 2, 10, -6, 9), (True, True), False) one: 0101010001 phase 0
+   3 ((0, 0, 0, 16, -7), (True, True), False) one: 0101010001 phase 2
+   3 ((0, 0, 0, 0, 0), (False, True), True) one: 0101011001 phase 1
+   3 ((4, 7, 0, 20, 8), (True, True), False) one: 0101100100 phase 0
+   3 ((6, 5, 6, 14, 14), (False, True), True) one: 0101100100 phase 1
+   3 ((2, -3, 6, 2, 14), (True, True), False) one: 0101100100 phase 2
+   3 ((2, 4, 0, -2, 4), (True, True), True) one: 0101101101 phase 0
+   3 ((2, 5, -2, 18, 6), (True, True), False) one: 0101110100 phase 0
+   3 ((0, 5, 4, 8, -12), (False, True), False) one: 0101110100 phase 1
+   3 ((4, 8, -8, 4, 0), (True, True), False) one: 0101110100 phase 2
+   3 ((2, 6, -10, 18, -9), (True, True), False) one: 0101111100 phase 0
+   3 ((0, 4, -4, 8, -4), (False, True), False) one: 0101111100 phase 1
+== base
+pair 53 [(3, 3, 3, 3, 3), (12, 12, 12, 12, 12), (3, 3, 3, 3, 3)] [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+pair 70 [(6, 6, 6, 6, 6), (6, 6, 6, 6, 6), (6, 6, 6, 6, 6)] [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+== third_m65
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+seconds 42 ; colour cubed or universality violated 0 ; hypercharge anomalous 0 ; three families 462
+(net, joins, hypercharge healthy): shifts x torsions
+   9366 ((3, 3, 3, 3, 3), (True, True), True)
+   8346 ((4, 4, 4, 4, 4), (True, True), True)
+   8097 ((6, 6, 6, 6, 6), (False, False), True)
+   4092 ((7, 7, 7, 7, 7), (True, True), True)
+   3366 ((4, 4, 4, 4, 4), (False, True), True)
+   3348 ((2, 2, 2, 3, 3), (True, True), True)
+   2811 ((8, 8, 8, 8, 8), (False, False), True)
+   2766 ((4, 4, 4, 4, 4), (True, False), True)
+   2754 ((2, 3, 4, 3, 3), (True, True), True)
+   2592 ((3, 2, 1, 2, 2), (True, True), True)
+   2592 ((6, 2, -2, 2, 2), (False, True), True)
+   2592 ((2, 2, 2, 6, 6), (True, False), True)
+   2592 ((4, 4, 4, 8, 8), (False, False), True)
+   2592 ((4, 8, 12, 4, 4), (False, False), True)
+   2592 ((2, 6, 10, 2, 2), (False, True), True)
+   2592 ((6, 2, -2, 2, 2), (True, False), True)
+   2583 ((4, 4, 4, 4, 4), (False, False), True)
+   1836 ((3, 2, 1, 3, 3), (True, True), True)
+   1836 ((3, 3, 3, 2, 2), (True, True), True)
+   1836 ((2, 3, 4, 2, 2), (True, True), True)
+   1536 ((2, 2, 2, 2, 2), (True, True), True)
+   1512 ((2, 6, 7, 2, 5), (True, True), True)
+   1512 ((8, 4, 3, 7, 4), (False, False), True)
+   1380 ((5, 5, 5, 5, 5), (True, True), True)
+   1377 ((4, 3, 2, 2, 2), (False, True), True)
+   1377 ((2, 3, 4, 4, 4), (True, False), True)
+   1377 ((6, 5, 4, 7, 7), (False, False), True)
+   1377 ((6, 7, 8, 5, 5), (False, False), True)
+   1377 ((2, 4, 6, 3, 3), (False, True), True)
+   1377 ((4, 2, 0, 3, 3), (True, False), True)
+   1377 ((4, 3, 2, 4, 4), (False, False), True)
+   1377 ((4, 5, 6, 5, 5), (False, False), True)
+   1377 ((7, 7, 7, 6, 6), (False, False), True)
+   1377 ((7, 6, 5, 7, 7), (False, False), True)
+   1377 ((4, 4, 4, 3, 3), (False, False), True)
+   1332 ((5, 5, 5, 5, 5), (False, True), True)
+   1296 ((7, 7, 7, 8, 8), (False, False), True)
+   1296 ((7, 8, 9, 7, 7), (False, False), True)
+   1086 ((7, 7, 7, 7, 7), (False, True), True)
+   1080 ((7, 7, 7, 7, 7), (True, False), True)
+three families, or both joins and three: hidden forces
+   4320 ((3, 3, 3, 3, 3), (True, True), True, 'SU(2) x SU(2) x SU(2)') one: (324, (0, 0, 1))
+   3840 ((3, 3, 3, 3, 3), (True, True), True, 'SU(3) x SU(3)') one: (190, (0, 2, 1))
+   1080 ((3, 3, 3, 3, 3), (True, True), True, 'SU(4)') one: (135, (0, 0, 0))
+   360 ((3, 3, 3, 3, 3), (False, True), True, 'SU(3) x SU(3)') one: (199, (2, 0, 1))
+   360 ((3, 3, 3, 3, 3), (True, False), True, 'SU(3) x SU(3)') one: (209, (2, 2, 2))
+   180 ((3, 3, 3, 3, 3), (False, False), True, 'SU(4)') one: (144, (0, 0, 0))
+   180 ((3, 3, 3, 3, 3), (False, True), True, 'SU(4)') one: (144, (0, 1, 0))
+   180 ((3, 3, 3, 3, 3), (True, False), True, 'SU(4)') one: (144, (0, 2, 0))
+   126 ((3, 3, 3, 3, 3), (True, True), True, 'SU(6)') one: (0, (0, 0, 0))
+   120 ((3, 3, 3, 3, 3), (False, False), True, 'SU(3) x SU(3)') one: (209, (0, 1, 1))
+== third_sister
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+seconds 32 ; colour cubed or universality violated 0 ; hypercharge anomalous 0 ; three families 222
+(net, joins, hypercharge healthy): shifts x torsions
+   14589 ((4, 4, 4, 4, 4), (True, True), True)
+   6720 ((5, 5, 5, 5, 5), (False, True), True)
+   5808 ((5, 5, 5, 5, 5), (True, False), True)
+   4896 ((4, 4, 4, 4, 4), (False, False), True)
+   4608 ((5, 5, 5, 5, 5), (False, False), True)
+   4224 ((3, 3, 3, 3, 3), (True, True), True)
+   3456 ((7, 7, 7, 7, 7), (True, True), True)
+   3360 ((5, 5, 5, 5, 5), (True, True), True)
+   3183 ((4, 4, 4, 4, 4), (False, True), True)
+   3039 ((4, 4, 4, 4, 4), (True, False), True)
+   2592 ((6, 6, 6, 6, 6), (False, False), True)
+   2304 ((4, 4, 4, 3, 3), (False, True), True)
+   2160 ((3, 3, 3, 5, 5), (True, True), True)
+   1935 ((6, 6, 6, 6, 6), (True, True), True)
+   1737 ((6, 6, 6, 6, 6), (False, True), True)
+   1728 ((4, 5, 3, 2, 5), (True, True), True)
+   1545 ((6, 6, 6, 6, 6), (True, False), True)
+   1494 ((6, 4, 2, 4, 4), (True, True), True)
+   1350 ((4, 4, 4, 7, 7), (False, True), True)
+   1296 ((4, 3, 2, 4, 4), (True, False), True)
+   1296 ((3, 4, 5, 4, 4), (True, False), True)
+   1296 ((5, 4, 3, 5, 5), (False, False), True)
+   1296 ((3, 5, 7, 3, 3), (True, True), True)
+   1296 ((5, 5, 5, 4, 4), (False, False), True)
+   1296 ((3, 4, 5, 4, 4), (False, True), True)
+   1152 ((3, 3, 3, 3, 3), (False, True), True)
+   1107 ((4, 4, 4, 6, 6), (False, False), True)
+   1062 ((3, 3, 3, 6, 6), (True, False), True)
+   1008 ((8, 8, 8, 8, 8), (True, True), True)
+   1008 ((4, 4, 7, 4, 1), (True, False), True)
+   1008 ((5, 2, 2, 5, 2), (True, False), True)
+   1008 ((4, 6, 5, 4, 7), (True, False), True)
+   1008 ((3, 3, 6, 6, 3), (True, False), True)
+   1008 ((4, 4, 1, 4, 7), (True, False), True)
+   960 ((7, 7, 7, 7, 7), (False, True), True)
+   960 ((3, 3, 3, 3, 3), (True, False), True)
+   918 ((6, 3, 0, 3, 3), (True, True), True)
+   918 ((3, 6, 9, 3, 3), (True, True), True)
+   918 ((3, 3, 3, 6, 6), (True, True), True)
+   864 ((5, 4, 3, 5, 5), (True, False), True)
+three families, or both joins and three: hidden forces
+   2592 ((3, 3, 3, 3, 3), (True, True), True, 'SU(2) x SU(2) x SU(2)') one: (245, (0, 1, 0))
+   864 ((3, 3, 3, 3, 3), (True, False), True, 'SU(4)') one: (46, (0, 0, 0))
+   864 ((3, 3, 3, 3, 3), (True, True), True, 'SU(4)') one: (46, (0, 1, 1))
+   864 ((3, 3, 3, 3, 3), (False, True), True, 'SU(4)') one: (46, (1, 1, 2))
+   768 ((3, 3, 3, 3, 3), (True, True), True, 'SU(3) x SU(4)') one: (27, (0, 0, 0))
+   288 ((3, 3, 3, 3, 3), (False, True), True, 'SU(3) x SU(4)') one: (29, (1, 1, 1))
+   96 ((3, 3, 3, 3, 3), (True, False), True, 'SU(3) x SU(4)') one: (28, (2, 2, 0))
+   48 ((3, 3, 3, 3, 3), (False, False), True, 'SU(3) x SU(4)') one: (55, (1, 2, 2))
+== two_forces 70 SU(3)xSU(4)
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+different strings by content 16 seconds 33
+force: index of all its matter, of the part without a partner, of the part with our charges, of both
+   48 one (55, (1, 2, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 4, 12, 20, 11] ; unpaired states with two hidden charges 24
+        SU(4): 16 6 0 0; SU(3): 28 22 11 11;
+   48 one (83, (2, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [7, 6, 17, 20, 11] ; unpaired states with two hidden charges 24
+        SU(4): 16 6 0 0; SU(3): 30 24 15 15;
+   48 one (28, (2, 1, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [6, 4, 14, 18, 8] ; unpaired states with two hidden charges 18
+        SU(4): 16 6 0 0; SU(3): 32 28 17 17;
+   48 one (65, (0, 2, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [7, 6, 16, 17, 12] ; unpaired states with two hidden charges 24
+        SU(4): 16 6 0 0; SU(3): 34 24 15 15;
+   48 one (28, (2, 0, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 12, 23, 8] ; unpaired states with two hidden charges 18
+        SU(4): 20 10 3 3; SU(3): 28 16 12 8;
+   48 one (28, (2, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 5, 14, 17, 9] ; unpaired states with two hidden charges 18
+        SU(4): 20 10 3 3; SU(3): 28 18 11 11;
+   48 one (27, (0, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 4, 13, 20, 9] ; unpaired states with two hidden charges 18
+        SU(4): 20 10 3 3; SU(3): 28 18 12 12;
+   48 one (27, (0, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [7, 3, 15, 17, 8] ; unpaired states with two hidden charges 18
+        SU(4): 20 10 3 3; SU(3): 28 24 13 13;
+   48 one (73, (1, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 5, 14, 20, 12] ; unpaired states with two hidden charges 24
+        SU(4): 20 10 3 3; SU(3): 34 28 15 15;
+   48 one (65, (2, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 5, 17, 25, 10] ; unpaired states with two hidden charges 24
+        SU(4): 20 10 3 3; SU(3): 40 34 21 21;
+   48 one (54, (1, 1, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 4, 13, 18, 9] ; unpaired states with two hidden charges 24
+        SU(4): 22 12 4 4; SU(3): 22 16 7 7;
+   48 one (72, (1, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 5, 14, 21, 12] ; unpaired states with two hidden charges 24
+        SU(4): 22 12 4 4; SU(3): 30 16 13 7;
+   48 one (83, (0, 2, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 5, 15, 23, 13] ; unpaired states with two hidden charges 24
+        SU(4): 22 12 4 4; SU(3): 36 22 18 12;
+   48 one (65, (0, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [6, 7, 20, 18, 11] ; unpaired states with two hidden charges 24
+        SU(4): 22 12 4 4; SU(3): 38 22 22 12;
+   48 one (83, (0, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 8, 21, 17, 11] ; unpaired states with two hidden charges 24
+        SU(4): 22 12 4 4; SU(3): 38 32 22 22;
+   48 one (65, (1, 0, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 4, 15, 17, 10] ; unpaired states with two hidden charges 24
+        SU(4): 26 16 7 7; SU(3): 28 22 12 12;
+== two_forces 70 SU(4)
+pair 70 SO(8) x SU(3) : orbits on the hidden E8 180 ; on the block of copy 2 27 ; shifts that close 261 = 6075
+different strings by content 6 seconds 6
+force: index of all its matter, of the part without a partner, of the part with our charges, of both
+   144 one (48, (2, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 10, 4] ; unpaired states with two hidden charges 0
+        SU(4): 16 4 4 4;
+   144 one (48, (0, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 4] ; unpaired states with two hidden charges 0
+        SU(4): 18 6 6 6;
+   144 one (53, (2, 0, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 4] ; unpaired states with two hidden charges 0
+        SU(4): 22 6 10 6;
+   144 one (46, (0, 1, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 10, 4] ; unpaired states with two hidden charges 0
+        SU(4): 24 4 12 4;
+   144 one (46, (1, 0, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 4] ; unpaired states with two hidden charges 0
+        SU(4): 28 12 16 12;
+   144 one (53, (1, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 10, 4] ; unpaired states with two hidden charges 0
+        SU(4): 28 8 16 8;
+== two_forces 53 SU(4)
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+different strings by content 4 seconds 12
+force: index of all its matter, of the part without a partner, of the part with our charges, of both
+   270 one (137, (2, 2, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 10, 5] ; unpaired states with two hidden charges 0
+        SU(4): 12 0 0 0;
+   270 one (137, (0, 2, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 6] ; unpaired states with two hidden charges 0
+        SU(4): 12 0 0 0;
+   270 one (135, (0, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [6, 6, 15, 15, 12] ; unpaired states with two hidden charges 0
+        SU(4): 24 0 0 0;
+   270 one (135, (2, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [6, 6, 15, 18, 9] ; unpaired states with two hidden charges 0
+        SU(4): 24 0 0 0;
+== two_forces 53 SU(3)xSU(3)
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+different strings by content 35 seconds 21
+force: index of all its matter, of the part without a partner, of the part with our charges, of both
+   120 one (198, (0, 2, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 5, 14, 17, 11] ; unpaired states with two hidden charges 18
+        SU(3): 16 12 0 0; SU(3): 26 16 7 7;
+   120 one (199, (0, 2, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 4, 14, 18, 7] ; unpaired states with two hidden charges 18
+        SU(3): 16 12 0 0; SU(3): 26 18 8 4;
+   120 one (198, (2, 2, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 4, 15, 18, 8] ; unpaired states with two hidden charges 18
+        SU(3): 16 12 0 0; SU(3): 26 20 8 8;
+   120 one (216, (2, 0, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 4, 14, 16, 9] ; unpaired states with two hidden charges 18
+        SU(3): 16 12 0 0; SU(3): 26 22 7 7;
+   120 one (203, (0, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 5] ; unpaired states with two hidden charges 18
+        SU(3): 16 12 4 0; SU(3): 26 18 14 6;
+   120 one (203, (2, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 5] ; unpaired states with two hidden charges 18
+        SU(3): 16 12 4 0; SU(3): 28 16 16 4;
+   120 one (217, (0, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 13, 18, 10] ; unpaired states with two hidden charges 18
+        SU(3): 20 14 3 3; SU(3): 22 18 4 4;
+   120 one (217, (0, 1, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 6, 15, 15, 9] ; unpaired states with two hidden charges 18
+        SU(3): 20 14 3 3; SU(3): 22 18 5 5;
+   120 one (217, (2, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 6, 18, 14, 9] ; unpaired states with two hidden charges 18
+        SU(3): 20 16 3 3; SU(3): 22 14 4 4;
+   120 one (209, (0, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 5, 16, 15, 13] ; unpaired states with two hidden charges 18
+        SU(3): 20 16 3 3; SU(3): 28 20 8 8;
+   120 one (227, (2, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [8, 4, 18, 17, 9] ; unpaired states with two hidden charges 18
+        SU(3): 20 16 3 3; SU(3): 28 24 9 9;
+   120 one (198, (2, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 5, 18, 14, 8] ; unpaired states with two hidden charges 18
+        SU(3): 22 14 4 4; SU(3): 22 16 5 5;
+   120 one (217, (0, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [6, 4, 17, 14, 8] ; unpaired states with two hidden charges 18
+        SU(3): 22 14 4 4; SU(3): 22 18 5 5;
+   120 one (217, (2, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [6, 4, 14, 16, 7] ; unpaired states with two hidden charges 18
+        SU(3): 22 16 5 5; SU(3): 20 14 3 3;
+   120 one (217, (2, 1, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 15, 17, 9] ; unpaired states with two hidden charges 18
+        SU(3): 22 16 5 5; SU(3): 22 14 4 4;
+   120 one (227, (2, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 8, 23, 12, 10] ; unpaired states with two hidden charges 18
+        SU(3): 22 18 4 4; SU(3): 28 18 9 9;
+   120 one (198, (0, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 4, 15, 18, 8] ; unpaired states with two hidden charges 18
+        SU(3): 22 18 5 5; SU(3): 20 14 3 3;
+   120 one (216, (0, 1, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 14, 21, 12] ; unpaired states with two hidden charges 18
+        SU(3): 22 18 5 5; SU(3): 28 18 9 9;
+   60 one (298, (2, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 10, 5] ; unpaired states with two hidden charges 9
+        SU(3): 22 6 16 0; SU(3): 24 24 9 9;
+   60 one (298, (0, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 6] ; unpaired states with two hidden charges 9
+        SU(3): 22 6 16 0; SU(3): 24 24 9 9;
+   60 one (190, (2, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 10, 5] ; unpaired states with two hidden charges 9
+        SU(3): 24 24 9 9; SU(3): 22 6 16 0;
+   60 one (190, (0, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 6] ; unpaired states with two hidden charges 9
+        SU(3): 24 24 9 9; SU(3): 22 6 16 0;
+   60 one (271, (2, 2, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 10, 5] ; unpaired states with two hidden charges 36
+        SU(3): 24 24 9 9; SU(3): 24 24 9 9;
+   60 one (271, (0, 2, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 6] ; unpaired states with two hidden charges 36
+        SU(3): 24 24 9 9; SU(3): 24 24 9 9;
+   120 one (198, (2, 1, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 5, 16, 16, 9] ; unpaired states with two hidden charges 18
+        SU(3): 26 16 7 7; SU(3): 16 12 0 0;
+   120 one (202, (0, 0, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 5] ; unpaired states with two hidden charges 18
+        SU(3): 26 18 14 6; SU(3): 16 12 4 0;
+   120 one (206, (0, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 5] ; unpaired states with two hidden charges 18
+        SU(3): 26 18 14 6; SU(3): 26 18 14 6;
+   120 one (227, (2, 2, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 4, 13, 17, 7] ; unpaired states with two hidden charges 18
+        SU(3): 26 18 8 4; SU(3): 16 12 0 0;
+   120 one (227, (2, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 13, 20, 8] ; unpaired states with two hidden charges 18
+        SU(3): 26 20 8 8; SU(3): 16 12 0 0;
+   120 one (202, (2, 0, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 5] ; unpaired states with two hidden charges 18
+        SU(3): 28 16 16 4; SU(3): 16 12 4 0;
+   120 one (206, (2, 2, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 4, 9, 9, 5] ; unpaired states with two hidden charges 18
+        SU(3): 28 16 16 4; SU(3): 28 16 16 4;
+   120 one (198, (0, 1, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 5, 16, 14, 9] ; unpaired states with two hidden charges 18
+        SU(3): 28 24 9 9; SU(3): 16 12 0 0;
+   120 one (199, (2, 0, 0)) ; states with broken charge 0 ; copies of Q,u,d,L,e [5, 5, 18, 20, 13] ; unpaired states with two hidden charges 18
+        SU(3): 32 16 12 8; SU(3): 26 18 8 4;
+   120 one (199, (2, 1, 2)) ; states with broken charge 0 ; copies of Q,u,d,L,e [6, 5, 17, 19, 12] ; unpaired states with two hidden charges 18
+        SU(3): 36 26 15 13; SU(3): 16 12 0 0;
+   120 one (216, (0, 0, 1)) ; states with broken charge 0 ; copies of Q,u,d,L,e [4, 8, 23, 14, 18] ; unpaired states with two hidden charges 18
+        SU(3): 46 26 20 20; SU(3): 22 16 5 5;
+== fields 53 137 2 2 2
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+groups of the three blocks ('SU(3) x SU(3) x SU(3)', 'SU(4)', 'SU(3) x SU(3) x SU(3)') ; fields 432 copies 432 ; anomalous charge 29.39 ; joins {('w', 'weak'): 2, ('wt', 'colour'): 3}
+copies and opposite copies {'Q': (4, 1), 'u': (4, 1), 'd': (9, 6), 'L': (10, 7), 'e': (6, 3), 'octet': (1, 1), 'triplet': (1, 1)}
+no parity: fields on 31 extra U(1)s left 0 joins on ['colour', 'weak']
+   sense 1
+order-two symmetries 65536 ; three odd families of each 768 ; (hidden index without partner, extra U(1)s, both joins on): {(4, 99, False): 144, (0, 1, True): 48} ; one: None
+== fields 53 137 0 2 2
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+groups of the three blocks ('SU(3) x SU(3) x SU(3)', 'SU(4)', 'SU(3) x SU(3) x SU(3)') ; fields 432 copies 432 ; anomalous charge 29.39 ; joins {('w', 'weak'): 2, ('wt', 'colour'): 3}
+copies and opposite copies {'Q': (4, 1), 'u': (4, 1), 'd': (9, 6), 'L': (10, 7), 'e': (6, 3), 'octet': (1, 1), 'triplet': (1, 1)}
+no parity: fields on 0 extra U(1)s left 99 joins on []
+   sense 1
+order-two symmetries 65536 ; three odd families of each 1024 ; (hidden index without partner, extra U(1)s, both joins on): {(0, 99, False): 96, (4, 99, False): 96, (2, 99, False): 64} ; one: None
+== fields 53 135 0 0 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+groups of the three blocks ('SU(3) x SU(3) x SU(3)', 'SU(4)', 'SU(3) x SU(3) x SU(3)') ; fields 540 copies 540 ; anomalous charge 88.18 ; joins {('w', 'colour'): 9, ('w', 'weak'): 4, ('wt', 'weak'): 6}
+copies and opposite copies {'Q': (7, 4), 'u': (7, 4), 'd': (18, 15), 'L': (26, 23), 'e': (18, 15), 'octet': (3, 3), 'triplet': (5, 5)}
+no parity: fields on 95 extra U(1)s left 0 joins on ['colour', 'weak']
+   sense 1
+order-two symmetries 65536 ; three odd families of each 176 ; (hidden index without partner, extra U(1)s, both joins on): {(4, 99, False): 48, (0, 1, True): 32, (4, 1, True): 32, (4, 0, True): 32} ; one: None
+== fields 53 135 2 0 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+groups of the three blocks ('SU(3) x SU(3) x SU(3)', 'SU(4)', 'SU(3) x SU(3) x SU(3)') ; fields 540 copies 540 ; anomalous charge 88.18 ; joins {('w', 'colour'): 9, ('w', 'weak'): 4, ('wt', 'weak'): 6}
+copies and opposite copies {'Q': (7, 4), 'u': (7, 4), 'd': (18, 15), 'L': (26, 23), 'e': (18, 15), 'octet': (3, 3), 'triplet': (5, 5)}
+no parity: fields on 88 extra U(1)s left 0 joins on ['colour', 'weak']
+   sense 1
+order-two symmetries 65536 ; three odd families of each 160 ; (hidden index without partner, extra U(1)s, both joins on): {(4, 99, False): 56, (0, 1, True): 48, (4, 0, True): 48} ; one: None
+== photon 53 137 2 2 2
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+Q u H with the three fields in the plane class and the charges closed: 6 ; Higgs used 3 ; with three different planes too 3 ; by Higgs [1, 1, 1]
+parity 1654788 ; fields on 24 ; first-order top terms allowed 3 ; trace of the extra U(1) 0.0 ; largest charge on hidden matter 0.0 
+     charges {'Q': {0.085: 4}, 'u': {0.507: 4}, 'd': {-0.676: 4, 0.169: 5}, 'L': {-0.254: 6, 0.592: 4}, 'e': {-0.338: 5, 0.507: 1}, 'Hu*': {-0.254: 6, 0.592: 4}}
+parity 1654790 ; fields on 24 ; first-order top terms allowed 3 ; trace of the extra U(1) -0.0 ; largest charge on hidden matter 0.0 
+     charges {'Q': {-0.158: 4}, 'u': {-0.158: 4}, 'd': {-0.316: 5, 0.474: 4}, 'L': {-0.316: 5, 0.474: 5}, 'e': {-0.158: 5, 0.632: 1}, 'Hu*': {-0.316: 5, 0.474: 5}}
+parity 2097158 ; fields on 24 ; first-order top terms allowed 3 ; trace of the extra U(1) -0.0 ; largest charge on hidden matter 0.0 
+     charges {'Q': {0.158: 4}, 'u': {0.158: 4}, 'd': {-0.474: 4, 0.316: 5}, 'L': {-0.474: 5, 0.316: 5}, 'e': {-0.632: 1, 0.158: 5}, 'Hu*': {-0.474: 5, 0.316: 5}}
+== photon 53 135 0 0 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+Q u H with the three fields in the plane class and the charges closed: 6 ; Higgs used 3 ; with three different planes too 3 ; by Higgs [1, 1, 1]
+parity 540699 ; fields on 68 ; first-order top terms allowed 3 ; trace of the extra U(1) 0.0 ; largest charge on hidden matter 0.0 
+     charges {'Q': {0.158: 7}, 'u': {0.158: 7}, 'd': {-0.474: 7, 0.316: 11}, 'L': {-0.474: 13, 0.316: 13}, 'e': {-0.632: 5, 0.158: 13}, 'Hu*': {-0.474: 13, 0.316: 13}}
+parity 575003 ; fields on 39 ; first-order top terms allowed 3 ; trace of the extra U(1) -0.0 ; largest charge on hidden matter 0.921 
+     charges {'Q': {-0.676: 3, -0.061: 4}, 'u': {-0.061: 4, 0.246: 3}, 'd': {-0.123: 8, 0.184: 7, 0.491: 3}, 'L': {-0.43: 3, -0.123: 7, 0.184: 10, 0.491: 6}, 'e': {-0.369: 3, -0.061: 10, 0.246: 5}, 'Hu*': {-0.43: 3, -0.123: 7, 0.184: 10, 0.491: 6}}
+parity 2228230 ; fields on 71 ; first-order top terms allowed 3 ; trace of the extra U(1) -0.0 ; largest charge on hidden matter 0.0 
+     charges {'Q': {-0.158: 7}, 'u': {-0.158: 7}, 'd': {-0.316: 11, 0.474: 7}, 'L': {-0.316: 13, 0.474: 13}, 'e': {-0.158: 13, 0.632: 5}, 'Hu*': {-0.316: 13, 0.474: 13}}
+parity 2262534 ; fields on 39 ; first-order top terms allowed 3 ; trace of the extra U(1) 0.0 ; largest charge on hidden matter 0.921 
+     charges {'Q': {0.061: 4, 0.676: 3}, 'u': {-0.246: 3, 0.061: 4}, 'd': {-0.491: 3, -0.184: 7, 0.123: 8}, 'L': {-0.491: 6, -0.184: 10, 0.123: 7, 0.43: 3}, 'e': {-0.246: 5, 0.061: 10, 0.369: 3}, 'Hu*': {-0.491: 6, -0.184: 10, 0.123: 7, 0.43: 3}}
+== room
+string 137 superpartners 1e+08 ; 1/alpha that works (10.0, 23.5) ; heaviest Q pair there ('1e+09', '3e+09')
+string 137 superpartners 1e+09 ; 1/alpha that works None ; heaviest Q pair there None
+string 137 superpartners 1e+10 ; 1/alpha that works None ; heaviest Q pair there None
+string 135 superpartners 1e+08 ; 1/alpha that works (10.0, 23.5) ; heaviest Q pair there ('5e+15', '5e+15')
+string 135 superpartners 1e+09 ; 1/alpha that works (10.0, 24.5) ; heaviest Q pair there ('4e+15', '3e+15')
+string 135 superpartners 1e+10 ; 1/alpha that works (10.0, 25.5) ; heaviest Q pair there ('2e+15', '2e+15')
+  C 3 gravitino at most (GeV) {18: '3e+08', 20: '3e+07', 21: '9e+06', 22: '3e+06', 23: '1e+06', 24: '3e+05'}
+  C 4 gravitino at most (GeV) {18: '3e+10', 20: '5e+09', 21: '2e+09', 22: '9e+08', 23: '4e+08', 24: '2e+08'}
+== photon 53 135 2 0 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+Q u H with the three fields in the plane class and the charges closed: 6 ; Higgs used 3 ; with three different planes too 3 ; by Higgs [1, 1, 1]
+parity 1982476 ; fields on 67 ; first-order top terms allowed 3 ; trace of the extra U(1) 0.0 ; largest charge on hidden matter 0.0 
+     charges {'Q': {-0.085: 7}, 'u': {-0.507: 6, 0.338: 1}, 'd': {-0.169: 12, 0.676: 6}, 'L': {-0.592: 8, 0.254: 18}, 'e': {-0.507: 5, 0.338: 13}, 'Hu*': {-0.592: 8, 0.254: 18}}
+parity 1982494 ; fields on 67 ; first-order top terms allowed 3 ; trace of the extra U(1) 0.0 ; largest charge on hidden matter 0.0 
+     charges {'Q': {0.158: 7}, 'u': {0.158: 7}, 'd': {-0.474: 7, 0.316: 11}, 'L': {-0.474: 13, 0.316: 13}, 'e': {-0.632: 5, 0.158: 13}, 'Hu*': {-0.474: 13, 0.316: 13}}
+parity 1983551 ; fields on 67 ; first-order top terms allowed 3 ; trace of the extra U(1) -0.0 ; largest charge on hidden matter 0.0 
+     charges {'Q': {-0.158: 7}, 'u': {-0.158: 7}, 'd': {-0.316: 11, 0.474: 7}, 'L': {-0.316: 13, 0.474: 13}, 'e': {-0.158: 13, 0.632: 5}, 'Hu*': {-0.316: 13, 0.474: 13}}
+parity 2097164 ; fields on 68 ; first-order top terms allowed 3 ; trace of the extra U(1) -0.0 ; largest charge on hidden matter 0.0 
+     charges {'Q': {0.085: 7}, 'u': {-0.338: 1, 0.507: 6}, 'd': {-0.676: 6, 0.169: 12}, 'L': {-0.254: 18, 0.592: 8}, 'e': {-0.338: 13, 0.507: 5}, 'Hu*': {-0.254: 18, 0.592: 8}}

@@ -843,3 +843,39 @@
 ~trasprofunda|trassinuna|cuatro de las 18 la cumplen
 ~trascopias3|m28|con un segundo giro salen las mismas cuentas
 ~trastercios|trasregla|aquí la cuenta da 3 − 1 = 2
+~trascuna|unaconstante|la misma idea, ahora con los tamaños sujetos
+~trascuna|m66|ahí la constante es cero
+~trascuna|m67|la constante sale, la materia oculta la estropea
+~trastercera|m65|M66 y M67 nacen de M65
+~trasatadas|m65seis|de seis familias a tres
+~trasetiquetas|trasprofunda|los 16 contenidos limpios cuadran
+~trasetiquetas|trassinuna|doce de las 18 no cuadran
+~n153|trasderecha|parecía la cuerda que faltaba
+~trascociente|m64|la cuerda donde se ha calculado
+~traspesar|m66|14 campos
+~traspesar|n153|doce dobletes sin masa
+~traspesar|m64ab|la hipercarga se hace infinita
+~trasespejo|n759|por eso no hay equilibrio con el campo encendido
+~trashonda|trasprofunda|la suma de 72 en cada puerta
+~d16|trasetiquetas|todas las familias con la misma etiqueta
+~d17|traspesar|quedan tres parejas sin masa
+~d18|traspesar|tripletes por debajo de lo ya visto
+~trasblanco|d17|no llega
+~trasblanco|d18|se pasa
+~trasgrupo|m65|pide una SU(3) oculta sin materia ligera
+~traslevanta|m65|dos puntos mirados, ninguno sirve
+~trasrefuta|trasdilaton|una prueba con las ondas del Big Bang
+~trastrios|m65|las seis piezas son suyas
+~trastrios|m69|queda una pieza de cada trío
+~trasoctete|m65|sus octetos ligeros podrían ayudar
+~trasoctete|m69|el octeto sale demasiado ligero
+~m69|traspesar|parejas ligeras que gastan 25 a 33 unidades
+~m70|m65|una operación más sobre esta cuerda
+~trastrios|m70|los dos tríos quedan enteros
+~trasclases|m65|aquí las familias y los tríos usan el mismo tres
+~d19|traspesar|dobletes de media carga con cuatro campos
+~trasblanco|d19|por contenido acierta; con sus masas, no
+~trasfuente|m67|la constante de 12 campos cae
+~trasfuente|m69|constante falsa al cortar en cinco campos
+~trascoste|trasgrupo|cada fuerza oculta acepta un gasto
+~trascoste|m65|se cuenta antes de resolver

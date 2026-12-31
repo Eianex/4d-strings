@@ -431,7 +431,7 @@ class Builder:
                 ub[m] = slack
             lb = np.zeros(n)
             lb[2 * k] = 1e-3
-            r = milp(c, integrality=integ, bounds=Bounds(lb, ub), constraints=LinearConstraint(A, lo, hi), options={"time_limit": max(1, tl - time.time() + t0), "mip_rel_gap": .1 if miss else 1e6})
+            r = milp(c, integrality=integ, bounds=Bounds(lb, ub), constraints=LinearConstraint(A, lo, hi), options={"time_limit": max(1, tl - time.time() + t0), "mip_rel_gap": 1e6 if "FIRST" in os.environ or not miss else .1})
             if r.x is None:
                 return None, "impossible" if r.status == 2 else "time"
             on = np.nonzero(r.x[k:2 * k] > .5)[0]

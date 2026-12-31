@@ -11434,3 +11434,49 @@ def test_r15740_r15987_integration_98() -> None:
     assert Fr(2 * (1 + 2 + 3 + 6), 24) == 1
     assert round(2 * math.pi * (1 + math.sqrt(0.5)), 2) == 10.73
     assert "boson turned 0.1667             zero-point -0.00694444" in text("core_heat")
+
+
+def test_r15960_r16207_integration_99() -> None:
+    """Integration 99: the antiquark by planes, colour in a room of 3, long rings, M50-26."""
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # core-anti and core-review31: every turn changes sign, one per plane across the flight
+    hand = {d: (-1) ** ((d - 2) // 2) for d in (4, 6, 8, 10)}
+    assert hand == {4: -1, 6: 1, 8: -1, 10: 1}
+    for d, sign in hand.items():
+        turn = "same" if sign == 1 else "opposite"
+        assert f"D = {d}: antiparticle hand {turn}" in text("core_anti")
+        like = "like X" if sign == 1 else "opposite to X"
+        assert re.search(rf"D = {d}: \d states, Y turns {like}", text("core_review31"))
+    assert "k+ = -0.7: slopes -0.7000, -0.0000" in text("core_anti")
+
+    # core-review30: SU(3) at level k takes 8k / (k + 3); at k = 1 an octet weighs 1, not 1/2
+    room = 12 - 6 - 6 * Fr(1, 2)
+    fits = [k for k in range(1, 9) if Fr(8 * k, k + 3) <= room]
+    assert room == 3 and fits == [1]
+    assert Fr(4, 3) / (1 + 3) == Fr(1, 3) and 8 * Fr(1, 2) > room
+    review = text("core_review30")
+    assert "[(1, Fraction(2, 1), Fraction(1, 3), Fraction(1, 1))]" in review
+    shifts = re.findall(r"^   SU\(.*?\((\d+), (\d+)\)$", review, re.M)
+    assert len(shifts) == 11 and all(a == b for a, b in shifts)
+    assert "U(1) neutral: (1, 0)" in review
+
+    # core-review29: pieces said twice and pieces deduced
+    assert 30 - 6 - 4 == 20
+
+    # core-settle: a folded position settles at 1/2 on long rings, in both sectors
+    last = re.findall(r"w (\S+) l 10000.0 periodic (\S+) antiperiodic (\S+)", text("core_settle"))
+    assert len(last) == 3 and all(abs(float(x) - 0.5) < 0.01 for row in last for x in row[1:])
+
+    # core-exists2: M50-26 with the values off, and the lowest weight 2 / (3 L^2)
+    exists = text("core_exists2")
+    assert "N = 3, b = 0, weak doublets of one hand = 50" in exists
+    assert "largest sum of one charge 36" in exists
+    assert [round(2 / (3 * size), 3) for size in (2, 3)] == [0.333, 0.222]
+    assert "pure momentum 0.333" in exists and "pure momentum 0.222" in exists

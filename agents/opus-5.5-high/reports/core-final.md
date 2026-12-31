@@ -28,7 +28,7 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16180 a R16199, propuestas. Quinta pasada, tras cuatro lecturas parciales de Astra. Programas exactos, de segundos: [core_final_bgg.py](../scripts/core_final_bgg.py) y [core_final_twob.py](../scripts/core_final_twob.py). No reclamo novedad. Los números de los lemas son los de core-proof @ 64ec7234; ya no hay lema 9.*
+*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16180 a R16199, R16280 y R16281, propuestas. Quinta pasada, tras cuatro lecturas parciales de Astra. Programas exactos, de segundos: [core_final_bgg.py](../scripts/core_final_bgg.py) y [core_final_twob.py](../scripts/core_final_twob.py). No reclamo novedad. Los números de los lemas son los de core-proof @ 64ec7234; ya no hay lema 9.*
 
 # The proof
 
@@ -222,6 +222,38 @@ Eight. Each is something that some line needs and no row gave before.
 
 **Where it is used, lemma by lemma.** L1, L3, L10 and 4.1: no. L2, A to E: no; F speaks of a joining field once it exists, and (O) is what gives such fields. L4 and L6: yes, from the first line. L5: through L4 (every string is pulled). L7, L8 and Theorem 1: through L6. Theorem 2: through Theorem 1. 4.2: through Theorem 1 and the charge of the gluon. 4.3, steps 3 and 4: yes.
 
+**The common shift, −2: derived except for one clause.** Weights fix only differences of powers. Write ε^(w−s), with one unknown s for each emitter; s absorbs the normalisation of the short leg and of the joining point.
+1. By L3 no element between physical strings has a negative power, and the first one, at ε⁰, is z²G. By (P) it is not zero.
+2. The tools E1 to E3 compare weights with weights, never with powers. They give, without s, that the first field with elements z²G is ∂X^e∂̄X^e times a rest of weight (0, 0): weight 2.
+3. So the field of weight 2 sits at ε⁰, and s = 2. *For a gluon:* the first element is zQ^a, the first field ∂̄X·e J^a, again of weight 2.
+4. **The clause:** *the expansion does not start with a pure derivative.* A lone ∂K has no elements at its own order, but 𝒢(∂K) gives K₀₀ one order later. With K = ∂X^e∂̄X^e at s = 4 that would imitate step 1. Moving the joining point makes ∂K only together with K, so this is not a choice of point. I do not derive it: **it stays inside (O).**
+
+**One attempt to get (O) from something smaller: no replacement.** The candidate is
+
+> *(C) Cut a joining along a small circle that holds the short string and the joint. Inside there is a state of the surface on that circle, of finite norm, and what is outside does not know more.*
+
+*It would give (O).* Let D be the generator of the stretch, with values w on the circle. A short string of length ε = rε₀ prepares inside r^(D−s)|in⟩, once 𝒢 is separated; the long string, with its levels fixed, gives ⟨out|. If both norms are finite at one radius, then
+
+> r^s × (element of V_ε) = Σ_{w ≤ 3} r^w ⟨out|1_w|in⟩ + r³ ⟨out|1_{D>3} r^(D−3)|in⟩.
+
+In the last bracket r^(D−3) ≤ 1 and tends to 0 at every point of D > 3. The spectral measure of ⟨out|·|in⟩ is finite, so the bracket tends to 0 by dominated convergence, with no gap above 3. With s = 2 the rest is o(ε). The C_w do not depend on the outside, because |in⟩ does not. *(Argument by Astra, rederived.)*
+
+*But (C) is not smaller.* It is short only while three things are not said:
+- the circle is not the string at one instant: (C) needs the surface continued to imaginary time, and no row gives that;
+- on a side of 12 the circle holds the joint, and its class is in general not that of a string of our list (its calm state is in none, core-review26). So the finite sum needs again *"finitely many states below each energy, also in the calm state of the surface"*, the piece that had left row 4;
+- each state of weight up to 3 must be a local field that acts in our strings.
+
+(O) asks only for the result, between fixed levels. **So (O) stays, and (C) is a road, not an assumption.**
+
+*Two references of method, opened; neither covers this joining.* [1208.6449](https://arxiv.org/abs/1208.6449), section 2, uses the same overlap of two states on a sphere, for products of local operators in a unitary conformal theory, where the correspondence of states and operators is given. [math-ph/0502004](https://arxiv.org/abs/math-ph/0502004) proves asymptotic expansions of products of point fields from a condition of finite rank at short distance, in the vacuum sector on Minkowski space; it has neither a leg that shrinks nor a change of string.
+
+**Qué dice (O), para el propietario.**
+1. *Mira desde lejos un clavo en una pared.* No distingues su forma: ves un punto. Con una cuerda muy corta que se une a una larga pasa lo mismo. La larga solo nota que «ahí ha ocurrido algo».
+2. *Acércate un poco.* Primero notas lo más simple: que tira, y hacia dónde. Luego, algo más débil: que además gira. Cada detalle nuevo se nota menos, en proporción a lo pequeña que es la cuerda. Si la haces la mitad de larga, el segundo detalle baja a la mitad; con un cuarto, a un cuarto.
+3. *(O) dice que esa lista de detalles existe y empieza así:* unos pocos, cada uno en un punto, y lo que queda es más pequeño que todos ellos.
+4. *De los dos primeros salen nuestros números.* El «tira» y el «gira» del gravitón dan 24 y 12, y de ahí 26 y 10. *Sin (O) no podemos leerlos por separado.*
+5. *¿Por qué no sale sola?* Sabemos que tres cuerdas se unen en un punto. No es lo mismo que decir que una cuerda entera, con su largo, se comporta como un punto. En las cuerdas que conocemos ocurre. **En general, lo suponemos.**
+
 *Rows 2 and 9 now carry more:* the antiparticle rests on "one function, only poles" up to five-to-five collisions. **The half of the law without strings (4, 8, 12, …) uses none of this table, and it still takes the antiparticle as a fact.**
 
 ## 6. What pasting has shown
@@ -242,7 +274,7 @@ Eight. Each is something that some line needs and no row gave before.
 
 **What changed after 7d1d1b8c, by section** *(for a reader of that version)*. First lines. **Section 2, Lemma 4:** the last paragraph; the spectators that "ride along" are gone, for that was not shown for every matrix element. **Section 4, 4.3, step 3:** m_μ is the whole entry; the count for the empty entry, now with its premises. **Step 4:** the pull quoted from Lemma 4, and why α₀′ would be seen. **Sections 6, 7, 10, 11 and 12:** this list, the table, the limits, the registry, the next step. *Nothing else.*
 
-**What changed after 55dbcbda, by section.** First lines; the count in the owner's page; **section 0,** the line of marks; **section 5,** (O), its exact words and where it is used; **section 8,** one number; **sections 9, 10 and 11.** *No lemma has changed.*
+**What changed after 55dbcbda, by section.** First lines; the count in the owner's page; **section 0,** the line of marks; **section 5,** (O), its exact words, where it is used, the shift −2, one road to it, and half a page in Spanish; **section 8,** one number; **sections 9, 10 and 11.** *No lemma has changed.*
 
 ## 7. Status of each lemma: who has read it
 
@@ -310,8 +342,10 @@ Eight. Each is something that some line needs and no row gave before.
 | R16197 | In the joining of two equal forces in D = 8 the entry (v, g) vanishes at first order, unseen fields included: by counting X at weights 3 and 2, and by reflecting one component of X at weight 1; with the symmetric vertex this fixes the antisymmetric one | symbolic, by hand; argument by Astra, rederived; conditional on (O); replaces R16194 |
 | R16198 | A lowest-order term B' tr C³ would be seen in a collision of four massless particles in D = 8 | symbolic; core_final_twob.py; Astra |
 | R16199 | The joining of a short string is assumed to act, up to order ε, as a finite sum of local fields at one point (O); the rows place the joining of three strings at a point but do not give this; 24, 12, 26, 10 and the exclusion of D = 8 rest on it, and D = 4, 8, 12, 16, … does not | named assumption; symbolic, by reading; Astra |
+| R16280 | The common power −2 in (O) follows from the first physical element being z²G at order ε⁰ and from the first field with such elements having weight 2, unless the expansion starts with a pure derivative; that clause is part of (O) | symbolic, by hand; unread |
+| R16281 | (O) follows, with its tail by dominated convergence, if a joining can be cut along a circle around the short string into states of finite norm; that statement is not smaller than (O): it needs imaginary time, finitely many states also in the calm state of the surface, and states of weight up to 3 as local fields | symbolic, by hand; argument by Astra, rederived; unread |
 
-**Dependencias:** R16180 de R16181, R16185, R16187 a R16189, R16192, R16193, R16122, R16145, R15861, R16086 y R14460; R16181 de R16085 y R16122; R16184 de R16166 y R16181; R16185 de R15502, R15861 y R15962; R16186 de R16185 y R15962; R16192 de R15962, R16185, R16189 y R16196; R16193 de R16192, R16198 y R15861; R16194 de R16185 y R15881; R16196 de R15500 y R15962; R16197 de R16185 y R15881; R16198 de ninguna; R16187 de R16120; R16188 de R16122; R16189 de R16160; R16190 de R16185. *R16145 (4.3, paso 3) depende ahora de R16185, R16192 y R16193.* R16199 de R16122; R16196 y R16197 dependen también de R16199, y con ellos R15962, R16185, R16192 y R16180.
+**Dependencias:** R16180 de R16181, R16185, R16187 a R16189, R16192, R16193, R16122, R16145, R15861, R16086 y R14460; R16181 de R16085 y R16122; R16184 de R16166 y R16181; R16185 de R15502, R15861 y R15962; R16186 de R16185 y R15962; R16192 de R15962, R16185, R16189 y R16196; R16193 de R16192, R16198 y R15861; R16194 de R16185 y R15881; R16196 de R15500 y R15962; R16197 de R16185 y R15881; R16198 de ninguna; R16187 de R16120; R16188 de R16122; R16189 de R16160; R16190 de R16185. *R16145 (4.3, paso 3) depende ahora de R16185, R16192 y R16193.* R16199 de R16122; R16280 y R16281 de R16199; R16196 y R16197 dependen también de R16199, y con ellos R15962, R16185, R16192 y R16180.
 
 **De dónde viene cada pieza:** core-proof @ 64ec7234; core-line @ 6c46a28e; core-settle @ cdfc43f5; core-review29 @ a828271b; core-shift @ 610441fa; core-review30 @ bdee4028; core-review31 @ 209f9258.
 

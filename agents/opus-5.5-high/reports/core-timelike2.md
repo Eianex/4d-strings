@@ -7,6 +7,8 @@
 
 # core-timelike2: el paso 1, en un solo texto
 
+> **Nota del 31 de diciembre de 2026, integración 92.** Lista en vigor: tercera edición de [core-law](core-law.md), R14792. El cierre es lineal porque no cabe ningún producto (R14968). La prueba de que J sobrevive a los descartes es la de R14966.
+
 > **Nota del 31 de diciembre de 2026, integración 91.** Segundo lector de la misma línea: 1.3, 1.4, 1.5 A, B, D y 1.6 aguantan ([core-review13](core-review13.md), R14820). **CORRECCIONES:** D ≥ 4, no D ≥ 3 (R14824); el cierre lineal no hace falta para el paso 1 (R14821, R14822; Astra ha leído esa cuenta); las G son fermiónicas y las reglas no cambian al trasladar (T1); en D = 4 el nivel k pueden ser dos, y la prueba no cambia. Faltaban «misma fuerza en todo lugar y momento», «locales» y tres hipótesis técnicas (R14789). Lista en vigor: [core-law](core-law.md).
 
 > **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14720 a R14732. Programa repetido, misma salida. Espera un segundo lector. R14726 entra como heurístico, la etiqueta más débil de las dos que propone.

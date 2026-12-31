@@ -5,6 +5,8 @@
 
 # core-price: qué propiedad es el tercer paso
 
+> **Nota del 31 de diciembre de 2026, integración 92.** Segunda lectura de 3.2.1 y 3.3.4 a 3.3.6: aguantan con H1 y H2 (R14970).
+
 > **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14740 a R14754. Los dos programas repetidos, misma salida. R14748 entra corregido: el paso 3a es «materia de una mano», y los tres planos son un caso (R14786). R14741 sustituye a R14684.
 
 ## Una página para el propietario

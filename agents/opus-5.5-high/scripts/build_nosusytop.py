@@ -21,7 +21,7 @@ import sys
 import time
 
 import numpy as np
-from build_planefam import BASE, CT, G2, KIND, NAME, R6, ROOTS, SEC, SM, Y0, E, F, forces, orth
+from build_planefam import BASE, CT, G2, KIND, NAME, R6, ROOTS, SEC, SM, W27, Y0, E, F, forces, orth
 
 C = collections.Counter
 NAMES = {v: k for k, v in NAME.items()}
@@ -426,13 +426,45 @@ def best(path, *files):
 
 
 class Terms:
-    """three-field terms at tree level.  s = 0 fields keep the couplings of the supersymmetric string; two s = 1 fermions take the conjugate scalar"""
+    """three-field terms at tree level.  s = 0 fields keep the couplings of the supersymmetric string; two s = 1 fermions take the conjugate scalar.
+    Copies (build-phase3, 31 Dec 2026): three turned fields of class t couple only through three different copies.  A field of E6* class 1 or 2 is one copy, told apart by the phase of w (`turn`);
+    a field of class 0 has the three together and couples with eps_abc (`block`).  COPIES = False gives back the rule used before"""
+    COPIES = True
 
     def __init__(self, st):
         self.st, self.key = st, collections.defaultdict(list)
         self.rb, self.rf = [o.raw.reshape(len(o.nm), -1) for o in (st.b, st.f)]
         for c, x in enumerate(self.rb.tolist()):
             self.key[tuple(x)].append(c)
+        self.turn = {id(o): self.copy(o) for o in (st.f, st.b)}
+
+    def copy(self, o):
+        """for the fields of class t: (E6* class, phase of w in thirds); compare only fields with the same label s"""
+        V1, V2, d, out = self.st.V1, self.st.V2, self.st.d, {}
+        for i in (i for i, x in enumerate(o.nm) if x == "t"):
+            p = (1 if o.s[i] else -1) * o.raw[i] / 108
+            c = 3 * (p[2] - V1[2] / 18 - o.s[i] * d[2] / 4) @ (W27[0] / 54)
+            assert abs(c - round(c)) < 1e-6
+            out[i] = round(c) % 3, round(3 * (sum(p[b] @ V2[b] for b in range(3)) / 18 - dot(V1, V2) / 648), 3) % 3
+        return out
+
+    def eps(self, a, b, c):
+        """fermions a, b and scalar c of class t with three copies each"""
+        return all(o.nm[i] == "t" and self.turn[id(o)][i][0] == 0 for o, i in ((self.st.f, a), (self.st.f, b), (self.st.b, c)))
+
+    def block(self, a, b, on, rng, val):
+        """mass matrix of the copies of a and b at first order with free sizes; val keeps the values of the three copies of each scalar; None if there is no term"""
+        L = [c for c in self.mass(a, b) if c in on]
+        if not L:
+            return None
+        M = np.zeros((self.st.f.m[a], self.st.f.m[b]))
+        for c in L:
+            if self.COPIES and self.eps(a, b, c):
+                x, y, z = val.setdefault(c, rng.normal(size=3))
+                M += rng.normal() * np.array([[0, z, -y], [-z, 0, x], [y, -x, 0]])
+            else:
+                M += rng.normal(size=M.shape)
+        return M
 
     def ok(self, L):
         """L: (fields, index, sign of the sector)"""
@@ -444,6 +476,9 @@ class Terms:
         if len(u) == 1:
             o, i, _ = next(x for x in L if x[0].nm[x[1]] != "U")
             return o.sec[i] @ u[0][0].ph[u[0][1]] % 3 == 0
+        if self.COPIES and all(o.nm[i] == "t" for o, i, _ in L):
+            (k, x), (_, y) = (self.turn[id(o)][i] for o, i, _ in L[:2])   # the first two have the same label s
+            return k == 0 or abs(x - y) > .1
         return True
 
     def scalars(self, a, b):

@@ -11434,9 +11434,49 @@ Informes `build-trio`, `build-m70two`, `build-const`, `build-ten` y `build-m70te
 
 **5. Lección.** Antes de resolver un vacío, dos cuentas: el coste, y qué raíces dejan enteras los valores. Y F, con los productos largos desde el principio.
 
+## 674. Los acoplos de M65; un neutrino derecho ligero; la fase de los quarks; las cuerdas 24 y 17 (R17591 a R17844)
+
+Informes `build-m65two`, `build-m65coef`, `build-sixcoef`, `build-ninecoef`, `build-excess`, `build-crack`, `build-phase3`, `build-thirdphase`, `build-halfcharge` y `build-onlyus`. *Un autor por resultado, sin lector. Nivel árbol salvo las fuerzas. Ningún número medido queda reproducido. La ley sigue congelada.*
+
+**1. Acoplos de M65.** Los dos giros (1, 1, 1)/3 y (0, 1, 2)/3 se diagonalizan a la vez en SU(3)³ ⊂ E₆: 486 campos, 486 ondas planas (R17784).
+
+- Tres campos: 1224 productos, todos ± g; 38 invariantes; 8964 identidades de gauge sin fallo (R17785, R17786). Tabla `build_m65coef.json`.
+- Seis campos neutros, conjunto 18: ν = I ÷ (2π)³ vale 0, 1, 2, 3 o 6 veces Λ³/6 = 1,861 en 717, 441, 108, 9 y 12 productos (R17822, R17823). Reales (R17824). c = 0,081 g³ ν: 0,34 con 1/α = 14,5 y 0,21 con 20 (R17825). Tabla `build_sixcoef.json`; *no mezclar con la anterior*, porque los signos llevan otros nombres.
+- **Regla** (R17827, R17828): t t t Uⁿ = Λⁿ × entero ÷ n!, Λ = Γ(1/3)³ ÷ (2√3 Γ(2/3)³) = 2,2353. Nueve campos: 0,173 × entero (R17840). Ceros explicados, 192 de 717 (R17829).
+- **Borde** (R17841, R17842, R17844): 1 + S/6 + S²/180 + …, radio en |U| = M_P por plano; de fiar hasta 0,56 M_P.
+- **Lo que cae.** Los vacíos de `build-m65two` llevan productos nulos en el 42 a 73 % del empuje de seis campos: R17725 a R17730 y R17805, sustituidas por R17823. Quedan las cuentas por cargas (R17707 a R17709). *`build-m65three`, posterior, resuelve con la tabla y aparta M65 en el conjunto 18; el 3 no se ha mirado. Fichas en la próxima integración.*
+- Sin cubrir: seis t o más, la segunda operación, las masas de cuatro valores.
+
+**2. El universo joven** (*heuristic*; supone que el dilatón o su tamaño suelto dominan). Dilatón → 46 % bosones, 46 % gauginos, 4 % gravitinos (R17790). Con paridad exacta, Ω h² de 10⁶ a 5 · 10¹⁰ veces 0,12 (R17795).
+
+| m (GeV) | μ′/μ mínimo, núcleos | μ′/μ máximo, neutrino | acoplo máximo de N |
+|---|---:|---:|---:|
+| 10⁶ | 4 · 10⁻¹³ | 2 · 10⁻⁵ | 6 · 10⁻⁵ |
+| 10⁷ | 10⁻¹³ | 8 · 10⁻⁵ | 2 · 10⁻⁴ |
+| 10⁸ | 4 · 10⁻¹⁴ | 2 · 10⁻⁴ | 6 · 10⁻⁴ |
+| 10⁹ | 10⁻¹⁴ | 8 · 10⁻⁴ | 2 · 10⁻³ |
+
+- N ≠ 0 pequeño pide M_N ≲ N² M_s (R17804, *symbolic*). M1: 64 neutros impares de 10¹⁴ GeV o más (R17812), y sin fuerza oculta en P1 y P2 (R17813): **en reserva**, solo mirados esos dos puntos.
+- M65: ninguna simetría de carga de orden 2 o 3 cuenta leptones o bariones igual en las tres familias (R17809, lista completa).
+- Exceso de materia: neutrinos del dilatón, faltan de 160 a 5 · 10⁶ (R17796); gluinos, seno de 0,24 a 0,8 con fase nula en este freno (R17797, R17798); dirección u d d con (u d d)², coeficiente libre (R17799).
+- **Regla** (R17814, sustituye a R17803): un N de masa m o menos, L H_u N ≲ 10⁻⁴, freno sin tamaños sueltos.
+
+**3. La fase.** W = A·(B × C) por ε_abc (R17724). Mínimo real (R17761); masas (m, m, 0) y J = 0 (R17762): *cerrado* (R17763). Dos términos: el tercio es simetría de las ecuaciones (R17767, R17768); girar un plano un tercio es de Weyl(E₆) y actúa como diag(1, 1, ω), con lo que Δ(27) no deja direcciones sin miembro real, para un triplete (R17780, R17781). Tres términos: fase física que depende de los tamaños, *abierto* (R17782).
+
+**4. Cuerdas 24 y 17** (coeficientes de cuatro y seis campos *sorteados*).
+
+- 24: punto con F = 0 hasta cinco campos, solo nuestras fuerzas, 1/α 24,0, 24,1 y 24,0 a 5,4 · 10¹⁷ GeV con valores movidos a mano (R17595, R17596). No aguanta los de seis (R17597); u d d y Q d L a primer orden (R17598).
+- 17, paridad 1647693: D = F = 0 hasta ocho campos, u d d nulo; seis L y una e sin masa hasta cuatro valores (R17599).
+- Los «imposibles» de las cuerdas 0, 1 y 17 valen sin cancelaciones (R17592, R17593).
+- Retiradas R17543 a R17545: los bosones comen dos L y dos e.
+
+**5. Cargas sueltas con un escalar.** Planos: suma (1, 1, 1) (R17714). Izquierda: h₁·h₂ = n − 1 (R17715). Copias distintas si es t·t·t (R17765). Ninguna de las 18 alineadas casa todas sus medias cargas (R17719): el camino D17 a D19 descansa (R17722). La regla de las copias no cambia las masas de un escalar de D17 y D18 (R17783); D16, N138, N759, N153, S0, S5 y S12, cotas superiores (R17766).
+
 ## Siguiente paso
 
-**Lo primero.** M65 con una fuerza oculta SU(2) (sección 673, puntos 1 y 4; `build-m65two`, en marcha). *Pregunta exacta:* con F resuelta hasta ocho campos desde el principio, ¿cabe el coste de sus parejas ligeras en lo que el freno SU(2) acepta, sin dejar ninguna fuerza entera de más? También en marcha y sin conclusiones aquí: `build-halfcharge` (¿puede un doblete de media carga pesar con un escalar, y no con cuatro?) y `build-onlyus` (una cuerda donde pese todo lo que no es nuestro). *Cerrado:* M70 y los desplazamientos puros de orden tres sobre M65 con el freno de su SU(6); la constante de orden 12 de M67. *Sin decidir:* la constante de 53-4. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** La cuerda 17 con paridad 1647693 y sus acoplos de seis campos calculados (sección 674, puntos 1 y 4). *Pregunta exacta:* con esos números en lugar de los sorteados, ¿reciben masa con cuatro valores o menos sus seis parejas L y su pareja e? Antes de resolver ningún vacío, mirar si las ecuaciones F = 0 apagan justo los valores que darían esas masas. En marcha y sin conclusiones aquí: `build-allorders` (sumar la serie en los campos sin girar) y `build-lightn` (qué mantiene ligero un solo neutrino derecho). *Cerrado:* φ³ y el tercio de vuelta exacto como origen de la fase, y el camino D17 a D19. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (31 de diciembre, vigésima primera entrada): **Lo primero.** M65 con una fuerza oculta SU(2) (sección 673, puntos 1 y 4; `build-m65two`, en marcha). *Pregunta exacta:* con F resuelta hasta ocho campos desde el principio, ¿cabe el coste de sus parejas ligeras en lo que el freno SU(2) acepta, sin dejar ninguna fuerza entera de más? También en marcha y sin conclusiones aquí: `build-halfcharge` (¿puede un doblete de media carga pesar con un escalar, y no con cuatro?) y `build-onlyus` (una cuerda donde pese todo lo que no es nuestro). *Cerrado:* M70 y los desplazamientos puros de orden tres sobre M65 con el freno de su SU(6); la constante de orden 12 de M67. *Sin decidir:* la constante de 53-4. La ley no se toca salvo que un error cambie algo que usamos.
 
 Anteriores (31 de diciembre, vigésima entrada): **Lo primero.** La fase de la tercera operación en los dos tríos de M65 (sección 672, punto 5; `build-trio`, en marcha). *Pregunta exacta:* ¿hay una tercera operación que dé la misma fase a las tres 15 de cada trío y conserve tres familias, las dos uniones y el top? Se mira a mano antes de resolver ningún vacío. También en marcha y sin conclusiones aquí: `build-const` (la constante contada sobre F = 0) y `build-onlyus` (una cuerda donde pese todo lo que no es nuestro). Sin supercompañeras: ¿permite la regla de profundidad una división que oriente igual todos los dieces, con cinco o seis (672, punto 3)? *Cerrado:* D16, y los puntos de M68 y M69. La ley no se toca salvo que un error alcance algo en uso.
 

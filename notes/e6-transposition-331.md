@@ -11238,9 +11238,56 @@ Informes `build-topbottom`, `build-17`, `build-sfold`, `build-e6cube`, `build-ni
 
 **7. S2** (`build-charm2`). Punto con 14 campos, D = 0 y sin F hasta nueve: top sin valores y charm con tres, en el mismo Higgs ligero (R17280). Queda un tamaño x entre 0 y 1/3, y charm/top va de 0 a infinito (R17281); con el top en 0,54, 0,017 frente a 0,003 (R17282). Sobran parejas (R17283). En reserva.
 
+## 670. La regla del top para toda la familia pesada; dos fuerzas ocultas y un segundo freno; M65; la regla de profundidad contra el taquión; el intercambio de tres copias (R17313 a R17503)
+
+Informes `build-tau`, `build-race`, `build-sisters`, `build-m65`, `build-notachyon`, `build-n138` y `build-swap3`. *Un autor por resultado, sin lector, nivel árbol. Ningún número medido queda reproducido. La ley sigue congelada.*
+
+**1. La familia pesada** (`build-tau`). Sean x los corrimientos (familia menos plano, módulo 3) de Q, u y d. Los acoplos del 27 de E₆ dan e = −(Q + u), L = u + d − Q, H_u = −(Q + u), H_d = −(Q + d) (R17427).
+
+- *Regla* (R17426): una masa up si Q ≠ u, una down si Q ≠ d, una de leptón si u ≠ d; si no, dos iguales. Nunca cero. De las 27 elecciones: 3 dan (2, 2, 2), 6 (2, 1, 1), 6 (1, 2, 1), 6 (1, 1, 1) y 6 (1, 1, 2).
+- Separar color y débil de *todo* SU(5) de E₆ pide u = d ≠ Q: (1, 1, 2) es forzoso con H_d sin girar (R17428). *Los dos Higgs en el plano gastado: apartado.*
+- *Salida* (R17429): H_u en el plano gastado p, H_d en el del u del top, p − 1. Down: 0. Leptón: 0 si L y e de p también pesan.
+- Las 11 cuerdas de dos copias con top tienen un punto (1, 0, 0) con D = 0 y sin F cúbica; al menos 13 de las 27 de una copia (R17431). Con el plano exacto, 10 de 11. *Elegido:* qué doblete es H_d y los campos.
+- *Siguiente escalón: tres valores* (R17433). En los contenidos 23 y 24 cada campo lleva una unidad de una carga módulo 3, y todo término tiene 3, 6, 9… campos (R17432).
+- M64 tiene un punto con bottom y tau a tres valores (R17434), pero D = 0 los hace grandes: bottom/top de 0,18 a 0,31 y tau/top de 0,07 a 0,12, *de 9 a 30 y de 3 a 10 veces de más* (R17435, coeficientes prestados del giro (1/6, 1/6, 1/3)).
+
+**2. Dos condensados** (`build-race`; el mecanismo es conocido, [hep-th/9204012](https://arxiv.org/abs/hep-th/9204012)). Con x = 1/α, P = D^(1/C) y D = ∏ (m/M_s)^T, m_3/2 va como (P₂/P₁)^(C₂/(C₂ − C₁)) (R17417).
+
+- N = D₂/D₁ es neutro bajo todo U(1), también el anómalo: la carga de D es la anomalía mixta, igual para niveles iguales (R17419).
+- Por tanto D = 0 no fija N, y en el equilibrio ∂W/∂ln N = Λ₂³ ≠ 0. *Hacen falta dos frenos* (R17420, límite rígido).
+- Filtro: T₂/C₂ ≥ T₁/C₁, sin cargas nuestras en esa materia (R17425, *juicio*). Lo cumplen 3 de 253 parejas guardadas y una empata (R17421).
+- L60 = V (17,1,60,114,56,1), k_Y = 8/3: x = 8,6, m_3/2 cerca de 5 · 10⁶ GeV, *buscado, no predicho* (R17423). Las fuerzas visibles fallan por 5 y F = 0 no está resuelta (R17424). En M35, M38 y M39 no se halla equilibrio; una búsqueda local no es una prueba (R17422). V < 0, unas 10⁹⁷ veces lo observado.
+
+**3. Las hermanas de M64 y M65** (`build-sisters`, `build-m65`). M65 es el contenido 23, [1, 1, 0, 28, 53, 0].
+
+- El fallo oculto de M64 es *un accidente del segundo desplazamiento*: en 23 y 24 los pesos de SU(6) solo aparecen en el plano y en t, en estados neutros para nosotros (R17314).
+- M65: 22 a 24 campos, D = 0, sin F de tres a siete campos (R17348). El top sobrevive solo si la débil se funde en dos clases (R17347). Fallo de las fuerzas ± 0,5, ± 0,8 y ± 1,2 con tamaños elegidos (R17350).
+- *Primer fallo:* una sola fuerza oculta (R17354). Otro desplazamiento oculto: 95 parejas, 3 cierran, 9 cuerdas; tres familias solo con SU(6) (R17477, R17478). En 72 594 cuerdas, tres familias nunca con dos fuerzas distintas (R17480): *agotamiento, sin razón corta.* Sp(6) y Sp(4) × SU(2) dejan seis U(1) o más (R17482).
+- *Choque de escalas:* m_3/2 = 10⁸ GeV pide x < 18,9 con SU(3), y las fuerzas piden de 21,4 a 24,5 (R17483, R17484). **M65, en reserva** (R17487).
+- La hermana SO(8) × SU(3) empata en el filtro, 18/6 = 9/3, con seis familias (R17479). Abierta.
+- *Repetido aquí:* el término Q Q Q L pide ocho valores en el tercer punto y cinco en el segundo; el «dos de diez» de R17352 depende del tamaño común.
+
+**4. Sin supercompañeras** (`build-notachyon`, `build-n138`). E = (θ₁ + θ₂ + θ₃)/2 − 1/2 en la clase escalar: −1/2, −1/6 y +1/6 sin giro, con un plano quieto y girando los tres (R17321). Dos giros de orden tres dejan un plano quieto en 6 de 8 elementos (R17322).
+
+- *Regla de profundidad* (R17323): si los mínimos de los tres bloques de V_g + d suman 2 o más en cada puerta, y d² ≥ 2, no hay taquión con ninguna fase. Suficiente, no necesaria. La cumplen 7043 cuerdas (R17324), 0 de las 63 y 4 de las 18 anteriores (R17325, R17326). Calculados 10 302 espectros: ninguno con taquión.
+- *N138* (R17438): la paridad R borra el escalar que rompería SU(2)_R (R17441, R17442). *Apartada.*
+- Ese escalar da media vuelta en la parte visible y vuelve si la oculta da la otra media (R17444). Vive en V_g con norma 2; el taquión, en V_g + d con 5/3: *son compatibles* (R17445).
+- Con SU(2)_R: 51 espectros limpios, ninguno con el escalar (R17446). Con SU(4): 2340, y 531 lo tienen (R17497, R17498).
+- *N759, abierta, no candidata* (R17499): el color falla un 17 % (R17501); en ninguno de los 531 hay D = 0 con el escalar encendido (R17500); top, 188 GeV (R17502).
+- Con SU(2)_R rota cerca de 10¹⁰ GeV el fallo es del 1 %: mecanismo conocido, *sin cuerda limpia en la lista*.
+- **Correcciones** (R17503): R17440 entra como *abierta*, por el signo del término del U(1) anómalo; R17438, con la condición de que pesen los campos ocultos de más (b = −1 con todos sin masa).
+
+**5. El intercambio de tres E₆ que gira los tres planos** (`build-swap3`). E₆ a nivel 3, tres adjuntos y 3⁹/3⁷ = 9 copias del 27 (R17457, conocido: [hep-th/9610106](https://arxiv.org/abs/hep-th/9610106)). Con una línea de orden tres, 3573 casos: 0 o 9 familias limpias (R17458). *No es madre.*
+
+- Con un adjunto S = X, el acoplo es X·(λ₀ + w λ₁ + w² λ₂), con λⱼ el peso del campo de etiqueta j (R17460, *numérico en una terna y simetría a mano*).
+- X real: charm = top exacto (R17461). Un solo up: Q : u : H_u = w : 1 : w² (R17462). Up, down y leptón no pueden ser los tres únicos: el tercero queda en 1/2 o 0,577 (R17463).
+- El plano y la etiqueta del intercambio son la misma para S: la cuenta da 3 − 1 = 2 (R17464). La dirección especial falla en μ/τ = 0,577 y en un bottom igual al top (R17465).
+
 ## Siguiente paso
 
-**Lo primero.** Las hermanas de M64, los otros 24 contenidos con dos copias (sección 669, puntos 1 y 2), por tres filtros de cargas antes de buscar vacío. *Pregunta exacta:* ¿tiene alguno una fuerza oculta sin materia nuestra suelta, una pareja Q sin masa a primer orden y el Higgs del bottom fuera del plano gastado? En marcha y sin conclusiones aquí: `build-sisters`, `build-tau` y `build-notachyon`; `build-race`, acabado, entra en la próxima. *Cerrado:* M64 como cuerda de trabajo, top y bottom a primer orden con √2 g, el tres sobre la intensidad para nuestras fuerzas y la E₆³ a nivel uno como madre (669). La ley no se toca salvo que un error alcance algo en uso.
+**Lo primero.** El bottom y el tau con los coeficientes propios de la clase (sección 670, punto 1; `build-btau`, en marcha). *Pregunta exacta:* ¿vale el primer coeficiente de tres valores del bottom de M64, campos 179, 234 y 251, con los giros (1, 1, 1)/3 y (0, 1, 2)/3, mucho menos de los 63 a 109 prestados? Si vale lo mismo, la madre tiene que admitir valores cerca de 0,06 M_P. También en marcha y sin conclusiones aquí: `build-half6` (de seis familias a tres en la hermana SO(8) × SU(3) de M65) y `build-lr10` (el escalar que rompe la débil derecha, en otra red). *Cerrado:* los dos Higgs en el plano gastado, otro desplazamiento oculto de orden tres para M65, y el intercambio de tres E₆ como madre (670). La ley no se toca salvo que un error alcance algo en uso.
+
+Anteriores (31 de diciembre, decimoséptima entrada): **Lo primero.** Las hermanas de M64, los otros 24 contenidos con dos copias (sección 669, puntos 1 y 2), por tres filtros de cargas antes de buscar vacío. *Pregunta exacta:* ¿tiene alguno una fuerza oculta sin materia nuestra suelta, una pareja Q sin masa a primer orden y el Higgs del bottom fuera del plano gastado? En marcha y sin conclusiones aquí: `build-sisters`, `build-tau` y `build-notachyon`; `build-race`, acabado, entra en la próxima. *Cerrado:* M64 como cuerda de trabajo, top y bottom a primer orden con √2 g, el tres sobre la intensidad para nuestras fuerzas y la E₆³ a nivel uno como madre (669). La ley no se toca salvo que un error alcance algo en uso.
 
 Anteriores (31 de diciembre, decimosexta entrada): **Lo primero.** Los otros 24 contenidos con dos copias (sección 668, punto 1), por dos filtros de cargas antes de buscar vacío. *Pregunta exacta:* ¿tiene alguno una fuerza oculta sin materia cargada suelta, y una pareja Q sin masa a primer orden? En marcha y sin conclusiones aquí: `build-sisters`, `build-charm2` y `build-nosusy13`; `build-17`, acabado, entra en la próxima. *Cerrado:* el campo 25 de M56 como charm con el protón protegido, y el punto guardado de M64 (668). La ley no se toca salvo que un error alcance algo en uso.
 

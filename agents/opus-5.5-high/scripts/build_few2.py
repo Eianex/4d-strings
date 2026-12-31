@@ -1,5 +1,5 @@
 """build-few2: how many weak-charged spares may sit at the size v of the scalars for the forces to meet; the gate on the stored contents; the best string with its symmetry vacuum.
-Commands: hand (written before the gate).  Stored lists of build_deep.py in $NOSUSY13."""
+Commands: hand (written before the gate), gate, sym, vac, lines, pick (writes data/build_few2.json), look, table, orders (writes data/build_few2_orders.json), forces, proton, three.  Stored lists of build_deep.py in $NOSUSY13."""
 import collections
 import json
 import re
@@ -32,6 +32,16 @@ def hand():
     print("largest W (weak - SU(4) coefficient of the spares at v) with |off| < 1, by the number of light (6):")
     for e in (.06, .17, .3, .5):
         print(f"  e {e}:", {n: round((1 - off(e, n)[0]) / (off(e, n, (1, 0, 0))[0] - off(e, n)[0]), 1) for n in range(0, 10)})
+
+
+def three():
+    """by hand, after the forces of D18: one breaker marries at most three (6), one for every family F_R; the other n - 3 keep a d pair at m under M_R.  Window of W (weak - SU(4) coefficient at v) with |off| < 1 at e = 0.17"""
+    for m in (1e10, 1e8, 1e6, 2e3):
+        row = {}
+        for n in range(3, 10):
+            z, u = off(.17, n, light=m, under=n - 3)[0], off(.17, n, (1, 0, 0), light=m, under=n - 3)[0]
+            row[n] = (round((-1 - z) / (u - z), 1), round((1 - z) / (u - z), 1))
+        print(f"  d pairs at {m:.0e}: W from, to by number of light (6):", row)
 
 
 def frame(st, q):
@@ -296,18 +306,6 @@ def square(O, f=T6.steps):
     P = np.full((n, n), np.inf)
     P[:O.shape[0], :O.shape[1]] = O
     return f(P)
-
-
-def exact(n, which="0", cb="5.8"):
-    """vacuum `which`: least number of scalars of every mass, to all orders; d pairs also with breakers, each costing cb scalars (v_B / Ms = 3.4e-5 = 0.17^5.8)"""
-    T6.steps = square
-    st, a4, w, r, H = use(n)
-    R, cb = np.vstack([a4, w, r, H]), float(cb)
-    on = np.array(T6.load("build_few2.json")["vacua"][int(which)]["scalars"])
-    hb = K.right(st.b, False)
-    for k, (I, J) in T6.weights(st, R).items():
-        if I and J:
-            print("    ", NAMES.get(k[:5], k), "hidden" if any(k[5:]) else "", "copies", int(st.f.m[I].sum()), int(st.f.m[J].sum()), "orders", T6.orders(st, (I, J), st.b.X[on], hb[on]), flush=True)
 
 
 def orders(n, *which):

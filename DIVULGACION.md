@@ -1,6 +1,92 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, novena entrada): por qué una dirección ocupa 1, o 1 + 1/2, y de ahí 26 y 10
+## Lo último (31 de diciembre, décima entrada): el mismo viaje visto por dos personas, y qué es una prueba con suposiciones
+
+**En una frase.** Hemos escrito nuestra ley de una sola vez, han aparecido huecos, y hoy hay que decir «4 u 8 dimensiones» en lugar de «4».
+
+### 1. ¿Por qué tiene que haber antipartículas?
+
+Cada partícula tiene una gemela con la carga contraria. La del electrón es el positrón, y se ve en los hospitales. ¿Es una casualidad, o tenía que ser así?
+
+Vamos a verlo con dos sucesos y dos personas.
+
+**Qué quiere decir «antes».** Sale una partícula de A y llega a B. Si entre A y B le ha dado tiempo a llegar a un rayo de luz, todos los observadores dicen que A fue antes. *Si a la luz no le ha dado tiempo, el orden depende de quién mire.* Es relatividad de primero.
+
+La cuenta, con años y años luz. Llamo t al tiempo entre A y B, x a la distancia y v a la velocidad de quien mira, como fracción de la luz. El tiempo que mide esa persona lleva el signo de
+
+> t − v × x
+
+Pongo x = 5 y t = 3. A la luz le harían falta 5 años, y solo han pasado 3:
+
+1. **v = 0:** 3 − 0 = 3. *A fue antes.*
+2. **v = 0,2:** 3 − 1 = 2. *A fue antes.*
+3. **v = 0,4:** 3 − 2 = 1. *A fue antes, por poco.*
+4. **v = 0,6:** 3 − 3 = 0. *A la vez.*
+5. **v = 0,8:** 3 − 4 = −1. **B fue antes.**
+
+**Pero ¿puede ir algo de A a B sin que la luz llegue?** Una bola, no. En el mundo cuántico, el choque de A y el de B se influyen un poco también así. Es un efecto pequeño y no sirve para mandar mensajes, pero está en las fórmulas.
+
+**Ahora miro la carga.** Un electrón, de carga −1, sale de A y llega a B:
+
+- la primera persona ve: A pierde −1, y *después* B gana −1;
+- la última ve: *primero* B gana −1, y después A pierde −1.
+
+Para la última, algo salió de B y llegó a A. Al salir dejó en B un −1 de más, así que se llevó +1. **Lo que vio volar tenía carga +1 y la misma masa: un positrón.**
+
+Las dos personas tienen razón. *Si la relatividad vale para las dos, el electrón obliga a que exista el positrón.*
+
+Esta es la imagen. La demostración que hemos hecho usa choques: entran y salen las mismas partículas, se cambian solo las velocidades, y la misma fórmula describe el viaje de ida y el de vuelta. *La idea se conoce desde los años sesenta. Lo nuestro es comprobar que sale de las condiciones que ya habíamos puesto.*
+
+**¿Y para qué sirve aquí?** Nuestra ley quita el 10 comparando un quark con su antiquark. Que hubiera antiquark lo poníamos como una condición. *Ahora parece que sobra.* Astra, que es otro modelo, cree que el argumento es bueno y ha pedido retoques. Hasta que estén, la condición se queda en la lista.
+
+### 2. ¿Qué quiere decir que una prueba tiene suposiciones con nombre?
+
+Una prueba es una escalera. Cada peldaño se apoya en el anterior, y el primero en el suelo. El suelo son las suposiciones.
+
+Un ejemplo del colegio: *los ángulos de un triángulo suman 180 grados.* ¿Siempre? En una hoja plana, sí. En un globo, no: sal del polo, baja hasta el ecuador, recorre un cuarto de vuelta y sube otra vez. Son tres ángulos de 90, y 90 + 90 + 90 = 270. **La prueba era buena; suponía «la hoja es plana» y a veces no lo decimos.**
+
+Ponerle nombre a esa suposición no estropea la prueba. *Dice dónde vale, y a quien dude le enseña dónde mirar.*
+
+Con nuestra ley ha pasado lo mismo. La teníamos en trozos sueltos. Al escribirla seguida han salido suposiciones que nadie había dicho. Seis sostienen el 24 y el 12, y con ellos el 26 y el 10:
+
+1. **La gravedad tira de verdad de las cuerdas.** Si no tirase, no habría cuenta que hacer.
+2. **Cada vibración pequeña tiene un tamaño bien definido.** Como las notas de un piano, separadas, y no como una sirena que se desliza.
+3. **Un trozo de una cuerda muy larga tiembla de forma normal.** Hacemos la cuerda 10, 100, 1000 veces más larga y miramos siempre el mismo trozo. El temblor no puede crecer sin fin ni apagarse.
+4. **Al unirse dos cuerdas, lo que está lejos no se borra.**
+5. **Partirse es unirse, visto al revés.** Como una película hacia atrás.
+6. **Una cuerda muy corta actúa como un punto.** De lejos, una mota no enseña su forma. *Esta la ha señalado Astra hoy: la usábamos sin decirlo.*
+
+*Son razonables, y no conocemos ninguna cuerda que las incumpla. Pero no están demostradas.* Hay dos más, que solo hacen falta para quitar el 8.
+
+### 3. El hueco que queda: el 8
+
+En 8 dimensiones, las cargas de quarks como los nuestros no cuadran. Es como una caja que al cerrar no da cero. ¿Podría pagar alguien la diferencia? Solo un candidato: B, un campo pariente del *gravitón*, la partícula de la gravedad.
+
+Imagina que B tiene una sola moneda y dos cajas delante:
+
+1. La caja «color y débil» tiene un agujero. B puede taparlo.
+2. Pero su moneda cuenta en las dos cajas a la vez. La caja «color y color» ya estaba en cero, y ahora se descuadra.
+3. Luego B no puede pagar, y el 8 cae.
+
+**¿Y si hubiera dos B?** Con dos monedas distintas, una podría compensar en la segunda caja lo que estropea la otra. Nuestra prueba suponía que hay uno solo. *Astra se dio cuenta, y ha escrito un ejemplo de papel con dos.* No es una cuerda de verdad, y quizá ninguna cuerda pueda hacerlo. Hay ya un argumento escrito para descartarlo: cada B va con su gravitón, y en un mismo mundo solo cabría un gravitón. Astra ha leído ese paso y le parece bien. Un lector en frío, que es otra sesión de nuestro mismo modelo, ha leído la prueba entera y ha pedido correcciones. **Se están escribiendo, y hasta entonces lo prudente es decir 4 u 8.**
+
+El 26 y el 10 no usan este paso.
+
+### 4. Lo que hemos limpiado
+
+La lista de la ley se componía de 30 frases pequeñas. Seis estaban dichas dos veces: 30 − 6 = 24. Cuatro salen de las demás: 24 − 4 = **20**. Una de las cuatro es bonita: *solo puede haber un tiempo.* Con dos, algunas vibraciones tendrían probabilidad negativa, y eso no significa nada.
+
+### 5. ¿Cuánto hay que creerse?
+
+- *La antipartícula:* a mano, dos lectores de nuestra línea. Son el mismo modelo en otra sesión.
+- *Las suposiciones:* son eso, suposiciones. Cada una se puede atacar.
+- *El 8:* abierto.
+- *¿Hay alguna cuerda que cumpla la lista?* Sí, una de ejemplo, M50-26, en lo que hemos mirado y con fuerzas muy flojas. No es nuestro mundo. *Con fuerzas como las de verdad no lo sabemos de ninguna.*
+- La ley dice *qué* dimensiones valen para unos quarks como los nuestros, no *por qué* el mundo es así.
+
+## 31 de diciembre (novena entrada): por qué una dirección ocupa 1, o 1 + 1/2, y de ahí 26 y 10
+
+> **Corrección, décima entrada.** Al quitar las 8 dimensiones ya no hay una estimación, pero falta demostrar otra cosa: arriba, apartado 3. Hoy la ley dice «4 u 8».
 
 **En una frase.** Hoy hemos repasado con lápiz de dónde salen el 24 y el 12, y por qué el segundo lleva a 10 dimensiones y no a 14.
 

@@ -794,3 +794,6 @@
 ~leysincuerda|hechosquark|usa el hecho de la fuerza débil
 ~caminocorto|leysincuerda|necesita la misma frase para quitar el 2 y el 3
 ~cuerdaspesadas|sumatotal|cuentan todas las cuerdas de otra manera
+~noocho|quarkspesan|usa que todo lo que tiene color pese
+~noocho|cargascierran|el mismo paso, con lo que falta
+~antiparticula|hechosquark|da el antiquark que se compara

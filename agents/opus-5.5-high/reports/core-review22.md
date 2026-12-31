@@ -7,6 +7,8 @@
 
 # core-review22: segundo lector de core-thirteen
 
+> **Nota del 31 de diciembre de 2026, integración 99.** La estimación de la masa de la W (R15584) se queda *como control*: el paso «no 8» ya no la usa ([core-shift](core-shift.md), R16071). Que el campo que paga sienta al gluón y sea uno solo no está probado con la lista (Astra).
+
 > **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15580 a R15587; R15582, heurístico. Su texto es la condición 13 de [core-law](core-law.md). Programa repetido, misma salida.
 
 ## Una página para el propietario

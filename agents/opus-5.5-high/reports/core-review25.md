@@ -5,6 +5,8 @@
 - **Deducido, con hipótesis:** los dos lados, el álgebra entera en cada uno y las dos manos del gravitón. *Una sola velocidad: deducida si una mitad del gravitón es una vibración de posición y nada más (24 + 24, 24 + 12); si no, se impone.*
 - **Seguir o cerrar:** se cierra, con una frase más en la 11. *Queda como hipótesis lo que añade la 11, y la forma del empujón.*
 
+> **Nota del 31 de diciembre de 2026, integración 99.** A la igualdad de R15843 le falta un término si hay giro propio: [Aₙ, Aₘ] = (n − m) Aₙ₊ₘ + nm [Sₙ, Sₘ] ([core-line](core-line.md), R16046). En el lado de 24 no cambia nada; en el de 12 hace falta que el giro propio sea un campo de un solo lado. Y el paso del círculo a la recta tiene ya su frase, (S′), puesta (R16122).
+
 # core-review25: ¿de dónde sale la línea 4?
 
 > **Pasada del 31 de diciembre de 2026 (core-speed), pedida por Astra.** Leyó la sección 2 y **no dio por cerrado el caso de una velocidad mayor que la de X.** Tenía razón: mi prueba suponía que todo campo mixto es una suma de productos, y el teorema no lo dice; y usaba un vacío que puede no estar entre las cuerdas físicas. *Corregido abajo.* La prueba nueva está en la sección 2.2; usa su norma exacta. **R15842 queda condicional y lo sustituyen R15848 a R15853.**

@@ -1,0 +1,332 @@
+# build-nine31: outputs of scripts/build_line3.py with MOTHER=13,26,31
+## summary
+strings with a place 199422 of 211464
+three clean: 2874 places 3584 Counter({'turn breaks SU(5)': 3436, 'line alone': 148})
+M71 place turn breaks SU(5)
+passing 904 strings 760 Counter({('turn breaks SU(5)', (2,)): 546, ('turn breaks SU(5)', ()): 280, ('turn breaks SU(5)', (1, 1)): 40, ('line alone', (2,)): 20, ('turn breaks SU(5)', (2, 2)): 14, ('turn breaks SU(5)', (1, 1, 2)): 4})
+kin of M71 [(36, 56, 51, 2, 1), (50, 94, 48, 1, 1)]
+pure SO(8) without anomaly, strings 86
+904 tops Counter({(2,): 566, (): 280, (1, 1): 40, (2, 2): 14, (1, 1, 2): 4})
+light none, tops Counter({(2,): 366, (): 198, (2, 2): 6})
+extra Q/u pairs with tops [(((2,), 0, 0), 508), (((), 0, 0), 280), (((2,), 2, 1), 42), (((1, 1), 0, 0), 40), (((2,), 1, 2), 16), (((2, 2), 2, 1), 12), (((1, 1, 2), 0, 0), 4), (((2, 2), 1, 2), 2)]
+anomalous 0: [(((2,), False, ('SO(8)', 0.0)), 74), (((), False, ('SO(8)', 0.0)), 12)]
+udd,lle,tops Counter({(False, False, True): 538, (True, True, False): 268, (True, True, True): 44, (True, False, True): 24, (False, True, True): 18, (True, False, False): 12})
+## sisters
+sister 31 places, strings (3584, 2874) same number for every (first line, second line, place): True ; same without the names of the lines: True True
+sister 34 places, strings (3584, 2874) same number for every (first line, second line, place): True ; same without the names of the lines: True True
+sister 73 places, strings (3584, 2874) same number for every (first line, second line, place): True ; same without the names of the lines: True True
+## rules and exam, parts 1 to 7
+== rules n1.pkl u1.pkl 0 1 100
+places 506 31 s
+   205 b: no hidden force of C 5 or 6 outside ours {'SU(2)/SU(3)': 119, 'SU(2)/SU(4)': 21, 'SU(3)/SU(3)': 18, 'SU(2)/SU(2)/SU(4)': 11, 'SU(3)/SU(4)': 10, 'SU(5)': 8}
+   133 PASS {'SU(2)/SU(3)': 71, 'SU(3)/SU(4)': 24, 'SU(2)/SU(2)/SU(3)': 20, 'SU(2)/SU(5)': 6, 'SU(2)/SU(4)': 3, 'SU(3)/SU(3)': 2}
+   90 b: hidden matter without a partner {'SU(2)/SU(3)': 26, 'SU(2)/SU(4)': 11, 'SU(3)/SU(4)': 11, 'SU(2)/SU(2)/SU(4)': 7, 'SU(4)/SU(4)': 5, 'SU(4)/SU(5)': 4}
+   65 c: hypercharge anomalous {'SU(2)/SU(3)': 30, 'SU(2)/SU(2)/SU(3)': 17, 'SU(2)/SU(2)/SU(2)/SU(3)': 4, 'SU(2)/SU(3)/SU(5)': 3, 'SU(2)/SU(2)/SU(4)': 3, 'SU(3)/SU(3)/SU(4)/SU(4)': 2}
+   7 b: too much hidden matter to grow {'SU(2)/SU(2)/SU(4)': 5, 'SU(3)/SU(4)': 1, 'SU(2)/SU(5)': 1}
+   6 c: D = 0 impossible with the hidden force whole {'SU(3)/SU(5)': 3, 'SU(2)/SU(3)': 2, 'SU(2)/SU(2)/SU(4)': 1}
+31 s
+== exam u1.pkl v1.pkl 0 1 100
+places 133 ; with a top at first order 92 ; every extra pair can have a mass by charges 77 ; both 46
+14 s
+== rules n2.pkl u2.pkl 0 1 100
+places 491 27 s
+   215 b: no hidden force of C 5 or 6 outside ours {'SU(2)/SU(3)': 96, 'SU(3)/SU(3)/SU(4)': 26, 'SU(2)/SU(2)/SU(3)/SU(3)': 24, 'SU(2)/SU(2)/SU(4)': 16, 'SU(3)/SU(3)': 15, 'SU(3)/SU(4)': 9}
+   134 PASS {'SU(2)/SU(3)': 84, 'SU(3)/SU(4)': 21, 'SU(2)/SU(2)/SU(3)': 12, 'SU(2)/SU(5)': 4, 'SU(2)/SU(3)/SU(4)': 4, 'SU(4)/SU(4)': 4}
+   82 b: hidden matter without a partner {'SU(3)/SU(4)/SU(4)': 24, 'SU(2)/SU(3)': 20, 'SU(2)/SU(2)/SU(4)': 10, 'SU(3)/SU(4)': 8, 'SU(4)/SU(5)': 4, 'SU(3)/SU(5)': 4}
+   28 c: hypercharge anomalous {'SU(2)/SU(3)': 12, 'SU(2)/SU(2)/SU(2)/SU(3)': 4, 'SU(2)/SU(2)/SU(4)': 3, 'SU(2)/SU(3)/SU(3)': 2, 'SU(3)/SU(4)': 2, 'SU(2)/SU(4)': 2}
+   27 c: D = 0 impossible with the hidden force whole {'SU(2)/SU(2)/SU(3)/SU(4)': 20, 'SU(3)/SU(5)': 4, 'SU(2)/SU(3)': 3}
+   5 b: too much hidden matter to grow {'SU(3)/SU(4)': 2, 'SU(2)/SU(5)': 2, 'SU(2)/SU(2)/SU(4)': 1}
+27 s
+== exam u2.pkl v2.pkl 0 1 100
+places 134 ; with a top at first order 84 ; every extra pair can have a mass by charges 84 ; both 43
+14 s
+== rules n3.pkl u3.pkl 0 1 100
+places 423 20 s
+   217 b: no hidden force of C 5 or 6 outside ours {'SU(2)/SU(3)': 123, 'SU(2)/SU(2)/SU(4)': 17, 'SU(2)/SU(4)': 15, 'SU(3)/SU(3)': 11, 'SU(3)/SU(5)': 11, 'SU(2)/SU(2)/SU(2)/SU(3)': 10}
+   99 PASS {'SU(2)/SU(3)': 61, 'SU(3)/SU(4)': 17, 'SU(2)/SU(2)/SU(3)': 12, 'SU(3)/SU(5)': 3, 'SU(2)/SU(5)': 2, 'SU(2)/SU(4)': 2}
+   56 b: hidden matter without a partner {'SU(2)/SU(3)': 21, 'SU(2)/SU(4)': 14, 'SU(2)/SU(2)/SU(4)': 6, 'SU(3)/SU(3)': 5, 'SU(3)/SU(3)/SU(4)/SU(4)': 4, 'SU(4)/SU(5)': 2}
+   38 c: hypercharge anomalous {'SU(2)/SU(3)': 13, 'SU(3)/SU(4)': 6, 'SU(2)/SU(2)/SU(2)/SU(3)': 4, 'SU(2)/SU(3)/SU(4)/SU(5)': 3, 'SU(2)/SU(4)': 3, 'SU(3)/SU(3)/SU(4)': 2}
+   9 c: D = 0 impossible with the hidden force whole {'SU(2)/SU(3)': 5, 'SU(3)/SU(5)': 4}
+   4 b: too much hidden matter to grow {'SU(3)/SU(4)': 2, 'SU(2)/SU(5)': 2}
+20 s
+== exam u3.pkl v3.pkl 0 1 100
+places 99 ; with a top at first order 71 ; every extra pair can have a mass by charges 59 ; both 36
+10 s
+== rules n4.pkl u4.pkl 0 1 100
+places 398 18 s
+   215 b: no hidden force of C 5 or 6 outside ours {'SU(2)/SU(3)': 99, 'SU(2)/SU(2)/SU(2)/SU(3)': 18, 'SU(2)/SU(2)/SU(4)': 16, 'SU(2)/SU(2)/SU(3)/SU(3)': 16, 'SU(3)/SU(3)/SU(4)': 12, 'SU(3)/SU(4)': 11}
+   86 PASS {'SU(2)/SU(3)': 56, 'SU(3)/SU(4)': 19, 'SU(2)/SU(5)': 4, 'SU(2)/SU(2)/SU(4)': 3, 'SU(4)/SU(4)': 2, 'SU(2)/SU(6)': 2}
+   65 b: hidden matter without a partner {'SU(2)/SU(3)': 19, 'SU(2)/SU(4)': 12, 'SU(3)/SU(4)': 10, 'SU(5)': 7, 'SU(3)/SU(5)': 5, 'SU(4)/SU(5)': 4}
+   26 c: hypercharge anomalous {'SU(2)/SU(3)': 12, 'SU(2)/SU(2)/SU(2)/SU(3)': 4, 'SU(3)/SU(4)': 3, 'SU(2)/SU(2)/SU(4)': 2, 'SU(2)/SU(4)': 2, 'SU(2)/SU(3)/SU(3)': 1}
+   3 b: too much hidden matter to grow {'SU(2)/SU(2)/SU(4)': 1, 'SU(3)/SU(4)': 1, 'SU(2)/SU(5)': 1}
+   3 c: D = 0 impossible with the hidden force whole {'SU(2)/SU(3)': 3}
+18 s
+== exam u4.pkl v4.pkl 0 1 100
+places 86 ; with a top at first order 60 ; every extra pair can have a mass by charges 62 ; both 46
+9 s
+== rules n5.pkl u5.pkl 0 1 100
+places 407 22 s
+   184 b: no hidden force of C 5 or 6 outside ours {'SU(2)/SU(3)': 87, 'SU(2)/SU(2)/SU(4)': 24, 'SU(3)/SU(4)': 15, 'SU(2)/SU(4)': 12, 'SU(3)/SU(3)': 8, 'SU(4)/SU(4)': 8}
+   105 PASS {'SU(2)/SU(3)': 52, 'SU(3)/SU(4)': 21, 'SU(3)/SU(5)': 11, 'SU(4)/SU(4)': 10, 'SU(2)/SU(5)': 4, 'SU(2)/SU(6)': 3}
+   85 b: hidden matter without a partner {'SU(2)/SU(3)': 19, 'SU(3)/SU(4)': 15, 'SU(2)/SU(4)': 14, 'SU(3)/SU(5)': 12, 'SU(2)/SU(2)/SU(4)': 5, 'SU(2)/SU(5)': 4}
+   17 c: hypercharge anomalous {'SU(2)/SU(3)': 11, 'SU(2)/SU(3)/SU(4)/SU(5)': 3, 'SU(3)/SU(3)/SU(4)': 2, 'SU(3)/SU(3)/SU(4)/SU(4)': 1}
+   11 c: D = 0 impossible with the hidden force whole {'SU(2)/SU(3)': 6, 'SU(2)/SU(2)/SU(4)': 5}
+   5 b: too much hidden matter to grow {'SU(2)/SU(2)/SU(4)': 3, 'SU(5)': 2}
+22 s
+== exam u5.pkl v5.pkl 0 1 100
+places 105 ; with a top at first order 61 ; every extra pair can have a mass by charges 57 ; both 41
+11 s
+== rules n6.pkl u6.pkl 0 1 100
+places 429 22 s
+   201 b: no hidden force of C 5 or 6 outside ours {'SU(2)/SU(3)': 103, 'SU(2)/SU(2)/SU(4)': 20, 'SU(3)/SU(4)': 16, 'SU(2)/SU(4)': 14, 'SU(2)/SU(2)/SU(2)/SU(3)': 14, 'SU(2)/SU(2)/SU(3)/SU(3)': 8}
+   94 PASS {'SU(2)/SU(3)': 70, 'SU(3)/SU(4)': 13, 'SU(2)/SU(4)': 5, 'SU(2)/SU(5)': 2, 'SU(2)/SU(2)/SU(4)': 2, 'SU(5)': 1}
+   92 b: hidden matter without a partner {'SU(3)/SU(4)': 21, 'SU(2)/SU(4)': 19, 'SU(2)/SU(3)': 17, 'SU(3)/SU(3)/SU(4)': 8, 'SU(3)/SU(3)/SU(4)/SU(4)': 8, 'SU(2)/SU(2)/SU(4)': 7}
+   37 c: hypercharge anomalous {'SU(2)/SU(3)': 8, 'SU(3)/SU(3)/SU(4)': 6, 'SU(3)/SU(3)/SU(4)/SU(4)': 6, 'SU(2)/SU(3)/SU(5)': 6, 'SU(2)/SU(3)/SU(4)/SU(5)': 6, 'SU(2)/SU(4)': 2}
+   5 c: D = 0 impossible with the hidden force whole {'SU(3)/SU(5)': 3, 'SU(2)/SU(3)': 2}
+22 s
+== exam u6.pkl v6.pkl 0 1 100
+places 94 ; with a top at first order 74 ; every extra pair can have a mass by charges 67 ; both 56
+10 s
+== rules n7.pkl u7.pkl 0 1 100
+places 403 22 s
+   179 b: no hidden force of C 5 or 6 outside ours {'SU(2)/SU(3)': 88, 'SU(2)/SU(2)/SU(4)': 22, 'SU(3)/SU(3)': 15, 'SU(2)/SU(4)': 13, 'SU(3)/SU(4)': 12, 'SU(5)': 9}
+   99 b: hidden matter without a partner {'SU(2)/SU(3)': 27, 'SU(2)/SU(4)': 22, 'SU(3)/SU(4)': 13, 'SU(2)/SU(2)/SU(4)': 8, 'SU(4)/SU(5)': 6, 'SU(3)/SU(3)': 5}
+   89 PASS {'SU(2)/SU(3)': 65, 'SU(3)/SU(4)': 9, 'SU(2)/SU(4)': 4, 'SU(2)/SU(5)': 3, 'SU(2)/SU(2)/SU(4)': 3, 'SU(4)/SU(4)': 2}
+   29 c: hypercharge anomalous {'SU(2)/SU(3)': 12, 'SU(2)/SU(2)/SU(2)/SU(3)': 4, 'SU(2)/SU(3)/SU(5)': 3, 'SU(2)/SU(2)/SU(4)': 3, 'SU(3)/SU(3)/SU(4)/SU(4)': 2, 'SU(2)/SU(3)/SU(3)': 2}
+   4 b: too much hidden matter to grow {'SU(2)/SU(2)/SU(4)': 4}
+   3 c: D = 0 impossible with the hidden force whole {'SU(2)/SU(3)': 3}
+22 s
+== exam u7.pkl v7.pkl 0 1 100
+places 89 ; with a top at first order 66 ; every extra pair can have a mass by charges 74 ; both 55
+9 s
+## sheets
+== sheet 1 108 48 1 7
+mother (13, 26, 31) V x 6 (Kac labels) [(1, 0, 0, 0, 1, 0, 0, 0, 0), (0, 1, 1, 0, 0, 0, 0, 0, 0), (4, 0, 0, 1, 0, 0, 1)]
+   block 0 E8 line: 3 W in simple roots [0, 0, 0, 0, 0, 0, 0, 1] norm 0.2222
+   block 1 E8 line: 3 W in simple roots [2, 0, 0, 1, 0, 1, 0, 0] norm 1.3333
+   block 2 E6 line: 3 W in simple roots [1, 0, 2, 0, 2, 2] norm 2.4444
+   W^2 4.0 V.W 0.3333 phase z 0.6667
+   forces ['SO(8)', 'SO(8)', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(4)'] and 7 U(1); fields 474
+   anomalies: largest sum over fields of q q q for our forces and the hidden one 0.0 ; of q 0.0
+   all cubic sums against one anomalous charge: factor 0.08333 largest residue 0.0 of 25.345 ; the oscillator fields without charge do not enter
+   first-order masses of Q [(57, 30, 84), (86, 30, 55)]
+   first-order masses of u [(24, 59, 84), (85, 59, 22), (24, 88, 55), (56, 88, 22)]
+   extra pairs {(0, 0, 0, 3): 32, (0, 0, 0, 6): 2, (0, 0, 1, 0): 12, (0, 0, 1, 3): 6, (1, 0, 0, -2): 6, (1, 0, 0, 1): 4, (1, 0, 0, 4): 2, (1, 0, 1, 1): 1} first order: top 2 down or QLd 2 udd 4 LLe 4 | values asked by D = 0: 18.0
+   gravitino 40000000.0 GeV: ceiling of 1/alpha 23.1 ; decades x coefficient asked (Y, weak, colour) [8.9, 25.6, 31.6] ; room: True {(0, 0, 0, 3): (0.0, 19.2), (0, 0, 0, 6): (0.0, 4.8), (0, 0, 1, 0): (0.0, 51.1), (0, 0, 1, 3): (0.0, 9.6), (1, 0, 0, -2): (0.0, 19.2), (1, 0, 0, 1): (0.0, 31.6), (1, 0, 0, 4): (0.0, 3.8), (1, 0, 1, 1): (0.0, 8.5)} hidden index 9.0
+   gravitino 100000000.0 GeV: ceiling of 1/alpha 22.2 ; decades x coefficient asked (Y, weak, colour) [11.3, 28.0, 34.0] ; room: True {(0, 0, 0, 3): (0.0, 26.5), (0, 0, 0, 6): (0.0, 6.6), (0, 0, 1, 0): (0.0, 56.0), (0, 0, 1, 3): (0.0, 13.2), (1, 0, 0, -2): (0.0, 26.5), (1, 0, 0, 1): (0.0, 34.0), (1, 0, 0, 4): (0.0, 5.3), (1, 0, 1, 1): (0.0, 9.3)} hidden index 9.0
+   gravitino 400000000.0 GeV: ceiling of 1/alpha 20.9 ; decades x coefficient asked (Y, weak, colour) [15.0, 31.7, 37.7] ; room: True {(0, 0, 0, 3): (0.0, 37.6), (0, 0, 0, 6): (0.0, 9.4), (0, 0, 1, 0): (0.0, 63.4), (0, 0, 1, 3): (0.0, 18.8), (1, 0, 0, -2): (0.0, 37.6), (1, 0, 0, 1): (0.0, 36.4), (1, 0, 0, 4): (0.0, 7.5), (1, 0, 1, 1): (0.0, 9.1)} hidden index 9.0
+7 s
+== sheet 2 108 48 1 9
+mother (13, 26, 31) V x 6 (Kac labels) [(1, 0, 0, 0, 1, 0, 0, 0, 0), (0, 1, 1, 0, 0, 0, 0, 0, 0), (4, 0, 0, 1, 0, 0, 1)]
+   block 0 E8 line: 3 W in simple roots [0, 0, 0, 0, 0, 0, 1, 0] norm 0.2222
+   block 1 E8 line: 3 W in simple roots [2, 0, 0, 1, 0, 1, 0, 0] norm 1.3333
+   block 2 E6 line: 3 W in simple roots [1, 0, 2, 0, 2, 2] norm 2.4444
+   W^2 4.0 V.W 0.3333 phase z 0.6667
+   forces ['SO(8)', 'SO(8)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(5)'] and 7 U(1); fields 462
+   anomalies: largest sum over fields of q q q for our forces and the hidden one 0.0 ; of q 0.0
+   all cubic sums against one anomalous charge: factor 0.08333 largest residue 0.0 of 26.683 ; the oscillator fields without charge do not enter
+   first-order masses of Q [(77, 57, 17), (78, 57, 16), (46, 88, 17), (47, 88, 16)]
+   first-order masses of u []
+   extra pairs {(0, 0, 0, 3): 24, (0, 0, 0, 6): 1, (0, 0, 1, 0): 16, (0, 0, 1, 3): 6, (1, 0, 0, -2): 6, (1, 0, 0, 1): 4, (1, 0, 0, 4): 1, (1, 0, 1, 1): 2} first order: top 4 down or QLd 2 udd 4 LLe 4 | values asked by D = 0: 18.0
+   gravitino 40000000.0 GeV: ceiling of 1/alpha 23.1 ; decades x coefficient asked (Y, weak, colour) [8.9, 25.6, 31.6] ; room: True {(0, 0, 0, 3): (0.0, 19.2), (0, 0, 0, 6): (0.0, 4.8), (0, 0, 1, 0): (0.0, 51.1), (0, 0, 1, 3): (0.0, 9.6), (1, 0, 0, -2): (0.0, 19.2), (1, 0, 0, 1): (0.0, 31.6), (1, 0, 0, 4): (0.0, 3.8), (1, 0, 1, 1): (0.0, 8.5)} hidden index 9.0
+   gravitino 100000000.0 GeV: ceiling of 1/alpha 22.2 ; decades x coefficient asked (Y, weak, colour) [11.3, 28.0, 34.0] ; room: True {(0, 0, 0, 3): (0.0, 26.5), (0, 0, 0, 6): (0.0, 6.6), (0, 0, 1, 0): (0.0, 56.0), (0, 0, 1, 3): (0.0, 13.2), (1, 0, 0, -2): (0.0, 26.5), (1, 0, 0, 1): (0.0, 34.0), (1, 0, 0, 4): (0.0, 5.3), (1, 0, 1, 1): (0.0, 9.3)} hidden index 9.0
+   gravitino 400000000.0 GeV: ceiling of 1/alpha 20.9 ; decades x coefficient asked (Y, weak, colour) [15.0, 31.7, 37.7] ; room: True {(0, 0, 0, 3): (0.0, 37.6), (0, 0, 0, 6): (0.0, 9.1), (0, 0, 1, 0): (0.0, 63.4), (0, 0, 1, 3): (0.0, 18.8), (1, 0, 0, -2): (0.0, 37.6), (1, 0, 0, 1): (0.0, 36.4), (1, 0, 0, 4): (0.0, 7.5), (1, 0, 1, 1): (0.0, 10.6)} hidden index 9.0
+6 s
+== sheet 36 56 51 2 1
+mother (13, 26, 31) V x 6 (Kac labels) [(1, 0, 0, 0, 1, 0, 0, 0, 0), (0, 1, 1, 0, 0, 0, 0, 0, 0), (4, 0, 0, 1, 0, 0, 1)]
+   block 0 E8 line: 3 W in simple roots [0, 0, 1, 0, 0, 0, 0, 2] norm 0.6667
+   block 1 E8 line: 3 W in simple roots [1, 0, 0, 0, 0, 0, 0, 0] norm 0.2222
+   block 2 E6 line: 3 W in simple roots [2, 0, 1, 0, 1, 1] norm 1.1111
+   W^2 2.0 V.W 0.1667 phase z 1.3333
+   forces ['SO(8)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(4)', 'SU(4)', 'SU(5)'] and 5 U(1); fields 454
+   anomalies: largest sum over fields of q q q for our forces and the hidden one 0.0 ; of q 0.0
+   all cubic sums against one anomalous charge: factor 0.08333 largest residue 0.0 of 8.604 ; the oscillator fields without charge do not enter
+   first-order masses of Q []
+   first-order masses of u [(92, 61, 30), (119, 61, 94), (62, 91, 30), (112, 91, 94)]
+   extra pairs {(0, 0, 0, 3): 24, (0, 0, 0, 6): 2, (0, 0, 1, 0): 8, (0, 0, 1, 3): 13, (1, 0, 0, -2): 11, (1, 0, 0, 4): 2, (1, 0, 1, 1): 1} first order: top 4 down or QLd 20 udd 8 LLe 12 | values asked by D = 0: 5.33
+   gravitino 40000000.0 GeV: ceiling of 1/alpha 24.1 ; decades x coefficient asked (Y, weak, colour) [6.3, 23.0, 29.0] ; room: False {} hidden index 3.0
+   gravitino 100000000.0 GeV: ceiling of 1/alpha 23.2 ; decades x coefficient asked (Y, weak, colour) [8.8, 25.4, 31.4] ; room: True {(0, 0, 0, 3): (0.0, 4.3), (0, 0, 0, 6): (0.0, 1.1), (0, 0, 1, 0): (0.0, 12.8), (0, 0, 1, 3): (0.0, 1.6), (1, 0, 0, -2): (13.4, 18.7), (1, 0, 0, 4): (0.0, 1.1), (1, 0, 1, 1): (6.3, 8.5)} hidden index 3.0
+   gravitino 400000000.0 GeV: ceiling of 1/alpha 21.8 ; decades x coefficient asked (Y, weak, colour) [12.4, 29.1, 35.1] ; room: True {(0, 0, 0, 3): (0.0, 12.9), (0, 0, 0, 6): (0.0, 3.2), (0, 0, 1, 0): (0.0, 42.3), (0, 0, 1, 3): (0.0, 5.3), (1, 0, 0, -2): (13.7, 29.8), (1, 0, 0, 4): (0.0, 3.2), (1, 0, 1, 1): (2.6, 9.1)} hidden index 3.0
+4 s
+== sheet 42 70 52 2 0
+mother (13, 26, 31) V x 6 (Kac labels) [(1, 0, 0, 0, 1, 0, 0, 0, 0), (0, 1, 1, 0, 0, 0, 0, 0, 0), (4, 0, 0, 1, 0, 0, 1)]
+   block 0 E8 line: 3 W in simple roots [0, 0, 1, 0, 1, 1, 2, 2] norm 1.5556
+   block 1 E8 line: 3 W in simple roots [1, 0, 0, 1, 0, 1, 0, 0] norm 0.6667
+   block 2 E6 line: 3 W in simple roots [2, 1, 2, 2, 1, 0] norm 0.4444
+   W^2 2.6667 V.W 0.1667 phase z 1.3333
+   forces ['SO(8)', 'SU(3)', 'SU(4)', 'SU(4)', 'SU(4)'] and 7 U(1); fields 414
+   anomalies: largest sum over fields of q q q for our forces and the hidden one 0.0 ; of q 0.0
+   all cubic sums against one anomalous charge: factor 0.08333 largest residue 0.0 of 27.0 ; the oscillator fields without charge do not enter
+   first-order masses of Q [(16, 54, 61), (77, 54, 17), (16, 86, 29), (45, 86, 17)]
+   first-order masses of u [(40, 10, 61), (72, 10, 29)]
+   extra pairs {(0, 0, 0, 3): 16, (0, 0, 0, 6): 1, (0, 0, 1, 0): 8, (0, 0, 1, 3): 5, (1, 0, 0, -2): 7, (1, 0, 0, 4): 1, (1, 0, 1, 1): 2} first order: top 2 down or QLd 4 udd 4 LLe 0 | values asked by D = 0: 16.0
+   gravitino 40000000.0 GeV: ceiling of 1/alpha 23.3 ; decades x coefficient asked (Y, weak, colour) [8.5, 25.1, 31.1] ; room: True {(0, 0, 0, 3): (0.0, 3.6), (0, 0, 0, 6): (0.0, 0.9), (0, 0, 1, 0): (0.0, 10.7), (0, 0, 1, 3): (0.0, 1.3), (1, 0, 0, -2): (13.5, 17.9), (1, 0, 0, 4): (0.0, 0.9), (1, 0, 1, 1): (6.6, 8.4)} hidden index 9.0
+   gravitino 100000000.0 GeV: ceiling of 1/alpha 22.4 ; decades x coefficient asked (Y, weak, colour) [10.9, 27.6, 33.6] ; room: True {(0, 0, 0, 3): (0.0, 10.1), (0, 0, 0, 6): (0.0, 2.5), (0, 0, 1, 0): (0.0, 30.2), (0, 0, 1, 3): (0.0, 3.8), (1, 0, 0, -2): (12.7, 25.3), (1, 0, 0, 4): (0.0, 2.5), (1, 0, 1, 1): (4.2, 9.2)} hidden index 9.0
+   gravitino 400000000.0 GeV: ceiling of 1/alpha 21.0 ; decades x coefficient asked (Y, weak, colour) [14.6, 31.3, 37.3] ; room: True {(0, 0, 0, 3): (0.0, 19.9), (0, 0, 0, 6): (0.0, 5.0), (0, 0, 1, 0): (0.0, 59.7), (0, 0, 1, 3): (0.0, 7.5), (1, 0, 0, -2): (11.5, 36.3), (1, 0, 0, 4): (0.0, 5.0), (1, 0, 1, 1): (0.5, 10.4)} hidden index 9.0
+5 s
+== sheet 94 31 48 2 0
+mother (13, 26, 31) V x 6 (Kac labels) [(1, 0, 0, 0, 1, 0, 0, 0, 0), (0, 1, 1, 0, 0, 0, 0, 0, 0), (4, 0, 0, 1, 0, 0, 1)]
+   block 0 E8 line: 3 W in simple roots [1, 1, 0, 1, 2, 0, 2, 1] norm 1.7778
+   block 1 E8 line: 3 W in simple roots [0, 1, 0, 1, 0, 0, 2, 1] norm 1.1111
+   block 2 E6 line: 3 W in simple roots [1, 0, 2, 0, 2, 2] norm 2.4444
+   W^2 5.3333 V.W 0.3333 phase z 1.3333
+   forces ['SO(8)', 'SU(2)', 'SU(3)', 'SU(4)', 'SU(6)'] and 7 U(1); fields 466
+   anomalies: largest sum over fields of q q q for our forces and the hidden one 0.0 ; of q 0.0
+   all cubic sums against one anomalous charge: factor 0.08333 largest residue 0.0 of 26.701 ; the oscillator fields without charge do not enter
+   first-order masses of Q [(324, 299, 354), (360, 299, 341), (295, 328, 354), (360, 328, 312)]
+   first-order masses of u [(304, 356, 341), (333, 356, 312)]
+   extra pairs {(0, 0, 0, 3): 24, (0, 0, 0, 6): 1, (0, 0, 1, 0): 14, (0, 0, 1, 3): 5, (1, 0, 0, -2): 7, (1, 0, 0, 1): 4, (1, 0, 0, 4): 1, (1, 0, 1, 1): 2} first order: top 2 down or QLd 4 udd 0 LLe 4 | values asked by D = 0: 19.0
+   gravitino 40000000.0 GeV: ceiling of 1/alpha 23.1 ; decades x coefficient asked (Y, weak, colour) [9.1, 25.8, 31.8] ; room: True {(0, 0, 0, 3): (0.0, 19.8), (0, 0, 0, 6): (0.0, 4.9), (0, 0, 1, 0): (0.0, 51.5), (0, 0, 1, 3): (0.0, 9.9), (1, 0, 0, -2): (0.0, 19.8), (1, 0, 0, 1): (0.0, 31.8), (1, 0, 0, 4): (0.0, 4.0), (1, 0, 1, 1): (0.0, 8.6)} hidden index 10.0
+   gravitino 100000000.0 GeV: ceiling of 1/alpha 22.2 ; decades x coefficient asked (Y, weak, colour) [11.5, 28.2, 34.2] ; room: True {(0, 0, 0, 3): (0.0, 27.1), (0, 0, 0, 6): (0.0, 6.8), (0, 0, 1, 0): (0.0, 56.4), (0, 0, 1, 3): (0.0, 13.5), (1, 0, 0, -2): (0.0, 27.1), (1, 0, 0, 1): (0.0, 34.2), (1, 0, 0, 4): (0.0, 5.4), (1, 0, 1, 1): (0.0, 9.4)} hidden index 10.0
+   gravitino 400000000.0 GeV: ceiling of 1/alpha 20.8 ; decades x coefficient asked (Y, weak, colour) [15.2, 31.9, 37.9] ; room: True {(0, 0, 0, 3): (0.0, 38.2), (0, 0, 0, 6): (0.0, 9.1), (0, 0, 1, 0): (0.0, 63.8), (0, 0, 1, 3): (0.0, 19.1), (1, 0, 0, -2): (0.0, 37.9), (1, 0, 0, 1): (0.0, 36.4), (1, 0, 0, 4): (0.0, 7.6), (1, 0, 1, 1): (0.0, 10.6)} hidden index 10.0
+7 s
+## doublets
+== doublets 42 70 52 2 0
+place 42 70 52 2 0 ; (field, sector a, line b, 6 x H)
+   top [(45, 72, 12), (77, 40, 12)] masses {'Q': [(16, 54, 61), (16, 86, 29), (45, 86, 17), (77, 54, 17)], 'u': [(40, 10, 61), (72, 10, 29)]}
+   joined by a gauge boson: [(10, 16), (12, 17), (40, 54), (40, 86), (54, 72), (72, 86)]
+   extra Q of the other hand (54, 0, 0, (0, 6, 0))
+       with (16, 0, 0, (0, 0, 6)) least values 1 products 1 [(61,)]
+       with (45, 0, 0, (0, 6, 0)) least values None products 0 []
+       with (77, 0, 0, (6, 0, 0)) least values 1 products 1 [(17,)]
+       with (312, 2, 1, (2, 2, 2)) least values None products 0 []
+       with (335, 2, 1, (2, 2, 2)) least values None products 0 []
+   extra Q of the other hand (86, 0, 0, (6, 0, 0))
+       with (16, 0, 0, (0, 0, 6)) least values 1 products 1 [(29,)]
+       with (45, 0, 0, (0, 6, 0)) least values 1 products 1 [(17,)]
+       with (77, 0, 0, (6, 0, 0)) least values None products 0 []
+       with (312, 2, 1, (2, 2, 2)) least values None products 0 []
+       with (335, 2, 1, (2, 2, 2)) least values None products 0 []
+   extra u of the other hand (10, 0, 0, (0, 0, 6))
+       with (23, 0, 0, (0, 0, 6)) least values None products 0 []
+       with (40, 0, 0, (0, 6, 0)) least values 1 products 1 [(61,)]
+       with (72, 0, 0, (6, 0, 0)) least values 1 products 1 [(29,)]
+       with (294, 2, 1, (2, 2, 2)) least values None products 0 []
+0 s
+== doublets 1 108 48 1 7
+place 1 108 48 1 7 ; (field, sector a, line b, 6 x H)
+   top [(57, 85, 26), (86, 56, 26)] masses {'Q': [(57, 30, 84), (86, 30, 55)], 'u': [(24, 59, 84), (24, 88, 55), (56, 88, 22), (85, 59, 22)]}
+   joined by a gauge boson: [(22, 26), (24, 30), (57, 59), (57, 88), (59, 86), (86, 88)]
+   extra Q of the other hand (30, 0, 0, (0, 0, 6))
+       with (27, 0, 0, (0, 0, 6)) least values None products 0 []
+       with (57, 0, 0, (0, 6, 0)) least values 1 products 1 [(84,)]
+       with (86, 0, 0, (6, 0, 0)) least values 1 products 1 [(55,)]
+       with (368, 2, 2, (2, 2, 2)) least values None products 0 []
+   extra u of the other hand (59, 0, 0, (0, 6, 0))
+       with (24, 0, 0, (0, 0, 6)) least values 1 products 1 [(84,)]
+       with (56, 0, 0, (0, 6, 0)) least values None products 0 []
+       with (85, 0, 0, (6, 0, 0)) least values 1 products 1 [(22,)]
+       with (328, 2, 2, (2, 2, 2)) least values None products 0 []
+       with (348, 2, 2, (2, 2, 2)) least values None products 0 []
+   extra u of the other hand (88, 0, 0, (6, 0, 0))
+       with (24, 0, 0, (0, 0, 6)) least values 1 products 1 [(55,)]
+       with (56, 0, 0, (0, 6, 0)) least values 1 products 1 [(22,)]
+       with (85, 0, 0, (6, 0, 0)) least values None products 0 []
+       with (328, 2, 2, (2, 2, 2)) least values None products 0 []
+       with (348, 2, 2, (2, 2, 2)) least values None products 0 []
+0 s
+== doublets 94 31 48 2 0
+place 94 31 48 2 0 ; (field, sector a, line b, 6 x H)
+   top [(295, 333, 372), (324, 304, 372)] masses {'Q': [(295, 328, 354), (324, 299, 354), (360, 299, 341), (360, 328, 312)], 'u': [(304, 356, 341), (333, 356, 312)]}
+   joined by a gauge boson: [(299, 304), (299, 333), (304, 328), (328, 333), (354, 372), (356, 360)]
+   extra Q of the other hand (299, 2, 2, (2, 2, 2))
+       with (35, 0, 0, (0, 6, 0)) least values None products 0 []
+       with (58, 0, 0, (6, 0, 0)) least values None products 0 []
+       with (295, 2, 2, (2, 2, 2)) least values 1 products 1 [(354,)]
+       with (324, 2, 2, (2, 2, 2)) least values 1 products 1 [(354,)]
+       with (360, 2, 2, (2, 2, 2)) least values 1 products 2 [(312,), (341,)]
+   extra Q of the other hand (328, 2, 2, (2, 2, 2))
+       with (35, 0, 0, (0, 6, 0)) least values None products 0 []
+       with (58, 0, 0, (6, 0, 0)) least values None products 0 []
+       with (295, 2, 2, (2, 2, 2)) least values 1 products 1 [(354,)]
+       with (324, 2, 2, (2, 2, 2)) least values 1 products 1 [(354,)]
+       with (360, 2, 2, (2, 2, 2)) least values 1 products 2 [(312,), (341,)]
+   extra u of the other hand (356, 2, 2, (2, 2, 2))
+       with (13, 0, 0, (0, 0, 6)) least values None products 0 []
+       with (304, 2, 2, (2, 2, 2)) least values 1 products 2 [(312,), (341,)]
+       with (333, 2, 2, (2, 2, 2)) least values 1 products 2 [(312,), (341,)]
+       with (361, 2, 2, (2, 2, 2)) least values 1 products 1 [(354,)]
+0 s
+== doublets 2 108 48 1 9
+place 2 108 48 1 9 ; (field, sector a, line b, 6 x H)
+   top [(46, 21, 86), (47, 20, 86), (77, 21, 55), (78, 20, 55)] masses {'Q': [(46, 88, 17), (47, 88, 16), (77, 57, 17), (78, 57, 16)], 'u': []}
+   joined by a gauge boson: [(16, 17), (20, 21), (46, 47), (46, 78), (47, 77), (77, 78)]
+   extra Q of the other hand (57, 0, 0, (0, 6, 0))
+       with (46, 0, 0, (0, 6, 0)) least values None products 0 []
+       with (47, 0, 0, (0, 6, 0)) least values None products 0 []
+       with (77, 0, 0, (6, 0, 0)) least values 1 products 1 [(17,)]
+       with (78, 0, 0, (6, 0, 0)) least values 1 products 1 [(16,)]
+       with (362, 2, 2, (2, 2, 2)) least values None products 0 []
+   extra Q of the other hand (88, 0, 0, (6, 0, 0))
+       with (46, 0, 0, (0, 6, 0)) least values 1 products 1 [(17,)]
+       with (47, 0, 0, (0, 6, 0)) least values 1 products 1 [(16,)]
+       with (77, 0, 0, (6, 0, 0)) least values None products 0 []
+       with (78, 0, 0, (6, 0, 0)) least values None products 0 []
+       with (362, 2, 2, (2, 2, 2)) least values None products 0 []
+   extra u of the other hand (27, 0, 0, (0, 0, 6))
+       with (20, 0, 0, (0, 0, 6)) least values None products 0 []
+       with (21, 0, 0, (0, 0, 6)) least values None products 0 []
+       with (303, 2, 2, (2, 2, 2)) least values None products 0 []
+       with (325, 2, 2, (2, 2, 2)) least values None products 0 []
+0 s
+== doublets 36 56 51 2 1
+place 36 56 51 2 1 ; (field, sector a, line b, 6 x H)
+   top [(29, 112, 100), (29, 119, 98), (106, 62, 100), (106, 92, 98)] masses {'Q': [], 'u': [(62, 91, 30), (92, 61, 30), (112, 91, 94), (119, 61, 94)]}
+   joined by a gauge boson: [(29, 106), (30, 94), (62, 112), (62, 119), (92, 112), (92, 119)]
+   extra Q of the other hand (31, 0, 0, (0, 0, 6))
+       with (29, 0, 0, (0, 0, 6)) least values None products 0 []
+       with (106, 0, 2, (0, 0, 6)) least values None products 0 []
+       with (220, 2, 1, (2, 2, 2)) least values 2 products 8 [(165, 404), (165, 413), (171, 395), (177, 395), (183, 377), (183, 386)]
+       with (259, 2, 1, (2, 2, 2)) least values 2 products 8 [(165, 404), (165, 413), (171, 395), (177, 395), (183, 377), (183, 386)]
+   extra u of the other hand (61, 0, 0, (0, 6, 0))
+       with (62, 0, 0, (0, 6, 0)) least values None products 0 []
+       with (92, 0, 0, (6, 0, 0)) least values 1 products 1 [(30,)]
+       with (112, 0, 2, (0, 6, 0)) least values None products 0 []
+       with (119, 0, 2, (6, 0, 0)) least values 1 products 1 [(94,)]
+       with (302, 2, 1, (2, 2, 2)) least values 2 products 8 [(165, 404), (165, 413), (171, 395), (177, 395), (183, 377), (183, 386)]
+   extra u of the other hand (91, 0, 0, (6, 0, 0))
+       with (62, 0, 0, (0, 6, 0)) least values 1 products 1 [(30,)]
+       with (92, 0, 0, (6, 0, 0)) least values None products 0 []
+       with (112, 0, 2, (0, 6, 0)) least values 1 products 1 [(94,)]
+       with (119, 0, 2, (6, 0, 0)) least values None products 0 []
+       with (302, 2, 1, (2, 2, 2)) least values 2 products 8 [(165, 404), (165, 413), (171, 395), (177, 395), (183, 377), (183, 386)]
+1 s
+## parity
+== parity 36 56 51 2 1
+place 36 56 51 2 1 rank 22 ; sign rules with Q, u odd and the top Higgs even 131072 ; with three odd d, L, e 8192
+   different sets of even neutral fields 128 ; their sizes [114, 114, 114, 114, 114, 114, 114, 114, 112, 112, 112, 112]
+    48 ('D = 0', 'forces left beyond ours and the hidden one: 2', 'without mass {}')
+    32 ('D = 0', 'forces left beyond ours and the hidden one: 1', 'without mass {}')
+    24 ('D = 0', 'forces left beyond ours and the hidden one: 3', 'without mass {}')
+    8 ('D = 0', 'forces left beyond ours and the hidden one: 4', 'without mass {(0, 0, 0, 3): 8, (0, 0, 1, 0): 8}')
+    8 ('D = 0', 'forces left beyond ours and the hidden one: 0', 'without mass {}')
+    8 ('D = 0', 'forces left beyond ours and the hidden one: 3', 'without mass {(0, 0, 0, 3): 8, (0, 0, 1, 0): 8}')
+   strict test, (forces left beyond ours and the hidden one; what stays without mass, hidden components paid, values asked, even fields on): sets
+      8 0 ({(0, 0, 0, -3): 8}, '24 of 24', 5.33, 94)
+      24 1 ({(0, 0, 0, -3): 8}, '24 of 24', 5.33, 84)
+      8 1 ({}, '24 of 24', 5.33, 114)
+      24 2 ({(0, 0, 0, -3): 8}, '24 of 24', 5.33, 82)
+      24 2 ({}, '24 of 24', 5.33, 112)
+      8 3 ({(0, 0, -1, 0): 8, (0, 0, 0, -3): 8}, '24 of 24', 5.33, 72)
+      24 3 ({}, '24 of 24', 5.33, 102)
+      8 4 ({(0, 0, -1, 0): 8, (0, 0, 0, -3): 8}, '24 of 24', 5.33, 100)
+   best (0, 0) even neutral 94 on 94
+54 s
+== leftover 36 56 51 2 1
+place 36 56 51 2 1 rank 22 ; sign rules with Q, u odd and the top Higgs even 131072 ; with three odd d, L, e 8192
+   different sets of even neutral fields 128 ; their sizes [114, 114, 114, 114, 114, 114, 114, 114, 112, 112, 112, 112]
+   directions left 1 ; anomaly of each [0.0]
+   charges (smallest = 1): kind, sign of the parity, sector: {charge: how many}
+      Q {0: {}, 1: {-1.0: 4}}
+      u {0: {}, 1: {-1.0: 5}}
+      d {0: {-2.0: 7}, 1: {3.0: 7}}
+      L {0: {-2.0: 8}, 1: {3.0: 8}}
+      Hu {0: {2.0: 8}, 1: {-3.0: 5}}
+      e {0: {}, 1: {-1.0: 5}}
+      neutral {0: {0.0: 114}, 1: {-5.0: 32, 5.0: 29}}
+      half {0: {2.0: 16}, 1: {-3.0: 8}}
+      Qbar {0: {}, 1: {1.0: 1}}
+      ubar {0: {}, 1: {1.0: 2}}
+      dbar {0: {2.0: 7}, 1: {-3.0: 4}}
+      ebar {0: {}, 1: {1.0: 2}}
+1 s

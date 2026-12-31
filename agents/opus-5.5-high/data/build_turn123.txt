@@ -1,0 +1,414 @@
+# build-turn123: outputs of build_turn123.py (mothers) and of 'line 9,5,0,3 ...'
+## signs and counts of the phases by hand
+(1, 1, 1, 1, 2) net tens unturned 5 | plane 1: 4 plane 2: 1
+     Q,u,e unturned (1, 1, 3) pairs 1 rank 1 ways 8
+     Q,u,e unturned (1, 4, 0) pairs 1 rank 1 ways 4
+     Q,u,e unturned (1, 4, 0) pairs 4 rank 1 ways 1
+     Q,u,e unturned (2, 2, 1) pairs 2 rank 1 ways 24
+     Q,u,e unturned (4, 1, 0) pairs 1 rank 1 ways 4
+     Q,u,e unturned (4, 1, 0) pairs 4 rank 1 ways 1
+(1, 1, 1, 4, 5) net tens unturned 1 | plane 1: 3 plane 2: 0
+(1, 1, 2, 3, 5) net tens unturned 2 | plane 1: 2 plane 2: 1
+     Q,u,e unturned (0, 1, 1) pairs 1 rank 1 ways 4
+     Q,u,e unturned (0, 2, 0) pairs 1 rank 1 ways 2
+     Q,u,e unturned (0, 2, 0) pairs 2 rank 1 ways 1
+     Q,u,e unturned (1, 0, 1) pairs 1 rank 1 ways 4
+     Q,u,e unturned (1, 1, 0) pairs 1 rank 1 ways 8
+     Q,u,e unturned (1, 1, 0) pairs 2 rank 1 ways 2
+     Q,u,e unturned (1, 2, -1) pairs 1 rank 1 ways 2
+     Q,u,e unturned (1, 2, -1) pairs 2 rank 1 ways 1
+     Q,u,e unturned (2, 0, 0) pairs 1 rank 1 ways 2
+     Q,u,e unturned (2, 0, 0) pairs 2 rank 1 ways 1
+     Q,u,e unturned (2, 1, -1) pairs 1 rank 1 ways 2
+     Q,u,e unturned (2, 1, -1) pairs 2 rank 1 ways 1
+(1, 1, 2, 4, 4) net tens unturned 1 | plane 1: 2 plane 2: 1
+     Q,u,e unturned (0, 0, 1) pairs 1 rank 1 ways 8
+     Q,u,e unturned (0, 1, 0) pairs 1 rank 1 ways 2
+     Q,u,e unturned (0, 1, 0) pairs 2 rank 1 ways 1
+     Q,u,e unturned (0, 2, -1) pairs 1 rank 1 ways 4
+     Q,u,e unturned (0, 2, -1) pairs 2 rank 1 ways 2
+     Q,u,e unturned (1, 0, 0) pairs 1 rank 1 ways 2
+     Q,u,e unturned (1, 0, 0) pairs 2 rank 1 ways 1
+     Q,u,e unturned (1, 1, -1) pairs 1 rank 1 ways 4
+     Q,u,e unturned (2, 0, -1) pairs 1 rank 1 ways 4
+     Q,u,e unturned (2, 0, -1) pairs 2 rank 1 ways 2
+(1, 1, 3, 3, 4) net tens unturned 1 | plane 1: 2 plane 2: 0
+(1, 2, 2, 2, 5) net tens unturned 3 | plane 1: 1 plane 2: 3
+     Q,u,e unturned (0, 2, 1) pairs 1 rank 1 ways 6
+     Q,u,e unturned (0, 2, 1) pairs 2 rank 1 ways 3
+     Q,u,e unturned (1, 1, 1) pairs 1 rank 1 ways 6
+     Q,u,e unturned (1, 2, 0) pairs 1 rank 1 ways 3
+     Q,u,e unturned (1, 2, 0) pairs 3 rank 1 ways 1
+     Q,u,e unturned (2, 0, 1) pairs 1 rank 1 ways 6
+     Q,u,e unturned (2, 0, 1) pairs 2 rank 1 ways 3
+     Q,u,e unturned (2, 1, 0) pairs 1 rank 1 ways 3
+     Q,u,e unturned (2, 1, 0) pairs 3 rank 1 ways 1
+     Q,u,e unturned (2, 2, -1) pairs 2 rank 1 ways 6
+(1, 2, 2, 3, 4) net tens unturned 2 | plane 1: 1 plane 2: 2
+     Q,u,e unturned (0, 1, 1) pairs 1 rank 1 ways 4
+     Q,u,e unturned (0, 2, 0) pairs 1 rank 1 ways 2
+     Q,u,e unturned (0, 2, 0) pairs 2 rank 1 ways 1
+     Q,u,e unturned (1, 0, 1) pairs 1 rank 1 ways 4
+     Q,u,e unturned (1, 1, 0) pairs 1 rank 1 ways 8
+     Q,u,e unturned (1, 1, 0) pairs 2 rank 1 ways 2
+     Q,u,e unturned (1, 2, -1) pairs 1 rank 1 ways 2
+     Q,u,e unturned (1, 2, -1) pairs 2 rank 1 ways 1
+     Q,u,e unturned (2, 0, 0) pairs 1 rank 1 ways 2
+     Q,u,e unturned (2, 0, 0) pairs 2 rank 1 ways 1
+     Q,u,e unturned (2, 1, -1) pairs 1 rank 1 ways 2
+     Q,u,e unturned (2, 1, -1) pairs 2 rank 1 ways 1
+(1, 2, 3, 3, 3) net tens unturned 2 | plane 1: 1 plane 2: 1
+     Q,u,e unturned (1, 1, 0) pairs 1 rank 1 ways 18
+(1, 2, 5, 5, 5) net tens unturned -1 | plane 1: 1 plane 2: 1
+     Q,u,e unturned (-2, 1, 0) pairs 1 rank 1 ways 2
+     Q,u,e unturned (0, 0, -1) pairs 1 rank 1 ways 12
+     Q,u,e unturned (1, -2, 0) pairs 1 rank 1 ways 2
+     Q,u,e unturned (1, 1, -3) pairs 1 rank 1 ways 2
+(1, 3, 4, 5, 5) net tens unturned -2 | plane 1: 1 plane 2: 0
+(1, 4, 4, 4, 5) net tens unturned -3 | plane 1: 1 plane 2: 0
+(2, 2, 2, 2, 4) net tens unturned 3 | plane 1: 0 plane 2: 4
+(2, 2, 2, 3, 3) net tens unturned 3 | plane 1: 0 plane 2: 3
+(2, 2, 4, 5, 5) net tens unturned -1 | plane 1: 0 plane 2: 2
+(2, 3, 3, 5, 5) net tens unturned -1 | plane 1: 0 plane 2: 1
+(2, 3, 4, 4, 5) net tens unturned -2 | plane 1: 0 plane 2: 1
+(2, 4, 4, 4, 4) net tens unturned -3 | plane 1: 0 plane 2: 1
+(3, 3, 3, 4, 5) net tens unturned -2 | plane 1: 0 plane 2: 0
+(3, 3, 4, 4, 4) net tens unturned -3 | plane 1: 0 plane 2: 0
+(4, 5, 5, 5, 5) net tens unturned -5 | plane 1: 0 plane 2: 0
+## count of lines for the mothers
+== rules tb.pkl rb2.pkl 2 3 200
+== exam rb0.pkl eb0.pkl 0 1 400
+== exam rb1.pkl eb1.pkl 0 1 400
+== exam rb2.pkl eb2.pkl 0 1 400
+== count tc.pkl 0 1 300
+{'strings': 18063, 'three clean families in some place': 292, 'class  0': 0, 'class  4': 0
+== count td.pkl 0 1 300
+{'strings': 18063, 'three clean families in some place': 292, 'class  0': 0, 'class  4': 0
+== count te.pkl 0 1 300
+{'strings': 18063, 'three clean families in some place': 292, 'class  0': 0, 'class  4': 0
+== count tf.pkl 0 1 300
+{'strings': 22194, 'three clean families in some place': 296, 'class  0': 0, 'class 22': 1
+== count tg.pkl 0 1 300
+{'strings': 7695, 'three clean families in some place': 514, 'class  0': 0, 'class 11': 10
+## clean places of (9,5)
+only three families left: 38
+38 left Counter({(3, 3, 3, 3, 3): 38})
+force Counter({('SO(8)', 3.0): 34, ('SO(8)', 9.0): 4})
+tops by Higgs Counter({(1, 1, 1): 20, (1,): 8, (2,): 8, (1, 2): 2})
+all heavy Counter({((1, 1, 1), 14): 20, ((1,), 14): 8, ((2,), 13): 4, ((2,), 14): 4, ((1, 2), 14): 2})
+anomaly 0 0 down/udd/lle zero Counter({(False, False, False): 36, (False, True, False): 2})
+(49, 38, 2, 0, 2) ('SO(8)', 3.0) 8.0 tops [1, 1, 1] d/udd/lle 7 2 10 rank 14 A 5184 {(0, 0, 0, 2): 58, (0, 0, 0, 4): 20, (0, 0, 0, 6): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 8, (1, 0, 0, -2): 4, (1, 0, 0, 0): 9, (1, 0, 0, 2): 6, (1, 0, 1, -1): 1} LIGHT {}
+(46, 20, 3, 0, 0) ('SO(8)', 3.0) 8.0 tops [1, 1, 1] d/udd/lle 7 2 10 rank 14 A 5184 {(0, 0, 0, 2): 58, (0, 0, 0, 4): 20, (0, 0, 0, 6): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 8, (1, 0, 0, -2): 4, (1, 0, 0, 0): 9, (1, 0, 0, 2): 6, (1, 0, 1, -1): 1} LIGHT {}
+(49, 38, 6, 0, 2) ('SO(8)', 3.0) 8.0 tops [1, 1, 1] d/udd/lle 7 2 10 rank 14 A 5184 {(0, 0, 0, 2): 58, (0, 0, 0, 4): 20, (0, 0, 0, 6): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 8, (1, 0, 0, -2): 4, (1, 0, 0, 0): 9, (1, 0, 0, 2): 6, (1, 0, 1, -1): 1} LIGHT {}
+(46, 20, 1, 0, 0) ('SO(8)', 3.0) 8.0 tops [1, 1, 1] d/udd/lle 7 2 10 rank 14 A 5184 {(0, 0, 0, 2): 58, (0, 0, 0, 4): 20, (0, 0, 0, 6): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 8, (1, 0, 0, -2): 4, (1, 0, 0, 0): 9, (1, 0, 0, 2): 6, (1, 0, 1, -1): 1} LIGHT {}
+(78, 20, 2, 0, 2) ('SO(8)', 3.0) 9.0 tops [1] d/udd/lle 4 8 2 rank 14 A 5184 {(0, 0, 0, 2): 62, (0, 0, 0, 4): 19, (0, 0, 1, 1): 13, (0, 0, 1, 3): 5, (1, 0, 0, -2): 6, (1, 0, 0, 0): 6, (1, 0, 0, 2): 6, (1, 0, 0, 4): 1, (1, 0, 1, -1): 1} LIGHT {}
+(73, 38, 3, 0, 2) ('SO(8)', 3.0) 9.0 tops [1] d/udd/lle 4 8 2 rank 14 A 5184 {(0, 0, 0, 2): 62, (0, 0, 0, 4): 19, (0, 0, 1, 1): 13, (0, 0, 1, 3): 5, (1, 0, 0, -2): 6, (1, 0, 0, 0): 6, (1, 0, 0, 2): 6, (1, 0, 0, 4): 1, (1, 0, 1, -1): 1} LIGHT {}
+(73, 38, 1, 0, 2) ('SO(8)', 3.0) 9.0 tops [1] d/udd/lle 4 8 2 rank 14 A 5184 {(0, 0, 0, 2): 62, (0, 0, 0, 4): 19, (0, 0, 1, 1): 13, (0, 0, 1, 3): 5, (1, 0, 0, -2): 6, (1, 0, 0, 0): 6, (1, 0, 0, 2): 6, (1, 0, 0, 4): 1, (1, 0, 1, -1): 1} LIGHT {}
+(78, 20, 6, 0, 2) ('SO(8)', 3.0) 9.0 tops [1] d/udd/lle 4 8 2 rank 14 A 5184 {(0, 0, 0, 2): 62, (0, 0, 0, 4): 19, (0, 0, 1, 1): 13, (0, 0, 1, 3): 5, (1, 0, 0, -2): 6, (1, 0, 0, 0): 6, (1, 0, 0, 2): 6, (1, 0, 0, 4): 1, (1, 0, 1, -1): 1} LIGHT {}
+(16, 47, 5, 0, 9) ('SO(8)', 3.0) 9.0 tops [1, 1, 1] d/udd/lle 6 4 8 rank 14 A 5184 {(0, 0, 0, 2): 69, (0, 0, 0, 4): 12, (0, 0, 1, 1): 15, (0, 0, 1, 3): 7, (1, 0, 0, -2): 5, (1, 0, 0, 0): 12, (1, 0, 0, 2): 3, (1, 0, 0, 4): 1} LIGHT {}
+(37, 2, 7, 0, 8) ('SO(8)', 3.0) 7.5 tops [2] d/udd/lle 6 2 8 rank 13 A 5184 {(0, 0, 0, 2): 77, (0, 0, 0, 4): 10, (0, 0, 0, 6): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 8, (1, 0, 0, -2): 4, (1, 0, 0, 0): 8, (1, 0, 0, 2): 6} LIGHT {}
+(28, 29, 7, 0, 3) ('SO(8)', 3.0) 9.0 tops [1, 1, 1] d/udd/lle 6 4 8 rank 14 A 5184 {(0, 0, 0, 2): 69, (0, 0, 0, 4): 12, (0, 0, 1, 1): 15, (0, 0, 1, 3): 7, (1, 0, 0, -2): 5, (1, 0, 0, 0): 12, (1, 0, 0, 2): 3, (1, 0, 0, 4): 1} LIGHT {}
+(37, 2, 5, 0, 8) ('SO(8)', 3.0) 7.5 tops [2] d/udd/lle 6 2 8 rank 13 A 5184 {(0, 0, 0, 2): 77, (0, 0, 0, 4): 10, (0, 0, 0, 6): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 8, (1, 0, 0, -2): 4, (1, 0, 0, 0): 8, (1, 0, 0, 2): 6} LIGHT {}
+(51, 2, 7, 0, 8) ('SO(8)', 3.0) 7.5 tops [2] d/udd/lle 6 2 8 rank 13 A 5184 {(0, 0, 0, 2): 77, (0, 0, 0, 4): 10, (0, 0, 0, 6): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 8, (1, 0, 0, -2): 4, (1, 0, 0, 0): 8, (1, 0, 0, 2): 6} LIGHT {}
+(28, 29, 5, 0, 3) ('SO(8)', 3.0) 9.0 tops [1, 1, 1] d/udd/lle 6 4 8 rank 14 A 5184 {(0, 0, 0, 2): 69, (0, 0, 0, 4): 12, (0, 0, 1, 1): 15, (0, 0, 1, 3): 7, (1, 0, 0, -2): 5, (1, 0, 0, 0): 12, (1, 0, 0, 2): 3, (1, 0, 0, 4): 1} LIGHT {}
+(16, 47, 7, 0, 9) ('SO(8)', 3.0) 9.0 tops [1, 1, 1] d/udd/lle 6 4 8 rank 14 A 5184 {(0, 0, 0, 2): 69, (0, 0, 0, 4): 12, (0, 0, 1, 1): 15, (0, 0, 1, 3): 7, (1, 0, 0, -2): 5, (1, 0, 0, 0): 12, (1, 0, 0, 2): 3, (1, 0, 0, 4): 1} LIGHT {}
+(51, 2, 5, 0, 8) ('SO(8)', 3.0) 7.5 tops [2] d/udd/lle 6 2 8 rank 13 A 5184 {(0, 0, 0, 2): 77, (0, 0, 0, 4): 10, (0, 0, 0, 6): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 8, (1, 0, 0, -2): 4, (1, 0, 0, 0): 8, (1, 0, 0, 2): 6} LIGHT {}
+(49, 29, 5, 0, 2) ('SO(8)', 3.0) 9.0 tops [1, 1, 1] d/udd/lle 5 4 8 rank 14 A 5184 {(0, 0, 0, 2): 72, (0, 0, 0, 4): 15, (0, 0, 1, 1): 12, (0, 0, 1, 3): 7, (1, 0, 0, -2): 4, (1, 0, 0, 0): 12, (1, 0, 0, 2): 3, (1, 0, 1, 1): 1} LIGHT {}
+(46, 47, 7, 0, 0) ('SO(8)', 3.0) 9.0 tops [1, 1, 1] d/udd/lle 5 4 8 rank 14 A 5184 {(0, 0, 0, 2): 72, (0, 0, 0, 4): 15, (0, 0, 1, 1): 12, (0, 0, 1, 3): 7, (1, 0, 0, -2): 4, (1, 0, 0, 0): 12, (1, 0, 0, 2): 3, (1, 0, 1, 1): 1} LIGHT {}
+(46, 47, 5, 0, 0) ('SO(8)', 3.0) 9.0 tops [1, 1, 1] d/udd/lle 5 4 8 rank 14 A 5184 {(0, 0, 0, 2): 72, (0, 0, 0, 4): 15, (0, 0, 1, 1): 12, (0, 0, 1, 3): 7, (1, 0, 0, -2): 4, (1, 0, 0, 0): 12, (1, 0, 0, 2): 3, (1, 0, 1, 1): 1} LIGHT {}
+(49, 29, 7, 0, 2) ('SO(8)', 3.0) 9.0 tops [1, 1, 1] d/udd/lle 5 4 8 rank 14 A 5184 {(0, 0, 0, 2): 72, (0, 0, 0, 4): 15, (0, 0, 1, 1): 12, (0, 0, 1, 3): 7, (1, 0, 0, -2): 4, (1, 0, 0, 0): 12, (1, 0, 0, 2): 3, (1, 0, 1, 1): 1} LIGHT {}
+(46, 56, 5, 0, 0) ('SO(8)', 9.0) 18.0 tops [1, 1, 1] d/udd/lle 5 4 8 rank 14 A 8640 {(0, 0, 0, 2): 72, (0, 0, 0, 4): 14, (0, 0, 1, 1): 11, (0, 0, 1, 3): 7, (0, 0, 1, 5): 2, (1, 0, 0, -4): 1, (1, 0, 0, -2): 4, (1, 0, 0, 0): 10, (1, 0, 0, 2): 7, (1, 0, 1, -1): 1, (1, 0, 1, 1): 1} LIGHT {}
+(49, 58, 7, 0, 2) ('SO(8)', 9.0) 18.0 tops [1, 1, 1] d/udd/lle 5 4 8 rank 14 A 8640 {(0, 0, 0, 2): 72, (0, 0, 0, 4): 14, (0, 0, 1, 1): 11, (0, 0, 1, 3): 7, (0, 0, 1, 5): 2, (1, 0, 0, -4): 1, (1, 0, 0, -2): 4, (1, 0, 0, 0): 10, (1, 0, 0, 2): 7, (1, 0, 1, -1): 1, (1, 0, 1, 1): 1} LIGHT {}
+(49, 58, 5, 0, 2) ('SO(8)', 9.0) 18.0 tops [1, 1, 1] d/udd/lle 5 4 8 rank 14 A 8640 {(0, 0, 0, 2): 72, (0, 0, 0, 4): 14, (0, 0, 1, 1): 11, (0, 0, 1, 3): 7, (0, 0, 1, 5): 2, (1, 0, 0, -4): 1, (1, 0, 0, -2): 4, (1, 0, 0, 0): 10, (1, 0, 0, 2): 7, (1, 0, 1, -1): 1, (1, 0, 1, 1): 1} LIGHT {}
+(46, 56, 7, 0, 0) ('SO(8)', 9.0) 18.0 tops [1, 1, 1] d/udd/lle 5 4 8 rank 14 A 8640 {(0, 0, 0, 2): 72, (0, 0, 0, 4): 14, (0, 0, 1, 1): 11, (0, 0, 1, 3): 7, (0, 0, 1, 5): 2, (1, 0, 0, -4): 1, (1, 0, 0, -2): 4, (1, 0, 0, 0): 10, (1, 0, 0, 2): 7, (1, 0, 1, -1): 1, (1, 0, 1, 1): 1} LIGHT {}
+(16, 20, 3, 0, 9) ('SO(8)', 3.0) 8.0 tops [1, 1, 1] d/udd/lle 3 6 10 rank 14 A 5184 {(0, 0, 0, 2): 75, (0, 0, 0, 4): 10, (0, 0, 0, 6): 1, (0, 0, 1, 1): 20, (0, 0, 1, 3): 8, (1, 0, 0, -4): 1, (1, 0, 0, -2): 4, (1, 0, 0, 0): 9, (1, 0, 0, 2): 4} LIGHT {}
+(28, 38, 6, 0, 3) ('SO(8)', 3.0) 8.0 tops [1, 1, 1] d/udd/lle 3 6 10 rank 14 A 5184 {(0, 0, 0, 2): 75, (0, 0, 0, 4): 10, (0, 0, 0, 6): 1, (0, 0, 1, 1): 20, (0, 0, 1, 3): 8, (1, 0, 0, -4): 1, (1, 0, 0, -2): 4, (1, 0, 0, 0): 9, (1, 0, 0, 2): 4} LIGHT {}
+(16, 20, 1, 0, 9) ('SO(8)', 3.0) 8.0 tops [1, 1, 1] d/udd/lle 3 6 10 rank 14 A 5184 {(0, 0, 0, 2): 75, (0, 0, 0, 4): 10, (0, 0, 0, 6): 1, (0, 0, 1, 1): 20, (0, 0, 1, 3): 8, (1, 0, 0, -4): 1, (1, 0, 0, -2): 4, (1, 0, 0, 0): 9, (1, 0, 0, 2): 4} LIGHT {}
+(28, 38, 2, 0, 3) ('SO(8)', 3.0) 8.0 tops [1, 1, 1] d/udd/lle 3 6 10 rank 14 A 5184 {(0, 0, 0, 2): 75, (0, 0, 0, 4): 10, (0, 0, 0, 6): 1, (0, 0, 1, 1): 20, (0, 0, 1, 3): 8, (1, 0, 0, -4): 1, (1, 0, 0, -2): 4, (1, 0, 0, 0): 9, (1, 0, 0, 2): 4} LIGHT {}
+(73, 20, 6, 0, 2) ('SO(8)', 3.0) 9.0 tops [1] d/udd/lle 7 4 2 rank 14 A 5184 {(0, 0, 0, 2): 83, (0, 0, 0, 4): 13, (0, 0, 1, 1): 19, (0, 0, 1, 3): 5, (1, 0, 0, -4): 1, (1, 0, 0, -2): 5, (1, 0, 0, 0): 6, (1, 0, 0, 2): 4, (1, 0, 1, 1): 1} LIGHT {}
+(78, 38, 3, 0, 2) ('SO(8)', 3.0) 9.0 tops [1] d/udd/lle 7 4 2 rank 14 A 5184 {(0, 0, 0, 2): 83, (0, 0, 0, 4): 13, (0, 0, 1, 1): 19, (0, 0, 1, 3): 5, (1, 0, 0, -4): 1, (1, 0, 0, -2): 5, (1, 0, 0, 0): 6, (1, 0, 0, 2): 4, (1, 0, 1, 1): 1} LIGHT {}
+(73, 20, 2, 0, 2) ('SO(8)', 3.0) 9.0 tops [1] d/udd/lle 7 4 2 rank 14 A 5184 {(0, 0, 0, 2): 83, (0, 0, 0, 4): 13, (0, 0, 1, 1): 19, (0, 0, 1, 3): 5, (1, 0, 0, -4): 1, (1, 0, 0, -2): 5, (1, 0, 0, 0): 6, (1, 0, 0, 2): 4, (1, 0, 1, 1): 1} LIGHT {}
+(78, 38, 1, 0, 2) ('SO(8)', 3.0) 9.0 tops [1] d/udd/lle 7 4 2 rank 14 A 5184 {(0, 0, 0, 2): 83, (0, 0, 0, 4): 13, (0, 0, 1, 1): 19, (0, 0, 1, 3): 5, (1, 0, 0, -4): 1, (1, 0, 0, -2): 5, (1, 0, 0, 0): 6, (1, 0, 0, 2): 4, (1, 0, 1, 1): 1} LIGHT {}
+(51, 47, 8, 0, 8) ('SO(8)', 3.0) 12.0 tops [2] d/udd/lle 4 4 6 rank 14 A 5184 {(0, 0, 0, 2): 78, (0, 0, 0, 4): 15, (0, 0, 1, 1): 12, (0, 0, 1, 3): 7, (1, 0, 0, -2): 4, (1, 0, 0, 0): 15, (1, 0, 0, 2): 9, (1, 0, 1, 1): 1} LIGHT {}
+(37, 29, 4, 0, 8) ('SO(8)', 3.0) 12.0 tops [2] d/udd/lle 4 4 6 rank 14 A 5184 {(0, 0, 0, 2): 78, (0, 0, 0, 4): 15, (0, 0, 1, 1): 12, (0, 0, 1, 3): 7, (1, 0, 0, -2): 4, (1, 0, 0, 0): 15, (1, 0, 0, 2): 9, (1, 0, 1, 1): 1} LIGHT {}
+(75, 29, 8, 0, 0) ('SO(8)', 3.0) 12.0 tops [1, 2] d/udd/lle 3 12 8 rank 14 A 5184 {(0, 0, 0, 2): 99, (0, 0, 0, 4): 12, (0, 0, 0, 6): 1, (0, 0, 1, 1): 18, (0, 0, 1, 3): 4, (1, 0, 0, -2): 9, (1, 0, 0, 0): 12, (1, 0, 0, 2): 6} LIGHT {}
+(77, 47, 4, 0, 8) ('SO(8)', 3.0) 12.0 tops [1, 2] d/udd/lle 3 12 8 rank 14 A 5184 {(0, 0, 0, 2): 99, (0, 0, 0, 4): 12, (0, 0, 0, 6): 1, (0, 0, 1, 1): 18, (0, 0, 1, 3): 4, (1, 0, 0, -2): 9, (1, 0, 0, 0): 12, (1, 0, 0, 2): 6} LIGHT {}
+(51, 29, 4, 0, 8) ('SO(8)', 3.0) 12.0 tops [2] d/udd/lle 9 0 6 rank 14 A 5184 {(0, 0, 0, 2): 102, (0, 0, 0, 4): 12, (0, 0, 1, 1): 15, (0, 0, 1, 3): 7, (1, 0, 0, -2): 5, (1, 0, 0, 0): 15, (1, 0, 0, 2): 6, (1, 0, 0, 4): 1} LIGHT {}
+(37, 47, 8, 0, 8) ('SO(8)', 3.0) 12.0 tops [2] d/udd/lle 9 0 6 rank 14 A 5184 {(0, 0, 0, 2): 102, (0, 0, 0, 4): 12, (0, 0, 1, 1): 15, (0, 0, 1, 3): 7, (1, 0, 0, -2): 5, (1, 0, 0, 0): 15, (1, 0, 0, 2): 6, (1, 0, 0, 4): 1} LIGHT {}
+## design
+== design eb0.pkl,eb1.pkl,eb2.pkl
+(78, 20, 2, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 1, 'U1': 2}, 'u': {'T1': 1, 'T2': 1, 'T4': -1, 'U1': 2}, 'd': {'T1': 2, 'T2': -2, 'T3': -1, 'T4': 3, 'U2': 1}, 'L': {'T2': -2, 'T3': 1, 'U2': 4}, 'e': {'T1': 1, 'T2': 1, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 170, 306, 376)] | conjugate of that Higgs in [['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'T2': 2, 'T3': 1, 'T4': 2} of the other hand {'U2': 4, 'T3': 2, 'T4': 2}
+(49, 29, 5, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 2, 'T4': -1, 'U1': 2}, 'u': {'T2': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 74, 48, 26), ('U1', 'U2', 'U3', 79, 48, 0), ('T1', 'T2', 'T3', 138, 260, 354)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 26] down [24, 21] couplings Q d Hd of these [(74, 42, 24, 'U1', 'U2'), (79, 42, 21, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(49, 38, 2, 0, 2) line ('SO(8)', 3.0) values 8.0 | net by sector {'Q': {'T2': 1, 'U1': 2}, 'u': {'T1': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T3': -2, 'T4': 3, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'U2': 2}, 'e': {'T1': 2, 'T2': 1, 'T4': -1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 73, 48, 26), ('U1', 'U2', 'U3', 78, 48, 0), ('T2', 'T1', 'T3', 299, 179, 377)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 26] down [24, 21] couplings Q d Hd of these [(73, 42, 24, 'U1', 'U2'), (299, 432, 24, 'T2', 'T4'), (78, 42, 21, 'U1', 'U2'), (299, 434, 21, 'T2', 'T4')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 1, 'T4': 3}
+(16, 47, 5, 0, 9) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T2': 1, 'U1': 1, 'U2': 1}, 'u': {'T1': 2, 'T4': -1, 'U1': 2}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U2', 'U1', 'U3', 44, 58, 31), ('U2', 'U1', 'U3', 44, 80, 0), ('T2', 'T1', 'T3', 257, 129, 353)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 31] down [25, 26] couplings Q d Hd of these [(68, 51, 25, 'U1', 'U2'), (257, 433, 25, 'T2', 'T4'), (68, 49, 26, 'U1', 'U2'), (257, 436, 26, 'T2', 'T4')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(46, 47, 7, 0, 0) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 2, 'T4': -1, 'U1': 2}, 'u': {'T2': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 66, 52, 24), ('U1', 'U2', 'U3', 77, 52, 31), ('T1', 'T2', 'T3', 137, 261, 353)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [24, 31] down [27, 26] couplings Q d Hd of these [(77, 50, 27, 'U1', 'U2'), (66, 50, 26, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(37, 2, 7, 0, 8) line ('SO(8)', 3.0) values 7.5 | net by sector {'Q': {'T1': 1, 'T2': 1, 'U1': 1}, 'u': {'T1': 1, 'T2': 1, 'U1': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T4': -1, 'U1': 2, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 123, 256, 330), ('T2', 'T1', 'T3', 244, 133, 330)] | conjugate of that Higgs in [['T3'], ['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 3, 'T4': 1} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 2, 'T4': 2}
+(16, 20, 3, 0, 9) line ('SO(8)', 3.0) values 8.0 | net by sector {'Q': {'T1': 1, 'U1': 1, 'U2': 1}, 'u': {'T2': 1, 'U1': 2}, 'd': {'T1': 1, 'T2': -1, 'T3': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'U2': 2}, 'e': {'T1': 2, 'T2': 1, 'T4': -1, 'U1': 1}}
+      tops [('U2', 'U1', 'U3', 44, 57, 31), ('U2', 'U1', 'U3', 44, 79, 0), ('T1', 'T2', 'T3', 170, 302, 397)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 31] down [25, 26] couplings Q d Hd of these [(67, 51, 25, 'U1', 'U2'), (67, 49, 26, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 1, 'T4': 3}
+(51, 29, 4, 0, 8) line ('SO(8)', 3.0) values 12.0 | net by sector {'Q': {'T2': 2, 'U1': 1}, 'u': {'T1': 3, 'T4': -1, 'U1': 1}, 'd': {'T1': 1, 'T2': -1, 'T3': -1, 'T4': 2, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': 1, 'T4': -1, 'U2': 2}, 'e': {'U1': 2, 'U2': 1}}
+      tops [('T2', 'T1', 'T3', 306, 185, 419), ('T2', 'T1', 'T3', 317, 178, 419)] | conjugate of that Higgs in [['T3'], ['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 2, 'T4': 2}
+(73, 38, 3, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 1, 'U1': 2}, 'u': {'T1': 1, 'T2': 1, 'T4': -1, 'U1': 2}, 'd': {'T1': 2, 'T2': -2, 'T3': -1, 'T4': 3, 'U2': 1}, 'L': {'T2': -2, 'T3': 1, 'U2': 4}, 'e': {'T1': 1, 'T2': 1, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 176, 296, 376)] | conjugate of that Higgs in [['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'T2': 2, 'T3': 1, 'T4': 2} of the other hand {'U2': 4, 'T3': 2, 'T4': 2}
+(37, 47, 8, 0, 8) line ('SO(8)', 3.0) values 12.0 | net by sector {'Q': {'T2': 2, 'U1': 1}, 'u': {'T1': 3, 'T4': -1, 'U1': 1}, 'd': {'T1': 1, 'T2': -1, 'T3': -1, 'T4': 2, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': 1, 'T4': -1, 'U2': 2}, 'e': {'U1': 2, 'U2': 1}}
+      tops [('T2', 'T1', 'T3', 306, 184, 419), ('T2', 'T1', 'T3', 317, 177, 419)] | conjugate of that Higgs in [['T3'], ['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 2, 'T4': 2}
+(46, 56, 5, 0, 0) line ('SO(8)', 9.0) values 18.0 | net by sector {'Q': {'T1': 2, 'T4': -1, 'U1': 2}, 'u': {'T2': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 57, 25, 6), ('U1', 'U2', 'U3', 68, 25, 13), ('T1', 'T2', 'T3', 135, 333, 421)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [6, 13] down [9, 8] couplings Q d Hd of these [(68, 23, 9, 'U1', 'U2'), (57, 23, 8, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(49, 58, 7, 0, 2) line ('SO(8)', 9.0) values 18.0 | net by sector {'Q': {'T1': 2, 'T4': -1, 'U1': 2}, 'u': {'T2': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 65, 21, 8), ('U1', 'U2', 'U3', 70, 21, 0), ('T1', 'T2', 'T3', 136, 332, 422)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 8] down [6, 3] couplings Q d Hd of these [(65, 15, 6, 'U1', 'U2'), (70, 15, 3, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(73, 20, 6, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 1, 'T2': 1, 'T4': -1, 'U1': 2}, 'u': {'T1': 1, 'U1': 2}, 'd': {'T1': 2, 'T2': 1, 'T3': -1, 'U2': 1}, 'L': {'T2': -2, 'T3': 1, 'U2': 4}, 'e': {'T1': 1, 'T2': 1, 'U2': 1}}
+      tops [('T2', 'T1', 'T3', 292, 180, 394)] | conjugate of that Higgs in [['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'T2': 2, 'T3': 1, 'T4': 2} of the other hand {'U2': 4, 'T3': 2, 'T4': 2}
+(28, 29, 7, 0, 3) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T2': 1, 'U1': 1, 'U2': 1}, 'u': {'T1': 2, 'T4': -1, 'U1': 2}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U2', 'U1', 'U3', 45, 73, 25), ('U2', 'U1', 'U3', 45, 80, 0), ('T2', 'T1', 'T3', 258, 128, 354)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 25] down [26, 1] couplings Q d Hd of these [(67, 50, 26, 'U1', 'U2'), (258, 433, 26, 'T2', 'T4'), (67, 43, 1, 'U1', 'U2'), (258, 434, 1, 'T2', 'T4')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(28, 38, 6, 0, 3) line ('SO(8)', 3.0) values 8.0 | net by sector {'Q': {'T1': 1, 'U1': 1, 'U2': 1}, 'u': {'T2': 1, 'U1': 2}, 'd': {'T1': 1, 'T2': -1, 'T3': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'U2': 2}, 'e': {'T1': 2, 'T2': 1, 'T4': -1, 'U1': 1}}
+      tops [('U2', 'U1', 'U3', 45, 72, 25), ('U2', 'U1', 'U3', 45, 79, 0), ('T1', 'T2', 'T3', 170, 303, 395)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 25] down [26, 1] couplings Q d Hd of these [(66, 50, 26, 'U1', 'U2'), (66, 43, 1, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 1, 'T4': 3}
+(46, 47, 5, 0, 0) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 2, 'T4': -1, 'U1': 2}, 'u': {'T2': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 66, 52, 24), ('U1', 'U2', 'U3', 77, 52, 31), ('T1', 'T2', 'T3', 133, 266, 353)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [24, 31] down [27, 26] couplings Q d Hd of these [(77, 50, 27, 'U1', 'U2'), (66, 50, 26, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(37, 2, 5, 0, 8) line ('SO(8)', 3.0) values 7.5 | net by sector {'Q': {'T1': 1, 'T2': 1, 'U1': 1}, 'u': {'T1': 1, 'T2': 1, 'U1': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T4': -1, 'U1': 2, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 128, 246, 330), ('T2', 'T1', 'T3', 251, 125, 330)] | conjugate of that Higgs in [['T3'], ['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 3, 'T4': 1} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 2, 'T4': 2}
+(51, 2, 7, 0, 8) line ('SO(8)', 3.0) values 7.5 | net by sector {'Q': {'T1': 1, 'T2': 1, 'U1': 1}, 'u': {'T1': 1, 'T2': 1, 'U1': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T4': -1, 'U1': 2, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 129, 245, 330), ('T2', 'T1', 'T3', 252, 124, 330)] | conjugate of that Higgs in [['T3'], ['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 3, 'T4': 1} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 2, 'T4': 2}
+(16, 20, 1, 0, 9) line ('SO(8)', 3.0) values 8.0 | net by sector {'Q': {'T1': 1, 'U1': 1, 'U2': 1}, 'u': {'T2': 1, 'U1': 2}, 'd': {'T1': 1, 'T2': -1, 'T3': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'U2': 2}, 'e': {'T1': 2, 'T2': 1, 'T4': -1, 'U1': 1}}
+      tops [('U2', 'U1', 'U3', 44, 57, 31), ('U2', 'U1', 'U3', 44, 79, 0), ('T1', 'T2', 'T3', 178, 295, 397)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 31] down [25, 26] couplings Q d Hd of these [(67, 51, 25, 'U1', 'U2'), (67, 49, 26, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 1, 'T4': 3}
+(46, 20, 3, 0, 0) line ('SO(8)', 3.0) values 8.0 | net by sector {'Q': {'T2': 1, 'U1': 2}, 'u': {'T1': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T3': -2, 'T4': 3, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'U2': 2}, 'e': {'T1': 2, 'T2': 1, 'T4': -1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 65, 52, 24), ('U1', 'U2', 'U3', 76, 52, 31), ('T2', 'T1', 'T3', 304, 172, 379)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [24, 31] down [27, 26] couplings Q d Hd of these [(76, 50, 27, 'U1', 'U2'), (304, 425, 27, 'T2', 'T4'), (65, 50, 26, 'U1', 'U2'), (304, 421, 26, 'T2', 'T4')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 1, 'T4': 3}
+(73, 38, 1, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 1, 'U1': 2}, 'u': {'T1': 1, 'T2': 1, 'T4': -1, 'U1': 2}, 'd': {'T1': 2, 'T2': -2, 'T3': -1, 'T4': 3, 'U2': 1}, 'L': {'T2': -2, 'T3': 1, 'U2': 4}, 'e': {'T1': 1, 'T2': 1, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 170, 305, 376)] | conjugate of that Higgs in [['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'T2': 2, 'T3': 1, 'T4': 2} of the other hand {'U2': 4, 'T3': 2, 'T4': 2}
+(78, 38, 3, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 1, 'T2': 1, 'T4': -1, 'U1': 2}, 'u': {'T1': 1, 'U1': 2}, 'd': {'T1': 2, 'T2': 1, 'T3': -1, 'U2': 1}, 'L': {'T2': -2, 'T3': 1, 'U2': 4}, 'e': {'T1': 1, 'T2': 1, 'U2': 1}}
+      tops [('T2', 'T1', 'T3', 291, 180, 394)] | conjugate of that Higgs in [['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'T2': 2, 'T3': 1, 'T4': 2} of the other hand {'U2': 4, 'T3': 2, 'T4': 2}
+(51, 47, 8, 0, 8) line ('SO(8)', 3.0) values 12.0 | net by sector {'Q': {'T1': 3, 'T4': -1, 'U1': 1}, 'u': {'T2': 2, 'U1': 1}, 'd': {'T1': 1, 'T2': -1, 'T3': -1, 'T4': 2, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': 1, 'T4': -1, 'U2': 2}, 'e': {'U1': 2, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 176, 311, 389), ('T1', 'T2', 'T3', 186, 303, 389)] | conjugate of that Higgs in [['T3'], ['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 2, 'T4': 2}
+(49, 58, 5, 0, 2) line ('SO(8)', 9.0) values 18.0 | net by sector {'Q': {'T1': 2, 'T4': -1, 'U1': 2}, 'u': {'T2': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 65, 21, 8), ('U1', 'U2', 'U3', 70, 21, 0), ('T1', 'T2', 'T3', 140, 327, 422)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 8] down [6, 3] couplings Q d Hd of these [(65, 15, 6, 'U1', 'U2'), (70, 15, 3, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(73, 20, 2, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 1, 'T2': 1, 'T4': -1, 'U1': 2}, 'u': {'T1': 1, 'U1': 2}, 'd': {'T1': 2, 'T2': 1, 'T3': -1, 'U2': 1}, 'L': {'T2': -2, 'T3': 1, 'U2': 4}, 'e': {'T1': 1, 'T2': 1, 'U2': 1}}
+      tops [('T2', 'T1', 'T3', 301, 174, 394)] | conjugate of that Higgs in [['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'T2': 2, 'T3': 1, 'T4': 2} of the other hand {'U2': 4, 'T3': 2, 'T4': 2}
+(78, 20, 6, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 1, 'U1': 2}, 'u': {'T1': 1, 'T2': 1, 'T4': -1, 'U1': 2}, 'd': {'T1': 2, 'T2': -2, 'T3': -1, 'T4': 3, 'U2': 1}, 'L': {'T2': -2, 'T3': 1, 'U2': 4}, 'e': {'T1': 1, 'T2': 1, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 176, 297, 376)] | conjugate of that Higgs in [['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'T2': 2, 'T3': 1, 'T4': 2} of the other hand {'U2': 4, 'T3': 2, 'T4': 2}
+(28, 29, 5, 0, 3) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T2': 1, 'U1': 1, 'U2': 1}, 'u': {'T1': 2, 'T4': -1, 'U1': 2}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U2', 'U1', 'U3', 45, 73, 25), ('U2', 'U1', 'U3', 45, 80, 0), ('T2', 'T1', 'T3', 253, 132, 354)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 25] down [26, 1] couplings Q d Hd of these [(67, 50, 26, 'U1', 'U2'), (253, 443, 26, 'T2', 'T4'), (67, 43, 1, 'U1', 'U2'), (253, 444, 1, 'T2', 'T4')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(49, 29, 7, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 2, 'T4': -1, 'U1': 2}, 'u': {'T2': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 74, 48, 26), ('U1', 'U2', 'U3', 79, 48, 0), ('T1', 'T2', 'T3', 134, 265, 354)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 26] down [24, 21] couplings Q d Hd of these [(74, 42, 24, 'U1', 'U2'), (79, 42, 21, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(28, 38, 2, 0, 3) line ('SO(8)', 3.0) values 8.0 | net by sector {'Q': {'T1': 1, 'U1': 1, 'U2': 1}, 'u': {'T2': 1, 'U1': 2}, 'd': {'T1': 1, 'T2': -1, 'T3': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'U2': 2}, 'e': {'T1': 2, 'T2': 1, 'T4': -1, 'U1': 1}}
+      tops [('U2', 'U1', 'U3', 45, 72, 25), ('U2', 'U1', 'U3', 45, 79, 0), ('T1', 'T2', 'T3', 178, 296, 395)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 25] down [26, 1] couplings Q d Hd of these [(66, 50, 26, 'U1', 'U2'), (66, 43, 1, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 1, 'T4': 3}
+(49, 38, 6, 0, 2) line ('SO(8)', 3.0) values 8.0 | net by sector {'Q': {'T2': 1, 'U1': 2}, 'u': {'T1': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T3': -2, 'T4': 3, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'U2': 2}, 'e': {'T1': 2, 'T2': 1, 'T4': -1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 73, 48, 26), ('U1', 'U2', 'U3', 78, 48, 0), ('T2', 'T1', 'T3', 306, 171, 377)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 26] down [24, 21] couplings Q d Hd of these [(73, 42, 24, 'U1', 'U2'), (306, 421, 24, 'T2', 'T4'), (78, 42, 21, 'U1', 'U2'), (306, 423, 21, 'T2', 'T4')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 1, 'T4': 3}
+(16, 47, 7, 0, 9) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T2': 1, 'U1': 1, 'U2': 1}, 'u': {'T1': 2, 'T4': -1, 'U1': 2}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U2', 'U1', 'U3', 44, 58, 31), ('U2', 'U1', 'U3', 44, 80, 0), ('T2', 'T1', 'T3', 252, 133, 353)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [0, 31] down [25, 26] couplings Q d Hd of these [(68, 51, 25, 'U1', 'U2'), (252, 443, 25, 'T2', 'T4'), (68, 49, 26, 'U1', 'U2'), (252, 446, 26, 'T2', 'T4')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+(51, 2, 5, 0, 8) line ('SO(8)', 3.0) values 7.5 | net by sector {'Q': {'T1': 1, 'T2': 1, 'U1': 1}, 'u': {'T1': 1, 'T2': 1, 'U1': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T4': -1, 'U1': 2, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 124, 255, 330), ('T2', 'T1', 'T3', 245, 132, 330)] | conjugate of that Higgs in [['T3'], ['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 3, 'T4': 1} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 2, 'T4': 2}
+(46, 20, 1, 0, 0) line ('SO(8)', 3.0) values 8.0 | net by sector {'Q': {'T2': 1, 'U1': 2}, 'u': {'T1': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T3': -2, 'T4': 3, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'U2': 2}, 'e': {'T1': 2, 'T2': 1, 'T4': -1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 65, 52, 24), ('U1', 'U2', 'U3', 76, 52, 31), ('T2', 'T1', 'T3', 297, 180, 379)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [24, 31] down [27, 26] couplings Q d Hd of these [(76, 50, 27, 'U1', 'U2'), (297, 436, 27, 'T2', 'T4'), (65, 50, 26, 'U1', 'U2'), (297, 432, 26, 'T2', 'T4')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 2, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T2': 1, 'T3': 1, 'T4': 3}
+(37, 29, 4, 0, 8) line ('SO(8)', 3.0) values 12.0 | net by sector {'Q': {'T1': 3, 'T4': -1, 'U1': 1}, 'u': {'T2': 2, 'U1': 1}, 'd': {'T1': 1, 'T2': -1, 'T3': -1, 'T4': 2, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': 1, 'T4': -1, 'U2': 2}, 'e': {'U1': 2, 'U2': 1}}
+      tops [('T1', 'T2', 'T3', 177, 311, 389), ('T1', 'T2', 'T3', 187, 303, 389)] | conjugate of that Higgs in [['T3'], ['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 1, 'T4': 3} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 2, 'T4': 2}
+(75, 29, 8, 0, 0) line ('SO(8)', 3.0) values 12.0 | net by sector {'Q': {'T1': 2, 'U1': 1}, 'u': {'T2': 2, 'U2': 1}, 'd': {'T1': 3, 'T3': -2, 'T4': 2}, 'L': {'T1': 1, 'T4': -1, 'U2': 3}, 'e': {'T1': 1, 'T4': -1, 'U1': 3}}
+      tops [('U1', 'U2', 'U3', 68, 56, 29), ('T1', 'T2', 'T3', 180, 329, 418), ('T1', 'T2', 'T3', 186, 317, 418)] | conjugate of that Higgs in [['U3'], ['T3'], ['T3']]
+      unturned up Higgs [29] down [33] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 1, 'T2': 1, 'T3': 1, 'T4': 1} of the other hand {'U3': 1, 'U2': 3, 'T1': 1, 'T2': 1, 'T3': 1}
+(78, 38, 1, 0, 2) line ('SO(8)', 3.0) values 9.0 | net by sector {'Q': {'T1': 1, 'T2': 1, 'T4': -1, 'U1': 2}, 'u': {'T1': 1, 'U1': 2}, 'd': {'T1': 2, 'T2': 1, 'T3': -1, 'U2': 1}, 'L': {'T2': -2, 'T3': 1, 'U2': 4}, 'e': {'T1': 1, 'T2': 1, 'U2': 1}}
+      tops [('T2', 'T1', 'T3', 300, 174, 394)] | conjugate of that Higgs in [['T3']]
+      unturned up Higgs [] down [] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'T2': 2, 'T3': 1, 'T4': 2} of the other hand {'U2': 4, 'T3': 2, 'T4': 2}
+(77, 47, 4, 0, 8) line ('SO(8)', 3.0) values 12.0 | net by sector {'Q': {'T1': 2, 'U1': 1}, 'u': {'T2': 2, 'U2': 1}, 'd': {'T1': 3, 'T3': -2, 'T4': 2}, 'L': {'T1': 1, 'T4': -1, 'U2': 3}, 'e': {'T1': 1, 'T4': -1, 'U1': 3}}
+      tops [('U1', 'U2', 'U3', 70, 54, 38), ('T1', 'T2', 'T3', 181, 327, 418), ('T1', 'T2', 'T3', 187, 315, 418)] | conjugate of that Higgs in [['U3'], ['T3'], ['T3']]
+      unturned up Higgs [38] down [37] couplings Q d Hd of these [] | doublets (0,0,-1,3) by place {'U3': 1, 'T2': 1, 'T3': 1, 'T4': 1} of the other hand {'U3': 1, 'U2': 3, 'T1': 1, 'T2': 1, 'T3': 1}
+(46, 56, 7, 0, 0) line ('SO(8)', 9.0) values 18.0 | net by sector {'Q': {'T1': 2, 'T4': -1, 'U1': 2}, 'u': {'T2': 1, 'U1': 1, 'U2': 1}, 'd': {'T1': 1, 'T2': -1, 'T4': 1, 'U2': 2}, 'L': {'T1': 2, 'T2': -1, 'T3': -1, 'T4': 1, 'U2': 2}, 'e': {'T1': 1, 'T2': 1, 'U1': 1}}
+      tops [('U1', 'U2', 'U3', 57, 25, 6), ('U1', 'U2', 'U3', 68, 25, 13), ('T1', 'T2', 'T3', 139, 328, 421)] | conjugate of that Higgs in [['U3'], ['U3'], ['T3']]
+      unturned up Higgs [6, 13] down [9, 8] couplings Q d Hd of these [(68, 23, 9, 'U1', 'U2'), (57, 23, 8, 'U1', 'U2')] | doublets (0,0,-1,3) by place {'U3': 2, 'T2': 1, 'T3': 2, 'T4': 2} of the other hand {'U3': 2, 'U2': 2, 'T1': 2, 'T3': 1, 'T4': 3}
+{('line', (1,)): 8, ('line', (1, 1, 1)): 20, ('line', (2,)): 8, ('line', (1, 2)): 2}
+15 s
+## strict masses without parity
+== bare eb0.pkl,eb1.pkl,eb2.pkl
+0 (51, 29, 4, 0, 8) strings 2 tops (2,) down udd LLe (9, 0, 6) pairs 163 | unpaid, hidden, values, fields on {} 24 of 24 12.0 77 57 s
+1 (49, 38, 2, 0, 2) strings 4 tops (1, 1, 1) down udd LLe (7, 2, 10) pairs 117 | unpaid, hidden, values, fields on {} 24 of 24 8.0 79 20 s
+2 (78, 20, 2, 0, 2) strings 4 tops (1,) down udd LLe (4, 8, 2) pairs 119 | unpaid, hidden, values, fields on {} 24 of 24 9.0 75 21 s
+3 (16, 47, 5, 0, 9) strings 4 tops (1, 1, 1) down udd LLe (6, 4, 8) pairs 124 | unpaid, hidden, values, fields on {} 24 of 24 9.0 77 40 s
+4 (46, 56, 5, 0, 0) strings 4 tops (1, 1, 1) down udd LLe (5, 4, 8) pairs 130 | unpaid, hidden, values, fields on {} 72 of 72 18.0 59 17 s
+5 (49, 29, 5, 0, 2) strings 4 tops (1, 1, 1) down udd LLe (5, 4, 8) pairs 126 | unpaid, hidden, values, fields on {} 24 of 24 9.0 77 40 s
+6 (16, 20, 3, 0, 9) strings 4 tops (1, 1, 1) down udd LLe (3, 6, 10) pairs 132 | unpaid, hidden, values, fields on {} 24 of 24 8.0 79 122 s
+7 (37, 2, 7, 0, 8) strings 4 tops (2,) down udd LLe (6, 2, 8) pairs 124 | unpaid, hidden, values, fields on {} 24 of 24 7.5 79 35 s
+8 (51, 47, 8, 0, 8) strings 2 tops (2,) down udd LLe (4, 4, 6) pairs 141 | unpaid, hidden, values, fields on {} 24 of 24 12.0 77 67 s
+9 (73, 20, 6, 0, 2) strings 4 tops (1,) down udd LLe (7, 4, 2) pairs 137 | unpaid, hidden, values, fields on {} 24 of 24 9.0 75 42 s
+10 (75, 29, 8, 0, 0) strings 2 tops (1, 2) down udd LLe (3, 12, 8) pairs 161 | unpaid, hidden, values, fields on {} 24 of 24 12.0 69 62 s
+525 s
+## sh1
+== sheet 49 38 2 0 2
+mother (13, 18, 3) V x 6 (Kac labels) [(1, 0, 0, 0, 1, 0, 0, 0, 0), (1, 0, 1, 0, 0, 0, 1, 0, 0), (0, 1, 1)]
+   block 0 E8 line: 3 W in simple roots [0, 0, 1, 2, 1, 1, 0, 0] norm 1.1111
+   block 1 E8 line: 3 W in simple roots [0, 2, 0, 0, 0, 0, 1, 1] norm 1.3333
+   block 2 D4A2 line: 3 W in simple roots [0, 0, 0, 0, 0, 2] norm 0.8889
+   W^2 3.3333 V.W 0.3333 phase z 0
+   forces ['SO(10)', 'SO(8)', 'SU(2)', 'SU(4)', 'SU(4)'] and 6 U(1); fields 504
+   anomalies: largest sum over fields of q q q for our forces and the hidden one 0.0 ; of q 0.0
+   all cubic sums against one anomalous charge: factor 0.08333 largest residue 0.0 of 17.831 ; the oscillator fields without charge do not enter
+   first-order masses of Q []
+   first-order masses of u []
+   extra pairs {(0, 0, 0, 2): 58, (0, 0, 0, 4): 20, (0, 0, 0, 6): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 8, (1, 0, 0, -2): 4, (1, 0, 0, 0): 9, (1, 0, 0, 2): 6, (1, 0, 1, -1): 1} first order: top 3 down or QLd 7 udd 2 LLe 10 | values asked by D = 0: 8.0
+   gravitino 40000000.0 GeV: ceiling of 1/alpha 23.9 ; decades x coefficient asked (Y, weak, colour) [6.9, 23.5, 29.5] ; room: True {(0, 0, 0, 2): (0.0, 39.7), (0, 0, 0, 4): (0.0, 9.9), (0, 0, 0, 6): (0.0, 4.4), (0, 0, 1, 1): (0.0, 23.5), (0, 0, 1, 3): (0.0, 9.9), (1, 0, 0, -2): (0.0, 13.2), (1, 0, 0, 0): (0.6, 29.5), (1, 0, 0, 2): (0.0, 13.2), (1, 0, 1, -1): (0.0, 7.8)} hidden index 3.0
+   gravitino 100000000.0 GeV: ceiling of 1/alpha 23.0 ; decades x coefficient asked (Y, weak, colour) [9.3, 25.9, 32.0] ; room: True {(0, 0, 0, 2): (0.0, 56.8), (0, 0, 0, 4): (0.0, 14.2), (0, 0, 0, 6): (0.0, 6.3), (0, 0, 1, 1): (0.0, 25.9), (0, 0, 1, 3): (0.0, 14.2), (1, 0, 0, -2): (0.0, 18.9), (1, 0, 0, 0): (0.0, 32.0), (1, 0, 0, 2): (0.0, 18.9), (1, 0, 1, -1): (0.0, 8.6)} hidden index 3.0
+   gravitino 400000000.0 GeV: ceiling of 1/alpha 21.6 ; decades x coefficient asked (Y, weak, colour) [13.0, 29.6, 35.6] ; room: True {(0, 0, 0, 2): (0.0, 82.6), (0, 0, 0, 4): (0.0, 20.7), (0, 0, 0, 6): (0.0, 9.1), (0, 0, 1, 1): (0.0, 29.6), (0, 0, 1, 3): (0.0, 20.7), (1, 0, 0, -2): (0.0, 27.5), (1, 0, 0, 0): (0.0, 35.6), (1, 0, 0, 2): (0.0, 27.5), (1, 0, 1, -1): (0.0, 9.1)} hidden index 3.0
+22 s
+## sh2
+== sheet 75 29 8 0 0
+mother (13, 18, 3) V x 6 (Kac labels) [(1, 0, 0, 0, 1, 0, 0, 0, 0), (1, 0, 1, 0, 0, 0, 1, 0, 0), (0, 1, 1)]
+   block 0 E8 line: 3 W in simple roots [0, 1, 1, 1, 1, 0, 2, 2] norm 1.5556
+   block 1 E8 line: 3 W in simple roots [0, 1, 0, 0, 1, 0, 1, 1] norm 0.8889
+   block 2 D4A2 line: 3 W in simple roots [0, 0, 0, 0, 2, 2] norm 0.8889
+   W^2 3.3333 V.W 0.3333 phase z 0
+   forces ['SO(8)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(4)', 'SU(5)'] and 5 U(1); fields 612
+   anomalies: largest sum over fields of q q q for our forces and the hidden one 0.0 ; of q 0.0
+   all cubic sums against one anomalous charge: factor 0.08333 largest residue 0.0 of 17.793 ; the oscillator fields without charge do not enter
+   first-order masses of Q []
+   first-order masses of u []
+   extra pairs {(0, 0, 0, 2): 99, (0, 0, 0, 4): 12, (0, 0, 0, 6): 1, (0, 0, 1, 1): 18, (0, 0, 1, 3): 4, (1, 0, 0, -2): 9, (1, 0, 0, 0): 12, (1, 0, 0, 2): 6} first order: top 3 down or QLd 3 udd 12 LLe 8 | values asked by D = 0: 12.0
+   gravitino 40000000.0 GeV: ceiling of 1/alpha 23.6 ; decades x coefficient asked (Y, weak, colour) [7.7, 24.3, 30.3] ; room: True {(0, 0, 0, 2): (0.0, 45.4), (0, 0, 0, 4): (0.0, 11.4), (0, 0, 0, 6): (0.0, 5.0), (0, 0, 1, 1): (13.0, 24.3), (0, 0, 1, 3): (0.0, 11.4), (1, 0, 0, -2): (0.0, 15.1), (1, 0, 0, 0): (15.2, 30.3), (1, 0, 0, 2): (0.0, 15.1)} hidden index 3.0
+   gravitino 100000000.0 GeV: ceiling of 1/alpha 22.7 ; decades x coefficient asked (Y, weak, colour) [10.1, 26.8, 32.8] ; room: True {(0, 0, 0, 2): (0.0, 62.5), (0, 0, 0, 4): (0.0, 15.6), (0, 0, 0, 6): (0.0, 6.9), (0, 0, 1, 1): (11.1, 26.8), (0, 0, 1, 3): (0.0, 15.6), (1, 0, 0, -2): (0.0, 20.8), (1, 0, 0, 0): (11.9, 32.8), (1, 0, 0, 2): (0.0, 20.8)} hidden index 3.0
+   gravitino 400000000.0 GeV: ceiling of 1/alpha 21.3 ; decades x coefficient asked (Y, weak, colour) [13.8, 30.5, 36.5] ; room: True {(0, 0, 0, 2): (0.0, 88.4), (0, 0, 0, 4): (0.0, 22.1), (0, 0, 0, 6): (0.0, 9.1), (0, 0, 1, 1): (8.4, 30.5), (0, 0, 1, 3): (0.0, 22.1), (1, 0, 0, -2): (0.0, 29.5), (1, 0, 0, 0): (7.0, 36.5), (1, 0, 0, 2): (0.0, 29.5)} hidden index 3.0
+10 s
+## pa1
+== parity 49 38 2 0 2
+place 49 38 2 0 2 rank 22 ; sign rules with Q, u odd and the top Higgs even 65536 ; with three odd d, L, e 4096
+   different sets of even neutral fields 128 ; their sizes [52, 52, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44]
+   STOPPED after 6
+    6 ('D = 0', 'forces left beyond ours and the hidden one: 0', 'without mass {}')
+   strict test, (forces left beyond ours and the hidden one; what stays without mass, hidden components paid, values asked, even fields on): sets
+      4 0 ({(-1, 0, -1, 1): 1, (-1, 0, 0, -2): 2, (-1, 0, 1, 1): 1, (-1, 1, -1, -1): 1, (-1, 1, 0, 2): 2, (-1, 1, 1, -1): 1, (0, -1, -1, -1): 1, (0, -1, 0, 2): 2, (0, -1, 1, -1): 1, (0, 0, -1, -1): 3, (0, 0, -1, 1): 3, (0, 0, 0, -4): 2, (0, 0, 0, -2): 4}, '24 of 24', 9.0, 44)
+      1 0 ({(0, 0, -1, -1): 3, (0, 0, -1, 1): 3, (0, 0, 0, -4): 5, (0, 0, 0, -2): 11}, '24 of 24', 9.0, 52)
+      1 0 ({(0, 0, 0, -4): 8, (0, 0, 0, -2): 8}, '24 of 24', 9.0, 52)
+   best (0, 0) even neutral 52 on 52
+65 s
+## pa2
+== parity0 49 38 2 0 2
+place 49 38 2 0 2 rank 22 ; sign rules with Q, u odd and the top Higgs even 65536 ; with three odd d, L, e 4096
+   different sets of even neutral fields 128 ; their sizes [52, 52, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44]
+   STOPPED after 79
+    79 ('D = 0', 'forces left beyond ours and the hidden one: 0', 'without mass {}')
+   strict test, (forces left beyond ours and the hidden one; what stays without mass, hidden components paid, values asked, even fields on): sets
+      8 0 ({(-1, 0, -1, 1): 1, (-1, 0, 0, -2): 2, (-1, 0, 0, 0): 2, (-1, 0, 1, 1): 1, (-1, 1, -1, -1): 1, (-1, 1, 0, 0): 2, (-1, 1, 0, 2): 2, (-1, 1, 1, -1): 1, (0, -1, -1, -1): 1, (0, -1, 0, 0): 2, (0, -1, 0, 2): 2, (0, -1, 1, -1): 1, (0, 0, -1, -1): 2, (0, 0, -1, 1): 2, (0, 0, 0, -4): 1, (0, 0, 0, -2): 5}, '24 of 24', 9.0, 40)
+      8 0 ({(-1, 0, -1, 1): 1, (-1, 0, 0, -2): 2, (-1, 0, 0, 0): 2, (-1, 0, 1, 1): 1, (-1, 1, -1, -1): 1, (-1, 1, 0, 0): 2, (-1, 1, 0, 2): 2, (-1, 1, 1, -1): 1, (0, -1, -1, -1): 1, (0, -1, 0, 0): 2, (0, -1, 0, 2): 2, (0, -1, 1, -1): 1, (0, 0, -1, -1): 2, (0, 0, -1, 1): 2, (0, 0, 0, -4): 3, (0, 0, 0, -2): 1}, '24 of 24', 9.0, 44)
+      8 0 ({(-1, 0, -1, 1): 1, (-1, 0, 0, -2): 2, (-1, 0, 0, 0): 2, (-1, 0, 1, 1): 1, (-1, 1, -1, -1): 1, (-1, 1, 0, 0): 2, (-1, 1, 0, 2): 2, (-1, 1, 1, -1): 1, (0, -1, -1, -1): 1, (0, -1, 0, 0): 2, (0, -1, 0, 2): 2, (0, -1, 1, -1): 1, (0, 0, -1, -1): 8, (0, 0, -1, 1): 8, (0, 0, 0, -4): 5, (0, 0, 0, -2): 11}, '24 of 24', 9.0, 42)
+      8 0 ({(-1, 0, -1, 1): 1, (-1, 0, 0, -2): 2, (-1, 0, 1, 1): 1, (-1, 1, -1, -1): 1, (-1, 1, 0, 2): 2, (-1, 1, 1, -1): 1, (0, -1, -1, -1): 1, (0, -1, 0, 2): 2, (0, -1, 1, -1): 1, (0, 0, -1, -1): 3, (0, 0, -1, 1): 3, (0, 0, 0, -4): 2, (0, 0, 0, -2): 4}, '24 of 24', 9.0, 44)
+      4 0 ({(-1, 0, -1, 1): 1, (-1, 0, 0, -2): 2, (-1, 0, 1, 1): 1, (-1, 1, -1, -1): 1, (-1, 1, 0, 2): 2, (-1, 1, 1, -1): 1, (0, -1, -1, -1): 1, (0, -1, 0, 2): 2, (0, -1, 1, -1): 1, (0, 0, -1, -1): 3, (0, 0, -1, 1): 3, (0, 0, 0, -4): 6}, '24 of 24', 9.0, 40)
+      8 0 ({(-1, 0, -1, 1): 1, (-1, 0, 0, -2): 2, (-1, 0, 1, 1): 1, (-1, 1, -1, -1): 1, (-1, 1, 0, 2): 2, (-1, 1, 1, -1): 1, (0, -1, -1, -1): 1, (0, -1, 0, 2): 2, (0, -1, 1, -1): 1, (0, 0, -1, -1): 3, (0, 0, -1, 1): 3, (0, 0, 0, -4): 6}, '24 of 24', 9.0, 42)
+      7 0 ({(0, 0, -1, -1): 3, (0, 0, -1, 1): 3, (0, 0, 0, -4): 3, (0, 0, 0, -2): 3}, '24 of 24', 9.0, 40)
+      8 0 ({(0, 0, -1, -1): 3, (0, 0, -1, 1): 3, (0, 0, 0, -4): 3, (0, 0, 0, -2): 3}, '24 of 24', 9.0, 42)
+      1 0 ({(0, 0, -1, -1): 3, (0, 0, -1, 1): 3, (0, 0, 0, -4): 5, (0, 0, 0, -2): 11}, '24 of 24', 9.0, 52)
+      1 0 ({(0, 0, 0, -4): 8, (0, 0, 0, -2): 8}, '24 of 24', 9.0, 52)
+      10 0 ({}, '24 of 24', 9.0, 40)
+      8 0 ({}, '24 of 24', 9.0, 42)
+   best (0, 0) even neutral 52 on 52
+423 s
+## pc
+== parity0 49 29 5 0 2
+place 49 29 5 0 2 rank 22 ; sign rules with Q, u odd and the top Higgs even 16384 ; with three odd d, L, e 0
+   different sets of even neutral fields 0 ; their sizes []
+   strict test, (forces left beyond ours and the hidden one; what stays without mass, hidden components paid, values asked, even fields on): sets
+1 s
+## pd
+== parity0 75 29 8 0 0
+place 75 29 8 0 0 rank 22 ; sign rules with Q, u odd and the top Higgs even 131072 ; with three odd d, L, e 8192
+   different sets of even neutral fields 256 ; their sizes [48, 48, 48, 42, 42, 42, 42, 42, 42, 42, 42, 42]
+    192 D = 0 impossible with the even fields
+    36 ('D = 0', 'forces left beyond ours and the hidden one: 5', 'without mass {(0, 0, 0, 2): 38, (0, 0, 0, 4): 1, (0, 0, 1, 1): 9, (0, 0, 1, 3): 2, (1, 0, 0, -2): 6, (1, 0, 0, 0): 9, (1, 0, 0, 2): 1}')
+    9 ('D = 0', 'forces left beyond ours and the hidden one: 7', 'without mass {(0, 0, 0, 2): 48, (0, 0, 0, 4): 4, (0, 0, 1, 1): 10, (0, 0, 1, 3): 2, (1, 0, 0, -2): 6, (1, 0, 0, 0): 9, (1, 0, 0, 2): 1}')
+    9 ('D = 0', 'forces left beyond ours and the hidden one: 7', 'without mass {(0, 0, 0, 2): 58, (0, 0, 0, 4): 3, (0, 0, 1, 1): 10, (0, 0, 1, 3): 2, (1, 0, 0, -2): 6, (1, 0, 0, 0): 11, (1, 0, 0, 2): 2}')
+    3 ('D = 0', 'forces left beyond ours and the hidden one: 5', 'without mass {(0, 0, 0, 2): 40, (0, 0, 0, 4): 1, (0, 0, 1, 1): 10, (0, 0, 1, 3): 2, (1, 0, 0, -2): 6, (1, 0, 0, 0): 9, (1, 0, 0, 2): 1}')
+    3 ('D = 0', 'forces left beyond ours and the hidden one: 9', 'without mass {(0, 0, 0, 2): 65, (0, 0, 0, 4): 5, (0, 0, 1, 1): 12, (0, 0, 1, 3): 2, (1, 0, 0, -2): 6, (1, 0, 0, 0): 11, (1, 0, 0, 2): 3}')
+    3 ('D = 0', 'forces left beyond ours and the hidden one: 9', 'without mass {(0, 0, 0, 2): 66, (0, 0, 0, 4): 5, (0, 0, 1, 1): 12, (0, 0, 1, 3): 2, (1, 0, 0, -2): 6, (1, 0, 0, 0): 11, (1, 0, 0, 2): 3}')
+    1 ('D = 0', 'forces left beyond ours and the hidden one: 7', 'without mass {(0, 0, 0, 2): 45, (0, 0, 0, 4): 3, (0, 0, 1, 1): 12, (0, 0, 1, 3): 2, (1, 0, 0, -2): 6, (1, 0, 0, 0): 9, (1, 0, 0, 2): 3}')
+   strict test, (forces left beyond ours and the hidden one; what stays without mass, hidden components paid, values asked, even fields on): sets
+      3 5 ({(-1, 0, 0, -2): 1, (-1, 0, 0, 0): 9, (-1, 0, 0, 2): 6, (-1, 1, 0, -2): 6, (-1, 1, 0, 0): 9, (-1, 1, 0, 2): 1, (0, -1, 0, -2): 6, (0, -1, 0, 0): 9, (0, -1, 0, 2): 1, (0, 0, -1, -3): 2, (0, 0, -1, -1): 10, (0, 0, -1, 1): 10, (0, 0, -1, 3): 2, (0, 0, 0, -4): 1, (0, 0, 0, -2): 40}, '24 of 24', 12.0, 41)
+      27 5 ({(-1, 0, 0, -2): 1, (-1, 0, 0, 0): 9, (-1, 0, 0, 2): 6, (-1, 1, 0, -2): 6, (-1, 1, 0, 0): 9, (-1, 1, 0, 2): 1, (0, -1, 0, -2): 6, (0, -1, 0, 0): 9, (0, -1, 0, 2): 1, (0, 0, -1, -3): 2, (0, 0, -1, -1): 9, (0, 0, -1, 1): 9, (0, 0, -1, 3): 2, (0, 0, 0, -4): 1, (0, 0, 0, -2): 38}, '24 of 24', 12.0, 25)
+      9 5 ({(-1, 0, 0, -2): 1, (-1, 0, 0, 0): 9, (-1, 0, 0, 2): 6, (-1, 1, 0, -2): 6, (-1, 1, 0, 0): 9, (-1, 1, 0, 2): 1, (0, -1, 0, -2): 6, (0, -1, 0, 0): 9, (0, -1, 0, 2): 1, (0, 0, -1, -3): 2, (0, 0, -1, -1): 9, (0, 0, -1, 1): 9, (0, 0, -1, 3): 2, (0, 0, 0, -4): 1, (0, 0, 0, -2): 38}, '24 of 24', 12.0, 29)
+      9 7 ({(-1, 0, 0, -2): 1, (-1, 0, 0, 0): 9, (-1, 0, 0, 2): 6, (-1, 1, 0, -2): 6, (-1, 1, 0, 0): 9, (-1, 1, 0, 2): 1, (0, -1, 0, -2): 6, (0, -1, 0, 0): 9, (0, -1, 0, 2): 1, (0, 0, -1, -3): 2, (0, 0, -1, -1): 10, (0, 0, -1, 1): 10, (0, 0, -1, 3): 2, (0, 0, 0, -4): 4, (0, 0, 0, -2): 48}, '24 of 24', 12.0, 19)
+      9 7 ({(-1, 0, 0, -2): 2, (-1, 0, 0, 0): 11, (-1, 0, 0, 2): 6, (-1, 1, 0, -2): 6, (-1, 1, 0, 0): 11, (-1, 1, 0, 2): 2, (0, -1, 0, -2): 6, (0, -1, 0, 0): 11, (0, -1, 0, 2): 2, (0, 0, -1, -3): 2, (0, 0, -1, -1): 10, (0, 0, -1, 1): 10, (0, 0, -1, 3): 2, (0, 0, 0, -4): 3, (0, 0, 0, -2): 58}, '24 of 24', 12.0, 19)
+      1 7 ({(-1, 0, 0, -2): 3, (-1, 0, 0, 0): 9, (-1, 0, 0, 2): 6, (-1, 1, 0, -2): 6, (-1, 1, 0, 0): 9, (-1, 1, 0, 2): 3, (0, -1, 0, -2): 6, (0, -1, 0, 0): 9, (0, -1, 0, 2): 3, (0, 0, -1, -3): 2, (0, 0, -1, -1): 12, (0, 0, -1, 1): 12, (0, 0, -1, 3): 2, (0, 0, 0, -4): 3, (0, 0, 0, -2): 45}, '24 of 24', 12.0, 29)
+      3 9 ({(-1, 0, 0, -2): 3, (-1, 0, 0, 0): 11, (-1, 0, 0, 2): 6, (-1, 1, 0, -2): 6, (-1, 1, 0, 0): 11, (-1, 1, 0, 2): 3, (0, -1, 0, -2): 6, (0, -1, 0, 0): 11, (0, -1, 0, 2): 3, (0, 0, -1, -3): 2, (0, 0, -1, -1): 12, (0, 0, -1, 1): 12, (0, 0, -1, 3): 2, (0, 0, 0, -4): 5, (0, 0, 0, -2): 65}, '24 of 24', 12.0, 11)
+      3 9 ({(-1, 0, 0, -2): 3, (-1, 0, 0, 0): 11, (-1, 0, 0, 2): 6, (-1, 1, 0, -2): 6, (-1, 1, 0, 0): 11, (-1, 1, 0, 2): 3, (0, -1, 0, -2): 6, (0, -1, 0, 0): 11, (0, -1, 0, 2): 3, (0, 0, -1, -3): 2, (0, 0, -1, -1): 12, (0, 0, -1, 1): 12, (0, 0, -1, 3): 2, (0, 0, 0, -4): 5, (0, 0, 0, -2): 66}, '24 of 24', 12.0, 11)
+   best (5, 7) even neutral 48 on 41
+168 s
+## pe
+== parity0 46 56 5 0 0
+place 46 56 5 0 0 rank 22 ; sign rules with Q, u odd and the top Higgs even 16384 ; with three odd d, L, e 0
+   different sets of even neutral fields 0 ; their sizes []
+   strict test, (forces left beyond ours and the hidden one; what stays without mass, hidden components paid, values asked, even fields on): sets
+1 s
+## dt2
+== dterm 75 29 8 0 0
+least cost 12.0 of the primal 12.0
+   unturned doublet 29 6Y -3 anomalous charge 3.0 mass^2 / m^2 between [1.9, 7.0]
+   unturned doublet 33 6Y 3 anomalous charge -3.0 mass^2 / m^2 between [-5.0, 0.1]
+2 s
+## one passing set of M74 (repeat run stopped by hand) and the test of the b
+   passes: even neutral fields [1, 4, 5, 8, 9, 14, 17, 18, 32, 34, 35, 38, 39, 40, 58, 59, 60, 61, 62, 69, 150, 151, 153, 154, 155, 156, 166, 174, 176, 177, 181, 294, 295, 297, 304, 306, 308, 373, 379, 380, 381, 416] | first-order terms by parity (total sign 0 = allowed): u d d {0: 2} unturned Hu, Hd parity [0, 0] [0, 0, 0, 0]
+== bottom 49 38 2 0 2 1,4,5,8,9,14,17,18,32,34,35,38,39,40,58,59,60,61,62,69,150,151,153,154,155,156,166,174,176,177,181,294,295,297,304,306,308,373,379,380,381,416 4
+   Q d Hd Q 73 sector 0 {21: {42: 4, 434: 4}, 24: {27: 3, 42: 0, 426: 3, 432: 4, 434: 4}, 41: {27: 0, 42: 1, 426: 1, 432: 1, 434: 1}, 53: {27: 4, 426: 4, 434: 1}}
+   Q d Hd Q 78 sector 0 {21: {27: 3, 42: 0, 426: 3, 432: 4, 434: 4}, 24: {42: 4, 432: 4}, 41: {27: 4, 426: 4, 432: 1}, 53: {27: 0, 42: 1, 426: 1, 432: 1, 434: 1}}
+   Q d Hd Q 299 sector 2 {21: {27: 3, 42: 4, 426: 3, 432: 4, 434: 0}, 24: {27: 3, 42: 4, 426: 3, 432: 0, 434: 4}, 41: {27: 4, 426: 4, 432: 1}, 53: {27: 4, 426: 4, 434: 1}}
+   Q u Hu Q 73 sector 0 {0: {48: 4, 179: 4}, 26: {48: 0, 67: 1, 179: 4}}
+   Q u Hu Q 78 sector 0 {0: {48: 0, 67: 1, 179: 4}, 26: {48: 4, 179: 4}}
+   Q u Hu Q 299 sector 2 {0: {48: 4, 179: 4}, 26: {48: 4, 179: 4}}
+   d {27: 'sector 0', 42: 'sector 0', 50: 'sector 0', 163: 'sector 1', 426: 'sector 4', 432: 'sector 4', 434: 'sector 4'} | mass terms d dbar, least number of values:
+      dbar 23 sector 0 {27: 0, 42: 1, 426: 1, 432: 1, 434: 1}
+      dbar 286 sector 2 {50: 2, 163: 1}
+      dbar 383 sector 3 {50: 1, 163: 2}
+      dbar 386 sector 3 {27: 4, 42: 1, 426: 2}
+0 s
+## D-terms
+== dterm 49 38 2 0 2
+least cost 8.0 of the primal 8.0
+   unturned doublet 0 6Y -3 anomalous charge 3.0 mass^2 / m^2 between [1.4, 1.867]
+   unturned doublet 21 6Y 3 anomalous charge -3.0 mass^2 / m^2 between [0.133, 0.6]
+   unturned doublet 24 6Y 3 anomalous charge -3.0 mass^2 / m^2 between [0.133, 0.6]
+   unturned doublet 26 6Y -3 anomalous charge 3.0 mass^2 / m^2 between [1.4, 1.867]
+0 s
+== dterm 16 47 5 0 9
+least cost 9.0 of the primal 9.0
+   unturned doublet 0 6Y -3 anomalous charge 3.0 mass^2 / m^2 between [1.1, 1.8]
+   unturned doublet 25 6Y 3 anomalous charge -3.0 mass^2 / m^2 between [0.2, 0.9]
+   unturned doublet 26 6Y 3 anomalous charge -3.0 mass^2 / m^2 between [0.2, 0.9]
+   unturned doublet 31 6Y -3 anomalous charge 3.0 mass^2 / m^2 between [1.1, 1.8]
+0 s
+== dterm 46 56 5 0 0
+least cost 18.0 of the primal 18.0
+   unturned doublet 6 6Y -3 anomalous charge -3.0 mass^2 / m^2 between [-0.0, 0.8]
+   unturned doublet 8 6Y 3 anomalous charge 3.0 mass^2 / m^2 between [1.2, 2.0]
+   unturned doublet 9 6Y 3 anomalous charge 3.0 mass^2 / m^2 between [1.2, 2.0]
+   unturned doublet 13 6Y -3 anomalous charge -3.0 mass^2 / m^2 between [-0.0, 0.8]
+0 s

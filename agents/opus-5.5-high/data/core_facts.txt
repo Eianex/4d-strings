@@ -1,0 +1,40 @@
+1. HAND. The W feels a quark of hand H. n = D - 2 directions across the flight.
+   D planes | one plane: sides seen | mirror half possible | antiquark of same hand felt
+    4   1    | 1 | True | False
+    5   1    | 2 | False | True
+    6   2    | 2 | True | True
+    7   2    | 2 | False | True
+    8   3    | 2 | True | False
+    9   3    | 2 | False | True
+   10   4    | 2 | True | True
+   11   4    | 2 | False | True
+   12   5    | 2 | True | False
+   reading 'one plane': D = [4]
+   reading 'mirror half': D = [4, 6, 8, 10, 12]
+   reading 'whole table': D = [4, 8, 12]
+   reading 'at rest': D = [5, 9]
+
+2. COLOUR IN D = 8. (cubic index A, quintic traces odd; A(3) = 1, A(6) = 7, A(8) = 0)
+   one family: colour^5, colour^3, colour^3 weak^2 = ['0', '0', '1/2'];
+      net 3 and 6: {'3': 0, '6': 0}; an antiquark feels the W: False
+   R8304: (3b,3) feels the W: colour^5, colour^3, colour^3 weak^2 = ['0', '0', '0'];
+      net 3 and 6: {'3': 0, '6': 0}; an antiquark feels the W: True
+   sextet that feels the W: colour^5, colour^3, colour^3 weak^2 = ['0', '0', '0'];
+      net 3 and 6: {'3': 0, '6': 0}; an antiquark feels the W: False
+   sextet without the W: colour^5, colour^3, colour^3 weak^2 = ['-315/2', '0', '1/2'];
+      net 3 and 6: {'3': 7, '6': -1}; an antiquark feels the W: False
+
+3. NUMBERS
+   colours from W -> hadrons (67.41 +- 0.27 %): 2.99
+   SU(2): C_A = 2, C_F = 0.75   (seen 2.89(21), 1.30(9))
+   SU(3): C_A = 3, C_F = 1.33   (seen 2.89(21), 1.30(9))
+   SU(4): C_A = 4, C_F = 1.88   (seen 2.89(21), 1.30(9))
+   Sp(4): C_A = 3, C_F = 1.25: the two factors alone do not exclude it; 4 colours do
+   handed doublet of sextets, gg -> H amplitude over top: 11, seen 0.95(7)
+   right over left coupling of the W to quarks: < 0.095
+   b quark, right over left Z coupling squared: 0.052, not zero
+   needed m_W / M_s < c g^5 = 2.9e-05, so M_s > 2.8e+06 GeV
+   seen: M_s > 7.9e3 GeV, m_W / M_s < 1.0e-02
+   closed string, 1/alpha = 25: M_s = g M_Pl / sqrt 2 = 1.2e+18 GeV
+   closed string, 1/alpha = 50: M_s = g M_Pl / sqrt 2 = 8.6e+17 GeV
+   at fixed Higgs value the margin ends at g = 1e-03

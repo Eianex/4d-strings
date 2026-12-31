@@ -4,7 +4,79 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (décima entrada) · Escribir la prueba entera ha enseñado los huecos. Hoy la ley da «4 u 8»
+
+**1. Qué hemos hecho.** La ley 26 → 10 → 4 estaba demostrada a trozos, en muchos informes. La hemos escrito de una sola vez, con las mismas palabras de principio a fin (R15960 a R15968). *Eso es lo que ha enseñado los huecos:* un trozo daba por hecho algo que otro no había dicho.
+
+Todo lo de esta entrada es **argumento a mano**, con comprobaciones pequeñas por código. Los segundos lectores son de nuestra línea, el mismo modelo en otra sesión. Astra, que es otro modelo, ha leído partes. Encuentra buenos varios pasos y **no la da todavía por una demostración cerrada**.
+
+**Lo que la prueba supone, además de sus 12 condiciones, y qué cae si falla:**
+
+| se supone | si falla, se queda sin prueba |
+|---|---|
+| la gravedad tira de verdad de las cuerdas | el 24, el 12, el 26 y el 10 |
+| cada vibración pequeña tiene un tamaño definido, separado de los demás | lo mismo |
+| en un trozo de una cuerda muy larga, los temblores ni crecen sin tope ni se apagan | lo mismo |
+| al unirse dos cuerdas, no se borra nada de lo que hay lejos | lo mismo |
+| partirse una cuerda es unirse, visto al revés | lo mismo, y la antipartícula de abajo |
+| al unirse, una cuerda muy corta actúa como una suma de campos en un punto | lo mismo |
+| las cuentas de cargas se miran antes de que la débil se rompa | solo el «no 8» |
+| a baja energía, las cuerdas se comportan como partículas corrientes | solo el «no 8» |
+
+*Son ocho. La de la cuerda muy corta la ha nombrado Astra hoy mismo: el texto la usaba sin contarla. Ninguna está demostrada. Tampoco conocemos una cuerda que rompa alguna.* Son cosas que la prueba ya usaba en silencio: ahora tienen nombre, y se pueden atacar una a una.
+
+**2. Lo que se ha ganado.**
+
+- **El paso «no 8» ya no usa una estimación (R16063 a R16071, R16140 a R16147).** Antes hacía falta un número aproximado sobre la masa de la partícula W. Ahora no. *El paso sigue abierto por otra razón, la del punto 3.*
+- **La antipartícula se deduce (R16100, R16160).** Era una condición: «cada partícula trae su antipartícula». Sale de que los choques cumplan la relatividad y de que lo que viaja entre dos choques se vea como una partícula. La idea es conocida desde los años sesenta. *Astra encuentra plausible el argumento y pide arreglos. Con ellos la lista bajaría de 12 a 11; por ahora siguen siendo 12.*
+- **Sobraban 10 frases de 30 (R16020 a R16032, R16080 a R16087).** Las 12 condiciones se componen de frases sueltas:
+
+> 30 − 6 repetidas = 24
+> 24 − 4 que se deducen = **20**
+
+Las cuatro deducidas son: hay un solo tiempo; lo pequeño va aparte de lo grande; la longitud de la cuerda es su empuje; y la cuerda no trae una medida propia. *Aquí se cuenta más fino que en la entrada anterior, así que el 20 no se compara con aquel 23.*
+
+**3. Lo que sigue abierto: el 8.** Con 8 dimensiones, las cuentas de cargas de nuestros quarks no cierran. Alguien tendría que pagar la diferencia. Repasados los campos sin masa, solo queda uno: un compañero del gravitón, que llamamos B.
+
+1. Si B paga la cuenta «color y débil», descuadra la de «color y color», que ya estaba en cero.
+2. Eso quitaría el 8. Pero supone que B siente al gluón y que **hay un solo B**.
+3. Astra vio que la prueba no lo demuestra. Un segundo intento tampoco: enseña que los tirones más simples van todos en una dirección, no que B sea único. Un ejemplo algebraico de Astra con dos B pasa el argumento. *No es una cuerda, pero basta para no dar el paso por bueno.*
+4. Hay un tercer intento, por un camino que propuso Astra (`core-final`, R16192, R16193). Cada B va con su gravitón, y en un mismo mundo solo cabría un gravitón. Luego solo habría un B, y el 8 caería. *Es un argumento a mano, de un solo autor.* Astra ha leído ese paso en la versión anterior y es favorable; no a la prueba entera.
+
+**Hoy el resultado es «4 u 8»; hay un argumento escrito para el 4, y se está corrigiendo.** El 26 y el 10 no usan ese paso.
+
+> **Estado, tal cual.** El texto de la prueba da 4 con 11 condiciones y 8 suposiciones con nombre. Un lector en frío del mismo modelo lo ha leído entero, y Astra una parte. Se están escribiendo las correcciones; hasta entonces la ley oficial es la cuarta edición y el resultado prudente es «4 u 8».
+
+**La máquina hace ya la cuenta del 24 (R16220 a R16227).** *Comprobado en Lean, archivo a archivo; es lógica y aritmética, no física.* Antes recibía hecha la ecuación de la que salen 24 y 12. Ahora la saca ella de las reglas de las vibraciones y de la forma del empujón. Le quedan 12 hipótesis, y 5 son pasos hechos a mano. *Que haya un solo B es una de ellas: la máquina no ve ese hueco.*
+
+**4. La cuerda de ejemplo sigue valiendo, al primer orden (R16200 a R16207).** *Partículas y cuentas por código; las frases nuevas, a mano; un autor.* M50-26 cumple lo que se ha mirado de la lista con las palabras nuevas. Hay que leerla en dos sitios:
+
+| dónde | qué se mira | sale |
+|---|---|---|
+| con los valores apagados | la mano de la fuerza débil y las cuentas | 3 dobletes de quarks; las cuentas cierran |
+| con los valores encendidos | que pese todo lo que tiene color, salvo los gluones | 48 de 48 estados pesan |
+
+*En un solo sitio no se cumple todo.* Con una fuerza como la nuestra, la primera corrección saldría entre 0,2 y 2, y debería ser mucho menor que 1. **Con fuerzas reales no lo sabemos de ninguna cuerda.** M50-26 es un ejemplo, no una candidata.
+
+**5. Lo que no ha salido.**
+
+- **El atajo por la relatividad solo vale en el lado de 24 (R16046, R16047).** Queríamos sacar las reglas de la cuerda sin alargarla hasta el infinito. En el lado de 12, el del quark, el giro propio lo estropea.
+- **La frase «una cuerda larga se asienta» no bastaba (R16121).** Se ha cambiado por la de los temblores. *Es un cambio, no un ahorro.*
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| «no 8» es condicional por la masa de la W | la W ya no importa; falta que B sienta al gluón y sea uno solo |
+| la cuerda sin medida propia se deduce entera | a medias: que cada vibración tenga un tamaño definido se supone |
+| una onda con el signo cambiado rompe solo una frase | rompe varias, y no es una cuerda de la lista |
+| M50-26 cumple los cuatro hechos en un mismo punto exacto | es la misma cuerda, leída en dos sitios |
+
+**Qué viene.** Corregir el texto de la prueba con lo que ha pedido el lector en frío (`core-final` y `core-review32`); entra en la próxima integración. También siguen `core-lean4`, la parte de máquina, y `core-ratio62`, la pareja de M62. *De ninguno hay conclusiones aquí.*
+
 ## 31 de diciembre de 2026 (novena entrada) · El 24 y el 12, leídos línea a línea. Por qué hay 10 y no 14. Y la mitad de la ley que no necesita cuerdas
+
+> **Correcciones, 31 de diciembre, décima entrada.** «No 8» ya no depende de una estimación: falta que el campo compañero de la gravedad sienta al gluón y sea uno solo. El paso del círculo a la recta pide una frase sobre los temblores y tres suposiciones más, con nombre. `core-proof` está integrado y no cierra la prueba.
 
 **1. El primer paso de la ley, leído línea a línea por un segundo lector de nuestra línea (R15780 a R15786, R15840 a R15853, R15880 a R15885).** *Argumento a mano; las cuentas, comprobadas por código. El segundo lector es el mismo modelo en otra sesión, no alguien de fuera.*
 

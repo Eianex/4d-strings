@@ -1,8 +1,8 @@
 {
  "date": "2026-12-31",
  "counts": {
-  "abierto": 258,
-  "resultado": 232,
+  "abierto": 259,
+  "resultado": 233,
   "apartado": 481,
   "descartado": 238,
   "en reserva": 201,
@@ -7840,7 +7840,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con tres condiciones: D = 8 queda excluida, y una segunda derivación de esta misma línea lo confirma. No es una revisión de fuera.",
-   "text": "Las sumas de cargas que han de dar cero llevan D ÷ 2 + 1 fuerzas. El color tiene que entrar tres veces para distinguir un quark de un antiquark. En 4 dimensiones caben tres, y sale 2 − 1 − 1 = 0. En 8 caben cinco: tres de color y dos débiles, y esa suma solo la nota el quark doble; nadie la compensa. La cuerda cerrada tiene un solo campo que podría pagarla y pediría 12 tripletes de color netos por cada doblete. Hay además una segunda suma, color dos veces, débil dos veces e hipercarga una, que también la excluye; las dos suponen ese único campo. Condiciones: cuerda cerrada, no más quarks zurdos que antiquarks zurdos (basta eso; antes pedíamos que hubiera los mismos) y, con mano, solo quarks y antiquarks con color; los zurdos de los primeros sienten la fuerza débil y ningún antiquark zurdo la siente. Con cuerdas de extremos abiertos las sumas pueden salir, y lo que falla es que ese mundo dure; fuera de un plano no se sabe. Corregido: son 12 ÷ k₂ tripletes, no 12 k₃ ÷ k₂."
+   "text": "Las sumas de cargas que han de dar cero llevan D ÷ 2 + 1 fuerzas. El color tiene que entrar tres veces para distinguir un quark de un antiquark. En 4 dimensiones caben tres, y sale 2 − 1 − 1 = 0. En 8 caben cinco: tres de color y dos débiles, y esa suma solo la nota el quark doble; nadie la compensa. La cuerda cerrada tiene un solo campo que podría pagarla y pediría 12 tripletes de color netos por cada doblete. Hay además una segunda suma, color dos veces, débil dos veces e hipercarga una, que también la excluye; las dos suponen ese único campo, y que sea único está hoy sin demostrar. Condiciones: cuerda cerrada, no más quarks zurdos que antiquarks zurdos (basta eso; antes pedíamos que hubiera los mismos) y, con mano, solo quarks y antiquarks con color; los zurdos de los primeros sienten la fuerza débil y ningún antiquark zurdo la siente. Con cuerdas de extremos abiertos las sumas pueden salir, y lo que falla es que ese mundo dure; fuera de un plano no se sabe. Corregido: son 12 ÷ k₂ tripletes, no 12 k₃ ÷ k₂."
   },
   {
    "id": "leytrescolores",
@@ -8541,9 +8541,21 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "La ley en un solo texto, cuarta edición: doce condiciones y cuatro hechos",
-   "cases": "26 y 10 como mucho; no 8, porque 3 no llega a 4; 4 por la mano de un quark rápido",
+   "cases": "26 y 10 como mucho; hoy, 4 u 8 por la mano de un quark rápido",
    "dates": "31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-final.md",
+    "R16180-R16198",
+    "agents/opus-5.5-high/reports/core-proof.md",
+    "R15960-R15968",
+    "agents/opus-5.5-high/reports/core-line.md",
+    "R16040-R16048",
+    "agents/opus-5.5-high/reports/core-settle.md",
+    "R16120-R16126",
+    "agents/opus-5.5-high/reports/core-pieces.md",
+    "R16020-R16032",
+    "agents/opus-5.5-high/reports/core-review29.md",
+    "R16080-R16087",
     "agents/opus-5.5-high/reports/core-rows.md",
     "R15780-R15786",
     "agents/opus-5.5-high/reports/core-review25.md",
@@ -8584,8 +8596,8 @@
     "R14760-R14770",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta hasta que la revise alguien de fuera. Demostrada a mano, con hipótesis. Selecciona el 4; no explica por qué vivimos en 4.",
-   "text": "Doce condiciones sobre la cuerda: nueve puestas a mano y tres medidas aquí y llevadas más lejos. Ninguna está medida justo donde la ley la usa. Lo nuevo: ya no se impone que la superficie de la cuerda sea igual para todos los observadores. Lo que la prueba necesitaba sale de que la gravedad tira de toda cuerda y de que las cuerdas se unen en un punto. De ahí, lados de 24 o de 12; 24 + 2 = 26; 12 ÷ (3/2) + 2 = 10; en 8 dimensiones quedan 12 − 9 = 3 y el color pide 4; la mano del quark deja el 4. El precio: la unión en un punto sostiene más peso, un choque se parte en dos uniones y lo que se descarta no toca las direcciones grandes. «Las cuentas de cargas cierran» es ahora una frase sobre choques: cambiada, no quitada. No usa el 1/6. El 31 de diciembre se han corregido palabras de los cuatro hechos de los quarks, tras una lectura entera de un segundo lector de la misma línea. Ese mismo día se ha leído línea a línea de dónde salen el 24 y el 12: son doce condiciones, más una frase cuyo sitio se está decidiendo: un paso trata la cuerda, que es un círculo, como una recta sin fin, y ninguna condición lo dice. Además, en 8 dimensiones un paso es una estimación, así que «no 8» es hoy condicional. Ningún número cambia, y se está reparando. Tres de las doce, la 2, la 4 y la 11, piden más. Se ponen a mano que todas las vibraciones corran igual y que el movimiento sea una suma de trozos. Se lee a orden más bajo: sin supersimetría, al orden siguiente el vacío tiene energía y el espacio deja de ser plano. Al menos una cuerda, M50-26, cumple lo que se ha mirado, solo como ejemplo, según dos programas. Astra, que es otro modelo, ha leído varios trozos de la prueba y ha corregido una fórmula; no la redacción final. Nadie de otro modelo ha leído la ley entera. La tercera edición se guarda."
+   "reason": "Abierta: se escribe como una sola prueba, a mano, y se está reparando. Hoy da «4 u 8»; hay un argumento escrito para el 4, y se está corrigiendo. Selecciona dimensiones; no explica por qué vivimos en 4.",
+   "text": "Doce condiciones sobre la cuerda: nueve puestas a mano y tres medidas aquí y llevadas más lejos. Ninguna está medida justo donde la ley la usa. Lo nuevo: ya no se impone que la superficie de la cuerda sea igual para todos los observadores. Lo que la prueba necesitaba sale de que la gravedad tira de toda cuerda y de que las cuerdas se unen en un punto. De ahí, lados de 24 o de 12; 24 + 2 = 26; 12 ÷ (3/2) + 2 = 10; la mano del quark deja el 4 y el 8. El precio: la unión en un punto sostiene más peso, un choque se parte en dos uniones y lo que se descarta no toca las direcciones grandes. «Las cuentas de cargas cierran» es ahora una frase sobre choques: cambiada, no quitada. No usa el 1/6. El 31 de diciembre se han corregido palabras de los cuatro hechos de los quarks, tras una lectura entera de un segundo lector de la misma línea. Ese mismo día se ha leído línea a línea de dónde salen el 24 y el 12: son doce condiciones. Al escribir la prueba entera de una vez han aparecido suposiciones que nadie había dicho. Seis sostienen el 24, el 12, el 26 y el 10: la gravedad tira de verdad; cada vibración pequeña tiene un tamaño definido; en un trozo de una cuerda muy larga los temblores ni crecen sin tope ni se apagan; una unión no borra nada de lo que hay lejos; partirse es unirse, visto al revés; y una cuerda muy corta actúa, al unirse, como una suma de campos en un punto. Ninguna está demostrada y no conocemos una cuerda que las rompa. El 8 queda abierto hasta probar que el campo compañero de la gravedad siente al gluón y es uno solo: tiene su ficha. De las 30 frases sueltas sobran 10. Tres de las doce, la 2, la 4 y la 11, piden más. Se ponen a mano que todas las vibraciones corran igual y que el movimiento sea una suma de trozos. Se lee a orden más bajo: sin supersimetría, al orden siguiente el vacío tiene energía y el espacio deja de ser plano. Al menos una cuerda, M50-26, cumple lo que se ha mirado, solo como ejemplo, según dos programas. Astra, que es otro modelo, ha leído varios trozos de la prueba y ha corregido una fórmula; no la redacción final. Nadie de otro modelo ha leído la ley entera. La tercera edición se guarda."
   },
   {
    "id": "ley26",
@@ -8636,7 +8648,7 @@
    "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Línea 3: 4, por la mano de un quark rápido",
-   "cases": "se tachan 10, 9, 8, 7, 6 y 5; queda 4",
+   "cases": "se tachan 10, 9, 7, 6 y 5; quedan 4 y, sin cerrar, 8",
    "dates": "31 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-review24.md",
@@ -8651,8 +8663,8 @@
     "R14960-R14965",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Resultado con hipótesis: lo pide un hecho, que la fuerza débil siente a algún quark y a ningún antiquark que vuele y gire igual. No explica el 4.",
-   "text": "Un quark rápido gira en los planos que cruzan su vuelo: 1 con 4 dimensiones, 2 con 6, 3 con 8, 4 con 10. En cada plano el giro es + o −, y la mano es el producto de los signos. El antiquark los cambia todos. Con un número par de planos queda con la misma mano que el quark y sentiría lo mismo: fuera el 10 y el 6. Con 9, 7 y 5 sobra una dirección, y dando la vuelta por ella el antiquark acaba girando igual: fuera también. Con 8 la mano vale, pero las cargas no cuadran si todo lo que tiene color, salvo los gluones, tiene masa propia. Queda el 4. Con 2 y 3 no hay planos, y el antiquark sentiría lo mismo. Que cada lado de la cuerda haga su cuenta por separado se deduce en una clase de cuerdas; fuera de ella está puesto a mano."
+   "reason": "Resultado con hipótesis, salvo el 8, que hoy está abierto: lo pide un hecho, que la fuerza débil siente a algún quark y a ningún antiquark que vuele y gire igual. No explica el 4.",
+   "text": "Un quark rápido gira en los planos que cruzan su vuelo: 1 con 4 dimensiones, 2 con 6, 3 con 8, 4 con 10. En cada plano el giro es + o −, y la mano es el producto de los signos. El antiquark los cambia todos. Con un número par de planos queda con la misma mano que el quark y sentiría lo mismo: fuera el 10 y el 6. Con 9, 7 y 5 sobra una dirección, y dando la vuelta por ella el antiquark acaba girando igual: fuera también. Con 8 la mano vale, pero las cargas no cuadran si todo lo que tiene color, salvo los gluones, tiene masa propia; a ese paso le falta hoy una pieza, y tiene su ficha. Queda el 4, y el 8 sin cerrar. Con 2 y 3 no hay planos, y el antiquark sentiría lo mismo. Que cada lado de la cuerda haga su cuenta por separado se deduce en una clase de cuerdas; fuera de ella está puesto a mano."
   },
   {
    "id": "manorapida",
@@ -8789,7 +8801,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con hipótesis: la ley en vigor deduce lo que la prueba usaba de ella. No se deduce la premisa entera.",
-   "text": "La premisa decía que la superficie de la cuerda es igual para todos los observadores. Un gravitón muy corto toca en un punto una cuerda que ya vibra; si nota su giro, el giro está repartido punto a punto, y solo caben lados de 24 y de 12. Se observa que la gravedad tira igual de la masa y de los cuerpos que ruedan; en el giro propio de una partícula nadie lo ha medido. Se extrapola que los choques cumplan la relatividad también con cuerdas pesadas. Se pone a mano que las cuerdas se unen en un punto, que un observador muy rápido las ve como una suma de trozos y que un choque que pasa por una cuerda intermedia se parte en dos uniones. Las juntas que pidió Astra están escritas: después de los descartes quedan todas las vibraciones, nada invisible vuelve y un choque casi de frente se puede deshacer. Corregido: los 69 términos de antes eran casillas de una tabla, no una lista completa; la prueba nueva no la usa. Está hecha a mano; Astra ha leído una primera versión y escribió parte de ella. Veintiocho clases de cuerdas publicadas, sin contraejemplo; no es una prueba. Corregido: que el tirón no dé saltos ya no se pone, sale de esa última frase; es un cambio de una frase por otra, no una menos. Lo más débil: esa frase, y que todas las vibraciones corran a la misma velocidad, que solo se deduce en un caso."
+   "text": "La premisa decía que la superficie de la cuerda es igual para todos los observadores. Un gravitón muy corto toca en un punto una cuerda que ya vibra; si nota su giro, el giro está repartido punto a punto, y solo caben lados de 24 y de 12. Se observa que la gravedad tira igual de la masa y de los cuerpos que ruedan; en el giro propio de una partícula nadie lo ha medido. Se extrapola que los choques cumplan la relatividad también con cuerdas pesadas. Se pone a mano que las cuerdas se unen en un punto, que un observador muy rápido las ve como una suma de trozos y que un choque que pasa por una cuerda intermedia se parte en dos uniones. Las juntas que pidió Astra están escritas: después de los descartes quedan todas las vibraciones, nada invisible vuelve y un choque casi de frente se puede deshacer. Corregido: los 69 términos de antes eran casillas de una tabla, no una lista completa; la prueba nueva no la usa. Está hecha a mano; Astra ha leído una primera versión y escribió parte de ella. Veintiocho clases de cuerdas publicadas, sin contraejemplo; no es una prueba. Corregido: que el tirón no dé saltos ya no se pone, sale de esa última frase; es un cambio de una frase por otra, no una menos. Desde la décima entrada del 31 de diciembre, la prueba lleva además seis suposiciones con nombre, en la ficha de la ley. Lo más débil: esa frase, y que todas las vibraciones corran a la misma velocidad, que solo se deduce en un caso."
   },
   {
    "id": "restadoce",
@@ -8839,6 +8851,9 @@
    "cases": "24 + 2 = 26; 12 ÷ (3/2) + 2 = 10; 12 − 9 = 3 contra 4; queda 4",
    "dates": "31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-lean3.md",
+    "R16220-R16227",
+    "lean/FourDStrings/CoreLawFinal.lean",
     "agents/opus-5.5-high/reports/core-lean2.md",
     "R15720-R15728",
     "lean/FourDStrings/SharedCharge.lean",
@@ -8849,8 +8864,8 @@
     "lean/FourDStrings/CoreLaw.lean",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Resultado: con trece hipótesis escritas, la lógica y la aritmética cierran. No comprueba física.",
-   "text": "Lean es un programa que sigue una demostración paso a paso y no acepta saltos. No sabe si las frases de partida son ciertas. Ya sigue la cuarta edición. Ninguna de las trece sobra: si se quita una, hay números, no cuerdas, que cumplen las demás con otra dimensión. Seis de ellas son pasos hechos a mano que la máquina se cree: es donde hay que atacar la ley. Las trece no son las doce condiciones: siete condiciones no tienen número propio y entran dentro de esos pasos. Ha enseñado que «las cuentas de cargas cierran» no basta para quitar el 8: tiene que pagarlas un solo campo. Comprobado en local, archivo por archivo; GitHub no lo repite solo."
+   "reason": "Resultado: con las hipótesis escritas, la lógica y la aritmética cierran. No comprueba física, ni ve el punto abierto del 8.",
+   "text": "Lean es un programa que sigue una demostración paso a paso y no acepta saltos. No sabe si las frases de partida son ciertas. Ya sigue la cuarta edición. Ninguna de las trece sobra: si se quita una, hay números, no cuerdas, que cumplen las demás con otra dimensión. Seis de ellas son pasos hechos a mano que la máquina se cree: es donde hay que atacar la ley. Las trece no son las doce condiciones: siete condiciones no tienen número propio y entran dentro de esos pasos. Ha enseñado que «las cuentas de cargas cierran» no basta para quitar el 8: tiene que pagarlas un solo campo. El 31 de diciembre ha dado otro paso: la ecuación de la que salen 24 y 12 ya no se la damos, la saca de las reglas de las vibraciones y de la forma del empujón. Con la prueba nueva son doce hipótesis, cinco hechas a mano; una es que un solo campo puede pagar las cuentas del 8. Comprobado en local, archivo por archivo; GitHub no lo repite solo."
   },
   {
    "id": "seisseis",
@@ -8905,7 +8920,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con hipótesis: en vez de pedir que las sumas salgan bien se pide algo sobre choques, y las sumas salen. Siguen siendo doce condiciones.",
-   "text": "Solo trabaja al quitar las 8 dimensiones. A orden más bajo no sale de las demás condiciones: hay una lista de partículas en 8 dimensiones que las cumple todas y no cuadra, aunque en ella los quarks no pesan. Si los choques de las fuerzas respetan la relatividad y las probabilidades también en el primer efecto que distingue la mano, las sumas tienen que cerrar, y solo puede pagarlas un campo neutro de dos índices. Que haya uno solo sale de la cuerda, no de los choques. Segundo lector de la misma línea; Astra señaló un hueco, ya cubierto con hipótesis."
+   "text": "Solo trabaja al quitar las 8 dimensiones. A orden más bajo no sale de las demás condiciones: hay una lista de partículas en 8 dimensiones que las cumple todas y no cuadra, aunque en ella los quarks no pesan. Si los choques de las fuerzas respetan la relatividad y las probabilidades también en el primer efecto que distingue la mano, las sumas tienen que cerrar, y solo puede pagarlas un campo neutro de dos índices. Que haya uno solo tendría que salir de la cuerda, no de los choques, y hoy no está demostrado. Segundo lector de la misma línea; Astra señaló un hueco, ya cubierto con hipótesis."
   },
   {
    "id": "m5026",
@@ -8917,6 +8932,8 @@
    "cases": "48 de 48 estados con color tienen masa; (peso de la W)² = m₁² + m₂²",
    "dates": "31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-exists2.md",
+    "R16200-R16207",
     "agents/opus-5.5-high/reports/core-regular.md",
     "R15863",
     "agents/opus-5.5-high/reports/core-review23.md",
@@ -8926,7 +8943,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "En reserva: es un ejemplo, no una candidata. Cumple la ley a orden más bajo en lo que se ha mirado.",
-   "text": "Es una hija guardada de M50, en 4 dimensiones y sin supersimetría. Con dos grupos de valores encendidos todos sus quarks pesan, el color sigue entero y el fotón no tiene masa. Un segundo programa, independiente solo en parte, da las mismas partículas: 504 estados que son bosones y 912 que son fermiones. No es nuestro mundo: ningún quark puede pesar más que la W, y el top pesa más del doble; los tres quarks de arriba pesan lo mismo, los tres de abajo también, y le sobran dos parejas. Corregido: sus cargas fraccionarias, como 0,056, no eran una elección; con esas líneas son obligadas. Al orden siguiente el vacío tiene energía. Que el tirón de una cuerda muy floja no dé saltos se cumple por un argumento general, sin calcularlo en ella. No deduce el 4, porque ya se había elegido en 4. Partículas y masas por código, varias condiciones a mano."
+   "text": "Es una hija guardada de M50, en 4 dimensiones y sin supersimetría. Con dos grupos de valores encendidos todos sus quarks pesan, el color sigue entero y el fotón no tiene masa. Un segundo programa, independiente solo en parte, da las mismas partículas: 504 estados que son bosones y 912 que son fermiones. No es nuestro mundo: ningún quark puede pesar más que la W, y el top pesa más del doble; los tres quarks de arriba pesan lo mismo, los tres de abajo también, y le sobran dos parejas. Corregido: sus cargas fraccionarias, como 0,056, no eran una elección; con esas líneas son obligadas. Al orden siguiente el vacío tiene energía. Que el tirón de una cuerda muy floja no dé saltos se cumple por un argumento general, sin calcularlo en ella. Con las palabras nuevas de la ley sigue valiendo a orden más bajo, pero leída en dos sitios: con los valores apagados, la mano y las cuentas de cargas; con ellos encendidos, las masas. En un solo sitio no se cumple todo. Con una fuerza como la nuestra la primera corrección sale entre 0,2 y 2, así que con fuerzas reales no se sabe. No deduce el 4, porque ya se había elegido en 4. Partículas y masas por código, varias condiciones a mano."
   },
   {
    "id": "solochoques",
@@ -8944,6 +8961,48 @@
    ],
    "reason": "Resultado: un control por otro camino. No sustituye a la superficie de la cuerda: saldrían tres condiciones y entrarían cuatro.",
    "text": "Cuando chocan dos gravitones pueden formar una cuerda pesada, y una probabilidad no puede ser negativa. Con la fórmula de la cuerda eso deja de cumplirse justo por encima de 26 con lados de 24, y de 10 si hay un lado de 12, contando también a los compañeros del gravitón. Con gravitones solos sale 11 en lo mirado. Los teoremas publicados que dan una fórmula única valen para partículas sin giro, y el 26 y el 10 entran con el giro, puesto a mano. Fracciones exactas en los dos primeros niveles. Un autor."
+  },
+  {
+   "id": "noocho",
+   "parent": "ley4",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Se puede quitar el 8? Falta probar que un campo es único",
+   "cases": "8 huecos y 8 piezas: solo puede pagar un campo, y no debe haber dos",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-final.md",
+    "R16180-R16198",
+    "agents/opus-5.5-high/reports/core-shift.md",
+    "R16060-R16071",
+    "agents/opus-5.5-high/reports/core-review30.md",
+    "R16140-R16147",
+    "agents/opus-5.5-high/reports/core-proof.md",
+    "R15963",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierto: hoy la ley da «4 u 8»; hay un argumento escrito para el 4, y se está corrigiendo. El 26 y el 10 no usan este paso.",
+   "text": "En 8 dimensiones las cuentas de cargas de nuestros quarks no cierran, si todo lo que tiene color, salvo los gluones, tiene masa propia. Con los dos lados de 24, o los dos de 12, el 8 cae por otras razones: no hay giro 1/2, o el color no cabe. Con uno de 24 y otro de 12 solo podría pagar un campo, pariente del gravitón. Si paga la cuenta «color y débil», descuadra la de «color y color», que ya cerraba. Eso supone que ese campo siente al gluón y que es uno solo. Astra, que es otro modelo, ha visto que lo segundo no está probado: solo que sus tirones más simples van todos en una dirección. Un ejemplo algebraico suyo con dos campos pasa el argumento; no es una cuerda. El argumento nuevo sigue un camino suyo: cada uno de esos campos va con su gravitón, y en un mismo mundo solo cabría un gravitón. Un autor, a mano; Astra es favorable a ese paso, no a la prueba entera, y el texto se está corrigiendo. Lo ganado: ya no hace falta un número aproximado sobre la masa de la W. Se supone que a baja energía las cuerdas se comportan como campos corrientes y que las cuentas se miran antes de romperse la débil. A mano, dos lectores de la misma línea."
+  },
+  {
+   "id": "antiparticula",
+   "parent": "leyunica",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "argumento físico o estimación",
+   "name": "Cada partícula trae su antipartícula: se deduce, con retoques pendientes",
+   "cases": "12 condiciones serían 11; por ahora siguen siendo 12",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-review31.md",
+    "R16160-R16166",
+    "agents/opus-5.5-high/reports/core-anti.md",
+    "R16100-R16106",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado con hipótesis: sale de los choques y de la relatividad. Todavía no se ha quitado de la lista oficial.",
+   "text": "Algo viaja de un choque a otro y lleva carga. Se cambian solo las velocidades, con las mismas partículas a la entrada y a la salida, y la misma fórmula describe el viaje al revés. Lo que vuela entonces lleva la carga contraria y pesa lo mismo: es la antipartícula. Su giro es el contrario en cada plano, que es lo que usa la ley para quitar el 10. La idea es conocida desde los años sesenta. La primera prueba necesitaba una frase que la lista no dice; la segunda, no. Astra, que es otro modelo, ve plausible el argumento y pide arreglos. La mitad de la ley que no usa cuerdas la sigue pidiendo como un hecho. A mano, dos lectores de la misma línea."
   },
   {
    "id": "hechosquark",
@@ -9000,7 +9059,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado a mano, con ideas conocidas: vale con fuerzas de cualquier intensidad y sin suponer cuerdas. No explica el 4.",
-   "text": "Si la fuerza débil siente a algún quark rápido y a ningún antiquark que vuele y gire igual, el número de dimensiones es 4, 8, 12, 16… La cuerda hace el resto: el tope 10 quita el 12 y los siguientes, y las cuentas de cargas quitan el 8. Esa segunda parte se demuestra con el primer término de una serie, y que ese término se parezca a nuestro mundo es lo que quiere decir «interactúa poco». Por fuera nuestras fuerzas son flojas; por dentro, en las direcciones pequeñas, nadie lo ha medido. Durante unas horas pensamos que había que suponer además que nuestra fuerza se puede bajar hasta cero: no hace falta, y se ha retirado. Dos lectores de la misma línea."
+   "text": "Si la fuerza débil siente a algún quark rápido y a ningún antiquark que vuele y gire igual, el número de dimensiones es 4, 8, 12, 16… La cuerda hace el resto: el tope 10 quita el 12 y los siguientes, y las cuentas de cargas quitarían el 8, un paso que hoy está abierto. Esa segunda parte se demuestra con el primer término de una serie, y que ese término se parezca a nuestro mundo es lo que quiere decir «interactúa poco». Por fuera nuestras fuerzas son flojas; por dentro, en las direcciones pequeñas, nadie lo ha medido. Durante unas horas pensamos que había que suponer además que nuestra fuerza se puede bajar hasta cero: no hace falta, y se ha retirado. Dos lectores de la misma línea."
   },
   {
    "id": "cuerdaspesadas",
@@ -31604,6 +31663,21 @@
    "a": "cuerdaspesadas",
    "b": "sumatotal",
    "label": "cuentan todas las cuerdas de otra manera"
+  },
+  {
+   "a": "noocho",
+   "b": "quarkspesan",
+   "label": "usa que todo lo que tiene color pese"
+  },
+  {
+   "a": "noocho",
+   "b": "cargascierran",
+   "label": "el mismo paso, con lo que falta"
+  },
+  {
+   "a": "antiparticula",
+   "b": "hechosquark",
+   "label": "da el antiquark que se compara"
   }
  ]
 }

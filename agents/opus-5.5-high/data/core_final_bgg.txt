@@ -1,0 +1,5 @@
+gauge invariance: ok, both structures
+short force: sym -1/14+0i  antisym 1/14+0i  z eps/(1+eps) 1/14+0i
+equal numbers, up to a sign: one entry -1/14+0i  the other 0+0i
+symmetric structure alone: both entries -1/28+0i (excluded by the joining)
+short graviton: 18/49+0i  2 z^2 = 18/49+0i

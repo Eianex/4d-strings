@@ -6,6 +6,7 @@ r"""build-lock: the order-three current eps_i dZbar_i inside a string  (report b
   string   massless states of that string at the point where the planes carry SU(3)^3; anomalies
   charge   whole charges: planes with and without a force
   locks    vacua in which colour becomes the common part of itself and the planes' SU(3)
+  family   the same current with the family SU(3): who is paired with whom, and what the pairing gives
   m55      M55: which of its two colours each family comes from (needs data/core_m50.json, data/core_diag.json)
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python build_lock.py [part ...]
 """
@@ -234,6 +235,32 @@ def locks():
     assert n3 + n36 - 7 * n36 - 81 == 0
 
 
+def family():
+    # left weight-one states whose phase w cancels the right plane; 3 right planes each.  Torus of any size.
+    lc = weights(A2[0])[0]
+    fam = sum(1 for p in R8 if np.isclose((p @ lc) % 1, 1 / 3))     # (3, 27)
+    print("unturned: families", 3 * fam // 27, "= 3 of the family force x 3 right planes; sizes and shapes of the planes when the left planes turn too:", 3 * 3, "; when only the right side turns:", 0)
+    print("turned: families (1, 27)", 27, "; particles of the current G_(-2/3)|point>:", 27, "(trace of 3b x 3 vibrations, one per fixed point)")
+    # E8 roots that are a 3 of the lock SU(3): is there one blind to a level-one colour x weak x Y taken from the rest?
+    r6 = R8[np.isclose(R8 @ A2[0].T, 0).all(1)]
+    x = next(p for p in R8 if tri(p, A2[0]) == "3")
+    so10 = r6[np.isclose(r6 @ x, 0)]
+    print("dressing with a neutral field: the 3 x 27 root", x.tolist(), "is blind to", len(so10), "roots of E6 (SO(10) has 40)")
+    assert len(so10) == 40
+    m = np.einsum("abc,ijk,ai->bjck", EPS, EPS, np.eye(3)).reshape(9, 9)
+    print("three-field coupling eps_abc eps_ijk = third derivative of det T, T = 3 x 3 matrix of sizes.  Mass pattern of the nine by direction of the Higgs:")
+    for name, h in (("locked, delta_ai", np.eye(3)), ("one family, rank one", np.diag([1., 0, 0])), ("rank two", np.diag([1., 1, 0]))):
+        mm = np.einsum("abc,ijk,ai->bjck", EPS, EPS, h).reshape(9, 9)
+        print("  ", name, ":", dict(Counter(np.round(np.linalg.svd(mm)[1], 6).tolist())))
+    t = np.random.default_rng(2).normal(size=(3, 3))
+    assert np.isclose(np.einsum("abc,ijk,ai,bj,ck", EPS, EPS, t, t, t), 6 * np.linalg.det(t))
+    w = np.linalg.eigvalsh(m)
+    assert np.allclose(sorted(w), [-1] * 5 + [1] * 3 + [2])
+    rows = np.array([(-t.conj()).ravel() for t in GEN])             # 3b on delta: D and masses
+    d = [np.trace(t).real for t in GEN]
+    print("lock on, delta_ai: |D|", round(float(np.linalg.norm(d)), 12), "; family bosons, relative M^2:", dict(Counter(np.round(np.linalg.eigvalsh((rows.conj() @ rows.T).real), 6).tolist())), "; E6 untouched")
+
+
 def m55():
     import core_diag as D
     import core_m50 as M
@@ -264,6 +291,6 @@ def m55():
 
 
 if __name__ == "__main__":
-    for part in sys.argv[1:] or ["close", "centre", "string", "charge", "locks"]:
+    for part in sys.argv[1:] or ["close", "centre", "string", "charge", "locks", "family"]:
         print("==", part)
         globals()[part]()

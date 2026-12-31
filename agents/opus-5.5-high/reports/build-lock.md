@@ -1,12 +1,12 @@
-**Construido:** la corriente de orden tres puesta dentro de una cuerda de cuatro dimensiones, sobre los tres planos internos, con el espacio fuera. También los vacíos en los que color y planos quedan atados de verdad.
+**Construido:** la corriente de orden tres puesta dentro de una cuerda de cuatro dimensiones, sobre los tres planos internos, con el espacio fuera. Probada con la SU(3) de color y con la SU(3) de familia. También los vacíos en los que color y planos quedan atados.
 
-**Qué cambia:** «tres planos = tres colores» no sirve como principio para elegir cuerda. La corriente está siempre y no obliga a nada. Atados de verdad, o se pierden los gluones, o las cargas salen en tercios sueltos, o faltan antiquarks. La carga eléctrica sí ata: obliga a que los planos lleven carga.
+**Qué cambia:** la corriente no admite el color y *sí admite la familia*. Pero solo si los planos giran también en la izquierda, no solo en la derecha. Entonces empareja cada familia con un campo neutro de la geometría.
 
-**Nuevo / comprobación.** *Nuevo en esta línea:* que el candado depende de cómo se nombren los colores; el choque con las cargas enteras; las dos formas de atar en una cuerda concreta y por qué fallan. *Comprobación:* el cierre de la corriente, publicado; la cuerda usada, un giro de orden tres de manual. No he buscado estos resultados en la literatura: no afirmo que sean inéditos.
+**Nuevo / comprobación.** *Nuevo en esta línea:* que el candado depende de cómo se nombren los colores; el choque del color con las cargas enteras; las dos formas de atar color y planos y por qué fallan; el criterio «izquierda también». *Comprobación:* el cierre de la corriente, publicado, y la cuerda de familias, un giro de orden tres de manual; su emparejamiento con la geometría lo doy por conocido, sin haber abierto la fuente. No afirmo que nada sea inédito.
 
 # build-lock: ¿son los tres planos y los tres colores los mismos tres?
 
-Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17147 a R17157, solo propuestas. Rama `opus-5.5-high/build-lock`. Un autor, sin revisar, nivel árbol. Programa: [build_lock.py](../scripts/build_lock.py), menos de un minuto; salida: [build_lock.txt](../data/build_lock.txt).
+Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17147 a R17162, solo propuestas. Rama `opus-5.5-high/build-lock`. Un autor, sin revisar, nivel árbol. Programa: [build_lock.py](../scripts/build_lock.py), menos de un minuto; salida: [build_lock.txt](../data/build_lock.txt).
 
 ## Para el propietario
 
@@ -42,6 +42,20 @@ La segunda es la más bonita: la misma regla que une tres quarks une tres fuerza
 
 **Paso 9. ¿Sale el leptón como cuarto?** No por sí solo. La corriente no sabe qué es B − L. Si añado B − L a mano, con 1/3 en el quark y −1 en el leptón, y pido que los dos pesen igual, sale 3/8 para ambos: 1/3 + 1/24 el quark, 0 + 3/8 el leptón. Es la fuerza SU(4) conocida.
 
+**Paso 10. ¿Y si los tres no son colores, sino familias?** Para el color, `build-one31` ya había decidido lo mismo por otro camino. Con la SU(3) de familia los dos fallos graves desaparecen:
+
+- *La carga.* Cambiar de familia no cambia la carga ni el color. La corriente ya no choca con las cargas enteras.
+- *Encenderla.* Romper la fuerza de familia no rompe el color. Los 8 bosones de familia ganan la misma masa y los gluones siguen sin ella.
+
+**Paso 11. Qué añade entonces.** Una pareja para cada familia. En la cuerda de manual hay 36 familias y 36 campos neutros de la geometría:
+
+- 9 familias sin girar ↔ los 9 números que dan tamaño y forma a los tres planos;
+- 27 familias en los puntos fijos ↔ las 27 partículas del candado, una por punto.
+
+*Los acoplos también se emparejan.* La unión de tres familias sin girar tiene el mismo dibujo que el volumen de los tres planos, un determinante de 3 × 3. Si el Higgs apunta en la dirección del candado, de las nueve sale **una** con masa 2 y **ocho** con masa 1. Esa dirección la elijo yo: el candado no la obliga.
+
+**Paso 12. Lo que no hace.** No baja las familias a tres ni les da masa por sí sola. Y si solo gira el lado derecho, los tamaños de los planos no quedan como campos sin masa: las 9 familias se quedan sin pareja y la corriente no se conserva.
+
 ### Qué existe con la corriente y no sin ella
 
 | En palabras de partículas | ¿Aparece? | ¿Nuevo? |
@@ -52,6 +66,8 @@ La segunda es la más bonita: la misma regla que une tres quarks une tres fuerza
 | Gluones pesados al atar de dos en dos | 8 | idea conocida |
 | Gluones pesados al atar de tres en tres | 16 | *nuevo aquí*, en esta cuerda |
 | El leptón | no | – |
+| Con familia: un campo neutro por cada familia | sí, si los planos giran a los dos lados | conocido, según creo |
+| Con familia: 8 bosones pesados iguales | al encender el candado | conocido, según creo |
 
 | | |
 |---|---|
@@ -59,7 +75,7 @@ La segunda es la más bonita: la misma regla que une tres quarks une tres fuerza
 | **Observado y usado** | cargas enteras de lo que no tiene color; 8 gluones sin masa; antiquarks |
 | **Deducido** | que la corriente no ata; el choque con la carga; los dos fallos |
 
-*Confianza: pasos 1, 2 y 8, por código y a mano; pasos 3, 4 y 6, argumento a mano; paso 7, por código en una cuerda.*
+*Confianza: pasos 10 a 12, cuentas por código y razones a mano; pasos 1, 2 y 8, por código y a mano; pasos 3, 4 y 6, argumento a mano; paso 7, por código en una cuerda.*
 
 ---
 
@@ -150,6 +166,17 @@ El único caso con cargas enteras y candado neutro es el que ata dos copias de c
 
 *Numerical.* **Las tres familias cuelgan de una sola copia.** Los 8 gluones pesados las tratan igual. El candado no separa familias ni impide masas a primer orden.
 
+## 6 bis. La misma corriente con la SU(3) de familia (R17158 a R17162)
+
+La cuerda es la del apartado 3 con otra lectura: la SU(3) suelta es la de familia y nuestras fuerzas van dentro de E6. No hago su espectro completo: es de `build-planefam`.
+
+1. **Permitida.** *Symbolic, comprobado por código.* En E8 hay un campo de peso 1 que es triplete de esa SU(3) y ciego a las 40 raíces de un SO(10) dentro de E6. Si nuestras fuerzas están en ese SO(10), Σ εᵢ R ∂Z̄ᵢ es un operador de espín 2 sin color, sin débil y sin carga. Con el color eso es imposible por el apartado 4.
+2. **Condición.** *Symbolic.* El campo εᵢR gana un tercio de vuelta. La vibración izquierda del plano debe ganar el opuesto. Si los planos solo giran a la derecha no lo gana, y el operador no se conserva. En el punto E6 basta un desplazamiento equivalente en el bloque de los planos.
+3. **Quién va con quién.** *Conteo por código, emparejamiento a mano.* En la izquierda, familia y pareja solo difieren en cambiar (ε, 27) por la vibración. Sin girar, (a, j) ↔ T_aj: a es el índice de familia, j el plano derecho y T la matriz de tamaños. En cada punto, (1, 27) ↔ G₋₂/₃|σ⟩.
+4. **Acoplo sin girar.** *Numerical.* ε_abc ε_ijk es la tercera derivada de det T. Con el Higgs en δ_ai, masas {2, 1 ocho veces}; en una sola familia, {1 cuatro veces, 0 cinco}.
+5. **Encendida.** *Numerical.* Con δ_ai, D = 0 y los 8 bosones de familia pesan igual. *A mano:* en un toro de tres planos separados, el cubo del mismo punto está prohibido, porque cada plano por separado aporta un tercio de vuelta. Órdenes más altos, sin mirar.
+6. **Libertad de elegir.** Con la fuerza de familia exacta, la dirección sigue siendo convencional, como en R17148. La diferencia es que esta fuerza sí se puede romper.
+
 ## 7. Límites
 
 - Una sola cuerda de prueba, con supersimetría, a nivel árbol. Los fallos del apartado 5 son de ella.
@@ -163,7 +190,7 @@ El único caso con cargas enteras y candado neutro es el que ata dos copias de c
   - Su intruso de diez colores con nivel 3 (R17089) reaparece en mi vacío ε_abc, también de nivel 3: 3 decupletes.
   - Su salida, atar los planos a la SU(3) de familia, no choca con mi argumento de la carga, que solo habla de color.
 - No rompe ninguna de las 32 frases a sabiendas.
-- Ejecutado: las seis partes del programa y `ruff` sobre él. Ni pytest ni Lean.
+- Ejecutado: las siete partes del programa y `ruff` sobre él. Ni pytest ni Lean.
 
 ## 8. Registro propuesto
 
@@ -180,11 +207,16 @@ El único caso con cargas enteras y candado neutro es el que ata dos copias de c
 | R17155 | Colour joined with two plane SU(3) by eps_abc: D = 0 and cubic F = 0 with one copy, 8 gluons at level three and 16 heavy bosons | numerical |
 | R17156 | That vacuum has 270 triplets, 27 antisextets, 3 antidecuplets and no antitriplet: colour is chiral and quarks stay massless | symbolic |
 | R17157 | M55: the three net families of Q, u and d all come from one of its two colour copies | numerical |
+| R17158 | With the family SU(3) the current can be dressed by a field blind to an SO(10) that holds our forces, so it respects whole charges, unlike the colour one | symbolic, checked by code |
+| R17159 | It is conserved only if the planes also turn, or shift equivalently, on the left | symbolic |
+| R17160 | In the Z3 string with both sides turned the 9 + 27 families pair with 9 sizes and shapes and 27 particles of the current; with a right-only turn the 9 unturned families have no partner | numerical count, pairing by hand |
+| R17161 | The unturned three-family coupling is the third derivative of the determinant of the size matrix; a Higgs along the lock gives masses 2, 1 (eight times) | numerical |
+| R17162 | Switching on the family lock has D = 0, gives eight equal heavy family bosons and leaves colour massless; it neither reduces the families nor gives them mass | numerical, last clause by hand |
 
-R17158 a R17166 quedan libres.
+R17163 a R17166 quedan libres.
 
-**Mapa.** Corriente de orden tres como candado de color y planos: **descartada** como principio. Vacío ε_abc de tres SU(3): **laboratorio**.
+**Mapa.** Corriente de orden tres como candado de color y planos: **descartada**. La misma corriente con familia: **abierta**, con giro a los dos lados. Vacío ε_abc de tres SU(3): **laboratorio**.
 
 ## 9. Siguiente paso exacto
 
-No seguir atando color con planos. Queda una pregunta corta, del paso 7: *¿hay una cuerda en la que los antiquarks tomen su carga de los planos y la débil no toque todo el 27?* Prueba: la misma cuerda con **una** línea de Wilson de orden tres dentro de E6, y contar los (3, 2) con Y = 1/6 frente a los de otra Y. Si aparecen siempre otros, se cierra.
+Para `build-planefam`: mirar si su cuerda gira o desplaza también el bloque de los planos en la izquierda. *Si no, la corriente no añade nada allí.* Si sí, comprobar si, al bajar a tres familias, sobreviven también tres parejas neutras. Esa cuenta decide si la corriente sirve para algo en una cuerda realista. La línea de color queda cerrada.

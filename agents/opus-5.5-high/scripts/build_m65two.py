@@ -154,9 +154,9 @@ def free(v, s, z, keep):
     ix = np.r_[keep, np.array(keep) + s.k]; J = s.jac(z)[:, ix]; w, V = np.linalg.svd(J)[1:]; N = V[int((w > 1e-7).sum()) :]; X = v.X[[s.E[i] for i in keep]].T; ph = np.hstack([-X * z[np.array(keep) + s.k], X * z[keep]]); ph = np.linalg.svd(ph)[2][: np.linalg.matrix_rank(X, tol=1e-7)]; N = N - N @ ph.T @ ph; w, V = np.linalg.svd(N)[1:]; return V[: int((w > 1e-6).sum())], len(ph), ix
 
 
-def walk(key, secs="95", goal="6.7", cseed="4", gau="gauginos 1/20", store="moved", step=".06"):
+def walk(key, secs="95", goal="6.7", cseed="4", gau="gauginos 1/20", store="moved", step=".06", hold="1"):
     """from a stored vacuum along the free directions, D = F = 0 kept: gravitino = superpartners up to 10^goal GeV and the three forces together; how many free directions and how steep"""
-    n, sd = key.split()[:2]; v, E = ready(n); D = json.loads(STORE.read_text()); s = M.Six(v, E, int(sd)); z = np.r_[D[key]["re"], D[key]["im"]]; p = z[: s.k] + 1j * z[s.k :]; keep = np.nonzero(abs(p) > 1e-4)[0].tolist(); Z.put(v, E, p); q = Z.Vis(v, int(cseed)); on = list(v.on); g = M.GAU[gau]; t0 = time.time(); s.low = []
+    n, sd = key.split()[:2]; v, E = ready(n); D = json.loads(STORE.read_text()); s = M.Six(v, E, int(sd)); z = np.r_[D[key]["re"], D[key]["im"]]; p = z[: s.k] + 1j * z[s.k :]; keep = np.nonzero(abs(p) > 1e-4)[0].tolist(); Z.put(v, E, p); q = Z.Vis(v, int(cseed)); on = list(v.on); g = M.GAU[gau]; t0 = time.time(); s.low = [(E.index(j[0]), .0025) for j in v.joins if set(j) <= set(on)] if int(hold) else []
     def put(z): v.on = on; v.val = (z[: s.k] + 1j * z[s.k :])[keep]; v.S = abs(v.val)
     qk = quick(s); lnP = lambda z: qk(z[: s.k] + 1j * z[s.k :])
     def miss(z, x, ms):

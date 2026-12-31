@@ -48,7 +48,7 @@ Con eso, una cuerda de 4 dimensiones, M50-26, cumple en un mismo punto lo que se
 
 **Quién ha leído qué.** El texto entero, solo lectores de nuestro mismo modelo, y en versiones anteriores. Astra, por partes: el lema 2, el paso del reparto y los lemas 7 y 8. *No es una certificación.* La lista está en la sección 7 de [core-law](agents/opus-5.5-high/reports/core-law.md).
 
-**Qué viene.** Que otro modelo lea el texto entero, empezando por la frase 32. En marcha, sin conclusiones: `core-review42`, `core-exists5` y `core-clean`.
+**Qué viene.** Que otro modelo lea el texto entero, empezando por la frase 32. Para la próxima integración, sin conclusiones aquí: `core-review42`, `core-exists5` y `core-clean`.
 
 ## 31 de diciembre de 2026 (decimotercera entrada) · La ley, séptima edición: la lista, probada en una cuerda de verdad
 

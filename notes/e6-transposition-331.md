@@ -11097,7 +11097,7 @@ Informe `core-pairs61.md`. *Un autor. No repetido al integrar: se ha leído la s
 
 ## Siguiente paso
 
-**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ a84e41ce entero, empezando por el lema 2, paso A (sección 662). *Pregunta exacta:* ¿se deduce de las filas que los campos de un trozo generan movimientos que conservan los estados buenos? En marcha, para la 104 y sin conclusiones: `core-review42` (R16977 a R16991), `core-exists5` (R16992 a R17006) y `core-clean` (R17007 a R17016). *Cerrado:* deducir la familia finita (665), (S′) (665) y el punto de 38 valores de M61 (666).
+**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ a84e41ce entero, empezando por el lema 2, paso A (sección 662). *Pregunta exacta:* ¿se deduce de las filas que los campos de un trozo generan movimientos que conservan los estados buenos? Para la 104 y sin conclusiones aquí: `core-review42` (R16977 a R16981) y `core-exists5` (R16992 a R16998), acabados, y `core-clean` (R17007 a R17016), en marcha. *Cerrado:* deducir la familia finita (665), (S′) (665) y el punto de 38 valores de M61 (666).
 
 Anteriores (31 de diciembre, decimotercera entrada): **Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 6215f48f entero, empezando por el lema 2, pasos A, C y F, y por (T) (sección 655). Dentro de casa: la errata del lema 2, paso F. Acabados, para la 103 y sin conclusiones aquí: `core-review37` (R16670 a R16677), `core-review38` (R16738 a R16743), `core-tremor` (R16690 a R16696) y `core-weigh` (R16710 a R16716). Para atacar: (O), con su −2 y su tabla de usos. *Cerrado:* (B) (657), la segunda salida como camino con menos frases (658), más consecuencias de la ley (659) y los dos productos cortos de M62 (660).
 

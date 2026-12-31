@@ -5,7 +5,7 @@
 - **Deducido, con eso:** la recta sin fin y las reglas de cada lado (Lema 2). *La existencia del límite sale gratis.*
 - **Seguir o cerrar:** se cierra. Queda una frase, y no conozco cuerda que la rompa.
 
-> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16120 a R16126. (S′) es una suposición *puesta*, no deducida. Astra, leyendo este paso en `core-final` @ d4d6117f, pide decirla para productos y sumas de campos, tomar las medias al final de la cola, y que «una unión no borra nada» asegure también que el trozo largo se llena. *Se está arreglando.* Programa repetido, misma salida.
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16120 a R16126. (S′) es una suposición *puesta*, no deducida. Astra, leyendo este paso en `core-final` @ d4d6117f, pide decirla para productos y sumas de campos, tomar las medias al final de la cola, y que «una unión no borra nada» asegure también que el trozo largo se llena. *Escrito en [core-final](core-final.md) (R16187, R16188), sin lector.* Programa repetido, misma salida.
 
 # core-settle: ¿se asienta una cuerda larga?
 

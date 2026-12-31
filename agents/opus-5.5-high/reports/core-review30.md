@@ -5,7 +5,7 @@
 - **Deducido:** con F1 a F3, D = 8 es imposible. (E) no hace falta.
 - **Seguir o cerrar:** **se cierra.** La página de la sección 4 se puede pegar. (A0) se queda como suposición: *es un paso normal, no un teorema.*
 
-> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16140 a R16147. **«No 8 cierra» dice de más.** El paso 3 de la página da por hecho que B siente al gluón (k₃ ≠ 0) y que es uno. Astra, leyendo esa misma página en `core-final` @ d4d6117f, ve que solo está fijada la parte simétrica. *Un segundo intento, 4f1c4a22, no prueba que sea uno solo (Astra).* *Los lados 24 + 24 y 12 + 12 caen igual; con 24 + 12, hoy, queda «4 u 8».* Programa repetido, misma salida.
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16140 a R16147. **«No 8 cierra» dice de más.** El paso 3 de la página da por hecho que B siente al gluón (k₃ ≠ 0) y que es uno. Astra, leyendo esa misma página en `core-final` @ d4d6117f, ve que solo está fijada la parte simétrica. *Un segundo intento, 4f1c4a22, no prueba que sea uno solo (Astra). Un tercero, 7d1d1b8c, lo argumenta y nadie lo ha revisado (R16192, R16193).* *Los lados 24 + 24 y 12 + 12 caen igual; con 24 + 12, hoy, queda «4 u 8».* Programa repetido, misma salida.
 
 # core-review30: el paso «no 8», entero
 

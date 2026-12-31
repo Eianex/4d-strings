@@ -5,6 +5,8 @@
 - **Deducido por máquina:** contenido = 24 × coste; 2 × coste + niveles = 2; los costes 1 y 1/2; 26, 10; «4 u 8»; y 4.
 - **Seguir o cerrar:** se cierra. El puente 1 baja un piso: de una ecuación a conmutadores y normas. *Lo que queda debajo, los lemas 1 a 6, no es trabajo para Lean hoy.*
 
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16220 a R16227. Compilados otra vez los cuatro archivos, uno a uno; sin `sorry`; axiomas habituales en siete teoremas. No el proyecto entero ni la línea de importación. **`law_four` da el 4 porque recibe como hipótesis que un solo campo puede pagar,** y ese es el punto abierto (R16192). Programa repetido, misma salida.
+
 # core-lean3: de dónde sale la ecuación del 24, por máquina
 
 ## Una página para el propietario

@@ -5,6 +5,8 @@
 - **Deducido:** sitio 24 o sitio 12 en cada lado; 26 y 10; la antipartícula; y D = 4.
 - **Seguir o cerrar:** se cierra el arreglo; *el veredicto espera a que Astra lea esta versión.*
 
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16180 a R16195; retiradas R16182, R16183 y R16186. **Donde este texto dice «4», fuera de él se escribe «4 u 8»:** hay un argumento escrito para el 4 que nadie ha revisado (R16192, R16193, sin aceptar). Sigue en vigor la cuarta edición, [core-law](core-law.md), con 12 condiciones. Lo hecho a mano entra como heurístico. Los dos programas, repetidos: misma salida.
+
 # core-final: la ley 26 → 10 → 4, edición final de la prueba
 
 ## Una página para el propietario

@@ -18,6 +18,7 @@ Todo lo de esta entrada es **argumento a mano**, con comprobaciones pequeñas po
 | cada vibración pequeña tiene un tamaño definido, separado de los demás | lo mismo |
 | en un trozo de una cuerda muy larga, los temblores ni crecen sin tope ni se apagan | lo mismo |
 | al unirse dos cuerdas, no se borra nada de lo que hay lejos | lo mismo |
+| partirse una cuerda es unirse, visto al revés | lo mismo, y la antipartícula de abajo |
 | las cuentas de cargas se miran antes de que la débil se rompa | solo el «no 8» |
 | a baja energía, las cuerdas se comportan como partículas corrientes | solo el «no 8» |
 
@@ -38,9 +39,12 @@ Las cuatro deducidas son: hay un solo tiempo; lo pequeño va aparte de lo grande
 
 1. Si B paga la cuenta «color y débil», descuadra la de «color y color», que ya estaba en cero.
 2. Eso quitaría el 8. Pero supone que B siente al gluón y que **hay un solo B**.
-3. Astra vio que la prueba no lo demuestra. Un segundo intento, `core-final`, tampoco: enseña que los tirones más simples van todos en una dirección, no que B sea único. Un ejemplo algebraico de Astra con dos B pasa el argumento. *No es una cuerda, pero basta para no dar el paso por bueno.*
+3. Astra vio que la prueba no lo demuestra. Un segundo intento tampoco: enseña que los tirones más simples van todos en una dirección, no que B sea único. Un ejemplo algebraico de Astra con dos B pasa el argumento. *No es una cuerda, pero basta para no dar el paso por bueno.*
+4. Hay un tercer intento, por un camino que propuso Astra (`core-final`, R16192, R16193). Cada B va con su gravitón, y en un mismo mundo solo cabría un gravitón. Luego solo habría un B, y el 8 caería. *Es un argumento a mano, de un solo autor, y nadie lo ha revisado.*
 
-**Hoy el resultado es «4 u 8».** El 26 y el 10 no usan ese paso. `core-final` se está arreglando y no entra en esta integración. *La ley en vigor sigue siendo la cuarta edición, con un aviso nuevo arriba.*
+**Hoy el resultado es «4 u 8»; hay un argumento escrito para el 4 que nadie ha revisado.** El 26 y el 10 no usan ese paso. *La ley en vigor sigue siendo la cuarta edición, con un aviso nuevo arriba.*
+
+**La máquina hace ya la cuenta del 24 (R16220 a R16227).** *Comprobado en Lean, archivo a archivo; es lógica y aritmética, no física.* Antes recibía hecha la ecuación de la que salen 24 y 12. Ahora la saca ella de las reglas de las vibraciones y de la forma del empujón. Le quedan 12 hipótesis, y 5 son pasos hechos a mano. *Que haya un solo B es una de ellas: la máquina no ve ese hueco.*
 
 **4. La cuerda de ejemplo sigue valiendo, al primer orden (R16200 a R16207).** *Partículas y cuentas por código; las frases nuevas, a mano; un autor.* M50-26 cumple lo que se ha mirado de la lista con las palabras nuevas. Hay que leerla en dos sitios:
 
@@ -65,7 +69,7 @@ Las cuatro deducidas son: hay un solo tiempo; lo pequeño va aparte de lo grande
 | una onda con el signo cambiado rompe solo una frase | rompe varias, y no es una cuerda de la lista |
 | M50-26 cumple los cuatro hechos en un mismo punto exacto | es la misma cuerda, leída en dos sitios |
 
-**Qué viene.** Cerrar o romper que B sea único (`core-final`, en marcha). Un lector en frío lee la prueba entera (`core-review32`). También siguen `core-lean3`, la parte de máquina, y `core-ratio62`, la pareja de M62. *De ninguno hay conclusiones aquí.*
+**Qué viene.** Que otros lean el argumento de que B es único, y lo rompan si pueden: Astra, y un lector en frío de la prueba entera (`core-review32`). También siguen `core-lean4`, la parte de máquina, y `core-ratio62`, la pareja de M62. *De ninguno hay conclusiones aquí.*
 
 ## 31 de diciembre de 2026 (novena entrada) · El 24 y el 12, leídos línea a línea. Por qué hay 10 y no 14. Y la mitad de la ley que no necesita cuerdas
 

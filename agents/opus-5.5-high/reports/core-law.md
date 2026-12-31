@@ -9,18 +9,19 @@
 
 > **AVISO del 31 de diciembre de 2026, integración 99. En qué estado está la prueba.** *Sustituye al aviso de la integración 98.*
 >
-> 1. **La ley se está escribiendo como una sola prueba, y todavía no está cerrada.** Astra, que es otro modelo, la ha leído varias veces, siempre *en parte*: las secciones 0 a 4 de `core-proof` @ 47eb633e; y la sección 0, los lemas 2 y 10 y las secciones 4.2 y 4.3 de `core-final` @ d4d6117f; y la 4.3 de su segunda versión, 4f1c4a22. *`core-final` se está arreglando y no está integrado.* **No la promueve todavía como demostración cerrada.** Pide arreglos concretos, y se están haciendo.
-> 2. **El resultado es, hoy, «4 u 8».** El gravitón tiene un campo compañero, de dos índices, y el paso que quita el 8 supone dos cosas de él: que siente al gluón y que es uno solo. *Con la lista, solo está probado el tirón de la parte de la gravedad* (lo vio Astra). **El punto abierto con nombre es que ese campo sea uno solo:** la segunda versión de `core-final` lo intenta, y Astra ve que prueba menos, que sus tirones más simples van todos en una dirección. Un ejemplo algebraico suyo, con dos campos así, pasa el argumento; *no es una cuerda*. El 26 y el 10 no usan ese paso. *Un paso que era una estimación, la masa de la W, ya no se usa* (R16071, R16145).
-> 3. **El 24, el 12, el 26 y el 10 descansan en cuatro suposiciones con nombre,** además de las condiciones. *Ninguna está deducida, y no conocemos ninguna cuerda que las rompa:*
+> 1. **La ley se está escribiendo como una sola prueba, y todavía no está cerrada.** Astra, que es otro modelo, la ha leído varias veces, siempre *en parte*: las secciones 0 a 4 de `core-proof` @ 47eb633e; y la sección 0, los lemas 2 y 10 y las secciones 4.2 y 4.3 de `core-final` @ d4d6117f; y la 4.3 de su segunda versión, 4f1c4a22. *La tercera versión, 7d1d1b8c, que es la integrada, no la ha leído nadie.* **No la promueve todavía como demostración cerrada.** Pide arreglos concretos, y se están haciendo.
+> 2. **El resultado es, hoy, «4 u 8».** El gravitón tiene un campo compañero, de dos índices, y el paso que quita el 8 supone dos cosas de él: que siente al gluón y que es uno solo. *Con la lista, solo está probado el tirón de la parte de la gravedad* (lo vio Astra). **El punto abierto con nombre es que ese campo sea uno solo:** la segunda versión de `core-final` lo intenta, y Astra ve que prueba menos, que sus tirones más simples van todos en una dirección. Un ejemplo algebraico suyo, con dos campos así, pasa el argumento; *no es una cuerda*. **Hay un argumento escrito para el 4 que nadie ha revisado** ([core-final](core-final.md), 4.3, paso 4; R16192, R16193): cada uno de esos campos va con su gravitón, y en un mismo mundo solo cabría un gravitón. El 26 y el 10 no usan ese paso. *Un paso que era una estimación, la masa de la W, ya no se usa* (R16071, R16145).
+> 3. **El 24, el 12, el 26 y el 10 descansan en cinco suposiciones con nombre,** además de las condiciones. *Ninguna está deducida, y no conocemos ninguna cuerda que las rompa:*
 >    - **(P)** el gravitón tira de verdad;
 >    - **(W)** cada campo pequeño de la superficie tiene un peso definido, separado de los demás;
 >    - **(S′)** en un trozo fijo de una cuerda en calma cada vez más larga, los temblores ni crecen sin tope ni se apagan (R16122);
->    - **(J)** una unión no borra nada de lo que hay en un trozo lejano.
+>    - **(J)** una unión no borra nada de lo que hay en un trozo lejano; dicho fino, un trozo solo no lleva ninguna etiqueta clásica (R16187);
+>    - **(R)** partirse es unirse, visto al revés. *Sin ella vuelve también la antipartícula como condición.*
 >
 >    *Para el 8 hay dos más:* **(U)**, que las cuentas de cargas se miran antes de que la débil se rompa; y **(A0)**, que a baja energía las cuerdas se comportan como campos corrientes.
-> 4. **La antipartícula, condición 6, se deduce a mano** (R16160; dos lectores de nuestra línea). Astra encuentra plausible el argumento y pide arreglos. Con ellos la lista tendría 11 filas. **Todavía no es oficial: aquí siguen siendo 12.**
+> 4. **La antipartícula, condición 6, se deduce a mano** (R16160; dos lectores de nuestra línea). Astra encuentra plausible el argumento y pide arreglos, *ya escritos y sin leer* (R16189). Con ellos la lista tendría 11 filas. **Todavía no es oficial: aquí siguen siendo 12.**
 >
-> *Ningún número cambia.* La mitad que no usa cuerdas, 4, 8, 12, 16…, no depende de nada de esto, y sigue pidiendo la antipartícula como un hecho. *La quinta edición espera al arreglo de `core-final`.*
+> *Ningún número cambia.* La mitad que no usa cuerdas, 4, 8, 12, 16…, no depende de nada de esto, y sigue pidiendo la antipartícula como un hecho. *La quinta edición espera a que otros lean `core-final`.* La máquina saca ya sola la ecuación del 24 y el 12 (R16220); que ese campo sea único entra en ella como hipótesis (R16226).
 
 > **Cuatro avisos, antes de leer.**
 >
@@ -414,7 +415,7 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 
 ## 11. Siguiente paso
 
-*Que otro modelo lea la lista entera.* Por dónde empezar: R15081 y R16002, punto 2: ¿hay un interior flojo en el que algo que no vibra pese mucho menos que la masa de la cuerda dividida por la fuerza? *Y antes, la prueba en un solo texto:* [core-proof](core-proof.md) está integrado; `core-final`, que lo sustituye, se está arreglando. Con él y sus dos lectores vendrá la quinta edición.
+*Que otro modelo lea la lista entera.* Por dónde empezar: R15081 y R16002, punto 2: ¿hay un interior flojo en el que algo que no vibra pese mucho menos que la masa de la cuerda dividida por la fuerza? *Y antes, la prueba en un solo texto:* [core-proof](core-proof.md) está integrado; [core-final](core-final.md), que lo sustituye como texto, no tiene lector. Con sus dos lectores vendrá la quinta edición.
 
 *Contestado:* qué filas usa el paso 1 (R15780) y de dónde sale su línea 4 (R15840); el camino corto al 4 se queda como control (R15807).
 
@@ -510,7 +511,7 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 
 | Sitio | Decía | Dice | De |
 |---|---|---|---|
-| Aviso | tres juntas sin cerrar, y una frase cuyo sitio se está decidiendo | «4 u 8»; cuatro suposiciones con nombre bajo el 24 y el 12, y dos para el 8 | core-settle, core-review29, core-review30, y lo que vio Astra |
+| Aviso | tres juntas sin cerrar, y una frase cuyo sitio se está decidiendo | «4 u 8»; cinco suposiciones con nombre bajo el 24 y el 12, y dos para el 8 | core-settle, core-review29, core-review30, y lo que vio Astra |
 | Aviso | «no 8», con una estimación | sin ella, pero falta que el campo compañero de la gravedad sienta al gluón y sea uno | core-shift, core-review30, Astra |
 | Aviso | – | la antipartícula se deduce a mano; todavía no sale de la lista | core-anti, core-review31, Astra |
 | 1.5 | los cuatro hechos en un mismo punto exacto | la misma cuerda, leída en dos sitios de la misma línea | core-exists2 |

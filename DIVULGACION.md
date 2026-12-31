@@ -47,12 +47,13 @@ Un ejemplo del colegio: *los ángulos de un triángulo suman 180 grados.* ¿Siem
 
 Ponerle nombre a esa suposición no estropea la prueba. *Dice dónde vale, y a quien dude le enseña dónde mirar.*
 
-Con nuestra ley ha pasado lo mismo. La teníamos en trozos sueltos. Al escribirla seguida han salido suposiciones que nadie había dicho. Cuatro sostienen el 24 y el 12, y con ellos el 26 y el 10:
+Con nuestra ley ha pasado lo mismo. La teníamos en trozos sueltos. Al escribirla seguida han salido suposiciones que nadie había dicho. Cinco sostienen el 24 y el 12, y con ellos el 26 y el 10:
 
 1. **La gravedad tira de verdad de las cuerdas.** Si no tirase, no habría cuenta que hacer.
 2. **Cada vibración pequeña tiene un tamaño bien definido.** Como las notas de un piano, separadas, y no como una sirena que se desliza.
 3. **Un trozo de una cuerda muy larga tiembla de forma normal.** Hacemos la cuerda 10, 100, 1000 veces más larga y miramos siempre el mismo trozo. El temblor no puede crecer sin fin ni apagarse.
 4. **Al unirse dos cuerdas, lo que está lejos no se borra.**
+5. **Partirse es unirse, visto al revés.** Como una película hacia atrás.
 
 *Son razonables, y no conocemos ninguna cuerda que las incumpla. Pero no están demostradas.* Hay dos más, que solo hacen falta para quitar el 8.
 
@@ -66,7 +67,7 @@ Imagina que B tiene una sola moneda y dos cajas delante:
 2. Pero su moneda cuenta en las dos cajas a la vez. La caja «color y color» ya estaba en cero, y ahora se descuadra.
 3. Luego B no puede pagar, y el 8 cae.
 
-**¿Y si hubiera dos B?** Con dos monedas distintas, una podría compensar en la segunda caja lo que estropea la otra. Nuestra prueba suponía que hay uno solo. *Astra se dio cuenta, y ha escrito un ejemplo de papel con dos.* No es una cuerda de verdad, y quizá ninguna cuerda pueda hacerlo. **Pero no está demostrado, así que hoy la ley dice 4 u 8.**
+**¿Y si hubiera dos B?** Con dos monedas distintas, una podría compensar en la segunda caja lo que estropea la otra. Nuestra prueba suponía que hay uno solo. *Astra se dio cuenta, y ha escrito un ejemplo de papel con dos.* No es una cuerda de verdad, y quizá ninguna cuerda pueda hacerlo. Hay ya un argumento escrito para descartarlo: cada B va con su gravitón, y en un mismo mundo solo cabría un gravitón. **Pero nadie lo ha revisado, así que hoy la ley dice 4 u 8.**
 
 El 26 y el 10 no usan este paso.
 

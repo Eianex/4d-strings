@@ -11480,3 +11480,38 @@ def test_r15960_r16207_integration_99() -> None:
     assert "largest sum of one charge 36" in exists
     assert [round(2 / (3 * size), 3) for size in (2, 3)] == [0.333, 0.222]
     assert "pure momentum 0.333" in exists and "pure momentum 0.222" in exists
+
+
+def test_r16180_r16227_integration_99():
+    """core-final and core-lean3: stored outputs, the control with two fields, light octets."""
+    import re
+    from fractions import Fraction as Fr
+    from itertools import product
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # one order of the indices only: half the symmetric part plus half the antisymmetric one
+    bgg = text("core_final_bgg")
+    assert "gauge invariance: ok" in bgg and "one entry -1/14+0i  the other 0+0i" in bgg
+
+    # N_a delta_bc totally symmetric: free with one label, zero with two or three
+    def symmetric(pull: tuple[int, ...]) -> bool:
+        n = range(len(pull))
+        return all(pull[a] * (b == c) == pull[b] * (a == c) for a, b, c in product(n, n, n))
+
+    assert symmetric((1,)) and symmetric((0, 0))
+    assert not any(symmetric(p) for p in product(range(-2, 3), repeat=2) if any(p))
+    twob = text("core_final_twob")
+    assert "the old step 5 does not exclude it" in twob
+    assert "2 copies in one world, pull: [{N0: 0, N1: 0}]" in twob
+
+    # core-lean3: no failure on the tested states; room 3 gives level 9/5 and an octet 5/8 > 1/2
+    tests = re.findall(r" (\d+)/(\d+)", text("core_lean3").replace("1/2, k", "", 1))
+    assert len(tests) > 20
+    assert all(int(bad) == 0 for bad, total in tests if int(total) > 2)
+    level = Fr(9, 5)
+    assert 8 * level / (level + 3) == 3 and Fr(3) / (level + 3) == Fr(5, 8) > Fr(1, 2)

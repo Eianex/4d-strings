@@ -4,7 +4,110 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (novena entrada) · El 24 y el 12, leídos línea a línea. Por qué hay 10 y no 14. Y la mitad de la ley que no necesita cuerdas
+
+**1. El primer paso de la ley, leído línea a línea por un segundo lector de nuestra línea (R15780 a R15786, R15840 a R15853, R15880 a R15885).** *Argumento a mano; las cuentas, comprobadas por código. Ninguna línea falla. El segundo lector es el mismo modelo en otra sesión, no alguien de fuera.*
+
+El 26 y el 10 cuelgan de una cuenta. La cuerda vibra de muchas maneras, numeradas n = 1, 2, 3… La gravedad la empuja hacia un lado y luego hacia otro. *El orden importa,* y la relatividad dice cuánto. En cada n:
+
+> 2 × n² × (n − 1) − (contenido ÷ 12) × (n³ − n) tiene que dar −2 × n² + 2 × coste × n
+
+*Contenido* es cuánto cabe vibrando en un lado. *Coste* es la energía de la primera vibración. Hay dos incógnitas, y los dos primeros números las fijan:
+
+| n | dos vibraciones | energía de la cuerda | pide la relatividad | sale |
+|---:|---:|---:|---:|---|
+| 1 | 0 | 0 | −2 + 2 × coste | **coste = 1** |
+| 2 | 8 | (contenido ÷ 12) × 6 | −8 + 4 = −4 | **contenido = 24** |
+| 3 | 36 | 2 × 24 = 48 | −18 + 6 = −12 | 36 − 48 = −12, cuadra |
+| 4 | 96 | 2 × 60 = 120 | −32 + 8 = −24 | 96 − 120 = −24, cuadra |
+
+El 24 es 2 × 12: el 2 son las dos vibraciones y el 12 viene de la energía de la cuerda. *Con un lado que gira por dentro, la misma cuenta da coste 1/2 y contenido 12.*
+
+*Lo que ha habido que escribir,* porque la prueba lo usaba sin decirlo:
+
+- lo que mueve la cuerda es una **suma de trozos**, y todas sus vibraciones corren a **la misma velocidad**;
+- lo que no son direcciones grandes tiene pocos estados de poca energía, **también en su propio vacío**.
+
+La palabra «orientada» sobraba: estaba dicha dos veces.
+
+**2. Por qué hay 10 y no 14 (R15940 a R15945).** *A mano, segundo lector de la misma línea.*
+
+En un lado de 12 caben 12 direcciones, si cada una ocupa 1. Eso daría 12 + 2 = 14. *Las cuentas de arriba también cierran.* Lo impide la gravedad:
+
+1. El gravitón gira 2. Cada lado pone una mitad, que gira 1.
+2. En un lado de 12 esa mitad solo puede gastar 1/2.
+3. Una vibración de posición cuesta 1. *No cabe.* El giro tiene que ser propio, sin que nada se desplace.
+4. El giro propio ocupa 1/2 por cada dirección. Cada una pide entonces 1 + 1/2 = 3/2.
+5. 12 ÷ 3/2 = 8, y 8 + 2 = **10**.
+
+Otros tres pasos que solo tenía un lector aguantan también. En uno, el que quita las 8 dimensiones con dos lados de 12, la prueba se ha acortado.
+
+**3. ¿Vale la ley en un mundo con fuerzas de verdad? (R15920 a R15928, R16000 a R16008).** *Argumento a mano, con un segundo lector de la misma línea, que lo ha corregido.*
+
+**Primero, la mitad más firme de la ley.** *Un quark al que la fuerza débil siente, sin ningún antiquark que vuele y gire igual, solo cabe en 4, 8, 12, 16… dimensiones.* Vale con cualquier intensidad y sin saber nada de cuerdas. La cuerda hace el resto: el tope 10 quita el 12 y los siguientes, y las cuentas de cargas quitan el 8.
+
+Esa segunda parte se demuestra con el primer término de una serie: primer término + correcciones pequeñas. ¿Habla de nosotros? Sí, *si la cuerda interactúa poco.* Otra dirección grande pediría infinitas partículas ligeras nuevas, y entonces las correcciones ya no serían pequeñas.
+
+**Qué se supone.** Que la cuerda es floja, también en sus direcciones pequeñas. *Por dentro nadie lo ha medido.* Ya estaba en la condición 2. Durante unas horas pensamos que hacía falta algo más, poder bajar nuestra fuerza hasta cero. **No hace falta, y se retira.**
+
+*Una comprobación, no una prueba:* en la cuerda M50 las correcciones mueven el 24 unas 4 centésimas, y otra dirección pide 1 entero. *Un ejemplo que conviene recordar:* con fuerza infinita, una cuerda conocida pasa de 10 dimensiones a 11.
+
+**4. La frase del tirón se cambia por otra (R15860 a R15868).** *A mano, con ejemplos por código.* Pedíamos que el tirón de una cuerda muy floja no diera saltos, y nadie lo había comprobado. Las cuerdas reales lo cumplen, por un argumento general. Ahora se pide algo más débil: que un choque que pasa por una cuerda intermedia se parta en dos uniones, y que cada una respete los giros de la relatividad con números complejos. *De ahí sale que no hay saltos.*
+
+Creímos que esa frase se deducía. **No: se cambia una frase puesta a mano por otra.** Lo vio Astra, que es otro modelo. También encontró que «la misma velocidad» no estaba demostrado en todos los casos.
+
+**5. La cuenta, dicha sin adornos.**
+
+| la ley | ayer | hoy |
+|---|---:|---:|
+| condiciones | 12 | 12 |
+| puestas a mano | 9 | 9 |
+| medidas aquí y llevadas más lejos | 3 | 3 |
+| ideas sueltas dentro de ellas | 21 | **23** |
+
+*Las condiciones 2, 4 y 11 piden más que ayer.* No es un paso atrás: esas ideas ya se usaban sin decirlas. La lista está en la sección 14 de `core-law.md`. **Nadie de otro modelo ha leído la ley entera.**
+
+**6. Las cuerdas que se parecen a nuestro mundo: el orden no cambia, pero es flojo (R15740 a R15747, R15820 a R15825).** *Numérico, un programa, un autor.*
+
+Hemos vuelto a comparar las cuatro contando solo lo exacto y lo calculado, sin los números supuestos. **Así, ninguna va primera.** Ninguna queda descartada como cuerda.
+
+| cuerda | pasa | falla | qué falla |
+|---|---:|---:|---|
+| M1 | 3 | 2 | el protón, y su equilibrio cae con 10 campos |
+| M1 con el campo 104 | 3 | 3 | el top, el charm y el equilibrio |
+| M56 | 3 | 1 | las tres fuerzas no se juntan en su punto |
+| M61 | 4 | 1 | dos parejas de partículas sin masa |
+| M62 | 4 | 1 | una pareja de tipo Higgs sin masa |
+
+*El top no está calculado del todo en ninguna, salvo en M1 con el 104, donde sale mal.* El más prometedor es el de M61: de 172 a 174 GeV con sus productos exactos. El medido es 172,6. *No es una prueba fuerte:* con un acoplo grande casi todo sale cerca de ahí.
+
+**La pareja suelta de M62 puede pesar.** Ninguna carga lo prohíbe, y eso es exacto. El primer producto que le da masa lleva diez valores, y saldría entre 6 · 10¹¹ y 8 · 10¹⁵ GeV (*estimación, con coeficiente 1*). **La reserva:** ese producto tiene un gemelo del mismo tamaño. Si sus coeficientes son opuestos, se anulan. *Se está calculando (`core-ratio62`), sin conclusiones.*
+
+**Decisión, provisional: el orden sigue siendo M1, M56, M62 y M61.** Medidas reproducidas sin elegirlas: ninguna.
+
+**7. Lo que no ha salido.**
+
+- **«Una sola velocidad» no se puede demostrar en general.** Sale si una mitad del gravitón es una vibración de posición y nada más. *En el otro caso queda abierto, y se pone a mano.*
+- **El camino corto al 4 cuenta dimensiones disfrazadas (R15800 a R15807).** *Números por código, argumento a mano.* Con más de 4 dimensiones, una fuerza se reparte y se apaga al alejarse de la cuerda. A la partícula W le faltarían 16 potencias de diez en 5 dimensiones, 33 en 6 y 67 en 8. Es muy firme. *Pero sale igual con la luz y un electrón:* mide cómo se reparte una fuerza, que es contar dimensiones. Se queda como control del «no 8» y no da ni el 26 ni el 10.
+
+- **El calor de la cuerda no da el 1/6 (R15980 a R15987).** *Casi todo de libro, comprobado por código; un autor.* Cuántas cuerdas pesadas hay de cada masa depende solo del 24, del 12 y de cuántas dimensiones grandes hay. Da igual el interior, las familias o la supersimetría. **1 y 1/2 dicen cuánto cabe en un lado; 1/6 dice qué partículas ligeras hay.** *No son tres números de la misma clase.* Tampoco es otro camino al 24 y al 12.
+
+**8. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| todas las vibraciones corren igual, y se deduce | se pone a mano; se deduce solo en un caso |
+| el tirón regular de la condición 2, sin mirar en M50-26 | se cumple por un argumento general, sin calcularlo |
+| la regla de los compañeros vale en 4 y en 8 dimensiones | en todas desde 4, y el tope 10 no la usa |
+| la suma con las masas en M50 depende de un dato de memoria | demostrada, con un corte que es de Astra |
+| el control del «no 8» es «mano + protón» | es el camino corto |
+| M1 va primera por lo que ya cumple | se apoyaba en casillas supuestas; sigue en su sitio solo de forma provisional |
+
+**Qué viene.** El cimiento primero. En marcha y sin conclusiones: `core-proof`, la ley entera escrita como una sola prueba que se pueda leer de una sentada, pensada para que la ataque otro modelo. Después, `core-ratio62`, el cociente que decide la pareja de M62.
+
 ## 31 de diciembre de 2026 (octava entrada) · Los hechos de los quarks no llevan el 4 escondido. Y una máquina sigue la ley de hoy
+
+> **Correcciones, 31 de diciembre, novena entrada.** El tirón suave de M50-26 se cumple por un argumento general, sin calcularlo. `core-rows`, `core-review25`, `core-far`, `core-best2`, `core-pair62`, `core-regular` y `core-review26` están integrados. Las condiciones 2, 4 y 11 de la ley piden ya más.
 
 **1. ¿Hacíamos trampa? (R15680 a R15688, R15760 a R15767).** *Los signos, exactos por código; las medidas, de fuentes publicadas, varias solo por el resumen; el resto a mano. Dos lectores de nuestra misma línea.*
 

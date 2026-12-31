@@ -181,6 +181,7 @@ Dos puntos por plano, uno por cada uno de sus dos Higgs. El orden depende del pu
 - F = 0 solo a tres campos. En los puntos quedan muchas parejas ligeras a primer orden: en el de tres valores no las he hecho pesar.
 - Sin paridad del protón. Los puntos pueden permitir u d d o Q d L.
 - La regla exacta del lado derecho solo está comprobada en la cuerda 17. No arranca en 0, 19 y 22 (en 1 a 5 no la he probado). En los puntos de plano de 23 y 24 quitaría 19 de 44 y 17 de 39 términos de masa: *esos dos necesitan rehacerse con ella*.
+- **Corrección, 31 de diciembre de 2026 ([build-btau](build-btau.md)):** en 23 y 24 esa regla no era válida (sus estados no son mutuamente locales). La buena quita 1 o 2 términos por punto, no 19 ni 17.
 - «Tabla buena» quiere decir cero a primer orden entre los estados ligeros, que incluyen parejas de más. Un cero ahí es seguro; los unos son como mucho.
 - Las cuerdas 17, 19 y 22 parecen la misma con los planos renombrados. Contar 11 puede ser contar de más.
 - «No existe en esta forma» no excluye soluciones con cancelaciones.

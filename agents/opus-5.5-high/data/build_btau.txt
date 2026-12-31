@@ -1,0 +1,558 @@
+# need
+m_S 1e+06 central              tan b  1.410 Higgs off +0.0 top  179.8 M 4.79e+17 | y_t 0.9084 y_b 0.00999 y_tau 0.01324 | y_b/y_tau 0.7542 (+0.0%)  y_t/y_b 91 y_t/y_tau 69 y_b/g 0.01555 y_tau/g 0.02062
+m_S 1e+06 m_b + 0.006          tan b  1.410 Higgs off +0.0 top  179.8 M 4.79e+17 | y_t 0.9084 y_b 0.01001 y_tau 0.01324 | y_b/y_tau 0.7555 (+0.2%)  y_t/y_b 91 y_t/y_tau 69 y_b/g 0.01558 y_tau/g 0.02062
+m_S 1e+06 alpha_s + 0.0009     tan b  1.410 Higgs off +0.0 top  180.3 M 4.79e+17 | y_t 0.9088 y_b 0.00991 y_tau 0.01325 | y_b/y_tau 0.7477 (-0.9%)  y_t/y_b 92 y_t/y_tau 69 y_b/g 0.01541 y_tau/g 0.02061
+m_S 1e+06 alpha_s - 0.0009     tan b  1.410 Higgs off +0.0 top  179.3 M 4.78e+17 | y_t 0.9079 y_b 0.01007 y_tau 0.01324 | y_b/y_tau 0.7607 (+0.9%)  y_t/y_b 90 y_t/y_tau 69 y_b/g 0.01569 y_tau/g 0.02063
+m_S 1e+06 tan b = 1.5 fixed    tan b  1.500 Higgs off +0.0 top  182.1 M 4.79e+17 | y_t 0.9085 y_b 0.01045 y_tau 0.01386 | y_b/y_tau 0.7539 (-0.0%)  y_t/y_b 87 y_t/y_tau 66 y_b/g 0.01626 y_tau/g 0.02157
+m_S 1e+06 tan b = 3 fixed      tan b  3.000 Higgs off +0.0 top  197.7 M 4.79e+17 | y_t 0.9090 y_b 0.01871 y_tau 0.02491 | y_b/y_tau 0.7510 (-0.4%)  y_t/y_b 49 y_t/y_tau 36 y_b/g 0.02910 y_tau/g 0.03876
+m_S 1e+06 tan b = 10 fixed     tan b 10.000 Higgs off +0.0 top  203.3 M 4.79e+17 | y_t 0.9092 y_b 0.06036 y_tau 0.08064 | y_b/y_tau 0.7486 (-0.8%)  y_t/y_b 15 y_t/y_tau 11 y_b/g 0.09389 y_tau/g 0.12543
+m_S 1e+06 string scale / 3     tan b  1.410 Higgs off +0.0 top  180.1 M 1.23e+17 | y_t 0.9110 y_b 0.01026 y_tau 0.01350 | y_b/y_tau 0.7597 (+0.7%)  y_t/y_b 89 y_t/y_tau 67 y_b/g 0.01592 y_tau/g 0.02095
+   superpartner threshold of the bottom, all masses equal: 0.0079 tan b = 0.011 of y_b at most
+m_S 1e+08 central              tan b  1.109 Higgs off +0.0 top  175.6 M 4.56e+17 | y_t 0.8652 y_b 0.00868 y_tau 0.01211 | y_b/y_tau 0.7166 (+0.0%)  y_t/y_b 100 y_t/y_tau 71 y_b/g 0.01418 y_tau/g 0.01979
+m_S 1e+08 m_b + 0.006          tan b  1.109 Higgs off +0.0 top  175.6 M 4.56e+17 | y_t 0.8652 y_b 0.00869 y_tau 0.01211 | y_b/y_tau 0.7178 (+0.2%)  y_t/y_b 100 y_t/y_tau 71 y_b/g 0.01420 y_tau/g 0.01979
+m_S 1e+08 alpha_s + 0.0009     tan b  1.109 Higgs off +0.0 top  176.1 M 4.56e+17 | y_t 0.8656 y_b 0.00860 y_tau 0.01211 | y_b/y_tau 0.7104 (-0.9%)  y_t/y_b 101 y_t/y_tau 71 y_b/g 0.01406 y_tau/g 0.01979
+m_S 1e+08 alpha_s - 0.0009     tan b  1.109 Higgs off +0.0 top  175.1 M 4.56e+17 | y_t 0.8648 y_b 0.00875 y_tau 0.01210 | y_b/y_tau 0.7228 (+0.9%)  y_t/y_b 99 y_t/y_tau 71 y_b/g 0.01431 y_tau/g 0.01979
+m_S 1e+08 tan b = 1.5 fixed    tan b  1.500 Higgs off +0.0 top  187.4 M 4.56e+17 | y_t 0.8656 y_b 0.01068 y_tau 0.01500 | y_b/y_tau 0.7119 (-0.6%)  y_t/y_b 81 y_t/y_tau 58 y_b/g 0.01744 y_tau/g 0.02450
+m_S 1e+08 tan b = 3 fixed      tan b  3.000 Higgs off +0.0 top  200.8 M 4.56e+17 | y_t 0.8660 y_b 0.01920 y_tau 0.02724 | y_b/y_tau 0.7048 (-1.6%)  y_t/y_b 45 y_t/y_tau 32 y_b/g 0.03135 y_tau/g 0.04448
+m_S 1e+08 tan b = 10 fixed     tan b 10.000 Higgs off +0.0 top  205.6 M 4.56e+17 | y_t 0.8661 y_b 0.06193 y_tau 0.08839 | y_b/y_tau 0.7007 (-2.2%)  y_t/y_b 14 y_t/y_tau 10 y_b/g 0.10112 y_tau/g 0.14432
+m_S 1e+08 string scale / 3     tan b  1.109 Higgs off +0.0 top  176.0 M 1.23e+17 | y_t 0.8675 y_b 0.00888 y_tau 0.01232 | y_b/y_tau 0.7209 (+0.6%)  y_t/y_b 98 y_t/y_tau 70 y_b/g 0.01447 y_tau/g 0.02008
+   superpartner threshold of the bottom, all masses equal: 0.0065 tan b = 0.007 of y_b at most
+
+# mass
+m_S 3e+03 tan b 3.38: needed ratio 0.808; ratio 1 -> m_b(m_b) = 5.01 GeV; ratio 1/2 -> m_b(m_b) = 2.81 GeV; ratio 1/3 -> m_b(m_b) = 2.02 GeV (measured 4.186)
+m_S 1e+06 tan b 1.41: needed ratio 0.754; ratio 1 -> m_b(m_b) = 5.32 GeV; ratio 1/2 -> m_b(m_b) = 2.97 GeV; ratio 1/3 -> m_b(m_b) = 2.13 GeV (measured 4.186)
+m_S 1e+08 tan b 1.11: needed ratio 0.717; ratio 1 -> m_b(m_b) = 5.56 GeV; ratio 1/2 -> m_b(m_b) = 3.10 GeV; ratio 1/3 -> m_b(m_b) = 2.22 GeV (measured 4.186)
+
+# share
+string 17 {'pairs of masses, both with three-value terms': 84125, 'same values (0 free sizes)': 642, 'two values shared at best (1 free size)': 37721, 'at most one shared (2 or 3 free sizes)': 45762} ; seconds 3
+      Hd U(plane 0)/1 Q U(plane 1)/1 d U(plane 2)/1 | L U(plane 2)/1 e U(plane 1)/1 ; terms with three values 828
+      Hd U(plane 0)/1 Q U(plane 1)/1 d U(plane 2)/1 | L U(plane 1)/1 e U(plane 2)/1 ; terms with three values 828
+      Hd U(plane 0)/1 Q U(plane 0)/1 d U(plane 0)/1 | L U(plane 2)/1 e U(plane 1)/1 ; terms with three values 828
+      Hd U(plane 0)/1 Q U(plane 0)/1 d U(plane 0)/1 | L U(plane 1)/1 e U(plane 2)/1 ; terms with three values 828
+      Hd U(plane 2)/1 Q U(plane 2)/1 d U(plane 2)/1 | L U(plane 0)/1 e U(plane 1)/1 ; terms with three values 828
+      Hd U(plane 2)/1 Q U(plane 2)/1 d U(plane 2)/1 | L U(plane 1)/1 e U(plane 0)/1 ; terms with three values 828
+      Hd U(plane 2)/1 Q U(plane 0)/1 d U(plane 1)/1 | L U(plane 0)/1 e U(plane 1)/1 ; terms with three values 828
+      Hd U(plane 2)/1 Q U(plane 0)/1 d U(plane 1)/1 | L U(plane 1)/1 e U(plane 0)/1 ; terms with three values 828
+      Hd U(plane 1)/1 Q U(plane 2)/1 d U(plane 0)/1 | L U(plane 0)/1 e U(plane 2)/1 ; terms with three values 828
+      Hd U(plane 1)/1 Q U(plane 2)/1 d U(plane 0)/1 | L U(plane 2)/1 e U(plane 0)/1 ; terms with three values 828
+      Hd U(plane 1)/1 Q U(plane 2)/1 d U(plane 0)/1 | L wt/1+2 e wt/1+2 ; terms with three values 828
+      Hd U(plane 1)/1 Q U(plane 1)/1 d U(plane 1)/1 | L U(plane 0)/1 e U(plane 2)/1 ; terms with three values 828
+string 23 {'pairs of masses, both with three-value terms': 36960, 'same values (0 free sizes)': 810, 'two values shared at best (1 free size)': 20100, 'at most one shared (2 or 3 free sizes)': 16050} ; seconds 5
+      Hd t/1 Q U(plane 2)/1 d t/1 | L U(plane 0)/1 e t/1 ; terms with three values 4110
+      Hd t/1 Q U(plane 2)/1 d t/1 | L t/1 e U(plane 0)/1 ; terms with three values 4110
+      Hd t/1 Q U(plane 1)/1 d t/1 | L U(plane 2)/1 e t/1 ; terms with three values 4110
+      Hd t/1 Q U(plane 1)/1 d t/1 | L t/1 e U(plane 2)/1 ; terms with three values 4110
+      Hd t/1 Q U(plane 0)/1 d t/1 | L U(plane 1)/1 e t/1 ; terms with three values 4110
+      Hd t/1 Q U(plane 0)/1 d t/1 | L t/1 e U(plane 1)/1 ; terms with three values 4110
+      Hd U(plane 0)/1 Q U(plane 1)/1 d t/1 | L U(plane 2)/1 e t/1 ; terms with three values 1650
+      Hd U(plane 0)/1 Q U(plane 1)/1 d t/1 | L t/1 e U(plane 2)/1 ; terms with three values 1650
+      Hd U(plane 0)/1 Q U(plane 0)/1 d t/1 | L U(plane 1)/1 e t/1 ; terms with three values 1650
+      Hd U(plane 0)/1 Q U(plane 0)/1 d t/1 | L t/1 e U(plane 1)/1 ; terms with three values 1650
+      Hd U(plane 2)/1 Q U(plane 2)/1 d t/1 | L U(plane 0)/1 e t/1 ; terms with three values 1650
+      Hd U(plane 2)/1 Q U(plane 2)/1 d t/1 | L t/1 e U(plane 0)/1 ; terms with three values 1650
+string 0 {'pairs of masses, both with three-value terms': 77184, 'same values (0 free sizes)': 839, 'two values shared at best (1 free size)': 28677, 'at most one shared (2 or 3 free sizes)': 47668} ; seconds 1
+      Hd U(plane 0)/1 Q U(plane 1)/1 d U(plane 2)/1 | L U(plane 2)/1 e U(plane 1)/1 ; terms with three values 152
+      Hd U(plane 0)/1 Q U(plane 1)/1 d U(plane 2)/1 | L U(plane 1)/1 e U(plane 2)/1 ; terms with three values 152
+      Hd U(plane 0)/1 Q U(plane 0)/1 d U(plane 0)/1 | L U(plane 2)/1 e U(plane 1)/1 ; terms with three values 152
+      Hd U(plane 0)/1 Q U(plane 0)/1 d U(plane 0)/1 | L U(plane 1)/1 e U(plane 2)/1 ; terms with three values 152
+      Hd U(plane 2)/1 Q U(plane 2)/1 d U(plane 2)/1 | L U(plane 0)/1 e U(plane 1)/1 ; terms with three values 152
+      Hd U(plane 2)/1 Q U(plane 2)/1 d U(plane 2)/1 | L U(plane 1)/1 e U(plane 0)/1 ; terms with three values 152
+      Hd U(plane 2)/1 Q U(plane 2)/1 d U(plane 2)/1 | L wtt/1+2 e wtt/1+2 ; terms with three values 152
+      Hd U(plane 2)/1 Q U(plane 0)/1 d U(plane 1)/1 | L U(plane 0)/1 e U(plane 1)/1 ; terms with three values 152
+      Hd U(plane 2)/1 Q U(plane 0)/1 d U(plane 1)/1 | L U(plane 1)/1 e U(plane 0)/1 ; terms with three values 152
+      Hd U(plane 2)/1 Q U(plane 0)/1 d U(plane 1)/1 | L wtt/1+2 e wtt/1+2 ; terms with three values 152
+      Hd U(plane 1)/1 Q U(plane 2)/1 d U(plane 0)/1 | L U(plane 0)/1 e U(plane 2)/1 ; terms with three values 152
+      Hd U(plane 1)/1 Q U(plane 2)/1 d U(plane 0)/1 | L U(plane 2)/1 e U(plane 0)/1 ; terms with three values 152
+string 1 {'pairs of masses, both with three-value terms': 70533, 'same values (0 free sizes)': 537, 'two values shared at best (1 free size)': 22622, 'at most one shared (2 or 3 free sizes)': 47374} ; seconds 1
+      Hd U(plane 0)/1 Q U(plane 1)/1 d U(plane 2)/1 | L U(plane 2)/1 e U(plane 1)/1 ; terms with three values 178
+      Hd U(plane 0)/1 Q U(plane 1)/1 d U(plane 2)/1 | L U(plane 1)/1 e U(plane 2)/1 ; terms with three values 178
+      Hd U(plane 0)/1 Q U(plane 1)/1 d U(plane 2)/1 | L w/1+2 e w/1+2 ; terms with three values 178
+      Hd U(plane 0)/1 Q U(plane 0)/1 d U(plane 0)/1 | L U(plane 2)/1 e U(plane 1)/1 ; terms with three values 178
+      Hd U(plane 0)/1 Q U(plane 0)/1 d U(plane 0)/1 | L U(plane 1)/1 e U(plane 2)/1 ; terms with three values 178
+      Hd U(plane 0)/1 Q U(plane 0)/1 d U(plane 0)/1 | L w/1+2 e w/1+2 ; terms with three values 178
+      Hd U(plane 2)/1 Q U(plane 2)/1 d U(plane 2)/1 | L U(plane 0)/1 e U(plane 1)/1 ; terms with three values 178
+      Hd U(plane 2)/1 Q U(plane 2)/1 d U(plane 2)/1 | L U(plane 1)/1 e U(plane 0)/1 ; terms with three values 178
+      Hd U(plane 2)/1 Q U(plane 0)/1 d U(plane 1)/1 | L U(plane 0)/1 e U(plane 1)/1 ; terms with three values 178
+      Hd U(plane 2)/1 Q U(plane 0)/1 d U(plane 1)/1 | L U(plane 1)/1 e U(plane 0)/1 ; terms with three values 178
+      Hd U(plane 1)/1 Q U(plane 2)/1 d U(plane 0)/1 | L U(plane 0)/1 e U(plane 2)/1 ; terms with three values 178
+      Hd U(plane 1)/1 Q U(plane 2)/1 d U(plane 0)/1 | L U(plane 2)/1 e U(plane 0)/1 ; terms with three values 178
+
+# rule
+string 17 states 450 {('new keeps', 'old keeps', 'other'): 912, ('new keeps', 'old keeps', 'ttt'): 30, ('new removes', 'old removes', 'ttt'): 12} ; seconds 1
+string 23 states 486 {('new keeps', 'old keeps', 'other'): 612, ('new removes', 'old removes', 'ttt'): 171, ('new keeps', 'old keeps', 'ttt'): 369, ('new keeps', 'old removes', 'other'): 243} ; seconds 1
+string 24 states 486 {('new keeps', 'old keeps', 'other'): 612, ('new removes', 'old removes', 'ttt'): 171, ('new keeps', 'old keeps', 'ttt'): 369, ('new keeps', 'old removes', 'other'): 243} ; seconds 1
+string 0 states 450 {('new keeps', 'old rule fails', 'other'): 912, ('new keeps', 'old rule fails', 'ttt'): 30, ('new removes', 'old rule fails', 'ttt'): 12} ; seconds 1
+string 1 states 450 {('new keeps', 'old rule fails', 'other'): 912, ('new keeps', 'old rule fails', 'ttt'): 30, ('new removes', 'old rule fails', 'ttt'): 12} ; seconds 1
+string 2 states 450 {('new keeps', 'old keeps', 'other'): 912, ('new keeps', 'old keeps', 'ttt'): 30, ('new removes', 'old removes', 'ttt'): 12} ; seconds 1
+string 3 states 450 {('new keeps', 'old rule fails', 'other'): 912, ('new keeps', 'old rule fails', 'ttt'): 30, ('new removes', 'old rule fails', 'ttt'): 12} ; seconds 1
+string 4 states 450 {('new keeps', 'old rule fails', 'other'): 912, ('new keeps', 'old rule fails', 'ttt'): 30, ('new removes', 'old rule fails', 'ttt'): 12} ; seconds 1
+string 5 states 450 {('new keeps', 'old keeps', 'other'): 912, ('new keeps', 'old keeps', 'ttt'): 30, ('new removes', 'old removes', 'ttt'): 12} ; seconds 1
+string 19 states 450 {('new keeps', 'old rule fails', 'other'): 912, ('new keeps', 'old rule fails', 'ttt'): 30, ('new removes', 'old rule fails', 'ttt'): 12} ; seconds 1
+string 22 states 450 {('new keeps', 'old rule fails', 'other'): 912, ('new keeps', 'old rule fails', 'ttt'): 30, ('new removes', 'old rule fails', 'ttt'): 12} ; seconds 1
+
+real	0m13.420s
+user	0m13.216s
+sys	0m0.120s
+
+# checks
+string 17 states 450 ; vertices mutually local, error 1e-14
+terms {(4, 'rule allows', 'not zero'): 1039, (4, 'rule forbids', 'zero'): 64}
+largest relative difference between orders 0.0e+00 ; sizes N [((4, 4.4705), 1039)]
+
+# every (lines without a shared exact set left out)
+string 17 ; seconds 4
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 12
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd U : 4
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd w : 1
+     right phases can agree | first-order mass: bottom, tau False False : 240
+     right phases can agree | first-order mass: bottom, tau True True : 15
+     right phases never agree | first-order mass: bottom, tau False False : 530
+     right phases never agree | first-order mass: bottom, tau False True : 14
+string 23 ; seconds 5
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 36
+     right phases can agree | first-order mass: bottom, tau False False : 204
+     right phases can agree | first-order mass: bottom, tau True True : 12
+     right phases never agree | first-order mass: bottom, tau False False : 960
+     right phases never agree | first-order mass: bottom, tau False True : 12
+string 24 ; seconds 5
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 36
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 18
+     right phases can agree | first-order mass: bottom, tau False False : 306
+     right phases can agree | first-order mass: bottom, tau True True : 18
+     right phases never agree | first-order mass: bottom, tau False False : 1170
+     right phases never agree | first-order mass: bottom, tau False True : 18
+string 0 ; seconds 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 12
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd U : 5
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd w : 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU UU Hd w : 24
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU ww Hd w : 6
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns Uw wU Hd t : 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns Uw wU Hd w : 1
+     right phases can agree | first-order mass: bottom, tau False False : 330
+     right phases can agree | first-order mass: bottom, tau True True : 15
+     right phases never agree | first-order mass: bottom, tau False False : 722
+     right phases never agree | first-order mass: bottom, tau False True : 14
+string 1 ; seconds 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 12
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd U : 4
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd w : 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU ww Hd w : 2
+     right phases can agree | first-order mass: bottom, tau False False : 315
+     right phases can agree | first-order mass: bottom, tau True True : 15
+     right phases never agree | first-order mass: bottom, tau False False : 690
+     right phases never agree | first-order mass: bottom, tau False True : 14
+string 2 ; seconds 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 12
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd U : 5
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd w : 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU UU Hd w : 24
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU ww Hd w : 6
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns Uw wU Hd t : 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns Uw wU Hd w : 1
+     right phases can agree | first-order mass: bottom, tau False False : 330
+     right phases can agree | first-order mass: bottom, tau True True : 15
+     right phases never agree | first-order mass: bottom, tau False False : 722
+     right phases never agree | first-order mass: bottom, tau False True : 14
+string 3 ; seconds 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 12
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd U : 4
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd w : 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU ww Hd w : 2
+     right phases can agree | first-order mass: bottom, tau False False : 315
+     right phases can agree | first-order mass: bottom, tau True True : 15
+     right phases never agree | first-order mass: bottom, tau False False : 690
+     right phases never agree | first-order mass: bottom, tau False True : 14
+string 4 ; seconds 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 12
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd U : 5
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd w : 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU UU Hd w : 24
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU ww Hd w : 6
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns Uw wU Hd t : 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns Uw wU Hd w : 1
+     right phases can agree | first-order mass: bottom, tau False False : 330
+     right phases can agree | first-order mass: bottom, tau True True : 15
+     right phases never agree | first-order mass: bottom, tau False False : 722
+     right phases never agree | first-order mass: bottom, tau False True : 14
+string 5 ; seconds 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 12
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd U : 4
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd w : 1
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set True ; same planes and turns UU ww Hd w : 2
+     right phases can agree | first-order mass: bottom, tau False False : 315
+     right phases can agree | first-order mass: bottom, tau True True : 15
+     right phases never agree | first-order mass: bottom, tau False False : 690
+     right phases never agree | first-order mass: bottom, tau False True : 14
+string 19 ; seconds 3
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 12
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd U : 4
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd w : 1
+     right phases can agree | first-order mass: bottom, tau False False : 240
+     right phases can agree | first-order mass: bottom, tau True True : 15
+     right phases never agree | first-order mass: bottom, tau False False : 530
+     right phases never agree | first-order mass: bottom, tau False True : 14
+string 22 ; seconds 3
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd t : 12
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU UU Hd w : 8
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns UU ww Hd t : 2
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd U : 4
+         of those that can agree and are not first order: sets of three by charges some ; exact for bottom, tau, both True True True ; both, without cubic terms inside the set False ; same planes and turns Uw wU Hd w : 1
+     right phases can agree | first-order mass: bottom, tau False False : 240
+     right phases can agree | first-order mass: bottom, tau True True : 15
+     right phases never agree | first-order mass: bottom, tau False False : 530
+     right phases never agree | first-order mass: bottom, tau False True : 14
+
+# pure, string 17, 600000 points
+string 17 ; shared exact sets of three, counted with their pair 108 ; with a cubic term inside 8 ; seconds 3
+   integrand 0 : N3 = 14.76 0.07 (value, error); margin 0.667 terms 1 ; seconds 11
+   integrand 1 : N3 = 29.69 0.06 (value, error); margin 0.667 terms 1 ; seconds 18
+   integrand 2 : N3 = 44.55 0.09 (value, error); margin 0.333 terms 1 ; seconds 26
+   integrand 3 : N3 = 15.09 0.06 (value, error); margin 0.333 terms 1 ; seconds 36
+   integrand 4 : N3 = 44.79 0.11 (value, error); margin 0.667 terms 1 ; seconds 43
+    top Higgs U(plane 0)/1, Hd U(plane 0)/1, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'ratio 0.497': 8}
+    top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'same integrand: ratio 1': 8}
+    top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'same integrand: ratio 1': 8}
+    top Higgs U(plane 1)/1, Hd t/1, tau wt/1+2 wt/1+2, d U(plane 0)/1 {'same integrand: ratio 1': 8}
+    top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'same integrand: ratio 1': 8}
+    top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'same integrand: ratio 1': 8}
+    top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'same integrand: ratio 1': 8}
+    top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'same integrand: ratio 1': 8}
+    top Higgs U(plane 0)/1, Hd w/1+2, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'same integrand: ratio 1': 4}
+    top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 0.330': 8}
+    top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 0.330': 8}
+    top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 0.330': 8}
+    top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 0.330': 8}
+
+real	0m46.429s
+user	0m40.445s
+sys	0m2.773s
+
+# pure, strings 0-5, 17, 19
+string 0 ; shared exact sets of three, counted with their pair 62 ; with a cubic term inside 5 ; seconds 0
+   integrand 1 : N3 = 14.82 0.23 (value, error); margin 0.667 terms 1 ; seconds 2
+   integrand 2 : N3 = 29.6 0.09 (value, error); margin 0.667 terms 1 ; seconds 3
+   integrand 3 : N3 = 44.9 0.13 (value, error); margin 0.333 terms 1 ; seconds 5
+   integrand 4 : N3 = 44.99 0.14 (value, error); margin 0.667 terms 1 ; seconds 7
+   integrand 5 : N3 = 15.16 0.12 (value, error); margin 0.333 terms 1 ; seconds 10
+   integrand 6 : N3 = 44.93 0.15 (value, error); margin 0.667 terms 1 ; seconds 12
+  string 0 all together: {'ratio 0.50': 2, 'zero for both': 2, 'ratio 1, same integrand': 39, 'zero for tau': 6, 'ratio 0.33': 8} ; seconds 12
+       top Higgs U(plane 1)/1, Hd U(plane 1)/1, tau wtt/1+2 U(plane 2)/2, d wtt/1+2 {'ratio 0.50': 2}
+       top Higgs U(plane 1)/1, Hd t/2, tau wtt/1+2 U(plane 2)/2, d wtt/1+2 {'zero for both': 1}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau wtt/1+2 wtt/1+2, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd w/1+2, tau wtt/1+2 U(plane 2)/2, d wtt/1+2 {'zero for both': 1}
+       top Higgs U(plane 1)/1, Hd wt/1+2, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 1)/1, Hd wt/1+2, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 2)/1, Hd wt/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 2)/1, Hd wt/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 2)/1, Hd wt/1+2, tau wtt/1+2 wtt/1+2, d U(plane 1)/1 {'zero for tau': 6}
+       top Higgs U(plane 1)/1, Hd wt/1+2, tau wtt/1+2 U(plane 2)/2, d wtt/1+2 {'ratio 1, same integrand': 1}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 0.33': 2}
+string 1 ; shared exact sets of three, counted with their pair 65 ; with a cubic term inside 10 ; seconds 1
+  string 1 all together: {'ratio 0.50': 2, 'ratio 1, same integrand': 31, 'zero for tau': 4, 'ratio 0.33': 8} ; seconds 4
+       top Higgs U(plane 2)/1, Hd U(plane 2)/1, tau w/1+2 U(plane 0)/2, d w/1+2 {'ratio 0.50': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau w/1+2 w/1+2, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd w/1+2, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 1)/1, Hd w/1+2, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 0)/1, Hd w/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 0)/1, Hd w/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 0)/1, Hd w/1+2, tau w/1+2 w/1+2, d U(plane 2)/1 {'zero for tau': 4}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 2)/1, Hd wtt/1+2, tau w/1+2 U(plane 0)/2, d w/1+2 {'ratio 1, same integrand': 1}
+string 2 ; shared exact sets of three, counted with their pair 62 ; with a cubic term inside 5 ; seconds 1
+  string 2 all together: {'ratio 0.50': 2, 'zero for both': 2, 'ratio 1, same integrand': 39, 'zero for tau': 6, 'ratio 0.33': 8} ; seconds 4
+       top Higgs U(plane 0)/1, Hd U(plane 0)/1, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'ratio 0.50': 2}
+       top Higgs U(plane 0)/1, Hd t/2, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'zero for both': 1}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau wt/1+2 wt/1+2, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd w/1+2, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 1)/1, Hd w/1+2, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 1)/1, Hd w/1+2, tau wt/1+2 wt/1+2, d U(plane 0)/1 {'zero for tau': 6}
+       top Higgs U(plane 0)/1, Hd w/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 0)/1, Hd w/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 0)/1, Hd w/1+2, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'ratio 1, same integrand': 1}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 0)/1, Hd wtt/1+2, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'zero for both': 1}
+string 3 ; shared exact sets of three, counted with their pair 65 ; with a cubic term inside 10 ; seconds 0
+  string 3 all together: {'ratio 0.50': 2, 'ratio 1, same integrand': 31, 'ratio 0.33': 8, 'zero for tau': 4} ; seconds 4
+       top Higgs U(plane 1)/1, Hd U(plane 1)/1, tau wtt/1+2 U(plane 2)/2, d wtt/1+2 {'ratio 0.50': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau wtt/1+2 wtt/1+2, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd wt/1+2, tau wtt/1+2 U(plane 2)/2, d wtt/1+2 {'ratio 1, same integrand': 1}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 0)/1, Hd wtt/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 0)/1, Hd wtt/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd wtt/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd wtt/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd wtt/1+2, tau wtt/1+2 wtt/1+2, d U(plane 1)/1 {'zero for tau': 4}
+string 4 ; shared exact sets of three, counted with their pair 62 ; with a cubic term inside 5 ; seconds 0
+  string 4 all together: {'ratio 0.50': 2, 'zero for both': 2, 'ratio 1, same integrand': 39, 'ratio 0.33': 8, 'zero for tau': 6} ; seconds 5
+       top Higgs U(plane 2)/1, Hd U(plane 2)/1, tau w/1+2 U(plane 0)/2, d w/1+2 {'ratio 0.50': 2}
+       top Higgs U(plane 2)/1, Hd t/2, tau w/1+2 U(plane 0)/2, d w/1+2 {'zero for both': 1}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau w/1+2 w/1+2, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 2)/1, Hd wt/1+2, tau w/1+2 U(plane 0)/2, d w/1+2 {'zero for both': 1}
+       top Higgs U(plane 0)/1, Hd wtt/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 0)/1, Hd wtt/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 0)/1, Hd wtt/1+2, tau w/1+2 w/1+2, d U(plane 2)/1 {'zero for tau': 6}
+       top Higgs U(plane 2)/1, Hd wtt/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 2)/1, Hd wtt/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 6}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 2)/1, Hd wtt/1+2, tau w/1+2 U(plane 0)/2, d w/1+2 {'ratio 1, same integrand': 1}
+string 5 ; shared exact sets of three, counted with their pair 65 ; with a cubic term inside 10 ; seconds 1
+  string 5 all together: {'ratio 0.50': 2, 'ratio 1, same integrand': 31, 'ratio 0.33': 8, 'zero for tau': 4} ; seconds 4
+       top Higgs U(plane 0)/1, Hd U(plane 0)/1, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'ratio 0.50': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 1)/1, Hd t/1, tau wt/1+2 wt/1+2, d U(plane 0)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd w/1+2, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'ratio 1, same integrand': 1}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 1)/1, Hd wt/1+2, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 1)/1, Hd wt/1+2, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 1)/1, Hd wt/1+2, tau wt/1+2 wt/1+2, d U(plane 0)/1 {'zero for tau': 4}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 0.33': 2}
+       top Higgs U(plane 2)/1, Hd wt/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd wt/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 4}
+string 17 ; shared exact sets of three, counted with their pair 108 ; with a cubic term inside 8 ; seconds 3
+  string 17 all together: {'ratio 0.50': 4, 'ratio 1, same integrand': 30, 'ratio 0.33': 16} ; seconds 7
+       top Higgs U(plane 0)/1, Hd U(plane 0)/1, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'ratio 0.50': 4}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 1)/1, Hd t/1, tau wt/1+2 wt/1+2, d U(plane 0)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 0)/1, Hd w/1+2, tau wt/1+2 U(plane 1)/2, d wt/1+2 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 0.33': 4}
+       top Higgs U(plane 2)/1, Hd w/1+2, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 0.33': 4}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 0.33': 4}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 0.33': 4}
+string 19 ; shared exact sets of three, counted with their pair 108 ; with a cubic term inside 8 ; seconds 3
+  string 19 all together: {'ratio 0.50': 4, 'ratio 1, same integrand': 30, 'ratio 0.33': 16} ; seconds 6
+
+real	0m59.084s
+user	0m50.825s
+sys	0m4.902s
+
+# pure, 22
+string 22 ; shared exact sets of three, counted with their pair 108 ; with a cubic term inside 8 ; seconds 3
+   integrand 1 : N3 = 14.47 0.15 (value, error); margin 0.667 terms 1 ; seconds 3
+   integrand 2 : N3 = 29.78 0.38 (value, error); margin 0.667 terms 1 ; seconds 4
+   integrand 3 : N3 = 45.14 0.45 (value, error); margin 0.333 terms 1 ; seconds 5
+   integrand 4 : N3 = 15.46 0.46 (value, error); margin 0.333 terms 1 ; seconds 8
+   integrand 5 : N3 = 44.18 0.28 (value, error); margin 0.667 terms 1 ; seconds 8
+  string 22 all together: {'ratio 0.49': 4, 'ratio 1, same integrand': 30, 'ratio 0.33': 16} ; seconds 9
+       top Higgs U(plane 1)/1, Hd U(plane 1)/1, tau wtt/1+2 U(plane 2)/2, d wtt/1+2 {'ratio 0.49': 4}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd t/1, tau wtt/1+2 wtt/1+2, d U(plane 1)/1 {'ratio 1, same integrand': 4}
+       top Higgs U(plane 1)/1, Hd wt/1+2, tau wtt/1+2 U(plane 2)/2, d wtt/1+2 {'ratio 1, same integrand': 2}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 0.33': 4}
+       top Higgs U(plane 0)/1, Hd wt/1+2, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 0.33': 4}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 0.33': 4}
+       top Higgs U(plane 1)/1, Hd wtt/1+2, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 0.33': 4}
+
+# pure, 23 and 24
+string 23 ; shared exact sets of three, counted with their pair 1080 ; with a cubic term inside 0 ; seconds 5
+   integrand 1 : N3 = 44.9 0.13 (value, error); margin 0.333 terms 1 ; seconds 6
+  string 23 all together: {'ratio 1, same integrand': 72} ; seconds 12
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 12}
+string 24 ; shared exact sets of three, counted with their pair 1620 ; with a cubic term inside 0 ; seconds 5
+  string 24 all together: {'ratio 1, same integrand': 84, 'zero for tau': 24} ; seconds 11
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 0)/1 U(plane 2)/1, d U(plane 0)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 1)/1, Hd t/1, tau U(plane 2)/1 U(plane 0)/1, d U(plane 0)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 1)/1, Hd t/1, tau wt/1+2 wt/1+2, d U(plane 0)/1 {'ratio 1, same integrand': 4, 'zero for tau': 8}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 2)/1 U(plane 1)/1, d U(plane 2)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 0)/1, Hd t/1, tau U(plane 1)/1 U(plane 2)/1, d U(plane 2)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 0)/1, Hd t/1, tau w/1+2 w/1+2, d U(plane 2)/1 {'zero for tau': 8, 'ratio 1, same integrand': 4}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 0)/1 U(plane 1)/1, d U(plane 1)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 2)/1, Hd t/1, tau U(plane 1)/1 U(plane 0)/1, d U(plane 1)/1 {'ratio 1, same integrand': 12}
+       top Higgs U(plane 2)/1, Hd t/1, tau wtt/1+2 wtt/1+2, d U(plane 1)/1 {'zero for tau': 8, 'ratio 1, same integrand': 4}
+
+real	0m26.303s
+user	0m18.725s
+sys	0m4.628s
+
+# same, string 17, Hu in plane 1
+Hu U(plane 1)/1 Hd t/1 field 255 ; (d; L, e) with the same need 16 ; with a shared exact set of three 3 ; seconds 6
+    d U(plane 0)/1 58 | L U(plane 0)/1 36 e U(plane 2)/1 76 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+    d U(plane 0)/1 58 | L U(plane 2)/1 37 e U(plane 0)/1 75 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+    d U(plane 0)/1 58 | L wt/1+2 377 e wt/1+2 380 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+      POINT (58, 36, 76) (up, down, lepton) at first order (1, 0, 0) ; fields on 29 ; D 1e-16 ; light parts of d, L, e [1.0, 1.0, 1.0] ; sets on [(179, 208, 253)]
+      POINT (58, 37, 75) (up, down, lepton) at first order (1, 0, 0) ; fields on 31 ; D 1e-16 ; light parts of d, L, e [1.0, 1.0, 1.0] ; sets on [(179, 208, 253)]
+      POINT (58, 377, 380) (up, down, lepton) at first order (1, 0, 0) ; fields on 33 ; D 2e-16 ; light parts of d, L, e [1.0, 1.0, 1.0] ; sets on [(179, 208, 253)]
+Hu U(plane 1)/1 Hd t/1 field 260 ; (d; L, e) with the same need 16 ; with a shared exact set of three 3 ; seconds 8
+    d U(plane 0)/1 31 | L U(plane 0)/1 21 e U(plane 2)/1 76 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+    d U(plane 0)/1 31 | L U(plane 2)/1 22 e U(plane 0)/1 75 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+    d U(plane 0)/1 31 | L wt/1+2 377 e wt/1+2 331 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+      POINT (31, 21, 76) (up, down, lepton) at first order (1, 0, 0) ; fields on 34 ; D 1e-14 ; light parts of d, L, e [1.0, 1.0, 1.0] ; sets on [(179, 208, 253)]
+      POINT (31, 22, 75) (up, down, lepton) at first order (1, 0, 0) ; fields on 30 ; D 1e-16 ; light parts of d, L, e [1.0, 1.0, 1.0] ; sets on [(179, 207, 254)]
+      POINT (31, 377, 331) (up, down, lepton) at first order (1, 0, 0) ; fields on 34 ; D 3e-16 ; light parts of d, L, e [1.0, 1.0, 1.0] ; sets on [(179, 208, 253)]
+outcomes {'found': 6}
+
+# same ... alone
+Hu U(plane 1)/1 Hd t/1 field 255 ; (d; L, e) with the same need 16 ; with a shared exact set of three 3 ; seconds 6
+    d U(plane 0)/1 58 | L U(plane 0)/1 36 e U(plane 2)/1 76 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+    d U(plane 0)/1 58 | L U(plane 2)/1 37 e U(plane 0)/1 75 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+    d U(plane 0)/1 58 | L wt/1+2 377 e wt/1+2 380 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+      (58, 36, 76) impossible
+      (58, 37, 75) impossible
+      POINT (58, 377, 380) (up, down, lepton) at first order (1, 0, 0) ; fields on 33 ; D 3e-16 ; light parts of d, L, e [1.0, 1.0, 1.0] ; sets on [(179, 208, 253)]
+Hu U(plane 1)/1 Hd t/1 field 260 ; (d; L, e) with the same need 16 ; with a shared exact set of three 3 ; seconds 7
+    d U(plane 0)/1 31 | L U(plane 0)/1 21 e U(plane 2)/1 76 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+    d U(plane 0)/1 31 | L U(plane 2)/1 22 e U(plane 0)/1 75 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+    d U(plane 0)/1 31 | L wt/1+2 377 e wt/1+2 331 ; sets by charges, exact for the bottom, exact for both: 12 4 4 
+      (31, 21, 76) impossible
+      (31, 22, 75) impossible
+      POINT (31, 377, 331) (up, down, lepton) at first order (1, 0, 0) ; fields on 34 ; D 1e-16 ; light parts of d, L, e [1.0, 1.0, 1.0] ; sets on [(179, 208, 253)]
+outcomes {'impossible': 4, 'found': 2}
+
+real	0m13.920s
+user	0m12.951s
+sys	0m1.055s
+
+# place, first six points
+point 0: d U(plane 0)/1 58, L U(plane 0)/1 36, e U(plane 2)/1 76, Hd t/1 255; fields on 29, D 1e-16, first order (up, down, lepton) [1, 0, 0], light parts [1.0, 1.0, 1.0]
+    three-value terms of the bottom (fields, set, light parts): [(54, 58, (179, 208, 253), 1.0, 1.0)]
+    three-value terms of the lepton (fields, set, light parts): [(36, 76, (179, 208, 253), 1.0, 1.0), (37, 75, (179, 208, 253), 0.76, 1.0), (377, 307, (179, 250, 282), 1.0, 1.0), (377, 380, (179, 208, 253), 1.0, 1.0)]
+    shared set [179, 208, 253] : S / M_P as found [0.458 0.126 0.236] ; each alone goes from [0.169 0.    0.   ] to [inf inf inf] ; the three can be below 0.169 at once
+       bottom over top as found 0.6082; needed 0.0100 to 0.0110, that is S = 0.0607 to 0.0627 for three equal values
+       every value above 0.05: smallest bottom over top 0.0285 with the three at [0.255 0.05  0.05 ], largest value of all 0.255
+       every value above 0.03: smallest bottom over top 0.0082 with the three at [0.204 0.03  0.03 ], largest value of all 0.204
+       every value above 0.01: smallest bottom over top 0.0008 with the three at [0.173 0.01  0.01 ], largest value of all 0.173
+point 1: d U(plane 0)/1 58, L U(plane 2)/1 37, e U(plane 0)/1 75, Hd t/1 255; fields on 31, D 1e-16, first order (up, down, lepton) [1, 0, 0], light parts [1.0, 1.0, 1.0]
+    three-value terms of the bottom (fields, set, light parts): [(54, 58, (179, 208, 253), 1.0, 1.0)]
+    three-value terms of the lepton (fields, set, light parts): [(37, 75, (179, 208, 253), 1.0, 1.0), (377, 380, (179, 208, 253), 1.0, 1.0)]
+    shared set [179, 208, 253] : S / M_P as found [0.575 0.391 0.482] ; each alone goes from [0.138 0.    0.   ] to [inf inf inf] ; the three can be below 0.138 at once
+       bottom over top as found 4.8430; needed 0.0100 to 0.0110, that is S = 0.0607 to 0.0627 for three equal values
+       every value above 0.05: smallest bottom over top 0.0940 with the three at [0.247 0.05  0.171], largest value of all 0.250
+       every value above 0.03: smallest bottom over top 0.0240 with the three at [0.244 0.03  0.073], largest value of all 0.244
+       every value above 0.01: smallest bottom over top 0.0017 with the three at [0.154 0.01  0.024], largest value of all 0.154
+point 2: d U(plane 0)/1 58, L wt/1+2 377, e wt/1+2 380, Hd t/1 255; fields on 33, D 2e-16, first order (up, down, lepton) [1, 0, 0], light parts [1.0, 1.0, 1.0]
+    three-value terms of the bottom (fields, set, light parts): [(54, 58, (179, 208, 253), 1.0, 1.0)]
+    three-value terms of the lepton (fields, set, light parts): [(37, 75, (179, 208, 253), 1.0, 1.0), (377, 380, (179, 208, 253), 1.0, 1.0)]
+    shared set [179, 208, 253] : S / M_P as found [0.584 0.441 0.508] ; each alone goes from [0.195 0.    0.   ] to [inf inf inf] ; the three can be below 0.195 at once
+       bottom over top as found 5.8334; needed 0.0100 to 0.0110, that is S = 0.0607 to 0.0627 for three equal values
+       every value above 0.05: smallest bottom over top 0.0528 with the three at [0.473 0.05  0.05 ], largest value of all 0.473
+       every value above 0.03: smallest bottom over top 0.0145 with the three at [0.36 0.03 0.03], largest value of all 0.360
+       every value above 0.01: smallest bottom over top 0.0013 with the three at [0.287 0.01  0.01 ], largest value of all 0.287
+point 3: d U(plane 0)/1 31, L U(plane 0)/1 21, e U(plane 2)/1 76, Hd t/1 260; fields on 34, D 1e-14, first order (up, down, lepton) [1, 0, 0], light parts [1.0, 1.0, 1.0]
+    three-value terms of the bottom (fields, set, light parts): [(54, 31, (179, 208, 253), 1.0, 1.0)]
+    three-value terms of the lepton (fields, set, light parts): [(21, 76, (179, 208, 253), 1.0, 1.0), (377, 307, (179, 250, 328), 1.0, 0.39), (377, 331, (179, 208, 253), 1.0, 1.0)]
+    shared set [179, 208, 253] : S / M_P as found [0.309 0.243 0.243] ; each alone goes from [0.195 0.138 0.   ] to [inf inf inf] ; the three can be below 0.195 at once
+       bottom over top as found 0.8173; needed 0.0100 to 0.0110, that is S = 0.0607 to 0.0627 for three equal values
+       every value above 0.05: smallest bottom over top 0.1907 with the three at [0.367 0.233 0.05 ], largest value of all 0.367
+       every value above 0.03: smallest bottom over top 0.0696 with the three at [0.292 0.178 0.03 ], largest value of all 0.292
+       every value above 0.01: smallest bottom over top 0.0157 with the three at [0.246 0.143 0.01 ], largest value of all 0.246
+point 4: d U(plane 0)/1 31, L U(plane 2)/1 22, e U(plane 0)/1 75, Hd t/1 260; fields on 30, D 1e-16, first order (up, down, lepton) [1, 0, 0], light parts [1.0, 1.0, 1.0]
+    three-value terms of the bottom (fields, set, light parts): [(54, 31, (179, 207, 254), 1.0, 1.0)]
+    three-value terms of the lepton (fields, set, light parts): [(22, 75, (179, 207, 254), 1.0, 1.0), (377, 331, (179, 207, 254), 1.0, 1.0)]
+    shared set [179, 207, 254] : S / M_P as found [0.608 0.444 0.126] ; each alone goes from [0.195 0.098 0.   ] to [inf inf inf] ; the three can be below 0.195 at once
+       bottom over top as found 1.5214; needed 0.0100 to 0.0110, that is S = 0.0607 to 0.0627 for three equal values
+       every value above 0.05: smallest bottom over top 0.1153 with the three at [0.288 0.179 0.05 ], largest value of all 0.288
+       every value above 0.03: smallest bottom over top 0.0415 with the three at [0.233 0.133 0.03 ], largest value of all 0.233
+       every value above 0.01: smallest bottom over top 0.0091 with the three at [0.2   0.102 0.01 ], largest value of all 0.200
+point 5: d U(plane 0)/1 31, L wt/1+2 377, e wt/1+2 331, Hd t/1 260; fields on 34, D 3e-16, first order (up, down, lepton) [1, 0, 0], light parts [1.0, 1.0, 1.0]
+    three-value terms of the bottom (fields, set, light parts): [(54, 31, (179, 208, 253), 1.0, 1.0)]
+    three-value terms of the lepton (fields, set, light parts): [(21, 76, (179, 208, 253), 1.0, 1.0), (377, 307, (179, 250, 328), 1.0, 0.39), (377, 331, (179, 208, 253), 1.0, 1.0)]
+    shared set [179, 208, 253] : S / M_P as found [0.584 0.475 0.458] ; each alone goes from [0.195 0.    0.   ] to [inf inf inf] ; the three can be below 0.195 at once
+       bottom over top as found 5.6808; needed 0.0100 to 0.0110, that is S = 0.0607 to 0.0627 for three equal values
+       every value above 0.05: smallest bottom over top 0.0406 with the three at [0.364 0.05  0.05 ], largest value of all 0.364
+       every value above 0.03: smallest bottom over top 0.0117 with the three at [0.29 0.03 0.03], largest value of all 0.290
+       every value above 0.01: smallest bottom over top 0.0011 with the three at [0.246 0.01  0.01 ], largest value of all 0.246
+
+# place, the two clean points
+point 0: d U(plane 0)/1 58, L wt/1+2 377, e wt/1+2 380, Hd t/1 255; fields on 33, D 3e-16, first order (up, down, lepton) [1, 0, 0], light parts [1.0, 1.0, 1.0]
+    three-value terms of the bottom (fields, set, light parts): [(54, 58, (179, 208, 253), 1.0, 1.0)]
+    three-value terms of the lepton (fields, set, light parts): [(377, 380, (179, 208, 253), 1.0, 1.0)]
+    shared set [179, 208, 253] : S / M_P as found [0.657 0.471 0.534] ; each alone goes from [0.195 0.    0.   ] to [inf inf inf] ; the three can be below 0.195 at once
+       bottom over top as found 7.3957; needed 0.0100 to 0.0110, that is S = 0.0607 to 0.0627 for three equal values
+       every value above 0.05: smallest bottom over top 0.0549 with the three at [0.491 0.05  0.05 ], largest value of all 0.491
+       every value above 0.03: smallest bottom over top 0.0148 with the three at [0.369 0.03  0.03 ], largest value of all 0.369
+       every value above 0.01: smallest bottom over top 0.0013 with the three at [0.288 0.01  0.01 ], largest value of all 0.288
+point 1: d U(plane 0)/1 31, L wt/1+2 377, e wt/1+2 331, Hd t/1 260; fields on 34, D 1e-16, first order (up, down, lepton) [1, 0, 0], light parts [1.0, 1.0, 1.0]
+    three-value terms of the bottom (fields, set, light parts): [(54, 31, (179, 208, 253), 1.0, 1.0)]
+    three-value terms of the lepton (fields, set, light parts): [(377, 331, (179, 208, 253), 1.0, 1.0)]
+    shared set [179, 208, 253] : S / M_P as found [0.63  0.422 0.432] ; each alone goes from [0.195 0.    0.   ] to [inf inf inf] ; the three can be below 0.195 at once
+       bottom over top as found 5.1236; needed 0.0100 to 0.0110, that is S = 0.0607 to 0.0627 for three equal values
+       every value above 0.05: smallest bottom over top 0.0472 with the three at [0.423 0.05  0.05 ], largest value of all 0.423
+       every value above 0.03: smallest bottom over top 0.0135 with the three at [0.337 0.03  0.03 ], largest value of all 0.337
+       every value above 0.01: smallest bottom over top 0.0013 with the three at [0.284 0.01  0.01 ], largest value of all 0.284
+

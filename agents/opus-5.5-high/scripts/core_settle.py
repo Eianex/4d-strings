@@ -34,7 +34,7 @@ def main() -> None:
 
     ells = (10.0, 100.0, 1000.0, 10000.0)
     values = [spread(ell) for ell in ells]
-    slopes = [(b - a) / log(10) * 2 * pi for a, b in zip(values, values[1:])]
+    slopes = [(b - a) / log(10) * 2 * pi for a, b in zip(values, values[1:], strict=False)]
     print("<X(f)^2>:", values, "slope times 2 pi:", slopes)
     assert abs(slopes[-1] - 1) < 1e-3
 

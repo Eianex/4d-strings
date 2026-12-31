@@ -10440,6 +10440,8 @@ Informe `core-lightroad.md`; programa repetido, misma salida. *Un autor, sin rev
 
 ## 604. M1 sigue primera; ninguna simetría protege su Higgs (R14800 a R14805)
 
+> *Corrección, 31 de diciembre, integración 93:* «permitida» no garantiza que haya un producto que dé la masa (R14908). El recuento de valores está en la sección 612.
+
 Informe `core-best.md`. *Un autor. Identidad repetida al integrar en M1, M61 y M62; los recuentos de orden 4, no.*
 
 - **R14800, exacto con enteros:** determinante de los d − determinante de los leptones + 3 × octeto = H_u + H_d − W. Con esas masas permitidas, la del Higgs también, para simetrías de todo orden y clase. En M61 y M62, con 4 octetos − tripletes (R14801). Cierra los órdenes 4, 8 y 9 de R13507 y R13509. M56 no está cubierta.
@@ -10447,6 +10449,8 @@ Informe `core-best.md`. *Un autor. Identidad repetida al integrar en M1, M61 y M
 - Fallos exactos de la cuerda, con la regla del protón encendida, solo en M59, M58, 60 y 62 (R14804). Orden sin cambio: M1, M56, M62, M61 (R14805).
 
 ## 605. La ley, tercera edición: la mano de un quark rápido (R14792, R14793, R14960 a R14970)
+
+> *Corrección, 31 de diciembre, integración 93:* a la lista le faltaban tres frases, y el paso 1 es para D ≥ 4 (sección 610). El espectro de K3 de R14962 ya tiene fuente abierta.
 
 **Texto de referencia: `core-law.md`, tercera edición; sustituye a la lista de la sección 599.** Informes `core-law.md` y `core-review14.md` (segundo lector de la misma línea, con su deducción aparte); programas repetidos, misma salida. *A mano, con hipótesis. La edición entera no la ha leído nadie más; Astra (suyo) leyó partes de las anteriores y no ha visto la corrección de los impares.*
 
@@ -10471,6 +10475,8 @@ Informes `core-nobind.md` y `core-weight.md`, que lo corrige; programas repetido
 
 ## 607. Un posible recambio de la premisa 3, sin usar (R14880 a R14888, R14940 a R14949)
 
+> *Corrección, 31 de diciembre, integración 93:* la luz no quita el coste 1/4 si va en un segundo campo; R14949 se sustituye por R15027. El camino sigue por choques de cuatro cuerdas (sección 608), y D = 8 sin la premisa 3, en la 609.
+
 Informes `core-observer.md` y `core-joining.md`, que lo corrige; programas repetidos, misma salida. *Conjetura. La ley no cambia y D = 8 sigue pidiendo la premisa antigua (R14782).*
 
 - **El espectro no basta (R14881):** contenido 8, coste 1/3, giro propio SO(3) ⊂ SU(3), todos los niveles llenos en D = 4.
@@ -10479,9 +10485,58 @@ Informes `core-observer.md` y `core-joining.md`, que lo corrige; programas repet
 - **Con la luz (R14945, entra como heurístico):** queda β^(−2as); con s = 1 hace falta 2a entero y cae 1/4. Impuesto nuevo: luz y gravitón llevan el giro propio en el mismo campo.
 - **Sin cerrar:** mezclas 2 + 0, 1 + 1 y 0 + 2 (R14942); a_izq + a_der = 1 con el giro repartido por igual (R14947); R14885, s′ = 0, sin segundo lector.
 
+## 608. El paso 1 por choques, sin usar (R15000 a R15009, R15020 a R15027, R15040 a R15049, R15060 a R15068)
+
+Informes `core-loop12.md`, `core-lightspin.md`, `core-onecharge.md` y `core-review15.md` (segundo lector de la misma línea para el primero); programas repetidos, misma salida. *Heurístico en conjunto. La ley no cambia. `core-partner` (R15080 a R15099) es el lector hostil de `core-onecharge`.*
+
+- **El lazo (R15000 a R15004):** con campos de superficie solo bosones o fermiones, la diferencia de contenidos es 0 o 12. Fuera 24 + 6 y 12 + 6. Un espectro 6 + 6 explícito en D = 4 cierra el lazo hasta el nivel 14 (segundo programa, hasta el 10); sus uniones de cuatro cuerdas, sin mirar. R15003 pide además que el dilatón y el axión sean estados de la cuerda (R15061).
+- **El color (R15006, R15007):** pide contenido de 25/3 o más, con nivel 2 o más (R15063). Quita 6 + 6, no 18 + 6. Solo con lazo y color quedan familias enteras (20 + 8, 9,6 + 9,6); con las reglas de la unión, si los dos costes son menores que 1, 12 + 12 y 18 + 6 (R15064, heurístico).
+- **CORRECCIÓN: la luz no cierra (R15020 a R15027).** La gravedad lee el giro de un lado como 2 × coste × (parte de la carga del gravitón); un segundo campo puede llevar la luz con 1/4 + 1/4. En `core-joining` faltaba una constante, nivel × V₂, en J₋₁². R14944 es falso si los niveles se reparten entre los lados. R14949 se sustituye por R15027.
+- **Choques de cuatro (R15040 a R15045, entran como heurísticos).** Mitades del gravitón (2a, 2b); el flujo de una vuelta da W, de helicidad 2a − 2b = 1 en 18 + 6. G⁺G⁻ al primer nivel pesado: n_L + n_R = 16 y 2n_L + 6n_R = 56, luego n_R = 6. G contra W: n_R = 1. Contradicción; 12 + 12 pasa. *Impuesto:* lazo completo y tirón universal sobre todo giro propio, también en estados pesados.
+- **Quedan 24 + 24, 24 + 12 y 12 + 12 (R15046),** con trece premisas, más que la 3 y sin orden lógico con ella.
+- **ABIERTO, los informes no coinciden:** en 18 + 6 la luz solo a medias, (1/2, 1/2) (R15064), o también (1, 0) (R15022, R15047).
+
+## 609. D = 8 sin la premisa 3 (R15120 a R15128)
+
+Informe `core-d8join.md`; programa repetido, misma salida. *Un autor; lo lee `core-review17` (R15160 a R15179), sobre todo 2.1 b. La ley no lo usa.*
+
+- **24 + 12:** interior 12 − 9 = 3. Los portadores del lado de 12 son fermiones libres, caben 6 y el color tiene 8; o un octeto de peso 1/2 o menos pide nivel 3, contenido 4 > 3. El color va entero en el lado de 24 y queda 1/12 sin pagar. Basta un observador rápido y la unión en un punto (R15120 a R15123, R15126).
+- **12 + 12:** hace falta «la regla de la unión es la de un lado por la del otro» (R15124). La paridad sale de los signos alrededor de la unión; un segundo giro propio SO(6) en ese lado lo excluye el quark (R15125).
+- **Recuento (R15128):** cuatro frases y 16 condiciones, como hoy. Solo sirve si aguanta la sección 608.
+
+## 610. La ley: tres frases escritas y D ≥ 4 (R14792, R14793, R15065 a R15068)
+
+`core-review15.md` ha leído entera la tercera edición. *Misma línea; nadie de fuera la ha leído entera.* Aguanta. En `core-law.md` se añade:
+
+1. el paso de D = 8 lee la fuerza débil sin romper, con las masas de los quarks y de la W pequeñas frente a la de la cuerda;
+2. los descartes respetan también las reglas de la superficie; si no, se puede perder G (precisa R14967);
+3. «fuerza débil» quiere decir la W: los quarks diestros sienten la Z.
+
+Además, el paso 1 se enuncia para D ≥ 4. Fuentes abiertas para el espectro de K3 de R14962 y para la mano del antiquark: hep-th/9603003, arXiv:1104.2051, arXiv:2211.06467. `core_law.py` lleva la cuenta de las dos frases nuevas y sigue dejando solo D = 4. *La ley une nuestros quarks con el 4; no lo explica.*
+
+## 611. Seis contra ocho (R15100 a R15105)
+
+Informe `core-review16.md`; programa repetido, misma salida. *Tercera lectura de R8399 (de Astra, suya), misma línea que R14340.*
+
+- **Aguanta con hipótesis.** Estados en el suelo: 108 para 2 × 3; 45,25 y 90,51 para orden 8. Son partículas sin masa que superan el descarte. La fórmula acierta en espectros publicados: 243, 128 y 125 (hep-th/0202057).
+- **Llenar la cota** es posible en los órdenes 1, 2, 3, 4, 5, 6, 8 y 9, en D = 26, 10, 8, 6, 6, 4, 4 y 4. El 8, solo si el signo no es un paso propio.
+- **Sin *Cero*** (nada girado bajo cero) vuelve el orden 8 con el signo como paso propio: 12 de 252 parejas en D = 4, sin taquión a nivel árbol, materia sin contar (R15104).
+- **Nada observado conocido pide llenar la cota:** M54 la llena; M30, M43 y M56 no. *Cerrado.*
+
+## 612. El Higgs de M1 no sale ligero solo (R14900 a R14914)
+
+Informe `core-lighthiggs.md`. *Un autor, un código, coeficientes uno. El programa no se ha repetido al integrar: necesita tablas que no están en el repositorio.*
+
+- **P1 y P2 (R14902, R14903):** la masa aparece con 5 valores (4 con el 104), 1,6 · 10¹⁵ GeV, entre 10¹³ y 8 · 10¹⁵ en nueve puntos; hace falta menos de 1,5 · 10⁸.
+- **Los 514 conjuntos guardados (R14910 a R14914):** 30 con top a cero o un valor y Higgs a 25 o más, 7 con equilibrio hallado, 5 pasan, uno bajo el techo: el 71, 28 valores, 1,3 · 10⁷ GeV. Falla: bottom 2 · 10⁻⁵, up demasiado ligero, equilibrio solo hasta cuatro campos, y los campos inducidos podrían subirlo a 10¹¹ (estimación que falla su control por más de mil). El 8, rebajado: «sin ajuste» solo a cuatro campos, y top 50 veces pequeño.
+- **CORRECCIÓN a la sección 604 (R14908):** permitido por la simetría no garantiza que exista el producto.
+- **Sin choque de principio** entre top y Higgs ligero. Nada medido se reproduce. *Línea cerrada; M1 no se mueve.*
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-loop12` (R15000 a R15019), si un lazo y los hechos observados dan 24 + 12; `core-lightspin` (R15020 a R15039), si puede haber un segundo campo de giro 1 que lleve la luz (sección 607, R14945). M1: `core-lighthiggs` (R14900 a R14919), con cuántos valores aparece la primera masa del Higgs en los conjuntos guardados (sección 604). **(Fundamentos, revisión de fuera)** El paso 3 de 1.3 en `core-law`, que S sobreviva a los descartes (R14967), y el paso «canal a canal» de 2.2. *Cerrado:* el camino corto (sección 606), salvo prueba de la hipótesis que falta; el 1/6 (sección 600).
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-partner` (R15080 a R15099), romper o confirmar el paso 1 por choques, sobre todo las secciones 2 y 3.2 de `core-onecharge` (sección 608); `core-review17` (R15160 a R15179), 2.1 b de `core-d8join` (sección 609); `core-newidea` (R15140 a R15159). *Solo si las dos lecturas aguantan* se decide si la premisa 3 de `core-law` se cambia. **(Fundamentos, revisión de fuera)** `core-law` entera. *Cerrado:* el orden ocho y la cota (sección 611); el Higgs de M1 por muchos valores (sección 612).
+
+Anteriores (31 de diciembre, tercera entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-loop12` (R15000 a R15019), si un lazo y los hechos observados dan 24 + 12; `core-lightspin` (R15020 a R15039), si puede haber un segundo campo de giro 1 que lleve la luz (sección 607, R14945). M1: `core-lighthiggs` (R14900 a R14919), con cuántos valores aparece la primera masa del Higgs en los conjuntos guardados (sección 604). **(Fundamentos, revisión de fuera)** El paso 3 de 1.3 en `core-law`, que S sobreviva a los descartes (R14967), y el paso «canal a canal» de 2.2. *Cerrado:* el camino corto (sección 606), salvo prueba de la hipótesis que falta; el 1/6 (sección 600).
 
 Anteriores (31 de diciembre, segunda entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-nobind` (R14920 a R14939), demostrar o romper que un color débil en la cuerda no hace cuerpos grandes de quarks en D = 8 (sección 603); `core-observer` (R14880 a R14899). M1: `core-lighthiggs` (R14900 a R14919), con cuántos valores aparece la primera masa del Higgs en los conjuntos guardados (sección 604). **(Fundamentos, corta)** Comparar «linealmente» en `core-law` 2.2 y 3′ con R14822, y quitarlo de la lista o dejarlo con su razón (sección 599). **(Fundamentos, revisión de fuera)** La deducción de 3′ y el paso «canal a canal» de `core-law`. *Cerrado:* el 1/6 (sección 600) y las hojas en D = 8 (sección 601).
 

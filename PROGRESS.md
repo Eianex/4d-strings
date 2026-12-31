@@ -4,7 +4,95 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (cuarta entrada) · Un segundo camino al 24 y al 12, por choques. La ley gana tres frases y no cambia
+
+**1. El paso 1 por choques (R15000 a R15009, R15020 a R15027, R15040 a R15049, R15060 a R15068).** *Argumento físico, sin terminar de revisar. La ley no lo usa.*
+
+La cuerda cerrada tiene dos lados. Cada uno tiene un *sitio* y un *coste*, y van juntos: sitio = 24 × coste. Nuestra ley dice que el sitio es 24 o 12, y para eso supone que la superficie de la cuerda es igual para todos los observadores. Es la premisa 3, la más débil. ¿Se puede cambiar por cosas que se miden en los choques de partículas? Probamos en cuatro pasos.
+
+*Paso 1. El lazo.* Una cuerda da una vuelta y se cierra como un anillo. El anillo se puede leer de dos maneras, y las dos tienen que dar lo mismo. Si en la superficie todo es bosón o fermión, la diferencia entre los dos sitios solo puede ser 0 o 12:
+
+| lados | resta | ¿pasa el lazo? |
+|---|---:|---|
+| 24 + 24 | 0 | sí |
+| **24 + 12** | 12 | **sí** |
+| 12 + 12 | 0 | sí |
+| 24 + 6 | 18 | no |
+| 12 + 6 | 6 | no |
+| 18 + 6 | 12 | sí |
+| 6 + 6 | 0 | sí |
+
+*El lazo mira la resta, no el tamaño.* Por eso no basta: hemos escrito una cuerda de 6 + 6 en 4 dimensiones que lo pasa. No sabemos si sus choques funcionan.
+
+*Paso 2. La luz no lo cierra.* **Durante unas horas creímos que sí, y lo escribimos en la entrada anterior.** Decíamos que con coste 1/4 la luz saldría con giro 1/2 en vez de 1. Eso vale si la luz y la gravedad llevan el giro en el mismo campo. Un segundo campo puede llevar la luz, y entonces el coste 1/4 pasa. Además, a una fórmula le faltaba una constante.
+
+*Paso 3. El color tampoco.* Quita los lados muy pequeños, porque sus 8 portadores necesitan un sitio de más de 8,33. Así cae 6 + 6. Con la regla de que las cuerdas se unen en un punto caen también otras parejas, como 9,6 + 9,6. Pero 18 + 6 aguanta: el color cabe en el lado de 18.
+
+*Paso 4. Dos gravitones que chocan.* Esto sí parece quitarlo. Cada mitad del gravitón gira 2 × su coste:
+
+| lados | una mitad | la otra | la resta |
+|---|---:|---:|---:|
+| 12 + 12 | 1 | 1 | 0 |
+| 18 + 6 | 3/2 | 1/2 | **1** |
+
+En 18 + 6 esa resta es una partícula de más, de giro 1. La llamamos W, aunque no es la de la fuerza débil. Ahora hacemos dos choques y medimos en los dos la misma pieza de la unión:
+
+1. gravitón contra gravitón: la pieza tiene que valer **6**;
+2. gravitón contra W: la misma pieza tiene que valer **1**.
+
+*No puede valer las dos cosas, y 18 + 6 cae.* En 12 + 12 los dos choques piden 6 y 6.
+
+> **Quedan 24 + 24, 24 + 12 y 12 + 12.** Y si hay quarks de giro 1/2 con color y fuerza débil, 24 + 12.
+
+*Lo que cuesta.* Dos premisas nuevas, puestas a mano: que el lazo sea completo, y que la gravedad tire igual de todo giro, también en las cuerdas pesadas. La lista entera tiene 13 condiciones. *Es más larga que la premisa que quiere sustituir.* Un lector (`core-partner`) está intentando romperla.
+
+**¿Y las 8 dimensiones? (R15120 a R15128).** La ley usa la premisa 3 otra vez, para quitar el 8. Con lados 24 + 12 parece que no hace falta. En el lado de 12, en 8 dimensiones, el sitio libre es 12 − 6 × 3/2 = 3. Cada portador ocupa 1/2, así que caben 6. *El color tiene 8.* Se va entero al otro lado, y entonces las cargas de los quarks no cuadran. Con 12 + 12 hace falta una frase más pequeña. La ley no se acortaría: cuatro frases y 16 condiciones, como ahora. *Un solo autor; `core-review17` lo está leyendo.*
+
+**2. La ley: tres frases más, y nada más cambia (R14792, R14793).** Un segundo lector de nuestra línea ha leído entera la tercera edición. Aguanta, pero faltaba escribir tres cosas que ya usaba:
+
+1. **En el paso del 8**, la fuerza débil se mira entera, a energías donde los quarks y la W pesan muy poco comparados con la cuerda.
+2. **Al descartar vibraciones** hay que respetar también las reglas de la superficie. Si no, se puede perder la que da el 12.
+3. **«La fuerza débil» quiere decir la W.** La Z sí la sienten los quarks diestros.
+
+Y el paso 1 vale para 4 dimensiones o más. Con 3 no hay onda de gravedad. El 3 cae por la mano del quark, como antes.
+
+*La ley une nuestros quarks con el 4. No explica el 4.* Nadie de fuera ha leído esta edición entera.
+
+**3. Seis contra ocho (R15100 a R15105).** Astra demostró que, si el cambio de signo es un paso aparte, un giro de orden ocho no puede llenar del todo la cota de la materia (R8399, suya). Lo hemos vuelto a leer con controles nuevos:
+
+- El resultado **aguanta, con sus hipótesis**. Llenar la cota pide números enteros: el orden seis da 108. El ocho da 45,25 o 90,51, y no puede ser.
+- *Pero llenarla no señala el 4.* Pueden hacerlo los órdenes 1, 2, 3, 4, 5, 6, 8 y 9, en dimensiones 26, 10, 8, 6, 6, 4, 4 y 4.
+- *Tampoco el ocho muere siempre.* Llena la cota si el cambio de signo no es un paso aparte. Y si se quita la hipótesis «nada girado bajo cero», vuelve también con el signo aparte: 12 de 252 parejas, en 4 dimensiones, sin contar su materia.
+- **Nada de lo que se observa pide llenar la cota.** De nuestras cuerdas, M54 la llena; M30, M43 y M56, no.
+
+*Punto cerrado.*
+
+**4. El Higgs de M1 (R14900 a R14914).** *Comprobado por código, un autor. No reproduce ninguna medida.* La pregunta era si el Higgs puede salir ligero porque su masa necesite multiplicar muchos números pequeños.
+
+- **En los dos mejores puntos de M1, no.** Su masa aparece con 5 números, 4 si contamos el campo 104. Sale cerca de 1,6 · 10¹⁵ GeV, y haría falta menos de 1,5 · 10⁸. *Hay que ajustar un número a mano.*
+- **En los 514 conjuntos guardados** hemos puesto criterios antes de mirar. Pasan 5, y solo uno, el 71, baja del techo: 28 números y 1,3 · 10⁷ GeV. *No es un punto mejor:* el quark b sale cientos de veces demasiado ligero, el u también, y el equilibrio solo está visto hasta cuatro campos. Los campos pequeños que aparecen solos podrían subir el Higgs a 10¹¹, aunque esa estimación falla su propio control por más de mil.
+- **Un top pesado y un Higgs ligero no se estorban por principio** en M1.
+
+*Corrige una frase nuestra:* que una simetría *permita* una masa no garantiza que exista el producto que la da. **M1 sigue donde estaba y esta línea se cierra.**
+
+**5. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| con la luz, el coste 1/4 cae (R14945, R14949) | solo si luz y gravedad llevan el giro en el mismo campo; R14949 se sustituye por R15027 |
+| ningún operador de dos niveles sirve (R14944) | falso si los niveles se reparten entre los dos lados |
+| la luz decide en 18 + 6 (R15008) | no hace falta: basta la regla de los choques (R15064) |
+| la masa del Higgs aparece si la simetría la permite (`core-best`) | permitirla no basta (R14900 a R14914) |
+
+*Una diferencia sin resolver.* En 18 + 6, un informe dice que la luz solo puede girar mitad y mitad. Otros dos admiten que gire entera en el lado de 18. *Queda abierto*, y no cambia lo de arriba.
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61.** Ninguna medida nueva se reproduce ni se predice.
+
+**Qué viene.** En marcha, sin conclusiones: `core-partner`, si aguanta el paso 1 por choques; `core-review17`, si aguanta quitar el 8 sin la premisa 3; y `core-newidea`, una idea nueva para los fundamentos.
+
 ## 31 de diciembre de 2026 (tercera entrada) · La ley, tercera edición: la mano que cuenta es la de un quark rápido. Y el camino corto al 4 se queda en estimación
+
+> **Correcciones, 31 de diciembre, cuarta entrada.** *Punto 3.* La luz no quita el coste 1/4: lo hace solo si va en el mismo campo que la gravedad. Lo creímos unas horas. *Punto 1.* A la lista de la ley le faltaban tres frases, ya escritas; el resultado no cambia.
 
 **1. La ley, tercera edición (R14792, R14793, R14960 a R14970).** Un segundo lector ha repasado las partes exactas. No cae nada del todo, pero una frase nuestra era falsa como estaba escrita.
 

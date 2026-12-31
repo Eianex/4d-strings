@@ -1,0 +1,256 @@
+== first
+   Q u with one component of a Hu switched on
+      Hu class 0 (1,1,1; 15b,3,1)
+          each of 6 components: 0 equal masses g h;
+      Hu class 3 (1,1,2; 6b,3b,1)
+          each of 12 components: 2 equal masses g h;
+               1 x  Q 0 (1,1,1; 15b,3,1)  -  u 3 (1,1,2; 20,1,1)
+               1 x  Q 3 (1,1,2; 20,1,1)  -  u 0 (1,1,1; 15b,3,1)
+      Hu class 4 (1,3b,1; 15b,1,1)
+          each of 6 components: 0 equal masses g h;
+      Hu class 5 (1,3,2; 6b,1,1)
+          each of 12 components: 2 equal masses g h;
+               1 x  Q 3 (1,1,2; 20,1,1)  -  u 4 (1,3b,1; 15b,1,1)
+               1 x  Q 4 (1,3b,1; 15b,1,1)  -  u 3 (1,1,2; 20,1,1)
+   Q d with one component of a L switched on
+      L class 0 (1,1,1; 6,3,2)
+          each of 24 components: 2 equal masses g h;
+               2 x  Q 0 (1,1,1; 15b,3,1)  -  d 0 (1,1,1; 6,3,2)
+      L class 4 (1,3b,1; 6,1,2)
+          each of 24 components: 2 equal masses g h;
+               2 x  Q 4 (1,3b,1; 15b,1,1)  -  d 4 (1,3b,1; 6,1,2)
+   e L with one component of a L switched on
+      L class 0 (1,1,1; 6,3,2)
+          each of 24 components: 2 equal masses g h;
+               2 x  e 0 (1,1,1; 15b,3,1)  -  L 0 (1,1,1; 6,3,2)
+      L class 4 (1,3b,1; 6,1,2)
+          each of 24 components: 2 equal masses g h;
+               2 x  e 4 (1,3b,1; 15b,1,1)  -  L 4 (1,3b,1; 6,1,2)
+   terms with three hidden triplets (names, block): all different indices {('LQd', 2): 144, ('LLe', 2): 24, ('ddu', 2): 72, ('LQd', 1): 144, ('LLe', 1): 24, ('ddu', 1): 72} ; any other pattern {}
+== rule
+   level-one matter of SU(3) can only be 1, 3 or 3b (weight of 6: (10/3)/(3 + 1) = 5/6 is below 1, but a level-one force has no such primary field: highest weight squared 8/3 > 2, no weight left <= 2 of E8 type)
+   3 x 3 x 3, any direction of one Higgs triplet: masses / g h [1. 1. 0.]  | 3 x 1 x 3b, one copy of the partner: [1. 0. 0.]  | 3 x 3b x 1: (1, 1, 1)
+   3 x 3 x 3, any direction of one Higgs triplet: masses / g h [1. 1. 0.]  | 3 x 1 x 3b, one copy of the partner: [1. 0. 0.]  | 3 x 3b x 1: (1, 1, 1)
+   2 copies, before any copy is made heavy: masses^2 [1.      0.88575 0.11425] = 1 - k_i: [1.      0.88575 0.11425] ; largest <= sum of the other two: True
+   4 copies, before any copy is made heavy: masses^2 [0.99025 0.68539 0.32436] = 1 - k_i: [0.99025 0.68539 0.32436] ; largest <= sum of the other two: True
+== numbers
+   three masses fix the three entries: a / B = 0.0044, c / B = 0.1369; left mixing from the down side: 1-2 0.2196 (sqrt(d/s) = 0.2250), 2-3 0.1332 (sqrt(s/b) = 0.1380), 1-3 0.0006
+   up: h n + n h, masses (1 + cos, 1 - cos) / 2: m_u = 0, m_c / m_t = tan^2(angle / 2) -> angle between Higgs and value 6.92 degrees, left mixing 0.0604
+   V_cb between 0.0728 and 0.1937 for any phase and any turn of the up direction; measured 0.0411 +- 0.0012
+   family boson of SU(2): one exchange gives (g^2 / M^2) times the operator of C5 of 0707.0636, |Re C5| < 1.0e-14 GeV^-2 -> M / g > 1.0e+07 GeV; if the phase is not small, |Im C5| < 5.2e-17 -> M / g > 1.4e+08 GeV
+== step
+   kept roots with colour or weak charge that NO neutral field feels: 20 (SU(5) has 20): X, Y among them: 12
+   neutral components with hidden index 3: 2 4 12 24
+   choices of one component each with total charge zero (D = 0 with four equal values): 96 ; choices where a root joins two of them: 0
+   cubic terms with two or more of them (F at first order): {0: 96}
+   the four together as a term of W: allowed by the right numbers with one supercurrent (necessary only): {('planes 1 1', False): 24, ('planes 1 2', False): 24, ('planes 2 1', False): 24, ('planes 2 2', False): 24}
+      value on (1,1,2; 6b,3b,1) class 3 hidden index 0 3 right numbers [-0.25, -0.25, -0.25, 0.25, 0.25, 0.25, 0.25, -0.25, -0.5, -0.5, 0.0]
+      value on (1,1,1; 6,3,2) class 0 hidden index 0 3' right numbers [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0]
+      value on (6b,3b,1; 1,1,2) class 3 hidden index 3 0 right numbers [-0.25, -0.25, -0.25, 0.25, 0.25, 0.25, 0.25, -0.25, -0.5, -0.5, 0.0]
+      value on (6,3,2; 1,1,1) class 0 hidden index 3' 0 right numbers [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0]
+   non-abelian forces left (E6 apart): ['SU(2)', 'SU(2)', 'SU(5)', 'SU(5)'] ; before: ['SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(6)', 'SU(6)'] ; rank lost 3
+      made heavy, Q   {"(1,1,1; 15b,3,1) 0 3'": 1.0} of 8.0
+      made heavy, Q*  {'(1,1,2; 20,1,1) 0 0': 1.0} of 2.0
+      made heavy, d   {"(1,1,1; 6,3,2) 0 1'": 1.0, "(1,1,1; 6,3,2) 0 2'": 1.0} of 24.0
+      made heavy, d*  {"(1,1,1; 15b,3,1) 0 1'": 1.0, "(1,1,1; 15b,3,1) 0 2'": 1.0} of 18.0
+      made heavy, L   {"(1,1,1; 6,3,2) 0 1'": 1.0, "(1,1,1; 6,3,2) 0 2'": 1.0} of 24.0
+      made heavy, Hu  {"(1,1,1; 15b,3,1) 0 1'": 1.0, "(1,1,1; 15b,3,1) 0 2'": 1.0} of 18.0
+      eaten by SU(6) -> SU(5): {'d* (1,1,2; 6b,3b,1) 3': 3, 'Hu (1,1,2; 6b,3b,1) 3': 2, "L (1,1,1; 6,3,2) 3'": 2, "d (1,1,1; 6,3,2) 3'": 3}
+   down masses for each Hd that is neutral under the SU(2) of families (index 3 of block 2, one weak component):
+      Hd copy (weak hidden, plane) (-1, 'plane 1') eaten ; gives g h to Counter({("2'", "1'", 1, 'plane 2', 'd heavy'): 3, ("1'", "2'", 1, 'plane 2', 'd heavy'): 3})
+      Hd copy (weak hidden, plane) (1, 'plane 1') free  ; gives g h to Counter({("2'", "1'", -1, 'plane 2', 'd light'): 3, ("1'", "2'", -1, 'plane 2', 'd light'): 3})
+      Hd copy (weak hidden, plane) (-1, 'plane 2') free  ; gives g h to Counter({("2'", "1'", 1, 'plane 1', 'd light'): 3, ("1'", "2'", 1, 'plane 1', 'd light'): 3})
+      Hd copy (weak hidden, plane) (1, 'plane 2') free  ; gives g h to Counter({("2'", "1'", -1, 'plane 1', 'd light'): 3, ("1'", "2'", -1, 'plane 1', 'd light'): 3})
+   up masses for the Hu with index 3':
+      SU(2) of block 1: -1 eaten Counter({('Q', "3'", '(1,1,1; 15b,3,1)', 'heavy', 'u', '0', '(1,1,2; 20,1,1)', 'light'): 3, ('Q', '0', '(1,1,2; 20,1,1)', 'light', 'u', "3'", '(1,1,1; 15b,3,1)', 'heavy'): 3})
+      SU(2) of block 1: 1 free  Counter({('Q', "3'", '(1,1,1; 15b,3,1)', 'heavy', 'u', '0', '(1,1,2; 20,1,1)', 'light'): 3, ('Q', '0', '(1,1,2; 20,1,1)', 'light', 'u', "3'", '(1,1,1; 15b,3,1)', 'heavy'): 3})
+   mass of the mirror pair Q(20) Q*(20): charge differences 3 ; bare mass allowed by charge: True ; that can be closed by n neutral values: {1: 0, 2: 1, 3: 3, 4: 3}
+   mirror pair with two values, by charge and by the right numbers (one supercurrent):
+      240 (('(20,1,1; 1,1,2)', '(20,1,1; 1,1,2)'), 'opposite', 'right numbers False')
+   control, four-field terms Q u Hu N allowed by charge: right rule passed / failed {True: 132}
+   one value n on index 3 and mirror mass M, Higgs on index j: the three light up quarks (g = 1, h = 1)
+      g n / M =  0.1, Higgs along the value : light masses [0.198 0.    0.   ] heavy 1.005
+      g n / M =  0.1, Higgs across the value: light masses [0.0995 0.0995 0.    ] heavy 1.005
+      g n / M =    1, Higgs along the value : light masses [1. 0. 0.] heavy 1.414
+      g n / M =    1, Higgs across the value: light masses [0.7071 0.7071 0.    ] heavy 1.414
+      g n / M =   10, Higgs along the value : light masses [0.198 0.    0.   ] heavy 10.05
+      g n / M =   10, Higgs across the value: light masses [0.995 0.995 0.   ] heavy 10.05
+== stored
+   short table (readings; pattern = Q, partner, Higgs with Q a 3 by definition)
+      2010 ('check: first-order up term', 'three Q one multiplet', False)
+      1797 ('SU(3) triplet', 'Q u Hu: -', 'Q d Hd: -', 'u singlets yes')
+      108 ('SU(3) triplet', 'Q u Hu: -', 'Q d Hd: 3 3b 1', 'u singlets no')
+      84 ('SU(3) triplet', 'Q u Hu: -', 'Q d Hd: -', 'u singlets no')
+      75 ('check: first-order up term', 'not one multiplet', True)
+      68 ('the three Q are not one hidden multiplet', '1x2')
+      66 ('check: first-order up term', 'not one multiplet', False)
+      30 ('the three Q are not one hidden multiplet', '1x1')
+      27 ('the three Q are not one hidden multiplet', '2x1')
+      21 ('SU(3) triplet', 'Q u Hu: -', 'Q d Hd: 3 3b 1', 'u singlets yes')
+      16 ('the three Q are not one hidden multiplet', '2x2')
+   hidden type of the partners (readings)
+      517 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1', 'd 1', 'Hd or L 1')
+      364 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3', 'd 1', 'Hd or L 1/3')
+      190 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1', 'd 1/3b', 'Hd or L 1')
+      177 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1', 'd 1', 'Hd or L 1')
+      123 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3/3b', 'd 1', 'Hd or L 1/3/3b')
+      100 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 1', 'Hd or L 1/3')
+      67 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 3b', 'Hd or L 1/3')
+      66 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3', 'd 1', 'Hd or L 1/3/3b')
+      35 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1', 'd 1/3b', 'Hd or L 1')
+      25 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3b', 'd 1', 'Hd or L 1/3b')
+      20 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 1', 'Hd or L 1')
+      19 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3/3b', 'd 1', 'Hd or L 1/3b')
+      19 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3b', 'd 1', 'Hd or L 1/3b')
+      18 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 3', 'd 3', 'Hd or L 3')
+      17 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3', 'd 1', 'Hd or L 1')
+      16 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3/3b', 'd 1', 'Hd or L 1/3/3b')
+      16 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3/3b', 'd 1/3b', 'Hd or L 1/3/3b')
+      15 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 3b', 'Hd or L 1')
+      14 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3/3b', 'd 3b', 'Hd or L 1/3/3b')
+      14 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1', 'd 3b', 'Hd or L 1')
+      13 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 1/3b', 'Hd or L 1/3/3b')
+      10 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3/3b', 'd 3b', 'Hd or L 1/3b')
+      10 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 1/3b', 'Hd or L 1/3')
+      8 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3/3b', 'd 1/3b', 'Hd or L 1/3b')
+      8 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1', 'd 3b', 'Hd or L 1/3')
+      8 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1', 'd 1', 'Hd or L 1/3')
+      8 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3', 'd 1', 'Hd or L 1/3b')
+      8 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3/3b', 'd 1', 'Hd or L 1/3')
+      7 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1', 'd 1/3', 'Hd or L 1')
+      7 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 1/3b', 'Hd or L 1')
+      7 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1', 'd 1', 'Hd or L 1/3')
+      6 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 3', 'Hd or L 1/3')
+      6 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3/3b', 'd 3', 'Hd or L 1/3')
+      6 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 3', 'Hd or L 1/3/3b')
+      6 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1', 'd 1/3', 'Hd or L 1/3')
+      6 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3b', 'd 1', 'Hd or L 1/3/3b')
+      5 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 1', 'Hd or L 1/3/3b')
+      5 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3/3b', 'd 1', 'Hd or L 1/3b')
+      5 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 1', 'Hd or L 1/3b')
+      4 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 3', 'd 1/3', 'Hd or L 3')
+      4 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3/3b', 'd 1/3b', 'Hd or L 1/3b')
+      4 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1', 'd 1', 'Hd or L 1/3b')
+      4 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3b', 'd 1/3b', 'Hd or L 1/3b')
+      3 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 3', 'Hd or L 3/3b')
+      3 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 3/3b', 'd 3', 'Hd or L 1/3')
+      3 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3b', 'd 1', 'Hd or L 1/3')
+      2 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 3', 'd 1/3', 'Hd or L 3')
+      2 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1', 'd 1/3', 'Hd or L 1')
+      2 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3b', 'd 1', 'Hd or L 1')
+      2 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3b', 'd 1', 'Hd or L 1/3/3b')
+      1 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3b', 'd 1/3b', 'Hd or L 1/3b')
+      1 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3/3b', 'd 1', 'Hd or L 1/3')
+      1 ('u is a triplet of ANOTHER hidden SU(3): yes', 'Hu 1/3/3b', 'd 1', 'Hd or L 1')
+      1 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3', 'd 1/3/3b', 'Hd or L 1/3')
+      1 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3b', 'd 1', 'Hd or L 1')
+      1 ('u is a triplet of ANOTHER hidden SU(3): no', 'Hu 1/3b', 'd 1', 'Hd or L 1/3')
+   up masses with one or two neutral values (by charge; for each Higgs component and each choice of values)
+      579 ('Q and u triplets of different SU(3)', 'one value: quarks that weigh 1', 'two values: none')
+      466 ('Q and u triplets of different SU(3)', 'one value: quarks that weigh 1', 'two values: 1')
+      238 ('Q and u triplets of different SU(3)', 'one value: quarks that weigh none', 'two values: none')
+      155 ('u not a triplet of another SU(3)', 'one value: quarks that weigh 1', 'two values: 1')
+      142 ('u not a triplet of another SU(3)', 'one value: quarks that weigh none', 'two values: none')
+      93 ('u not a triplet of another SU(3)', 'one value: quarks that weigh 1/3', 'two values: none')
+      86 ('u not a triplet of another SU(3)', 'one value: quarks that weigh 1', 'two values: none')
+      78 ('Q and u triplets of different SU(3)', 'one value: quarks that weigh 1/3', 'two values: none')
+      51 ('u not a triplet of another SU(3)', 'one value: quarks that weigh none', 'two values: 2')
+      41 ('u not a triplet of another SU(3)', 'one value: quarks that weigh 3', 'two values: none')
+      30 ('u not a triplet of another SU(3)', 'one value: quarks that weigh 3', 'two values: 3')
+      18 ('Q and u triplets of different SU(3)', 'one value: quarks that weigh 1/3', 'two values: 1')
+      16 ('u not a triplet of another SU(3)', 'one value: quarks that weigh 1/3', 'two values: 1/3')
+      12 ('Q and u triplets of different SU(3)', 'one value: quarks that weigh 1/3', 'two values: 1/3')
+      4 ('Q and u triplets of different SU(3)', 'one value: quarks that weigh none', 'two values: 2')
+      1 ('Q and u triplets of different SU(3)', 'one value: quarks that weigh 3', 'two values: none')
+      ('Q and u triplets of different SU(3)', '1', '1') {'145 (1x1)': 32, '145 (1x2)': 48, '145 (2x1)': 48, '145 (2x2)': 24, '146 (1x1)': 20, '146 (1x2)': 28, '146 (2x1)': 36, '146 (2x2)': 16, '289 (1x1)': 3, '289 (1x2)': 2, '289 (2x1)': 2, '344 (1x1)': 6, '344 (1x2)': 8, '344 (2x1)': 4, '344 (2x2)': 4, '354 (1x1)': 19, '354 (1x2)': 21, '354 (2x1)': 17, '354 (2x2)': 15, '355 (1x1)': 32, '355 (1x2)': 32, '355 (2x1)': 16, '355 (2x2)': 16, '366 (1x1)': 2, '366 (1x2)': 2, '366 (2x1)': 4, '366 (2x2)': 4, '377 (1x1)': 3, '377 (1x2)': 2}
+      ('u not a triplet of another SU(3)', '1', '1') {'146 (1x1)': 12, '146 (1x2)': 24, '146 (2x1)': 12, '146 (2x2)': 8, '289 (1x1)': 9, '289 (1x2)': 7, '289 (2x1)': 8, '289 (2x2)': 4, '344 (1x1)': 2, '344 (1x2)': 2, '344 (2x1)': 4, '344 (2x2)': 4, '354 (1x1)': 9, '354 (1x2)': 14, '354 (2x1)': 5, '354 (2x2)': 5, '366 (1x1)': 6, '366 (1x2)': 10, '366 (2x1)': 4, '366 (2x2)': 4, '377 (1x1)': 1, '377 (2x1)': 1}
+      ('u not a triplet of another SU(3)', '1/3', '1/3') {'146 (2x1)': 8, '354 (2x1)': 4, '366 (2x1)': 4}
+      ('u not a triplet of another SU(3)', 'none', '2') {'116 (1x1)': 6, '116 (1x2)': 8, '116 (2x1)': 2, '144 (1x1)': 12, '144 (1x2)': 16, '294 (1x1)': 2, '294 (1x2)': 3, '294 (2x1)': 2}
+      ('Q and u triplets of different SU(3)', 'none', '2') {'144 (2x1)': 4}
+      ('Q and u triplets of different SU(3)', '1', 'none') {'145 (1x1)': 20, '145 (1x2)': 32, '145 (2x1)': 20, '145 (2x2)': 4, '146 (1x1)': 8, '146 (1x2)': 12, '146 (2x1)': 12, '146 (2x2)': 8, '289 (1x1)': 8, '289 (1x2)': 7, '289 (2x1)': 4, '289 (2x2)': 1, '344 (1x1)': 4, '344 (1x2)': 8, '344 (2x1)': 2, '354 (1x1)': 4, '354 (1x2)': 4, '354 (2x1)': 2, '354 (2x2)': 2, '355 (1x1)': 8, '355 (1x2)': 24, '377 (1x1)': 3, '377 (1x2)': 6, '394 (1x1)': 80, '394 (1x2)': 96, '394 (2x1)': 136, '394 (2x2)': 64}
+      ('u not a triplet of another SU(3)', '1/3', 'none') {'108 (1x1)': 1, '108 (1x2)': 1, '146 (1x1)': 4, '146 (1x2)': 8, '146 (2x1)': 4, '146 (2x2)': 4, '231 (1x1)': 4, '231 (1x2)': 4, '262 (1x1)': 1, '262 (1x2)': 3, '272 (1x1)': 2, '272 (1x2)': 2, '279 (1x1)': 2, '279 (1x2)': 2, '279 (2x1)': 2, '288 (1x1)': 2, '289 (1x1)': 2, '289 (1x2)': 2, '289 (2x1)': 1, '294 (1x1)': 2, '306 (1x1)': 1, '306 (1x2)': 3, '349 (1x1)': 4, '349 (1x2)': 8, '349 (2x1)': 2, '349 (2x2)': 2, '354 (1x1)': 5, '354 (1x2)': 7, '354 (2x1)': 1, '354 (2x2)': 1, '376 (1x1)': 2, '376 (1x2)': 4}
+      ('u not a triplet of another SU(3)', '3', '3') {'145 (2x1)': 8, '146 (2x1)': 4, '289 (2x1)': 3, '289 (2x2)': 2, '344 (2x1)': 2, '354 (2x1)': 3, '355 (2x1)': 8}
+      ('Q and u triplets of different SU(3)', '1/3', '1/3') {'146 (2x1)': 8, '354 (2x1)': 4}
+      ('Q and u triplets of different SU(3)', '1/3', 'none') {'145 (1x1)': 4, '145 (1x2)': 4, '145 (2x1)': 16, '145 (2x2)': 4, '354 (2x1)': 2, '355 (1x1)': 8, '355 (1x2)': 8, '355 (2x1)': 16, '394 (2x1)': 16}
+      ('Q and u triplets of different SU(3)', '1/3', '1') {'145 (2x1)': 8, '354 (2x1)': 2, '355 (2x1)': 8}
+      ('u not a triplet of another SU(3)', '3', 'none') {'145 (1x1)': 4, '145 (1x2)': 4, '145 (2x1)': 8, '289 (1x1)': 1, '289 (1x2)': 1, '344 (2x1)': 2, '350 (1x1)': 2, '350 (1x2)': 3, '350 (2x1)': 2, '350 (2x2)': 2, '377 (1x1)': 1, '377 (1x2)': 1, '377 (2x1)': 1, '377 (2x2)': 1, '394 (2x1)': 8}
+      ('u not a triplet of another SU(3)', 'none', 'none') {'289 (1x1)': 10, '289 (1x2)': 10, '289 (2x1)': 8, '289 (2x2)': 2, '294 (1x1)': 2, '294 (1x2)': 2, '294 (2x1)': 2, '349 (1x1)': 8, '349 (1x2)': 16, '349 (2x1)': 18, '349 (2x2)': 18, '350 (1x1)': 6, '350 (1x2)': 13, '350 (2x1)': 12, '350 (2x2)': 13, '377 (1x1)': 1, '377 (2x1)': 1}
+      ('Q and u triplets of different SU(3)', 'none', 'none') {'289 (1x1)': 4, '289 (1x2)': 4, '289 (2x1)': 4, '349 (1x1)': 22, '349 (1x2)': 42, '349 (2x1)': 36, '349 (2x2)': 32, '350 (1x1)': 16, '350 (1x2)': 29, '350 (2x1)': 26, '350 (2x2)': 21, '377 (1x1)': 1, '377 (1x2)': 1}
+      ('u not a triplet of another SU(3)', '1', 'none') {'289 (1x1)': 8, '289 (1x2)': 6, '289 (2x1)': 4, '289 (2x2)': 1, '292 (1x1)': 32, '292 (1x2)': 16, '292 (2x1)': 16, '377 (1x1)': 1, '377 (1x2)': 2}
+      ('Q and u triplets of different SU(3)', '3', 'none') {'350 (2x1)': 1}
+   long table
+      297 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 3}")
+      171 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 3}")
+      112 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 6}")
+      103 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 5}")
+      101 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 5}")
+      99 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 6}")
+      99 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 8}")
+      98 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 5}")
+      95 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 6}")
+      75 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 3}")
+      74 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 3}")
+      59 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 5}")
+      57 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 3, '3b': 3}")
+      49 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: 3 3b 1', "u: {'3b': 6}")
+      35 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: 3 3b 1', "u: {'3b': 6}")
+      33 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 6}")
+      30 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'3b': 6}")
+      29 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 8}")
+      27 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'3': 3}")
+      26 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 12}")
+      24 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 10}")
+      24 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 8}")
+      23 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 5, '3b': 3}")
+      23 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 8}")
+      21 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 10}")
+      20 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'3': 3}")
+      10 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 10}")
+      10 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 3, '3b': 9}")
+      10 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 6, '3b': 6}")
+      9 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: 3 3b 1', "u: {'3b': 6}")
+      9 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: 3 3b 1', "u: {'1': 3, '3b': 6}")
+      8 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 2, '3b': 6}")
+      8 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 9, '3b': 3}")
+      8 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 9, '3b': 3}")
+      8 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: 3 3b 1', "u: {'1': 3, '3b': 6}")
+      8 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 15}")
+      7 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 10}")
+      6 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: 3 3b 1', "u: {'3b': 6}")
+      6 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 12}")
+      6 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 12}")
+      6 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 9, '3b': 3}")
+      5 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 7, '3': 3}")
+      5 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 6, '3b': 3}")
+      5 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: 3 3b 1', "u: {'3b': 9}")
+      5 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 5, '3b': 3}")
+      4 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 7}")
+      4 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 9}")
+      4 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 7}")
+      4 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 9}")
+      4 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 15}")
+      4 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: 3 3b 1', "u: {'1': 3, '3b': 9}")
+      4 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 6, '3b': 3}")
+      4 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: 3 3b 1', "u: {'3b': 9}")
+      3 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 9}")
+      3 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 9, '3': 3}")
+      2 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 12, '3b': 3}")
+      2 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 11, '3': 3}")
+      2 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'3b': 12}")
+      2 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 9, '3b': 6}")
+      2 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 3, '3b': 3}")
+      2 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 9, '3b': 6}")
+      2 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 7, '3b': 3}")
+      2 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 7, '3b': 3}")
+      2 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 11}")
+      2 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'3b': 3}")
+      2 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'3b': 3}")
+      1 ('SU(3) triplet', '2x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 12, '3b': 3}")
+      1 ('SU(3) triplet', '1x2', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 12, '3b': 3}")
+      1 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 12, '3b': 3}")
+      1 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'3': 3}")
+      1 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 10, '3b': 3}")
+      1 ('SU(3) triplet', '1x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 4}")
+      1 ('SU(3) triplet', '2x1', 'Q u Hu: -', 'Q d Hd: -', "u: {'1': 3, '3b': 6}")
+   strings with SU(3) triplet : 23 {366: 40, 144: 32, 354: 146, 116: 16, 262: 4, 344: 52, 355: 176, 146: 236, 288: 2, 108: 2, 294: 15, 272: 4, 306: 4, 376: 6, 231: 8, 349: 208, 377: 27, 292: 64, 279: 6, 289: 128, 145: 288, 350: 146, 394: 400}
+   strings with not one multiplet : 12 {375: 6, 410: 8, 290: 6, 238: 2, 231: 10, 271: 8, 292: 8, 295: 36, 279: 3, 280: 28, 289: 24, 307: 2}

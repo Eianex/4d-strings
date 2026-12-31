@@ -7,6 +7,8 @@
 
 # core-observer: ¿hace falta que la superficie sea igual para todos los observadores?
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Lo que sigue a este informe: la luz no cierra el paso 1 (R15027). La lista más completa por choques es la de [core-onecharge](core-onecharge.md), R15046, heurística y sin usar en la ley.
+
 > **Nota del 31 de diciembre de 2026, integración 92.** Registrado como R14880 a R14888, *solo como posible recambio futuro de la premisa 3*; la ley no lo usa. Programa repetido, misma salida. **CORRECCIÓN ([core-joining](core-joining.md), objeciones de Astra, suyas):** con el gravitón solo no se elige si los dos lados cuestan menos de 1, porque a = 1/4 pasa; O6 se retira; 3/2 por lado es una hipótesis. R14884 y R14887 entran como conjetura; R14883 y R14885, como heurístico.
 
 ## Una página para el propietario

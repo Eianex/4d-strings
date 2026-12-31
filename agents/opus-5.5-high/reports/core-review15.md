@@ -5,6 +5,8 @@
 
 # core-review15: segunda lectura de core-loop12 y de la ley en su tercera edición
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15060 a R15068. Programa repetido, misma salida. Las tres frases están ya en [core-law](core-law.md). La objeción a los círculos libres del 6 + 6 entra como nota heurística en R15062.
+
 ## Una página para el propietario
 
 **Qué he hecho.** He rehecho a mano, antes de leer las pruebas, las cuentas del lazo y las de los descartes. Luego he leído la ley línea a línea buscando trampas.

@@ -5,6 +5,8 @@
 
 # core-d8join: quitar las 8 dimensiones sin la premisa 3
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15120 a R15128. Programa repetido, misma salida. *La ley no lo usa:* es de un solo autor y lo está leyendo `core-review17` (R15160 a R15179, misma línea), sobre todo 2.1 b; además R15128 depende del paso 1 por choques. La dependencia de R14949 se cambia por R15046.
+
 ## Una página para el propietario
 
 **La pregunta.** La ley descarta un mundo de 8 dimensiones con una frase que nadie ha medido: *la cuerda es la misma superficie para todos los observadores, y cada trozo puede girar.* ¿Hace falta?

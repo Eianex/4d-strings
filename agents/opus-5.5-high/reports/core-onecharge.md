@@ -7,6 +7,8 @@
 
 # core-onecharge: ¿puede el mundo ser de 18 + 6?
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15040 a R15049. Programa repetido, misma salida. *Entra como heurístico, por debajo de lo propuesto, todo lo que cuelga de «la gravedad tira igual de todo giro» o del lazo completo (R15040, R15041, R15043 a R15045 y R15049):* core-partner es su lector hostil y no ha terminado. La ley no lo usa.
+
 ## Una página para el propietario
 
 **La pregunta.** Tras los choques, el lazo y la luz, quedaba viva una pareja de lados además de las nuestras: sitio 18 y sitio 6, con costes 3/4 y 1/4. ¿La quita el color?

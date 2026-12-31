@@ -7,6 +7,8 @@
 
 # core-loop12: ¿fijan el lazo y nuestro mundo los números 24 y 12?
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15000 a R15009. Programa repetido, misma salida. Correcciones de [core-review15](core-review15.md): 1.3 necesita además que el dilatón y el axión sean vibraciones de la misma cuerda (R15061); el nivel del color es al menos 2, y su lado tiene giro propio (R15063); que los costes sumen 1 es un resultado, y la luz no hace falta (R15064). En 18 + 6, que la luz solo pueda ir mitad y mitad está *abierto*: core-lightspin admite también (1, 0).
+
 ## Una página para el propietario
 
 **La pregunta.** La cuerda cerrada tiene dos lados. Buscamos por qué uno tiene sitio 24 y el otro 12. Aquí miro una cuerda que da una vuelta y se cierra: *el lazo*.

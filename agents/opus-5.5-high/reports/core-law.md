@@ -5,6 +5,14 @@
 
 # core-law: la ley 26 → 10 → 4 en un solo texto
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Tres frases que la prueba usaba y la lista no decía, y nada más. Las señala [core-review15](core-review15.md), segundo lector de la misma línea, que da por buena la edición (R15065, R15066, R15068):
+>
+> 1. *El paso del 8 mira la débil antes de romperse,* con quarks y W ligeros frente a la cuerda (fila F4 de 1.2).
+> 2. *Lo que se descarta respeta también las reglas de la superficie* (3′ y 1.3). Sin eso se puede perder G.
+> 3. *«Fuerza débil» quiere decir la W.* La Z la sienten también los quarks diestros.
+>
+> Además, la línea 1 dice «para D ≥ 4», y la antipartícula y la cuerda de K3 ya tienen fuente abierta. El programa lleva las dos primeras frases y sigue dando solo D = 4. La premisa 3 no cambia. Para quitar el 8 sin ella hay una propuesta, [core-d8join](core-d8join.md), que nadie ha revisado y que esta ley no usa.
+
 > **Nota del 31 de diciembre de 2026, integración 92.** Tercera edición, registrada como R14792 y R14793. R14780 pasa a sustituida por R14792 y R14784 por R14968. Programa repetido, misma salida. core-review14, core-nobind y core-weight están ya integrados. R14792 entra como heurístico: descansa en veredictos.
 
 > **Nota del 31 de diciembre de 2026, integración 91** *(sobre la segunda edición)*. Registrado como R14780 a R14791. R14780 y R14781 entraron como heurístico: la primera descansa en veredictos y la segunda en R14606, que sigue en conjetura. El desajuste sobre «linealmente» que se señaló entonces está resuelto en 1.4.
@@ -15,14 +23,14 @@
 
 1. **24.** Una cuerda cerrada que lleva la gravedad solo admite dos clases de lado: uno con sitio para 24 y coste 1, u otro con sitio para 12 y coste 1/2. Una posición ocupa 1: 24 + 2 = **26**, como mucho. *Forzado, con las hipótesis de abajo.*
 2. **8.** Hay partículas que giran 1/2, como el quark. Piden el lado de 12. Allí cada posición trae pareja: 1 + 1/2 = 3/2. Caben 12 ÷ 3/2 = 8, y 8 + 2 = **10**, como mucho. *Forzado, una vez visto ese giro.*
-3. **4.** La fuerza débil siente al quark zurdo y a ningún antiquark zurdo. *Zurdo* es el giro visto a lo largo del vuelo, casi a la velocidad de la luz. Bajamos desde 10 y tachamos los impares, sin mano; el 10, el 6 y el 2, donde el antiquark tiene la misma mano; y el 8, donde las cargas no cuadran. Queda el **4**. *Lo pide un hecho medido.*
+3. **4.** La fuerza débil (la W) siente al quark zurdo y a ningún antiquark zurdo. *Zurdo* es el giro visto a lo largo del vuelo, casi a la velocidad de la luz. Bajamos desde 10 y tachamos los impares, sin mano; el 10, el 6 y el 2, donde el antiquark tiene la misma mano; y el 8, donde las cargas no cuadran. Queda el **4**. *Lo pide un hecho medido.*
 4. **1/6.** Es lo que paga la materia en una clase de cuerdas. *Elegido. El 4 no lo usa.*
 
 **Las premisas, una sola lista.** *Cada frase resume varias condiciones; la prueba usa la lista de la sección 1.*
 
 1. *La cuerda.* Es cerrada, distingue sus dos lados e interactúa poco, en un espacio plano y sin paredes, con un solo tiempo y la misma fuerza en todo lugar y momento; lo pequeño va aparte, y las probabilidades y las energías son positivas.
 2. *El contacto.* La gravedad, las fuerzas y los quarks son vibraciones suyas, se tocan en puntos sin que importe el camino, y la gravedad tira de cada una según su velocidad.
-3. *La superficie.* Es la misma para todos los observadores, también en movimiento, y cada trozo puede girar; lo que se descarta se descarta respetando cada lado y los movimientos y giros del mundo.
+3. *La superficie.* Es la misma para todos los observadores, también en movimiento, y cada trozo puede girar; lo que se descarta se descarta respetando cada lado, los movimientos y giros del mundo y las reglas de la superficie.
 4. *Las reglas.* Son locales, sencillas, con una sola energía; valen para todas las cuerdas, sus cuentas cierran y ninguna vibración real queda sin probabilidad.
 
 **La ley en una frase.** *Si la gravedad, las fuerzas y los quarks son vibraciones de una cuerda cerrada así, un mundo donde la fuerza débil siente a los quarks rápidos zurdos y a ningún antiquark rápido zurdo, con tantos quarks como antiquarks zurdos y sin otra materia de color de una sola mano, solo puede tener 4 dimensiones.*
@@ -67,7 +75,7 @@ Línea opus-5.5-high (Opus 5.6), tercera edición, 31 de diciembre de 2026. IDs 
 | **2b** | las fuerzas y los quarks también | cada cuerda tiene un representante local con sus fantasmas: forma −1 si ese lado es NS, −1/2 si es R |
 | **2c** | el camino no importa | esos representantes, *todos juntos y antes de integrar*, tienen correladores de un solo valor. No basta pedirlo a las amplitudes |
 | **3** | la misma superficie para todos | giro propio S^{μν} local *en cada lado*, también en las componentes 0i |
-| **3′** | descartar respeta el mundo | P es la media de simetrías unitarias g de los campos locales; cada g respeta los productos, cada lado, las traslaciones y los giros totales |
+| **3′** | descartar respeta el mundo | P es la media de simetrías unitarias g de los campos locales; cada g respeta los productos, cada lado, las traslaciones, los giros totales **y las reglas de la superficie** |
 | **4a** | reglas locales y sencillas | sin índices del espacio, pesos 1/2, 1, 3/2 o 2; no cambian al trasladar la cuerda |
 | **4b** | una sola energía | una sola de peso 2 |
 | **4c** | las cuentas cierran | Q² = 0; actúan sobre todas las cuerdas |
@@ -87,8 +95,9 @@ Línea opus-5.5-high (Opus 5.6), tercera edición, 31 de diciembre de 2026. IDs 
 | F1 | los quarks giran 1/2 | tope 10 y D = 8 |
 | F2 | la tabla de abajo, a velocidad casi de la luz | impares; 10, 6 y 2; y el 8 |
 | F3 | la débil es SU(2), el color es SU(3); tantos quarks como antiquarks zurdos; color con mano, solo 3 y 3̄ | **solo el 8** |
+| F4 | F2 y F3 se leen con la débil *sin romper*; las masas de los quarks y de la W son pequeñas frente a la de la cuerda. *Lo primero es lectura; lo segundo se ve a las energías alcanzadas y se extrapola* | **solo el 8** |
 
-**F2, la tabla entera.** ¿Siente la fuerza débil?
+**F2, la tabla entera.** ¿Siente la fuerza débil, es decir, la W? *(La Z no sirve: la sienten también los quarks diestros.)*
 
 | Gira, visto a lo largo del vuelo | quark | antiquark |
 |---|---|---|
@@ -117,7 +126,7 @@ En D = 5, un doblete de masa +m y singletes de masa −m dan la tabla entera *en
 Sea g una de las simetrías de 3′. *He rehecho los tres pasos.*
 
 1. **J.** g lleva Jᵘ a A·J + W, con W del resto y de este lado. El momento no cambia y toma cualquier valor: A = 1 y W₀ = 0. Para dos corrientes, [S₀, W] = −[W₀, S] = 0: W no gira. Pero W es un vector, y un vector que no gira es cero. *Mi prueba anterior decía «norma cero, luego W = 0», y es falsa:* (ψ⁰ + ψ³)ψ² tiene norma cero y no es cero.
-2. **G.** Hay una sola regla de peso 3/2: G va a a·G, y GG no cambia, luego a² = 1. Las parejas quedan fijas.
+2. **G.** g lleva reglas a reglas (3′), y hay una sola de peso 3/2: G va a a·G, y GG no cambia, luego a² = 1. Las parejas quedan fijas. *Sin «respeta las reglas» falla:* con tres parejas (Xⁱ, ψⁱ) dentro, girar ψ⁴ con ψ⁵ sin tocar X respeta todo lo demás y no lleva G a ±G (R15066). Una g así tampoco conserva los estados físicos: pedirlo no quita nada.
 3. **S.** X va a X + a, con a un número. Que el giro total no cambie da a = 0 y W₀ = −W̃₀, con W = gSg⁻¹ − S. El lado izquierdo no nota al derecho, luego W₀ no toca los campos de este lado. Con S′ = gSg⁻¹: f S′ = [S′₀, S′] = [S₀, S′] = −[S′₀, S] = −[S₀, S] = f S. so(1, D − 1) no tiene parte abeliana, y **S′ = S.** *Corrige la segunda edición, que decía que S no sale.*
 
 **Qué sigue impuesto.** Que S exista repartido punto a punto (3), y que el descarte sea de esta clase (3′). Para descartes que no son medias de un grupo, hay que imponer a mano que P conmuta con S, con J y con las parejas de G.
@@ -145,7 +154,7 @@ Además, **la cadena ya no usa el empujón.** Solo servía para obtener los dos 
 
 *¿Se puede sacar la premisa 3 de la 2?* En parte. En una superficie igual para todos, el gravitón blando pide todas las componentes de S (R14521, R14625). Pero eso ya supone la superficie igual para todos. La dejo impuesta. **Es la premisa más débil de la lista.**
 
-*Posible premisa 3 futura (conjetura, no se usa):* pedir la relatividad solo a las partículas y a cómo se unen dos cuerdas, no a la superficie. Lo propone core-observer (ab1838d3); Astra ve huecos, y core-joining sigue en ello. Aun si sale, serviría al paso 1 y no al 8.
+*Posible premisa 3 futura (conjetura, no se usa):* pedir la relatividad solo a las partículas y a cómo se unen dos cuerdas, no a la superficie. Lo propone core-observer; Astra ve huecos. *Al 31 de diciembre:* la luz no lo cierra (R15027), y una lista más larga de choques parece cerrarlo (R15046), a la espera de un lector hostil.
 
 ### 2.2 P4, «cada lado hace su cuenta por separado» (R14782)
 
@@ -200,7 +209,7 @@ La cadena no usa P4 en ningún otro sitio. **P4 (b) para tres cuerdas cualesquie
 | F1, quarks de espín 1/2 | 4, 8, 12, 16, 20, 24 |
 | **1a, cerrada** | **4 y 8**; ver 3.5 |
 | 2c, el camino no importa | 4 y 8 |
-| las sumas con un lazo, o F3 | 4 y 8 |
+| las sumas con un lazo, F3 o F4 | 4 y 8 |
 | F2, la mano | de 2 a 10: solo quedan los topes |
 
 *Con dos tiempos,* por ejemplo 4 de espacio y 2 de tiempo, la antipartícula cambia la mano como aquí: cuenta espacio menos tiempo. *Con paredes,* la mano puede nacer en la pared.
@@ -268,7 +277,7 @@ La cadena no usa P4 en ningún otro sitio. **P4 (b) para tres cuerdas cualesquie
 
 | | Enunciado | Quién lo pide | Prueba |
 |---|---|---|---|
-| **1** | cada lado es (24, coste 1) o (12, coste 1/2); D ≤ 26 | la consistencia, con 1 a 4 | R14720 a R14726, con R14821 y R14822 |
+| **1** | para D ≥ 4, cada lado es (24, coste 1) o (12, coste 1/2); D ≤ 26 | la consistencia, con 1 a 4 | R14720 a R14726, con R14821 y R14822 |
 | **2** | con espín 1/2 hay un lado de 12; D ≤ 10 | la consistencia, **más un hecho:** F1 | core-joints3, S2 y S3 |
 | **3a** | D = 4 | **un hecho:** F2; en el 8, también F3 | core-joints3, 4 y 5, con 1.2 y 2.2 de aquí |
 | **3b** | la materia paga 1/6 | **nadie: se elige** una carga común con valores enteros | R14684 con la prueba de R14741 |
@@ -339,14 +348,14 @@ El 1/8 interior de core-joints3 y el 9/24 de core-noplanes son la misma regla. *
 | El camino corto | Astra: es una estimación; misma línea, igual |
 | P4 retirada en la clase covariante (2.2, versión 774b2b3d) | **Astra: a favor, sin contraejemplo;** suyos el atajo de 2.2 c, la fila de g′ y la separación entre local y global |
 | La lista (1) | Astra: faltaban tres hipótesis, ya puestas |
-| Esta tercera edición: la lista junta y la redacción | **nadie** |
+| Esta tercera edición: la lista junta y la redacción | misma línea: core-review15, aguanta con las tres frases de la nota; *nadie de fuera* |
 
 ## 8. Límites
 
 - *Los puntos que hay que atacar:* el paso 3 de 1.3, y en 2.2 a el paso «canal a canal».
 - El programa comprueba quién usa qué según la tabla que escribí. Si a un lema le falta una premisa en la tabla, no lo ve: *así se escaparon «orientada» y «rápido».*
 - Rehecho en esta edición: las manos, 1.3, 1.4 y el control de σ. *No rehecho:* R14720, la suma de D = 8, la cuerda de K3 × S¹, core-closed y las simulaciones que cita core-weight. No he abierto fuentes nuevas.
-- El teorema de la antipartícula es de libro, citado de memoria.
+- El teorema de la antipartícula, para D par, está en [arXiv:2211.06467](https://arxiv.org/abs/2211.06467), nota 6, y en [arXiv:1104.2051](https://arxiv.org/abs/1104.2051), sección 2; los ha abierto core-review15. *Los impares salen de 1.2, no de una fuente.*
 - *No existe todavía* una cuerda de D = 4 con vacío demostrado que dure.
 - *Ejecutado:* `core_law.py` y `ruff` sobre él. Ni pytest ni Lean.
 

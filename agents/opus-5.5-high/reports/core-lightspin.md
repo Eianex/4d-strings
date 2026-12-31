@@ -7,6 +7,8 @@
 
 # core-lightspin: ¿basta la luz para fijar 24 y 12?
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15020 a R15027. Programa repetido, misma salida. R14943, R14944, R14945 y R14947 llevan la corrección en el título; R14949 queda sustituida por R15027.
+
 ## Una página para el propietario
 
 **La pregunta.** core-joining decía: al unirse dos cuerdas, la luz deja una longitud elevada a −2 × coste. La relatividad pide un número entero, y entonces el coste es 1/2. *¿Es así?*

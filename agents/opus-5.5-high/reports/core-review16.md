@@ -5,6 +5,8 @@
 
 # core-review16: el ocho, los demás órdenes y qué significa «llenar el sitio»
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15100 a R15105. Programa repetido, misma salida. Los conteos de familias de M54, M30, M43 y M56 son los guardados.
+
 ## Para el propietario
 
 **La cuenta.** Al cerrar la cuerda tras aplicar la operación hay un número de estados de energía mínima. Tiene que ser entero.

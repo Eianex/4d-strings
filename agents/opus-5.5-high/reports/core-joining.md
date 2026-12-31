@@ -7,6 +7,8 @@
 
 # core-joining: segunda lectura de los choques
 
+> **Nota del 31 de diciembre de 2026, integración 94.** El peso de la unión, 6 − 3(suma de costes), tiene una segunda derivación (R15246). La forma más directa es 6 − (suma de contenidos) ÷ 8.
+
 > **Nota del 31 de diciembre de 2026, integración 93.** **CORRECCIÓN ([core-lightspin](core-lightspin.md)): la luz no cierra el paso 1.** Vale solo si la luz gira en el mismo campo que el gravitón; con coste 1/4 en los dos lados un segundo campo puede llevarla (R15025). El programa olvida una constante al elevar J₋₁ al cuadrado (R15023): la segunda mitad de R14943 y la forma general de R14944 estaban mal, y ya están corregidas. R14949 pasa a sustituida por R15027.
 
 > **Nota del 31 de diciembre de 2026, integración 92.** Registrado como R14940 a R14949, *solo como posible recambio futuro de la premisa 3*; la ley no lo usa. Programa repetido, misma salida. R14941 y R14945 entran como heurístico, por debajo de lo propuesto.

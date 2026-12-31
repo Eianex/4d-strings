@@ -1,0 +1,25 @@
+1. boosts on alpha^1_-n u: got, wanted, defect, for n = 1, 2, 3
+   checked: defect = (c/12 + k - 2) n^2 - (c/12 - 2a), and no other piece
+   side of 24 [('2', '2', '0'), ('4', '4', '0'), ('6', '6', '0')]
+   side of 12 [('3', '3', '0'), ('5', '5', '0'), ('7', '7', '0')]
+   D = 4 below critical, 2 + 22 longitudinal [('2', '2', '0'), ('4', '4', '0'), ('6', '6', '0')]
+   D = 4 light cone, nothing added, cost 1 [('2', '2', '0'), ('-3/2', '4', '-11/2'), ('-26/3', '6', '-44/3')]
+   D = 4 light cone, nothing added, cost 2/24 [('2', '23/6', '-11/6'), ('-3/2', '35/6', '-22/3'), ('-26/3', '47/6', '-33/2')]
+   Green-Schwarz D = 4 [('9/4', '15/4', '-3/2'), ('-1/4', '23/4', '-6'), ('-23/4', '31/4', '-27/2')]
+   Green-Schwarz D = 6 [('5/2', '7/2', '-1'), ('3/2', '11/2', '-4'), ('-3/2', '15/2', '-9')]
+   Green-Schwarz D = 10 [('3', '3', '0'), ('5', '5', '0'), ('7', '7', '0')]
+   cost 1/3, level 2 (weight 4/3 rule, critical) [('4', '10/3', '2/3'), ('8', '16/3', '8/3'), ('40/3', '22/3', '6')]
+   time-like dilaton, content 30, cost 1 [('2', '2', '0'), ('11/2', '4', '3/2'), ('10', '6', '4')]
+2. below the critical dimension: covariant count = transverse x one longitudinal module
+   bosonic D = 4 True [1, 2, 6, 13, 29, 57] content 2 + 22 = 24
+   bosonic D = 10 True [1, 8, 45, 201, 780, 2718] content 8 + 16 = 24
+   bosonic D = 25 True [1, 23, 300, 2876, 22450, 150606] content 23 + 1 = 24
+   spinning D = 4 True [1, 2, 3, 7, 14, 24] content 3 + 9 = 12
+   spinning D = 8 True [1, 6, 21, 63, 175, 448] content 9 + 3 = 12
+3. Green-Schwarz side: D, content, cost, c = 24a, level, 2a + k, top own spin of a half
+   3 3/2 1/16 True None None None
+   4 3 1/8 True 1/4 1/2 1/4
+   6 6 1/4 True 1/2 1 1/2
+   10 12 1/2 True 1 2 1
+4. three massless strings (left factor x right factor): total opposite turn S - Sbar
+   polarisations ((-1, -1, -1, -1), (-1, -1, 0, -1), (-1, 0, 0, -1)) ((-1, -1, -1, -1), (-1, -1, 0, -1), (-1, 1, 0, 0)) amplitudes -1 -1 S - Sbar [-1, 0, -1, 1, 0, -1]

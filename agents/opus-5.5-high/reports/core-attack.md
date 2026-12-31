@@ -7,6 +7,8 @@
 
 # core-attack: cuerdas reales contra las dos frases
 
+> **Nota del 31 de diciembre de 2026, integración 94.** Hay una segunda ronda, con las premisas nuevas del paso 1: dieciocho clases más y ningún contraejemplo ([core-attack2](core-attack2.md), R15289).
+
 > **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14760 a R14770. Programa repetido, misma salida. **CORRECCIÓN:** «cerrada» no es imprescindible en D = 8. El ejemplo de 2.3 es un caso de R13022, con taquión en los seis cruces ([core-closed](core-closed.md), R14841). En un interior plano o en punta basta pedir un mundo que dure ([core-branes](core-branes.md), R13020), y R14840 lo amplía. R14765 y R14767 entran con ese texto.
 
 ## Una página para el propietario

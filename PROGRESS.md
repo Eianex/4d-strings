@@ -4,7 +4,93 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (quinta entrada) · El 24 y el 12 salen de cómo tira la gravedad, y una lectura hostil no lo ha roto. La ley no cambia: hay un borrador
+
+**1. El 24 y el 12, desde la gravedad (R15180 a R15187, R15240 a R15247, R15280 a R15289).** *Argumento físico, con hipótesis. Lo ha leído un segundo lector de nuestra misma línea, que buscaba romperlo. Nadie de fuera.*
+
+Cada lado de la cuerda tiene un *sitio* y un *coste*. La ley dice que el sitio es 24 o 12. En la entrada anterior había un atajo para deducirlo. Va en cuatro pasos:
+
+1. La gravedad tira igual de todo. Lo vemos al soltar dos cuerpos.
+2. Suponemos que también tira igual de cuerdas *pesadas*, que nadie ha visto.
+3. Un gravitón muy corto se une a una cuerda larga en *un punto*. Si ahí nota el giro, el giro está repartido punto a punto.
+4. Repartirlo ocupa sitio, y cada lado tiene un tope: **2 × coste + nivel del giro = 2**.
+
+| lado | 2 × coste | nivel | suma | ¿vale? |
+|---|---:|---:|---:|---|
+| **24** | 2 | 0 | 2 | **sí** |
+| **12** | 1 | 1 | 2 | **sí** |
+| 18, junto a 6 | 3/2 | 3/2 | 3 | no |
+| 6, junto a 6 | 1/2 | 5/2 | 3 | no |
+
+*Qué ha encontrado el lector hostil.* No lo ha roto. Hizo la lista de los 69 términos que podían estropear el paso 3, y solo sobreviven los que ya contábamos. Pero ha corregido dos cosas nuestras:
+
+- **La gravedad no ve cada lado, ve la suma.** El reparto lo da que las cuerdas se unan en un punto. Decíamos «solo con la gravedad», y no es verdad.
+- **Faltaba escribir una frase:** que la gravedad no lea un segundo «giro» escondido.
+
+*Y esa frase ya se deduce.* Un segundo giro tendría que conservarse en todos los choques. Como los choques cambian la dirección de vuelo, solo puede valer cero. **Es una prueba a mano, de un autor.** Su punto más débil es suponer que un choque se puede deshacer, es decir, que no borra información.
+
+*Contra cuerdas publicadas:* diez clases antes y dieciocho ahora, sin ningún contraejemplo. **Eso no es una prueba.** La más peligrosa era una cuerda en 4 dimensiones y nada más. Parecía tener sitio 2, pero lleva una vibración extra que ocupa 22, y 2 + 22 = 24.
+
+| qué se observa | qué se extrapola | qué se pone a mano |
+|---|---|---|
+| la gravedad tira igual de todo lo que hemos medido; el espacio es plano | que tire así también de cuerdas pesadas, y en mundos con 4 dimensiones o más | que hay una cuerda cerrada que interactúa poco; que la gravedad es una vibración suya; que un observador muy rápido la ve como una suma de trozos; que se une en un punto |
+
+**2. Un borrador de la ley sin la premisa 3 (R15200 a R15206).** *Borrador condicional. La ley en vigor es la misma, la tercera edición.*
+
+La premisa 3 dice que la superficie de la cuerda es igual para todos los observadores. Es la más débil. En el borrador ya no se pone: sale de lo anterior.
+
+| | la ley de hoy | el borrador |
+|---|---:|---:|
+| condiciones puestas a mano | 15 | 9 |
+| medidas aquí y extrapoladas | 2 | 3 |
+
+*Los números dependen de cómo se agrupen las frases.* Y la premisa 3 no se va gratis. Lo que queda de ella está en dos frases: «una suma de trozos» y «se unen en un punto». Nadie las ha medido. **Esperamos a que lo lea alguien de fuera.** Tampoco explica por qué hay 4 dimensiones.
+
+**3. Doce ideas para el 4: ninguna es una causa (R15140 a R15146, R15220 a R15229).** Buscábamos una razón para pasar de 10 a 4. Once ideas caen o ya estaban hechas. La mejor era esta: *tres ondas de gravedad se unen de una sola manera, la de Einstein.*
+
+- En 10 dimensiones hay dos maneras. En 4, una. Con quarks, la frase elige el 4.
+- *Pero solo si se miran las ondas de gravedad.* Con ellas nace siempre el **dilatón**, una partícula sin giro. En 4 dimensiones, dos ondas pueden unirse y dar un dilatón. Esa es la segunda manera, y sigue ahí.
+- La frase se pone a mano. Nada conocido la obliga y no se podrá medir: habría que ver efectos de 10⁻³⁴ metros, y los datos llegan a 1 kilómetro.
+
+*Queda como una segunda manera de elegir el 4, no como una causa.* Y no hemos encontrado un principio único que dé 26, 10 y 4.
+
+**4. Por qué no puede haber dos lados de 12 (R15260 a R15266).** Si el color y la fuerza débil van en el mismo lado, ya sabíamos que el quark pesaría demasiado. ¿Y si van uno en cada lado? *Tampoco.*
+
+1. El quark gira 1/2, y ese medio giro lo pone un lado. Llámalo A.
+2. Para no pesar, el quark tiene que estar en el fondo de energía de A.
+3. Una fuerza como el color o la débil, puesta en A, lo saca del fondo.
+4. Luego las dos van en el otro lado. Y ese caso ya estaba cerrado.
+
+**La prueba para 4 dimensiones es conocida:** Dixon, Kaplunovsky y Vafa, 1987. Nosotros la hemos pasado a mano a todas las demás. *Una sorpresa:* el 4 no necesita esto. Sale igual con dos lados de 12. Lo que decide es cuál es nuestra cuerda, la de 24 + 12.
+
+**5. Los tres costes: dos obligados y uno optativo (R15300 a R15308).** *Un autor, sin revisar.* Los pasos de la ley tienen costes 1, 1/2 y 1/6. ¿Salen de lo mismo?
+
+- **1 y 1/2, sí:** los obliga el tirón de la gravedad.
+- **1/6, solo si hay además otra onda, de giro 3/2.** Nunca se ha visto. Es otra forma de decir supersimetría. Solo reparte el 1/2: 1/2 = 1/6 + 1/3.
+
+| dimensiones | 8 | 6 | 4 |
+|---|---:|---:|---:|
+| coste de la materia | 1/2 | 1/4 | 1/6 |
+
+En estas tres el coste es 1 ÷ (10 − dimensiones). *El 1/6 acompaña al 4, no lo elige.* Y en 5 la cuenta falla: sale 1/4, no 1/5. El 1/72 y el 1/144 son la contabilidad de un giro concreto.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| el 24 y el 12, «solo con la gravedad» (R15082) | con la gravedad y la unión en un punto, y para 4 dimensiones o más |
+| una parte del empujón puede mezclar los dos lados (R15081) | no puede (R15180) |
+| que la gravedad no lea otro giro se pone a mano (R15181) | se deduce, con hipótesis (R15241) |
+| R11000 quita 12 + 12 | solo con el color y la débil en el mismo lado; el resto, R15261 |
+| el rincón de R15164 podía ser un hueco | no lo es (R15263) |
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61.** Ninguna medida nueva se reproduce ni se predice.
+
+**Qué viene.** Lo que falta es una lectura de fuera: Astra tiene la lista de los 69 términos y la prueba del segundo giro. En marcha, sin conclusiones: `core-review19`, que lee el borrador entero; `core-lean1`, que pasa a Lean la aritmética y la lógica de la ley; y `core-four66`, que mira si la cuerda de 6 + 6 aguanta choques de cuatro.
+
 ## 31 de diciembre de 2026 (cuarta entrada) · Un segundo camino al 24 y al 12, por choques. La ley gana tres frases y no cambia
+
+> **Correcciones, 31 de diciembre, quinta entrada.** *Paso 5.* El atajo ha pasado una lectura hostil de nuestra misma línea. No basta la gravedad: hace falta que las cuerdas se unan en un punto. El recuento «16 a 15» queda viejo; el del borrador es 15 a 9, contado de otra manera.
 
 **1. El paso 1 por choques (R15000 a R15009, R15020 a R15027, R15040 a R15049, R15060 a R15068, R15080 a R15090).** *Argumento físico, sin terminar de revisar. La ley no lo usa.*
 

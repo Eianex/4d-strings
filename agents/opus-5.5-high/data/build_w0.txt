@@ -1,0 +1,114 @@
+== tally
+vacua 558 | 1/alpha 14.5 gravitino/W 2.15e+17 GeV W/MP^3 per unit 0.088
+su3 342 | F 0.0e+00 1.9e-18 2.1e-17 1.1e-16 6.8e-16 1.9e-14 6.2e-12 | D 4.7e-19 2.3e-17 1.1e-16 2.9e-16 1.0e-15 1.4e-14 2.6e-13
+   error of W 0.0e+00 9.2e-35 8.3e-28 1.0e-20 7.8e-16 7.6e-15 3.2e-12 | |W3+2W6| 0.0e+00 4.2e-39 2.5e-30 3.6e-22 1.7e-17 4.9e-16 3.5e-14
+   sum |T| 0.0e+00 5.2e-35 6.5e-28 5.2e-21 3.7e-02 1.2e+00 1.3e+01
+   rank count allows W / forbids Counter({False: 322, True: 20}) | W above 10 errors Counter({False: 334, True: 8}) crossed (allowed, above) Counter({(False, False): 322, (True, False): 12, (True, True): 8})
+   |W| all 0.0e+00 4.6e-53 4.6e-44 3.1e-31 1.6e-18 3.9e-17 1.0e+00
+   |W| where allowed 5.4e-19 4.3e-18 1.5e-17 8.5e-17 1.0e+00 1.0e+00 1.0e+00
+   |W| where forbidden 0.0e+00 4.6e-55 8.7e-45 2.0e-34 2.5e-19 1.6e-17 6.7e-16
+su2 216 | F 3.1e-23 9.9e-18 2.9e-17 1.8e-16 8.2e-16 6.2e-15 7.7e-13 | D 7.0e-18 5.9e-17 1.3e-16 2.3e-16 4.2e-16 3.7e-15 6.5e-14
+   error of W 0.0e+00 1.7e-18 3.2e-17 4.8e-16 3.8e-15 1.6e-14 6.2e-13 | |W3+2W6| 0.0e+00 5.8e-20 1.0e-18 1.4e-17 2.0e-16 9.3e-16 6.2e-14
+   sum |T| 0.0e+00 1.3e-03 2.8e-02 3.1e-01 2.5e+00 7.9e+00 3.4e+01
+   rank count allows W / forbids Counter({False: 178, True: 38}) | W above 10 errors Counter({False: 198, True: 18}) crossed (allowed, above) Counter({(False, False): 178, (True, False): 20, (True, True): 18})
+   |W| all 0.0e+00 2.1e-20 5.7e-19 7.0e-18 5.2e-17 2.5e-16 1.1e+00
+   |W| where allowed 3.5e-18 1.6e-17 2.9e-17 2.0e-16 6.4e-01 1.0e+00 1.1e+00
+   |W| where forbidden 0.0e+00 7.5e-21 3.1e-19 3.5e-18 3.1e-17 9.6e-17 4.3e-16
+== mass
+su2 0 1.4 0.9 other join 7       |W| 0.0863 K 3.61 largest value/string 1.96 gravitino 1.1e+17 GeV
+su2 0 1.4 0.9 104                |W| 0.1539 K 4.85 largest value/string 2.00 gravitino 3.7e+17 GeV
+su2 0 1.4 0.9 101                |W| 0.1591 K 2.58 largest value/string 1.44 gravitino 1.2e+17 GeV
+su2 0 1.4 0.9 193                |W| 0.1805 K 2.92 largest value/string 1.62 gravitino 1.7e+17 GeV
+su2 0 1.4 0.9 179                |W| 0.2998 K 2.62 largest value/string 1.52 gravitino 2.4e+17 GeV
+su2 0 1.4 0.9 121                |W| 0.3224 K 3.08 largest value/string 1.76 gravitino 3.2e+17 GeV
+su2 0 1.4 0.9 114                |W| 0.5233 K 4.09 largest value/string 2.00 gravitino 8.7e+17 GeV
+su2 0 1.4 0.9 219                |W| 0.5908 K 3.69 largest value/string 1.97 gravitino 8.0e+17 GeV
+su2 0 1.4 0.9 202                |W| 0.6513 K 3.51 largest value/string 1.74 gravitino 8.1e+17 GeV
+su2 0 1.4 0.9 207                |W| 0.8458 K 4.01 largest value/string 2.00 gravitino 1.4e+18 GeV
+su2 0 1.4 0.9 116                |W| 0.8942 K 3.26 largest value/string 1.65 gravitino 9.8e+17 GeV
+su2 0 1.4 0.9 132                |W| 0.8965 K 4.12 largest value/string 1.94 gravitino 1.5e+18 GeV
+su2 0 1.4 0.9 147                |W| 0.9847 K 3.12 largest value/string 1.74 gravitino 1.0e+18 GeV
+su3 0 1.4 0.9 46                 |W| 1.0000 K 2.30 largest value/string 2.00 gravitino 6.8e+17 GeV
+su3 0 1.4 0.9 123                |W| 1.0000 K 3.41 largest value/string 2.00 gravitino 1.2e+18 GeV
+su3 0 1.4 0.9 other join 29      |W| 1.0000 K 2.46 largest value/string 1.61 gravitino 7.4e+17 GeV
+su2 0 1.4 0.9 167                |W| 1.0000 K 2.69 largest value/string 1.83 gravitino 8.2e+17 GeV
+su2 0 1.4 0.9 206                |W| 1.0000 K 1.91 largest value/string 1.37 gravitino 5.6e+17 GeV
+su3 0 1.4 0.9 other join 28      |W| 1.0000 K 2.58 largest value/string 1.63 gravitino 7.8e+17 GeV
+su2 0 1.4 0.9 other join 18      |W| 1.0000 K 2.42 largest value/string 1.84 gravitino 7.2e+17 GeV
+su3 0 1.4 0.9 28                 |W| 1.0000 K 2.60 largest value/string 1.64 gravitino 7.9e+17 GeV
+su3 0 1.4 0.9 29                 |W| 1.0000 K 2.44 largest value/string 1.60 gravitino 7.3e+17 GeV
+su3 0 1.4 0.9 121                |W| 1.0000 K 2.83 largest value/string 1.70 gravitino 8.9e+17 GeV
+su2 0 1.4 0.9 154                |W| 1.0000 K 2.48 largest value/string 1.81 gravitino 7.5e+17 GeV
+su3 0 1.4 0.9 other join 46      |W| 1.0000 K 2.30 largest value/string 2.00 gravitino 6.8e+17 GeV
+su2 0 1.4 0.9 205                |W| 1.1404 K 3.05 largest value/string 1.96 gravitino 1.1e+18 GeV
+zeros 532 error in the gravitino (GeV): median 8e+00 largest 7e+05 | K median 1.37
+largest value/string: zeros min median max [0.06, 1.44, 2.0] | not zero [1.37, 1.78, 2.0]
+== first
+('su3', 'all products off') {('ttt U6', 'none'): 230, ('+ t6 U3', 'none'): 230, ('+ q', 'present, does not break'): 210, ('+ q', 'none'): 22, ('ttt U6', 'present, does not break'): 2, ('+ t6 U3', 'present, does not break'): 2}
+('su2', 'products on') {('ttt U6', 'present, does not break'): 158, ('+ t6 U3', 'breaks'): 119, ('+ q', 'breaks'): 120, ('+ t6 U3', 'present, does not break'): 39, ('+ q', 'present, does not break'): 40, ('ttt U6', 'none'): 3, ('+ t6 U3', 'none'): 3, ('+ q', 'none'): 1}
+('su2', 'all products off') {('ttt U6', 'none'): 17, ('+ t6 U3', 'none'): 17, ('+ q', 'present, does not break'): 10, ('+ q', 'none'): 7}
+('su3', 'products on') {('ttt U6', 'none'): 9, ('+ t6 U3', 'none'): 9, ('+ q', 'present, does not break'): 27, ('ttt U6', 'present, does not break'): 80, ('+ t6 U3', 'present, does not break'): 21, ('+ t6 U3', 'breaks'): 60, ('+ q', 'breaks'): 62, ('+ q', 'none'): 1, ('ttt U6', 'breaks'): 1}
+32 s
+== move
+brought back 75 | not converged 59 | ended in another family 4 | largest change of W: zeros 3e-16 not zero 5e-16 | fields moved min median max ['29%', '74%', '769%'] 14 s
+== vacua where the count allows W: name, fields on, [products, rank, rank with ones], W3, W6
+su3 all products off (sum|T|<1e-10) 232 zero with products on 102 nonzero 8
+   su3 0 1.4 0.9 4 on 47 prod,rk [50, 20, 21] W3 [-0. -0.] W6 [ 0. -0.] sum 0.075 hat 1.219 rms 0.467 least 0.001
+   su3 0 1.4 0.9 6 on 36 prod,rk [44, 17, 18] W3 [-0.  0.] W6 [ 0. -0.] sum 0.082 hat 0.904 rms 0.523 least 0.01
+   su3 0 1.4 0.9 28 on 44 prod,rk [60, 19, 20] W3 [-1.      1.7321] W6 [ 0.5   -0.866] sum 5.1 hat 1.149 rms 0.598 least 1e-05
+   su3 0 1.4 0.9 29 on 40 prod,rk [32, 15, 16] W3 [ 2. -0.] W6 [-1.  0.] sum 4.8 hat 1.123 rms 0.607 least 2e-05
+   su3 0 1.4 0.9 46 on 47 prod,rk [62, 20, 21] W3 [-1.      1.7321] W6 [ 0.5   -0.866] sum 4.6 hat 1.4 rms 0.544 least 4e-05
+   su3 0 1.4 0.9 48 on 44 prod,rk [44, 17, 18] W3 [-0. -0.] W6 [0. 0.] sum 0.78 hat 1.4 rms 0.626 least 4e-05
+   su3 0 1.4 0.9 55 on 46 prod,rk [48, 19, 20] W3 [-0.  0.] W6 [0. 0.] sum 3.2 hat 1.4 rms 0.622 least 0.0008
+   su3 0 1.4 0.9 58 on 42 prod,rk [44, 17, 18] W3 [ 0. -0.] W6 [-0.  0.] sum 2.7 hat 1.183 rms 0.5 least 0.0004
+   su3 0 1.4 0.9 101 on 46 prod,rk [50, 20, 21] W3 [-0. -0.] W6 [0. 0.] sum 0.19 hat 1.4 rms 0.594 least 2e-05
+   su3 0 1.4 0.9 110 on 43 prod,rk [44, 17, 18] W3 [-0.  0.] W6 [0. 0.] sum 1.4 hat 1.4 rms 0.662 least 5e-05
+   su3 0 1.4 0.9 121 on 48 prod,rk [62, 20, 21] W3 [-1.      1.7321] W6 [ 0.5   -0.866] sum 4.3 hat 1.192 rms 0.598 least 0.001
+   su3 0 1.4 0.9 123 on 46 prod,rk [60, 19, 20] W3 [-1.      1.7321] W6 [ 0.5   -0.866] sum 10 hat 1.4 rms 0.67 least 1e-05
+   su3 0 1.4 0.9 129 on 42 prod,rk [44, 17, 18] W3 [0. 0.] W6 [0. 0.] sum 1.2 hat 1.065 rms 0.434 least 3e-05
+   su3 0 1.4 0.9 other join 4 on 47 prod,rk [50, 20, 21] W3 [-0.  0.] W6 [-0.  0.] sum 0.078 hat 1.219 rms 0.467 least 0.0006
+   su3 0 1.4 0.9 other join 28 on 46 prod,rk [62, 20, 21] W3 [-1.      1.7321] W6 [ 0.5   -0.866] sum 5.1 hat 1.146 rms 0.583 least 0.0001
+   su3 0 1.4 0.9 other join 29 on 44 prod,rk [32, 15, 16] W3 [ 2. -0.] W6 [-1.  0.] sum 4.8 hat 1.129 rms 0.582 least 1e-05
+   su3 0 1.4 0.9 other join 46 on 47 prod,rk [62, 20, 21] W3 [-1.      1.7321] W6 [ 0.5   -0.866] sum 4.6 hat 1.4 rms 0.544 least 0.0003
+   su3 0 1.4 0.9 other join 55 on 46 prod,rk [48, 19, 20] W3 [ 0. -0.] W6 [0. 0.] sum 3.2 hat 1.4 rms 0.621 least 0.02
+   su3 0 1.4 0.9 other join 58 on 39 prod,rk [44, 17, 18] W3 [ 0. -0.] W6 [-0.  0.] sum 2.4 hat 1.208 rms 0.51 least 0.04
+   su3 0 1.4 0.9 other join 101 on 47 prod,rk [50, 20, 21] W3 [-0.  0.] W6 [ 0. -0.] sum 0.16 hat 1.4 rms 0.587 least 7e-05
+su2 all products off (sum|T|<1e-10) 17 zero with products on 181 nonzero 18
+   su2 0 1.4 0.9 101 on 65 prod,rk [576, 38, 39] W3 [0.3161 0.0368] W6 [-0.158  -0.0184] sum 13 hat 1.01 rms 0.49 least 4e-05
+   su2 0 1.4 0.9 102 on 65 prod,rk [582, 39, 40] W3 [-0.  0.] W6 [-0. -0.] sum 2.8 hat 1.08 rms 0.382 least 9e-05
+   su2 0 1.4 0.9 104 on 66 prod,rk [576, 38, 39] W3 [-0.1603  0.2628] W6 [ 0.0802 -0.1314] sum 5.3 hat 1.4 rms 0.667 least 0.01
+   su2 0 1.4 0.9 106 on 63 prod,rk [390, 36, 37] W3 [0. 0.] W6 [-0. -0.] sum 3.2 hat 1.13 rms 0.532 least 0.0005
+   su2 0 1.4 0.9 108 on 65 prod,rk [310, 35, 36] W3 [ 0. -0.] W6 [-0.  0.] sum 0.98 hat 1.005 rms 0.338 least 0.0007
+   su2 0 1.4 0.9 111 on 63 prod,rk [310, 35, 36] W3 [-0.  0.] W6 [0. 0.] sum 0.45 hat 1.144 rms 0.395 least 0.0009
+   su2 0 1.4 0.9 114 on 57 prod,rk [570, 37, 38] W3 [-0.987   0.3485] W6 [ 0.4935 -0.1742] sum 22 hat 1.4 rms 0.659 least 0.01
+   su2 0 1.4 0.9 116 on 63 prod,rk [393, 34, 35] W3 [-1.772  -0.2421] W6 [0.886  0.1211] sum 13 hat 1.155 rms 0.56 least 0.02
+   su2 0 1.4 0.9 117 on 62 prod,rk [390, 36, 37] W3 [ 0. -0.] W6 [-0.  0.] sum 0.29 hat 1.008 rms 0.334 least 1e-05
+   su2 0 1.4 0.9 120 on 64 prod,rk [217, 32, 33] W3 [-0. -0.] W6 [0. 0.] sum 0.22 hat 1.365 rms 0.468 least 0.001
+   su2 0 1.4 0.9 121 on 66 prod,rk [576, 38, 39] W3 [-0.4034 -0.5031] W6 [0.2017 0.2515] sum 12 hat 1.231 rms 0.532 least 0.0001
+   su2 0 1.4 0.9 122 on 65 prod,rk [582, 39, 40] W3 [ 0. -0.] W6 [-0. -0.] sum 1.4 hat 1.075 rms 0.368 least 0.0003
+   su2 0 1.4 0.9 125 on 64 prod,rk [390, 36, 37] W3 [-0. -0.] W6 [0. 0.] sum 4 hat 1.197 rms 0.413 least 0.0001
+   su2 0 1.4 0.9 132 on 66 prod,rk [576, 38, 39] W3 [-1.202  -1.3304] W6 [0.601  0.6652] sum 20 hat 1.357 rms 0.615 least 0.02
+   su2 0 1.4 0.9 143 on 64 prod,rk [384, 33, 34] W3 [-0.  0.] W6 [ 0. -0.] sum 6.2 hat 1.017 rms 0.529 least 0.005
+   su2 0 1.4 0.9 145 on 64 prod,rk [217, 32, 33] W3 [-0.  0.] W6 [ 0. -0.] sum 15 hat 1.4 rms 0.672 least 0.009
+   su2 0 1.4 0.9 147 on 66 prod,rk [576, 38, 39] W3 [-0.9988  1.6972] W6 [ 0.4994 -0.8486] sum 16 hat 1.222 rms 0.535 least 0.003
+   su2 0 1.4 0.9 151 on 66 prod,rk [582, 39, 40] W3 [-0. -0.] W6 [-0.  0.] sum 0.64 hat 0.973 rms 0.323 least 7e-05
+   su2 0 1.4 0.9 154 on 64 prod,rk [570, 37, 38] W3 [2. 0.] W6 [-1. -0.] sum 16 hat 1.269 rms 0.485 least 5e-05
+   su2 0 1.4 0.9 167 on 63 prod,rk [570, 37, 38] W3 [-1.      1.7321] W6 [ 0.5   -0.866] sum 8 hat 1.284 rms 0.508 least 2e-05
+   su2 0 1.4 0.9 168 on 67 prod,rk [588, 40, 41] W3 [-0.  0.] W6 [ 0. -0.] sum 1.5 hat 0.838 rms 0.358 least 0.002
+   su2 0 1.4 0.9 174 on 64 prod,rk [390, 36, 37] W3 [-0. -0.] W6 [ 0. -0.] sum 2 hat 0.772 rms 0.352 least 0.0001
+   su2 0 1.4 0.9 179 on 66 prod,rk [576, 38, 39] W3 [0.1165 0.5882] W6 [-0.0582 -0.2941] sum 12 hat 1.069 rms 0.491 least 0.0003
+   su2 0 1.4 0.9 193 on 66 prod,rk [576, 38, 39] W3 [-0.3598  0.0294] W6 [ 0.1799 -0.0147] sum 18 hat 1.138 rms 0.518 least 0.0001
+   su2 0 1.4 0.9 194 on 61 prod,rk [384, 33, 34] W3 [-0. -0.] W6 [ 0. -0.] sum 6 hat 0.986 rms 0.426 least 0.002
+   su2 0 1.4 0.9 202 on 62 prod,rk [384, 33, 34] W3 [ 1.3025 -0.0026] W6 [-0.6513  0.0013] sum 11 hat 1.222 rms 0.586 least 0.0003
+   su2 0 1.4 0.9 205 on 64 prod,rk [570, 37, 38] W3 [-1.1723 -1.9564] W6 [0.5862 0.9782] sum 17 hat 1.371 rms 0.537 least 0.0003
+   su2 0 1.4 0.9 206 on 64 prod,rk [570, 37, 38] W3 [-1.      1.7321] W6 [ 0.5   -0.866] sum 9 hat 0.959 rms 0.425 least 0.0005
+   su2 0 1.4 0.9 207 on 66 prod,rk [576, 38, 39] W3 [1.593  0.5693] W6 [-0.7965 -0.2846] sum 15 hat 1.4 rms 0.607 least 0.0007
+   su2 0 1.4 0.9 208 on 49 prod,rk [201, 29, 30] W3 [0. 0.] W6 [-0.  0.] sum 0.79 hat 1.11 rms 0.42 least 0.003
+   su2 0 1.4 0.9 219 on 57 prod,rk [570, 37, 38] W3 [-0.3915 -1.1149] W6 [0.1958 0.5575] sum 15 hat 1.384 rms 0.626 least 0.007
+   su2 0 1.4 0.9 221 on 64 prod,rk [217, 32, 33] W3 [0. 0.] W6 [-0. -0.] sum 3 hat 1.4 rms 0.546 least 0.005
+   su2 0 1.4 0.9 222 on 61 prod,rk [294, 32, 33] W3 [ 0. -0.] W6 [-0.  0.] sum 2.2 hat 1.147 rms 0.431 least 0.004
+   su2 0 1.4 0.9 other join 7 on 66 prod,rk [576, 38, 39] W3 [0.1545 0.0768] W6 [-0.0772 -0.0384] sum 16 hat 1.373 rms 0.575 least 0.02
+   su2 0 1.4 0.9 other join 14 on 65 prod,rk [310, 35, 36] W3 [ 0. -0.] W6 [-0.  0.] sum 2.5 hat 1.4 rms 0.527 least 0.004
+   su2 0 1.4 0.9 other join 18 on 67 prod,rk [582, 39, 40] W3 [-1.     -1.7321] W6 [0.5   0.866] sum 13 hat 1.293 rms 0.467 least 0.002
+   su2 0 1.4 0.9 other join 39 on 66 prod,rk [582, 39, 40] W3 [-0.  0.] W6 [ 0. -0.] sum 1.6 hat 1.135 rms 0.371 least 5e-05
+   su2 0 1.4 0.9 other join 47 on 66 prod,rk [582, 39, 40] W3 [ 0. -0.] W6 [-0.  0.] sum 2.4 hat 0.975 rms 0.367 least 0.0003

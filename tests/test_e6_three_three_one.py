@@ -12731,3 +12731,92 @@ def test_r17946_r18055_integration_114() -> None:
     # R18055: longest charge of a massless neutral field
     size = Fr(15, 4) - Fr(1, 4) / Fr(13, 12)
     assert abs(size - 3.52) < 0.01 and 2 * size < 9 and 2 * Fr(9, 2) == 9
+
+
+def test_r17939_r18160_integration_115() -> None:
+    """Integration 115: one size of the values, half charges as eights, the turn (1,2,3)/6."""
+    import re
+    from fractions import Fraction as Fr
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R18041: with one field, k_Y = 5/3 admits 43 loose pairs and 13/6 about 20
+    one = text("build_onesize.txt")
+    assert "k_Y 1.67 x 0.06 {0: 0.0, 5: 0.0, 10: 0.0, 15: 0.0, 20: 0.0, 30: 0.0, 43: 0.0}" in one
+    assert "k_Y 2.17 x 0.06 {0: 0.0, 5: 0.0, 10: 0.0, 15: 0.0, 20: 0.03, 30: 0.74, 43: 1.61}" in one
+    # R18058, R18080: the lepton string, one size and one more whole force
+    lepton = text("build_lepton.txt")
+    at = [float(x) for x in re.findall(r"free factor 1\.0 .*at 4e10: miss ([\d.]+)", lepton)]
+    assert at == [10.45, 8.87]
+    assert min(float(x) for x in re.findall(r"\) miss ([\d.]+) m", lepton)) == 2.73
+    # R18090, R18091, R18092: the 904 places
+    few = text("build_fewloose.txt")
+    assert "places {(0, 0): 812, (0, 3): 32, (3, 0): 16, (3, 3): 40, (4, 3): 4}" in few
+    assert "(6, 3, 0) 776 10 20.8 {0: 280, 2: 496} {(0, 0): 776}" in few
+    tops = few[few.index("one top for one Higgs") : few.index("fourteen loose pairs")]
+    rows = re.findall(r"^    \((\d+), (\d+), (\d+),.*\) (\d+) \(", tops, re.M)
+    assert sum(int(r[3]) for r in rows) == 40
+    assert {(r[1], r[2]) for r in rows} == {("3", "3")} and min(int(r[0]) for r in rows) == 39
+    # R18094: Q Q D waits for three neutral fields
+    assert "Q Q D    least number of fields: products {3: 27}" in few
+    # R18012: 9 / 3 = 3 in 38 places
+    assert "only three families left: 38" in text("build_turn123.txt")
+    # R18070: the top and the bottom in one doublet
+    matrix = text("build_b74.txt")
+    for a, v in re.findall(r"a ([\d.]+), angle of n and m 0: .*?V_tb ([\d.]+)", matrix):
+        assert abs(1 / (1 + float(a) ** 2) ** 0.5 - float(v)) < 1e-4
+    # R18074, R18076: clean places of the two larger mothers
+    assert "clean places 144 contents 9" in matrix
+    assert "places 504 ; with a top at first order 0" in matrix
+    # R18077: weights of one triplet of each SU(3) of E6 with fractional charges
+    k = Fr(5, 3)
+    y_right = [Fr(1, 3), Fr(1, 3), Fr(-2, 3)]  # the rest of hypercharge sits in the left SU(3)
+    y_left = [Fr(-1, 6), Fr(-1, 6), Fr(1, 3)]
+    assert (sum(y * y for y in y_right) + sum(y * y for y in y_left)) * 2 / k == 1
+    # R18096, R18097, R18099: M74 with one size
+    m74 = text("build_count74.txt")
+    assert "allow: 125 ; kept by the rule of k 15" in m74
+    assert "waiting two more | miss, x: [0.09, 0.1]" in m74
+    strict = m74[m74.index("==== all") :]
+    first = re.search(r"least miss by x: \{(.*?)\}", strict)
+    assert first is not None
+    assert min(float(x.split(": ")[1]) for x in first.group(1).split(", ")) == 5.57
+    # R18102, R18103: how much matter the twisted sector owes to the empty state
+    debts = text("build_noexo.txt")
+    pairs = re.findall(r"^3 \(.*?\) (\{.*?\}) 81 \+ 9 n.* = (\d+)$", debts, re.M)
+    assert len(pairs) == 14
+    for left, total in pairs:
+        n = {key: int(v) for key, v in re.findall(r"([\d.]+): (\d+)", left)}
+        assert 81 + 9 * n.get("0.66667", 0) - 27 * n.get("0.33333", 0) == n["1.0"] == int(total)
+    bare = re.findall(r"sum of weights = (\d+) \| 2V: \{\} \| 3V: \{\}", debts)
+    assert bare == ["36"]
+    # R18104: strings without a massless fractional charge
+    empty = [int(x) for x in re.findall(r"all empty (\d+)", debts)]
+    assert empty == [1575, 222, 130, 7] and (sum(empty[:2]), sum(empty[2:])) == (1797, 137)
+    # R18112: SU(8) with a 28 and four antieights to Sp(4): fields eaten and left
+    su8, sp4 = 8**2 - 1, 4 * 5 // 2
+    assert 28 + 4 * 8 - (su8 - sp4) == 7
+    # R18118, R18119: the loop term and the four forces of (10,21,37)
+    eight = text("build_eight.txt")
+    assert "4.0 x at 1/alpha = 15: 0.202" in eight and "20.0 x at 1/alpha = 15: 0.452" in eight
+    assert "half spread 2.00 x 1.000 1/alpha brake 26.5" in eight
+    assert (30.4 - 26.4) / 2 == 2.0
+    # R18134, R18138, R18139: the lock of the thirds
+    lock = text("build_lock3.txt")
+    assert "{'PASS': 14, 'b: too much hidden matter to grow': 2}" in lock
+    assert len(re.findall(r"lock fails in 0 fields", lock)) == 16
+    vacuum = lock[lock.index("## vacuum") : lock.index("## singlet")]
+    ends = [float(x) for x in re.findall(r"least miss by x: \{.*?0\.3: ([\d.]+)\}", vacuum)]
+    assert (min(ends), max(ends)) == (3.41, 4.39)
+    assert lock.count("rules 4096 {'not three': 4096}") == 6
+    # R18140, R18142, R18143, R18144: three equal forces
+    cube = text("build_cube.txt")
+    assert "d 6: miss 0.42 at M3 6.9e+13 GeV" in cube
+    assert "order 3 relative phase -> phase after the exchange: {0: [2], 1: [0], 2: [1]}" in cube
+    assert cube.count("(14, 14) heavy with at most n fields {1: 8, 2: 12, 3: 14}") == 3
+    asked = re.findall(r"^\(21,\d+\).*$", cube, re.M)
+    assert max(float(x) for row in asked for x in re.findall(r", m ([\de+.-]+)", row)) == 7e4

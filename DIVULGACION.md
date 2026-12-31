@@ -1,6 +1,106 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, vigésima primera entrada): tres familias que no vienen de los tres planos, una cuña que se desvanece y una regla para contar antes de construir
+## Lo último (31 de diciembre, vigésima segunda entrada): dejamos de tirar los dados, el universo joven pide un neutrino ligero y dos mundos que se quedan con nuestras fuerzas
+
+**En una frase.** Hemos calculado por primera vez con qué fuerza chocan las partículas de una de nuestras cuerdas, y eso ha tumbado resultados nuestros y ha abierto un método mejor. *Ningún número medido sale todavía.*
+
+### 1. Dejar de tirar los dados
+
+En una cuerda nadie elige con qué fuerza chocan las partículas: lo fija la propia cuerda. Pero calcularlo cuesta. Hasta ahora, en la cuerda **M65**, sorteábamos esos números cerca de 1.
+
+**Paso 1. Tres partículas.** Una partícula de la cuerda se puede ver como una onda. Tres ondas solo se unen si sus flechas suman cero. Si no suman cero, no hay choque. Si suman cero, la fuerza es siempre la misma, *g*, con signo más o menos. En M65 hay 1224 uniones así.
+
+**Paso 2. Seis partículas.** Las reglas de cargas permiten 1287 choques. Calculados uno a uno:
+
+> 1287 = 717 que valen cero + 570 que no.
+
+*Más de la mitad no existían.* Que algo esté permitido no quiere decir que ocurra.
+
+**Paso 3. De dónde salen los tamaños.** Los que quedan valen 1, 2, 3 o 6 veces 1,861. Para los de un tipo sabemos por qué. Se parte de tres partículas «giradas», y se añaden otras sin girar:
+
+- cada una que añades multiplica por 2,235, que es el área de una rosquilla de seis lados, medida en su unidad;
+- se divide por las maneras de ponerlas en fila: una, 1; dos, 1 × 2; tres, 1 × 2 × 3 = 6.
+
+Con tres añadidas:
+
+> 2,235 × 2,235 × 2,235 ÷ 6 = 11,17 ÷ 6 = **1,861**.
+
+Con cuatro habría que multiplicar otra vez por 2,235 y dividir por 24. *Puedes seguir tú.* Falta solo un número entero, que cuenta cuántas filas no se cancelan; a veces es cero.
+
+**Paso 4. Qué se cae.** Un equilibrio es un reparto de valores en el que los empujes se anulan. Los que teníamos en M65 se apoyaban en choques que son cero, como una mesa con patas pintadas. En ellos dos de cada tres veces las fuerzas casi se juntaban. **Era cosa del sorteo.** Lo retiramos.
+
+Una cuenta posterior ha buscado equilibrios con los números de verdad, y en el grupo de campos que ha mirado M65 no pasa: *la apartamos ahí*. Queda otro grupo sin mirar. Lo contaremos en la próxima entrada.
+
+**Paso 5. Qué se gana.** El método vale para otras cuerdas. Donde antes había un dado, ahora puede haber una cuenta.
+
+### 2. Lo que el universo joven le pide a la cuerda
+
+El **dilatón** es el mando del volumen de todas las fuerzas. Lo sujetamos con un muelle, al que llamamos *freno*. ¿Qué pasó con él cuando el universo empezaba?
+
+**Paso 1.** El dilatón vive un rato y se deshace. De cada 100, unos 4 dan **gravitinos**, los compañeros de la gravedad.
+
+**Paso 2.** Cada gravitino se deshace en un **gaugino**, el compañero de una fuerza.
+
+**Paso 3.** Hay una regla, la **paridad de materia**: cada partícula conocida lleva un +1 y cada compañera un −1, y el producto no puede cambiar. Si un −1 se deshace, tiene que salir otro −1 más ligero. ¿Y el más ligero de todos? No le queda nadie: *vive para siempre*.
+
+**Paso 4.** Entonces hoy deberíamos ver esos gauginos en forma de materia oscura. Según nuestra estimación sobran, como poco, **un millón de veces**.
+
+**La salida.** La regla tiene que romperse, pero muy poco. En la cuerda eso solo lo hace un neutrino que no hemos visto, el **neutrino derecho**, al tomar un valor pequeño. Y aquí viene lo bonito. Si pesa mucho, se comporta como un péndulo pesado: vuelve a cero. *Tiene que ser ligero.*
+
+**Un ejemplo.** Ese mismo neutrino da su peso a los que sí vemos:
+
+> peso visto ≈ (acoplo × 174 GeV)² ÷ peso del derecho.
+
+Aquí 174 GeV es el valor del campo de Higgs *(un GeV es más o menos la masa de un protón)*. Pon un acoplo de 0,0001 y un peso de 10⁷ GeV. Primero, 0,0001 × 174 = 0,0174. Al cuadrado, 0,0003. Entre 10⁷ queda 3 × 10⁻¹¹ GeV, que son *unas centésimas de electronvoltio*. Lo medido pide unas 0,05. **Es el tamaño bueno, pero el acoplo lo hemos elegido.** No es un acierto.
+
+*Aviso:* todo esto supone que el dilatón llegó a llevar casi toda la energía de aquel universo.
+
+Por esto **M1**, nuestra cuerda de referencia, pasa de candidata a *reserva*. En los dos equilibrios suyos que tenemos guardados, nada sujeta el dilatón y los neutrinos derechos pesan demasiado. No está descartada: tiene otros que no hemos mirado.
+
+### 3. El ángulo que distingue materia y antimateria
+
+Las masas de los quarks esconden un ángulo, una **fase**, que trata distinto a la materia y a la antimateria. Se mide. Pensamos que el número tres podría regalarla.
+
+**Paso 1. El primer choque de tres copias.** Da dos quarks iguales, uno sin masa, y ninguna fase. *Cerrado.*
+
+**Paso 2. Un tercio de vuelta.** La ecuación x × x × x = −1 tiene tres soluciones: x = −1, y la misma girada uno y dos tercios de vuelta. Parecía un ángulo gratis. Pero siempre está la solución sin ángulo. Las otras son ella misma girada, y si el giro es una simetría exacta, *nadie nota la diferencia*. Si no lo es, el ángulo se mueve al añadir otro término. *Cerrado también*, en nuestro punto y para un solo trío de campos.
+
+**Paso 3. Tres términos.** Ahora toma 1 + p × u + u × u = 0. Con p = 1, el ángulo de u es de un tercio de vuelta. Con p = 0,7 ya es de 0,307 vueltas. *Aquí sí hay un ángulo de verdad*, y depende de p. Para predecirlo hay que **calcular** p, no elegirlo. Por eso importa la sección 1. Este camino sigue abierto.
+
+### 4. Dos mundos con solo nuestras fuerzas
+
+Nuestras cuerdas traen partículas y fuerzas de más. Queremos que todas pesen mucho y no se vean. Con un método nuevo, dos cuerdas se quedan solo con nuestras fuerzas:
+
+| | Cuerda 24 | Cuerda 17 |
+|---|---|---|
+| ¿Pesa todo lo que sobra? | sí, en un punto | los quarks, sí; quedan ligeros siete pares de leptones |
+| ¿Se juntan las tres fuerzas? | sí: 24,0, 24,1 y 24,0 | no |
+| ¿Vive el protón? | **no** | sí |
+
+*La 24 no es un acierto.* Movimos los valores a mano hasta que las fuerzas y el top encajaron. Enseña que ese mundo cabe, no que salga solo. Además, al añadir los choques de seis campos el punto se pierde, y esos números todavía son sorteados.
+
+La 17 tiene una paridad que guarda al protón. Por eso es la que queremos seguir: si calculamos sus choques de seis campos, quizá sus leptones de más ganen peso. *O quizá no.*
+
+El camino sin supersimetría, el de D17, D18 y D19, descansa. Una partícula de media carga es su propio contrario: si todas caen en la misma casilla, no encuentran pareja para pesar pronto. En las 18 cuerdas de la lista siempre queda alguna así.
+
+### 5. Lo que hemos corregido hoy
+
+- Los equilibrios de M65 con números sorteados, y sus fuerzas casi juntas: *retirados*.
+- En la cuerda 17 dijimos que dos puntos morían porque la hipercarga se disparaba. Contamos mal: algunas partículas ligeras se las comen otras pesadas. *Hay que repetirlo.*
+- Un programa nuestro dejaba unirse a tres copias iguales, y eso vale cero. En D17, D18 y D19 las masas de un solo campo no cambian.
+- Creímos que los choques de nueve campos pesarían tanto como los de seis. En los que ya sabemos calcular, *pesan mucho menos*.
+
+### 6. ¿Cuánto hay que creerse?
+
+- **Los choques de tres campos, la regla de los tamaños y los dos caminos cerrados de la fase:** a mano, con comprobaciones por código.
+- **Los choques de seis campos:** por código, con un error de un 2 % en los tamaños.
+- **El universo joven y el neutrino ligero:** estimaciones, con factores desconocidos puestos a uno.
+- **Las cuerdas 24 y 17:** por código, con números de seis campos sorteados.
+- **En todo:** un solo autor, y nadie más lo ha leído. *Ningún número medido sale todavía.*
+
+**Para leer más.** Los gravitinos que deja un campo como el dilatón: [hep-ph/0602061](https://arxiv.org/abs/hep-ph/0602061). Un exceso de materia guardado en un giro: [hep-ph/9507453](https://arxiv.org/abs/hep-ph/9507453). La diferencia entre materia y antimateria como simetría de la cuerda: [hep-th/9205011](https://arxiv.org/abs/hep-th/9205011).
+
+## 31 de diciembre (vigésima primera entrada): tres familias que no vienen de los tres planos, una cuña que se desvanece y una regla para contar antes de construir
 
 **En una frase.** Hemos construido dos mundos nuevos que cumplen lo que les pedíamos por dentro, y los dos suspenden el mismo examen: que las fuerzas se junten. *Ningún número medido sale todavía.*
 

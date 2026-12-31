@@ -4,6 +4,75 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (vigésima segunda entrada) · Los choques de una cuerda, calculados por primera vez y no sorteados; el universo joven pide un neutrino derecho ligero; y dos cuerdas con solo nuestras fuerzas, cada una con su fallo
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hasta hoy, para buscar un equilibrio en M65 sorteábamos la fuerza de los choques entre partículas. *Ya no hace falta en los de tres y seis campos.* El precio es que caen los equilibrios que habíamos encontrado con números sorteados.
+
+> **Lo mejor de hoy.** Que una regla de cargas permita un choque no quiere decir que exista: en M65, de 1287 choques de seis campos permitidos, 717 valen cero.
+
+Un autor por resultado, **sin lector**. Primera aproximación; las fuerzas de la cuerda 24, a dos lazos casi todas. **Ningún número medido queda reproducido.**
+
+### Lo nuevo
+
+**1. Los números propios de M65** (R17784 a R17789, R17820 a R17829 y R17840 a R17844).
+
+1. **Tres campos.** Los 1224 choques permitidos valen g, la fuerza de la cuerda, con signo más o menos (*el tamaño, a mano; los signos, por código*).
+2. **Seis campos neutros.** 717 son cero. Los otros 570 valen 1, 2, 3 o 6 veces 1,861 (*por código*).
+3. **La regla.** Si a tres campos girados se añaden n sin girar, el acoplo es
+
+> Λⁿ × entero ÷ (1 × 2 × … × n), con Λ = 2,235.
+
+   Con n = 3 da 2,235³ ÷ 6 = 1,861. Acierta los 648 casos de ese tipo (*a mano, comprobado*).
+4. **El tope.** Los campos sin girar de un plano no pueden pasar de la masa de Planck, y la serie es de fiar hasta 0,56 de ella (*a mano, en una dirección sencilla*).
+
+**Qué deshace.** Los equilibrios de `build-m65two` se apoyaban en choques que son cero. Sus separaciones entre fuerzas de 1,0 y 0,8, y su masa de supercompañeras, **no son resultados de M65**. Una pasada posterior ya ha resuelto las ecuaciones con los números verdaderos y *aparta M65 en el conjunto de campos mirado, el 18*. El conjunto 3 no se ha mirado. Esas fichas entran en la próxima integración.
+
+**Qué abre.** El método sirve para otras cuerdas. Faltan los choques de nueve campos o más con seis girados, y 525 de los 717 ceros siguen sin explicación.
+
+**2. El universo joven le pide algo a la cuerda** (R17790 a R17814, *estimación*).
+
+1. Nuestro freno sujeta el dilatón, que se desintegra tarde y deja gravitinos.
+2. Cada gravitino acaba en un gaugino.
+3. Si la paridad de materia es exacta, el gaugino más ligero no se desintegra. **Sobran entre un millón y 50 000 millones de veces.**
+4. Hay que romper la paridad un poco, y eso solo lo hace un *neutrino derecho ligero*: uno pesado se apaga solo (*a mano*).
+
+Con supercompañeras de 10⁷ GeV basta un neutrino derecho de esa masa o menos, con un acoplo de 10⁻⁴ o menos. El neutrino visible sale entonces de unos 0,02 eV; los medidos piden 0,05. *Es un tamaño con un acoplo elegido, no una predicción.*
+
+La cuenta supone que el dilatón dominó la energía de aquel universo y pone a uno los factores que no conocemos. El exceso de materia puede venir de un giro guardado de antes, pero con un número libre.
+
+**M1 pasa de candidata a reserva, no descartada.** En sus dos puntos guardados no queda fuerza oculta que frene el dilatón, y sus neutrinos derechos pesan 10¹⁴ GeV o más. *Solo se han mirado esos dos puntos.*
+
+**3. La fase de los quarks** (R17723, R17724, R17760 a R17769 y R17780 a R17783). Es lo que distingue materia y antimateria en sus masas. Se mide, y queremos saber de dónde sale.
+
+| Camino | Qué pasa |
+|---|---|
+| El primer choque de tres copias, φ³ | *cerrado*: da dos quarks iguales, uno sin masa y ninguna fase (*a mano*) |
+| Un tercio de vuelta exacto | *cerrado* en nuestro punto, para un solo trío: o es una simetría y no se ve, o se mueve (*a mano*) |
+| Tres o más choques de tamaño calculado | *abierto*: dan una fase de verdad, que depende de los tamaños |
+
+En M65 los choques de tres y de seis campos neutros son todos reales, así que la fase no está en ellos.
+
+**4. Cuerdas que se quedan solo con nuestras fuerzas** (R17591 a R17601, *por código; números de seis campos sorteados*).
+
+| | Cuerda 24 | Cuerda 17 (M64) |
+|---|---|---|
+| Lo bueno | todo lo que no es nuestro pesa; un Higgs ligero; 1/α = 24,0, 24,1 y 24,0 | equilibrio hasta ocho campos; protón protegido; top de orden uno |
+| El fallo | el protón no está a salvo; con seis campos el punto se pierde | seis parejas de leptones L y una e sin masa; las fuerzas no se juntan |
+
+En la 24 los valores se movieron a mano para que las fuerzas y el top salieran así: *demuestra que cabe, no lo predice*. Es un punto, no un equilibrio probado.
+
+**El camino D17 a D19, sin supercompañeras, descansa** (R17714 a R17722). Una partícula de media carga pesa con un solo campo si cumple dos condiciones que se miran a mano. En ninguna de las 18 cuerdas de esa lista las cumplen todas. *Es una lista, no un teorema.*
+
+### Correcciones del día
+
+- **M65 con fuerza oculta de dos:** R17725 a R17730 y R17805 caen, por lo dicho arriba.
+- **M64, puntos A′ y B′:** retiradas las masas de sus parejas y la energía a la que fallaba la hipercarga (R17543 a R17545). Contamos como ligeras partículas que otras se comen. Hay que repetirlo.
+- **La regla de las tres copias:** el programa común no miraba que fueran distintas. En D17, D18 y D19 las masas de un solo campo no cambian; las otras listas no están rehechas (R17765, R17766 y R17783).
+- **La paridad y el protón:** desde 10⁷ GeV no hace falta conservar exacta la cuenta de quarks ni la de leptones (corrige en parte R17623). Y no hace falta la unión de tres quarks que pedíamos: basta mezclar un poco leptón y Higgs (R17803 pasa a R17814).
+- **Los choques de nueve campos:** temimos que pesaran como los de seis. En los de tres girados y seis sin girar, no.
+
+**Qué viene.** En marcha, sin conclusiones: `build-allorders`, sumar todos los choques de campos sin girar; y `build-lightn`, qué mantendría ligero un solo neutrino derecho. Lo siguiente es calcular los números de seis campos de la cuerda 17: *¿ganan masa sus leptones?*
+
 ## 31 de diciembre de 2026 (vigésima primera entrada) · Las tres familias pueden venir de otro sitio que los tres planos; la constante del freno se queda sin fuente; una división abre todas las piezas igual; y una regla para contar antes de construir
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hoy hay dos cuerdas nuevas, *M70*, con supercompañeras, y *D19*, sin ellas. Cada una consigue algo que buscábamos, y **las dos fallan por las fuerzas**.

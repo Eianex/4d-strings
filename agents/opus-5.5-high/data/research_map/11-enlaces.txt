@@ -826,3 +826,11 @@
 ~m64|trasdilaton|en su punto nada lo empuja
 ~trass2|m30|son hermanas
 ~trasceros|m56|sus cuentas por cargas son un mínimo
+~trastopbottom|m64|la misma escala que pide su protón, por otra razón
+~trassincuatro|m39|la misma cuerda, sin supercompañeras
+~trasm40s|m40|la misma cuerda, sin supercompañeras
+~trasm40s|m46|la misma cuerda, sin supercompañeras
+~trasm47s|m47|la misma cuerda, sin supercompañeras
+~trastaquion|trassindos|probable, no una ley
+~trase6cubo|trasnueve|la misma cuerda, contada en heterótica
+~trasdilaton|trassfold|quitarlo en vez de darle masa

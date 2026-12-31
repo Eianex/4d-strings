@@ -1,3 +1,13 @@
+> **CORRECCIÓN, 31 de diciembre de 2026 (después de publicar).** El punto guardado de M68 *no es un vacío*. Lo avisó el sitio 2 (rama `build-planefam` @ 20d182e5), y lo he comprobado aparte: con los signos verdaderos del grupo oculto, una ecuación F vale 0,27 en vez de cero. Los cuatro campos que aquí llamo a, b, c y d son *todos* del tipo 6, y yo tomé c por un 6̄. La materia de la SU(6) oculta es 2 × 15 + 2 × 6 + 6 × 6̄.
+>
+> | Qué | IDs |
+> |---|---|
+> | **Cae** (usaba ese punto o ese signo) | R17626 (campo 39), R17627 (regla de los corchetes), R17628 (constante nula hasta 60), R17629 (tripletes) |
+> | **Queda en parte** | R17646: que ningún estado de M68 es neutro, sí; los desplazamientos de −9 500 a +10 000, no. R17648 y R17649: solo para los dos puntos de M65 |
+> | **Queda** | R17624, R17625, R17645 (Σ q \|F\|² = 0), R17647 (paridades, son cuentas de cargas), R17650, y R17630: los puntos de M65 salen de otro programa, `build_sisters.vacuum`, que apaga los términos F uno a uno y no usa esos signos |
+>
+> *No se sabe, con esta pasada, si M68 tiene constante o elevador.* Las secciones 1 (pasos 3 a 5), 3 y la tabla de la 5 no deben usarse. La regla corregida está en [build-const](build-const.md).
+
 **Qué se ha construido:** la búsqueda del campo que sube la energía dentro de tres vacíos guardados, M68 y los dos puntos de M65. *No está en ninguno.* De paso, la cuenta de la constante de M68 rehecha *sobre* F = 0.
 **Qué predicción o elección cambia:** (1) M68 no tiene freno: su constante no vale 4 × 10⁻¹², vale cero hasta donde se ha mirado, 60 valores; (2) la escala de las supercompañeras sigue siendo elegida; (3) a la próxima cuerda hay que pedirle un *grupo* de campos que suba la energía con sus cargas compensadas, porque uno solo descoloca los escalares miles de veces m².
 **Qué es nuevo y qué es comprobación:** nuevos en este repositorio, la cancelación exacta de los términos de orden 21, la regla de los corchetes que la detecta a mano, el desplazamiento por *todos* los U(1) rotos y las paridades que quedan. Conocido: que una simetría R común a todos los términos da W = 0 cuando F = 0 ([0812.2120](https://arxiv.org/abs/0812.2120), leído el resumen).

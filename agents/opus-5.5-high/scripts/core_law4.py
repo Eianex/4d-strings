@@ -10,6 +10,9 @@
 core-review20, core-balance and core-measured; the hand now also uses row 9.
 31 Dec 2026, integration 96: rows 2 and 4 have one more piece each (core-repair1) and row 13 is the
 sentence of core-review22; the draft is now the fourth edition.
+31 Dec 2026, integration 97: words of F2, F3 and F4 from core-review24, core-facts and
+core-lean2; a run of
+neighbouring dimensions is printed with its end, so that F2 reads 2 to 10 (R15766).
 
 Run: python agents/opus-5.5-high/scripts/core_law4.py   (less than a second)
 """
@@ -40,9 +43,9 @@ NEW = {
 }
 FACTS = {
     "F1 quarks have spin 1/2": OBS,
-    "F2 four boxes of fast quarks": OBS,
-    "F3 SU(3), SU(2), every quark has mass, colour whole, only 3 and 3bar": OBS,
-    "F4 quarks and W light, not massless, against the string": EXTRA,
+    "F2 same flight and turn: the weak force feels some quark, no antiquark, no other colour": OBS,
+    "F3 SU(3), SU(2), all coloured but the gluons has its own mass, colour whole": OBS,
+    "F4 quarks and W light, not massless; weak force at the string like ours": EXTRA,
 }
 # third edition: name -> (mark, pieces, fate)
 OLD = {
@@ -96,6 +99,8 @@ def survivors(removed=None):
 
 
 def short(ds):
+    if len(ds) > 2 and ds == list(range(ds[0], ds[-1] + 1)):
+        return f"all from {ds[0]}" if ds[-1] == TOP else f"all from {ds[0]} to {ds[-1]}"
     return ", ".join(map(str, ds[:6])) + (", ..." if len(ds) > 6 else "")
 
 

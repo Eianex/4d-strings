@@ -788,3 +788,6 @@
 ~solochoques|ley26|el mismo tope por otro camino
 ~solochoques|ley10|el mismo tope por otro camino
 ~vacioplano|ley16|otra manera de pedir supersimetría
+~hechosquark|leyunica|cambia las palabras de sus cuatro hechos
+~hechosquark|manorapida|la misma mano, contada por planos
+~sumatotal|vacioplano|la suma siguiente fija la energía del vacío

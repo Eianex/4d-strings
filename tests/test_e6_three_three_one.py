@@ -11135,7 +11135,7 @@ def test_r15320_r15407_integration_95():
     assert "   9: 2, 3, 4, 5, 6, 7, 8, 9, ..." in text("core_review19")
     law = text("core_law4")
     assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in law
-    assert "9 collisions obey relativity, any mass and any D: 2, 3, 4, 5" in law
+    assert "9 collisions obey relativity, any mass and any D: all from 2" in law
 
     # core-lean1: closure on n = 1, 2; the sign of the hand
     def gap(content, cost, level, n):
@@ -11278,3 +11278,83 @@ def test_r15460_r15587_integration_96() -> None:
     assert "the sign alone                 |G|   2  common charges 0  n6 6  average  8.000" in text(
         "core_flat"
     )
+
+
+def test_r15600_r15767_integration_97() -> None:
+    """Integration 97: hand by planes, the sum over all particles, the example string, by hand."""
+    import itertools
+    import math
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # core-facts and core-review24: can an antiquark turn like the quark?  Signs, one per plane
+    def shared(d: int) -> bool:
+        planes, spare = (d - 2) // 2, d % 2
+        seen = {(1,) * planes}
+        todo = list(seen)
+        while todo:
+            state = todo.pop()
+            pairs = itertools.combinations(range(planes), 1 if spare else 2)
+            for flip in pairs:
+                new = tuple(-s if i in flip else s for i, s in enumerate(state))
+                if new not in seen:
+                    seen.add(new)
+                    todo.append(new)
+        return (-1,) * planes in seen
+
+    assert [d for d in range(2, 13) if not shared(d)] == [4, 8, 12]
+    assert "all from 2 to 10" in text("core_law4")
+
+    # core-facts: 7 (3,2) + 14 (3bar,1) + (6bar,2) + 2 (6,1) closes the sums of D = 8
+    three = (3, 5, -8)
+    six = [three[i] + three[j] for i in range(3) for j in range(i, 3)]
+
+    def power(weights, n: int, sign: int = 1) -> int:
+        return sum((sign * w) ** n for w in weights)
+
+    for n in (3, 5):
+        whole = 14 * power(three, n) + 14 * power(three, n, -1)
+        assert whole + 2 * power(six, n, -1) + 2 * power(six, n) == 0
+    assert 7 * power(three, 3) + power(six, 3, -1) == 0 and power(six, 3) == 7 * power(three, 3)
+
+    # core-sumrule: 24 plus the first coefficient of E_(14 - D), against 2 D (D - 2) / B_D
+    first = {4: -264, 6: 480, 8: -504, 10: 240}
+    bernoulli = {4: Fr(-1, 30), 6: Fr(1, 42), 8: Fr(-1, 30), 10: Fr(5, 66)}
+    totals = {d: (d - 2) * (24 + e) for d, e in first.items()}
+    assert totals == {4: -480, 6: 2016, 8: -2880, 10: 2112}
+    assert all(totals[d] == 2 * d * (d - 2) / b for d, b in bernoulli.items())
+    y, pi = 0.1, math.pi
+    one = 264 - 960 * pi * y + 1152 * (pi * y) ** 2 - 512 * (pi * y) ** 3 + 51.2 * (pi * y) ** 4
+    assert round(8 * one - 693.2475878 * y**4, 3) == 485.758
+    assert "485.821791" in text("core_sumrule") and "2 vectors and 0 spinors" in text(
+        "core_sumrule_close"
+    )
+
+    # core-flatsix: the one net number, the price, and a zero total that is not zero term by term
+    assert [2 + n - 2 * (1 + Fr(n, 2)) for n in range(4)] == [0] * 4 and 2 + 0 - 2 * 0 == 2
+    assert Fr(1, 8) + Fr(1, 4) / 6 == Fr(1, 6) == Fr(1, 2) - Fr(1, 3)
+    assert math.isclose(-8 * pi + 24 * pi / 3, 0, abs_tol=1e-12)
+
+    # core-review23: the shift, the count of M50-26, the masses and the forced fractions
+    shift = [Fr(x, 12) for x in (-1, 1, 1, 1, 1, 1, 3, 9)]
+    assert sum(x * x for x in shift) == Fr(2, 3)
+    assert 102 + 126 + 126 + 102 == 456 and 3 * 2 + 2 == 5 + 3 and 3 * (8 + 8) == 48
+    assert math.hypot(1, 1) > 1 and 172.6 > 2 * 80.4  # the top is above any M_W^2 = m1^2 + m2^2
+    review = text("core_review23")
+    assert review.count("| all | smallest denominator of a colourless charge: [3]") == 4
+    assert "coloured states heavy: {24: 96, 48: 4}" in review
+
+    # core-review24: gravity over weak force between two W, and the strength carried to the string
+    ratio = (80.4 / 1.22e19) ** 2 * 30
+    assert round(ratio * 1e33, 1) == 1.3
+    climb = math.log10(math.sqrt(4 * math.pi / 25) * 2.435e18 / 80.4)
+    assert [round((d - 4) * climb - math.log10(30)) for d in (5, 6, 8, 10)] == [15, 31, 64, 97]
+
+    # core-top104: where 51.0 can be half of the light Higgs in support 283
+    assert round(1.405 / 1.987, 2) == 0.71
+    top = text("core_top104")
+    assert "51.0 39.1 3.0 104.0 1.987" in top and "37.0 39.1 [['7.0 111.0', 1.405]]" in top

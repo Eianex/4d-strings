@@ -7,6 +7,8 @@
 
 # core-lean1: el esqueleto de la ley, comprobado por una máquina
 
+> **Nota del 31 de diciembre de 2026, integración 97.** El archivo de Lean sigue ya la cuarta edición: trece hipótesis, seis de ellas pasos a mano ([core-lean2](core-lean2.md)). R15340, R15346, R15348 y R15383 quedan sustituidas.
+
 > **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15340 a R15348, con el estado «formal» solo para los teoremas citados por su nombre. Compilado otra vez en local, un archivo; GitHub no ejecuta Lean por sí solo. **Correcciones de [core-review20](core-review20.md):** una hipótesis pedía de más y se ha rebajado (R15383); hay además tres frases dentro de los tipos (R15387); el signo de la sección 3.2 ya está escrito: los niveles *se restan* (R15380), así que 4 > 3 hace falta; y «una vibración cuesta 1 y gira 1» es consecuencia, no condición (R15384). `HBalance` se queda como está: la da el dato «todos los quarks pesan» (R15405).
 
 ## Una página para el propietario

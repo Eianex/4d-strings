@@ -1,0 +1,13 @@
+D= 4: states  1, antiparticle has the opposite hand; y = -x weights
+D= 6: states  2, antiparticle has the same hand; y = -x weights
+D= 8: states  4, antiparticle has the opposite hand; y = -x weights
+D=10: states  8, antiparticle has the same hand; y = -x weights
+D=12: states 16, antiparticle has the opposite hand; y = -x weights
+four null legs, branches +1 +1: s = 0 NOT generic
+four null legs, branches +1 -1: s = 4 generic
+four null legs, branches -1 +1: s = 4 generic
+four null legs, branches -1 -1: s = 0 NOT generic
+norm definite: emission after absorption = 2
+norm indefinite: emission after absorption = 0
+all joinings times i: -2 (sign wrong, rank 1: the antiparticle still follows)
+one-way string, never emitted: 0 (rank 0: nothing follows)

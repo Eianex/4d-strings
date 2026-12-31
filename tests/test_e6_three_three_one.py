@@ -11515,3 +11515,48 @@ def test_r16180_r16227_integration_99():
     assert all(int(bad) == 0 for bad, total in tests if int(total) > 2)
     level = Fr(9, 5)
     assert 8 * level / (level + 3) == 3 and Fr(3) / (level + 3) == Fr(5, 8) > Fr(1, 2)
+
+
+def test_r16240_r16344_integration_100() -> None:
+    """Integration 100: stored outputs, the two accounts, the branches of null legs, the joining."""
+    import re
+    from fractions import Fraction as Fr
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # room = 24 x cost and 2 x cost + own turn = 2, with own turn 0 or 1
+    sides = [(Fr(2 - turn, 2), 24 * Fr(2 - turn, 2)) for turn in (0, 1)]
+    assert sides == [(1, 24), (Fr(1, 2), 12)]
+    assert 24 + 2 == 26 and Fr(12) / Fr(3, 2) + 2 == 10
+
+    # core-anti2: hands of the antiparticle, and which branches of four null legs are generic
+    anti = text("core_anti2")
+    for d, hand in ((4, "opposite"), (6, "same"), (8, "opposite"), (10, "same"), (12, "opposite")):
+        assert re.search(rf"D= ?{d}: states +\d+, antiparticle has the {hand} hand", anti)
+        assert ((-1) ** ((d - 2) // 2) == 1) == (hand == "same")
+    assert anti.count("s = 0 NOT generic") == 2 and anti.count("s = 4 generic") == 2
+
+    # core-final: two branches in D = 4, the extra field of D = 5
+    assert "two conjugate branches in D = 4 only; D = 5 term -i p3" in text("core_final_l10")
+
+    # core-checkg: the joining of the free string on both sides, and the control that must fail
+    joint = text("core_checkg")
+    assert "elements 260" in joint and "elements 340" in joint
+    assert "mismatch where W_0 = 0: 68" in joint and "states 76, differences 0" in joint
+
+    # core-onecut: both cuts agree only when every state of the ring crosses
+    rows = [line.split(" | ") for line in text("core_onecut").splitlines()[1:]]
+    assert len(rows) == 3
+    for _, one, two, _, flying in rows:
+        a, b = complex(one), complex(two)
+        assert abs(a - b) < 1e-6 * abs(a)
+        x, y = (float(v) for v in flying.split(","))
+        assert abs(x - y) > 100
+
+    # core-lean4: the side of 12 built there is not a complete relativistic string
+    lean = text("core_lean4")
+    assert "failures 0/34" in lean and "failures 25/58" in lean

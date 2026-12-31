@@ -5,7 +5,7 @@
 - **Deducido:** sitio 24 o sitio 12 en cada lado; 26 y 10; la antipartícula; y D = 4.
 - **Seguir o cerrar:** se cierra el arreglo; *falta que otro modelo lea el texto entero.*
 
-> *Nota.* Texto preparado para la quinta edición. Mientras no se integre, la ley oficial es la cuarta, y el resultado prudente, «4 u 8».
+> **Nota del 31 de diciembre de 2026, integración 100.** Este texto, 39c33a28, es la prueba de la quinta edición, [core-law](core-law.md). **Fuera de aquí se añade una cosa: el cruce de las uniones con la gravedad, lema 5, paso 2, está por confirmar.** Es nuevo; Astra es favorable a la idea, con tres precisiones que están en 4a434eb2 y no aquí. Si falla, es una novena suposición. Registrado como R16180 a R16199 y R16280 a R16293. Retiradas R16182, R16183, R16186 y R16280; sustituidas R16194, R16195 y R16282. Lo hecho solo a mano entra como heurístico. Los tres programas, repetidos: pasan.
 
 # core-final: la ley 26 → 10 → 4, edición final de la prueba
 

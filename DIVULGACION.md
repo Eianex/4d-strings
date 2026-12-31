@@ -1,6 +1,141 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, decimoquinta entrada): por qué un quark pesa mucho más que sus hermanos
+## Lo último (31 de diciembre, decimosexta entrada): tres menos uno menos uno, y dos metales que deberían caer igual
+
+**En una frase.** Hemos encontrado una cuerda donde un solo quark pesa mucho, por una razón que se cuenta con los dedos, y hemos descubierto qué tiene que tener la siguiente: *algo que sujete al compañero de la gravedad.* No es nuestro mundo.
+
+### 1. Por qué un solo quark: 3 − 1 − 1
+
+Hay tres quarks de tipo up: el up, el charm y el top. El top pesa muchísimo más. *¿Por qué solo uno?*
+
+Un quark pesa cuando tres piezas se juntan: su mitad izquierda, que llamamos Q; su mitad derecha, u; y el campo de Higgs, H. En estas cuerdas cada pieza lleva dos números, los dos del 1 al 3:
+
+- su **familia;**
+- su **plano,** porque hay tres planos escondidos, demasiado pequeños para verlos.
+
+Encendemos el Higgs de la familia 3, que vive en el plano 3. Las cargas dejan tres parejas:
+
+> (Q 1, u 2), (Q 2, u 1) y (Q 3, u 3)
+
+**Primera prohibición: las tres familias, distintas.** La pareja (3, 3) con el Higgs 3 daría 3, 3, 3. *Tachada.* Quedan 3 − 1 = 2.
+
+**Segunda prohibición: los tres planos, distintos.** Ahora importa en qué plano vive cada pieza. En nuestra cuerda, Q va dos planos por delante de su familia, y u, uno. Después del 3 se vuelve al 1.
+
+| Pareja | Plano de Q | Plano de u | Plano de H | ¿Vale? |
+|---|---|---|---|---|
+| Q 1, u 2 | 1 + 2 = 3 | 2 + 1 = 3 | 3 | no: 3, 3, 3 |
+| Q 2, u 1 | 2 + 2 = 4, o sea 1 | 1 + 1 = 2 | 3 | **sí:** 1, 2, 3 |
+| Q 3, u 3 | 3 + 2 = 5, o sea 2 | 3 + 1 = 4, o sea 1 | 3 | ya estaba tachada |
+
+Quedan 3 − 1 − 1 = **1.** *Un solo quark pesado.*
+
+¿Y si nadie fuera por delante? Las dos prohibiciones tacharían la misma pareja, la (3, 3), y saldrían dos quarks pesados iguales. Lo que adelanta a Q y a u de manera distinta es la operación que separa el color de la fuerza débil.
+
+> **Hay dos fuerzas distintas y hay un solo quark muy pesado, por la misma causa.** *(A mano, y comprobado por código.)*
+
+### 2. La cuerda M64
+
+La vez pasada esta regla vivía en cuerdas con las fuerzas mal proporcionadas. Hay un número que compara la fuerza de la hipercarga con la débil. Para que las tres fuerzas puedan juntarse a energías enormes, se busca 5/3. Salía 17/3.
+
+El arreglo: poner *dos copias* de nuestras fuerzas y fundirlas en una. La cuenta queda así:
+
+> hipercarga: 10/3; fuerza débil: 1 + 1 = 2; proporción: (10/3) ÷ 2 = 5/3
+
+**Sale 5/3, y la regla del quark único sigue en pie.** La cuerda se llama M64. Tiene tres familias y todas las cargas como en la naturaleza.
+
+*Qué le falla:*
+
+- le sobran partículas ligeras que nadie ha visto: 5 parejas de quarks d, 4 de electrones y 9 parecidas al Higgs;
+- sus leptones no siguen la regla.
+
+**Y un aviso de última hora.** Una cuenta terminada mientras escribíamos esto *aparta M64:* si conserva la fuerza escondida que necesita (punto 7), le quedan partículas cargadas sin masa, que no existen en la naturaleza, y sus tres fuerzas tampoco se juntan. *La regla del quark único sigue viva; hay que buscarle otra cuerda.*
+
+### 3. ¿Hacen falta las supercompañeras?
+
+Muchas cuerdas tienen **supersimetría:** cada partícula lleva una compañera de otra clase. A la materia, los fermiones, le corresponden escalares, que son partículas sin giro como el Higgs. *Nadie ha visto ninguna compañera.*
+
+¿Y si las quitamos? Hay una operación que marca a la partícula y a su compañera con signos contrarios. Dividimos la cuerda por ella y nos quedamos con una de cada dos.
+
+1. Pedimos que Q y u se queden como materia: signo −1 las dos.
+2. El producto Q × u × H tiene que dar +1.
+3. (−1) × (−1) × H = +1, luego H = +1. *El Higgs se queda como Higgs, sin que lo pidamos.*
+
+La cuenta 3 − 1 − 1 = 1 no menciona a las compañeras, y la hemos comprobado en 7868 casos. **El quark único no necesita supersimetría.**
+
+### 4. Lo que se paga: el taquión
+
+Piensa en un lápiz de pie sobre la punta. Está en equilibrio, pero cualquier soplo lo tira. En física, un **taquión** es la señal de eso: una partícula cuya masa al cuadrado sale negativa. *No es algo que corra más que la luz: avisa de que el vacío está sobre la punta y se cae.*
+
+- Con una copia de las fuerzas, de 660 casos con tres familias quedan **18 sin taquión.** Pero su proporción es 17/3, la mala.
+- Con dos copias, la proporción es 5/3, la buena. Pero los 115 casos **tienen todos taquión.**
+
+*De momento no se puede tener todo.* Solo hemos mirado dos listas de cuerdas; fuera de ellas no sabemos.
+
+### 5. La escalera de las masas
+
+¿Por qué el charm es más ligero que el top? Una idea: *su masa necesita un rodeo.* Tiene que apoyarse en campos encendidos, que llamamos S. Cada uno aporta un número pequeño: su tamaño dividido entre M_P, la escala de la gravedad. En una de nuestras cuerdas sale S ÷ M_P = 0,033, más o menos 1/30.
+
+Faltaba el número que acompaña a cada peldaño. Ya lo tenemos hasta tres. El primero es 3,16, y cada campo de más vuelve a multiplicar por unos 3,16:
+
+1. un campo: 3,16
+2. dos campos: 3,16 × 3,16 × 1,26 = 12,6
+3. tres campos: 3,16 × 3,16 × 3,16 × 1,26 = 39,8 (en otros casos, algo mayor)
+
+Ahora la masa. Empezamos en 0,71, que es la intensidad común de las fuerzas:
+
+| Campos | Cuenta | Resultado |
+|---:|---|---:|
+| 0 | 0,71 | 0,71 |
+| 1 | 0,71 × 3,16 × 0,033 | 0,07 |
+| 2 | 0,71 × 12,6 × 0,033 × 0,033 | 0,01 |
+| 3 | 0,71 × 39,8 × 0,033 × 0,033 × 0,033 | 0,0010 |
+
+*Cada peldaño baja unas diez veces.* En la misma medida, el top vale 0,54 y el charm 0,0014. **El charm pide unos tres campos.** No es una predicción: no hemos comprobado que esos tres campos puedan estar encendidos a la vez.
+
+**Y hay peldaños que faltan.** Imagina una flecha pintada en una hoja. Con una sola no puedes fabricar un número que no dependa de hacia dónde mires. Con dos sí: por ejemplo, el ángulo entre ellas. Algunos campos se portan como flechas, y una masa no puede depender de la dirección. *Si hay un número impar de flechas, el peldaño vale cero,* aunque las cargas lo permitan. Con esta regla y otras parecidas hemos tachado 920 peldaños, y los 920 valen cero de verdad.
+
+### 6. Un camino que se cierra
+
+En otra cuerda, M56, hemos conseguido los tres escalones a la vez: un quark pesado, uno medio y uno ligero. *Pero solo renunciando a la regla que protege al protón,* y sin protón estable no hay átomos. Además, el tamaño del medio lo elegimos nosotros. M56 sigue en la lista, y ese camino queda cerrado.
+
+### 7. El compañero de la gravedad
+
+En una cuerda, la gravedad no viene sola. Con el gravitón, la partícula de la gravedad, viene el **dilatón.** *Piensa en él como el mando del volumen de todas las fuerzas:* su valor en cada sitio dice si son más o menos intensas. Llamamos g a esa intensidad.
+
+**Por qué tira de las cosas.** La masa de un protón depende de g, porque casi toda viene de la fuerza que pega sus quarks. En M64, si g cambia una milésima, el protón cambia unas 33 milésimas. Y lo que cambia la masa de un cuerpo, tira de él. Entre dos protones:
+
+> 33 × 33 = unas 1100 veces más fuerte que la gravedad
+
+**Por qué dos metales caerían distinto.** Si dejas caer dos bolas de metales diferentes en el vacío, llegan juntas. La gravedad tira en proporción a la masa, sin mirar de qué está hecha. *El dilatón sí lo mira.* La masa de un átomo tiene varias partes:
+
+- casi toda, de la fuerza que pega los quarks;
+- un poco, de los propios quarks;
+- otro poco, de la electricidad entre sus protones.
+
+El titanio tiene 22 protones entre unas 48 piezas; el platino, 78 entre unas 195. El reparto no es igual, y por eso el tirón tampoco:
+
+1. titanio: 31,8; platino: 31,7;
+2. diferencia: 0,1;
+3. comparada con el total: 0,1 ÷ 31,7 = unas 3 milésimas.
+
+El satélite MICROSCOPE dejó caer justo esos dos metales. No vio diferencia, con un margen de 7 milbillonésimas. *El dilatón sin masa se pasa unas 400.000 millones de veces.*
+
+**La salida: que pese.** Una partícula con masa solo tira de cerca. Con 0,02 eV, unos 25 millones de veces menos que un electrón, alcanza una centésima de milímetro, y ningún experimento lo habría visto.
+
+> **Condición nueva para cualquier cuerda nuestra: algo tiene que dar masa al dilatón y sujetarlo.**
+
+Dar masa es fácil. Sujetarlo es difícil: los empujones que conocemos lo echan a rodar, como una bola en una cuesta sin fondo. *Es un problema conocido desde hace décadas, y no lo hemos resuelto.*
+
+M64, en el punto que teníamos guardado, no tiene nada que lo empuje siquiera. **Ese punto queda descartado.** Hay otros puntos de la misma cuerda con una fuerza escondida, pero tampoco sirven, por lo que contamos en el punto 2.
+
+### 8. ¿Cuánto hay que creerse?
+
+- **Las cuentas de cada cuerda:** hechas por programa, con un solo autor. *Nadie más las ha leído.*
+- **El tirón del dilatón:** una estimación. Que sin masa está excluido se sabía ya; lo nuestro es aplicarlo a M64.
+- **Que sea nuestro mundo:** no. *Ningún número medido sale todavía.*
+- **Lo que nos llevamos:** una razón para el quark único que no depende de la supersimetría, y una pregunta concreta para la próxima cuerda: *¿quién sujeta el mando del volumen?*
+
+## 31 de diciembre (decimoquinta entrada): por qué un quark pesa mucho más que sus hermanos
 
 **En una frase.** Hemos dejado de demostrar y hemos vuelto a construir: el 3 trae materia de una sola mano, y si cada familia vive en un plano escondido, lo mismo que separa dos fuerzas deja un solo quark muy pesado. *Es una pista, no nuestro mundo todavía.*
 

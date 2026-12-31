@@ -1,0 +1,275 @@
+core_pairs61.py, outputs
+
+== charges
+rank of the charges of the 38 values 14 | of all neutral fields 14
+Qb 26.0 34.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+Qb 26.0 42.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+Qb 26.0 96.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+Qb 26.0 111.0 parity 1
+     product of W (14, {'15.0': 3, '40.0': 1, '50.1': 1, '52.0': 1, '54.0': 1, '59.0': 1, '60.0': 1, '86.0': 2, '101.0': 1, '108.3': 1, '113.0': 1}) factor 1.7e-06
+     W, conjugates too (6, {'40.0': 1, '60.0': -1, '80.1': 1, '82.1': -1, '86.0': 1, '93.1': 1}) factor 4.2e-04
+     Kahler, conjugates too (4, {'10.1': 1, '58.0': 1, '82.1': -1, '113.0': -1}) factor 2.3e-05
+Qb 26.0 117.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+Qb 69.0 34.0 parity 0
+     product of W (8, {'15.0': 1, '17.1': 1, '50.1': 1, '59.0': 1, '60.0': 1, '61.1': 1, '80.0': 1, '101.0': 1}) factor 8.0e-06
+     W, conjugates too (5, {'10.1': 1, '58.0': 1, '59.0': 1, '80.1': 1, '108.3': -1}) factor 1.2e-04
+     Kahler, conjugates too (5, {'2.3': -1, '38.1': 1, '59.0': 1, '61.1': 1, '113.0': 1}) factor 4.4e-05
+Qb 69.0 42.0 parity 0
+     product of W (13, {'15.0': 2, '38.1': 1, '52.0': 1, '54.0': 1, '59.0': 2, '86.0': 2, '108.2': 1, '113.0': 3}) factor 1.9e-06
+     W, conjugates too (7, {'15.0': 1, '24.1': 1, '40.1': -1, '45.1': -1, '82.1': -1, '85.0': 1, '108.3': 1}) factor 1.2e-04
+     Kahler, conjugates too (6, {'14.2': -1, '38.0': 1, '53.1': 1, '59.0': 1, '87.0': -1, '113.0': -1}) factor 8.9e-06
+Qb 69.0 96.0 parity 0
+     product of W (1, {'15.0': 1}) factor 6.6e-01
+     W, conjugates too (1, {'15.0': 1}) factor 6.6e-01
+     Kahler, conjugates too (5, {'38.0': 1, '40.1': 1, '50.1': -1, '60.0': -1, '101.0': -1}) factor 3.7e-04
+Qb 69.0 111.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+Qb 69.0 117.0 parity 0
+     product of W (8, {'15.0': 2, '40.1': 1, '52.0': 1, '54.0': 1, '85.0': 1, '86.0': 1, '108.2': 1}) factor 3.7e-02
+     W, conjugates too (7, {'15.0': 1, '17.1': -1, '61.1': -1, '80.1': 1, '85.0': 1, '86.0': 1, '87.0': -1}) factor 1.1e-04
+     Kahler, conjugates too (5, {'38.0': -1, '48.0': 1, '53.1': -1, '58.0': 1, '108.2': 1}) factor 7.9e-05
+eb 62.0 5.0 parity 1
+     product of W (11, {'38.0': 2, '40.1': 1, '52.0': 1, '54.0': 1, '61.1': 1, '80.1': 1, '84.0': 1, '86.0': 1, '108.2': 1, '108.3': 1}) factor 1.2e-05
+     W, conjugates too (5, {'14.3': 1, '52.0': 1, '54.0': 1, '85.0': -1, '108.2': 1}) factor 1.7e-02
+     Kahler, conjugates too (3, {'60.0': -1, '85.0': -1, '93.1': 1}) factor 6.8e-03
+eb 62.0 6.0 parity 1
+     product of W (8, {'15.0': 1, '38.1': 1, '40.0': 1, '58.0': 1, '59.0': 2, '93.1': 1, '113.0': 1}) factor 6.0e-07
+     W, conjugates too (5, {'14.3': 1, '52.0': 1, '54.0': 1, '86.0': -1, '108.2': 1}) factor 5.2e-02
+     Kahler, conjugates too (3, {'60.0': -1, '86.0': -1, '93.1': 1}) factor 2.0e-02
+eb 62.0 22.0 parity 1
+     product of W (8, {'10.1': 1, '52.0': 1, '54.0': 1, '58.0': 2, '59.0': 1, '66.1': 1, '87.0': 1}) factor 3.7e-07
+     W, conjugates too (4, {'10.1': 1, '40.1': -1, '58.0': 1, '80.1': 1}) factor 1.4e-03
+     Kahler, conjugates too (4, {'10.1': -1, '60.0': -1, '66.1': 1, '93.1': 1}) factor 3.1e-04
+eb 62.0 49.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 62.0 64.0 parity 1
+     product of W (6, {'15.0': 2, '38.1': 1, '40.0': 1, '59.0': 1, '93.1': 1}) factor 2.1e-04
+     W, conjugates too (6, {'15.0': 1, '38.0': 1, '59.0': 1, '80.1': 1, '93.1': 1, '113.0': 1}) factor 2.0e-04
+     Kahler, conjugates too (4, {'40.1': -1, '80.1': 1, '86.0': -1, '93.1': 1}) factor 3.2e-02
+eb 62.0 91.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 62.0 120.0 parity 1
+     product of W (7, {'10.1': 1, '52.0': 1, '54.0': 1, '58.0': 1, '80.0': 1, '87.0': 1, '108.3': 1}) factor 1.2e-05
+     W, conjugates too (6, {'10.1': 1, '53.1': -1, '58.0': 1, '80.0': 1, '87.0': 1, '108.3': 1}) factor 4.4e-06
+     Kahler, conjugates too (3, {'15.0': 1, '38.1': 1, '108.2': 1}) factor 2.4e-02
+eb 62.1 5.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 62.1 6.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 62.1 22.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 62.1 49.0 parity 0
+     product of W (10, {'38.1': 1, '40.0': 2, '52.0': 1, '54.0': 1, '58.0': 1, '59.0': 2, '80.1': 1, '86.0': 1}) factor 1.6e-05
+     W, conjugates too (6, {'14.2': 1, '52.0': 1, '53.1': -1, '54.0': 1, '93.1': -1, '108.3': 1}) factor 2.0e-04
+     Kahler, conjugates too (2, {'53.1': -1, '60.0': -1}) factor 9.2e-02
+eb 62.1 64.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 62.1 91.0 parity 0
+     product of W (17, {'2.3': 1, '15.0': 1, '50.1': 1, '52.0': 2, '54.0': 2, '80.0': 2, '84.0': 1, '86.0': 2, '87.0': 1, '101.0': 1, '108.3': 1, '113.0': 2}) factor 4.4e-09
+     W, conjugates too (7, {'2.2': 1, '14.3': 1, '52.0': 1, '54.0': 1, '61.1': -1, '85.0': -1, '93.1': -1}) factor 2.4e-05
+     Kahler, conjugates too (2, {'66.1': -1, '85.0': -1}) factor 5.2e-02
+eb 62.1 120.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 90.0 5.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 90.0 6.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 90.0 22.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 90.0 49.0 parity 0
+     product of W (17, {'2.3': 1, '10.1': 1, '40.1': 1, '52.0': 2, '54.0': 2, '58.0': 1, '59.0': 1, '80.0': 2, '80.1': 1, '85.0': 1, '86.0': 2, '108.2': 1, '113.0': 1}) factor 2.0e-07
+     W, conjugates too (7, {'10.1': 1, '47.0': -1, '50.1': 1, '53.1': -1, '61.1': 1, '93.1': -1, '101.0': 1}) factor 1.8e-07
+     Kahler, conjugates too (3, {'59.0': 1, '84.0': -1, '87.0': -1}) factor 4.7e-03
+eb 90.0 64.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 90.0 91.0 parity 0
+     product of W (15, {'2.3': 1, '15.0': 3, '40.0': 2, '50.1': 1, '52.0': 1, '54.0': 1, '59.0': 1, '60.0': 1, '86.0': 2, '101.0': 1, '108.3': 1}) factor 8.4e-07
+     W, conjugates too (7, {'2.2': 1, '15.0': 1, '40.1': 1, '60.0': -1, '82.1': -1, '86.0': 1, '93.1': 1}) factor 8.1e-05
+     Kahler, conjugates too (3, {'48.0': -1, '58.0': -1, '84.0': -1}) factor 5.7e-04
+eb 90.0 120.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 90.1 5.0 parity 1
+     product of W (19, {'15.0': 3, '40.1': 2, '50.1': 1, '52.0': 2, '54.0': 2, '59.0': 1, '60.0': 1, '84.0': 1, '86.0': 3, '101.0': 1, '108.2': 2}) factor 6.6e-06
+     W, conjugates too (9, {'2.3': 1, '17.1': 2, '24.1': 1, '40.1': -1, '45.1': -1, '80.0': 1, '82.1': -1, '108.2': 1}) factor 3.9e-06
+     Kahler, conjugates too (5, {'59.0': 1, '61.1': -1, '85.0': -1, '86.0': 1, '87.0': -1}) factor 6.9e-04
+eb 90.1 6.0 parity 1
+     product of W (12, {'15.0': 1, '17.0': 1, '38.1': 1, '40.0': 2, '40.1': 1, '52.0': 1, '54.0': 1, '59.0': 2, '86.0': 1, '108.3': 1}) factor 1.3e-05
+     W, conjugates too (7, {'10.1': 1, '47.0': -1, '50.1': 1, '53.1': -1, '84.0': 1, '93.1': -1, '101.0': 1}) factor 2.5e-07
+     Kahler, conjugates too (3, {'59.0': 1, '61.1': -1, '87.0': -1}) factor 3.3e-03
+eb 90.1 22.0 parity 1
+     product of W (16, {'15.0': 3, '40.0': 2, '52.0': 2, '54.0': 2, '84.0': 1, '85.0': 1, '86.0': 3, '108.3': 2}) factor 1.5e-05
+     W, conjugates too (6, {'17.0': 1, '17.1': 1, '40.1': -1, '61.1': 1, '82.1': -1, '108.3': 1}) factor 3.9e-05
+     Kahler, conjugates too (5, {'10.1': -1, '47.0': -1, '84.0': 1, '86.0': 1, '87.0': -1}) factor 5.5e-05
+eb 90.1 49.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 90.1 64.0 parity 1
+     product of W (13, {'15.0': 1, '17.0': 1, '38.1': 1, '40.0': 1, '40.1': 1, '52.0': 1, '54.0': 1, '59.0': 2, '60.0': 1, '80.0': 1, '86.0': 1, '108.3': 1}) factor 5.8e-06
+     W, conjugates too (8, {'17.1': 1, '38.0': 2, '40.1': 1, '59.0': 2, '66.1': 1, '82.1': -1}) factor 2.2e-06
+     Kahler, conjugates too (3, {'47.0': -1, '53.1': -1, '84.0': 1}) factor 4.2e-03
+eb 90.1 91.0 | forbidden by the matter parity; signed, linear rules: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+eb 90.1 120.0 parity 1
+     product of W (21, {'15.0': 3, '40.0': 3, '52.0': 3, '54.0': 3, '84.0': 1, '85.0': 1, '86.0': 3, '87.0': 1, '108.3': 3}) factor 4.9e-08
+     W, conjugates too (7, {'2.3': 1, '15.0': 1, '17.0': 1, '17.1': 1, '82.1': -1, '108.2': 1, '113.0': -1}) factor 2.7e-05
+     Kahler, conjugates too (6, {'10.1': 1, '15.0': 1, '60.0': -1, '61.1': -1, '82.1': -1, '86.0': 1}) factor 1.0e-04
+
+
+== products
+26.0 111.0 | shortest 14 {'15.0': 3, '40.0': 1, '50.1': 1, '52.0': 1, '54.0': 1, '59.0': 1, '60.0': 1, '86.0': 2, '101.0': 1, '108.3': 1, '113.0': 1} 9.1e+11 GeV, full rules True | largest at any length 16 {'15.0': 1, '40.1': 1, '47.0': 1, '52.0': 2, '54.0': 2, '60.0': 1, '80.1': 2, '85.0': 1, '86.0': 2, '108.2': 3} 1.7e+14 GeV, full rules True
+      14 101.0 108.2 40.0^2 50.1 52.0 54.0 59.0 60.0 80.1^3 86.0^2 1.9e+13 True
+      14 101.0 108.3 40.1^2 50.1 52.0 54.0 59.0 60.0 80.0^3 86.0^2 5.1e+12 True
+      14 101.0 108.3 15.0^2 40.0^2 50.1 52.0 54.0 59.0 60.0 80.1 86.0^2 3.2e+12 True
+      14 101.0 108.3 113.0^2 50.1 52.0 54.0 59.0 60.0 80.0^2 80.1 86.0^2 2.2e+11 False
+90.0 91.0 | shortest 15 {'2.3': 1, '15.0': 3, '40.0': 2, '50.1': 1, '52.0': 1, '54.0': 1, '59.0': 1, '60.0': 1, '86.0': 2, '101.0': 1, '108.3': 1} 4.6e+11 GeV, full rules True | largest at any length 17 {'2.3': 1, '15.0': 2, '40.1': 1, '47.0': 1, '52.0': 2, '54.0': 2, '60.0': 1, '80.1': 1, '85.0': 1, '86.0': 2, '108.2': 3} 2.5e+13 GeV, full rules True
+      15 101.0 108.2 15.0 2.3 40.1^2 50.1 52.0 54.0 59.0 60.0 80.0^2 86.0^2 4.8e+12 True
+      15 101.0 108.3 15.0 2.2 40.1^2 50.1 52.0 54.0 59.0 60.0 80.0^2 86.0^2 7.3e+11 True
+      15 101.0 108.3 15.0^3 2.3 40.0^2 50.1 52.0 54.0 59.0 60.0 86.0^2 4.6e+11 True
+      15 101.0 108.3 15.0 2.2 40.0^2 50.1 52.0 54.0 59.0 60.0 80.1^2 86.0^2 4.2e+11 True
+      15 101.0 108.3 113.0^2 15.0 2.3 50.1 52.0 54.0 59.0 60.0 80.0^2 86.0^2 3.2e+10 True
+90.0 49.0 | shortest 17 {'2.3': 1, '10.1': 1, '40.1': 1, '52.0': 2, '54.0': 2, '58.0': 1, '59.0': 1, '80.0': 2, '80.1': 1, '85.0': 1, '86.0': 2, '108.2': 1, '113.0': 1} 1.1e+11 GeV, full rules True | largest at any length 18 {'15.0': 1, '40.1': 3, '45.1': 1, '52.0': 2, '54.0': 3, '59.0': 1, '61.1': 1, '80.0': 1, '86.0': 2, '101.0': 1, '108.2': 2} 4.7e+13 GeV, full rules True
+      17 10.1 108.2 15.0 2.2 40.1^2 52.0^2 54.0^2 58.0 59.0 80.0 80.1 85.0 86.0^2 5.4e+11 True
+      17 10.1 108.2 15.0 2.3 40.0^2 52.0^2 54.0^2 58.0 59.0 80.1^2 85.0 86.0^2 3.1e+11 True
+      17 10.1 108.2 113.0 2.2 40.0 52.0^2 54.0^2 58.0 59.0 80.1^3 85.0 86.0^2 8.1e+10 True
+      17 10.1 108.3 113.0 2.3 40.1 52.0^2 54.0^2 58.0 59.0 80.0^3 85.0 86.0^2 1.6e+10 True
+      17 10.1 108.3 113.0^2 15.0^3 2.2 52.0^2 54.0^2 58.0 59.0 85.0 86.0^2 3.9e+09 False
+      17 10.1 108.3 113.0^2 15.0 2.2 52.0^2 54.0^2 58.0 59.0 80.0 80.1 85.0 86.0^2 3.6e+09 True
+62.1 49.0 | shortest 10 {'38.1': 1, '40.0': 2, '52.0': 1, '54.0': 1, '58.0': 1, '59.0': 2, '80.1': 1, '86.0': 1} 8.6e+12 GeV, full rules True | largest at any length 10 {'38.0': 1, '40.1': 2, '52.0': 1, '54.0': 1, '58.0': 1, '59.0': 2, '80.0': 1, '86.0': 1} 5.4e+13 GeV, full rules True
+      10 38.1 40.0 40.1 52.0 54.0 58.0 59.0^2 80.0 86.0 1.1e+13 True
+      10 38.1 40.0^2 52.0 54.0 58.0 59.0^2 80.1 86.0 8.6e+12 True
+      10 113.0 15.0 38.1 40.0 52.0 54.0 58.0 59.0^2 86.0 2.5e+12 True
+      10 113.0^2 38.0 52.0 54.0 58.0 59.0^2 80.1 86.0 2.4e+12 True
+62.1 91.0 | shortest 17 {'2.3': 1, '15.0': 1, '50.1': 1, '52.0': 2, '54.0': 2, '80.0': 2, '84.0': 1, '86.0': 2, '87.0': 1, '101.0': 1, '108.3': 1, '113.0': 2} 2.4e+09 GeV, full rules True | largest at any length 21 {'40.1': 1, '47.0': 2, '52.0': 3, '54.0': 3, '60.0': 1, '80.1': 3, '85.0': 1, '86.0': 2, '87.0': 1, '108.2': 4} 6.7e+11 GeV, full rules True
+      17 101.0 108.2 15.0^3 2.2 40.1^2 50.1 52.0^2 54.0^2 84.0 86.0^2 87.0 3.9e+11 True
+      17 101.0 108.2 15.0 2.3 40.1^2 50.1 52.0^2 54.0^2 80.0^2 84.0 86.0^2 87.0 3.6e+11 True
+      17 101.0 108.2 113.0 2.2 40.1 50.1 52.0^2 54.0^2 80.0 80.1^2 84.0 86.0^2 87.0 7.1e+10 True
+      17 101.0 108.3 15.0 2.2 40.1^2 50.1 52.0^2 54.0^2 80.0^2 84.0 86.0^2 87.0 5.4e+10 True
+      17 101.0 108.2 113.0 2.3 40.0 50.1 52.0^2 54.0^2 80.0 80.1^2 84.0 86.0^2 87.0 5.4e+10 True
+      17 101.0 108.3 15.0 2.3 40.0 40.1 50.1 52.0^2 54.0^2 80.0^2 84.0 86.0^2 87.0 4.1e+10 True
+90.1 6.0 | shortest 12 {'15.0': 1, '17.0': 1, '38.1': 1, '40.0': 2, '40.1': 1, '52.0': 1, '54.0': 1, '59.0': 2, '86.0': 1, '108.3': 1} 6.9e+12 GeV, full rules True | largest at any length 12 {'15.0': 1, '17.0': 1, '38.0': 1, '40.1': 3, '52.0': 1, '54.0': 1, '59.0': 2, '86.0': 1, '108.2': 1} 2.8e+14 GeV, full rules True
+      12 108.3 15.0 17.0 38.0 40.0 40.1^2 52.0 54.0 59.0^2 86.0 3.3e+13 True
+      12 108.2 113.0 17.1 38.0 40.1^2 52.0 54.0 59.0^2 80.0 86.0 1.6e+13 True
+      12 108.2 113.0 17.1 38.1 40.0 40.1 52.0 54.0 59.0^2 80.0 86.0 3.3e+12 True
+      12 108.3 113.0 17.1 38.1 40.0^2 52.0 54.0 59.0^2 80.0 86.0 3.8e+11 True
+      12 108.2 113.0^3 17.1 38.1 52.0 54.0 59.0^2 80.0 86.0 1.9e+11 True
+      12 108.3 113.0^3 17.1 38.0 52.0 54.0 59.0^2 80.0 86.0 1.1e+11 True
+
+== listed_e
+e 0 values: {} 0.0 s
+e 1 values: {} 0.0 s
+e 2 values: {} 0.0 s
+e 3 values: {} 0.0 s
+e 4 values: {} 0.0 s
+e 5 values: {} 0.0 s
+e 6 values: {'62.0 64.0': 8} 0.0 s
+e 7 values: {'62.0 64.0': 7, '62.0 120.0': 2} 0.1 s
+e 8 values: {'62.0 6.0': 8, '62.0 22.0': 1, '62.0 120.0': 2} 0.2 s
+e 9 values: {'62.0 6.0': 7, '62.0 22.0': 1, '62.0 64.0': 50, '62.0 120.0': 28} 1.1 s
+e 10 values: {'62.0 6.0': 7, '62.0 22.0': 7, '62.0 64.0': 64, '62.0 120.0': 10, '62.1 49.0': 8} 2.2 s
+e 10 values: {'62.0 6.0': 7, '62.0 22.0': 7, '62.0 64.0': 64, '62.0 120.0': 10, '62.1 49.0': 8} 2.2 s
+e 11 values: {'62.0 5.0': 13, '62.0 6.0': 69, '62.0 22.0': 66, '62.0 64.0': 34, '62.0 120.0': 10} 11.2 s
+e 12 values: {'62.0 5.0': 13, '62.0 6.0': 91, '62.0 22.0': 22, '62.0 64.0': 218, '62.0 120.0': 242, '90.1 6.0': 34} 24.7 s
+
+== g_Q
+26.0 111.0 13 values:  none
+    alone 7.3e+12 | together at most 1.4e+13 | 4 products, 1 coefficients, 4 without any F monomial | 15.0 40.1 50.1 52.0 54.0 59.0 60.0 80.0 80.1 86.0 86.0 101.0 108.2 113.0
+    alone 7.9e+12 | together at most 7.2e+12 | 2 products, 1 coefficients, 2 without any F monomial | 15.0 15.0 15.0 40.1 50.1 52.0 54.0 59.0 60.0 86.0 86.0 101.0 108.2 113.0
+    alone 3.3e+13 | together at most 5.8e+13 | 6 products, 1 coefficients, 6 without any F monomial | 40.1 40.1 50.1 52.0 54.0 59.0 60.0 80.0 80.0 80.1 86.0 86.0 101.0 108.2
+    alone 3.6e+13 | together at most 5.7e+13 | 4 products, 1 coefficients, 4 without any F monomial | 15.0 15.0 40.1 40.1 50.1 52.0 54.0 59.0 60.0 80.0 86.0 86.0 101.0 108.2
+    alone 1.6e+12 | together at most 1.8e+12 | 2 products, 1 coefficients, 2 without any F monomial | 15.0 15.0 50.1 52.0 54.0 59.0 60.0 80.1 86.0 86.0 101.0 108.2 113.0 113.0
+26.0 111.0 14 values: 18 products, 5 groups | largest group 5.8e+13 GeV | largest group that F = 0 cannot remove 5.8e+13
+    alone 2.9e+13 | together at most 1.7e+13 | 6 products, 1 coefficients, 6 without any F monomial | 40.1 47.0 48.0 52.0 52.0 54.0 54.0 80.1 80.1 86.0 86.0 108.2 108.2 108.2 113.0
+    alone 1.5e+14 | together at most 6.8e+13 | 6 products, 1 coefficients, 6 without any F monomial | 15.0 40.1 40.1 47.0 48.0 52.0 52.0 54.0 54.0 80.1 86.0 86.0 108.2 108.2 108.2
+26.0 111.0 15 values: 12 products, 2 groups | largest group 6.8e+13 GeV | largest group that F = 0 cannot remove 6.8e+13
+    alone 1.7e+14 | together at most 1.0e+14 | 6 products, 1 coefficients, 6 without any F monomial | 15.0 40.1 47.0 52.0 52.0 54.0 54.0 60.0 80.1 80.1 85.0 86.0 86.0 108.2 108.2 108.2
+    alone 4.2e+10 | together at most 8.5e+10 | 4 products, 1 coefficients, 0 without any F monomial | 10.1 40.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 80.1 86.0 86.0 87.0 108.2 113.0 113.0
+    alone 1.8e+12 | together at most 3.3e+12 | 10 products, 2 coefficients, 10 without any F monomial | 2.3 15.0 40.1 40.1 48.0 52.0 52.0 54.0 54.0 58.0 80.0 84.0 86.0 86.0 108.2 108.2
+    alone 9.7e+11 | together at most 1.3e+12 | 6 products, 1 coefficients, 0 without any F monomial | 10.1 40.1 40.1 40.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 80.0 86.0 86.0 87.0 108.2
+    alone 3.6e+11 | together at most 8.3e+11 | 10 products, 2 coefficients, 10 without any F monomial | 2.3 40.1 48.0 52.0 52.0 54.0 54.0 58.0 80.0 80.1 84.0 86.0 86.0 108.2 108.2 113.0
+    alone 3.5e+13 | together at most 1.7e+13 | 4 products, 1 coefficients, 4 without any F monomial | 47.0 52.0 52.0 54.0 54.0 60.0 80.1 80.1 80.1 85.0 86.0 86.0 108.2 108.2 108.2 113.0
+    alone 4.6e+10 | together at most 4.2e+10 | 2 products, 1 coefficients, 0 without any F monomial | 10.1 15.0 15.0 40.1 52.0 52.0 54.0 54.0 58.0 59.0 86.0 86.0 87.0 108.2 113.0 113.0
+    alone 9.3e+09 | together at most 1.1e+10 | 2 products, 1 coefficients, 0 without any F monomial | 10.1 15.0 52.0 52.0 54.0 54.0 58.0 59.0 80.1 86.0 86.0 87.0 108.2 113.0 113.0 113.0
+    alone 4.0e+11 | together at most 4.1e+11 | 4 products, 1 coefficients, 4 without any F monomial | 2.3 15.0 15.0 40.1 48.0 52.0 52.0 54.0 54.0 58.0 84.0 86.0 86.0 108.2 108.2 113.0
+    alone 7.9e+10 | together at most 1.0e+11 | 4 products, 1 coefficients, 4 without any F monomial | 2.3 15.0 48.0 52.0 52.0 54.0 54.0 58.0 80.1 84.0 86.0 86.0 108.2 108.2 113.0 113.0
+    alone 2.1e+11 | together at most 3.3e+11 | 4 products, 1 coefficients, 0 without any F monomial | 10.1 15.0 40.1 40.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 86.0 86.0 87.0 108.2 113.0
+26.0 111.0 16 values: 56 products, 11 groups | largest group 1.0e+14 GeV | largest group that F = 0 cannot remove 1.0e+14
+
+== g_e2
+    alone 4.8e+12 | together at most 1.7e+13 | 10 products, 2 coefficients, 10 without any F monomial | 2.3 15.0 40.1 40.1 50.1 52.0 54.0 59.0 60.0 80.0 80.0 86.0 86.0 101.0 108.2
+    alone 2.1e+11 | together at most 5.8e+04 | 4 products, 1 coefficients, 4 without any F monomial | 2.3 15.0 50.1 52.0 54.0 59.0 60.0 80.0 80.1 86.0 86.0 101.0 108.2 113.0 113.0
+    alone 9.6e+11 | together at most 4.6e+05 | 8 products, 1 coefficients, 8 without any F monomial | 2.3 40.1 50.1 52.0 54.0 59.0 60.0 80.0 80.0 80.1 86.0 86.0 101.0 108.2 113.0
+    alone 5.2e+12 | together at most 8.2e+12 | 4 products, 1 coefficients, 4 without any F monomial | 2.2 15.0 15.0 15.0 40.1 40.1 50.1 52.0 54.0 59.0 60.0 86.0 86.0 101.0 108.2
+    alone 1.0e+12 | together at most 2.1e+12 | 6 products, 2 coefficients, 6 without any F monomial | 2.3 15.0 15.0 40.1 50.1 52.0 54.0 59.0 60.0 80.0 86.0 86.0 101.0 108.2 113.0
+90.0 91.0 15 values: 32 products, 5 groups | largest group 1.7e+13 GeV | largest group that F = 0 cannot remove 1.7e+13
+    alone 2.1e+13 | together at most 9.8e+12 | 6 products, 1 coefficients, 6 without any F monomial | 2.3 15.0 15.0 40.1 40.1 47.0 48.0 52.0 52.0 54.0 54.0 86.0 86.0 108.2 108.2 108.2
+    alone 1.9e+13 | together at most 4.0e+13 | 16 products, 2 coefficients, 16 without any F monomial | 2.3 40.1 40.1 47.0 48.0 52.0 52.0 54.0 54.0 80.0 80.1 86.0 86.0 108.2 108.2 108.2
+    alone 4.2e+12 | together at most 5.0e+12 | 8 products, 1 coefficients, 8 without any F monomial | 2.3 15.0 40.1 47.0 48.0 52.0 52.0 54.0 54.0 80.1 86.0 86.0 108.2 108.2 108.2 113.0
+    alone 8.4e+11 | together at most 6.3e+11 | 6 products, 1 coefficients, 6 without any F monomial | 2.3 47.0 48.0 52.0 52.0 54.0 54.0 80.1 80.1 86.0 86.0 108.2 108.2 108.2 113.0 113.0
+90.0 91.0 16 values: 36 products, 4 groups | largest group 4.0e+13 GeV | largest group that F = 0 cannot remove 4.0e+13
+    alone 1.1e+10 | together at most 7.5e+09 | 3 products, 1 coefficients, 3 without any F monomial | 2.3 2.3 15.0 15.0 48.0 52.0 52.0 54.0 54.0 58.0 84.0 86.0 86.0 108.2 108.2 113.0 113.0
+    alone 3.1e+10 | together at most 4.8e+10 | 4 products, 1 coefficients, 0 without any F monomial | 2.2 10.1 15.0 15.0 40.1 40.1 52.0 52.0 54.0 54.0 58.0 59.0 86.0 86.0 87.0 108.2 113.0
+    alone 6.1e+09 | together at most 1.2e+10 | 6 products, 2 coefficients, 0 without any F monomial | 2.3 10.1 15.0 40.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 86.0 86.0 87.0 108.2 113.0 113.0
+    alone 5.0e+12 | together at most 3.7e+12 | 6 products, 1 coefficients, 6 without any F monomial | 2.3 15.0 47.0 52.0 52.0 54.0 54.0 60.0 80.1 80.1 85.0 86.0 86.0 108.2 108.2 108.2 113.0
+    alone 5.2e+10 | together at most 1.2e+11 | 10 products, 2 coefficients, 10 without any F monomial | 2.3 2.3 15.0 40.1 48.0 52.0 52.0 54.0 54.0 58.0 80.0 84.0 86.0 86.0 108.2 108.2 113.0
+    alone 1.2e+09 | together at most 3.4e+02 | 4 products, 1 coefficients, 0 without any F monomial | 2.3 10.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 80.1 86.0 86.0 87.0 108.2 113.0 113.0 113.0
+    alone 1.4e+11 | together at most 3.8e+11 | 8 products, 1 coefficients, 0 without any F monomial | 2.2 10.1 15.0 40.1 40.1 40.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 86.0 86.0 87.0 108.2
+    alone 2.8e+10 | together at most 9.7e+10 | 10 products, 2 coefficients, 0 without any F monomial | 2.3 10.1 40.1 40.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 80.0 86.0 86.0 87.0 108.2 113.0
+    alone 1.1e+10 | together at most 3.3e+03 | 6 products, 1 coefficients, 6 without any F monomial | 2.3 2.3 48.0 52.0 52.0 54.0 54.0 58.0 80.0 80.1 84.0 86.0 86.0 108.2 108.2 113.0 113.0
+    alone 2.4e+11 | together at most 7.2e+11 | 19 products, 3 coefficients, 19 without any F monomial | 2.3 2.3 40.1 40.1 48.0 52.0 52.0 54.0 54.0 58.0 80.0 80.0 84.0 86.0 86.0 108.2 108.2
+    alone 2.6e+11 | together at most 4.7e+11 | 6 products, 1 coefficients, 6 without any F monomial | 2.2 2.3 15.0 15.0 40.1 40.1 48.0 52.0 52.0 54.0 54.0 58.0 84.0 86.0 86.0 108.2 108.2
+    alone 2.3e+13 | together at most 3.0e+13 | 14 products, 2 coefficients, 14 without any F monomial | 2.3 40.1 47.0 52.0 52.0 54.0 54.0 60.0 80.0 80.1 80.1 85.0 86.0 86.0 108.2 108.2 108.2
+    alone 2.5e+13 | together at most 3.0e+13 | 8 products, 1 coefficients, 8 without any F monomial | 2.3 15.0 15.0 40.1 47.0 52.0 52.0 54.0 54.0 60.0 80.1 85.0 86.0 86.0 108.2 108.2 108.2
+90.0 91.0 17 values: 104 products, 13 groups | largest group 3.0e+13 GeV | largest group that F = 0 cannot remove 3.0e+13
+
+== forces8
+d masses to 8 values | m_S 1e+08 | both at m_S (Q 1e+08, e 1e+08) | factor 1: 1.36 to 1.79, pass 0 of 8, alpha at the string 0.0782 to 0.0810 | factor 3: 0.00 to 0.15, pass 8 of 8, alpha at the string 0.0767 to 0.0830
+d masses to 8 values | m_S 1e+08 | both at m_S / 10 (fermions only) (Q 1e+07, e 1e+07) | factor 1: 1.11 to 1.54, pass 0 of 8, alpha at the string 0.0817 to 0.0848 | factor 3: 0.00 to 0.00, pass 8 of 8, alpha at the string 0.0802 to 0.0872
+d masses to 8 values | m_S 1e+08 | both at 10 m_S (Q 1e+09, e 1e+09) | factor 1: 1.72 to 2.15, pass 0 of 8, alpha at the string 0.0735 to 0.0760 | factor 3: 0.00 to 0.43, pass 8 of 8, alpha at the string 0.0739 to 0.0787
+d masses to 8 values | m_S 1e+08 | fermions at 3 TeV (Q 3e+03, e 3e+03) | factor 1: 0.32 to 0.88, pass 5 of 8, alpha at the string 0.0973 to 0.1043 | factor 3: 0.00 to 0.00, pass 8 of 8, alpha at the string 0.0859 to 0.1180
+d masses to 8 values | m_S 1e+08 | sizes of the products of W (Q 6e+13, e 2e+13) | factor 1: 3.61 to 4.04, pass 0 of 8, alpha at the string 0.0579 to 0.0594 | factor 3: 1.74 to 2.18, pass 0 of 8, alpha at the string 0.0594 to 0.0610
+d masses to 8 values | m_S 1e+08 | those / 10 (Q 6e+12, e 2e+12) | factor 1: 3.24 to 3.68, pass 0 of 8, alpha at the string 0.0607 to 0.0623 | factor 3: 1.38 to 1.81, pass 0 of 8, alpha at the string 0.0624 to 0.0641
+d masses to 8 values | m_S 1e+08 | those x 10 (Q 6e+14, e 2e+14) | factor 1: 3.98 to 4.41, pass 0 of 8, alpha at the string 0.0553 to 0.0567 | factor 3: 2.11 to 2.54, pass 0 of 8, alpha at the string 0.0567 to 0.0582
+
+
+== limit
+d masses to 8 values | m_S 1e+08 | both: heaviest mass that passes ['3e+10', '1e+10', '6e+10', '7e+09', '2e+09', '4e+09', '2e+10', '2e+10']
+d masses to 8 values | m_S 1e+08 | Q, with e at 1.7e13: heaviest mass that passes ['4e+11', '3e+11', '6e+11', '2e+11', '2e+11', '1e+11', '3e+11', '4e+11']
+d masses to 8 values | m_S 1e+08 | e, with Q at 5.8e13: heaviest mass that passes ['fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S']
+d masses to 11 values | m_S 1e+08 | both at m_S (Q 1e+08, e 1e+08) | factor 1: 1.20 to 1.65, pass 0 of 8, alpha at the string 0.0773 to 0.0800 | factor 3: 0.00 to 0.15, pass 8 of 8, alpha at the string 0.0756 to 0.0802
+d masses to 11 values | m_S 1e+08 | both at m_S / 10 (fermions only) (Q 1e+07, e 1e+07) | factor 1: 0.95 to 1.40, pass 0 of 8, alpha at the string 0.0807 to 0.0837 | factor 3: 0.00 to 0.00, pass 8 of 8, alpha at the string 0.0802 to 0.0867
+d masses to 11 values | m_S 1e+08 | both at 10 m_S (Q 1e+09, e 1e+09) | factor 1: 1.56 to 2.01, pass 0 of 8, alpha at the string 0.0727 to 0.0751 | factor 3: 0.00 to 0.42, pass 8 of 8, alpha at the string 0.0707 to 0.0777
+d masses to 11 values | m_S 1e+08 | fermions at 3 TeV (Q 3e+03, e 3e+03) | factor 1: 0.10 to 0.89, pass 6 of 8, alpha at the string 0.0953 to 0.1009 | factor 3: 0.00 to 0.00, pass 8 of 8, alpha at the string 0.0837 to 0.1180
+d masses to 11 values | m_S 1e+08 | sizes of the products of W (Q 6e+13, e 2e+13) | factor 1: 3.45 to 3.90, pass 0 of 8, alpha at the string 0.0574 to 0.0588 | factor 3: 1.58 to 2.03, pass 0 of 8, alpha at the string 0.0589 to 0.0604
+d masses to 11 values | m_S 1e+08 | those / 10 (Q 6e+12, e 2e+12) | factor 1: 3.08 to 3.53, pass 0 of 8, alpha at the string 0.0601 to 0.0617 | factor 3: 1.21 to 1.67, pass 0 of 8, alpha at the string 0.0618 to 0.0635
+d masses to 11 values | m_S 1e+08 | those x 10 (Q 6e+14, e 2e+14) | factor 1: 3.81 to 4.27, pass 0 of 8, alpha at the string 0.0549 to 0.0562 | factor 3: 1.95 to 2.40, pass 0 of 8, alpha at the string 0.0562 to 0.0576
+d masses to 11 values | m_S 1e+08 | both: heaviest mass that passes ['6e+10', '2e+10', '2e+11', '1e+10', '2e+09', '9e+09', '2e+10', '2e+10']
+d masses to 11 values | m_S 1e+08 | Q, with e at 1.7e13: heaviest mass that passes ['7e+11', '6e+11', '1e+12', '3e+11', '2e+11', '2e+11', '5e+11', '6e+11']
+d masses to 11 values | m_S 1e+08 | e, with Q at 5.8e13: heaviest mass that passes ['fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S', 'fails even at m_S']
+
+
+== top
+d masses to 8 values | m_S 4e+07 | both at m_S (Q 4e+07, e 4e+07) | factor 1: 1.21 to 1.64, pass 0 of 8, alpha at the string 0.0826 to 0.0858 | factor 3: 0.00 to 0.05, pass 8 of 8, alpha at the string 0.0800 to 0.0914
+d masses to 8 values | m_S 4e+07 | both at m_S / 10 (fermions only) (Q 4e+06, e 4e+06) | factor 1: 0.96 to 1.39, pass 0 of 8, alpha at the string 0.0865 to 0.0901 | factor 3: 0.00 to 0.00, pass 8 of 8, alpha at the string 0.0867 to 0.0955
+d masses to 8 values | m_S 4e+07 | both at 10 m_S (Q 4e+08, e 4e+08) | factor 1: 1.57 to 2.00, pass 0 of 8, alpha at the string 0.0773 to 0.0801 | factor 3: 0.00 to 0.32, pass 8 of 8, alpha at the string 0.0769 to 0.0831
+d masses to 8 values | m_S 4e+07 | fermions at 3 TeV (Q 3e+03, e 3e+03) | factor 1: 0.28 to 0.84, pass 5 of 8, alpha at the string 0.1020 to 0.1100 | factor 3: 0.00 to 0.00, pass 8 of 8, alpha at the string 0.1000 to 0.1180
+d masses to 8 values | m_S 4e+07 | sizes of the products of W (Q 6e+13, e 2e+13) | factor 1: 3.60 to 4.03, pass 0 of 8, alpha at the string 0.0590 to 0.0606 | factor 3: 1.74 to 2.17, pass 0 of 8, alpha at the string 0.0606 to 0.0623
+d masses to 8 values | m_S 4e+07 | those / 10 (Q 6e+12, e 2e+12) | factor 1: 3.24 to 3.67, pass 0 of 8, alpha at the string 0.0620 to 0.0637 | factor 3: 1.37 to 1.80, pass 0 of 8, alpha at the string 0.0637 to 0.0655
+d masses to 8 values | m_S 4e+07 | those x 10 (Q 6e+14, e 2e+14) | factor 1: 3.97 to 4.40, pass 0 of 8, alpha at the string 0.0564 to 0.0578 | factor 3: 2.10 to 2.54, pass 0 of 8, alpha at the string 0.0578 to 0.0593
+d masses to 8 values | m_S 2e+08 | both at m_S (Q 2e+08, e 2e+08) | factor 1: 1.42 to 1.85, pass 0 of 8, alpha at the string 0.0764 to 0.0791 | factor 3: 0.00 to 0.20, pass 8 of 8, alpha at the string 0.0754 to 0.0819
+d masses to 8 values | m_S 2e+08 | both at m_S / 10 (fermions only) (Q 2e+07, e 2e+07) | factor 1: 1.18 to 1.61, pass 0 of 8, alpha at the string 0.0798 to 0.0827 | factor 3: 0.00 to 0.02, pass 8 of 8, alpha at the string 0.0774 to 0.0867
+d masses to 8 values | m_S 2e+08 | both at 10 m_S (Q 2e+09, e 2e+09) | factor 1: 1.79 to 2.22, pass 0 of 8, alpha at the string 0.0720 to 0.0743 | factor 3: 0.00 to 0.47, pass 8 of 8, alpha at the string 0.0727 to 0.0769
+d masses to 8 values | m_S 2e+08 | fermions at 3 TeV (Q 3e+03, e 3e+03) | factor 1: 0.33 to 0.90, pass 4 of 8, alpha at the string 0.0954 to 0.1020 | factor 3: 0.00 to 0.00, pass 8 of 8, alpha at the string 0.0837 to 0.1180
+d masses to 8 values | m_S 2e+08 | sizes of the products of W (Q 6e+13, e 2e+13) | factor 1: 3.61 to 4.04, pass 0 of 8, alpha at the string 0.0574 to 0.0589 | factor 3: 1.75 to 2.18, pass 0 of 8, alpha at the string 0.0589 to 0.0604
+d masses to 8 values | m_S 2e+08 | those / 10 (Q 6e+12, e 2e+12) | factor 1: 3.25 to 3.68, pass 0 of 8, alpha at the string 0.0601 to 0.0618 | factor 3: 1.38 to 1.81, pass 0 of 8, alpha at the string 0.0618 to 0.0635
+d masses to 8 values | m_S 2e+08 | those x 10 (Q 6e+14, e 2e+14) | factor 1: 3.98 to 4.41, pass 0 of 8, alpha at the string 0.0549 to 0.0562 | factor 3: 2.11 to 2.55, pass 0 of 8, alpha at the string 0.0563 to 0.0577
+m_S 1.0e+08 | both at m_S | 0.403 g_st: top 172.2 GeV, tan beta 1.21
+m_S 1.0e+08 | both at m_S | 0.337 g_st: top 170.6 GeV, tan beta 1.48
+m_S 1.0e+08 | both at m_S | 0.519 g_st: top 173.3 GeV, tan beta 1.00
+m_S 1.0e+08 | both at 10 m_S | 0.403 g_st: top 171.7 GeV, tan beta 1.31
+m_S 1.0e+08 | both at 10 m_S | 0.337 g_st: top 169.6 GeV, tan beta 1.64
+m_S 1.0e+08 | both at 10 m_S | 0.519 g_st: top 172.6 GeV, tan beta 1.04
+m_S 1.0e+08 | sizes of the products of W | 0.403 g_st: top 168.7 GeV, tan beta 1.77
+m_S 1.0e+08 | sizes of the products of W | 0.337 g_st: top 164.2 GeV, tan beta 2.55
+m_S 1.0e+08 | sizes of the products of W | 0.519 g_st: top 171.8 GeV, tan beta 1.28
+
+
+== groups 90.0 49.0 17, 62.1 49.0 10
+    alone 5.4e+11 | together at most 1.9e+12 | 10 products, 2 coefficients, 0 without any F monomial | 2.3 10.1 15.0 40.1 40.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 80.0 85.0 86.0 86.0 108.2
+    alone 2.4e+10 | together at most 6.5e+03 | 4 products, 1 coefficients, 0 without any F monomial | 2.3 10.1 15.0 52.0 52.0 54.0 54.0 58.0 59.0 80.0 80.1 85.0 86.0 86.0 108.2 113.0 113.0
+    alone 1.1e+11 | together at most 5.2e+04 | 8 products, 1 coefficients, 0 without any F monomial | 2.3 10.1 40.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 80.0 80.1 85.0 86.0 86.0 108.2 113.0
+    alone 5.9e+11 | together at most 9.2e+11 | 4 products, 1 coefficients, 0 without any F monomial | 2.2 10.1 15.0 15.0 15.0 40.1 40.1 52.0 52.0 54.0 54.0 58.0 59.0 85.0 86.0 86.0 108.2
+    alone 1.2e+11 | together at most 2.3e+11 | 6 products, 2 coefficients, 0 without any F monomial | 2.3 10.1 15.0 15.0 40.1 52.0 52.0 54.0 54.0 58.0 59.0 80.0 85.0 86.0 86.0 108.2 113.0
+90.0 49.0 17 values: 32 products, 5 groups | largest group 1.9e+12 GeV | largest group that F = 0 cannot remove none
+    alone 5.4e+13 | together at most 8.6e+13 | 4 products, 1 coefficients, 4 without any F monomial | 38.0 40.1 40.1 52.0 54.0 58.0 59.0 59.0 80.0 86.0
+    alone 2.4e+12 | together at most 2.9e+12 | 2 products, 1 coefficients, 2 without any F monomial | 38.0 52.0 54.0 58.0 59.0 59.0 80.1 86.0 113.0 113.0
+    alone 1.2e+13 | together at most 1.1e+13 | 2 products, 1 coefficients, 2 without any F monomial | 15.0 38.0 40.1 52.0 54.0 58.0 59.0 59.0 86.0 113.0
+62.1 49.0 10 values: 8 products, 3 groups | largest group 8.6e+13 GeV | largest group that F = 0 cannot remove 8.6e+13
+
+== broken
+26.0 111.0 5 {'17.0': 1, '40.1': 1, '59.0': 1, '84.0': -1, '85.0': -1} 3.8e-03
+90.0 91.0 5 {'40.1': 1, '59.0': 1, '80.1': -1, '84.0': -1, '85.0': -1} 9.4e-03
+90.0 49.0 3 {'59.0': 1, '84.0': -1, '87.0': -1} 4.7e-03

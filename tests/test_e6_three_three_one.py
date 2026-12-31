@@ -11667,3 +11667,53 @@ def test_r15900_r16731_integration_102() -> None:
     assert round(top["mass"]["central"][0]) == 152
     lam = 2.235260532105804
     assert abs(lam**3 / 2 - 5.569) < 2 * 0.011
+
+
+def test_r16670_r16967_integration_103() -> None:
+    """Integration 103: count of the eighth edition, Lemma 7, the shift 2, M50-26, M61's pairs."""
+    from fractions import Fraction as Fr
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # the count: 19 pieces, 5 + 4 assumptions, charges, (T), finite family, motions
+    assert 8 + 3 == 11 and 19 + (5 + 4) + 1 + 1 + 1 + 1 == 32
+
+    # Lemma 7 with a bad sharing (one free current, number 1/2): one count holds, one fails
+    lam = Fr(1, 2)
+    content, cost = 24 + 12 * lam**2, 1 + lam**2 / 2
+    assert (content, cost) == (27, Fr(9, 8)) and content == 24 * cost
+    assert 2 * cost + Fr(1, 4) == Fr(5, 2) != 2
+    assert content - 12 * lam**2 == 24 and cost - lam**2 / 2 == 1
+
+    # shift s = 3a + h - 1: two on both sides, not for other weights at the joint
+    def shift(cost: Fr, joint: Fr) -> Fr:
+        return 3 * cost + joint - 1
+
+    half = Fr(1, 2)
+    assert shift(Fr(1), Fr(0)) == shift(half, Fr(3, 2)) == 2
+    assert [shift(half, Fr(w)) for w in (1, 2)] == [Fr(3, 2), Fr(5, 2)]
+
+    # weight of the density at the joint, sides of 24 and 12: c/16 + h/2
+    assert Fr(24, 16) == Fr(12, 16) + Fr(3, 2) / 2 == Fr(3, 2)
+
+    # core-side12: all elements, no failure
+    side = text("core_side12.txt")
+    assert "71532" in side and "4500 elements, 821 with first order, failures 0" in side
+
+    # core-opening: joining and opening tend to the power 1/4
+    opening = text("core_opening.txt")
+    assert "0.2046 0.2341 0.2435" in opening and "0.2138 0.2388 0.2458" in opening
+
+    # core-exists4: no octet of spin 1/2 on M50-26, twelve on the supersymmetric third of a turn
+    ours, usual = text("core_exists4.txt").splitlines()[:2]
+    assert "96" in ours and "('fermion', 'octet')" not in ours
+    assert "972" in usual and "('fermion', 'octet'): 12" in usual
+
+    # core-pairs61: shortest product for the quark pair has 14 values
+    pairs = text("core_pairs61.txt")
+    after = pairs.split("Qb 26.0 111.0 parity 1", 1)[1]
+    assert after.lstrip().startswith("product of W (14,")

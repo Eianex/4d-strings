@@ -3,8 +3,10 @@
 Part 1 lists, for d = 2, every field of total weight 3 with two units of turn that the joining
 could contain, and applies the momentum test: with p the momentum, z = e.p, the vertex of order
 epsilon has only terms z (...) and never a term without z.
-Part 2 computes [E^1, E^2] exactly in the algebra (alpha, L^R, S^{ij} of so(d) level k, U of level
-kappa), E^i = sum_{n != 0} (1/n) alpha^i_{-n} L_n + i sum_{m != 0} (S^{ij}_{-m} + delta^{ij} U_{-m}) alpha^j_m,
+Part 2 computes [E^1, E^2] exactly in the algebra (alpha, L^R, S^{ij} of so(d) level k, U of
+level kappa), with
+    E^i = sum_{n != 0} (1/n) alpha^i_{-n} L_n
+          + i sum_{m != 0} (S^{ij}_{-m} + delta^{ij} U_{-m}) alpha^j_m,
 and solves for the content c and the cost a.
 """
 
@@ -73,7 +75,13 @@ def so_bracket(i, j, m, n):
     """[S^i_n1, S^j_n2] for hermitian so(d) generators: pairs i = (a, b), j = (c, d)."""
     (p, q), (r, s) = i, j
     out = []
-    for cond, sign, pair in ((q == r, 1, (p, s)), (p == r, -1, (q, s)), (q == s, -1, (p, r)), (p == s, 1, (q, r))):
+    four = (
+        (q == r, 1, (p, s)),
+        (p == r, -1, (q, s)),
+        (q == s, -1, (p, r)),
+        (p == s, 1, (q, r)),
+    )
+    for cond, sign, pair in four:
         if cond and pair[0] != pair[1]:
             out.append((sp.I * sign, ("S", m + n, pair)))
     cen = 0
@@ -149,7 +157,8 @@ def push(i, d, top):
             for j in range(1, d + 1):
                 if j != i:
                     sg, lab = pair(i, j)
-                    terms.append((sp.I * sg, tuple(sorted((("S", -s, lab), ("x", s, j)), key=order))))
+                    word = tuple(sorted((("S", -s, lab), ("x", s, j)), key=order))
+                    terms.append((sp.I * sg, word))
     return terms
 
 
@@ -179,8 +188,9 @@ def main():
         g = sp.simplify(sp.diff(vals[1], h))
         eqs = [sp.expand(vals[n] - g * (h + n - a)) for n in vals]
         eqs = [sp.expand(e.subs(c_r, c - d)) for e in eqs]
-        print(f"   d={d} g={g}", {n: str(sp.collect(sp.expand(v.subs(c_r, c - d)), h)) for n, v in vals.items()})
-        print("       solution:", sp.solve([co for e in eqs for co in sp.Poly(e, h).coeffs()], [a, c], dict=True))
+        print(f"   d={d} g={g}", {n: str(sp.expand(v.subs(c_r, c - d))) for n, v in vals.items()})
+        eqs = [co for e in eqs for co in sp.Poly(e, h).coeffs()]
+        print("       solution:", sp.solve(eqs, [a, c], dict=True))
 
 
 if __name__ == "__main__":

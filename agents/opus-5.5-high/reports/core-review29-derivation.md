@@ -40,3 +40,7 @@ Usa: 5, 7 y 8 (gluones), 12, el nivel 1, y la lectura de cargas. No usa el signo
 ## C. El orden de los lemas 4 y 6
 
 Para que no haya círculo, el 4 (orden ε⁰ y lo de debajo) no puede usar: el valor de c o de a, la forma de Qⁱ, que Σ = J, ni que el giro propio sea una corriente de peso 1. Puede usar torres completas (1), Lₙ del resto (2) y que el vértice sea un polinomio (3). El 6 puede usar el 4 entero. Lo que miraré: los campos de un solo lado de peso 1 sin modo cero, que no se ven a orden ε⁰ entre cuerdas de igual masa, pero sí a orden ε. *Si el 4 los quita con la ecuación de orden ε, y el 6 saca esa ecuación con el tirón N del 4, hay círculo.*
+
+---
+
+**Añadido después de leer las pruebas (lo de arriba no se ha tocado).** Tres cosas mías cambian: (1) en el 5, los polos en t no salen de la divergencia de la suma en s; para el observador rápido cada canal tiene su diagrama. Sigue faltando una frase. (2) En el 13, no hace falta la 21: basta que X libre incluya al centro de masas. (3) Mi cuenta de antemano era 21; con el reparto en repetidos, deducidos y mudados quedan 20, porque el 11 es una repetición de una frase que no se ha alargado. En B, el caso C se cierra mejor con pesos: 1/8 contra 1/3.

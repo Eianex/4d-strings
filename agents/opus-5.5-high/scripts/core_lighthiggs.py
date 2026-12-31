@@ -11,6 +11,9 @@ passing KIND M : those with at most M extra pairs beyond five values that keep D
 every, survivors, whole A : one after another: first one-term equation to seven fields; Higgs order; every other mass by charges -> whole.json
 solve A B, spread A B N, sheet I W : zeros of D and F (exact, four fields) of the sets of whole.json, size of the Higgs there, all masses with coefficients one
 tie W N        : the identity in sizes;   control I TOP : Higgs block by direct listing;   zero KIND A B : the thirteen sets of `last supports 0`;   store : data/core_lighthiggs.json
+closing pass (criterion: reports/core-lighthiggs-criterion.md), after `cases supports`, `passing supports 99` and `every` until all are done:
+closing, third  : top at 0 or 1 value and Higgs at 25 or more among the 514 stored supports; then zeros and extra pairs;   store2 : data/core_lighthiggs_closing.json
+restore I ..., induced I W LEAST : worst case of the small values that switched-off fields get (I = P1 is the control, where the true values are known)
 TAG = 37 (P1, P2) | 40 (with the three small values) | 41 (with 104.0 too)
 SCRATCH = folder of task m1-joint (L.pkl, parts.json); WORK = class*.pkl, terms.pkl, clean.pkl of core_fair1.py; OUT = folder for orders*.pkl
 Run: SCRATCH=... WORK=... OUT=... PYTHONPATH=src:agents/opus-5.5-high/scripts python core_lighthiggs.py <command>
@@ -247,7 +250,7 @@ def passing(kind="supports", most="3"):
     n, out, r_, T0 = Counter(), [], np.random.default_rng(5), time.time()
     o8, tr = (sum(c.m.x[j] for j in 2 * c.T[k]) for k in ("T1,1,0,0", "T0,0,2,0"))
     for on, best in pickle.loads((OUT / f"{kind}.pkl").read_bytes()):
-        if best[1] != -99 or best[0] > int(most):
+        if int(most) < 99 and (best[1] != -99 or best[0] > int(most)):                       # MOST = 99: every set, whatever its Higgs
             continue
         k, lat, x = c.ct.cone(on), c.m.lattice(c.ct.neu[on]), np.zeros(len(c.FL), complex)
         ok = [k is not None and len(k) == len(on), c.ct.leftover(on)[0] == 0, all(i in c.back for i in on)]
@@ -506,6 +509,155 @@ def control(i, top="9"):
     print(i, "listing", R.tolist(), "| programme", P.tolist(), "| agree", same, "of", R.size, round(time.time() - T0), "s")
 
 
+def closing(secs="50"):
+    """closing pass (criterion: reports/core-lighthiggs-criterion.md) on the sets of pass.pkl (`passing supports 99`) without a one-term equation, resumable -> OUT/closing.json
+    Cost of the top = values of the direct coupling Q u H + excess of keeping that H light + excess of keeping that Q light, none negative; so a top at 0 or 1 value uses one of the couplings
+    of 0 or 1 value, which are listed without a programme, and only the Higgs block and the masses of Q have to be computed."""
+    f, T0, H, L, T, x = OUT / "closing.json", time.time(), c.T["H"], c.T["L"], c.T, c.m.x
+    done, zero = json.loads(f.read_text()) if f.exists() else {}, hnf(c.m.mods)
+    short = [(a, b, h, i) for a in T["Q"] for b in T["u"] for h in H for i in [None, *range(len(c.nm))] if inside(zero, c.m.t - x[a] - x[b] - x[h] - (0 if i is None else x[c.ct.neu[i]]))]
+    S = [p for p, z in zip(pickle.loads((OUT / "pass.pkl").read_bytes()), json.loads((OUT / "every.json").read_text()), strict=True) if z[2] is None]
+    C = [(k, on, U, D) for k, (on, (_, _, _, U, D)) in enumerate(S) if any((i is None or i in on) and H.index(h) in U for _, _, h, i in short)]
+    print("direct top couplings of 0 or 1 value:", [(c.m.c.name[a], c.m.c.name[b], c.m.c.name[h], "" if i is None else c.nm[i]) for a, b, h, i in short], "| sets", len(S), "| with one", len(C))
+    for k, on, U, D in C:
+        if str(k) in done:
+            continue
+        if time.time() - T0 > float(secs):
+            break
+        q, lat, memo, stop = Charges(on), c.m.lattice(c.ct.neu[on]), {}, [0]
+        w = c.reduce(lat, c.m.t)
+        def cost(*g):
+            v = sum(x[j] for j in g)
+            if c.reduce(lat, v) != w:
+                return BIG
+            r = c.m.t - v
+            t = tuple(r.tolist())
+            if t not in memo:
+                z = q.least(r, secs=1.)
+                stop[0] += isinstance(z, str) and z != "none"
+                memo[t] = BIG if z == "none" else float(z.replace(",", "").split()[3]) if isinstance(z, str) else z
+            return memo[t]
+        E = np.array([[cost(H[u], L[d]) for d in D] for u in U])
+        less = [(lambda m: m[lsa(m)].sum())(np.delete(E, a, 0)) for a in range(len(U))]                    # Hu = u: the others must pair up
+        less = [z - min(less) if z < BIG else BIG for z in less]
+        q4 = [cost(T["Qb"][0], a) for a in T["Q"]]
+        way = []
+        for a, _, h, i in short:
+            if H.index(h) in U and (i is None or i in on):
+                eh, eq = less[list(U).index(H.index(h))], min(z for a2, z in zip(T["Q"], q4, strict=True) if a2 != a) - min(q4)
+                way.append([c.m.c.name[h], int(i is not None), None if eh >= BIG else float(eh), None if eq >= BIG / 2 else float(eq)])
+        X = min([sum(z[1:]) for z in way if None not in z] or [BIG])
+        done[str(k)] = [[c.nm[i] for i in on], match(E), None if X >= BIG else float(X), stop[0], list(map(int, U)), list(map(int, D)), way]
+    f.write_text(json.dumps(done))
+    band = lambda h: "no product" if h is None else "25 or more" if h >= 25 else "11 to 24" if h >= 11 else "under 11"
+    n = Counter(("top 0 or 1" if z[2] is not None and z[2] <= 1 else "top 2 or more", band(z[1][-1])) for z in done.values())
+    print(len(done), "of", len(C), "| {(top, values in the Higgs mass): sets}", sorted(n.items(), key=str), "| sets with an entry stopped by the clock (least bound used)", sum(z[3] > 0 for z in done.values()), round(time.time() - T0), "s")
+
+
+def third(secs="50"):
+    """criterion 3 for the sets of closing.json that pass 1 and 2: zeros of D and F (exact, four fields), then every extra pair, octet and triplet at up to four of them, the least spread values first:
+    largest size that the charges allow, coefficients one, so a failure is a failure; resumable -> OUT/third.json, zeros in OUT/best<k>.pkl"""
+    f, T0, T = OUT / "third.json", time.time(), c.T
+    done, Z = json.loads(f.read_text()) if f.exists() else {}, json.loads((OUT / "closing.json").read_text())
+    todo = [k for k, z in Z.items() if z[2] is not None and z[2] <= 1 and (z[1][-1] is None or z[1][-1] >= 25)]
+    for k in todo:
+        if k in done:
+            continue
+        if time.time() - T0 > float(secs):
+            break
+        f.write_text(json.dumps(done))
+        z = Z[k]
+        on, U, D = [c.at[n] for n in z[0]], z[4], z[5]
+        for starts in (30, 15, 8, 4, 2, 1):                                  # a start on which numpy fails ends the run: fewer starts (same seed)
+            try:
+                s, st = c.Point([c.back[j] for j in on]).solve(starts, 2, 1e-5)
+                break
+            except np.linalg.LinAlgError:
+                s, st = [], [(np.inf, 0.)]
+        r = {"Higgs values": z[1][-1], "top values": z[2], "zeros": [len(s), len(st)], "least cost": float(f"{min(st)[0]:.0e}"), "tried": []}
+        lat, q = c.m.lattice(c.ct.neu[on]), Charges(on)
+        w, ho, lep = c.reduce(lat, c.m.t), [j for j in range(6) if j not in U], [j for j in range(9) if j not in D]
+        for y in sorted(s, key=lambda y: np.ptp(y[:len(on)]))[:4]:
+            b, memo = np.maximum(-np.log10(2.5 * np.exp(y[:len(on)])), 0), {}
+            def cost(i, j):
+                v = c.m.x[i] + c.m.x[j]
+                t = tuple(v.tolist())
+                if t not in memo:
+                    memo[t] = largest(q, (i, j), b, 1.) if c.reduce(lat, v) == w else BIG
+                return memo[t]
+            mat = lambda A, C: match(np.array([[cost(i, j) for j in C] for i in A])) if len(A) else []
+            X, h = {}, mat([T["H"][u] for u in U], [T["L"][d] for d in D])
+            X["Higgs block"] = h[:-1]
+            for n, A, C in (("odd L", [T["H"][i] for i in ho], [T["L"][i] for i in lep]), ("Q", T["Qb"], T["Q"]), ("e", T["eb"], T["e"]), ("8", *[T["T1,1,0,0"]] * 2), ("W", *[T["T0,0,2,0"]] * 2), ("d", T["db"], T["d"])):
+                X[n] = mat(A, C)
+            bad_ = [n for n, v in X.items() if any(x is None or x > np.log10(c.MS / 2.5 / 1e12) for x in v)]
+            r["tried"].append({"Higgs": gev(h[-1]), "lightest": {n: gev(None if None in v else max(v)) for n, v in X.items() if v}, "fail": bad_})
+            if not bad_:
+                (OUT / f"best{k}.pkl").write_bytes(pickle.dumps((on, U, D, y, y)))
+                break
+        done[k] = r
+    f.write_text(json.dumps(done))
+    print(len(done), "of", len(todo), "| with zeros", sum(r["zeros"][0] > 0 for r in done.values()), "| pass 3", [k for k, r in done.items() if r["tried"] and not r["tried"][-1]["fail"]], "| failing kinds at the last zero tried", Counter(n for r in done.values() if r["tried"] for n in r["tried"][-1]["fail"]), round(time.time() - T0), "s")
+    for k, r in done.items():
+        print("  ", k, r["Higgs values"], r["top values"], "zeros", r["zeros"], r["least cost"], r["tried"][-1] if r["tried"] else "")
+
+
+def restore(*I):
+    """best<i>.pkl of the first pass, from data/core_lighthiggs.json"""
+    Z = json.loads((c.HERE / "core_lighthiggs.json").read_text())["sets"]
+    for i in I:
+        if i == "P1":                                                      # control of induced(): the 37 values solved to eight fields
+            z, on = j37()["P1"], [c.at[x] for x in names("37")]
+            y = np.array(z["log values"], float)[:37].T.ravel()
+            (OUT / "bestP1.pkl").write_bytes(pickle.dumps((on, pos("H", EVEN_H), pos("L", EVEN_L), y, y)))
+            continue
+        z = Z[i]
+        y = [np.array(z["zeros, log values and phases"][k]).T.ravel() for k in ("lightest Higgs", "middle")]
+        on = [c.at[x] for x in z["names"]]
+        r = np.abs(c.Point([c.back[j] for j in on]).every(y[1])[0]).max()
+        (OUT / f"best{i}.pkl").write_bytes(pickle.dumps((on, pos("H", z["Hu type"]), pos("L", z["Hd type"]), *y)))
+        print(i, len(on), f"largest residual of D and F {r:.0e}")
+
+
+def induced(i, which="0", least="4"):
+    """small values that fields switched off get: push (products of LEAST or more values in F of the partner, taken as not cancelled) divided by the mass with that partner, both at their largest size;
+    then the Higgs block and the direct top coupling with those values added.  zero WHICH of best<i>.pkl; sizes only, one step, no iteration"""
+    on, U, D, *y = pickle.loads((OUT / f"best{i}.pkl").read_bytes())
+    y, T0, lat, q = y[int(which)], time.time(), c.m.lattice(c.ct.neu[on]), Charges(on)
+    b, w, z0 = np.maximum(-np.log10(2.5 * np.exp(y[:len(on)])), 0), c.reduce(lat, c.m.t), c.reduce(lat, 0 * c.m.t)
+    x = [c.m.x[j] for j in c.ct.neu]
+    V = [k for k in range(len(x)) if k not in on and c.reduce(lat, x[k]) == z0]                                     # fields that no unbroken symmetry protects
+    def low(r, least=0, secs=.3):
+        r = r.astype(float)
+        z = milp(np.r_[b + 1e-4, np.zeros(q.L.k)], constraints=[LinearConstraint(q.L.a, r, r), LinearConstraint(np.r_[np.ones(q.n), np.zeros(q.L.k)], least, np.inf)], integrality=np.ones(q.n + q.L.k),
+                 bounds=Bounds(np.r_[np.zeros(q.n), np.full(q.L.k, -1e4)], np.r_[np.full(q.n, 80), np.full(q.L.k, 1e4)]), options={"time_limit": secs, "mip_rel_gap": .02})
+        return BIG if z.status == 2 else max(z.mip_dual_bound or 0., 0.)
+    if w != z0:
+        print(i, "W is charged: no push on these fields")
+        return
+    M = np.full((len(V), len(V)), BIG)
+    for a in range(len(V)):
+        for e in range(a + 1):
+            M[a, e] = M[e, a] = low(c.m.t - x[V[a]] - x[V[e]])
+    push = [low(c.m.t - x[k], int(least)) for k in V]
+    r, s = lsa(M)
+    new = {V[a]: max(push[e] - M[a, e], 0.) for a, e in zip(r, s, strict=True) if M[a, e] < BIG and push[e] < BIG}
+    loose = [c.nm[V[a]] for a, e in zip(r, s, strict=True) if M[a, e] >= BIG]
+    size = {c.nm[k]: 10**-v / 2.5 for k, v in new.items()}
+    print(i, len(on), "on | off and unprotected", len(V), "| no mass with any partner", loose or "none", f"| induced values over 1e-3: {({k: float(f'{v:.0e}') for k, v in size.items() if v > 1e-3})}", f"| {sum(v <= 1e-3 for v in size.values())} smaller", round(time.time() - T0), "s", flush=True)
+    on2 = [*on, *new]
+    q2, b2 = Charges(on2), np.r_[b, list(new.values())]
+    H, L = [c.T["H"][u] for u in U], [c.T["L"][d] for d in D]
+    old, now, prod = [np.array([[largest(qq, (u, d), bb, 1.) for d in L] for u in H]) for qq, bb in ((q, b), (q2, b2))] + [None]
+    g, h = lsa(now)
+    print("   Higgs block before", [gev(v) for v in match(old)], "| with the induced values", [gev(v) for v in match(now)], round(time.time() - T0), "s")
+    q2.most = 6
+    for a, d in zip(g, h, strict=True):
+        v, prod = q2.entry((H[a], L[d]), b2, tries=2, secs=2)
+        print("      ", c.m.c.name[H[a]], c.m.c.name[L[d]], gev(v), " ".join(c.nm[on2[k]] + ("*" if k >= len(on) else "") for k in prod) if v is not None else prod)
+    return
+
+
 def store():
     W, o = json.loads((OUT / "whole.json").read_text()), {}
     for i, w in W.items():
@@ -516,6 +668,19 @@ def store():
             w["zeros, log values and phases"] = {k: [[round(float(a), 12), round(float(b), 12)] for a, b in zip(v[:n], v[n:], strict=True)] for k, v in zip(("lightest Higgs", "middle"), y, strict=True)}
         o[i] = w
     (c.HERE / "core_lighthiggs.json").write_text(json.dumps({"what": "24 supports of M1 (551D40AD725A) without a one-term equation to seven fields, Higgs beyond five values and at most three extra pairs beyond five; orders = least number of values, by charges", "sets": o}, indent=None) + "\n")
+
+
+def store2():
+    Z, R, o = json.loads((OUT / "closing.json").read_text()), json.loads((OUT / "third.json").read_text()), {}
+    for k, z in Z.items():
+        o[k] = {"on": " ".join(z[0]), "Higgs block": z[1], "top": z[2]}
+        f = OUT / f"best{k}.pkl"
+        if k in R:
+            o[k] |= R[k]
+            if f.exists():
+                y, n = pickle.loads(f.read_bytes())[3], len(z[0])
+                o[k]["zero, log values and phases"] = [[round(float(a), 12), round(float(b), 12)] for a, b in zip(y[:n], y[n:], strict=True)]
+    (c.HERE / "core_lighthiggs_closing.json").write_text(json.dumps({"what": "the 514 stored supports of M1 without a one-term equation to seven fields (R12904): least number of values by charges in the pairs of the Higgs block (the last is the Higgs, null = no product) and in the top; criterion 3 for the 30 that pass 1 and 2", "sets": o}) + "\n")
 
 
 if __name__ == "__main__":

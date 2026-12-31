@@ -5,6 +5,7 @@
 2. Why a string cannot have it: the pull of graviton m on the copies is a number, N_m delta_{nr},
    and the three-graviton vertex is symmetric in its three labels. For 2 or more copies in one
    world the only solution is N = 0.
+3. A lowest-order term B' tr C^3 is visible: colour factor and eight-index product are not zero.
 """
 from fractions import Fraction as F
 from itertools import permutations, product
@@ -49,3 +50,13 @@ lin = [q for e in (dx - dy, dy - dw) for q in sp.Poly(sp.expand(e), x, y, w).coe
 rest = sp.solve(lin, c, dict=True)[0]
 assert sp.expand(form.subs(rest) - rest.get(c[0], c[0]) * (x + y + w) ** 2) == 0
 print("three gravitons: only (x + y + w)^2, symmetric in the three legs")
+
+colour3 = sum(d ** 3 for d in (1, 1, -2))
+mom = [(1, 1, 0), (1, -1, 0), (-1, F(-3, 5), F(-4, 5))]  # fourth = minus the sum
+mom4 = tuple(-sum(k) for k in zip(*mom, strict=True))
+assert all(k[0] ** 2 == k[1] ** 2 + k[2] ** 2 for k in [*mom, mom4])
+rows = [[*k, 0, 0, 0, 0, 0] for k in mom]
+rows += [[int(i == j) for i in range(8)] for j in range(3, 8)]  # three gluons, two indices of B'
+det = sp.Matrix(rows).det()
+print("contact B' tr C^3: colour", colour3, " product", det)
+assert colour3 == -6 and det != 0

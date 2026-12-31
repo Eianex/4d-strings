@@ -6,11 +6,15 @@ The selection rules are the exact ones of build_17.py (right momentum, any numbe
 table [i..] : per content, hidden forces and their charged matter without partner, pairs never heavy at first order, up and down terms by Higgs
 why         : content 23, where the hidden charges live
 parity      : content 23, parities with D = 0 and what they leave of the hidden force without partner
+down        : content 23, with the top kept, can the down Higgs of its plane be heavy at first order?
 top         : content 23, which first-order top survives the mass terms and the joins
 search HIDDEN PARITY HIGGS SECONDS : one structured search (mixed-integer program) with that top kept
-point       : a stored point (POINT=su3 or su4): D, F, rank, order of every mass
+scan I HIDDEN : one vacuum try per class of parity, F to three fields
+point       : a stored point (POINT=su3, su4 or late): D, F, rank, order of every mass
 forces      : the three forces with those masses, one overall size
 hidden      : masses of the hidden matter and where the hidden force becomes strong
+plane       : fewest values for the doublet masses with every value that respects the top
+bottom      : per content, can the down Higgs of the plane of the top be heavy at first order?
 yukawa      : up and down masses and the light down Higgs
 proton      : least orders of the proton terms
 Run: OLD=<folder with the old scripts, for forces> PYTHONPATH=<repo>/src:. python build_sisters.py <command>
@@ -97,6 +101,32 @@ def loose(s, c):
     for (_, w), n in lone.items():
         if any(w) and min(w[:3]) >= 0: ours[NM.get(w[:3], {}).get(w[3], w)] += n
     return round(float((m * (s.s.X @ K[0] / 2) ** 2).sum())), round(sum(n * float(np.array(z[0]) @ (K[0] @ q) / 2) ** 2 for z, n in lone.items())), dict(ours)
+
+
+def bottom(*which):
+    """for each first-order top: the down Higgs that gives its Q a first-order bottom, and the up doublets that can give that down Higgs a first-order mass"""
+    for i, s in strings([int(x) for x in which] or None).items():
+        o, m = orient(s), model(s); w = s.w[m.fa]; key = collections.defaultdict(list)
+        for a, x in enumerate(m.raw.tolist()): key[tuple(x)].append(a)
+        sel = lambda z: np.nonzero((w == o * np.array(z)).all(1))[0].tolist()  # noqa: B023
+        nm = lambda h: s.s.nm[m.fa[h]] + str(m.copy[h][1]).replace(" ", "")  # noqa: B023
+        cub = lambda A, B: [(a, b, h) for a in A for b in B for h in key.get(tuple((-m.raw[a] - m.raw[b]).tolist()), []) if m.right((a, b, h))]  # noqa: B023
+        Q = sel((1, 0, 1, 1)); up, dn = cub(Q, sel((-1, 0, 0, -4))), cub(Q, sel((-1, 0, 0, 2))); out = set()
+        lad = [r for r in s.s.roots if tuple(np.round(s.D @ r).astype(int)) == (0, 0, 2 * o, 0)]
+        for a, _b, hu in up:
+            ups = sel((0, 0, -1, 3))
+            tw = [x for x in ups if any(np.linalg.norm(s.s.X[m.fa[x]] - s.s.X[m.fa[hu]] - e * r) < 1e-6 for r in lad for e in (0, 1, -1)) and s.s.nm[m.fa[x]] == s.s.nm[m.fa[hu]] and m.copy[x] == m.copy[hu]]
+            for hd in {x[2] for x in dn if x[0] == a}:
+                W = [r for r in lad if any(np.linalg.norm(s.s.X[m.fa[y]] - s.s.X[m.fa[hd]] - r) < 1e-6 for y in sel((0, 0, 1, -3)))]
+                lo = [y for y in sel((0, 0, 1, -3)) if any(np.linalg.norm(s.s.X[m.fa[y]] - s.s.X[m.fa[hd]] - r) < 1e-6 for r in W) and s.s.nm[m.fa[y]] == s.s.nm[m.fa[hd]] and m.copy[y][1] == m.copy[hd][1]]
+                ms = [(nm(x), nm(c), "join" if s.w1[m.fa[c], :3].any() else "") for y in lo for x in ups for c in key.get(tuple((-m.raw[y] - m.raw[x]).tolist()), []) if not w[c].any() and m.right((y, x, c))]
+                mu = [(nm(y), nm(c)) for x in tw for y in sel((0, 0, 1, -3)) for c in key.get(tuple((-m.raw[y] - m.raw[x]).tolist()), []) if not w[c].any() and m.right((y, x, c))]
+                out.add((nm(hu), nm(hd), tuple(sorted(set(ms))), tuple(sorted({z[1] for z in mu}))))
+        if which: print("==", i, *(f"\n   top on {a}, bottom on {b}: masses of the down Higgs with {list(c)}; values that give mass to the up Higgs {list(d)}" for a, b, c, d in sorted(out)), flush=True)
+        r = {}
+        for a, b, c, d in out:
+            if a == b: r.setdefault(a, set()).update(x[:2] + x[2:] for x in c if x[1] not in d)
+        print(i, "top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it", {a: [f"{x[0]} by {x[1]} {x[2]}".strip() for x in sorted(c)] for a, c in sorted(r.items())}, "| tops with no same-plane bottom", sorted({a for a, *_ in out} - set(r)), flush=True)
 
 
 def table(*which):
@@ -225,6 +255,27 @@ def top():
                 print(f"SU({n}) parity {h} joins {ev} top {[v.lab(x) for x in t]} off for Q, u, Higgs {[len(x) for x in e]}", "LOST, a join gives the mass" if not all(jo) else "D = 0 with only ours and the hidden force: " + str(only_ours(v, flat(v, left))), flush=True)
 
 
+def down(*which):
+    """with the top kept: can the down Higgs of its plane get a first-order mass from an allowed value? (all parities, planes not renamed)"""
+    for n in [int(x) for x in which] or (4, 3):
+        v = make(23, n); seen, had = {}, {}
+        for h, ev, _ in good(v)[2]:
+            setp(v, h); L3 = (tuple(v.even), v.p[v.w.any(1) & (v.w[:, :2] == 0).all(1) | (abs(v.w[:, 3]) == 4) | (abs(v.w[:, 3]) == 1)].tobytes(), unpaired(v, h))  # same even values and same odd Q, u, doublets
+            if L3 in had:
+                for k in had[L3]: seen[k][0] += 1
+                continue
+            had[L3] = []
+            for t in tops(v):
+                e = eats(v, t); left = {x for x in v.even if x not in set().union(*e)}
+                for j in v.joins:
+                    if not set(j) <= left: left -= set(j)
+                if not all(any(set(j) <= left and bool(v.w1[j[0], :2].any()) == c for j in v.joins) for c in (True, False)) or not only_ours(v, flat(v, sorted(left))): continue
+                lb = v.lab(t[2]).split(":")[1]; a = next(a for a in G.sel(v, (0, 0, 1, -3), 0) if v.lab(a).split(":")[1] == lb)
+                lv = sum(1 for b in G.sel(v, (0, 0, -1, 3), 0) for c in v.byh.get(int(-v.h[a] - v.h[b]), []) if c in left and v.m.right((a, b, c)))
+                k = (len(ev), lb[0], L3[2], lv); seen.setdefault(k, [0, h, lb])[0] += 1; had[L3].append(k)
+        for k, x in sorted(seen.items()): print(f"SU({n}) joins {k[0]} top on {k[1]}-type Higgs, hidden without partner {k[2]}: first-order masses of the down Higgs of the same plane {k[3]}; cases {x[0]}, one: parity {x[1]} {x[2]}", flush=True)
+
+
 # ---- vacuum: one mixed-integer program, one term at a time
 WT = {("Q", 1): 3, ("Q", 0): 1.5, ("e", 1): 3, ("e", 0): 3, ("u", 1): 2, ("u", 0): 2}
 
@@ -257,7 +308,7 @@ def first(v, E):
     return out
 
 
-def vacuum(v, E, cuts, tl, hu, MS=None, floor=0.003):
+def vacuum(v, E, cuts, tl, hu, MS=None, floor=0.003, must=(), alt=()):
     N = np.array(E); k = len(N); P = v.X[N]; pos = {int(a): x for x, a in enumerate(N)}; R, lo, hi = [], [], []; n = 2 * k; wz = {}
     def lc(r, a, b): R.append(r); lo.append(a); hi.append(b)
     for key, (A, B, g) in (MS or {}).items():
@@ -270,7 +321,7 @@ def vacuum(v, E, cuts, tl, hu, MS=None, floor=0.003):
         for i, L_ in ((0, A), (1, B)):
             for a in L_:
                 r = [(z, 1) for q, z in Z.items() if q[i] == a]
-                if r: lc(r, 0, 1)
+                if r or a in must: lc(r, 1 if a in must else 0, 1)
     for x in range(k):
         lc([(x, 1), (k + x, -1)], -np.inf, 0); lc([(x, 1), (k + x, -floor)], 0, np.inf)
         for y in range(x + 1, k):
@@ -284,6 +335,10 @@ def vacuum(v, E, cuts, tl, hu, MS=None, floor=0.003):
     for r in np.delete(v.f.roots, v.K, 0): lc([(k + x, 1) for x in range(k) if abs(P[x] @ r) > 1e-7], 1, np.inf)
     for c in cuts:
         if all(a in pos for a in c): lc([(k + pos[a], 1) for a in c], -np.inf, len(c) - 1)
+    if alt:  # at least one of these sets of values wholly on
+        z0 = n; n += len(alt); lc([(z0 + i, 1) for i in range(len(alt))], 1, np.inf)
+        for i, a in enumerate(alt):
+            for x in a: lc([(z0 + i, 1), (k + pos[x], -1)], -np.inf, 0)
     q = np.linalg.svd(np.vstack([v.s.D, v.f.roots[v.K]]))[2][: 4 + v.kr]; rng, t0 = np.random.default_rng(0), time.time()
     cost = np.zeros(n); cost[k : 2 * k] = 0.004 * (1 + 0.3 * rng.random(k)); ig = np.ones(n); ig[:k] = 0
     for z, w in wz.items(): cost[z] = -w
@@ -297,10 +352,31 @@ def vacuum(v, E, cuts, tl, hu, MS=None, floor=0.003):
         if time.time() - t0 > tl: return None, "time"
 
 
-def search(hidden, h, hu, tl="25", order="4"):
+def search(hidden, h, hu, tl="25", order="4", down="1"):
+    """down = 1 (4) asks a first-order (up to four values) mass for the down Higgs of the plane of the top"""
     v = make(23, int(hidden)); setp(v, int(h)); t = next(t for t in tops(v) if t[2] == int(hu)); off = set().union(*eats(v, t)); E = flat(v, [x for x in v.even if x not in off])
-    cu = fcuts(v, int(order)); r, msg = vacuum(v, E, cu, float(tl), int(hu), first(v, E)); print("fields that can be on", len(E), "off for the top", sorted(off), "F conditions", len(cu), msg)
+    cu = fcuts(v, int(order)); MS = first(v, E); lb = v.lab(int(hu)).split(':')[1]; hd = [a for a in MS['L', 0][0] if v.lab(a).split(':')[1] == lb]
+    print('down Higgs of the plane of the top', [(v.lab(a), [(v.lab(b), [v.lab(x) for x in g]) for (c, b), g in MS['L', 0][2].items() if c == a]) for a in hd])
+    alt = []
+    if down == "4":  # a mass with up to four values
+        keep, prs = [], [(hd[0], b) for b in G.sel(v, (0, 0, -1, 3), 0) if b != int(hu)]; G.terms(v, E, prs, 4, keep); alt = [a for a in minimal({tuple(sorted(set(m))) for *_, m in keep}) if not any(set(c) <= set(a) for c in cu)]; print("sets of up to four values that give it a mass and are compatible with F = 0:", len(alt), "of", len({tuple(sorted(set(m))) for *_, m in keep}))
+        if not alt: return
+    r, msg = vacuum(v, E, cu, float(tl), int(hu), MS, must=hd if down == "1" else (), alt=alt); print("fields that can be on", len(E), "off for the top", sorted(off), "F conditions", len(cu), msg)
     if r: print(json.dumps(dict(content=23, hidden=int(hidden), parity=int(h), top=t, fields=r[0], size=[round(x, 6) for x in r[1]])))
+
+
+def scan(i, hidden, tl="5"):
+    """one try per class of parity: D = 0, F = 0 one term at a time to three fields, only ours and the hidden force left; nothing asked of masses or top"""
+    import contextlib
+    import io
+    v = make(int(i), int(hidden)); H, n3, g = good(v); cl, res = {}, C()
+    for h, ev, E in g:
+        setp(v, h); cl.setdefault((ev, len(E), tuple(sorted(C((v.f.nm[v.m.fa[a]], bool(v.w1[a].any())) for a in E).items()))), (h, E))
+    for h, E in cl.values():
+        setp(v, h)
+        with contextlib.redirect_stdout(io.StringIO()): cu = fcuts(v, 3)
+        r, msg = vacuum(v, E, cu, float(tl), -1, floor=0.001); res["point" if r else "infeasible" if "nfeasible" in msg else "time"] += 1
+    print(f"content {i} hidden SU({hidden}): parities {len(g)} of {n3}, classes {len(cl)}", dict(res), flush=True)
 
 
 # ---- the stored points
@@ -387,6 +463,13 @@ def point():
     S = v.x * float(os.environ.get("TOP", "0.38")); print("the Higgs of the top gets its first mass with", [n for n, _ in q], "values; rough size", [f"{MP * np.prod(S[[on.index(z) for z in m]]) * 3.5 ** (n - 1):.0e}" for n, m in q if m], "GeV")
 
 
+def plane():
+    """fewest values that give the down Higgs of the plane of the top a mass, with every value that respects the top; and the same for its first down coupling of the other doublets"""
+    v = stored(); lb = v.lab(v.t[2]).split(":")[1]; left = [x for x in v.even if x not in set().union(*eats(v, v.t))]; left = flat(v, [x for x in left if all(set(j) <= set(left) for j in v.joins if x in j)])
+    for A in G.sel(v, (0, 0, 1, -3), 0): print("  ", v.lab(A), "<- top's plane" if v.lab(A).split(":")[1] == lb else "", "least orders", sorted(G.least(v, left, (A, b), tl=3)[0] for b in G.sel(v, (0, 0, -1, 3), 0) if b != v.t[2])[:4], flush=True)
+    for h in G.sel(v, (0, 0, -1, -3), 0): print("   bottom of the top's Q on", v.lab(h), min((x for x in (G.least(v, left, (v.t[0], d, h), tl=3)[0] for d in G.sel(v, (-1, 0, 0, 2), 1)) if isinstance(x, int)), default=None), flush=True)
+
+
 def forces():
     v = stored(); s = Masses(v); f = lambda r: f"miss {r[0]} at largest value {r[1]}, 1/alpha {r[2]}, each {r[3]}"
     for ms in (3e3, 1e7, 1e10): print(f"  superpartners {ms:.0e}:", f(s.meet(v.x, ms)))
@@ -429,7 +512,13 @@ def yukawa():
     MH = [[lst(a, b) for b in B] for a in A]; yu = [[lst(a, b, hu) for b in U] for a in Q]; yd = [[[lst(a, b, h) for b in D] for a in Q] for h in H]
     n = lambda M: [[None if m is None else len(m) for m in r] for r in M]
     print("orders of the up couplings", n(yu)); print("least order of a down coupling by down Higgs", {v.lab(h): min(len(m) for r in y for m in r if m is not None) for h, y in zip(H, yd, strict=True)})
-    for sd in range(6):
+    print("orders of the masses of the doublets (row: down Higgs)", {v.lab(a): r for a, r in zip(A, n(MH), strict=True)})
+    q = next(i for i, a in enumerate(A) if v.lab(a).split(":")[1] == v.lab(hu).split(":")[1]); E, rn, sh, S0 = eqs(v), np.random.default_rng(7), [], S
+    for _ in range(10):
+        x = np.mean([linprog(rn.normal(size=len(O)), A_eq=E, b_eq=np.zeros(len(E)), bounds=(0.01, 1)).x for _ in range(4)], 0); S = S0.max() * np.sqrt(x / x.max()); rg = np.random.default_rng(0)
+        sh.append(round(abs(float(np.linalg.svd(np.array([[0.0 if m is None else rg.uniform(0.6, 1.4) * rg.choice([-1, 1]) * val(m) for m in r] for r in MH]).T)[2][-1][q])), 3))
+    S = S0; print("share of the down Higgs of the plane of the top in the light one, ten sets of relative sizes", sorted(sh), flush=True)
+    for sd in range(3):
         rg = np.random.default_rng(sd); num = lambda M: np.array([[0.0 if m is None else rg.uniform(0.6, 1.4) * rg.choice([-1, 1]) * val(m) for m in r] for r in M])  # noqa: B023
         P = {k: np.linalg.svd(num(M).T)[2][len(M[0]) :] for k, M in mm.items()}; hd = np.linalg.svd(num(MH).T)[2][-1]
         u = np.linalg.svd(P["Q"] @ num(yu) @ P["u"].T); d = np.linalg.svd(P["Q"] @ sum(c * num(y) for c, y in zip(hd, yd, strict=True)) @ P["d"].T)
@@ -453,4 +542,4 @@ def why():
 
 if __name__ == "__main__":
     c = sys.argv[1]; print("==", *sys.argv[1:], os.environ.get("POINT", ""), flush=True)
-    dict(table=table, why=why, parity=parity, top=top, search=search, point=point, forces=forces, hidden=hidden, yukawa=yukawa, proton=proton)[c](*sys.argv[2:])
+    dict(table=table, bottom=bottom, why=why, parity=parity, top=top, down=down, search=search, scan=scan, point=point, forces=forces, hidden=hidden, yukawa=yukawa, plane=plane, proton=proton)[c](*sys.argv[2:])

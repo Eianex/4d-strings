@@ -157,7 +157,11 @@ El único caso con cargas enteras y candado neutro es el que ata dos copias de c
 - Solo inclusiones simples de color: igual, conjugado o aparte en cada plano.
 - Los apartados 2 y 4 están razonados a mano. El 4 supone que el color es exacto y que toda carga suelta es entera.
 - «Plano» en la izquierda depende de la escritura: en el punto E6, un giro equivale a un desplazamiento de cargas.
-- **`build-one31`:** al cerrar no hay rama publicada. *Cómo encaja, a mano:* su operación en un bloque E8 es el centro del color. Mi corriente la respeta siempre, así que no la distingue. Si su cuerda deja los planos izquierdos sin fuerza y usa el giro también en la izquierda, tendrá tripletes de carga 0. Si gira solo la derecha, mi corriente no aplica.
+- **`build-one31` (@ 2ef9cbe5, leído al cerrar).** Encajan. Los dos descartan el mismo candado por caminos distintos. *Lectura mía, a mano:*
+  - Los dos tienen la misma igualdad: exp(2πi(B − L)) es el centro del color (R17087 y mi R17150).
+  - Su R17088 pide nivel 3 para tener cargas enteras. Mi cuerda las tiene con nivel 1 porque el giro toca también las fuerzas de los planos y la carga tiene un trozo ahí. Su hipótesis es que el giro sea solo el centro del color.
+  - Su intruso de diez colores con nivel 3 (R17089) reaparece en mi vacío ε_abc, también de nivel 3: 3 decupletes.
+  - Su salida, atar los planos a la SU(3) de familia, no choca con mi argumento de la carga, que solo habla de color.
 - No rompe ninguna de las 32 frases a sabiendas.
 - Ejecutado: las seis partes del programa y `ruff` sobre él. Ni pytest ni Lean.
 

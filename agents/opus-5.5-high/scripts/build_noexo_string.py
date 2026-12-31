@@ -167,11 +167,9 @@ def sheet(path, *row):
             continue
         g = np.sign(net[0])
         D = np.round(2 * g * np.c_[s.p @ a, s.p @ b, s.p @ x, s.p @ c]).astype(int) / 2
-        if g < 0:
-            D[:, [0, 1]] = D[:, [0, 1]]
         sel = lambda *l, D=D: np.flatnonzero((D == np.array(l)).all(1))
         # one component of each: Q (colour 1, weak up), u (its opposite colour), Hu (weak down); labels of SU(5) weights in the basis (a, b, x, c)
-        Q, u, H = sel(1, 0, -1, 1), sel(-1, 0, 0, 0), sel(0, 0, 1, -1)
+        Q, u, H = sel(1, 0, -1, 1), sel(-1, 0, 1, 0), sel(0, 0, 0, -1)
         M = cubic(s, Q, u, H)
         m = np.zeros((len(Q), len(u)))
         rng = np.random.default_rng(1)

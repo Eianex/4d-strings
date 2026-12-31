@@ -39,7 +39,7 @@ Para los Higgs, que son bosones, otras masas valen. Para sus compañeras, los Hi
 **Paso 5. La prueba en el mundo.** Si las familias se tratan distinto, un kaón puede volverse antikaón más deprisa de lo que se ve. Aquí lo hace el Higgs de la primera familia. Para respetar lo medido, tiene que pesar más de unos 2 × 10⁶ GeV. Con las fases sueltas, más de 4 × 10⁷.
 
 - k = 0 con supercompañeras a 2,5 × 10⁶ GeV cae *justo en la raya*.
-- k = 1 queda *excluido* por un factor 500 000 o más.
+- k = 1 queda *excluido* por un factor de unos 500 000 a 2000 GeV, y unos 200 000 a 3000.
 
 Pero el Higgs de 125 GeV pide lo contrario: supercompañeras a unos 10⁴ GeV. A 2,5 × 10⁶ saldría de unos 137 GeV.
 
@@ -112,7 +112,7 @@ A primer orden la mezcla izquierda es casi nula, pero la **derecha no**: el punt
 | k = 1, m = 2000 | 2 × 10⁻⁹ | 1,5 × 10⁶ / 2,1 × 10⁷ |
 
 - **El culpable es el Higgs, no la fuerza derecha.** El bosón neutro que distingue familias da 4 × 10⁻¹⁶, frente a 9,6 × 10⁻¹³ (real) y 4,4 × 10⁻¹⁵ (imaginaria): pasa. Con una mezcla derecha de 0,22 y fase grande no pasaría la imaginaria.
-- **Mesones B:** k = 0 pasa de sobra; k = 1 falla por un factor 160 o más.
+- **Mesones B:** k = 0 pasa de sobra; k = 1 falla por un factor 160 a 2000 GeV, y unos 70 a 3000 (reescalado).
 - **¿Se puede medir?** Sí: a 2,5 × 10⁶ GeV los kaones ya están ahí. Aviso: la mezcla real de los quarks no sale del punto, así que lo que la arregle puede cambiar estos números. Tampoco he calculado la fase.
 
 ## 7. ¿Un espacio cerrado? (R17953)

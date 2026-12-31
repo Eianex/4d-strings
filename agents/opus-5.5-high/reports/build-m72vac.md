@@ -123,6 +123,7 @@ M72 está aparcada por las fuerzas (build-m72). No busco ya su vacío. Queda est
 
 ## 7. Límites
 
+- *Añadido tras build-count74:* el contador del giro (1,1,2)/6 no usa la regla del momento derecho. Algunos números de campos pueden ser mayores que los escritos, y con ellos los fallos.
 - Un valor igual para todos los campos, coeficiente 1 en cada masa, un lazo, sin umbrales. El freno es una estimación con un factor de 1/5 a 5.
 - El x no se eligió ni se dedujo. En estas cuerdas D = 0 tiene fuente y lo fija; a ojo daría 0,1 o 0,2 (*heuristic*), peor que 0,03.
 - Los signos se miran hasta cuatro campos.

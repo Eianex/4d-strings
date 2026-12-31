@@ -90,6 +90,7 @@ Menor número de campos neutros, con los 49 encendidos (*numerical*, por cargas,
 
 ## D. Límites
 
+- *Añadido tras build-count74:* el contador no usa aquí la regla del momento derecho. Los números de campos de Q Q D y de las masas pueden ser mayores que los escritos. Las dos uniones u e D de primer orden sí la cumplen, comprobado; el descarte sigue.
 - En las cinco cuerdas sin protección, el programa agrupa mal algunos multipletes ocultos. Eso solo mueve la escala m de los supercompañeros en el freno; el fallo puede cambiar algo. En (69,31,24,2,3) el agrupado es correcto.
 - Solo la lista de una madre, (13,26,31), con una línea de orden tres. El reparto de la tabla no es un teorema.
 - Reglas de orden dos y tres hechas con cargas y sectores. No he mirado reglas que giren también los planos, ni otros órdenes.

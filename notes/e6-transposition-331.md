@@ -11511,9 +11511,54 @@ Informes `build-m65three`, `build-allorders`, `build-rule6`, `build-true61`, `bu
 - Dos copias en un E₈: el 3 funde el color, el 2 la débil (R17838, exacto); 215 cuerdas, todas con (8, 2) sin pareja (R17839); k × C ≥ 12 (R17890).
 - Una copia: 12 de 227 con 3 × 27 y SU(6) oculta de materia neutra bajo E₆; índice 21 o más, crece por debajo de 18; familias en un plano, sin u d d ni top a primer orden (R17892, R17893). *Propuesta sin ficha:* línea de orden tres en el tercer plano (`build-line3`, en marcha).
 
+## 676. Contar antes de elegir cuerda; M1 con su SU(3) oculta entera; fuerzas ocultas puras; de nueve a tres; la constante; tres-branas (R17777 a R18002)
+
+Informes `build-anombrake`, `build-m1su3`, `build-pure`, `build-pure8`, `build-line3`, `build-nine31`, `build-w0`, `build-longweak`, `build-m1late`, `build-brane3` y `build-brane27`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. La ley sigue congelada.*
+
+**1. El freno, contado con cargas.** Un condensado y una constante: m = 1,1 · 10¹⁸ GeV · √y · P · e^(−2πy/C), con y = 1/(α k) y P el producto de los valores de las masas ocultas (R17777, *heuristic*).
+
+- k × C de 5,4 a 6,8 para 1/α de 21 a 27 a 10⁸ GeV; hasta 8,4 con materia (R17861, *heuristic*). SU(3) con k = 2: 23,2 a 27,7 (R17866, *heuristic*).
+- El mínimo de valores es un programa lineal sobre cargas neutras (R17778). Fuerza sin materia ⇒ sin U(1) anómala (R17860, R17980, *symbolic*).
+- Techos a 10⁸ GeV: M56, 20,6 a 21,9; M1 con SU(3), 20,9 a 23,1 con 7 valores o más (R17864); M2, M61 y M62, 13 a 15 (R17863). M30: E₆ pura, freno demasiado fuerte (R17865, *heuristic*). Las 12 cuerdas SU(6) guardan índice 9 o 15 sin pareja (R17862).
+
+**2. M1, SU(3) oculta entera.** 184 paridades → 156 con D = 0 → 39 distintas → 9 sin par oculto a cero (R17867, R17868). Doce puntos con D = F = 0 hasta cuatro campos, paridades 2, 77 y 79, 22 a 31 campos (R17940).
+
+- Mejor punto (paridad 79, 27 campos): 18,4, 19,1, 17,3 y 16,4 para Y, SU(2), SU(3) y freno; separación 2,7, 1,2 con factor 1,5 por masa, 0 con factor 3 (R17942, *heuristic*).
+- √(m_Q m_8) pedida ≈ 5 · 10¹³ GeV (R17869). El octeto a seis valores se anula en tres puntos (R17943).
+- W = 0 forzada hasta 11 campos en 11 de 12 puntos, se rompe a 12 (R17944). *Sin hacer:* F más allá de cuatro campos, protón, coeficientes.
+- **Posterior, sin integrar** (`build-m1world`): los dos mejores fallos son 2,8 y 3,5, y los doce puntos se apartan, porque el quark d pesado no está en el doblete del top. M1 sigue abierta por otras paridades.
+
+**3. Fuerza oculta pura.** Un bloque se rompe sin materia sin girar solo con fases distintas de 0 y de los tres planos (R17981, *symbolic*): ninguna en Z₃, una en (1, 1, 2)/6, dos en Z₃ × Z₃, 11 de 18 en Z₆ × Z₃ (R17987).
+
+| Clase | Puras | Con tres familias |
+|---|---:|---:|
+| E₈ × E₈ × E₆, dos giros de orden 3 | 69 | 0 (R17982) |
+| la misma con línea de orden 3 (muestra) | 616 | 0 (R17983) |
+| N(E₆⁴) − A₂, (1, 1, 2)/6 | SO(10) | 27 (R17984) |
+| redes vecinas | SO(8), SU(6), SU(5) | 7, 2 y 2 (R17989) |
+
+- Escala mínima: 5 · 10¹⁰ GeV con k_Y = 2,04 y 10¹³ con 3,17 (R17986, *heuristic*). 73 de 77 lecturas con D = 0 dejan solo lo nuestro y SO(10) (R17985). Las 27 no admiten un segundo giro de orden 3 (R17988).
+- **M72:** V = (17, 0, 78, 54, 95, 1), k_Y = 13/6, un top, B − L de más, fallo 0,5 a 2 · 10¹⁰ GeV (R17992 a R17994). **M73:** V = (17, 0, 65, 98, 41, 1), k_Y = 5/3, dos tops, encuentro desde 2 · 10⁷ GeV (R17995); *apartada por `build-m73`, posterior y sin integrar:* W = g H (Q_A u_B − Q_B u_A), masas iguales. *F = 0 sin resolver en las dos.*
+
+**4. Una línea de orden tres.** Con SU(5) conservada por el giro y rota por la línea, Q + u + e neto = familias netas de la madre: tres piden nueve (R17896, *symbolic*); reparto único (R17930, *symbolic*).
+
+- (6, 14, 119): 0 de 33 843; las 3602 con tres familias conservan SU(5) (R17897). Cerrada con una línea de orden tres.
+- (13, 26, 31): 211 464 cuerdas, 2874 con tres familias, 3584 lugares; 148 por la línea sola, 20 pasan, todos con dos tops iguales porque el giro trata igual los planos 1 y 2 (R17931, R17932).
+- **M71:** línea (36, 56, 51), fase 2; matriz de u de rango uno (R17935); ninguna de 8192 paridades deja a la vez solo lo nuestro y masa para todo (R17936); U(1) sin anomalía de más, sitio de 10⁴ a 10⁸ GeV (R17937, R17938, *heuristic*). *F = 0 sin resolver.*
+
+**5. La constante.** A F = 0, W depende solo de las intensidades; W ≠ 0 pide que la tabla de productos gane un rango con una columna de unos (R17884, R17887, *symbolic*). M65: 532 de 558 con W = 0, 26 con 0,008 a 0,10 M_P³ (R17886).
+
+- r(n)² crece como n! hasta 30 (R17958): el choque largo no es débil. Uno solo da W = 0 exacto (R17960); dos, W = A xⁿ¹ (1 − n₁/n₂) (R17961, sustituye a R17889). Un área libre no sirve (R17965). *Corrige la propuesta de `build-const` y `build-w0`.*
+- Uno de n contra m de n + 1: m = 2, n de 22 a 26; m = 3, 15 o 16; m = 4, 12 o 13; m = 1, nunca (R17968, *heuristic*).
+- M1: la regla W = 0 dura a 25 y 33 campos, pero al romperse W es del tamaño de la cuerda (R17969, R18000); ningún equilibrio de uno contra varios hasta ocho campos (R18002). **Abierta: la constante se elige.**
+
+**6. Tres-branas, apartadas.** C³/Z₃: 1/α_Y − 3/α₂ − (2/3)/α₃ = 0 en la cuerda y sin correr (R17910) ⇒ 297 GeV (R17911), excluido; dos quarks pesados iguales salvo en doce valores (R17915). C³/Δ(27): encuentro con 2,5 · 10⁶ y 9 · 10¹² GeV, tres números por tres (R17922); top de 207 a 261 GeV (R17906); V_cb ≈ 1,5 · 10⁻⁴ (R17925); kaones contra Higgs (R17950, R17954); sin masa de Higgsino a ningún orden (R17907). Conclusión, R17955, *heuristic*.
+
 ## Siguiente paso
 
-**Lo primero.** Los valores que pide la anomalía, cuerda por cuerda (sección 675, puntos 2 y 3; `build-anombrake`, con informe aún sin integrar). *Pregunta exacta:* con el factor corregido del freno (R17774) y el número mínimo de valores de cada cuerda guardada, contado solo con cargas, ¿en cuál queda sitio entre el techo de 1/α que pone el gravitino y el suelo que ponen nuestras tres fuerzas? Si en ninguna, k × C ≈ 6 se rehace antes de proponer otra madre. También sin conclusiones aquí: `build-line3` (una línea de orden tres en el tercer plano de la cuerda (6, 14, 119)) y `build-brane3` (tres-branas en un punto girado un tercio). *Apartadas:* M56 con este freno, el punto de 38 valores de M61, M65 en su conjunto 18, y las cuerdas 0 y 17. *Sin mirar:* el conjunto 3 de M65. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** M1 en otra paridad (sección 676, punto 2). *Pregunta exacta:* en las paridades 2, 72, 76 y 77, ¿hay un punto con D = F = 0, la SU(3) oculta entera y el quark d pesado en el mismo doblete que el top? Se mira antes con cargas: qué Higgs de tipo d acompaña al del top, y si se une a su doblete. Por integrar: `build-m1world` y `build-m73`, y `build-pureworld` (una fuerza oculta sin materia). *Por comprobar:* `build-m73` habla de dos tops en M71 y `build-nine31` da uno (R17935). *Idea sin calcular:* el giro (1, 2, 3)/6, con tres planos distintos. *Cerrado o apartado:* la cuerda (6, 14, 119) con una línea de orden tres, M73, los doce puntos de M1, las tres-branas en Z₃ y Δ(27), y el área libre como origen de la constante. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (31 de diciembre, vigésima tercera entrada): **Lo primero.** Los valores que pide la anomalía, cuerda por cuerda (sección 675, puntos 2 y 3; `build-anombrake`, con informe aún sin integrar). *Pregunta exacta:* con el factor corregido del freno (R17774) y el número mínimo de valores de cada cuerda guardada, contado solo con cargas, ¿en cuál queda sitio entre el techo de 1/α que pone el gravitino y el suelo que ponen nuestras tres fuerzas? Si en ninguna, k × C ≈ 6 se rehace antes de proponer otra madre. También sin conclusiones aquí: `build-line3` (una línea de orden tres en el tercer plano de la cuerda (6, 14, 119)) y `build-brane3` (tres-branas en un punto girado un tercio). *Apartadas:* M56 con este freno, el punto de 38 valores de M61, M65 en su conjunto 18, y las cuerdas 0 y 17. *Sin mirar:* el conjunto 3 de M65. La ley no se toca salvo que un error cambie algo que usamos.
 
 Anteriores (31 de diciembre, vigésima segunda entrada): **Lo primero.** La cuerda 17 con paridad 1647693 y sus acoplos de seis campos calculados (sección 674, puntos 1 y 4). *Pregunta exacta:* con esos números en lugar de los sorteados, ¿reciben masa con cuatro valores o menos sus seis parejas L y su pareja e? Antes de resolver ningún vacío, mirar si las ecuaciones F = 0 apagan justo los valores que darían esas masas. En marcha y sin conclusiones aquí: `build-allorders` (sumar la serie en los campos sin girar) y `build-lightn` (qué mantiene ligero un solo neutrino derecho). *Cerrado:* φ³ y el tercio de vuelta exacto como origen de la fase, y el camino D17 a D19. La ley no se toca salvo que un error cambie algo que usamos.
 

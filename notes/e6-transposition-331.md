@@ -10894,7 +10894,7 @@ Informes `core-law.md`, `core-final.md` @ 39c33a28 y `core-review32.md`. *A mano
 - **(O), la octava (R16199, R16246):** una cuerda corta entra en la unión como una suma finita de campos locales. La nombraron por separado Astra y el lector en frío. El corrimiento −2 va dentro: R16280, que lo daba por deducido, *retirada*.
 - **B es uno solo (R16192, R16193):** cada B^μ se une a dos fuerzas iguales si y solo si su h^μ tira; tres gravitones dejan uno por mundo. *Astra, favorable a esos pasos.*
 - **D = 5:** faltaba un campo de peso 3 en la lista, (e·∂X) ε e ∂X ∂̄X y su espejo. No tiene la z común y cae (R16284).
-- **El paso por confirmar (R16292):** el cruce de una unión con la gravedad, con cuerdas pesadas y a primer orden en q. Lo usa el lema 5, para que T′ sea hermítico. *Sin lector. Si falla, novena suposición: cuelgan 24, 12, 26, 10 y «no 8».* En la 4.3 el cruce sale de (A0) (R16293).
+- **El paso por confirmar (R16292):** el cruce de una unión con la gravedad, con cuerdas pesadas y a primer orden en q. Lo usa el lema 5, para que T′ sea hermítico. *Astra, sobre 39c33a28: favorable al mecanismo, con tres precisiones (desnudar el vértice, traza de espín normalizada, una i); van en 4a434eb2, integración 101. Si falla, novena suposición: cuelgan 24, 12, 26, 10 y «no 8».* En la 4.3 el cruce sale de (A0) (R16293).
 
 ## 646. La antipartícula, dos veces (R16286 a R16288, R16290, R16291, R16340 a R16344)
 
@@ -10928,7 +10928,7 @@ Informe `core-lean4.md`. *Lógica y aritmética, no física.*
 
 ## Siguiente paso
 
-**Lo primero.** Fundamentos: un lector, mejor de otro modelo, para `core-final` @ 39c33a28, lema 5, paso 2 (R16292, sección 645); después, el texto entero. En marcha, sin conclusiones: `core-review33` (R16400 a R16419), segundo lector de `core-short5` (R16360 a R16379); `core-real8` (R16380 a R16399); y `core-ratio62` (R15900 a R15919), sección 638. Para atacar: (O) y su −2. *Cerrado:* una sola frase en lugar de ocho (648) y la antipartícula como condición (646).
+**Lo primero.** Fundamentos: `core-final` @ 4a434eb2, con las precisiones de Astra al lema 5, paso 2 (R16292 a R16295, sección 645), entra en la integración 101; después, un lector del texto entero. Acabados, para la 101 y sin conclusiones aquí: `core-short5` (R16360 a R16367), `core-review33` (R16400 a R16409) y `core-real8` (R16380 a R16383). En marcha: `core-review34` (R16420 a R16439), lectura en frío, y `core-ratio62` (R15900 a R15919), sección 638. Para atacar: (O) y su −2. *Cerrado:* una sola frase en lugar de ocho (648) y la antipartícula como condición (646).
 
 Anteriores (31 de diciembre, décima entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-final`, quinto repaso (R16199, R16280 a R16299), con las correcciones de `core-review32` (R16240 a R16259) y (O); los dos entran en la integración 100 (secciones 639 y 641). Con eso, la quinta edición. `core-lean4` (R16260 a R16279), en Lean. Para atacar: (S′) (R16125) y (W). Candidatas: `core-ratio62` (R15900 a R15919), sección 638. *Cerrado:* el escalar que se desplaza (641), el atajo por la relatividad (640) y el ejemplo a orden más bajo (643).
 

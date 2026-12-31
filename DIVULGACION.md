@@ -2,7 +2,7 @@
 
 ## Lo último (31 de diciembre, undécima entrada): por qué una cuerda parece un punto, y hacia dónde gira la antipartícula
 
-**En una frase.** Nuestra ley vuelve a dar 4 dimensiones, con 11 condiciones, 8 suposiciones con nombre y un paso que todavía nadie ha confirmado.
+**En una frase.** Nuestra ley vuelve a dar 4 dimensiones, con 11 condiciones, 8 suposiciones con nombre y un paso que está por confirmar.
 
 ### 1. ¿Por qué una cuerda diminuta parece un punto?
 
@@ -73,7 +73,7 @@ Quedan el 4, el 8, el 12… El tope de 10 quita del 12 en adelante. Y el 8 cae p
 
 Durante el día han salido siete fallos en la prueba, varios nuestros y casi todos vistos por Astra. Están arreglados o retirados. **Queda uno por confirmar.**
 
-Piensa en una cuerda que se traga un gravitón, la partícula de la gravedad. Ahora pasa la película al revés: la cuerda lo suelta. *¿Es exactamente la misma unión, con el mismo número?* Parece que sí, y la prueba lo usaba sin demostrarlo. *No es lo mismo que decir que la antipartícula existe: son dos frases distintas.* Hoy hemos escrito una demostración. **Todavía no la ha leído nadie.**
+Piensa en una cuerda que se traga un gravitón, la partícula de la gravedad. Ahora pasa la película al revés: la cuerda lo suelta. *¿Es exactamente la misma unión, con el mismo número?* Parece que sí, y la prueba lo usaba sin demostrarlo. *No es lo mismo que decir que la antipartícula existe: son dos frases distintas.* Hoy hemos escrito una demostración. **A Astra le parece buena la idea, y ha pedido tres retoques.**
 
 De ese paso cuelgan el 24, el 12, el 26 y el 10, y también que caiga el 8. Si la demostración falla, habrá que ponerlo como una novena suposición. Sin él, solo queda en pie la serie 4, 8, 12, 16…
 

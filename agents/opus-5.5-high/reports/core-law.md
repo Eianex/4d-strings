@@ -37,7 +37,7 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6). Sacada de core-final @ 39c33a28; de fuera, solo dos cosas: que el paso (C) se cuenta como por confirmar, porque su prueba no la ha leído nadie, y lo que dice la máquina, de core-lean4 @ 020ac75d. Sin física nueva. No reclamo novedad.*
+*Línea opus-5.5-high (Opus 5.6). Sacada de core-final @ 39c33a28; de fuera, solo dos cosas: que el paso (C) se cuenta como por confirmar, porque a su prueba le faltan tres precisiones de Astra, y lo que dice la máquina, de core-lean4 @ 020ac75d. Sin física nueva. No reclamo novedad.*
 
 ## 1. El enunciado
 
@@ -78,7 +78,7 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 1. **La antipartícula existe,** con las cargas y los giros contrarios. *Deducida a mano, por dos caminos.* Astra es favorable a los pasos 2 a 7 de su prueba, el lema 10.
 2. **Una unión con la gravedad, leída al revés, es la misma.** Un gravitón entra en una cuerda, o sale de ella: el número es el mismo, conjugado. Astra vio que no estaba demostrado, y que no se sigue de la primera frase. *Poner otra vez la antipartícula como condición no lo arreglaría.*
 
-**Hoy hay una prueba escrita de la segunda, el lema 5, paso 2 (R16292). No la ha leído nadie.**
+**Hoy hay una prueba escrita de la segunda, el lema 5, paso 2 (R16292).** Astra es favorable a la idea y pide tres precisiones, entre ellas una i que faltaba. El texto que las recoge entra en la próxima integración, y nadie lo ha leído.
 
 - *Dónde se usa:* en el lema 5, con cuerdas pesadas. Del lema 5 cuelgan el 24, el 12, el 26 y el 10.
 - *Si falla:* (C) pasa a ser una **novena suposición,** y 24, 12, 26, 10 y «no 8» dependen de ella. Lo que no depende es «4, 8, 12, 16…».
@@ -132,7 +132,7 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 | Lema 3 | una partícula sin masa muy floja solo lee el momento; el giro, un orden después | 2, 5, 9; (R) |
 | Lema 10 | la antipartícula. *Va antes que el 4. Da la existencia, no (C)* | 2, 4, 5, 8, 9; (R) |
 | Lema 4 | la gravedad tira igual de toda cuerda de nuestro mundo | 2, 7, 9, 11, 12; (P), (O) |
-| Lema 5 | y no lee un segundo giro. *Su paso 2 es (C),* **sin lector** | 2, 4, 5, 7, 9; (R), (P), (O) |
+| Lema 5 | y no lee un segundo giro. *Su paso 2 es (C),* **por confirmar** | 2, 4, 5, 7, 9; (R), (P), (O) |
 | Lema 6 | la forma del empujón, lado por lado | 11, 12; (O), y el lema 5 |
 | Lema 7 | las dos cuentas: sitio = 24 × coste, y 2 × coste + giro propio = 2 *(más una corriente neutra, que acaba siendo cero)* | 5, 9 |
 | Lema 8 | la mitad del gravitón gira 1: solo coste 1 o coste 1/2 | 5, 7 |
@@ -153,7 +153,7 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 ## 5. Lo que NO se deduce
 
 1. **Que las 8 suposiciones sean ciertas.** No conocemos ninguna cuerda que las rompa. *Eso no es una prueba.*
-2. **El paso (C), con seguridad.** Hay una prueba, y falta que alguien la lea.
+2. **El paso (C), con seguridad.** Hay una prueba; faltan las precisiones de Astra, y que alguien lea el texto con ellas.
 3. **El 10 como valor.** 26 y 10 son *topes*. Sin los hechos de nuestros quarks, la lista deja de 4 a 10.
 4. **El factor 1 + 3 del tercer paso,** 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. El 4 sale por otro camino: la mano de nuestros quarks. *Esta ley no usa el 1/6, ni 1/72, ni 1/144.*
 5. **Los tres colores.** Se observan, y entran en F3.
@@ -176,8 +176,9 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 | @ a36c8b3f | lema 10, pasos 2 a 6 | **favorable,** con una precisión, ya puesta |
 | @ 8cf26596 | lema 10, paso 7 | **objeta:** no está justificado que la antipartícula sea de nuestro mundo. Los pasos 1 a 6 no se ven afectados. *Esa frase se ha retirado en f2a2926e* |
 | @ f2a2926e | lema 10, pasos 7 y 8, y dónde se usan | paso 7, **favorable;** el 8 **no estaba demostrado.** *En 39c33a28 ya no está: lo sustituye el lema 5, paso 2* |
+| @ 39c33a28 | lema 5, paso 2, y lema 3 | **favorable a la idea,** con tres precisiones y otras dos menores. *No están en este texto: van en 4a434eb2, para la próxima integración* |
 
-**Astra no ha leído** entero el texto montado; ni [core-checkg](core-checkg.md); ni la forma corta de los pasos 2 y 3 del lema 10; ni la versión 39c33a28: el lema 3, el lema 5, pasos 1, 2 y 4, y el lema 6, paso 3, están *sin ningún lector*.
+**Astra no ha leído** entero el texto montado; ni [core-checkg](core-checkg.md); ni la forma corta de los pasos 2 y 3 del lema 10; ni, tal como están hoy, el lema 5, pasos 1, 3 y 4, y el lema 6, paso 3: *sin ningún lector*.
 
 **De nuestro mismo modelo,** en otras sesiones:
 
@@ -194,7 +195,7 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 ## 7. Por dónde atacarla
 
-1. **Lema 5, paso 2: (C).** ¿Vale la prueba nueva? *Si no, es una novena suposición.*
+1. **Lema 5, paso 2: (C).** ¿Vale la prueba nueva, con las precisiones de Astra? *Si no, es una novena suposición.*
 2. **(O),** con su −2: ¿sale del lema 2 y de que la cuerda en calma tenga pocos estados de poca energía?
 3. **4.3, paso 4:** ¿ve el tirón de verdad solo la etiqueta del gravitón, también en cuerdas sin masa?
 4. **Lemas 4 y 6:** ¿falta algún campo de peso 3 o menos? *Una cuerda que cumpla la lista en 8 dimensiones, o con un lado que no sea de 24 ni de 12, tumba la ley entera.*
@@ -202,4 +203,4 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 *En curso, sin conclusiones todavía:* una versión corta de la ley en seis frases, que está con su segundo lector.
 
-**Siguiente paso:** que otro modelo lea el lema 5, paso 2, y después core-final entero.
+**Siguiente paso:** que otro modelo lea el lema 5 entero, ya corregido, y después core-final entero.

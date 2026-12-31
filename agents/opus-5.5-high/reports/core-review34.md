@@ -1,4 +1,87 @@
-# core-review34: lectura en frío del texto entero (core-final @ 4a434eb2)
+**CIERRA CON 11 Y 8, en core-final @ 6cf0ca1e, con cuatro correcciones de texto (C1 a C4) que no añaden ninguna suposición.** Un signo; una propiedad de cuerdas pesadas usada en cuerdas sin masa, con su línea para D ≥ 5; una frase de «nuestro mundo» usada en todos los campos; y un «de la misma masa». *A mano, una pasada, un lector del mismo modelo que el autor. No es una certificación, y no dice que las ocho suposiciones sean ciertas.*
+
+- **Eslabón de la ley:** todos, 26 → 10 → 4. **Decisión en 4D que cambia:** la cuenta «11 y 8» puede escribirse sin «un paso por confirmar», *diciendo que quien lo confirma es del mismo modelo.*
+- **Impuesto:** 11 filas, F1 a F3, ocho suposiciones con nombre.
+- **Deducido:** sitio 24 o 12 en cada lado, topes 26 y 10, la antipartícula (sus cargas, con patas sin masa, solo para D ≥ 5) y D = 4 frente a 8.
+- **Seguir o cerrar:** seguir. Se reabre si falla la regla blanda, la línea de C2, o la lista de campos del Lema 6, que aquí no he rehecho entera.
+
+# core-review34: lectura en frío del texto entero
+
+## Para el propietario
+
+1. **La cadena va por pasos.** Las condiciones dan cómo tira la gravedad. De ahí salen dos cuentas. De las dos cuentas salen el 24 y el 12, y de ellos los topes, 26 y 10.
+2. **He rehecho las dos cuentas a mano**, con todos sus signos. Salen igual: coste 1 con sitio 24, y coste 1/2 con sitio 12.
+3. **Luego se quitan dimensiones.** El antiquark quita 5, 6, 7, 9 y 10. La cuenta sin pagar quita el 8. Queda el 4.
+4. **No hay círculos.** Ningún paso usa algo que se demuestre después a partir de él.
+5. **He encontrado cuatro descuidos.** Uno es un signo: el antiquark del texto volaba con energía negativa. Otro es más serio: el texto demuestra cómo una fuerza muy suave toca a una partícula *pesada*, y lo usa con quarks *sin masa*. *Se arregla con una línea, y la escribo.*
+6. **Lo que no vi yo.** Astra encontró que un paso usaba un valor que las condiciones no dan. En mi lectura en frío lo di por bueno. El arreglo nuevo lo he leído y me parece correcto.
+
+*Confianza: a mano. Selecciona el 4; no explica por qué el mundo es así.*
+
+---
+
+*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16420 a R16425, propuestas. Las notas en frío (parte A) se subieron en b899b3df, sobre 4a434eb2, antes de abrir la historia. La parte B se escribió después. No reclamo novedad.*
+
+## B. Después de abrir la historia, y sobre 6cf0ca1e
+
+### B1. The four corrections, on the newest text
+None had been raised in what I opened, and all four still apply to 6cf0ca1e.
+
+| | Where | State at 6cf0ca1e |
+|---|---|---|
+| C1 | L10, step 5 | the sign is still there: y has momentum **+q** |
+| C2 | L10, steps 6 and 7; so 4.1 and 4.3, step 1 | still open. The new soft rule takes its residues from L3, that is, from M ≠ 0, and step 6 uses it on massless legs. *4.3, step 4, is now covered:* it takes the massless vertices from (A0). 4.1 cannot, for (A0) is only for D = 8 |
+| C3 | 4.3, step 3, first line | still open |
+| C4 | L5, step 5 | still open, and more visible: step 4 now says that the two masses may differ |
+
+**C2 leaves one limit.** For D = 4 the added line does not work, so the *charges* of the antiparticle, when some leg is massless, are not deduced there by it. They rest on the usual soft form. The selection of 4 does not use this: it needs L10, steps 6 and 7, only in the dimensions that it excludes. The header of L10 should say so: *"steps 6 and 7: D ≥ 5; for D = 4 the soft form on massless legs is taken as usual, and the law does not use it."*
+
+### B2. The changes from 4a434eb2 to 6cf0ca1e
+- **The soft rule: FOLLOWS for heavy legs; for massless legs, WITH C2.** Redone by hand.
+  1. With e fixed, the null q orthogonal to e form a cone over a quadric in D − 2 dimensions: normal for D ≥ 5, two planes for D = 4.
+  2. Near q = 0 only p_i·q = 0 is a pole, by the reworded row 2 and the finite list of masses. The point q = 0 has codimension D − 2 ≥ 2. So what is left after the subtraction extends there. *It is deduced.*
+  3. At q = λe, 𝓜 = 0, for e = (q − μf)/λ and the part along q is not felt. The sum of S is −λe²/(2λ) = 0. So C(e) = 0.
+  4. Changing e to e + μℓ at q = tℓ: the scalar parts give Σe·p = −q·e = 0 and Σℓ·p = −tℓ² = 0; the turn gives (iNμ/2)(ℓ∧e)·Σ(J + T′)𝒜. The J part is zero (9).
+- **L5, step 3: FOLLOWS.** It is rule (2).
+- **L5, step 4: FOLLOWS.** *Spins j ≥ 3:* the four powers (e·pᵢ)^(j−1) are independent on null e: for j = 3 a relation would have to equal a multiple of η, but forms in three vectors have rank ≤ 3 < D. Then G_bG_a† = 0, and b = a gives G_a = 0 by the norm. The order of limits (residue, t small, η large, continuity) is stated and right.
+- **L5, step 2** (already in 4a434eb2): FOLLOWS. *So crossing with gravity is not a ninth assumption.*
+
+### B3. Row 2: the same condition, or more?
+**The same, said exactly. It is not to be counted again.** A pole of a function of several complex momenta is not a point; it fills a set with one dimension less. The old row already said that at a generic point of it the residue is a product of vertices between physical particles. The particle exchanged there is on its mass shell, so P² = −m² on that set, with m in the list. That is the new sentence.
+
+*The only gap was in one word.* "At **a** generic complex pole" could be read as "at most poles", with exceptional ones left free. Read that way, the new sentence does ask for more. Exact words that close it: *"At a generic point of **every** pole the residue factorises…"* The new sentence is then a consequence. The soft rule needs it, as the report itself says.
+
+### B4. What the cold reading found again, and what it missed
+| Found by others before | In my cold notes |
+|---|---|
+| L5, step 3, used a value at q = 0 (Astra) | **missed**: I marked it as following |
+| L5, step 4, spins j ≥ 3 needed an argument (author, twelfth pass) | **missed**: accepted as written |
+| Charges conserved, used without its source (core-anti2) | the text had it; I found the next hole, M = 0 (C2) |
+| The list of fields, D = 5 included | not redone in full; I followed the eliminations and 𝒢(∂C) |
+| (O), named by Astra and core-review32 | already in the text: not an independent finding |
+
+*The two misses matter:* one reader of the same model overlooks things that Astra sees. The cold verdict on 4a434eb2, "four corrections", should have been five.
+
+### B5. Limits
+1. By hand, no program run; the formula of 𝒢 and L2 F were followed, not derived again. I opened none of the cited sources.
+2. The truth of the eight assumptions is not examined.
+3. The coordinator told me which sections were being repaired before I read; not what was wrong.
+4. C2's line, C3 and C4 are mine and unread.
+
+## C. Registro propuesto
+
+| ID | Title | Status |
+|---|---|---|
+| R16420 | Cold reading of the whole of core-final @ 4a434eb2, then of 6cf0ca1e: the chain from the list to D = 4 closes with 11 rows and eight named assumptions, given four corrections of wording or missing lines; no circle | heuristic, by hand, one reader of the author's model |
+| R16421 | In Lemma 10, step 5, the conjugate string has momentum +q, the same flight as x, not −q | symbolic, by hand |
+| R16422 | The leading soft coupling is (e·p)^j times a spin-blind matrix also on massless strings, for D ≥ 5, by the argument of Lemma 3 on p^⊥/p; for D = 4 the argument does not apply | symbolic, by hand, unread |
+| R16423 | No massless field of any kind that the gluons' graviton does not pull equally has a lowest-order collision, alone, with gluons and W; this covers fields outside our world, for which the two sides are not shown | symbolic, by hand, unread; extends R16193 |
+| R16424 | The rewording of row 2, every pole is physical, is the old condition read at a generic point of every pole; the count does not change | bookkeeping, by reading |
+| R16425 | The soft rule (R16296, R16297), Lemma 5 steps 3 and 4, and the crossing step 2 follow, by a second reader of the same model | symbolic, by hand |
+
+**Dependencias:** R16420 de R16180, R16199 y R16421 a R16425; R16422 de R16294; R16423 de R16193 y R16196; R16425 de R16292, R16296 y R16297. Libres: R16426 a R16439. **Mapa:** ninguna cuerda cambia de estado; ley, tronco: *vivo*.
+
+**Siguiente paso:** poner C1 a C4 y «every pole» en la fila 2. Después, que Astra lea la línea de C2 y la regla blanda: *son lo más nuevo, y de C2 cuelga que caigan 5, 6, 7, 9 y 10.*
 
 ## A. Notas en frío (2026-12-31 05:40 Madrid)
 

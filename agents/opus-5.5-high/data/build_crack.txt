@@ -1,0 +1,45 @@
+== windows
+m 1e+06 | mu'/mu from 4e-13 (nuclei) to 2e-05 (neutrino) | mu'/Ms at most 7e-17 | coupling L Hu N of a neutral N of mass m at most 6e-05
+m 1e+07 | mu'/mu from 1e-13 (nuclei) to 8e-05 (neutrino) | mu'/Ms at most 2e-15 | coupling L Hu N of a neutral N of mass m at most 2e-04
+m 1e+08 | mu'/mu from 4e-14 (nuclei) to 2e-04 (neutrino) | mu'/Ms at most 7e-14 | coupling L Hu N of a neutral N of mass m at most 6e-04
+m 1e+09 | mu'/mu from 1e-14 (nuclei) to 8e-04 (neutrino) | mu'/Ms at most 2e-12 | coupling L Hu N of a neutral N of mass m at most 2e-03
+== m65
+    Q net 3 fields 9
+    u net 3 fields 9
+    d net 3 fields 27
+    L net 3 fields 33
+    e net 3 fields 21
+M65: exact symmetries of the whole string by their action on the net families
+    matter parity order 2: elements tried 65536, found 1792 Counter({'colour + weak': 1664, 'colour': 128})
+    lepton parity order 2: elements tried 65536, found 0
+    baryon parity order 2: elements tried 65536, found 0
+    seconds 0.1
+    lepton rule of three order 3: elements tried 43046721, found 0
+    baryon rule of three order 3: elements tried 43046721, found 0
+    u d d alone, other rule of three order 3: elements tried 43046721, found 0
+    seconds 30.2
+stored sets: (fields on, factors of order 2, 3, 5 left): {(61, 1, 0, 0): 222, (60, 1, 0, 0): 61, (57, 1, 0, 0): 336, (66, 1, 0, 0): 168, (45, 0, 0, 0): 23, (70, 1, 0, 0): 96, (118, 0, 0, 0): 24, (82, 0, 0, 0): 96, (70, 0, 0, 0): 144, (62, 1, 0, 0): 5}
+odd neutral fields 69 | broken neutral roots 16 of them odd (each eats one odd field) 10
+vacuum 18 0 11 | lightest odd field that is not eaten, in string units, eight draws: 4e-03 to 2e-02
+vacuum 18 0 45 | lightest odd field that is not eaten, in string units, eight draws: 3e-03 to 4e-03
+vacuum 18 2 33 | lightest odd field that is not eaten, in string units, eight draws: 2e-02 to 4e-02
+odd fields u, d, Q, L, e 4 8 4 9 7
+    L Hu x one odd field x 0, 1, 2 even values: {0: 19} | odd fields that enter {0: 11} | e.g. ['33:U0/2', '13:U1/2', '80:U2']
+    u d d x one odd field x 0, 1, 2 even values: {2: 606} | odd fields that enter {2: 42} | e.g. ['42:U2/2', '45:U2/2', '58:U0/2', '80:U2', "328:w('q',0,2)", "335:w('q',0,1)"]
+    Q L d x one odd field x 0, 1, 2 even values: {2: 638} | odd fields that enter {2: 54} | e.g. ['51:U1/2', '36:U0/2', '59:U1/2', '79:U1', "328:w('q',0,2)", "335:w('q',0,1)"]
+    L L e x one odd field x 0, 1, 2 even values: {2: 744} | odd fields that enter {2: 38} | e.g. ['33:U0/2', '264:t(0,2,1)/2', '75:U0', '251:t(2,1,0)', '155:U0', '235:t(1,0,2)']
+    (u d d)(u d d) without values: 0 
+== m1 P1 5 12
+P1 values on 37 | classes of the neutral fields under what is left 2 [62, 66] | W is neutral True
+odd neutral fields 66 | odd pairs L Hu 27 | odd u d d 81
+    L Hu N first with 0 even values: 7 sets of outer fields, e.g. ['53.0', '125.0', '17.0'] [] 0.0 s
+    u d d N first with 1 even values: 4 sets of outer fields, e.g. ['36.0', '22.0', '30.1', '20.0'] ['112.0'] 0.0 s
+    pairs of odd u d d 3321
+    (u d d)(u d d) first with 0 even values: 5 sets of outer fields, e.g. ['36.0', '55.0', '81.0', '42.0', '74.0', '102.0'] [] 0.0 s
+== m1 P2 5 12
+P2 values on 37 | classes of the neutral fields under what is left 2 [62, 66] | W is neutral True
+odd neutral fields 66 | odd pairs L Hu 27 | odd u d d 81
+    L Hu N first with 0 even values: 7 sets of outer fields, e.g. ['53.0', '125.0', '17.0'] [] 0.0 s
+    u d d N first with 1 even values: 4 sets of outer fields, e.g. ['36.0', '22.0', '30.1', '20.0'] ['112.0'] 0.0 s
+    pairs of odd u d d 3321
+    (u d d)(u d d) first with 0 even values: 5 sets of outer fields, e.g. ['36.0', '55.0', '81.0', '42.0', '74.0', '102.0'] [] 0.0 s

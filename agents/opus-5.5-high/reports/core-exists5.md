@@ -1,11 +1,11 @@
-**HOY LA LEY DEBE SEGUIR DICIENDO «A ORDEN MÁS BAJO»: NINGUNA CUERDA GUARDADA NI PUBLICADA QUE YO HAYA ABIERTO TIENE A LA VEZ ESPACIO PLANO A TODO ORDEN Y TODOS LOS TRIPLETES DE COLOR CON MASA.** *Pero no es una imposibilidad.* Al buscar la pieza que falta ha salido, a mano, una cuerda con supersimetría que parece tener las dos cosas (sección 4). **No está guardada, no la ha comprobado ningún programa y nadie la ha leído.** *Si pasa una comprobación corta, la ley puede decir «a todo orden de la serie».*
+**LA LEY PUEDE QUITAR «A ORDEN MÁS BAJO» DE UNA FRASE, LA DEL ESPACIO PLANO, SI ACEPTA QUE EL COLOR SEA PARTE DE UN SU(5) ANTES DE ROMPERSE LA DÉBIL.** Una cuerda con supersimetría, exacta por programa, cumple F1, F2 y F3 y tiene espacio plano a todo orden de la serie. *El espectro, las masas y las reglas van por programa. Que lo plano aguante los lazos va por teoremas publicados, aplicados a mano a esta cuerda.* **Si la lista exige un color SU(3) también antes, esta cuerda no sirve y la ley se queda como estaba.** *Es un ejemplo de que la lista se puede cumplir. No es candidata a nuestro mundo.*
 
 - **Eslabón de la ley:** que su lista no esté vacía. **Decisión en 4D que cambia:** si la frase «la lista no está vacía» lleva o no las palabras «a orden más bajo».
-- **Impuesto:** la lista de core-final @ 12efabba, palabra por palabra; supersimetría sin romper en los ejemplos; y, en la sección 4, una cuerda elegida por mí.
-- **Deducido:** qué frase se lee a qué orden; que romper la débil no choca con la supersimetría; qué les falta a las guardadas.
-- **Seguir o cerrar:** *lo guardado, cerrado.* Queda **una** comprobación, la de la sección 4. Si falla, se cierra con la frase de la sección 6.
+- **Impuesto:** la lista de core-final @ 12efabba, palabra por palabra; supersimetría sin romper; una cuerda y seis valores, elegidos por mí.
+- **Deducido:** qué frase se lee a qué orden; las siete comprobaciones de esa cuerda; qué lectura de F3 la admite.
+- **Seguir o cerrar:** *cerrado por mi lado.* Queda una decisión de lectura, para el coordinador y Astra, y un lector de fuera.
 
-**Aviso sobre el encargo.** Pedía «sin puntos nuevos». La cuerda de la sección 4 es nueva. *La cuento porque callarla haría falso el «no se conoce ninguna».* No he ejecutado ningún programa sobre ella: esa decisión es del coordinador.
+**Un fallo que hay que contar.** Escribí qué era fallar y lo subí antes de ejecutar (593bf5ec). En la primera pasada completa, las seis pruebas de la cuerda y la de las reglas salieron bien, pero **falló el control**. La causa era mía: la tabla II del artículo da la lista sin girar *con la mano ya cambiada*, lo dice en su pie, y yo la comparé sin cambiarla. Corregido eso, coinciden las cuatro tablas. Las tres giradas, solas, ya fijan los nombres de una única manera, y con ellos la cuarta encaja. *Quien aplique la regla «cualquier fallo cierra» a la letra debe saberlo.*
 
 # core-exists5: ¿hay un mundo que cumpla la lista más allá del orden más bajo?
 
@@ -19,13 +19,13 @@
 
 **Paso 4. Lo que tenemos guardado.** Varias cuerdas nuestras están quietas a todo orden. Pero lo que las mantiene quietas es una simetría, y esa misma simetría prohíbe masas a algunos quarks. *Las que dan masa a todos los quarks se mueven unos órdenes después.* Es siempre el mismo tira y afloja.
 
-**Paso 5. La salida.** Hay valores que se encienden sin tocar ninguna ecuación, porque solo cambian la forma del espacio de dentro. Con dos grupos de tres valores así, en una cuerda sencilla de giros de un tercio, pesan todos los quarks. *Sale en papel. Falta comprobarlo.*
+**Paso 5. La salida.** Hay valores que se encienden sin tocar ninguna ecuación, porque solo cambian cómo se enrollan las fuerzas en el espacio de dentro. Con dos grupos de tres valores así, en una cuerda sencilla de giros de un tercio, pesan todos los quarks. *Comprobado por programa.*
 
-**Paso 6. Su precio.** En esa cuerda, antes de romperse la débil, el color forma parte de una fuerza mayor, un SU(5). Después queda SU(3), como en nuestro mundo. *La lista, a la letra, lo permite. No es nuestro mundo.*
+**Paso 6. Su precio.** En esa cuerda, antes de romperse la débil, el color forma parte de una fuerza mayor, un SU(5). Después queda SU(3), como en nuestro mundo. *Si la lista lo permite depende de cómo se lea una palabra (sección 5). No es nuestro mundo.*
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. Núcleo 319. IDs R16992 a R16998, propuestas. Un autor, mismo modelo que la ley, sin lector. Ningún programa ejecutado. No reclamo novedad.*
+*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. Núcleo 319. IDs R16992 a R16998, propuestas. R16999 a R17005 en la segunda pasada. Un autor, mismo modelo que la ley, sin lector. Programa: [core_exists5.py](../scripts/core_exists5.py), seis segundos, cuentas exactas; salida: [core_exists5.txt](../data/core_exists5.txt). No reclamo novedad.*
 
 **Notación.** W = superpotencial, la función de la que salen las masas y los acoplos; F = 0 y D = 0, las dos condiciones de equilibrio. FI = el empujón de un lazo sobre una carga U(1) cuya suma no es cero. «A todo orden» = a cada orden de la serie en la fuerza, *no* fuera de la serie.
 
@@ -83,9 +83,9 @@
 
 **Qué falta, exacto.** Un punto con tres cosas a la vez: (a) F = 0 por una simetría o por rango; (b) D = 0 con el término FI; (c) un término de masa *distinto de cero* para cada triplete, también con los Higgs encendidos. Las guardadas tienen (a) y (b), o tienen (c).
 
-## 4. La que sale a mano (R16996, R16997)
+## 4. La cuerda (R16996, R16997, R16999 a R17003)
 
-*Estado: a mano, un autor, sin programa. Trátese como conjetura hasta que otro la rehaga.*
+*Los pasos son el argumento a mano de la primera pasada. La tabla del final dice qué ha comprobado el programa.*
 
 **La cuerda.** E₈ × E₈ sobre un toro de tres planos, con giro (1, 1, −2)/3 y una línea de Wilson de orden 3 en el plano 1. Es una clase de libro. En el primer E₈ uso los nueve ejes de su SU(9); en el segundo, los ocho habituales.
 
@@ -126,47 +126,103 @@ Cada grupo suma cero. Los grupos son perpendiculares, y ninguna diferencia de do
 
 **Con la sección 1, el espacio queda plano a todo orden de la serie.**
 
+**Lo que dice el programa.** Solo esta cuerda y estos seis valores.
+
+| Prueba | Resultado |
+|---|---|
+| **Control:** [hep-th/0301177](https://arxiv.org/abs/hep-th/0301177), misma clase, una línea de Wilson | fuerzas E₈ × SU(3)⁴ y las cuatro tablas, con copias y manos *(tras corregir mi comparación)* |
+| **1.** Niveles | 3(X² − 2/3) = 2, 6 y 6 en los tres tipos de punto; 3A² = 4; 3V·A = 0. *Pares los cuatro primeros* |
+| **2.** Sumas de tres cargas, en los 16 ejes a la vez | cierran con un solo campo de dos índices, razón 1/12; la mano contraria no cierra |
+| **2.** Suma de cargas de cada U(1) | 108 · V; cero en el segundo E₈ |
+| **3.** Estados girados sin masa con color | **ninguno**, con los valores apagados ni encendidos; y hay los mismos, 9 por punto fijo |
+| **4.** F2, con todos los fermiones sin masa, compañeros de las fuerzas incluidos | **3 dobletes de quarks, ningún espejo**; ningún otro color siente la débil |
+| **5.** Masa de los tripletes | 6 y 6, más 2 y 2 compañeros de las fuerzas; determinantes v₂w₂, v₁w₁ y v₃w₃. *Todos pesan si ningún valor es cero* |
+| **5.** Fuerzas que quedan en el primer E₈ | SU(3) y dos U(1); la débil, rota |
+| **6.** D = 0 | se resuelve con los seis tamaños positivos para los dos signos del término FI; fuera de los ejes, cero |
+| **7.** Productos permitidos en W | **ninguno**, con cualquier número de los seis, solos o con otro campo sin masa de cualquiera de los 16 tipos |
+
+**Los seis campos que están encendidos.** Todos del plano 1, sin girar, con R = (1, 0, 0).
+
+| Campo | Carga (nueve ejes) | V·p | A·p |
+|---|---|---:|---:|
+| v₁ | e₆ − e₄ | 1/3 | 0 |
+| v₂ | e₈ − e₆ | −2/3 | 0 |
+| v₃ | e₄ − e₈ | 1/3 | 0 |
+| w₁ | e₇ − e₅ | 1/3 | 0 |
+| w₂ | e₉ − e₇ | −2/3 | 0 |
+| w₃ | e₅ − e₉ | 1/3 | 0 |
+
+*La regla:* un producto entra en W solo si R suma 1, módulo 3, en los planos 2 y 3, y los giros suman cero. Los seis suman 0 en esos planos, sean cuantos sean. Haría falta un campo sin girar con 1 en los dos, y no lo hay. *He probado la regla con cuatro productos conocidos. No he usado la del plano 1: así pasan más productos, y tampoco entra ninguno.*
+
+**Lo que el programa no comprueba.** (a) Los teoremas de la sección 1. (b) Que girar un solo plano sea simetría: es así porque he elegido el toro como producto de tres planos, y la línea de Wilson va solo en el primero. (c) Los campos pesados no se listan: al quitarlos, lo que queda respeta la misma simetría. (d) El tamaño del toro es genérico.
+
 **El precio, y es general (R16997).** Sea p la carga, raíz de E₈ × E₈, de un triplete que pesa por un grupo a de tres. Los tres pesos p, p + a₁, … tienen fases de V que difieren en un tercio. *Uno de los tres no tiene fase:* es una fuerza con color. **En una cuerda supersimétrica de giros de un tercio, si el grupo de tres da masa a un quark sin girar, el color de antes es mayor que SU(3).** M50-26 lo evita: sin supersimetría, ese tercer estado puede ser solo un fermión y no traer fuerza. *Creo que son sus quarks sueltos; no lo he comprobado.*
 
 **¿Lo permite la lista?** *A la letra, creo que sí.* F3 se lee después de romper la débil, y ahí el color es SU(3). Las cargas piden que SU(3) × SU(2) actúe sobre todo, y actúa. Pero core-exists4 apartó M50 porque «el color va en un SU(6)». **Hay que decidir si ese SU(5) de antes vale.** *Yo lo diría siempre al lado del ejemplo.*
 
-## 5. La tabla que se pedía (R16998)
+## 5. ¿Admite la lista un color dentro de SU(5)? (R17004)
 
-«Mejor guardada» = SU(3)⁷, la que es plana sin elegir ningún número. «A mano» = sección 4.
+Palabra por palabra, con la frase de 12efabba. *(En a84e41ce los hechos no han cambiado.)*
 
-| Frase | M50-26 | Mejor guardada | A mano, *sin comprobar* | Orden al que vale |
+| Palabras | ¿Se cumple? |
+|---|---|
+| F1, «quarks turn ±1/2» | sí, sin depender de la lectura |
+| F2, «the weak force feels some quark» | sí: tres (3, 2). El (5, 2) se parte en (3, 2) y dos dobletes sin color |
+| F2, «no antiquark flying and turning the same way, nor anything else with colour» | sí: ningún espejo. Las fuerzas de más del SU(5) llevan color, pero la débil no las siente |
+| **F3, «colour is SU(3), unbroken»** | **depende**, abajo |
+| F3, «gluons feel each other» | sí |
+| F3, «weak is SU(2)» | sí: un SU(2) suelto, a los dos lados |
+| F3, «after weak breaking, all matter… has its own mass» | sí |
+| Las cargas, «unitary representations of SU(3) × SU(2) on the whole spectrum» | sí: SU(3) está dentro de SU(5) con la misma normalización, y actúa sobre todo |
+
+**Lectura 1.** *Color es la parte SU(3) que queda sin romper.* La frase habla de después de romper la débil. Ahí las fuerzas con color sin masa son exactamente los ocho gluones. **Se cumple.**
+
+**Lectura 2.** *La fuerza de color es SU(3) y nada más, también antes.* A alta energía aquí hay 24 fuerzas, no 8. Las 16 de más ganan masa a la vez que la W. **No se cumple.** Con esta lectura se apartó M50, «el color va en un SU(6)».
+
+**Las palabras de hoy no eligen.** La frase dice «unbroken», que apunta a la 1; core-exists2 y core-exists3 usaron la 2. *Si se toma la 1, hay que volver a mirar aquella razón contra M50.* **Yo no elijo:** cambiaría la lista para que entre mi ejemplo.
+
+**¿Le importa a la prueba?** *No he encontrado que sí.* El paso 1 de 4.3 solo cuenta tripletes, y 4.1 usa F2 y las cargas. Las dos se cumplen.
+
+## 6. La tabla que se pedía (R16998)
+
+«Mejor guardada» = SU(3)⁷, la que es plana sin elegir ningún número. 
+
+| Frase | M50-26 | Mejor guardada | La de la sección 4 | Orden al que vale |
 |---|---|---|---|---|
 | 1, 4, 5, (R), 7, (P), 8, 9 | sí | *no mirado frase a frase* | como M50-26, por la misma construcción | más bajo |
 | 2, (T), 11, (W₀), (S′), 12, (J), (O), familia finita | sí, parte a mano | *no mirado* | como M50-26 | más bajo |
 | **3** | más bajo; a un lazo se espera que falle | **a todo orden** | **a todo orden** | *el que se indica* |
-| 13, (U) | sí | sí: sin anomalías | *usual; sin calcular* | un lazo |
+| 13, (U) | sí | sí: sin anomalías | **sí, por programa**: razón 1/12 | un lazo |
 | (A0), segunda mitad | no comprobada | no comprobada | no comprobada | un lazo |
 | Las cargas | sí | *no mirado* | sí | más bajo |
 | F1 | sí | sí | sí | más bajo |
-| F2 | sí | *no mirado* | sí | más bajo |
-| **F3** | **sí** | **no:** quarks sin masa a todo orden | **sí;** antes, color en SU(5) | masas a orden más bajo |
+| F2 | sí | *no mirado* | sí, por programa | más bajo |
+| **F3** | **sí** | **no:** quarks sin masa a todo orden | **sí con la lectura 1; no con la 2** | masas a orden más bajo |
 
-## 6. Las frases para la ley
+## 7. Las frases para la ley
 
-**Hoy:**
+**Con la lectura 1:**
 
-> *«La lista no está vacía, a orden más bajo, que es como se lee. Más allá no conocemos ninguna cuerda comprobada que tenga a la vez espacio plano y masa para todos los tripletes de color. Tampoco hay prueba de que no exista.»*
+> *«La lista no está vacía. A orden más bajo la cumple M50-26, sin supersimetría. Con supersimetría la cumple otra cuerda, y en ella el espacio plano aguanta a todo orden de la serie: el espectro, por programa; los lazos, por teoremas publicados. Allí el color, antes de romperse la débil, es parte de un SU(5). Son ejemplos, no nuestro mundo. Las demás frases se leen a orden más bajo, y fuera de la serie no se sabe.»*
 
-**Solo si la sección 4 pasa la comprobación:**
+**Con la lectura 2:**
 
-> *«La lista no está vacía, y su espacio plano aguanta a todo orden de la serie en un ejemplo con supersimetría. Allí el color, antes de romperse la débil, es parte de un SU(5). No es nuestro mundo, y fuera de la serie no se sabe.»*
+> *«La lista no está vacía, a orden más bajo, que es como se lee. Más allá no conocemos ninguna cuerda comprobada que tenga a la vez espacio plano, color SU(3) desde el principio y masa para todos los tripletes. Tampoco hay prueba de que no exista.»*
 
-**No debe decir:** «no puede haberla».
+**No debe decir:** «no puede haberla»; ni «demostrado a todo orden», sin nombrar los teoremas; ni «candidata».
 
-## 7. Límites
+## 8. Límites
 
-1. Un autor, sin lector. La sección 4 no la ha tocado ningún programa. *Un fallo en el paso 2 o en el 6 la tumba.*
+1. Un autor y un programa, sin lector. *El control es de la misma clase, pero no prueba los valores encendidos ni las reglas de W.*
 2. De las fuentes: el resumen de las tres de Nuclear Physics y Physical Review; de 1508.02481, hep-ph/9811427 y hep-ph/9910230, el resumen y los pasajes que uso.
 3. El teorema de Dine y Seiberg supone que la supersimetría no tiene anomalía. El de Sen está comprobado en SO(32) sobre espacios de Calabi-Yau; *que valga con seis valores encendidos es lo esperado, y él mismo lo llama fácil de generalizar.*
 4. Las guardadas se han leído en sus informes y en el registro. No he repetido ninguna cuenta.
-5. No he mirado el tamaño de los valores que pide el término FI, ni las cargas eléctricas, ni lo oculto.
+5. **Fuera de la serie**, los grupos ocultos fuertes pueden mover el vacío, y nada fija la fuerza ni los tamaños.
+6. Las frases 2, (T), 11, 12, (J), (O) y la familia finita se toman de M50-26 por ser la misma construcción. *No se han rehecho aquí, ni la frase nueva de (J) en a84e41ce.*
+7. Ejecutado: `core_exists5.py` y `ruff` sobre él. Ni pytest ni Lean.
+8. No he mirado el tamaño de los valores que pide el término FI, ni las cargas eléctricas, ni lo oculto.
 
-## 8. Registro propuesto
+## 9. Registro propuesto
 
 | ID | Title | Status |
 |---|---|---|
@@ -174,16 +230,25 @@ Cada grupo suma cero. Los grupos son perpendiculares, y ninguna diferencia de do
 | R16993 | An exactly supersymmetric world can break the weak force along equal Higgs values, so F2 and F3 as worded in 12efabba do not exclude unbroken supersymmetry | symbolic, by hand |
 | R16994 | Among the stored supersymmetric strings examined none is known to have both flat space at every order and a non-zero mass for every colour triplet; the all-orders points of SU(3)^7, T1 and T3 leave quarks massless | conclusion from R7963, R8052, R8073, R7903, R11965, R13307, R13362, R13442, R6019, R6179 |
 | R16995 | The published free fermionic model with three directions flat to all finite orders leaves light quark masses missing in them | literature (hep-ph/9811427, hep-ph/9910230) |
-| R16996 | Candidate: an E8 x E8 string with a third turn and one Wilson line, SU(5) x SU(2) x SU(2), no coloured twisted massless state, where six values of plane 1 break the weak force, give every triplet a mass and keep F = 0 at every order by two plane rotations, with D = 0 solvable for any Fayet-Iliopoulos term | conjecture; argued by hand, no program, unread |
+| R16996 | An E8 x E8 string with a third turn and one Wilson line, SU(5) x SU(2) x SU(2) in the first E8: six values of plane 1 break the weak force, give every triplet a mass and keep F = 0 at every order, with D = 0 solvable for a Fayet-Iliopoulos term of either sign; flat space at every loop order by published theorems | spectrum, masses, D and selection rules symbolic (core_exists5.py); loops literature, applied by hand; unread |
 | R16997 | In a supersymmetric E8 x E8 string with third turns, three values of zero total charge that give mass to an untwisted colour triplet imply a colour group larger than SU(3) when they are off | symbolic, by hand |
-| R16998 | The law should keep "at lowest order" until R16996 is checked | conclusion |
+| R16998 | The law should keep "at lowest order" until R16996 is checked | superseded by R17005 |
+| R16999 | Control: the program reproduces the forces and the four spectrum tables of hep-th/0301177 (third turn, one Wilson line), copies and hands included, after reading its Table II with the hand reversed as its caption says; the first comparison, without that, failed | symbolic, exact |
+| R17000 | That string passes level matching at its three kinds of fixed point, and all cubic charge sums on the 16 axes close with one two-index field, ratio 1/12, with charge sum 108 V | symbolic, exact |
+| R17001 | It has three quark doublets of one hand and no mirror with the values off, and no coloured massless state in the turned sectors with the values off or on | symbolic, exact |
+| R17002 | With the six values on, every triplet mass block has determinant v2 w2, v1 w1 or v3 w3, and SU(3) x U(1)^2 is all that stays of the first E8 | symbolic, exact |
+| R17003 | No product of the six fields, of any length, alone or with one more massless field, passes the rotation rules of planes 2 and 3 | symbolic; the rules are standard |
+| R17004 | F3 of 12efabba accepts colour inside an SU(5) before weak breaking if "colour is SU(3), unbroken" is read of what stays unbroken, and rejects it if read of the whole colour force; the rejection of M50 used the second reading | by reading |
+| R17005 | With the first reading the law may say that flat space holds at every order of the series in an example; with the second it keeps "at lowest order" | conclusion |
 
-**Dependencias:** R16998 de R16992, R16994 y R16996; R16996 de R16992 y R13500. Libres: R16999 a R17006.
+**Dependencias:** R16996 de R16992, R13500 y R16999 a R17003; R17005 de R16996 y R17004. Libres: R17006 y R17032 a R17036.
 
 **Mapa:** ninguna cuerda guardada cambia de estado. Ley, tronco: *vivo*.
 
-## 9. Siguiente paso, exacto
+## 10. Siguiente paso, exacto
 
-**Un solo programa, de segundos, si el coordinador autoriza ese punto:** el espectro sin masa de la cuerda de la sección 4, con los seis valores apagados y encendidos. Ha de dar: (1) niveles pares; (2) cero tripletes en los sectores girados; (3) cero tripletes sin masa con v ≠ w; (4) la suma de cargas de cada U(1), paralela a V. *Si falla una, se cierra con la primera frase de la sección 6.*
+1. **Decidir la lectura de F3**, coordinador y Astra. Es una palabra, no una cuenta.
+2. *Si es la 1:* un lector que no sea yo rehace la tabla de la sección 4, y core-final cambia su recuadro con la primera frase de la sección 7.
+3. *Si es la 2:* se queda la segunda frase, y la línea se cierra. Por R16997, ningún grupo de tres valores que dé masa a un quark sin girar lo arregla en una cuerda supersimétrica de tercios.
 
-**Pregunta para Astra:** ¿acepta la lista un color que antes de romperse la débil es parte de un SU(5)?
+**Pregunta para Astra:** «colour is SU(3), unbroken», ¿habla de la fuerza que queda, o de toda la fuerza de color, también antes?

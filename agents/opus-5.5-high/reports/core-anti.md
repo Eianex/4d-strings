@@ -5,6 +5,8 @@
 - **Deducido:** a orden más bajo, toda partícula que siente una fuerza trae otra de igual masa, con cargas y giros opuestos, y esa fuerza la siente. **Pagan 2, 9, 11 y 12**, con 4 y 5 de apoyo.
 - **Seguir o cerrar:** se cierra. Falta un lector de los pasos 3 y 6. *La mitad «sin cuerdas» de la ley sigue necesitando la fila 6.*
 
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16100 a R16106. **El paso 1 necesita una frase que la lista no dice** (R16161); la conclusión descansa hoy en otra prueba, la de [core-review31](core-review31.md) (R16160). R16102 y R16106, sustituidas. La antipartícula *no sale todavía* de la lista oficial. Programa repetido.
+
 # core-anti: la antipartícula se deduce
 
 ## Una página para el propietario

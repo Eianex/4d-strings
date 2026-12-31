@@ -5,6 +5,8 @@
 - **Deducido, con eso:** la recta entera y los Lₙ del resto a cada lado, en el círculo.
 - **Seguir o cerrar:** se cierra. (S) tiene un argumento a favor desde las filas 4 y 12, *que no es una prueba*.
 
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16040 a R16048. **(S) no basta como está escrita:** no da temblores finitos. La sustituye (S′) ([core-settle](core-settle.md), R16121, R16122). Y la onda antiperiódica *no* rompe solo (S): rompe también las filas 4, 11 y 12 (R16123; R16048, sustituida). Programa repetido.
+
 # core-line: del círculo a la recta
 
 ## Una página para el propietario

@@ -5,6 +5,8 @@
 - **Deducido:** la antipartícula de todo lo que siente una fuerza; y, de paso, que los vértices son covariantes con giros complejos.
 - **Seguir o cerrar:** se cierra. La prueba de core-anti, *tal como está escrita*, necesita una frase que la fila 12 no dice; la de aquí, no.
 
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16160 a R16166. Astra, leyendo este lema en `core-final` @ d4d6117f, encuentra plausible el argumento y pide arreglos: trabajar con todo el espacio de lo que se siente, y no con cada etiqueta; decir que ir y volver por una unión valen lo mismo; y tres palabras más finas. **Hasta entonces, 11 filas no es la cuenta oficial.** Programa repetido, misma salida.
+
 # core-review31: ¿sale de verdad la fila 6?
 
 ## Una página para el propietario

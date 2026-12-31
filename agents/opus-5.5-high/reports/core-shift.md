@@ -5,6 +5,8 @@
 - **Deducido:** (E), en D = 8 con lados 24 + 12.
 - **Seguir o cerrar:** **se cierra.** Queda escrito el precio exacto de no aceptar esa lectura (sección 5).
 
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16060, R16061, R16062 (retirada), R16063 a R16066 y R16068 a R16071; R16067 no se registra. **Cierra la salida del campo que se desplaza, no el 8 entero:** falta que el campo compañero de la gravedad sienta al gluón y sea uno (Astra). Astra leyó las secciones 2 a 4 de b7eb820a; esta versión, no.
+
 # core-shift: el campo que se desplaza no puede pagar
 
 ## Para el propietario

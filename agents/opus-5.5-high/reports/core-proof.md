@@ -7,6 +7,8 @@
 
 > **Qué ha leído Astra, que es otro modelo.** Las secciones 0 a 4 de la versión 47eb633e, de una vez. *Sin repetir programas ni abrir todas las referencias.* En sus palabras: «favorable a varias juntas, no a "con (L) sola ya cierra"», y «no registrar esto como certificación de toda la ley». **Esta versión recoge sus correcciones y no la ha releído.**
 
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R15960 a R15968, todos heurísticos (a mano). **Frases superadas:** (L) y (M) se cambian por una sola, (S′), con pesos separados y uniones que no borran nada (R16122, R16085); (E) sale, a cambio de (A0) y de leer la fila 13 antes de que la débil se rompa (R16071); el lema 9 ya no hace falta (R16144). **Y 4.3, punto 3, dice de más:** que el campo B sea uno y que sienta al gluón *no está probado* (Astra, leyendo `core-final` @ d4d6117f). Hoy es «4 u 8».
+
 # core-proof: la ley 26 → 10 → 4 en una sola prueba
 
 ## Una página para el propietario

@@ -5,6 +5,8 @@
 - **Deducido, con esos 18:** un solo tiempo; orientada; solo polos; sin paredes y misma fuerza; lo pequeño aparte; sin escala, longitud = p⁺ y giro a lo ancho; y tres más.
 - **Seguir o cerrar:** se cumple la condición para seguir: hay trozos deducidos en pocas líneas. *El informe se cierra; falta un lector de la sección 2.*
 
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16020 a R16032. **La cuenta honrada es 20 trozos, no 18** ([core-review29](core-review29.md), R16080): seis estaban dichos dos veces, cuatro se deducen y dos solo se mudan. R16032, sustituida. Y «sin escala propia» se deduce solo a medias: que los campos tengan pesos separados se pone (R16085).
+
 # core-pieces: ¿qué trozos de la ley sobran?
 
 ## Una página para el propietario

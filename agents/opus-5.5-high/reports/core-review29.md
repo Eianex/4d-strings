@@ -5,6 +5,8 @@
 - **Deducido:** 4 trozos de verdad; otros 6 estaban dichos dos veces. El color no cabe en 12 + 12, sin usar {G, G} = 2T.
 - **Seguir o cerrar:** core-pieces se puede integrar *con esta cuenta*. Los lemas 4 y 6 no forman círculo.
 
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16080 a R16087. **R16085 decía de más:** se deduce que la energía va como 1/longitud y que un trozo no sabe cuánto mide la cuerda. *No* que los campos tengan pesos definidos y separados, que es lo que usa el paso 1: vuelve como suposición con nombre, (W). Lo vio `core-final` @ d4d6117f, sin integrar.
+
 # core-review29: los trozos que sobran, y el 8 con lados 12 + 12
 
 ## Una página para el propietario

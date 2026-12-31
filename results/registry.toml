@@ -84278,15 +84278,15 @@ evidence = ["tests/test_e6_three_three_one.py::test_r15740_r15987_integration_98
 
 [[result]]
 id = "R15742"
-title = "M56 at its point of 28 values: the light Higgs is 100 (weight 0.79 to 1) and the top coupling waits for 2 independent integrals"
+title = "M56 at its point of 28 values: the light Higgs is 100 (weight 0.79 to 1) and the top coupling was waiting for ONE integral, not two: the other was already stored. It is computed now (R16590, R16592)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["the coupling has never been computed: no top mass for M56", "commands mass (M1 at P1, M61) and m56 run again while integrating: same numbers; higgs and needs not repeated", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-best2.md", "agents/opus-5.5-high/scripts/core_best2.py", "agents/opus-5.5-high/data/core_best2.txt", "agents/opus-5.5-high/data/core_best2.json", "notes/e6-transposition-331.md"]
+assumptions = ["commands mass (M1 at P1, M61) and m56 run again while integrating: same numbers; higgs and needs not repeated", "one author, one code, unreviewed from outside", "2026-12-31, integration 102: CORRECTED: the title said 2 independent integrals, and that no top mass existed; now 152 GeV, band 118 to 170 (R16594)"]
+evidence = ["agents/opus-5.5-high/reports/core-best2.md", "agents/opus-5.5-high/scripts/core_best2.py", "agents/opus-5.5-high/data/core_best2.txt", "agents/opus-5.5-high/data/core_best2.json", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-top56.md"]
 
 [[result]]
 id = "R15743"
@@ -84345,7 +84345,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15740", "R15741", "R15742", "R15743", "R15744", "R15745", "R15746"]
-assumptions = ["VERDICT with a criterion written before the table; passes and failures: M1 3/2, M1 with 104.0 3/3, M56 3/1, M61 4/1, M62 4/1", "the failure of M62 is its loose Higgs pair (R15820 to R15825)", "NOT run again while integrating (needs stored scratch tables); stored output read", "one author, one code, unreviewed from outside"]
+assumptions = ["VERDICT with a criterion written before the table; passes and failures: M1 3/2, M1 with 104.0 3/3, M56 3/1, M61 4/1, M62 4/1", "the failure of M62 is its loose Higgs pair (R15820 to R15825)", "NOT run again while integrating (needs stored scratch tables); stored output read", "one author, one code, unreviewed from outside", "2026-12-31, integration 102: M56 has its top coupling computed since (R16592) and its mass falls short (R16594); the loose pair of M62 stays undecided (R15903). The verdict does not change"]
 evidence = ["agents/opus-5.5-high/reports/core-best2.md", "agents/opus-5.5-high/scripts/core_best2.py", "agents/opus-5.5-high/data/core_best2.txt", "agents/opus-5.5-high/data/core_best2.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84568,14 +84568,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r15740_r15987_integration_98
 
 [[result]]
 id = "R15823"
-title = "With coefficient one those products give the pair 6e11 to 8e15 GeV, above 1e12 at seven of eight points; with eleven values 9e13 to 1e16, above it at all eight"
+title = "With coefficient one those products would give the pair 6e11 to 8e15 GeV; with eleven values 9e13 to 1e16. CORRECTED for ten values: with the coefficients computed, at most 7e9 to 1e14 GeV (R15904), so 'above 1e12 at seven of eight points' does not hold"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15822"]
-assumptions = ["ESTIMATE: coefficients not computed; the series does not fall fast; the point is solved to seven fields only", "commands charges, list and groups run again while integrating: same output; rule not repeated", "one author, one code, unreviewed from outside"]
+assumptions = ["ESTIMATE: coefficients not computed; the series does not fall fast; the point is solved to seven fields only", "commands charges, list and groups run again while integrating: same output; rule not repeated", "one author, one code, unreviewed from outside", "2026-12-31, integration 102: the title kept 'above 1e12 at seven of eight points' for ten values; the coefficients are about 0.01, not 1 (R15902). Those of eleven and twelve values are still not computed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r15740_r15987_integration_98", "agents/opus-5.5-high/reports/core-pair62.md", "agents/opus-5.5-high/scripts/core_pair62.py", "agents/opus-5.5-high/data/core_pair62.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84587,7 +84587,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15822"]
-assumptions = ["signs unknown", "in M62 the exchange of a hidden pair gave -1 in 17 of 20 cases (R13448), so cancelling is a real risk", "commands charges, list and groups run again while integrating: same output; rule not repeated", "one author, one code, unreviewed from outside"]
+assumptions = ["signs unknown", "in M62 the exchange of a hidden pair gave -1 in 17 of 20 cases (R13448), so cancelling is a real risk", "commands charges, list and groups run again while integrating: same output; rule not repeated", "one author, one code, unreviewed from outside", "2026-12-31, integration 102: the shortest pair of these products was computed: whether they cancel is not decided (R15903)"]
 evidence = ["agents/opus-5.5-high/reports/core-pair62.md", "agents/opus-5.5-high/scripts/core_pair62.py", "agents/opus-5.5-high/data/core_pair62.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -85363,8 +85363,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R15501", "R15502", "R15861", "R15961", "R15966", "R16199", "R16320"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "it fixes the SYMMETRIC part of the 6 x 6 coupling and nothing on the antisymmetric part (Astra)", "one author, by hand, no reader"]
+depends_on = ["R15501", "R15502", "R15861", "R15961", "R15966", "R16199", "R16320", "R16489"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "it fixes the SYMMETRIC part of the 6 x 6 coupling and nothing on the antisymmetric part (Astra)", "one author, by hand, no reader", "2026-12-31, integration 102: read (O) in its words of the seventh edition: strings in flight of equal energy (R16489)"]
 evidence = ["agents/opus-5.5-high/reports/core-proof.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -86303,7 +86303,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R16201", "R16202", "R16203", "R16204", "R16205", "R16206", "R15464", "R15701", "R15863"]
-assumptions = ["M50-26 is an EXAMPLE of the list, not a candidate", "the wording is that of the first version of core-final, d4d6117f; the one integrated, 55dbcbda, adds (R) and changes the words of (J) and (S'), not looked at in this report", "the 11 rows are the 12 of core-law.md without the antiparticle, which this string has", "amends R15464: not 'at one exact point'", "one author, by hand, no reader"]
+assumptions = ["M50-26 is an EXAMPLE of the list, not a candidate", "the wording is that of the first version of core-final, d4d6117f; the one integrated, 55dbcbda, adds (R) and changes the words of (J) and (S'), not looked at in this report", "the 11 rows are the 12 of core-law.md without the antiparticle, which this string has", "amends R15464: not 'at one exact point'", "one author, by hand, no reader", "2026-12-31, integration 102: checked again against the eight assumptions of core-final @ 461cbfb6 (R16650): (O) needed 'equal energy' (R16651)"]
 evidence = ["agents/opus-5.5-high/reports/core-exists2.md", "agents/opus-5.5-high/scripts/core_exists2.py", "agents/opus-5.5-high/data/core_exists2.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -86392,14 +86392,14 @@ evidence = ["agents/opus-5.5-high/reports/core-exists2.md", "notes/e6-transposit
 
 [[result]]
 id = "R16180"
-title = "VERDICT, sixth edition of the law, in force: D = 4, with 11 conditions and 8 named assumptions, at lowest order. If one of the two that serve only to discard the 8 fails, 4 or 8. Each side is (1, 24) or (1/2, 12), and 26 and 10 are ceilings; F1 to F3 are observed facts, and that the charges act on the whole spectrum is one sentence more (29 in all)"
+title = "VERDICT, seventh edition of the law, in force: D = 4, with 11 conditions and 8 named assumptions, at lowest order. If one of the two that serve only to discard the 8 fails, 4 or 8. Each side is (1, 24) or (1/2, 12), and 26 and 10 are ceilings; F1 to F3 are observed facts, and two sentences stand apart: the charges act on the whole spectrum, and what can join is seen (30 sentences in all)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16181", "R16185", "R16187", "R16188", "R16189", "R16122", "R16145", "R15861", "R16086", "R14460", "R16192", "R16193", "R16199", "R16240", "R16245", "R16284", "R16285", "R16286", "R16287", "R16288", "R16290", "R16291", "R16292", "R16293", "R16296", "R16297", "R16299", "R16421", "R16422", "R16423", "R16480"]
-assumptions = ["11 rows = 8 imposed (1, 4, 5, 7, 8, 11, 12, 13) + 3 extrapolated (2, 3, 9); none is measured where the law uses it. Count 29 = 19 pieces + 10 sentences (R16480)", "THE STEP TO BE CONFIRMED of the fifth edition, that a joining with gravity read the other way is the same, is no longer kept apart: Astra is favourable to it, on 4a434eb2, with her precisions in the text and its program run; a cold reader of our model found that it follows (R16425)", "EIGHT NAMED ASSUMPTIONS, not proved, and nobody has tested whether they are true: (W), (S'), (J), (O), one package, \"the surface of the string behaves well\"; (P), (R), (U), (A0) apart. Without (O), 24, 12, 26, 10 and \"no 8\" fall; \"content = 24 x cost\", the equal pull (R16467) and D = 4, 8, 12, 16, ... are left; without (U) or (A0), 4 or 8", "THE SENTENCE ON THE CHARGES (R16480): without it 24, 12, 26 and 10 stand and D = 5 to 10 come back", "it selects the 4 and does not explain it; 26 and 10 are ceilings, not values; the factor 1 + 3 is not deduced; it uses neither 1/6 nor three colours as a result", "WHO HAS READ WHAT. The whole text: two cold readers, both of our same model, on 55dbcbda (R16240) and on 4a434eb2 with its changes up to 73ce3a25 (R16420); the second missed three faults that Astra found", "Astra (another model), partial readings, version by version, not a certification: core-proof @ 47eb633e sections 0 to 4; core-final @ d4d6117f section 0, Lemmas 2 and 10, 4.2, 4.3; 4f1c4a22 4.3; 7d1d1b8c 4.3 steps 3 and 4, favourable; 55dbcbda rows 11, 12, Lemmas 2 F and 4; 9b4699c9 fields of Lemmas 4 and 6 with -2 given, agrees; fcc843cf Lemma 10 steps 4 to 6; a36c8b3f Lemma 10 steps 2 to 6, favourable; 8cf26596 step 7, objects; f2a2926e step 7, favourable, step 8 not proved; 39c33a28 Lemma 5 step 2 and Lemma 3, favourable to the mechanism; 4a434eb2 the same, favourable, and a gap in Lemma 5 step 3; 6cf0ca1e the soft rule, Lemma 5 step 3 and spins of 3 or more, favourable; 3e11b0c5 section B2, form of the coupling of massless legs for j = 1 and D >= 5, favourable", "NOT read by Astra: 461cbfb6 assembled, core-checkg, massless charges beyond j = 1 and D >= 5, the short form of Lemma 10 steps 2 and 3", "same model as the author: a second author checked the form of G and the compactness (R16320 to R16325); a third proved the antiparticle blind (R16340); a fourth derived Lemma 6 again, not fully blind (R16490)", "by hand; heuristic as a whole"]
+depends_on = ["R16181", "R16185", "R16187", "R16188", "R16189", "R16122", "R16145", "R15861", "R16086", "R14460", "R16192", "R16193", "R16199", "R16240", "R16245", "R16284", "R16285", "R16286", "R16287", "R16288", "R16290", "R16291", "R16292", "R16293", "R16296", "R16297", "R16299", "R16421", "R16422", "R16423", "R16480", "R16481", "R16482", "R16483", "R16484", "R16485", "R16489"]
+assumptions = ["11 rows = 8 imposed (1, 4, 5, 7, 8, 11, 12, 13) + 3 extrapolated (2, 3, 9); none is measured where the law uses it. Count 29 = 19 pieces + 10 sentences (R16480)", "THE STEP TO BE CONFIRMED of the fifth edition, that a joining with gravity read the other way is the same, is no longer kept apart: Astra is favourable to it, on 4a434eb2, with her precisions in the text and its program run; a cold reader of our model found that it follows (R16425)", "EIGHT NAMED ASSUMPTIONS, not proved, and nobody has tested whether they are true: (W), (S'), (J), (O), one package, \"the surface of the string behaves well\"; (P), (R), (U), (A0) apart. Without (O), 24, 12, 26, 10 and \"no 8\" fall; \"content = 24 x cost\", the equal pull (R16467) and D = 4, 8, 12, 16, ... are left; without (U) or (A0), 4 or 8", "THE SENTENCE ON THE CHARGES (R16480): without it 24, 12, 26 and 10 stand and D = 5 to 10 come back", "it selects the 4 and does not explain it; 26 and 10 are ceilings, not values; the factor 1 + 3 is not deduced; it uses neither 1/6 nor three colours as a result", "WHO HAS READ WHAT. The whole text: two cold readers, both of our same model, on 55dbcbda (R16240) and on 4a434eb2 with its changes up to 73ce3a25 (R16420); the second missed three faults that Astra found", "Astra (another model), partial readings, version by version, not a certification: core-proof @ 47eb633e sections 0 to 4; core-final @ d4d6117f section 0, Lemmas 2 and 10, 4.2, 4.3; 4f1c4a22 4.3; 7d1d1b8c 4.3 steps 3 and 4, favourable; 55dbcbda rows 11, 12, Lemmas 2 F and 4; 9b4699c9 fields of Lemmas 4 and 6 with -2 given, agrees; fcc843cf Lemma 10 steps 4 to 6; a36c8b3f Lemma 10 steps 2 to 6, favourable; 8cf26596 step 7, objects; f2a2926e step 7, favourable, step 8 not proved; 39c33a28 Lemma 5 step 2 and Lemma 3, favourable to the mechanism; 4a434eb2 the same, favourable, and a gap in Lemma 5 step 3; 6cf0ca1e the soft rule, Lemma 5 step 3 and spins of 3 or more, favourable; 3e11b0c5 section B2, form of the coupling of massless legs for j = 1 and D >= 5, favourable", "NOT read by Astra: 461cbfb6 assembled, core-checkg, massless charges beyond j = 1 and D >= 5, the short form of Lemma 10 steps 2 and 3", "same model as the author: a second author checked the form of G and the compactness (R16320 to R16325); a third proved the antiparticle blind (R16340); a fourth derived Lemma 6 again, not fully blind (R16490)", "by hand; heuristic as a whole", "2026-12-31, integration 102: seventh edition, from core-final @ 6215f48f; the sixth is core-law.md at d70cbaa4. Count 30 = 19 pieces + 11 sentences (R16484), not 29; 11 conditions and 8 named assumptions do not change", "2026-12-31, integration 102: (O) as worded in the sixth edition fails on a real string between states of different energy (R16651); it is now asked only between strings in flight of equal energy, which asks less (R16489)", "2026-12-31, integration 102: NOBODY has read the repairs of passes fifteen and sixteen (R16481 to R16485, R16489, R16730); Astra has read neither 1689204f nor 6215f48f", "2026-12-31, integration 102: Lemma 2 was derived a second time by the same model, partly blind (R16630)", "2026-12-31, integration 102: three PROPOSALS to ask for less, not adopted and not counted: (R0) for (R) (R16610), (O) without its -2 (R16518), (J) out (R16631)", "2026-12-31, integration 102: the list was tested on one real string, M50-26, at lowest order, one author (R16650); at the measured strength nothing is known"]
 evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/reports/core-final.md", "agents/opus-5.5-high/reports/core-review34.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -86449,7 +86449,7 @@ status = "heuristic"
 state = "superseded"
 date = "2026-12-31"
 depends_on = ["R16080", "R16181", "R16199", "R16245"]
-assumptions = ["bookkeeping by hand; split more finely than the 23 pieces of core-law.md, not to be compared", "step (C) is not among the 28; the count was 27 before (O) was named"]
+assumptions = ["bookkeeping by hand; split more finely than the 23 pieces of core-law.md, not to be compared", "step (C) is not among the 28; the count was 27 before (O) was named", "2026-12-31, integration 102: the count is now 30 (R16480, R16484)"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 superseded_by = "R16480"
 reason = "28 did not count the sentence that the charges of SU(3) x SU(2) act on the whole spectrum, used in silence; with it, 29"
@@ -86499,8 +86499,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16122", "R16324", "R16325"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "argument by Astra; the premise is the exact form of (S'), a named assumption", "a cold referee of the same model read the version 55dbcbda whole (R16240); one author, by hand"]
+depends_on = ["R16122", "R16324", "R16325", "R16481", "R16482", "R16485"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "argument by Astra; the premise is the exact form of (S'), a named assumption", "a cold referee of the same model read the version 55dbcbda whole (R16240); one author, by hand", "2026-12-31, integration 102: the steps A, C and F around it are repaired in the seventh edition, without a reader (R16481, R16482, R16485)"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -86599,8 +86599,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R15500", "R15962", "R16199", "R16320"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "argument by Astra, rederived by the author", "conditional on (O), a named assumption (R16199); a cold referee of the same model read the version 55dbcbda whole (R16240); one author, by hand"]
+depends_on = ["R15500", "R15962", "R16199", "R16320", "R16489"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "argument by Astra, rederived by the author", "conditional on (O), a named assumption (R16199); a cold referee of the same model read the version 55dbcbda whole (R16240); one author, by hand", "2026-12-31, integration 102: read (O) in its words of the seventh edition: strings in flight of equal energy (R16489)"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -86611,8 +86611,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16185", "R15881", "R16199"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "argument by Astra, rederived by the author", "conditional on (O), a named assumption (R16199); a cold referee of the same model read the version 55dbcbda whole (R16240); one author, by hand"]
+depends_on = ["R16185", "R15881", "R16199", "R16489"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "argument by Astra, rederived by the author", "conditional on (O), a named assumption (R16199); a cold referee of the same model read the version 55dbcbda whole (R16240); one author, by hand", "2026-12-31, integration 102: read (O) in its words of the seventh edition: strings in flight of equal energy (R16489)"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -86629,14 +86629,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r16180_r16227_integration_99
 
 [[result]]
 id = "R16199"
-title = "NAMED ASSUMPTION (O): the joining of a short string acts, up to first order in its length, as a finite sum of local fields at one point; the rows place the joining of three strings at a point but do not give this. 24, 12, 26, 10 and the exclusion of D = 8 rest on it; D = 4, 8, 12, 16, ... does not"
+title = "NAMED ASSUMPTION (O): the joining of a short string acts, between strings in flight of equal energy and up to first order in its length, as a finite sum of local fields at one point, which commute with each other, adjoints included; the rows place the joining of three strings at a point but do not give this. 24, 12, 26, 10 and the exclusion of D = 8 rest on it; D = 4, 8, 12, 16, ... does not"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R16122"]
-assumptions = ["ENTERED AS HEURISTIC while integrating: an assumption with its use, by reading", "named by Astra, and independently by core-review32, where it is called (K) (R16246)", "the common shift -2 is inside it, assumed and not deduced (R16280)", "up to a number common to all states (R16320)", "2026-12-31, integration 101: without (O), \"content = 24 x cost\" and the equal pull on heavy strings stand (R16467); the values 24 and 12 do not, with a counterexample (R16464)", "2026-12-31, integration 101: a weaker sentence, (B), is PROPOSED in its place for D >= 5, without a reader (R16517); (O) stays, neither replaced nor deduced"]
+assumptions = ["ENTERED AS HEURISTIC while integrating: an assumption with its use, by reading", "named by Astra, and independently by core-review32, where it is called (K) (R16246)", "the common shift -2 is inside it, assumed and not deduced (R16280)", "up to a number common to all states (R16320)", "2026-12-31, integration 101: without (O), \"content = 24 x cost\" and the equal pull on heavy strings stand (R16467); the values 24 and 12 do not, with a counterexample (R16464)", "2026-12-31, integration 101: a weaker sentence, (B), is PROPOSED in its place for D >= 5, without a reader (R16517); (O) stays, neither replaced nor deduced", "2026-12-31, integration 102: the older words, between any states of finite level, are false on a real string when the energy changes (R16651); the new ones ask less and are enough for every use (R16489)", "2026-12-31, integration 102: it gains one clause: the adjoint fields, those of the splitting, commute too (R16483)", "2026-12-31, integration 102: the -2 is STILL inside (O). A deduction of it is proposed and not adopted (R16518, R16487)", "2026-12-31, integration 102: the weaker sentence (B) is withdrawn as a replacement (R16521)"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -86936,7 +86936,7 @@ status = "heuristic"
 state = "retracted"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["kept so that the withdrawal is visible"]
+assumptions = ["kept so that the withdrawal is visible", "2026-12-31, integration 102: another argument, without a field list, is proposed in R16518 and not adopted; this record stays withdrawn"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 reason = "Astra: the field list is cut at weight 3 by the shift itself, and higher weights and unseen fields are not excluded; the shift is part of (O) (R16199)"
 
@@ -87034,8 +87034,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16189", "R16342", "R16296", "R16299", "R16421", "R16422"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "Astra read it in a36c8b3f: favourable, and gave the precision"]
+depends_on = ["R16189", "R16342", "R16296", "R16299", "R16421", "R16422", "R16615"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "Astra read it in a36c8b3f: favourable, and gave the precision", "2026-12-31, integration 102: it uses (T), what can join is seen, in silence until now; counted since (R16484)"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -87082,8 +87082,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16196", "R16287", "R16341", "R16294", "R16295"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "hint by Astra; on 39c33a28 favourable to the mechanism with three precisions, on 4a434eb2, with them in the text, favourable, and she ran the program; second reader of our model (R16425)", "conditional on Lemma 4, so on (O) and (P)", "it is not a ninth assumption; if it failed it would be one, and 24, 12, 26, 10 and the exclusion of D = 8 would hang from it", "signs exact by code, program run again while integrating: same output"]
+depends_on = ["R16196", "R16287", "R16341", "R16294", "R16295", "R16615"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "hint by Astra; on 39c33a28 favourable to the mechanism with three precisions, on 4a434eb2, with them in the text, favourable, and she ran the program; second reader of our model (R16425)", "conditional on Lemma 4, so on (O) and (P)", "it is not a ninth assumption; if it failed it would be one, and 24, 12, 26, 10 and the exclusion of D = 8 would hang from it", "signs exact by code, program run again while integrating: same output", "2026-12-31, integration 102: it uses (T), what can join is seen, in silence until now; counted since (R16484)"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -87167,7 +87167,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["one author, by hand", "confirms Astra's remark on (R)"]
+assumptions = ["one author, by hand", "confirms Astra's remark on (R)", "2026-12-31, integration 102: its two examples pass every cut, but not (R0), conservation of probability in real collisions: 2 -> 3 collisions see them (R16613)"]
 evidence = ["agents/opus-5.5-high/reports/core-onecut.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -87358,8 +87358,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16298"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "hard legs with M not 0, integer j >= 1, simple physical poles; massless legs in R16299", "idea by Astra, favourable on 6cf0ca1e with precisions now in; second reader of the same model (R16425)"]
+depends_on = ["R16298", "R16615"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "hard legs with M not 0, integer j >= 1, simple physical poles; massless legs in R16299", "idea by Astra, favourable on 6cf0ca1e with precisions now in; second reader of the same model (R16425)", "2026-12-31, integration 102: it uses (T), what can join is seen, in silence until now; counted since (R16484)"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -87370,8 +87370,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16296"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "short form by Astra, favourable on 6cf0ca1e; second reader of the same model (R16425)", "the powers exact by code for j = 3 to 6, program run again while integrating: same output"]
+depends_on = ["R16296", "R16615"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "short form by Astra, favourable on 6cf0ca1e; second reader of the same model (R16425)", "the powers exact by code for j = 3 to 6, program run again while integrating: same output", "2026-12-31, integration 102: it uses (T), what can join is seen, in silence until now; counted since (R16484)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r16294_r16514_integration_101", "agents/opus-5.5-high/reports/core-final.md", "agents/opus-5.5-high/scripts/core_final_l5.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -87445,7 +87445,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R16362", "R16404"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "identity by Astra; second reader of the same model, R16404", "the method is known with a supercurrent (Schellekens and Warner, as reviewed in the source cited)", "NOT INDEPENDENT of the first exit: both need Lemmas 1 to 8 and 10 and six named assumptions (R16372)"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "identity by Astra; second reader of the same model, R16404", "the method is known with a supercurrent (Schellekens and Warner, as reviewed in the source cited)", "NOT INDEPENDENT of the first exit: both need Lemmas 1 to 8 and 10 and six named assumptions (R16372)", "2026-12-31, integration 102: what this exit uses is less than its sentence says: two pieces, called (T0) (R16530); it is a new assumption, not contained in the lowest-order rows (R16532, R16536)"]
 evidence = ["agents/opus-5.5-high/reports/core-short5.md", "arXiv:hep-th/9112006", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -87505,7 +87505,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R16180", "R16300", "R16361", "R16363", "R16364", "R16406"]
-assumptions = ["a sister text of the law in force, not a replacement; conditional on Lemmas 4 to 8 of core-final", "19 pieces against 29 sentences is not a gain of 10: each piece asks for more", "by hand; read by a second session of the same model before its last corrections"]
+assumptions = ["a sister text of the law in force, not a replacement; conditional on Lemmas 4 to 8 of core-final", "19 pieces against 29 sentences is not a gain of 10: each piece asks for more", "by hand; read by a second session of the same model before its last corrections", "2026-12-31, integration 102: the long law has 30 sentences since (R16484), not 29"]
 evidence = ["agents/opus-5.5-high/reports/core-short5.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -87553,7 +87553,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R16180", "R16363", "R16409"]
-assumptions = ["bookkeeping; the count of the law does not change"]
+assumptions = ["bookkeeping; the count of the law does not change", "2026-12-31, integration 102: what this exit uses is less than its sentence says: two pieces, called (T0) (R16530); it is a new assumption, not contained in the lowest-order rows (R16532, R16536)"]
 evidence = ["agents/opus-5.5-high/reports/core-short5.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -87980,14 +87980,14 @@ evidence = ["agents/opus-5.5-high/reports/core-road2.md", "notes/e6-transpositio
 
 [[result]]
 id = "R16480"
-title = "The count of the law is 29 = 19 pieces + 10 sentences. The tenth: the charges of SU(3) x SU(2), measured on our quarks, act on the whole spectrum with one normalisation for each force. It extends a measured fact; without it 24, 12, 26 and 10 stand and the exclusions of D = 5 to 10 fall"
+title = "One sentence of the law stands beside the facts: the charges of SU(3) x SU(2), measured on our quarks, act on the whole spectrum with one normalisation for each force. It extends a measured fact and took the count from 28 to 29 (30 since R16484); without it 24, 12, 26 and 10 stand and the exclusions of D = 5 to 10 fall"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R16181", "R16199", "R16245", "R16422"]
-assumptions = ["bookkeeping by hand; condition stated by Astra", "replaces R16184 (28) and R16426", "rows stay 11 and named assumptions 8; whoever calls it a ninth assumption changes the name, not the total", "in D = 4 nothing needs the charges", "none of the 19 pieces is measured where the law uses it; the charges are measured for the known quarks only"]
+assumptions = ["bookkeeping by hand; condition stated by Astra", "replaces R16184 (28) and R16426", "rows stay 11 and named assumptions 8; whoever calls it a ninth assumption changes the name, not the total", "in D = 4 nothing needs the charges", "none of the 19 pieces is measured where the law uses it; the charges are measured for the known quarks only", "2026-12-31, integration 102: the total is 30 = 19 + 11 since (T) is counted (R16484); the title said 29 as the count of the law"]
 evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -88047,7 +88047,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R16180"]
-assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)"]
+assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)", "2026-12-31, integration 102: a hostile reader of the same model confirms this step (R16557); the proposal built on it, (B), is withdrawn (R16521)"]
 evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -88056,34 +88056,35 @@ title = "For D >= 5 a spectator vibration across the graviton puts any mismatche
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "retracted"
 date = "2026-12-31"
 depends_on = ["R16510", "R16320"]
 assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)", "the new step, and the first to attack; its factor is exact by code in 552 cases of the free string, the remainder by hand"]
 evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "agents/opus-5.5-high/scripts/core_lesso.py", "notes/e6-transposition-331.md"]
+reason = "the remainder is not small: the witness also touches the joint, and the recipe reads 6 where the element is 0 (R16550); withdrawn as worded by its author, replaced by R16551 with R16552 to R16554"
 
 [[result]]
 id = "R16512"
-title = "For D >= 5 what the law uses of (O), its shift -2 included, would follow from the rows, (W), (S'), (J) and the weaker sentence (B): the joining of a short massless string between fixed levels grows no faster than one fixed power of 1/length"
+title = "For D >= 5 what the law uses of (O) would follow from the rows, (W), (S'), (J) and (B) enlarged by three clauses, with five repairs that nobody has read; from (B) alone it does not follow"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16511"]
-assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)"]
+depends_on = ["R16557"]
+assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)", "2026-12-31, integration 102: CORRECTED: the title said that (B) alone was enough; its step 2.2 was false as written (R16550). Not proposed any more (R16521)"]
 evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R16513"
-title = "Lemma 5 without (O) holds on each active heavy block (Astra); without a statement on the joining, neither a pulled heavy string nor one block for all towers of X is known; (B) would give both through Lemma 4"
+title = "Lemma 5 without (O) holds on each active heavy block (Astra); without a statement on the joining, neither a pulled heavy string nor one block for all towers of X is known; (O) gives both through Lemma 4"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16460", "R16466", "R16512"]
-assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)"]
+depends_on = ["R16460", "R16466", "R16199"]
+assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)", "2026-12-31, integration 102: CORRECTED: the title said (B) where (O) must be read"]
 evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -88106,8 +88107,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R16511"]
-assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)"]
+depends_on = ["R16557"]
+assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)", "2026-12-31, integration 102: it still holds for the witness; it no longer matters, since (O) stays (R16521)"]
 evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -88116,11 +88117,12 @@ title = "(B) follows from (S') read for joinings, if the whole joining has no sc
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "conjecture"
-state = "active"
+state = "retracted"
 date = "2026-12-31"
 depends_on = []
 assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)"]
 evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
+reason = "conjecture withdrawn by its author: as it stands it does not give the clause on small transverse momentum (R16520)"
 
 [[result]]
 id = "R16517"
@@ -88128,8 +88130,886 @@ title = "VERDICT of a proposal: for D >= 5 (O) could be replaced by the weaker (
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-31"
 depends_on = ["R16512", "R16513", "R16514"]
 assumptions = ["PROPOSAL WITHOUT A READER: one author, by hand; the law in force keeps (O)", "NOT adopted: (O) has been neither replaced nor deduced; a hostile reading is under way (core-review36)", "the count does not change: 11, 8 and 29"]
 evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
+superseded_by = "R16521"
+reason = "(B) needs three more clauses, one of them outside (O), and value and slope alone do not keep the joining at one point; (O) stays"
+
+[[result]]
+id = "R15900"
+title = "No renaming of the twelve points takes the fractional exponents of the coefficient with 28.1 82 to those with 26.1 91, so no exchange symmetry of M62 relates the two shortest mass products of its loose doublet pair"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15822"]
+claim_issue = 606
+assumptions = ["complete search; it excludes exchanges of fields, not an identity between different integrals", "NOT run again while integrating (needs scratch tables); stored output read", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-ratio62.md", "agents/opus-5.5-high/scripts/core_ratio62.py", "agents/opus-5.5-high/scripts/core_ratio62.cpp", "agents/opus-5.5-high/data/core_ratio62.json", "agents/opus-5.5-high/data/core_ratio62.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15901"
+title = "Both twelve-field integrals converge absolutely (margin 1/3 over 1013 collisions), and the ten choices of the field at w = 1 give the same integrand point by point"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15822"]
+claim_issue = 606
+assumptions = ["power counting plus evaluation, largest relative difference 6e-8", "NOT run again while integrating (needs scratch tables); stored output read", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-ratio62.md", "agents/opus-5.5-high/scripts/core_ratio62.py", "agents/opus-5.5-high/scripts/core_ratio62.cpp", "agents/opus-5.5-high/data/core_ratio62.json", "agents/opus-5.5-high/data/core_ratio62.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15902"
+title = "The two coefficients are +0.0090(22) and -0.0056(33) in units of Lambda^9 (second batch, the one that decides); with everything, +0.011(2) and -0.005(3)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15901", "R15905"]
+claim_issue = 606
+assumptions = ["Monte Carlo with long tails, tree level; the series of the first spread more than their errors say (chi2 57 for 35), its real error may be 0.003", "NOT run again while integrating (needs scratch tables); stored output read", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-ratio62.md", "agents/opus-5.5-high/scripts/core_ratio62.py", "agents/opus-5.5-high/scripts/core_ratio62.cpp", "agents/opus-5.5-high/data/core_ratio62.json", "agents/opus-5.5-high/data/core_ratio62.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15903"
+title = "NOT DECIDED: the sum of the two coefficients is +0.0034(39), 0.9 errors from zero; the equation of 40.0 asks opposite coefficients for a massless pair"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15900", "R15902"]
+claim_issue = 606
+assumptions = ["criterion of 5 errors written before the calculation; compatible with zero is not zero", "deciding needs about 30 times more samples: line closed", "NOT run again while integrating (needs scratch tables); stored output read", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-ratio62.md", "agents/opus-5.5-high/scripts/core_ratio62.py", "agents/opus-5.5-high/scripts/core_ratio62.cpp", "agents/opus-5.5-high/data/core_ratio62.json", "agents/opus-5.5-high/data/core_ratio62.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15904"
+title = "Those two products give the loose pair of M62 at most 7e9 to 1e14 GeV at the eight stored points (two errors), at least 80 times below the estimate with coefficient one"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15823", "R15903"]
+claim_issue = 606
+assumptions = ["corrects R15823 for the products of ten values only; those of eleven and twelve still carry coefficient one", "NOT run again while integrating (needs scratch tables); stored output read", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-ratio62.md", "agents/opus-5.5-high/scripts/core_ratio62.py", "agents/opus-5.5-high/scripts/core_ratio62.cpp", "agents/opus-5.5-high/data/core_ratio62.json", "agents/opus-5.5-high/data/core_ratio62.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15905"
+title = "The same program returns eight stored coefficients of six and seven fields with two twist fields, signs included"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["seven within 1.6 errors and one at 1.8; no twelve-field control with a known value exists", "NOT run again while integrating (needs scratch tables); stored output read", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-ratio62.md", "agents/opus-5.5-high/scripts/core_ratio62.py", "agents/opus-5.5-high/scripts/core_ratio62.cpp", "agents/opus-5.5-high/data/core_ratio62.json", "agents/opus-5.5-high/data/core_ratio62.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16530"
+title = "The second exit from D = 8 uses only (T0): the block that tells the hands apart of the closed trip without legs, the one cut tau to -1/tau, and convergence of the count; imaginary time, the shift cut and tachyons cost nothing"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16363", "R16371"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "here (T0) is the sentence of the two cuts; it is not (T) of core-final, 'what can join is seen' (R16484)", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-twocuts.md", "agents/opus-5.5-high/scripts/core_twocuts.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16531"
+title = "A real D = 8 string (A of R16380) cut down to the strings neutral under a Z6 of its own charges has light handed matter (3,2) + 2 (3bar,1) + 2 (1,2) plus neutrals, with only gluons and W carrying colour or weak charge: S3 = 0 and S5 is not 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16380"]
+claim_issue = 606
+assumptions = ["exact lists; laboratory, not a candidate: at one loop it is not consistent", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-twocuts.md", "agents/opus-5.5-high/scripts/core_twocuts.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16532"
+title = "That cut-down string keeps every lowest-order row and named assumption of the law, so 'no 8' always needs a sentence about closed loops: row 13, or the two cuts, which it breaks (relative difference 0.93 against 1e-14 for the whole string)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16531", "R16180"]
+claim_issue = 606
+assumptions = ["the difference by code, at one point tau; that the rows hold, by hand", "WEAKEST: (J), from memory, and row 12 if read as made only of what is at the point", "general fact known: arXiv:2408.04011", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-twocuts.md", "agents/opus-5.5-high/scripts/core_twocuts.py", "arXiv:2408.04011", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16533"
+title = "Exchanging the order of two joints with interlaced points is the two-cuts condition in string words; the cut-down string breaks it although its joints commute with all far fields"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16532"]
+claim_issue = 606
+assumptions = ["the step from there to (T0) is open", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-twocuts.md", "agents/opus-5.5-high/scripts/core_twocuts.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16534"
+title = "The two cuts ask more of the spectrum than the light sums: another cut-down of the same string has no light handed charged matter, its count starts at q^3, and the cuts still fail"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16380"]
+claim_issue = 606
+assumptions = ["program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-twocuts.md", "agents/opus-5.5-high/scripts/core_twocuts.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16535"
+title = "Count with the exit of the two cuts alone: 27 sentences against 29, eight named in both, 31 with both exits; not an improvement, since the new pieces ask for more"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16480", "R16372", "R16530"]
+claim_issue = 606
+assumptions = ["bookkeeping, proposed, unread; its totals are those before (T) was counted (R16484), a sentence both exits use", "here (T0) is the sentence of the two cuts; it is not (T) of core-final, 'what can join is seen' (R16484)"]
+evidence = ["agents/opus-5.5-high/reports/core-twocuts.md", "agents/opus-5.5-high/scripts/core_twocuts.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16536"
+title = "VERDICT: the sentence of the two cuts is a new assumption of the size of what it replaces; the law keeps its exit from D = 8 and cites the other one beside it"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16532", "R16533", "R16534", "R16535"]
+claim_issue = 606
+assumptions = ["line closed; the law does not change", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-twocuts.md", "agents/opus-5.5-high/scripts/core_twocuts.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16570"
+title = "In D = 4 no force of our world, hidden or not, sits on the side where the quark has its spin: gravity pulls the carrier, the same vertex read with the carrier short gives currents of own spin 1, and they would make a partner of the other hand for our quark"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16180"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand; matrices by code", "uses the rows without 13 and six of the eight assumptions, not (U) nor (A0); lowest order", "known result; the gain is that it asks fewer hypotheses (Dixon, Kaplunovsky and Vafa, not opened here); no surface supersymmetry is used", "WEAKEST: the field list with a charged short string (its 2.1, point 3); it uses the measured charges of the antiquark", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-musts.md", "agents/opus-5.5-high/scripts/core_musts.py", "agents/opus-5.5-high/data/core_musts.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16571"
+title = "Hence the sides are 24 + 12 in D = 4, not 12 + 12, and colour, weak force and charge take less than 12 of the 22 places left"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16570"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand; arithmetic by code", "12 + 12 leaves room 7/2 and a quark doublet of cost 7/12 or 25/48, above 1/2", "second road to R11000, R15260 and R14543", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-musts.md", "agents/opus-5.5-high/scripts/core_musts.py", "agents/opus-5.5-high/data/core_musts.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16572"
+title = "With sides 24 + 12, full towers force two partners of the graviton without helicity, dilaton and axion, massless at lowest order; their masses are not fixed"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16180"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "uses the rows without 13 and six of the eight assumptions, not (U) nor (A0); lowest order", "known result; the gain is that it asks fewer hypotheses than R14540", "a massless dilaton is already excluded, so something must give it a mass and the law does not say what", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-musts.md", "agents/opus-5.5-high/scripts/core_musts.py", "agents/opus-5.5-high/data/core_musts.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16573"
+title = "Dilaton and axion join two equal carriers with the same number as the graviton, for every force and level: the right half does not take part"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16572"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand; the vertex by code", "conditional on the field list", "known result; the gain is that it asks fewer hypotheses; agrees with R13190", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-musts.md", "agents/opus-5.5-high/scripts/core_musts.py", "agents/opus-5.5-high/data/core_musts.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16574"
+title = "k alpha = 8 G M_s^2 for every force, hidden or not: graviton + gluon -> gluon is one process, read with either one short"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16180"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand; the vertex by code", "uses the rows without 13 and six of the eight assumptions, not (U) nor (A0); lowest order", "known result; the gain is that it asks fewer hypotheses; third road to R12540 and R14120: no crossing, no torus, no special circle", "not testable today: it needs k and the matter up to the string scale", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-musts.md", "agents/opus-5.5-high/scripts/core_musts.py", "agents/opus-5.5-high/data/core_musts.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16575"
+title = "The first copies of quark, gluon and graviton with one more vibration on each side have spins 5/2, 3 and 4 at twice the string mass, G M^2 = k alpha / 2"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16574"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "known result; the gain is that it asks fewer hypotheses than R14541", "about 1.7e18 GeV for k alpha = 1/25: out of reach", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-musts.md", "agents/opus-5.5-high/scripts/core_musts.py", "agents/opus-5.5-high/data/core_musts.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16576"
+title = "VERDICT: what any world of the law contains in D = 4 is known in the books, none of it can be tested today and none tells this law from another closed string with quarks; the rows say nothing on loose fractional charges"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16570", "R16571", "R16572", "R16573", "R16574", "R16575"]
+claim_issue = 606
+assumptions = ["by reading; for loose charges one needs the closed trip of one string", "line closed", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-musts.md", "agents/opus-5.5-high/scripts/core_musts.py", "agents/opus-5.5-high/data/core_musts.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16550"
+title = "In core-lesso, first pass, line b of 2.2 is false: for the invisible joining [H, dX^f dX^f Y] the recipe reads 6 where the element is 0, and it does not improve with the length"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["exact elements by code; reader of the same model as the author", "accepted by the author of core-lesso (R16521)", "program run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-review36.md", "agents/opus-5.5-high/scripts/core_review36.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16551"
+title = "Repair R1: with one size per number of spectator vibrations every correction is small beside what is read, if all numbers of vibrations are compared at once"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16550"]
+claim_issue = 606
+assumptions = ["by hand, unread; reader of the same model as the author"]
+evidence = ["agents/opus-5.5-high/reports/core-review36.md", "agents/opus-5.5-high/scripts/core_review36.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16552"
+title = "Repair R2: on the mass shell the transverse momentum grows with the witness, so its powers cannot be read unless the bound also holds for small transverse momentum of the short string"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16550"]
+claim_issue = 606
+assumptions = ["by hand, unread; reader of the same model as the author"]
+evidence = ["agents/opus-5.5-high/reports/core-review36.md", "agents/opus-5.5-high/scripts/core_review36.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16553"
+title = "Repair R3: the difference of energies times the free overlap is a local field at the joint; the difference of L_0 is not, so the ladder must use energies"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["five pairs by code, free string; reader of the same model as the author", "program run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-review36.md", "agents/opus-5.5-high/scripts/core_review36.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16554"
+title = "Repair R5: mismatches that are not whole are out of reach of any vibration; motion along the direction of the witness puts them on the mass shell"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["by hand, mechanism and first order only, unread; reader of the same model as the author"]
+evidence = ["agents/opus-5.5-high/reports/core-review36.md", "agents/opus-5.5-high/scripts/core_review36.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16555"
+title = "What is seen in flight of the order eps^k has weight k + 2, from boosts, the normalisation of states and the free position of the joint"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["by hand; reader of the same model as the author", "only for what flies"]
+evidence = ["agents/opus-5.5-high/reports/core-review36.md", "agents/opus-5.5-high/scripts/core_review36.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16556"
+title = "The joining of cost 2/9 (R16464) grows as eps^(-14/9) between equal heavy strings, against analyticity on the mass shell"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16510", "R16464"]
+claim_issue = 606
+assumptions = ["by hand; reader of the same model as the author", "conditional on Lemma 3 (R16510)"]
+evidence = ["agents/opus-5.5-high/reports/core-review36.md", "agents/opus-5.5-high/scripts/core_review36.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16557"
+title = "VERDICT on the first pass of core-lesso: its section 2.2 does not close as written; it closes for D >= 5 with five repairs, unread, and with (B) enlarged by three clauses, one of which (O) does not contain"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16550", "R16551", "R16552", "R16553", "R16554"]
+claim_issue = 606
+assumptions = ["so (B) was no longer a smaller sentence than (O); the law keeps (O)", "reader of the same model as the author"]
+evidence = ["agents/opus-5.5-high/reports/core-review36.md", "agents/opus-5.5-high/scripts/core_review36.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16518"
+title = "The shift -2 of (O) could be deduced: if every field enters as eps^(w - s) with one unknown s, stretching both lengths, with one visible element (the pull), gives s = 2, for seen and unseen fields alike and in D = 4 too"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16199", "R16361", "R16400"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "PROPOSAL, NOT ADOPTED: the law in force keeps the -2 inside (O) (R16199)", "read once by the author of core-final: it holds if no power of the length of the ring stands in front (R16487, R16731); Astra has not read it", "not the argument of R16280, which stays withdrawn"]
+evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16519"
+title = "Value and slope level by level do not keep a joining at one point: blows at a point with polynomials equal to 1/(1 + n^2) up to level K have a limit at every level that acts far away (0.272 on the opposite side)"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["exact example by code, not a complete relativistic joining", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-lesso.md", "agents/opus-5.5-high/scripts/core_lesso_limit.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16520"
+title = "The bound (B) at small transverse momentum is, by a sideways change of observer, a bound uniform in the momentum of the long string up to c/eps; (O) does not contain it"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["by hand", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16521"
+title = "VERDICT, last pass of core-lesso: (O) stays; it could lose its number -2 and nothing else. (B) is withdrawn as a replacement and value and slope alone are not enough. The number of assumptions does not go down"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16518", "R16519", "R16520", "R16557"]
+claim_issue = 606
+assumptions = ["PROPOSAL, NOT ADOPTED: the law in force keeps the -2 inside (O) (R16199)", "replaces R16517", "line closed", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16522"
+title = "For 24, 12, 26 and 10, (O) is needed for one emitter only, the graviton that pulls; gluon and W only to discard D = 8"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16180"]
+claim_issue = 606
+assumptions = ["bookkeeping by hand", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-lesso.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16630"
+title = "Lemma 2 of core-final (each side has its L_n and one number c) derived a second time, with the same statement"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16199"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "same model; only partly blind: its author knew the assumptions and the titles of the steps"]
+evidence = ["agents/opus-5.5-high/reports/core-blind2.md", "agents/opus-5.5-high/reports/core-blind2-notes.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16631"
+title = "(J) might leave the list: a polynomial that vanishes on a piece of one string would vanish on every string joined to the graviton, by analyticity on the ring, if the joining does not grow too fast with the energy"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16630"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "PROPOSAL, NOT ADOPTED: the law keeps (J) and counts eight", "read by a second reader of the same model, with four repairs (core-review37, not integrated yet); Astra has not read it", "with (J) kept, it must speak of the closure of the algebra (R16485)"]
+evidence = ["agents/opus-5.5-high/reports/core-blind2.md", "agents/opus-5.5-high/reports/core-blind2-notes.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16632"
+title = "Local constants, c among them, take the same value on all strings joined to the graviton, without (J)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16631"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "part of the same proposal, not adopted"]
+evidence = ["agents/opus-5.5-high/reports/core-blind2.md", "agents/opus-5.5-high/reports/core-blind2-notes.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16633"
+title = "Step C of Lemma 2, as it stood, cites step 1 of arXiv:1403.4742, which assumes a local field V in the current of the stretch that the list did not state"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "the gap is accepted; its repair, separate left and right weights, is NOT TAKEN: core-final uses the local V as content of row 11 (R16481)"]
+evidence = ["agents/opus-5.5-high/reports/core-blind2.md", "agents/opus-5.5-high/reports/core-blind2-notes.md", "arXiv:1403.4742", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16634"
+title = "On the line the two-point functions respect the separate stretches by themselves, because only numbers have a mean value"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand"]
+evidence = ["agents/opus-5.5-high/reports/core-blind2.md", "agents/opus-5.5-high/reports/core-blind2-notes.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16635"
+title = "No surface found that keeps the other rows and breaks the statement of Lemma 2 through (W) or (S'); neither is deduced"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["a search without success is not an impossibility", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-blind2.md", "agents/opus-5.5-high/reports/core-blind2-notes.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16636"
+title = "On finite rings a field that kills the calm state is zero without (S'); (S') is needed only for that to survive the limit of long strings"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand"]
+evidence = ["agents/opus-5.5-high/reports/core-blind2.md", "agents/opus-5.5-high/reports/core-blind2-notes.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16610"
+title = "Conservation of probability in real collisions at lowest order, (R0), would give that every splitting is the adjoint of its joining, also at complex momenta, for all strings that take part in real collisions"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16612"]
+claim_issue = 606
+assumptions = ["by hand", "PROPOSAL, NOT ADOPTED: (R) stays in the list", "read once by the author of core-final: it holds given (T) (R16486); Astra has not read it", "no antiparticle, crossing or basis is used"]
+evidence = ["agents/opus-5.5-high/reports/core-back.md", "agents/opus-5.5-high/scripts/core_back.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16611"
+title = "Every string that our graviton pulls takes part in real collisions if what can join is seen (T); so (R0) could stand for (R) in Lemmas 5 and 10. The named assumptions would still be eight"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16610", "R16615"]
+claim_issue = 606
+assumptions = ["by hand; conditional on (T), (P) and Lemma 4", "PROPOSAL, NOT ADOPTED: (R) stays in the list", "written when the count was 29; (T) is counted since: 30 (R16484)"]
+evidence = ["agents/opus-5.5-high/reports/core-back.md", "agents/opus-5.5-high/scripts/core_back.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16612"
+title = "(R0) follows from conservation of probability order by order: away from its poles a connected collision at lowest order equals the conjugate of the reversed one"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["by hand; standard"]
+evidence = ["agents/opus-5.5-high/reports/core-back.md", "agents/opus-5.5-high/scripts/core_back.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16613"
+title = "Collisions that keep the number of strings do not give (R): joinings times 3/2 and splittings times 2/3 pass all of them, and 2 -> 3 collisions see it; collisions with light outer legs only do not suffice either"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["exact examples with scalars; the general count by hand", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-back.md", "agents/opus-5.5-high/scripts/core_back.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16614"
+title = "(R0) does not fix the sign of the exchange: a world where every exchange has the opposite sign passes"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["exact example with scalars", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-back.md", "agents/opus-5.5-high/scripts/core_back.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16615"
+title = "A joining that no real collision sees passes (R0) and breaks (R): the sentence (T), what can join is seen, is needed, and core-final used it in silence in Lemma 5, step 4"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["example by code; its use in core-final, by reading", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-back.md", "agents/opus-5.5-high/scripts/core_back.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16616"
+title = "Lemma 2, step F, of core-final used in silence that the adjoint of a joining field is again a local field of the family; the lemma of core-back does not cover it"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["asked as an open question; answered in R16483: a clause of (O), with (R)"]
+evidence = ["agents/opus-5.5-high/reports/core-back.md", "agents/opus-5.5-high/scripts/core_back.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16590"
+title = "In M56 the coefficient of the six-field top product is zero for 11 of the 16 choices of copies, has modulus 5.569(11) for four and sqrt 2 times that for one, compatible with Lambda^3/2 and Lambda^3/sqrt 2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["the closed form is a coincidence within 1.5 errors, not proved", "commands top and invariance run again while integrating: same numbers; the sampling not repeated", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-top56.md", "agents/opus-5.5-high/scripts/core_top56.py", "agents/opus-5.5-high/data/core_top56.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16591"
+title = "Its signs relative to the shorter exact couplings are fixed by the 24 turns up to four choices of 32, which give a top coupling of 0.52 to 0.56 g"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16590"]
+claim_issue = 606
+assumptions = ["commands top and invariance run again while integrating: same numbers; the sampling not repeated", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-top56.md", "agents/opus-5.5-high/scripts/core_top56.py", "agents/opus-5.5-high/data/core_top56.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16592"
+title = "At the stored point of 28 values of M56 the two computed products give a top coupling 0.52 g at the stored force and 0.43 g at the force that follows from the masses of the point: large by the criterion written before"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16590", "R16591"]
+claim_issue = 606
+assumptions = ["no draws; tree level; the point already failed in the three forces (4.2 to 4.3 where 0.5 is allowed) and is balanced to four fields only", "commands top and invariance run again while integrating: same numbers; the sampling not repeated", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-top56.md", "agents/opus-5.5-high/scripts/core_top56.py", "agents/opus-5.5-high/data/core_top56.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16593"
+title = "That verdict survives the mixing of the light Higgs and longer products (0.455 to 0.566 in 32 draws) but not the unknown normalisation of the fields (0.36 to 0.76): it is fragile"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16592"]
+claim_issue = 606
+assumptions = ["numerical with draws; the normalisation is only estimated", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-top56.md", "agents/opus-5.5-high/scripts/core_top56.py", "agents/opus-5.5-high/data/core_top56.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16594"
+title = "The top mass of M56 at that point is 152 GeV, band 118 to 170 (162 with the stored force), against 172.6 measured: too low, not a strong exclusion"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16592", "R16593"]
+claim_issue = 606
+assumptions = ["two loops; band partly estimated; tan beta at the ceiling 40 of the program; the program of the running was not repeated", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-top56.md", "agents/opus-5.5-high/scripts/core_top56.py", "agents/opus-5.5-high/data/core_top56.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16595"
+title = "The same block gives a second up quark 0.56 of the first at that point; the measured ratio asks for about 0.003"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16592"]
+claim_issue = 606
+assumptions = ["commands top and invariance run again while integrating: same numbers; the sampling not repeated", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-top56.md", "agents/opus-5.5-high/scripts/core_top56.py", "agents/opus-5.5-high/data/core_top56.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16596"
+title = "VERDICT: M56 has a top coupling computed without draws and does not reproduce the top mass at this point; it stays a candidate, not ahead of M1"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16592", "R16593", "R16594", "R16595"]
+claim_issue = 606
+assumptions = ["no measured number is reproduced; the point is closed and not repaired", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-top56.md", "agents/opus-5.5-high/scripts/core_top56.py", "agents/opus-5.5-high/data/core_top56.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16481"
+title = "Step C of Lemma 2 with the local field V of the stretch, content of row 11 said in full: pieces of weight not 2 move no field, V makes the pressure equal to the energy, and the two one-way currents follow; separate left and right weights are not assumed"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16633"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "by hand; NO READER: a repair of the fifteenth or sixteenth pass"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "arXiv:1403.4742", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16482"
+title = "Step F of Lemma 2: a joining field and its adjoint commute at all points outside the cone, so each left weight differs from the right one by a whole number, and each piece is a polynomial in fields"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16483"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "by hand; NO READER: a repair of the fifteenth or sixteenth pass", "REPAIR PENDING in core-final @ 6215f48f: the line sin 2 pi (h - b) = 0 also admits h - b = 1/2; the right one is exp(2 pi i (h - b)) = 1, from positive norms (core-review37, not integrated yet). The statement does not change"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16483"
+title = "The adjoint of a joining field is used in Lemma 2, step F, and in 4.2, not in Lemmas 6 to 8; a clause of (O), with (R), pays for it"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16616"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "by hand; NO READER: a repair of the fifteenth or sixteenth pass", "the clause is content: a field that commutes with itself is not known to commute with its adjoint"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16484"
+title = "The count of the law is 30 = 19 pieces + 11 sentences. The eleventh, (T): what can join is seen in some collision. It was used in silence in Lemmas 5 and 10, the soft rule and 4.3; without it everything falls. Rows stay 11 and named assumptions 8"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16480", "R16615"]
+claim_issue = 606
+assumptions = ["bookkeeping by hand", "written in row 2, not one of the eight; whoever calls it a ninth changes the name, not the total", "said in full and not counted apart: simple poles (row 2), the local V (row 11), the closure in (J), the adjoint fields in (O)", "unread", "not the sentence of the two cuts, also called (T) in core-short5"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "agents/opus-5.5-high/scripts/core_back.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16485"
+title = "(J) must speak of the closure of the algebra of a piece: polynomials without a centre may still have an ideal"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "from core-blind2; unread"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16486"
+title = "Reading of core-back, step 3: the lemma holds, with the sentence that the central tensor is the joining, which is (T); it does not cover the adjoint fields on the surface"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16610", "R16484"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "one reader, the author of core-final, same model; proposal, not adopted"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16487"
+title = "One shift s common to seen and unseen fields is inside (O) as written, and the count of lengths gives s = 2 without a field list if no power of the length of the ring stands in front of the joining"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16518"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "one reader, the author of core-final, same model; proposal, not adopted"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16488"
+title = "The extra term eps ln eps [H, C2] of a joining between states of different energy is the time of the joint; read at time 0 the same elements are power series in the length, so it is a convention of time and not a new field"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16651"]
+claim_issue = 606
+assumptions = ["coefficient of the logarithm to 1e-5 on one free field; the derivation and the side of 12 by hand", "program run again while integrating: same output", "unread"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-final.md", "agents/opus-5.5-high/scripts/core_final_o.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16489"
+title = "(O) asked only between strings in flight, of finite level and equal energy, asks less than before and is enough for every use in the proof: Lemmas 2 F and 4 to 8, 4.2, 4.3 and the adjoints"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16199", "R16488", "R16651", "R16730"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "by hand; NO READER: a repair of the fifteenth or sixteenth pass", "use by use, table in section 5 of core-final"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16730"
+title = "Elements of a joining field between interiors whose weights differ by a number that is not whole are never read in flight and do not come back; in Lemmas 4 and 6 \"zero\" means zero in all whole modes"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "by hand; NO READER: a repair of the fifteenth or sixteenth pass"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16731"
+title = "One common shift s, and s = 2, survive the logarithm: it is absent on the mass shell, and off it the shift in time is the length of the ring times a function of the ratio of lengths"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16487", "R16488"]
+claim_issue = 606
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "completes R16487; proposal, not adopted"]
+evidence = ["agents/opus-5.5-high/reports/core-final.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16650"
+title = "M50-26, a real D = 4 string, meets at lowest order what the law uses there, part by code, part by published theorems, part by hand, once (O) says 'equal energy'; (A0) not checked and not used in D = 4; at the measured strength nothing is known"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16200", "R16651", "R16652", "R16653", "R16654", "R16655", "R16656", "R16657"]
+claim_issue = 606
+assumptions = ["M50-26 is an EXAMPLE of the list, not a candidate", "row 3 holds only at lowest order; the approximation clause of row 2 is not known", "it was tested against 461cbfb6: (T) and the local V, written later, were not on that list", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists3.md", "agents/opus-5.5-high/scripts/core_exists3.py", "agents/opus-5.5-high/data/core_exists3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16651"
+title = "(O) as worded in the sixth edition is false on a real string between states of different energy: an extra term eps ln eps [H, C2] appears, the joint moved in time; at equal energy it is gone"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16320"]
+claim_issue = 606
+assumptions = ["elements at lengths 1e-3 to 1e-9 on the side of 24; that no lemma changes, by hand (R16489)", "M50-26 is an EXAMPLE of the list, not a candidate", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-exists3.md", "agents/opus-5.5-high/scripts/core_exists3.py", "agents/opus-5.5-high/data/core_exists3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16652"
+title = "For a short graviton or force the change of coordinates of a joining sees the interior only through its weight and content, so (O) holds on turned strings as on unturned ones, on both sides"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16320", "R16651"]
+claim_issue = 606
+assumptions = ["first order by code for the change of coordinates, four cases; the whole joining on the side of 12 by hand", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists3.md", "agents/opus-5.5-high/scripts/core_exists3.py", "agents/opus-5.5-high/data/core_exists3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16653"
+title = "For free fields the norm of the state made by a joining grows as a power of the energy cut, t^(-1/8) per field and side, not as an exponential"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["powers 0.111, 0.118, 0.121 tending to 1/8; for turned strings by hand", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists3.md", "agents/opus-5.5-high/scripts/core_exists3.py", "agents/opus-5.5-high/data/core_exists3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16654"
+title = "Row 2 on M50-26: simple poles follow from a diagonal L_0 with a discrete spectrum; a theorem is cited only for the basic integrals, and turned legs rest on an argument by hand"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["M50-26 is an EXAMPLE of the list, not a candidate", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists3.md", "agents/opus-5.5-high/scripts/core_exists3.py", "agents/opus-5.5-high/data/core_exists3.txt", "arXiv:1910.01107", "arXiv:1209.5461", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16655"
+title = "(R) holds on M50-26, in flight and off it, by reflection in a surface theory of positive norm; so the field of the splitting is the adjoint of that of the joining there"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["by hand; standard", "M50-26 is an EXAMPLE of the list, not a candidate", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists3.md", "agents/opus-5.5-high/scripts/core_exists3.py", "agents/opus-5.5-high/data/core_exists3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16656"
+title = "(J) holds on M50-26 with both wordings; the fields of the fixed points add no centre"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R16202"]
+claim_issue = 606
+assumptions = ["literature for one side, by hand for both sides together; the block of three fixed points by code", "M50-26 is an EXAMPLE of the list, not a candidate", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists3.md", "agents/opus-5.5-high/scripts/core_exists3.py", "agents/opus-5.5-high/data/core_exists3.txt", "arXiv:math/0411499", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16657"
+title = "Colour and weak charges are whole on the full spectrum of M50-26, every sector and mass, with the values off"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15701"]
+claim_issue = 606
+assumptions = ["products of the roots with the shift and the line, exact; control on the stored massless states", "M50-26 is an EXAMPLE of the list, not a candidate", "program run again while integrating: same output", "one author, same model as the rest of the line, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15900_r16731_integration_102", "agents/opus-5.5-high/reports/core-exists3.md", "agents/opus-5.5-high/scripts/core_exists3.py", "agents/opus-5.5-high/data/core_exists3.txt", "notes/e6-transposition-331.md"]

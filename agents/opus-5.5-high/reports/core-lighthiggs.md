@@ -5,6 +5,8 @@
 
 # core-lighthiggs: ¿puede el Higgs de M1 ser ligero porque su masa necesita muchos valores?
 
+> **Nota del 31 de diciembre de 2026, integración 97.** Con el 104 encendido el Higgs ligero guardado es el 14.0, no el 51.0: «con 104, el Higgs a cuatro valores» no lleva el acoplo grande del top ([core-top104](core-top104.md), R15641).
+
 > **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R14900 a R14914. Programa *no* repetido: necesita tablas intermedias que no están en el repositorio; salida guardada, leída. R14912 y R14913 son heurísticos. **La línea se cierra:** resolver más el conjunto 71 no lo haría mejor punto, porque su bottom falla. M1 no cambia de puesto.
 
 ## Una página para el propietario

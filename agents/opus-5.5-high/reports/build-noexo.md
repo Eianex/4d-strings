@@ -1,5 +1,7 @@
 # build-noexo: tres familias y ninguna media carga suelta
 
+> **Corrección del 31 de diciembre de 2026 (build-eight, integración 115).** Tres puntos de (10,15,52): los choques Q u H a primer orden son tres, no cinco; el choque u d d existe a primer orden cuando la d es la del (6,1,1); y las parejas de más son 3 Q, 2 (4,1,2) y cinco (6,1,1). La cuerda queda apartada porque el campo que rompe SU(4) es impar en toda paridad de materia de orden dos (R18110, R18116).
+
 **Qué se ha construido:** 94 cuerdas con tres familias, k_Y = 5/3 y toda carga fraccionaria dentro de una fuerza oculta SU(8). El mismo paso separa color y fuerza débil y corta una E7 oculta hasta SU(8).
 **Qué predicción o elección cambia:** ya no hay que dar masa a decenas de parejas de carga 1/2. Si SU(8) confina, no hay ninguna partícula *libre* de carga fraccionaria, ni ligera ni pesada. Sin ningún estado fraccionario sin masa, en esta red, no hay familias.
 **Qué es nuevo y qué es comprobación:** nuevas para nosotros son la lista, la regla exacta para toda masa y la deuda del sector girado (81 y 36). Conocido: que una cuerda así tiene cargas fraccionarias en algún sitio, que pueden ser todas pesadas ([0910.3697](https://arxiv.org/abs/0910.3697)) y que una fuerza oculta puede atarlas ([hep-ph/0403144](https://arxiv.org/abs/hep-ph/0403144)). He abierto solo los resúmenes.

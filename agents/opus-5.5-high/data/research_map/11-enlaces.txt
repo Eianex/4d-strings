@@ -917,3 +917,15 @@
 ~trasparejatop|m1su3|los aparta
 ~trasparejatop|m71|el mismo aviso
 ~trascarga3|m72|por mirar ahí
+~trasdosmedidas|trasleptones|la aparca
+~trasdosmedidas|m71|la deja detrás
+~trasdosmedidas|m74|la aparta
+~trasdosmedidas|tras904|por qué cuesta tanto
+~trasgiro123|trasregla|tres planos distintos, un top
+~trasgiro123|traslinea|la misma línea, otro giro
+~trascierre3|trasochos|la misma atadura, con 3 y con 2
+~trassp4|trasochos|la conserva y frena
+~trasjuegos|trasdosmedidas|una manera de evitarla
+~trasochos|trasdosmedidas|otra manera de evitarla
+~trastresiguales|trascuna|pide un freno mayor
+~trasguardal|trasordenfam|la misma fuerza

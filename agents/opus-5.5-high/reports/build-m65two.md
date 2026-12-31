@@ -4,6 +4,8 @@
 
 # build-m65two: M65 con la fuerza oculta SU(2)
 
+> **Correcciones (build-m65three, 31 de diciembre de 2026).** (1) Los acoplos de seis campos iban sorteados. Con los de la cuerda, 717 de 1287 son cero y *ninguna de las tres conclusiones sobre las fuerzas se mantiene*: ni el encuentro a 1 unidad (R17726) ni la masa de los supercompañeros (R17727) ni el gasto (R17728). (2) Los productos de seis campos de este programa no incluían la traza única, así que F = 0 «hasta ocho campos» no era completa (R17725). (3) La sección E dice que una SU(3) tendría 5 masas ocultas. Son 15. Ver [build-m65three](build-m65three.md).
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17707 a R17709 y R17725 a R17730, solo propuestas. Un autor, un programa, sin lector. Programa: [build_m65two.py](../scripts/build_m65two.py). Salida: [build_m65two.txt](../data/build_m65two.txt). Vacíos: [build_m65two_points.json](../data/build_m65two_points.json). Conjuntos: [build_m65two_sets.json](../data/build_m65two_sets.json).
 
 **Elegido:** M65, la SU(2) dentro de SU(6), la paridad, el top y el tope de 0,8 para los valores. **Calculado:** qué campos se encienden, qué fuerzas quedan, las masas y 1/α. **No calculado:** los coeficientes, sorteados entre 0,7 y 1,4 (tres sorteos). Las cuatro dimensiones y las seis compactas están puestas de antemano.

@@ -1,8 +1,8 @@
 # ruff: noqa: E501, E701, E702, E731, E741, N803, N806
 r"""build-m65three: M65 with its hidden SU(6) broken to SU(3), the whole superpotential to nine fields (report build-m65three.md)
 
-charges : parities and tops, fields on with D = 0, whole forces and U(1)s left
-orders  : cubic invariants of the whole group and the products of three, six and nine fields
+charges, orders, vac : sets of fields; the whole superpotential with DRAWN six- and nine-field strengths and its vacua (first round, kept)
+rules, solve, tally, need, apart, why : the three- and six-field strengths given by the string (build-sixcoef), nothing drawn in D = 0 and F = 0; su3 = hidden SU(3), su2 = hidden SU(2)
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/build_m65three.py <command>
 """
 import collections
@@ -34,9 +34,9 @@ def joined(Y, k):
     h = np.round(Y * 12).astype(np.int64) @ np.random.default_rng(5).integers(-(2**40), 2**40, Y.shape[1]); assert abs(Y * 12 - np.round(Y * 12)).max() < 1e-3; n = len(Y); a = np.array(list(itertools.combinations_with_replacement(range(n), k // 2)), int).reshape(-1 if k > 1 else 1, k // 2); b = np.array(list(itertools.combinations_with_replacement(range(n), k - k // 2)), int); ha, hb = h[a].sum(1), h[b].sum(1); o = np.argsort(hb); lo, hi = np.searchsorted(hb[o], -ha, "left"), np.searchsorted(hb[o], -ha, "right"); m = hi - lo; r = np.repeat(np.arange(len(a)), m); q = np.arange(m.sum()) - np.repeat(np.cumsum(m) - m, m) + np.repeat(lo, m); return np.unique(np.sort(np.c_[a[r], b[o[q]]], 1), axis=0)
 
 
-def known(s, I):
+def known(s, I, name):
     """the three-field strengths of build-m65coef: g times a sign, in units of g"""
-    L = json.loads((B.HERE / "build_m65coef.json").read_text()); d = {tuple(sorted(map(int, x[:3]))): float(x[3]) for x in L["terms"]}; out = []
+    L = json.loads((B.HERE / name).read_text()); d = {tuple(sorted(map(int, x[:3]))): float(x[3]) for x in L["terms" if "terms" in L else "three"]}; out = []
     for i in I: r = [d[m] / c for m, c in s.T[i][1].items() if len(set(m)) == 3 and m in d]; assert r and np.ptp(r) < 1e-6 and abs(abs(r[0]) - 1) < 1e-6 and len(r) == len(s.T[i][1]), (s.T[i], r); out.append(r[0])
     return np.array(out)
 
@@ -44,7 +44,7 @@ def known(s, I):
 class Full:
     """W = sum of the products of one, two, three (four) cubic invariants T of the whole forces of the string (ours too; each may carry U(1) charge, the product may not) that the planes allow, and of the six-field ones with one current exchanged between the two factors: J_a = T with one leg turned by the generator a of one simple force, sum over a.  The exchange gives the invariants that are not products (the single trace of six fields).  Kept: what matters when only the fields `on` have a value (two others at most).  One strength each (1/1.4 to 1.4, either sign).  Everything follows from W: F, the hidden masses and ours"""
 
-    def __init__(s, v, on, seed=0, top=9, exchange=(2,), most=2):
+    def __init__(s, v, on, seed=0, top=9, exchange=(2,), most=2, cubic="build_m65coef.json"):
         g = s.g = Z.Group(v, v.f.roots); s.v = v; m = v.m; rep = {k: min(q.values()) for k, q in g.mem.items()}; ks = sorted(rep); s.T = []; s.up_ = {}; bare = {k for k, q in g.mem.items() if not set(q.values()) & set(on)}
         for ms in itertools.combinations_with_replacement(ks, 3):
             if sum(k in bare for k in ms) <= most and abs(g.dual @ sum(g.P[rep[k]] for k in ms) % 1 - .5).min() > .4999:
@@ -86,11 +86,11 @@ class Full:
                     if abs(w) > 1e-12: L.append((n, *mon, w))
                 out.append((n, n, 0)); n += 1
             s.cur[q, i, k] = out; return out
-        s.d = np.array([sum(m.D[rep[k]] for k in ms) for ms, _ in s.T]); s.m = np.array([sum(m.N[rep[k]] for k in ms) for ms, _ in s.T]); h = np.random.default_rng([seed, 65]); s.W = {}; s.count = {};
+        s.d = np.array([sum(m.D[rep[k]] for k in ms) for ms, _ in s.T]); s.m = np.array([sum(m.N[rep[k]] for k in ms) for ms, _ in s.T]); h = np.random.default_rng([seed, 65]); s.W = {}; s.count = {}; s.owner = {}
         for k in range(1, top // 3 + 1):
-            I = joined(Yu, k); I = I[off[I].sum(1) <= most]; o = s.d[I].sum(1) - (1 - s.m[I].sum(1))[:, :, None]; I = I[((o % 3 == 0) & (o >= 0)).all((1, 2))]; c = MAX ** h.uniform(-1, 1, len(I)) * h.choice([-1, 1], len(I)); c = known(s, I[:, 0]) if k == 1 else c; s.count[k] = [len(I), 0]
+            I = joined(Yu, k); I = I[off[I].sum(1) <= most]; o = s.d[I].sum(1) - (1 - s.m[I].sum(1))[:, :, None]; I = I[((o % 3 == 0) & (o >= 0)).all((1, 2))]; c = MAX ** h.uniform(-1, 1, len(I)) * h.choice([-1, 1], len(I)); c = known(s, I[:, 0], cubic) if k == 1 else c; s.count[k] = [len(I), 0]
             if k in exchange:
-                A, w = [], []
+                A, w, gi = [], [], []
                 for x in I.tolist():
                     for i, j in {(x[a], x[b]) for a in range(k) for b in range(a + 1, k)}:
                         rest = list(x); rest.remove(i); rest.remove(j)
@@ -98,11 +98,13 @@ class Full:
                             for l1 in legs(q, i):
                                 for l2 in legs(q, j):
                                     if i == j and l2 < l1: continue
-                                    e = MAX ** h.uniform(-1, 1) * h.choice([-1, 1]); s.count[k][1] += 1
+                                    e = MAX ** h.uniform(-1, 1) * h.choice([-1, 1]); s.count[k][1] += 1; s.owner[sum(s.count[k]) - 1] = tuple(sorted(s.T[i][0] + s.T[j][0]))
                                     for (a1, b1, g1), (a2, b2, _g) in zip(current(q, i, l1), current(q, j, l2), strict=True):
+                                        n_ = len(A)
                                         if g1: A += [(a1, b2, *rest), (b1, a2, *rest)]; w += [e * g1, e * g1]
                                         else: A.append((a1, a2, *rest)); w.append(e)
-                if A: I = np.vstack([I, np.array(A)]); c = np.r_[c, w]
+                                        gi += [sum(s.count[k]) - 1] * (len(A) - n_)
+                if A: I = np.vstack([I, np.array(A)]); c = np.r_[c, w]; s.own = np.r_[np.arange(s.count[k][0]), gi]
             s.W[k] = (I, c)
         s.n = n; s.ti, s.ta, s.tb, s.tc = (np.array([z[j] for z in L]) for j in range(4)); s.te = np.array([z[4] for z in L]); s.top = top // 3
 
@@ -177,6 +179,51 @@ class Vac(Z.Sys):
         s.zero = None; return z, e
 
 
+@functools.cache
+def table(): L = json.loads((B.HERE / "build_sixcoef.json").read_text()); return {tuple(sorted(x[:3])): float(x[3]) for x in L["three"]}, {tuple(sorted(x[:6])): float(x[6]) for x in L["six"]}
+
+
+class Str:
+    """W for the even neutral fields as the string gives it (build-sixcoef): products of three and six, nothing drawn, the six ones in units of k6.  The true values are these times k6^(-1/3)"""
+
+    def __init__(s, n, on, near):
+        s.n, O, N = n, set(on), set(near) | set(on); s.L = []
+        for k, d in zip((3, 6), table(), strict=True):
+            m = [(x, c) for x, c in d.items() if set(x) <= N and sum(a not in O for a in x) <= 2]; I, c = np.array([x for x, _ in m], int).reshape(-1, k), np.array([c for _, c in m]); s.L.append((I, c))
+
+    def grad(s, p):
+        F = np.zeros(s.n, complex)
+        for I, c in s.L:
+            for i in range(I.shape[1]): F += put_(I[:, i], c * p[np.delete(I, i, 1)].prod(1), s.n)
+        return F
+
+    def hess(s, p):
+        A = np.zeros(s.n * s.n, complex)
+        for I, c in s.L:
+            for i, j in itertools.permutations(range(I.shape[1]), 2): w = c * p[np.delete(I, (i, j), 1)].prod(1); np.add.at(A, I[:, i] * s.n + I[:, j], w)
+        return A.reshape(s.n, s.n)
+
+
+@functools.cache
+def ready_(name):
+    """the two choices: "su3" = set 9 here (50 fields), "su2" = set 18 of build-m65two (70); same top, both joins"""
+    if name == "su3": return ready("9")
+    v = _m65(2); E, h, t = json.loads((B.HERE / "build_m65two_sets.json").read_text())[18]; B.setp(v, h); v.t = tuple(t); v.g = _g(); v.h_ = v.g; return v, list(E)
+
+
+class Sol(Vac):
+    """D = 0 and F = 0 with the table"""
+
+    def __init__(s, name):
+        v, E = ready_(name); b = Q.binomials; Q.binomials = lambda *a: {}
+        try: Z.Sys.__init__(s, v, E, MAX, 0)
+        finally: Q.binomials = b
+        s.zero = None; s.ev = np.array(v.even); s.E_ = np.array(E); s.nF = len(s.ev); s.w = Str(v.n, E, v.even)
+
+    def f(s, z):
+        F = s.w.grad(s.p(z))[s.ev]; x = np.r_[z[: s.k] + 1j * z[s.k :], 1]; R = np.zeros(max(1, len(s.R)), complex); np.add.at(R, s.Rn, s.Re * x[s.Rx].conj() * x[s.Ry]); return np.r_[s.J @ abs(x[:-1]) ** 2 - s.d, F.real, F.imag, R.real, R.imag, s.tj @ z, [max(0.0, b - abs(x[i]) ** 2) for i, b in s.low]]
+
+
 class Seen(Z.Vis):
     """our extra pairs from the same W, with what the heavy bosons eat taken out exactly (string units; times the coupling at the end)"""
 
@@ -226,6 +273,151 @@ def _g(): v = _m65(3); return Z.Group(v, v.f.roots)
 
 @functools.cache
 def ready(n): v = K.m65(); E, h, t = K.sets()[int(n)]; B.setp(v, h); v.t = t; v.g = _g(); v.h_ = v.g; return v, list(E)
+
+
+def rules(name="su3"):
+    """the equations F = 0 of the table: for each field, its products and the fields that all of them share"""
+    s = Sol(name); v = s.v; on = set(s.E); print(name, "fields", s.k, "products of the fields on: of three", sum(set(x) <= on for x in s.w.L[0][0].tolist()), "of six", sum(set(x) <= on for x in s.w.L[1][0].tolist())); lab = lambda a: f"{v.lab(a)}[{int(v.g.of[a])}]"
+    for a in v.even:
+        r = []
+        for I, _ in s.w.L: L = [set(x) - {a} for x in I.tolist() if a in x and set(x) - {a} <= on]; r.append((len(L), [lab(b) for b in sorted(set.intersection(*L))] if L else []))
+        print("  ", lab(a), "" if a in on else "OFF", "three", *r[0], "| six", *r[1])
+
+
+def scale_(x): g = np.sqrt(8 * np.pi / x); return g, .0811 * g**3 * 1.8614
+
+
+@functools.cache
+def real(name, seed=0):
+    """W of three and six fields for the masses: every invariant fixed by the table where the table reaches (units of k6), the rest drawn (1/1.4 to 1.4), none with six untwisted or six t fields; prints how many"""
+    v, E = ready_(name); f = os.environ.get("CACHE"); f = f and Path(f) / f"m65three_real_{name}_{seed}.pickle"
+    if f and f.exists(): s = object.__new__(Full); s.__dict__.update(pickle.loads(f.read_bytes())); s.v, s.g = v, v.g; print("   strengths of six fields", s.note); return s  # noqa: S301
+    s = Full(v, E, seed, 6, cubic="build_sixcoef.json"); six = table()[1]; ev = set(json.loads((B.HERE / "build_m65three_even.json").read_text())); I, c = s.W[2]; own = s.own; e = np.zeros(own.max() + 1); poly = collections.defaultdict(list)
+    for i, a, b_, c_, w in zip(s.ti.tolist(), s.ta.tolist(), s.tb.tolist(), s.tc.tolist(), s.te.tolist(), strict=True):
+        if a in ev and b_ in ev and c_ in ev: poly[i].append(((a, b_, c_), w))
+    P = [collections.defaultdict(float) for _ in e]; e[own] = np.abs(c); ms_ = [None] * len(e); base = {}
+    for r, ((i, j), w, o) in enumerate(zip(I.tolist(), c.tolist(), own.tolist(), strict=True)):
+        if r < s.count[2][0]: base[o] = tuple(sorted(s.T[i][0] + s.T[j][0]))
+        for x, a in poly.get(i, []):
+            for y, b_ in poly.get(j, []): P[o][tuple(sorted(x + y))] += a * b_ * w / e[o]
+    ms_ = [base.get(o, s.owner[o] if o in s.owner else None) for o in range(len(e))]; by = collections.defaultdict(list)
+    for o, m in enumerate(ms_): by[m].append(o)
+    want = collections.defaultdict(dict)
+    for m, x in six.items(): want[tuple(sorted(int(v.g.of[a]) for a in m))][m] = x
+    kind = lambda k: "U" if len(v.g.name[k][0]) == 1 else "t" if v.g.name[k][0][1] != "'" else "w"; h = np.random.default_rng([seed, 66]); new = np.zeros(len(e)); worst = 0.0; note = C(); lost = set(want) - set(by)
+    for m, L in by.items():
+        d = MAX ** h.uniform(-1, 1, len(L)) * h.choice([-1, 1], len(L)); mon = sorted({x for o in L for x, y in P[o].items() if abs(y) > 1e-9} | set(want.get(m, {}))); k = "".join(sorted(kind(z) for z in m))
+        if k in ("UUUUUU", "tttttt"): d[:] = 0
+        if mon: A = np.array([[P[o].get(x, 0.0) for o in L] for x in mon]); y = np.array([want.get(m, {}).get(x, 0.0) for x in mon]); q = np.linalg.pinv(A, rcond=1e-9); d = q @ y + d - q @ (A @ d); worst = max(worst, float(abs(A @ d - y).max())); rk = int(np.linalg.matrix_rank(A, tol=1e-8)); note["fixed"] += rk; note["free in sets partly fixed"] += len(L) - rk
+        else: note["zero by class" if k in ("UUUUUU", "tttttt") else "drawn"] += len(L)
+        new[L] = d
+    s.W[2] = (I, c / e[own] * new[own]); s.note = f"{dict(note)}; worst miss of the table {worst:.0e}; sets of the table without invariant {len(lost)}"; print("   strengths of six fields", s.note)
+    if f: f.write_bytes(pickle.dumps({k: x for k, x in s.__dict__.items() if k not in ("v", "g", "cur", "basis")}))
+    return s
+
+
+class Real(Seen):
+    """masses with the true size: the solution in units of k6 = 1 times k6^(-1/3) at the 1/alpha of the forces"""
+
+    def spec(s, S, x, c=0):
+        g, k = scale_(x); u = g * k ** (-1 / 3) * G.scale(x)[1]; return {q: (u * np.maximum(m, 1e-30), (u * np.array(b)).tolist()) for q, (m, b) in s.out.items()}
+
+
+def own(v, q, P, N, mf):
+    """gravitino = superpartners, with the rebate P / k6 that goes with 1/alpha: (mass, 1/alpha, missing in each force, rebate)"""
+    def f(l): x = R.meeting(v, np.exp(l), 4, mf(np.exp(l)), q)[0]; return np.log(M.grav(x, N, P / scale_(x)[1])[0]) - l
+    a, b = np.log(1e2), np.log(1e14)
+    while b - a > .02: c = (a + b) / 2; a, b = (c, b) if f(c) > 0 else (a, c)
+    x, y, _ = R.meeting(v, np.exp(a), 4, mf(np.exp(a)), q); return float(np.exp(a)), x, y, P / scale_(x)[1]
+
+
+def nine(v, s, name, p):
+    """F from all the products of nine fields with strength k6^2 each and random sign, over the largest single force of six fields: 1 = as large"""
+    w = _nine(name); a, H = w.outer(w.inner(p)[0]); F9 = abs((a @ w.inner(p)[1])[s.E_]).max(); b = np.zeros(v.n); I, c = s.w.L[1]; [np.maximum.at(b, I[:, i], abs(c * p[np.delete(I, i, 1)].prod(1))) for i in range(6)]; return float(F9), float(b[s.E_].max())
+
+
+@functools.cache
+def _nine(name): v, E = ready_(name); w = Full(v, E, 0, 9, (), 1, "build_sixcoef.json"); w.W = {3: w.W[3]}; return w
+
+
+def norm(v, p): n = [v.g.name[int(k)][0] for k in v.g.of]; return [round(float(np.linalg.norm([p[a] for a in np.nonzero(p)[0] if n[a] == str(i)])), 3) for i in range(3)]
+
+
+def report(name, s, z, draws=(0,)):
+    v = s.v; N = 3 if name == "su3" else 2; p = s.p(z); a = np.nonzero(abs(p) > 1e-5)[0].tolist(); top = float(abs(p).max()); v.on, v.val, v.S = a, p[a], abs(p[a]); r = dict(on=len(a), hat=round(top, 3), extra=K.extra(v, a), whole=str(K.whole(v, a)), joins=K.Counter_(v, a), smallest=float(f"{abs(p[a]).min():.0e}"), three=float(f"{abs(sum(put_(I[:, i], c * p[np.delete(I, i, 1)].prod(1), v.n) for I, c in s.w.L[:1] for i in range(3))[s.ev]).max():.0e}"), free=2 * s.k - int((np.linalg.svd(s.jac(z))[1] > 1e-7).sum())); r["nine"] = nine(v, s, name, p); r["norm"] = norm(v, p); r["draws"] = []
+    for d in draws:
+        q = Real(v, real(name, d), p); m, mv = q.hid
+        if N == 2: m, mv = m[::2], mv[::2]
+        P = float(np.exp((np.log(np.maximum(m, 1e-30)).sum() - 2 * np.log(mv).sum()) / N)) if len(mv) == (3 if N == 3 else 4) else 0.0; o = dict(P=P, hidden=[float(f"{x:.0e}") for x in m], bosons=[round(x, 2) for x in mv], null=float(f"{q.null:.0e}"), late=[k[0] + "-" * k[1] for k, (u, _) in q.out.items() for x in u if x < 1e-10], pairs={k[0] + "-" * k[1]: [float(f"{x:.0e}") for x in u] for k, (u, _) in q.out.items()}, clean=min(q.least)[0] if q.least else 1.0, worst=[f"{x[0]:.0e} {x[1]:.0e} {x[2]}" for x in sorted(q.least)[:2]])
+        if P > 1e-20: x = own(v, q, P, N, M.GAU["gauginos 1/20"]); g, k = scale_(x[1]); o |= dict(m=x[0], x=x[1], missing=x[2], spread=round(max(x[2]) - min(x[2]), 2), rebate=x[3], true=round(top * k ** (-1 / 3), 2), floor=float(m.min() * k ** (-1 / 3) * g * G.scale(x[1])[1] / M.grav(x[1], N, x[3])[1]))
+        r["draws"].append(o)
+    return r
+
+
+def solve(name="su3", seed="0", secs="50", cap="0.84", draws="0", first="0", least="0.05", show="0", half="0.5", hold="", weak="2,2"):
+    """vacua of the table from random starts, stored with all they leave"""
+    s = Sol(name); v, E = s.v, s.E; J = [j for j in v.joins if set(j) <= set(E)]; L = [next(j for j in J if bool(v.w1[j[0], :2].any()) == z and (z or weak in v.lab(j[0]))) for z in (False, True)]; real(name, 0); _nine(name); D = json.loads(STORE.read_text()) if STORE.exists() else {}; t0, i, k = time.time(), int(first), 0; s.low = [(E.index(j[0]), (float(least) / 1.427) ** 2) for j in L]; s.low += [(i, .04) for i, a in enumerate(E) if hold and str(int(v.g.of[a])) in hold.split(",")]; tag = f"{name} {seed} {cap}" + (f" {half}" if half != "0.5" else "") + (f" held {hold}" if hold else "") + (" other join" if weak != "2,2" else "")
+    while time.time() - t0 < float(secs):
+        i += 1; z, e = s.solve(np.random.default_rng([int(seed), i]).uniform(-float(half), float(half), 2 * s.k), float(cap))
+        if e > 1e-11: continue
+        k += 1; r = report(name, s, z, tuple(map(int, draws.split(",")))); D[f"{tag} {i}"] = dict(re=z[: s.k].tolist(), im=z[s.k :].tolist(), look=r); o = r["draws"][0]
+        if int(show): print("  ", i, "on", r["on"], "hat", r["hat"], "U(1)", r["extra"], r["whole"], "three alone", r["three"], "nine/six", f"{r['nine'][0] / max(r['nine'][1], 1e-30):.1g}", "P", f"{o['P']:.0e}", "light", sum(x < 1e-9 for x in o["hidden"]), "late", len(o["late"]), *([f"m {o['m']:.0e} 1/a {o['x']} true max {o['true']} spread {o['spread']} {o['missing']} clean {o['clean']:.0e}"] if "m" in o else []), flush=True)
+    STORE.write_text(json.dumps(D)); print("   starts", i - int(first), "vacua", k)
+
+
+def tally(name="su3", seed="", best="6", x0="14.5", edge="1.96"):
+    """what fraction of the stored vacua of the table passes each condition of the margin, and the distributions"""
+    D = json.loads(STORE.read_text()); L = {k: z["look"] for k, z in D.items() if k.startswith(f"{name} {seed}".rstrip())}; n = len(L); up = scale_(float(x0))[1] ** (-1 / 3); quant = lambda a: [f"{x:.2g}" for x in np.quantile(a, [0, .1, .25, .5, .75, .9, 1])] if len(a) else []
+    print(name, "vacua", n, "; values at 1/alpha", x0, "= stored times", round(up, 3), "; largest value (0, 10, 25, 50, 75, 90, 100 %)", quant([z["hat"] * up for z in L.values()]), "; largest norm of a plane", quant([max(z["norm"]) * up for z in L.values()]), "inside the trusted", sum(max(z["norm"]) * up < float(edge) for z in L.values()), "; fields on", quant([z["on"] for z in L.values()])); ok = {k: z for k, z in L.items() if z["whole"] == "{}" and z["extra"] == 0 and max(z["norm"]) * up < float(edge) and len(z["joins"]) == 2}
+    print("   no force left over and both joins", len(ok), "; real free directions, turns included", quant([z["free"] for z in ok.values()]))
+    for d in range(max(len(z["draws"]) for z in L.values())):
+        R_ = {k: z["draws"][d] for k, z in ok.items() if len(z["draws"]) > d}; print("   draw", d, "of the masses not in the table: of", len(R_), "; hidden pairs under 1e-9:", dict(sorted(C(sum(x < 1e-9 for x in o["hidden"]) for o in R_.values()).items())), "; log10 of P", quant([np.log10(max(o["P"], 1e-99)) for o in R_.values()]), "; ours without mass", quant([len(o["late"]) for o in R_.values()])); m = {k: o for k, o in R_.items() if "m" in o and o["floor"] > 1}; a = {k for k, o in m.items() if o["spread"] <= 1}; b = {k for k, o in m.items() if 4e7 <= o["m"] <= 1e9}; c = {k for k, o in m.items() if o["clean"] > .01}
+        print("     all hidden matter above its scale", len(m), "| forces within 1", len(a), "| superpartners 4e7 to 1e9", len(b), "| no cancellation", len(c), "| forces and superpartners", len(a & b), "| all", len(a & b & c), "| separation", quant([o["spread"] for o in m.values()]), "| gravitino", quant([o["m"] for o in m.values()]), "| 1/alpha", quant([o["x"] for o in m.values()]), "| rebate", quant([o["rebate"] for o in m.values()]), "| largest true value", quant([o["true"] for o in m.values()]))
+        for k in sorted(m, key=lambda k: abs(np.log10(m[k]["m"] / 2e8)) + m[k]["spread"])[: int(best)]: o = m[k]; print("      ", k, "on", ok[k]["on"], f"m {o['m']:.1e} 1/a {o['x']} rebate {o['rebate']:.0e} spread {o['spread']} {o['missing']} true max {o['true']} floor {o['floor']:.0f} clean {o['clean']:.0e} nine/six {ok[k]['nine'][0] / max(ok[k]['nine'][1], 1e-30):.1g} late", o["late"], "hidden", o["hidden"][-4:])
+
+
+def need(name="su3", edge="1.96"):
+    """trusted vacua: the mass (true, in units of the string scale) that the hidden pairs without mass would need from products of nine or more fields for a rebate of 1e-3 and 1e-4, and the largest product of seven values times k6^2"""
+    N = 3 if name == "su3" else 2; g, k = scale_(14.5); up = k ** (-1 / 3); D = {q: z["look"] for q, z in json.loads(STORE.read_text()).items() if q.startswith(name)}; out = collections.defaultdict(list)
+    for z in D.values():
+        o = z["draws"][0]
+        if z["whole"] != "{}" or z["extra"] or max(z["norm"]) * up >= float(edge) or len(o["bosons"]) != (3 if N == 3 else 4): continue
+        m = np.array(o["hidden"]); l = m < 1e-9; n = int(l.sum())
+        if n and l.sum() < len(l) and m[~l].min() > 0: rest = np.log(m[~l] * up).sum() - 2 * np.log(np.array(o["bosons"]) * up).sum(); out[n].append([*(float(np.exp((N * np.log(P) - rest) / n)) for P in (1e-3, 1e-4)), (z["hat"] * up) ** 7 * k**2])
+    for n, r in sorted(out.items()): r = np.array(r); print(name, "pairs without mass", n, "vacua", len(r), "; mass needed for 1e-3 and 1e-4 (least, median)", [[f"{x:.1g}" for x in (r[:, i].min(), np.median(r[:, i]))] for i in (0, 1)], "; seven values of the largest field, strength k6^2 (median, most)", f"{np.median(r[:, 2]):.1g} {r[:, 2].max():.1g}", "; vacua where that is enough for 1e-4", int((r[:, 2] > r[:, 1]).sum()))
+
+
+def apart(name="su3", seed="0", ms="1e8", secs="45"):
+    """the three forces with the superpartners at a fixed mass, whatever the brake says: separation and 1/alpha, trusted vacua and the ones up to the edge"""
+    v, E = ready_(name); w = real(name, int(seed)); up = scale_(14.5)[1] ** (-1 / 3); r = collections.defaultdict(list); t0 = time.time()
+    for k, z in json.loads(STORE.read_text()).items():
+        o = z["look"]
+        if not k.startswith(name) or o["whole"] != "{}" or o["extra"] or time.time() - t0 > float(secs): continue
+        p = np.zeros(v.n, complex); p[E] = np.array(z["re"]) + 1j * np.array(z["im"]); a = np.nonzero(abs(p) > 1e-5)[0].tolist(); v.on, v.val, v.S = a, p[a], abs(p[a]); q = Real(v, w, p); x, y, _ = R.meeting(v, float(ms), 4, M.GAU["gauginos 1/20"](float(ms)), q); m = q.hid[0]; r["trusted" if max(o["norm"]) * up < 1.96 else "to the edge"].append((max(y) - min(y), x, y[1] - y[2], y[0] - (y[1] + y[2]) / 2, bool((m > 1e-3).all())))
+    for k, u in r.items(): u = np.array(u); f = lambda i, u=u: [f"{a:.3g}" for a in np.quantile(u[:, i], [0, .1, .5, .9, 1])]; print(name, k, "draw", seed, "superpartners", ms, "vacua", len(u), "; separation", f(0), "within 1:", int((u[:, 0] <= 1).sum()), "within 2:", int((u[:, 0] <= 2).sum()), "; 1/alpha", f(1), "; weak less colour", f(2), "; hypercharge less both", f(3), "; within 1 and hidden heavy", int(((u[:, 0] <= 1) & (u[:, 4] > 0)).sum()), flush=True)
+
+
+def join(name="su3", secs="12"):
+    """how often each weak join, held on, ends in a vacuum with no force and no U(1) left over; and the fields that are off in every wide one"""
+    s = Sol(name); v, E = s.v, s.E
+    for lab in ("2,2", "1,0"):
+        J = [j for j in v.joins if set(j) <= set(E)]; L = [next(j for j in J if bool(v.w1[j[0], :2].any()) == z and (z or lab in v.lab(j[0]))) for z in (False, True)]; s.low = [(E.index(j[0]), .00123) for j in L]; rng = np.random.default_rng(3); t0 = time.time(); n = c = w = 0
+        while time.time() - t0 < float(secs):
+            n += 1; z, e = s.solve(rng.uniform(-.5, .5, 2 * s.k), .84); a = np.nonzero(abs(s.p(z)) > 1e-5)[0].tolist(); c += e < 1e-11; w += e < 1e-11 and K.whole(v, a) == {} and K.extra(v, a) == 0
+        print(name, "weak join", [v.lab(x) for x in L[0]], "starts", n, "vacua", c, "clean", w)
+    up = scale_(14.5)[1] ** (-1 / 3); D = [z for k, z in json.loads(STORE.read_text()).items() if k.startswith(name) and z["look"]["whole"] == "{}" and z["look"]["extra"] == 0 and max(z["look"]["norm"]) * up < 1.96]; off = [{E[i] for i in range(len(E)) if abs(complex(z["re"][i], z["im"][i])) < 1e-5} for z in D]; print("trusted", len(D), "off in all", [v.lab(a) + f" {a}" for a in sorted(set.intersection(*off))], "; field 335 on in", sum(335 not in o for o in off), "; lightest hidden where none is under 1e-9", [min(z["look"]["draws"][0]["hidden"]) for z in D if min(z["look"]["draws"][0]["hidden"]) >= 1e-9])
+
+
+def why(name="su3", secs="15"):
+    """hidden pairs without mass when only the products of three fields are asked to give F = 0, against any values with the same fields on"""
+    s = Sol(name); v, E = s.v, s.E; w = real(name, 0); I, c = s.w.L[1]; s.w.L[1] = (I, 0 * c); rng = np.random.default_rng(0); a, b_ = C(), C(); s.low = [(E.index(x), .00123) for x in (416, 340)]; t0 = time.time()
+    while time.time() - t0 < float(secs):
+        z, e = s.solve(rng.uniform(-.5, .5, 2 * s.k), .84)
+        if e > 1e-11: continue
+        p = s.p(z); on = np.nonzero(abs(p) > 1e-5)[0]
+        if len(on) < (36 if name == "su3" else 50): continue
+        a[int((Seen(v, w, p).hid[0] < 1e-9).sum()) // (1 if name == "su3" else 2)] += 1; q = np.zeros_like(p); q[on] = rng.uniform(.2, .5, len(on)) * np.exp(2j * np.pi * rng.uniform(size=len(on))); b_[int((Seen(v, w, q).hid[0] < 1e-9).sum()) // (1 if name == "su3" else 2)] += 1
+    print(name, "hidden pairs without mass: number of vacua; F = 0 of three fields only", dict(sorted(a.items())), "; same fields on, any values", dict(sorted(b_.items())))
 
 
 def test(n="9", seed="0"):

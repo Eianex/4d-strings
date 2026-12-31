@@ -1,0 +1,14 @@
+######## btau (by hand)
+known particles              MR 5e+10: data run up m_b/m_tau at MR = 0.75 | equal at MR gives m_b(MZ) = 3.80 GeV against 2.85 : +33 %, m_b/m_tau at the Z 2.18 against 1.63 | y_t(MR) 0.55, y_b/y_t at MR needed 0.0139, y_tau/y_t 0.0186
+known particles              MR 1e+12: data run up m_b/m_tau at MR = 0.71 | equal at MR gives m_b(MZ) = 4.02 GeV against 2.85 : +41 %, m_b/m_tau at the Z 2.30 against 1.63 | y_t(MR) 0.52, y_b/y_t at MR needed 0.0138, y_tau/y_t 0.0194
+known particles              MR 2e+13: data run up m_b/m_tau at MR = 0.67 | equal at MR gives m_b(MZ) = 4.22 GeV against 2.85 : +48 %, m_b/m_tau at the Z 2.42 against 1.63 | y_t(MR) 0.50, y_b/y_t at MR needed 0.0136, y_tau/y_t 0.0202
+with the light pairs of D20  MR 5e+10: data run up m_b/m_tau at MR = 0.73 | equal at MR gives m_b(MZ) = 3.90 GeV against 2.85 : +37 %, m_b/m_tau at the Z 2.23 against 1.63 | y_t(MR) 0.53, y_b/y_t at MR needed 0.0140, y_tau/y_t 0.0191
+with the light pairs of D20  MR 1e+12: data run up m_b/m_tau at MR = 0.68 | equal at MR gives m_b(MZ) = 4.17 GeV against 2.85 : +46 %, m_b/m_tau at the Z 2.39 against 1.63 | y_t(MR) 0.50, y_b/y_t at MR needed 0.0138, y_tau/y_t 0.0202
+with the light pairs of D20  MR 2e+13: data run up m_b/m_tau at MR = 0.64 | equal at MR gives m_b(MZ) = 4.43 GeV against 2.85 : +56 %, m_b/m_tau at the Z 2.54 against 1.63 | y_t(MR) 0.47, y_b/y_t at MR needed 0.0137, y_tau/y_t 0.0213
+######## life (by hand)
+m 1e+04 GeV, life 0.1 s: coupling to (light quark)(Higgs) above 2e-13; or a four-fermion operator 1/L^2 with L below 7e+09 GeV
+m 1e+04 GeV, life 1.0 s: coupling to (light quark)(Higgs) above 6e-14; or a four-fermion operator 1/L^2 with L below 1e+10 GeV
+m 7e+05 GeV, life 0.1 s: coupling to (light quark)(Higgs) above 2e-14; or a four-fermion operator 1/L^2 with L below 1e+12 GeV
+m 7e+05 GeV, life 1.0 s: coupling to (light quark)(Higgs) above 7e-15; or a four-fermion operator 1/L^2 with L below 3e+12 GeV
+m 6e+06 GeV, life 0.1 s: coupling to (light quark)(Higgs) above 7e-15; or a four-fermion operator 1/L^2 with L below 2e+13 GeV
+m 6e+06 GeV, life 1.0 s: coupling to (light quark)(Higgs) above 2e-15; or a four-fermion operator 1/L^2 with L below 4e+13 GeV

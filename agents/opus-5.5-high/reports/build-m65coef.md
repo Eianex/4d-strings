@@ -175,3 +175,5 @@ R17820 a R17829 quedan libres.
 | M65 | sin cambios: en estudio | acoplos de tres campos exactos; vacíos pendientes de los de seis |
 | Fase de los quarks a tres campos | *cerrada en los conjuntos 18 y 3 de M65* | acoplos reales y fases libres |
 | Fase por competencia entre tres y seis campos | abierta | es lo que ocurre en los vacíos guardados; faltan tamaños |
+
+**31 de diciembre de 2026, más tarde.** El paso de la sección F está hecho en [build-sixcoef](build-sixcoef.md), para todos los productos de seis campos neutros del conjunto 18.

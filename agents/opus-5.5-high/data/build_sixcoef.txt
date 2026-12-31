@@ -1,0 +1,76 @@
+$ build_sixcoef.py control 8
+M30: vertices local, farthest from an integer 5e-15
+   fields (36, 92, 212, 415) closed 0.2559 (0.512 pi) | this program, two arrangements ['0.2562 +- 0.0007', '0.2558 +- 0.0003'] margins 0.333 0.333
+   fields (36, 92, 213, 415) closed 1.9749 (3.950 pi) | this program, two arrangements ['1.9771 +- 0.0051', '1.9746 +- 0.0023'] margins 0.333 0.333
+   fields (37, 92, 210, 415) closed 0.2559 (0.512 pi) | this program, two arrangements ['0.2562 +- 0.0007', '0.2558 +- 0.0003'] margins 0.333 0.333
+   fields (37, 92, 211, 415) closed 1.9749 (3.950 pi) | this program, two arrangements ['1.9771 +- 0.0051', '1.9746 +- 0.0023'] margins 0.333 0.333
+   fields (49, 218, 273, 332) closed 0.5328 (1.066 pi) | this program, two arrangements ['0.5329 +- 0.0010', '0.5329 +- 0.0010'] margins 0.667 0.667
+   fields (49, 218, 274, 332) closed 1.4881 (2.976 pi) | this program, two arrangements ['1.4885 +- 0.0028', '1.4885 +- 0.0028'] margins 0.667 0.667
+   fields (75, 218, 273, 332) closed 1.4881 (2.976 pi) | this program, two arrangements ['1.4885 +- 0.0028', '1.4885 +- 0.0028'] margins 0.667 0.667
+   fields (75, 218, 274, 332) closed 0.5328 (1.066 pi) | this program, two arrangements ['0.5329 +- 0.0010', '0.5329 +- 0.0010'] margins 0.667 0.667
+   seconds 7
+$ build_sixcoef.py pick 18_0_11 4
+M65: vertices local, farthest from an integer 1e-15
+products of six even fields 1287 | used by build-m65two 16364 | fields on 70
+   ['90:U2', '125:U2', '154:U2', '205:t(1,0,2)', '208:t(0,2,1)', '250:t(2,1,0)'] drawn coefficient 2.28 | in F of 205 with coefficient one 0.07 largest cubic there 0.263 | convergent arrangements 60 best margin 0.667  pieces [1, 2, 6]
+   ['90:U2', '125:U2', '154:U2', '186:t(1,0,2)', '208:t(0,2,1)', '243:t(2,1,0)'] drawn coefficient -1.4 | in F of 186 with coefficient one 0.069 largest cubic there 0.257 | convergent arrangements 60 best margin 0.667  pieces [1, 2, 6]
+   ['90:U2', '125:U2', '154:U2', '196:t(0,2,1)', '232:t(2,1,0)', '235:t(1,0,2)'] drawn coefficient 0.13 | in F of 232 with coefficient one 0.064 largest cubic there 0.24 | convergent arrangements 60 best margin 0.667  pieces [1, 2, 6]
+   ['90:U2', '125:U2', '154:U2', '181:t(2,1,0)', '223:t(1,0,2)', '259:t(0,2,1)'] drawn coefficient 2.0 | in F of 223 with coefficient one 0.063 largest cubic there 0.238 | convergent arrangements 60 best margin 0.667  pieces [1, 2, 6]
+   seconds 8
+$ build_sixcoef.py six 90,125,154,205,208,250 1500000 4
+product ['90:U2', '125:U2', '154:U2', '205:t(1,0,2)', '208:t(0,2,1)', '250:t(2,1,0)'] turn momentum [1.0, 1.0, 4.0] | convergent 60 kinds of arrangement 4
+   oo, 1: U2 U2 | 0: U2 | margin 0.667 pieces 1 | nu -1.8390 +0.0054i +- 0.0191
+   oo, 1: U2 U2 | 0: t( | margin 0.667 pieces 1 | nu -1.8573 -0.0188i +- 0.0182
+   oo, 1: U2 t( | 0: U2 | margin 0.667 pieces 1 | nu -1.8570 -0.0165i +- 0.0158
+   oo, 1: t( U2 | 0: U2 | margin 0.667 pieces 1 | nu -1.8795 -0.0007i +- 0.0252
+   seconds 13
+$ build_sixcoef.py survey survey.json
+products 1287 {'zero': 609, 'integral': 678} | different integrals 82 used 61
+     U0U1U1U1U1U2 zero | most times one field 1 | products 33 | arrangements left out, not empty 0
+     U0U1U1U1U1U2 zero | most times one field 2 | products 9 | arrangements left out, not empty 0
+     U0U1U1U1ww zero | most times one field 1 | products 3 | arrangements left out, not empty 0
+     U0U1U2U2U2U2 zero | most times one field 1 | products 33 | arrangements left out, not empty 0
+     U0U1U2U2U2U2 zero | most times one field 2 | products 9 | arrangements left out, not empty 0
+     U0U1U2ttt integral | most times one field 1 | products 432 | arrangements left out, not empty 14
+     U0U2U2U2ww zero | most times one field 1 | products 3 | arrangements left out, not empty 0
+     U0tttww integral | most times one field 1 | products 12 | arrangements left out, not empty 4
+     U0tttww zero | most times one field 1 | products 12 | arrangements left out, not empty 4
+     U0ttwww integral | most times one field 1 | products 12 | arrangements left out, not empty 0
+     U1U1U1ttt integral | most times one field 1 | products 108 | arrangements left out, not empty 0
+     U1U1U1tww integral | most times one field 1 | products 3 | arrangements left out, not empty 0
+     U2U2U2ttt integral | most times one field 1 | products 108 | arrangements left out, not empty 0
+     U2U2U2tww zero | most times one field 1 | products 3 | arrangements left out, not empty 0
+     U2U2ttww integral | most times one field 1 | products 3 | arrangements left out, not empty 0
+     tttttt zero | most times one field 1 | products 324 | arrangements left out, not empty 0
+     tttttt zero | most times one field 2 | products 162 | arrangements left out, not empty 0
+     ttttww zero | most times one field 1 | products 18 | arrangements left out, not empty 0
+   seconds 41
+$ build_sixcoef.py zeros survey.json
+zeros: {('U0U2U2U2ww', 'terms that cancel'): 3, ('U0U1U1U1ww', 'terms that cancel'): 3, ('U0tttww', 'terms that cancel'): 12, ('U0U1U2U2U2U2', 'terms that cancel'): 36, ('U0U1U2U2U2U2', 'no term at all'): 6, ('U0U1U1U1U1U2', 'terms that cancel'): 37, ('U0U1U1U1U1U2', 'no term at all'): 5, ('U2U2U2tww', 'terms that cancel'): 3, ('tttttt', 'terms that cancel'): 430, ('tttttt', 'no term at all'): 56, ('ttttww', 'terms that cancel'): 18}
+   seconds 5
+$ build_sixcoef.py write survey.json numbers.json
+integrals of size 0 : 10 | weighted mean of |nu| 0.0259 +- 0.0168 against 0.0 | farthest in its own errors 0.9
+integrals of size 1 : 33 | weighted mean of |nu| 1.8646 +- 0.0069 against 1.8614 | farthest in its own errors 1.7
+integrals of size 2 : 10 | weighted mean of |nu| 3.7332 +- 0.0072 against 3.7227 | farthest in its own errors 2.1
+integrals of size 3 : 4 | weighted mean of |nu| 5.6034 +- 0.036 against 5.5841 | farthest in its own errors 1.4
+integrals of size 6 : 4 | weighted mean of |nu| 11.1671 +- 0.0207 against 11.1682 | farthest in its own errors 0.6
+two arrangements of the same product: {('equal', 'U0tttww'): 12, ('equal', 'U0U1U2ttt'): 432, ('equal', 'U2U2U2ttt'): 108, ('equal', 'U1U1U1ttt'): 108, ('equal', 'U1U1U1tww'): 3, ('equal', 'U0ttwww'): 12, ('equal', 'U2U2ttww'): 3}
+products by kind and size {('U0U1U1U1U1U2', 0): 42, ('U0U1U1U1ww', 0): 3, ('U0U1U2U2U2U2', 0): 42, ('U0U1U2ttt', 0): 72, ('U0U1U2ttt', 1): 288, ('U0U1U2ttt', 2): 72, ('U0U2U2U2ww', 0): 3, ('U0tttww', 0): 12, ('U0tttww', 1): 6, ('U0tttww', 3): 6, ('U0ttwww', 6): 12, ('U1U1U1ttt', 0): 18, ('U1U1U1ttt', 1): 72, ('U1U1U1ttt', 2): 18, ('U1U1U1tww', 1): 3, ('U2U2U2ttt', 0): 18, ('U2U2U2ttt', 1): 72, ('U2U2U2ttt', 2): 18, ('U2U2U2tww', 0): 3, ('U2U2ttww', 3): 3, ('tttttt', 0): 486, ('ttttww', 0): 18}
+loops of names closed / open 792 0
+gauge identities, three fields: 8964 failures 0
+gauge identities, six fields: 2352 failures 0
+   control, one sign changed : failures 6
+   control, one size 1 put to 2 : failures 6
+   control, one product removed : failures 6
+written build_sixcoef.json three 1224 six 570
+   seconds 4
+$ build_sixcoef.py compare
+three-field signs of this table against build_m65coef.json: equal 828 of 1224 | the same up to names True
+1/alpha 14.5 g 1.317 | computed coefficient of a product of size 1, 2, 3, 6 in the unit of build-m65two [0.344, 0.689, 1.033, 2.067]
+1/alpha 20.0 g 1.121 | computed coefficient of a product of size 1, 2, 3, 6 in the unit of build-m65two [0.213, 0.425, 0.638, 1.276]
+draw 0 | drawn sizes: median, rms 1.02 1.24 | drawn but exactly zero 717 of 1287 | computed rms at 14.5 0.36 | stored vacua 14 : share of the six-field F from products that vanish, median 0.42 | computed over drawn six-field F, least median most [0.07, 0.31, 0.96]
+draw 1 | drawn sizes: median, rms 1.03 1.33 | drawn but exactly zero 717 of 1287 | computed rms at 14.5 0.36 | stored vacua 20 : share of the six-field F from products that vanish, median 0.58 | computed over drawn six-field F, least median most [0.02, 0.36, 3.26]
+draw 2 | drawn sizes: median, rms 0.94 1.26 | drawn but exactly zero 717 of 1287 | computed rms at 14.5 0.36 | stored vacua 23 : share of the six-field F from products that vanish, median 0.73 | computed over drawn six-field F, least median most [0.0, 0.25, 1.26]
+   seconds 19
+$ build_sixcoef.py numbers survey.json numbers.json   (integral: nu, error)
+   0: -1.876 0.018; 1: -1.865 0.024; 3: +3.714 0.023; 5: -3.718 0.028; 6: -1.882 0.060; 7: +1.784 0.316; 8: -1.726 0.080; 9: -3.784 0.030; 10: +3.757 0.030; 12: +1.822 0.098; 13: +1.869 0.081; 14: -1.873 0.059; 15: -1.726 0.093; 16: +3.723 0.022; 17: +3.748 0.015; 19: -1.868 0.036; 20: +1.842 0.110; 21: +1.863 0.037; 23: +0.035 0.094; 24: +0.049 0.088; 26: +0.021 0.036; 27: -0.019 0.036; 29: -1.878 0.022; 30: +1.867 0.020; 31: -1.846 0.018; 33: -0.052 0.095; 34: +0.019 0.048; 36: +1.885 0.072; 37: -1.814 0.043; 38: +1.702 0.230; 39: +3.737 0.028; 40: -3.718 0.024; 42: -1.814 0.066; 43: -1.890 0.037; 62: -5.556 0.064; 63: -5.589 0.074; 65: +11.163 0.033; 67: +11.142 0.042; 68: +11.190 0.063; 70: +11.187 0.041; 71: -1.913 0.042; 73: -1.872 0.044; 74: +1.861 0.058; 75: +1.892 0.035; 76: -1.683 0.166; 77: -1.908 0.127; 78: -1.955 0.115; 45: +0.051 0.057; 46: +0.011 0.056; 48: +1.867 0.059; 49: -1.840 0.043; 50: +1.856 0.041; 51: -3.733 0.023; 52: -3.716 0.019; 55: +1.860 0.070; 56: +1.884 0.068; 57: -1.883 0.082; 59: +0.067 0.071; 60: -0.011 0.048; 79: +5.590 0.081; 80: -5.685 0.071

@@ -5,6 +5,8 @@
 
 # build-const: ¿qué cuerda tiene una constante cuando F = 0?
 
+> **Ampliado ([build-longweak](build-longweak.md), 31 de diciembre de 2026).** La regla «un solo producto especial deja la constante en cero» (R17652) tiene ahora su razón: queda siempre una dirección libre (R17960). Con dos productos de peso distinto la constante es A xⁿ (1 − n₁/n₂) (R17961).
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17651 a R17658 y R17673 a R17677, solo propuestas. Un autor, un programa, sin lector. Programa: [build_const.py](../scripts/build_const.py). Salida: [build_const.txt](../data/build_const.txt). Usa `build_quiet.py` y `build_sixthree.py` de la rama `build-planefam` (@ 20d182e5; para M69, @ 82813a8f). Sigue a [build-brake](build-brake.md) y [build-lift](build-lift.md).
 
 ## 1. Una página para el propietario

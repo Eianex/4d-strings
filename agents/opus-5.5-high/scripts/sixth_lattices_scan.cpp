@@ -88,11 +88,15 @@ int main(int argc, char** argv) {
   off.assign(1, 0); for (int c : C) off.push_back(off.back() + T[c].n); N = off.back();
   int nw; f >> nw; W.resize(nw); for (auto& w : W) { w.first.resize(nc); for (int& x : w.first) f >> x; f >> w.second; }
   if (!f) { fprintf(stderr, "tables\n"); return 1; }
-  VI V(nc); long cnt = 0, hit = 0, c_notop = 0, c_top = 0, c_cut = 0, c_sol = 0, c_all = 0, c_free = 0, c_h = 0; double KMAX = argc > 2 ? atof(argv[2]) : 11. / 3; long CAP = argc > 3 ? atol(argv[3]) : 0; bool FREE = argc > 4 && string(argv[4]) != "no"; int NCOL = argc > 5 ? atoi(argv[5]) : 1; bool NOTOP = argc > 6;
+  VI V(nc); long c_pure = 0, cnt = 0, hit = 0, c_notop = 0, c_top = 0, c_cut = 0, c_sol = 0, c_all = 0, c_free = 0, c_h = 0; double KMAX = argc > 2 ? atof(argv[2]) : 11. / 3; long CAP = argc > 3 ? atol(argv[3]) : 0; bool FREE = argc > 4 && string(argv[4]) != "no"; int NCOL = argc > 5 ? atoi(argv[5]) : 1; bool NOTOP = argc > 6;
   while (true) {
-    for (int& x : V) if (!(cin >> x)) { fprintf(stderr, "shifts %ld\nchoices (colour at 0, weak) with three net Q: %ld, with a cubic term Q T D %ld, search cut %ld\nwith a hypercharge up to KMAX %ld; hypercharges %ld, with free directions %ld, isolated with H_u %ld, and a cubic up mass %ld\n", cnt, c_notop + c_top, c_top, c_cut, c_sol, c_all, c_free, c_h, hit); return 0; }
+    for (int& x : V) if (!(cin >> x)) { if (getenv("PURE")) fprintf(stderr, "with a whole block and no matter in it %ld\n", c_pure); fprintf(stderr, "shifts %ld\nchoices (colour at 0, weak) with three net Q: %ld, with a cubic term Q T D %ld, search cut %ld\nwith a hypercharge up to KMAX %ld; hypercharges %ld, with free directions %ld, isolated with H_u %ld, and a cubic up mass %ld\n", cnt, c_notop + c_top, c_top, c_cut, c_sol, c_all, c_free, c_h, hit); return 0; }
     cnt++;
     auto ch = chirals(V);
+    static const char* PURE = getenv("PURE");                             // environment: positions (e.g. 1234); keep V only if one of these blocks is felt by no field
+    if (PURE) { bool ok = false; for (const char* z = PURE; *z && !ok; z++) { int b = *z - '0'; bool free = !T[C[b]].l[V[b]].f.empty(); size_t rk = 0; for (auto& g : T[C[b]].l[V[b]].f) rk += g.s.size(); free = free && T[C[b]].l[V[b]].f.size() == 1 && (int)rk == T[C[b]].n;
+        for (size_t x = 0; x < ch.size() && free; x++) for (int y = off[b]; y < off[b + 1]; y++) free = free && !ch[x].p[y]; ok = free; }
+      if (!ok) continue; c_pure++; }
     if (cnt % 20000 == 0) { fprintf(stderr, "%ld top %ld sol %ld out %ld cut %ld\n", cnt, c_top, c_sol, hit, c_cut); fflush(stdout); }
     for (int i = 0; i < NCOL && i < nc; i++) for (size_t u = 0; u < T[C[i]].l[V[i]].f.size(); u++) { auto& c = T[C[i]].l[V[i]].f[u]; if (c.nm != "A2") continue;
       vector<int> c0(ch.size()), c1(ch.size());

@@ -1,6 +1,145 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, decimosexta entrada): tres menos uno menos uno, y dos metales que deberían caer igual
+## Lo último (31 de diciembre, decimoséptima entrada): una idea bonita se examina con dos quarks, y un dónut que fija el volumen
+
+**En una frase.** La regla que deja un solo quark pesado ya se puede suspender con números medidos: una de sus dos versiones suspende y la otra sigue viva. Y hemos construido una cuerda sin mando del volumen, *pero suena unas 85 veces demasiado fuerte.*
+
+### 1. De dónde sale la masa de un quark
+
+Un quark pesa porque toca al campo de Higgs. La cuenta es una multiplicación:
+
+> masa = acoplo × valor del Higgs
+
+El **acoplo** es un número: cuánto se agarra ese quark al Higgs. El top se agarra mucho y el up casi nada.
+
+**Los acoplos cambian con la energía.** Medidos en choques cada vez más violentos, dan números distintos. Nuestra cuerda dice cuánto valen a energías enormes. Para comparar con lo medido hay que *bajarlos* hasta la nuestra. Las ecuaciones que lo hacen son conocidas.
+
+### 2. El examen: dos quarks y un solo número libre
+
+La vez pasada contamos una regla: 3 − 1 − 1 = 1, un solo quark pesado. Esa regla da también el acoplo del top en la cuerda: √2 = 1,41 veces la intensidad de nuestras fuerzas.
+
+En estas cuerdas hay **dos** Higgs, uno para el top y otro para el bottom. Sus valores se reparten un total conocido, 174 GeV. *(Un GeV es más o menos la masa de un protón.)* Cómo se lo reparten no lo sabemos. Es el único número libre.
+
+La versión más sencilla dice que top y bottom nacen con *el mismo* acoplo. Entonces:
+
+1. elegimos el reparto para que el bottom pese lo que pesa, 4,2 GeV;
+2. ya no queda nada que elegir;
+3. miramos cuánto pesa el top.
+
+**Sale entre 190 y 202 GeV. Pesa 172,6.** Contando todos los errores, nunca baja de 186. *Esa versión queda descartada.*
+
+**La otra versión.** El bottom nace más tarde, con un acoplo entre 50 y 100 veces menor. Ahora el reparto lo fija la masa del Higgs, 125 GeV. El resultado depende de cuánto pesen las **supercompañeras,** las parejas de las partículas conocidas que predice la supersimetría y que nadie ha visto:
+
+| Las supercompañeras pesan | El top sale |
+|---:|---:|
+| 3000 GeV | 193 |
+| 100.000 GeV | 183 |
+| 1.000.000 GeV | 180 |
+| 100.000.000 GeV | 176 |
+| 1000 millones de GeV | 174 |
+
+*Cuanto más pesan ellas, más se acerca el top a su valor.* La regla pide que pasen de un millón de GeV. El mayor acelerador llega a unos 14.000: explicaría por qué no las vemos. **Pero también dice cómo tumbarla:** si aparecieran cerca de los aceleradores, la regla estaría mal.
+
+### 3. Por qué acertar el top no basta
+
+Imagina un valle. Sueltas una bola desde lo alto de una ladera, o desde media ladera: acaba casi en el mismo sitio. *Ver la bola abajo no te dice desde dónde la soltaste.*
+
+Con el top pasa lo mismo. Con las supercompañeras en 100 millones de GeV, estos son los acoplos de salida, en veces la intensidad de nuestras fuerzas:
+
+| Sale con | Llega a |
+|---:|---:|
+| 0,7 | 167 GeV |
+| 1 | 174 GeV |
+| 1,41 (la regla) | 176 GeV |
+| 2 | 180 GeV |
+
+El acoplo de salida se multiplica por casi tres, y la masa solo cambia un 8 %. **El top dice que el acoplo de salida era grande. No dice que fuera 1,41.** Por eso hace falta el bottom: es el segundo testigo.
+
+![Masa del top según el acoplo de salida](progress/build-topbottom.png)
+
+*(Calculado por código, con un solo autor. Los 1,41 son una estimación.)*
+
+### 4. La cuerda M64, apartada
+
+M64 era la cuerda donde vivía la regla con la buena proporción de fuerzas. Tiene dos problemas, y no se curan.
+
+**Le falta quien sujete el dilatón.** El dilatón es *el mando del volumen de todas las fuerzas.* Para sujetarlo pensábamos en una fuerza escondida. Una partícula puede pesar por su cuenta solo si se junta con otra de cargas **contrarias en todo:** en nuestras fuerzas y en la escondida. En M64, algunas partículas con carga escondida llevan también carga de electrón, y su contraria completa no existe. Si la fuerza escondida se conserva, *quedan electrones de más sin masa,* y esos no existen en la naturaleza.
+
+**Sus fuerzas no se juntan.** A energías enormes, las tres fuerzas deberían valer lo mismo. En M64 no llegan a encontrarse.
+
+*La regla sigue; hay que buscarle otra casa.*
+
+### 5. ¿Y si el volumen no tuviera mando?
+
+Esta es la idea nueva. En vez de sujetar el mando, *quitarlo.*
+
+En una cuerda, la intensidad de las fuerzas se comporta como la **forma de un dónut plano.** Un dónut plano se hace con una baldosa: se pegan sus lados opuestos. Si la baldosa cambia de forma, cambia la intensidad.
+
+Ahora gira la baldosa un tercio de vuelta, 120 grados:
+
+1. una cuadrada no encaja consigo misma: a ella le va el cuarto de vuelta;
+2. una alargada, tampoco;
+3. la que forma una red de triángulos iguales, **sí.**
+
+Si exigimos que nada cambie al girar un tercio, *solo vale una forma, y por tanto una sola intensidad.* El mando ha desaparecido, porque no hay nada que mover.
+
+**Hemos construido una cuerda así, y trae una sorpresa.** En una cuerda cerrada sobre sí misma, una cierta carga total tiene que sumar cero:
+
+> 9 puntos especiales × (−1/3) = −3
+
+Hay que compensar con +3. Y una pila de tres hojas, con **tres familias** de una sola mano, da justo +3. *Cuadra exactamente, y no sobra sitio para otra.*
+
+**Qué falla.** La intensidad que sale es la que es. Usamos un número que crece cuando la fuerza se debilita: en nuestro mundo, a energías altas, vale unos 25; aquí vale 0,29.
+
+> 25 ÷ 0,29 = unas 85 veces demasiado intensa
+
+Con fuerzas así no habría átomos como los nuestros. *(Un argumento físico, con cuentas exactas a mano.)*
+
+**La variante floja.** Hay otro sitio de esa cuerda donde las fuerzas pueden ser débiles. Al estudiarlo nos hemos llevado una lección: *es nuestra cuerda de siempre escrita en otro idioma.* Y en ese idioma el mando del volumen vuelve, disfrazado de tamaño. El 3 había quitado un mando, pero no el nuestro.
+
+### 6. Tres familias contando puntos quietos
+
+¿Por qué hay tres copias de cada partícula: electrón, muón y tau? Nadie lo sabe. En esa cuerda sale un 3 que se puede contar.
+
+Toma un dónut hecho con la baldosa de triángulos y gíralo un tercio de vuelta. Casi todos sus puntos se mueven. **Tres se quedan quietos.** Las familias nacen en puntos quietos.
+
+1. Hay dos dónuts así: 3 × 3 = 9 sitios. *Nueve familias.*
+2. Ponemos un campo a lo largo del primer dónut. En dos de cada tres sitios la partícula se vuelve demasiado pesada.
+3. Quedan 9 ÷ 3 = **3.** Son los tres puntos quietos del dónut que no hemos tocado.
+
+Hemos probado las 59.049 maneras de poner ese campo, y salen tres en 58.860. Las otras 189 también se cuentan a mano: 3 × 3 × 21 = 189.
+
+**¿Es la razón de las tres familias? No.** Hay que elegir antes un punto de partida, y solo uno de cada 200 da familias. *Es una razón para «tres en vez de nueve», no para «tres en vez de ninguna».* Además, esta cuerda no puede ser la nuestra: cuando separa el color de la fuerza débil le aparecen partículas con trozos de carga que nadie ha visto.
+
+### 7. Sin supercompañeras: un aviso que era demasiado fuerte
+
+Un **taquión** es la señal de que un vacío se cae, como un lápiz sobre su punta. La vez pasada vimos 115 cuerdas de una clase, todas con taquión, y sonó a ley. **Lo corregimos: es probable, no una ley.**
+
+Hemos aprendido a contar cuántos taquiones *esperar.* Hace falta una flecha de un largo exacto, longitud × longitud = 5/3, en la red de las cargas. En esa clase se esperan casi ocho por cuerda. *Si lo normal es tener ocho, que ninguna de las 115 se libre no es raro.* No hace falta inventar una ley.
+
+En otra clase se esperan unos cuatro. Hemos mirado 3728 casos:
+
+- 63 se libran del taquión;
+- 31 tienen tres familias con las cargas buenas;
+- **ninguno las dos cosas.**
+
+Con otra elección de la hipercarga hay 9 sin taquión y con tres familias, pero con partículas sueltas de carga rara, como 1/4. *De momento, seguimos trabajando con cuerdas supersimétricas.* No porque sea obligatorio: porque ninguna de las otras lo reúne todo.
+
+### 8. El charm, a medias
+
+Los tres rodeos que necesitaba el quark charm pueden darse a la vez, en una cuerda que llamamos S2. Top y charm salen del mismo Higgs. *Pero queda un número suelto,* y con él el charm puede pesar lo que uno quiera. Una teoría que admite cualquier respuesta no ha respondido.
+
+### 9. ¿Cuánto hay que creerse?
+
+- **El examen del top y el bottom:** calculado por código con ecuaciones publicadas. Un solo autor. *Nadie más lo ha leído.*
+- **La cuerda sin mando:** cuentas a mano, comprobadas por código. Que dentro vivan esas partículas es un argumento físico.
+- **Las tres familias por puntos quietos:** contado a mano y por código, y coinciden. Que este tipo de giro da tres ya se sabía.
+- **Que algo de esto sea nuestro mundo:** no. *Ningún número medido sale todavía.*
+- **Lo que nos llevamos:** una regla que sabe cómo puede fallar, y una lección: *quitar el mando del volumen es posible, pero entonces el volumen no lo eliges tú.*
+
+**Para leer más.** El top que olvida su punto de partida: [hep-ph/9309293](https://arxiv.org/abs/hep-ph/9309293). La carga −1/3 de esos puntos: [arXiv:1602.08638](https://arxiv.org/abs/1602.08638). Tres familias con este tipo de giro: [arXiv:1311.4687](https://arxiv.org/abs/1311.4687).
+
+## 31 de diciembre (decimosexta entrada): tres menos uno menos uno, y dos metales que deberían caer igual
 
 **En una frase.** Hemos encontrado una cuerda donde un solo quark pesa mucho, por una razón que se cuenta con los dedos, y hemos descubierto qué tiene que tener la siguiente: *algo que sujete al compañero de la gravedad.* No es nuestro mundo.
 
@@ -67,7 +206,7 @@ La cuenta 3 − 1 − 1 = 1 no menciona a las compañeras, y la hemos comprobado
 Piensa en un lápiz de pie sobre la punta. Está en equilibrio, pero cualquier soplo lo tira. En física, un **taquión** es la señal de eso: una partícula cuya masa al cuadrado sale negativa. *No es algo que corra más que la luz: avisa de que el vacío está sobre la punta y se cae.*
 
 - Con una copia de las fuerzas, de 660 casos con tres familias quedan **18 sin taquión.** Pero su proporción es 17/3, la mala.
-- Con dos copias, la proporción es 5/3, la buena. Pero los 115 casos **tienen todos taquión.**
+- Con dos copias, la proporción es 5/3, la buena. Pero los 115 casos **tienen todos taquión.** *(Corregido después: es lo probable, no una ley; está en la entrada decimoséptima.)*
 
 *De momento no se puede tener todo.* Solo hemos mirado dos listas de cuerdas; fuera de ellas no sabemos.
 

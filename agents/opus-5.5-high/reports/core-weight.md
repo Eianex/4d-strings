@@ -5,6 +5,8 @@
 
 # core-weight: ¿puede «mano + protón → 4» ser la frase principal?
 
+> **Nota del 31 de diciembre de 2026, integración 92.** Registrado como R14980 a R14986. Programa repetido, misma salida. R14981 entra como heurístico, la etiqueta más débil de las dos que propone.
+
 ## Una página para el propietario
 
 **No. Es un buen argumento, no una demostración.** Las cuentas de core-nobind están bien; lo que no estaba dicho es que daban por hecho el paso principal.

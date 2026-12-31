@@ -7,6 +7,8 @@
 
 # core-joining: segunda lectura de los choques
 
+> **Nota del 31 de diciembre de 2026, integración 92.** Registrado como R14940 a R14949, *solo como posible recambio futuro de la premisa 3*; la ley no lo usa. Programa repetido, misma salida. R14941 y R14945 entran como heurístico, por debajo de lo propuesto.
+
 ## Una página para el propietario
 
 **La pregunta.** core-observer decía: el punto donde se unen dos cuerdas pesa 3 − 3 × coste, por la relatividad, y 1 + coste, por la gravedad. Igualando, coste = 1/2. ¿Aguanta?

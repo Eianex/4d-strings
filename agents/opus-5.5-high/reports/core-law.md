@@ -5,6 +5,10 @@
 
 # core-law: la ley 26 → 10 → 4 en un solo texto
 
+> **Nota del 31 de diciembre de 2026, integración 92.** Tercera edición, registrada como R14792 y R14793. R14780 pasa a sustituida por R14792 y R14784 por R14968. Programa repetido, misma salida. core-review14, core-nobind y core-weight están ya integrados. R14792 entra como heurístico: descansa en veredictos.
+
+> **Nota del 31 de diciembre de 2026, integración 91** *(sobre la segunda edición)*. Registrado como R14780 a R14791. R14780 y R14781 entraron como heurístico: la primera descansa en veredictos y la segunda en R14606, que sigue en conjetura. El desajuste sobre «linealmente» que se señaló entonces está resuelto en 1.4.
+
 ## Una página para el propietario
 
 **La ley, en cuatro líneas.**

@@ -5,6 +5,8 @@
 
 # core-nobind: ¿puede una fuerza débil hacer un protón en más de 4 dimensiones?
 
+> **Nota del 31 de diciembre de 2026, integración 92.** Registrado como R14920 a R14929. Programa repetido, misma salida. **CORRECCIÓN, por delante de todo el texto ([core-weight](core-weight.md), control de Astra, suyo):** que los quarks se puedan separar por encima de D = 4 está *puesto a mano*, no deducido. «La respuesta: no» y «el color no crece» necesitan «si lejos no aparece otra fuerza». El camino es una **estimación**; no es la frase principal. R14921, R14922, R14924 y R14927 entran con el enunciado corregido. No se cambian R14860 ni R14865 a «teorema».
+
 ## Una página para el propietario
 
 **La respuesta: no, en el modelo.** Y la razón cabe en tres pasos.

@@ -7,6 +7,8 @@
 
 # core-observer: ¿hace falta que la superficie sea igual para todos los observadores?
 
+> **Nota del 31 de diciembre de 2026, integración 92.** Registrado como R14880 a R14888, *solo como posible recambio futuro de la premisa 3*; la ley no lo usa. Programa repetido, misma salida. **CORRECCIÓN ([core-joining](core-joining.md), objeciones de Astra, suyas):** con el gravitón solo no se elige si los dos lados cuestan menos de 1, porque a = 1/4 pasa; O6 se retira; 3/2 por lado es una hipótesis. R14884 y R14887 entran como conjetura; R14883 y R14885, como heurístico.
+
 ## Una página para el propietario
 
 **La pregunta.** Poníamos a mano que la superficie de la cuerda se ve igual desde cualquier observador en movimiento. Eso nadie lo ha visto. Lo que sí se ve: *las partículas y sus choques cumplen la relatividad.* ¿Basta con eso?

@@ -5,6 +5,8 @@
 
 # core-lightroad: el camino corto al 4
 
+> **Nota del 31 de diciembre de 2026, integración 92.** Cerrado como **estimación** ([core-weight](core-weight.md), R14986). Falta una hipótesis: por encima de 4, un color débil en la cuerda ni confina lejos ni da peso a los quarks. **CORRECCIONES:** «en los impares no hay mano» → «un quark casi a la velocidad de la luz no tiene mano» (R14963); O1, «dos polarizaciones que se convierten una en otra al girar alrededor del rayo» (R14964); P1, «local, con un solo tiempo»; la cota Rⁿ < 50 va dentro del cruce; el «9 %» son los términos de masa de los quarks (R14928).
+
 > **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14860 a R14869. Programa repetido, misma salida. **Segundo camino, a medias:** la mano es exacta y el protón, una estimación. Se está atacando (`core-nobind`). No es la frase principal y no sustituye a la prueba de [core-law](core-law.md).
 
 ## Una página para el propietario

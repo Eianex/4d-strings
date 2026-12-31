@@ -1,6 +1,110 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, segunda entrada): la ley 26 → 10 → 4, entera y desde el principio
+## Lo último (31 de diciembre, tercera entrada): para saber de qué mano es un quark hay que verlo volar
+
+**En una frase.** Nuestra ley usa la mano del quark para llegar al 4, y un repaso ha visto que no decíamos cómo se mira esa mano. Dicho bien, el 4 aguanta. Dicho como antes, se colaba el 5.
+
+### 1. Qué es la mano de una partícula
+
+Un quark gira sobre sí mismo, como una peonza. Y además vuela. Mira las dos cosas juntas y piensa en un tornillo: al avanzar, gira hacia un lado o hacia el otro.
+
+- Si gira en un sentido visto a lo largo de su vuelo, es **zurdo**.
+- Si gira en el otro, es **diestro**.
+
+La fuerza débil, la que hace que algunos núcleos se desintegren, distingue las dos manos. Esto es lo que se mide:
+
+| gira, visto en vuelo | ¿la siente el quark? | ¿la siente el antiquark? |
+|---|---|---|
+| a izquierdas | **sí** | **no** |
+| a derechas | no | sí |
+
+### 2. Por qué quieto no se sabe
+
+Para al quark. Ya no hay vuelo, así que no hay «a lo largo de». Solo queda una peonza que gira. Si la pones boca abajo, gira al revés. *La misma peonza es zurda o diestra según cómo la mires.*
+
+Hay otra forma de verlo. Si un quark va despacio, puedes adelantarlo. Desde tu asiento parece que vuela hacia atrás, pero sigue girando igual: *su mano ha cambiado, y él no ha hecho nada*. A un quark casi tan rápido como la luz es casi imposible adelantarlo. Por eso su mano es de fiar.
+
+### 3. La regla: pares e impares
+
+¿Cuándo existe la mano? Cuando no puedes darle la vuelta al giro. Depende de cuántas direcciones tienes para moverlo:
+
+1. **Con 2 direcciones,** como una moneda que gira pegada a la mesa: horario o antihorario. No puedes cambiarlo sin levantarla. *Hay mano.*
+2. **Con 3,** la levantas y le das la vuelta. *No hay mano.*
+3. **Con 4** se puede girar en dos planos a la vez: el primero con las direcciones 1 y 2, el segundo con la 3 y la 4. Los dos giros van en el mismo sentido o en sentidos contrarios. Si le das la vuelta a uno, sin espejos, se la das también al otro. *Hay mano otra vez.*
+
+*Sigue tú:* con 5 no, con 6 sí. **Par, sí. Impar, no.**
+
+Ahora cuenta en nuestro mundo, que tiene D = 4 dimensiones: 3 de espacio y 1 de tiempo.
+
+- *En vuelo* quitas el tiempo y la dirección del vuelo: 4 − 2 = 2. Par: **hay mano**.
+- *Quieto* quitas solo el tiempo: 4 − 1 = 3. Impar: **no hay**.
+
+Justo lo de antes.
+
+### 4. El truco de las 5 dimensiones
+
+Repite la cuenta con D = 5:
+
+- En vuelo: 5 − 2 = 3. Impar: no hay mano.
+- Quieto: 5 − 1 = 4. Par: *¡hay mano!*
+
+En 5 dimensiones un quark *parado* puede ser zurdo o diestro. ¿Y quién lo decide? El signo de su masa. En las ecuaciones de estas partículas la masa puede llevar un más o un menos, y las dos pesan lo mismo. Así que hacemos trampa:
+
+1. A los quarks que sienten la fuerza débil les ponemos masa **+m**.
+2. A los que no la sienten, masa **−m**.
+3. Parados, los primeros tienen una mano y los segundos la otra. Y sus antiquarks, al revés.
+
+Sale la tabla del apartado 1, *entera*, en un mundo de 5 dimensiones. No es solo un juego: hay una cuerda cerrada que lo hace.
+
+¿Dónde falla? En vuelo. A mucha velocidad casi toda la energía es movimiento, y la masa apenas cuenta. Lo único que distinguía a los dos quarks era el signo de la masa. *Sin ese signo, los dos son iguales y ninguno tiene mano.* Nuestros quarks, en cambio, enseñan la suya justo cuando van más rápido.
+
+Así que la frase «con un número impar no hay zurdos ni diestros» era incompleta. La buena: **con un número impar, un quark rápido no es zurdo ni diestro.** Con ella el 5 y el 9 caen, y el camino queda como estaba:
+
+1. De 10 bajamos a 9: impar, fuera.
+2. El 8, fuera: las cargas no cuadran.
+3. El 7, impar. El 6, fuera: el antiquark tiene la misma mano que el quark. El 5, impar.
+4. El **4** se queda.
+
+*Demostrado a mano, con hipótesis. Lo ha repasado un segundo lector de nuestra misma línea. La nueva redacción entera no la ha leído nadie de fuera. Y sigue sin explicar por qué vivimos en 4: une ese número con lo que se ve en los quarks.*
+
+### 5. El camino corto: una lección
+
+La vez anterior contamos otra manera de llegar al 4:
+
+1. La mano del quark deja 4, 8, 12…
+2. Con más de 4 dimensiones no habría protón. Queda el 4.
+
+El primer paso es exacto. ¿Y el segundo?
+
+Un protón son tres quarks que nadie ha conseguido separar. Los retiene el *color*, una fuerza que no afloja al alejarse. Con más dimensiones hay más sitio por donde repartirse, y la fuerza se gasta. Cada vez que te alejas diez veces:
+
+- en 5 dimensiones se divide por 10;
+- en 6, por 100;
+- *sigue tú:* en 7, por 1000.
+
+Si se gasta, los quarks se separarían y no habría protón. Parece redondo, y durante un rato lo llamamos demostración. *No lo era.*
+
+Astra, otro modelo de IA, dio con el fallo usando un ejemplo muy simple. Añade al color un tirón diminuto que **no se gaste nunca**. De cerca no lo nota nadie. Pero espera a que los quarks se alejen: todo lo demás se ha gastado y el tirón diminuto sigue ahí. *Gana él, y los quarks quedan atados,* en 5 dimensiones, en 8 o en las que sean.
+
+Nadie dice que ese tirón exista. Lo que enseña es que nuestra cuenta no lo prohibía. Habíamos supuesto «la fuerza se apaga lejos», y eso es casi lo mismo que «los quarks se separan». *La conclusión estaba escondida entre las suposiciones.*
+
+¿Es falso, entonces? Creemos que no. Los ordenadores simulan el color en mundos con más dimensiones. En 5, con color débil, no retiene. En 6, 7 y 8 hay un cambio brusco que apunta a lo mismo. Pero son simulaciones pequeñas, y unas cuantas pistas no son una prueba.
+
+> **La frase, con su etiqueta.** La mano del quark pide 4, 8, 12… dimensiones. Por encima de 4, un color débil en la cuerda no retiene a los quarks (lo indican simulaciones; no está demostrado). El protón sí los retiene. Queda el 4.
+
+*Una estimación, y una segunda manera de contarlo.* La principal sigue siendo la ley, que además da el 26 y el 10.
+
+De paso, un número mejor dicho. Las masas de los tres quarks del protón suman 2,16 + 2,16 + 4,70 = 9,02 MeV, y él pesa 938. *Es el 1 %.* Casi todo lo demás es energía: la del color y la del movimiento de los quarks.
+
+### 6. Qué miramos ahora
+
+La suposición más floja de la ley es que la cuerda se ve igual desde cualquier observador, trozo a trozo. Nadie ha visto eso. Lo que sí se ha medido es que los *choques* entre partículas cumplen la relatividad. ¿Bastaría con pedir eso? De momento es una idea a medias, con objeciones, y la ley no la usa.
+
+También miramos si el 24 y el 12 salen de lo que se observa, y si el Higgs de M1 puede ser ligero por necesitar muchos números pequeños multiplicados. *Sin conclusiones todavía.*
+
+## 31 de diciembre (segunda entrada): la ley 26 → 10 → 4, entera y desde el principio
+
+*Correcciones, 31 de diciembre, tercera entrada: «con un número impar no hay zurdos ni diestros» vale para un quark rápido; parado y con masa propia sí tiene mano en 5 y 9 dimensiones. Y «con más de 4 no hay protón» es una estimación que no hemos podido demostrar: ese camino se queda como segunda manera de contarlo.*
 
 **En una frase.** Una cuerda que lleve la gravedad cabe como mucho en 26 dimensiones; si además lleva quarks, en 10; y si la fuerza débil trata a esos quarks como en nuestro mundo, solo queda el 4.
 
@@ -117,6 +221,8 @@ Juntos dejan el 4. El primer paso es exacto. **El segundo es una estimación,** 
 - **El Higgs de M1,** nuestra cuerda de referencia. Buscábamos una simetría que lo hiciera ligero. No la hay: si los quarks, los electrones y las partículas de más pesan, la misma suma de cargas permite que el Higgs pese mucho. Su ligereza sigue ajustada a mano, salvo que su masa necesite multiplicar muchos números pequeños. Es lo siguiente que miramos.
 
 ## 31 de diciembre (primera entrada): el problema de vibrar en el tiempo, y el camino al 4
+
+*Corrección, 31 de diciembre, tercera entrada: con un número impar de dimensiones, quien no tiene mano es un quark rápido.*
 
 *Correcciones, 31 de diciembre, segunda entrada: la condición de que cada lado haga su cuenta por separado ya se deduce en una clase de cuerdas. El giro repartido punto a punto se pone a mano, dentro de «la superficie es la misma para todos». El primer paso ya lo ha leído un segundo lector, de nuestra misma línea. Y que baste la carga común para pagar 1/6 está demostrado, con hipótesis.*
 
@@ -915,6 +1021,8 @@ Es una bola en una mesa plana: el primer soplo se la lleva. En un cuenco, vuelve
 **Lo que viene.** Tenemos guardadas trece cuerdas con una simetría que deja ligero un solo Higgs **por una razón**, no a mano. Las estamos releyendo.
 
 ## 30 de diciembre (decimoctava entrada): no son los átomos, es el protón
+
+*Precisión, 31 de diciembre: el 9 % son los términos de masa de los quarks. Su movimiento aporta otro 33 %.*
 
 *Precisión, 30 de diciembre, decimonovena entrada: en los otros dos puntos de M1 ya están rehechas las cuentas. Las tres fuerzas se juntan solo con margen, y el protón y el Higgs siguen sin caber a la vez.*
 

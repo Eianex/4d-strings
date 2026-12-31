@@ -5,6 +5,8 @@
 
 # core-review14: segunda lectura de las mitades exactas
 
+> **Nota del 31 de diciembre de 2026, integración 92.** Registrado como R14960 a R14970. Programa repetido, misma salida. R14965 entra como heurístico: el teorema de la antipartícula se cita de memoria. Sus correcciones están en la tercera edición de [core-law](core-law.md).
+
 ## Una página para el propietario
 
 **Veredicto.** Nada se cae del todo. Una frase nuestra es falsa como está escrita, y tiene arreglo corto.

@@ -7,6 +7,8 @@
 
 # core-local: ¿por qué el giro vive punto a punto en la cuerda?
 
+> **Nota del 31 de diciembre de 2026, integración 92.** R14525 tiene ya un ejemplo explícito: contenido 8, coste 1/3 (R14881).
+
 > **Nota del 31 de diciembre de 2026, integración 91.** **PRECISIÓN (R14625):** en D = 4, con solo vibraciones físicas, el argumento del gravitón está vacío. Lo sostiene cerrar la cuerda con un giro pequeño, que supone poder girar un trozo (R14626). El empujón es una hipótesis aparte (R14627).
 
 > **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14520 a R14529. Programa repetido, misma salida. La pregunta de la sección 9 la responde `core-timelike2` (R14720), con hipótesis y a la espera de un segundo lector.

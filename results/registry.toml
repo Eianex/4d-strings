@@ -81354,7 +81354,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15201", "R15187", "R15241", "R15161", "R15163", "R15126", "R13001", "R14963", "R15320", "R15405", "R15421", "R15502", "R15506", "R15587", "R15861", "R15780", "R15840", "R15882", "R15940", "R15944"]
-assumptions = ["VERDICT; replaces the third edition (R14792, kept whole in core-law3.md) since integration 96. Until then it was a conditional draft", "the count depends on how the sentences are grouped: 12 rows against 17, imposed 9 against 15", "UPDATED while integrating with section 5 of core-lasttwo: condition 10 (no second conserved turn) moves from imposed to deduced; the report said thirteen and ten", "weakest steps: core-review18 2.1 (list of operators), core-lasttwo 1.2 step 1 (invertible collision matrix) and 2.2 step 4 (what sits at the joining does not depend on q)", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: the draft read whole by a second reader of the same line holds with changes of words (R15327), now applied with those of core-review20, core-four66 and core-balance: core-law4.md, clean edition. Still 12 rows, nine imposed; Astra has not read step 1. Its F3 now says 'every quark has a mass and colour stays whole' instead of equal numbers", "2026-12-31, integration 95: Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 95: condition 9 is now only the relativity of collisions, with any mass and in any D; that gravity pulls every string by its momentum is deduced (R15421). None of the twelve conditions is measured where the law uses it (R15420)", "2026-12-31, integration 96: IN FORCE. Condition 13 is now a sentence about collisions (R15587), condition 2 asks a regular soft pull and condition 4 that discards leave X alone (R15500, R15502). Still twelve, nine imposed, three extrapolated, zero measured where used", "2026-12-31, integration 96: Astra (another model) read the first version of core-repair1, sections 1, 2.3, 3.2 and 4, and wrote part of the proofs; nobody of another model has read the final wording, nor the whole law", "2026-12-31, integration 96: at one loop without supersymmetry condition 3 fails (R15465): the law is read at lowest order, except the charge sums of condition 13", "2026-12-31, integration 96: the Lean file CoreLaw.lean is untouched and its hypotheses are no longer word by word those of this edition", "2026-12-31, integration 97: words of F1 to F4, of condition 13 and of the page corrected (core-law.md, section 13); the count stays 12 = 9 + 3", "2026-12-31, integration 97: read whole by a second reader of the SAME line, with no counterexample found (R15767); no other model has read the whole law", "2026-12-31, integration 97: the Lean file follows this edition (R15720); six of its hypotheses are steps by hand", "2026-12-31, integration 97: the 1/6 stays out: an optional consequence of supersymmetry (R15670)", "2026-12-31, integration 98: CORRECTED SENTENCES (core-law section 14): row 1 drops \"oriented\"; row 2 exchanges the regular pull for covariant factorisation at the generic complex pole and adds that the strength can be lowered to zero with the same D, N and b (imposed, not proved); row 4 adds the vacuum of the rest; row 7 \"massless\"; row 11 says sums of pieces and one speed", "2026-12-31, integration 98: count again: 12 = 9 imposed + 3 extrapolated, 24 pieces (21 imposed, 3 extrapolated) against 21 before: rows 2, 4 and 11 ASK FOR MORE", "2026-12-31, integration 98: step 1 read line by line by a second reader of the same line (R15780, R15840, R15880, R15945); nobody of another model has read the whole law"]
+assumptions = ["2026-12-31, integration 98: 'no 8' is conditional: Astra, reading core-proof @ 47eb633e (not integrated yet), finds that one step in D = 8 is an estimate and not an inequality, as long as no scalar shifts", "2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "VERDICT; replaces the third edition (R14792, kept whole in core-law3.md) since integration 96. Until then it was a conditional draft", "the count depends on how the sentences are grouped: 12 rows against 17, imposed 9 against 15", "UPDATED while integrating with section 5 of core-lasttwo: condition 10 (no second conserved turn) moves from imposed to deduced; the report said thirteen and ten", "weakest steps: core-review18 2.1 (list of operators), core-lasttwo 1.2 step 1 (invertible collision matrix) and 2.2 step 4 (what sits at the joining does not depend on q)", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: the draft read whole by a second reader of the same line holds with changes of words (R15327), now applied with those of core-review20, core-four66 and core-balance: core-law4.md, clean edition. Still 12 rows, nine imposed; Astra has not read step 1. Its F3 now says 'every quark has a mass and colour stays whole' instead of equal numbers", "2026-12-31, integration 95: Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 95: condition 9 is now only the relativity of collisions, with any mass and in any D; that gravity pulls every string by its momentum is deduced (R15421). None of the twelve conditions is measured where the law uses it (R15420)", "2026-12-31, integration 96: IN FORCE. Condition 13 is now a sentence about collisions (R15587), condition 2 asks a regular soft pull and condition 4 that discards leave X alone (R15500, R15502). Still twelve, nine imposed, three extrapolated, zero measured where used", "2026-12-31, integration 96: Astra (another model) read the first version of core-repair1, sections 1, 2.3, 3.2 and 4, and wrote part of the proofs; nobody of another model has read the final wording, nor the whole law", "2026-12-31, integration 96: at one loop without supersymmetry condition 3 fails (R15465): the law is read at lowest order, except the charge sums of condition 13", "2026-12-31, integration 96: the Lean file CoreLaw.lean is untouched and its hypotheses are no longer word by word those of this edition", "2026-12-31, integration 97: words of F1 to F4, of condition 13 and of the page corrected (core-law.md, section 13); the count stays 12 = 9 + 3", "2026-12-31, integration 97: read whole by a second reader of the SAME line, with no counterexample found (R15767); no other model has read the whole law", "2026-12-31, integration 97: the Lean file follows this edition (R15720); six of its hypotheses are steps by hand", "2026-12-31, integration 97: the 1/6 stays out: an optional consequence of supersymmetry (R15670)", "2026-12-31, integration 98: CORRECTED SENTENCES (core-law section 14): row 1 drops \"oriented\"; row 2 exchanges the regular pull for covariant factorisation at the generic complex pole and adds that the strength can be lowered to zero with the same D, N and b (imposed, not proved); row 4 adds the vacuum of the rest; row 7 \"massless\"; row 11 says sums of pieces and one speed", "2026-12-31, integration 98: count again: 12 = 9 imposed + 3 extrapolated, 24 pieces (21 imposed, 3 extrapolated) against 21 before: rows 2, 4 and 11 ASK FOR MORE", "2026-12-31, integration 98: step 1 read line by line by a second reader of the same line (R15780, R15840, R15880, R15945); nobody of another model has read the whole law"]
 evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review19.md", "agents/opus-5.5-high/reports/core-review20.md", "agents/opus-5.5-high/reports/core-balance.md", "agents/opus-5.5-high/reports/core-measured.md", "agents/opus-5.5-high/reports/core-repair1.md", "agents/opus-5.5-high/reports/core-review22.md", "tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-rows.md", "agents/opus-5.5-high/reports/core-review25.md", "agents/opus-5.5-high/reports/core-regular.md", "agents/opus-5.5-high/reports/core-review26.md", "agents/opus-5.5-high/reports/core-realforce.md", "agents/opus-5.5-high/reports/core-review27.md"]
 
 [[result]]
@@ -83266,7 +83266,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15582"]
-assumptions = ["the soft theorem is quoted from memory", "second reader of core-thirteen, same line and same model: not an outside review", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["2026-12-31, integration 98: 'no 8' is conditional: Astra, reading core-proof @ 47eb633e (not integrated yet), finds that one step in D = 8 is an estimate and not an inequality, as long as no scalar shifts", "the soft theorem is quoted from memory", "second reader of core-thirteen, same line and same model: not an outside review", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
 evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-review22.md", "agents/opus-5.5-high/scripts/core_review22.py", "agents/opus-5.5-high/data/core_review22.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84350,7 +84350,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15082", "R15183", "R15241", "R15500", "R15501", "R15502", "R15503", "R15504", "R15505", "R15506"]
-assumptions = ["by reading: another proof could use less", "lines 5 to 21 read as a chain by a second reader of the same line (R15880); line 4 uses rows 3, 4, 5 and 11 (R15840)", "one author, by hand, no reader"]
+assumptions = ["2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "by reading: another proof could use less", "lines 5 to 21 read as a chain by a second reader of the same line (R15880); line 4 uses rows 3, 4, 5 and 11 (R15840)", "one author, by hand, no reader"]
 evidence = ["agents/opus-5.5-high/reports/core-rows.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84422,7 +84422,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15200", "R15780", "R15785"]
-assumptions = ["VERDICT", "the report said 21 pieces to 20 if R15782 held in general; it does not. After the other reports of integration 98 the pieces are 24 (R15853, R15882, R15927)", "one author, by hand, no reader"]
+assumptions = ["2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "VERDICT", "the report said 21 pieces to 20 if R15782 held in general; it does not. After the other reports of integration 98 the pieces are 24 (R15853, R15882, R15927)", "one author, by hand, no reader"]
 evidence = ["agents/opus-5.5-high/reports/core-rows.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84602,7 +84602,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["the theorem is literature (arXiv:1403.4742, whole text read, its step 2 not redone); the match with the rows is by hand", "from the circle to the line, for separated energies, is a hypothesis", "second reader of the same line and model as the author: not an outside review"]
+assumptions = ["2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "the theorem is literature (arXiv:1403.4742, whole text read, its step 2 not redone); the match with the rows is by hand", "from the circle to the line, for separated energies, is a hypothesis", "second reader of the same line and model as the author: not an outside review"]
 evidence = ["agents/opus-5.5-high/reports/core-review25.md", "agents/opus-5.5-high/scripts/core_review25.py", "agents/opus-5.5-high/data/core_review25.txt", "agents/opus-5.5-high/reports/core-review25-derivation.md", "arXiv:1403.4742", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84638,7 +84638,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15502"]
-assumptions = ["a control, not independent of R15502", "by hand", "second reader of the same line and model as the author: not an outside review"]
+assumptions = ["2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "a control, not independent of R15502", "by hand", "second reader of the same line and model as the author: not an outside review"]
 evidence = ["agents/opus-5.5-high/reports/core-review25.md", "agents/opus-5.5-high/scripts/core_review25.py", "agents/opus-5.5-high/data/core_review25.txt", "agents/opus-5.5-high/reports/core-review25-derivation.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84686,7 +84686,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15200", "R15840", "R15841", "R15842", "R15843", "R15844", "R15845"]
-assumptions = ["VERDICT", "second reader of the same line and model as the author: not an outside review"]
+assumptions = ["2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "VERDICT", "second reader of the same line and model as the author: not an outside review"]
 evidence = ["agents/opus-5.5-high/reports/core-review25.md", "agents/opus-5.5-high/scripts/core_review25.py", "agents/opus-5.5-high/data/core_review25.txt", "agents/opus-5.5-high/reports/core-review25-derivation.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84758,7 +84758,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15850", "R15851"]
-assumptions = ["VERDICT", "the report counts 20 to 22 pieces; the law after integration 98 has 24", "second reader of the same line and model as the author: not an outside review"]
+assumptions = ["2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "VERDICT", "the report counts 20 to 22 pieces; the law after integration 98 has 24", "second reader of the same line and model as the author: not an outside review"]
 evidence = ["agents/opus-5.5-high/reports/core-review25.md", "agents/opus-5.5-high/scripts/core_review25.py", "agents/opus-5.5-high/data/core_review25.txt", "agents/opus-5.5-high/reports/core-review25-derivation.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84866,7 +84866,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15780", "R15840", "R15502", "R15881", "R15882", "R15883", "R15884", "R15885"]
-assumptions = ["not blind: the table of 21 lines had been seen", "not redone: several gravitons, mixed symmetry in D >= 6 and line 4", "second reader of the same line and model as the author: not an outside review"]
+assumptions = ["2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "not blind: the table of 21 lines had been seen", "not redone: several gravitons, mixed symmetry in D >= 6 and line 4", "second reader of the same line and model as the author: not an outside review"]
 evidence = ["agents/opus-5.5-high/reports/core-review26.md", "agents/opus-5.5-high/scripts/core_review26.py", "agents/opus-5.5-high/data/core_review26.txt", "agents/opus-5.5-high/reports/core-review26-derivation.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84890,7 +84890,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15840"]
-assumptions = ["now one more clause of row 4, IMPOSED; no string is known that fails it", "OPEN QUESTION: a surface with finitely many states below each energy in all physical strings and infinitely many in its own vacuum", "second reader of the same line and model as the author: not an outside review"]
+assumptions = ["2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "now one more clause of row 4, IMPOSED; no string is known that fails it", "OPEN QUESTION: a surface with finitely many states below each energy in all physical strings and infinitely many in its own vacuum", "second reader of the same line and model as the author: not an outside review"]
 evidence = ["agents/opus-5.5-high/reports/core-review26.md", "agents/opus-5.5-high/scripts/core_review26.py", "agents/opus-5.5-high/data/core_review26.txt", "agents/opus-5.5-high/reports/core-review26-derivation.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -85096,7 +85096,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15941", "R15260", "R15161"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "second reader of the same line and model as the author: not an outside review"]
+assumptions = ["2026-12-31, integration 98: 'no 8' is conditional: Astra, reading core-proof @ 47eb633e (not integrated yet), finds that one step in D = 8 is an estimate and not an inequality, as long as no scalar shifts", "ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "second reader of the same line and model as the author: not an outside review"]
 evidence = ["agents/opus-5.5-high/reports/core-review27.md", "agents/opus-5.5-high/reports/core-review27-derivation.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -85216,7 +85216,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15200", "R16001", "R16002", "R16003", "R16004"]
-assumptions = ["VERDICT; replaces R15927 and amends R15920", "whoever read row 2 as 'we look only at lowest order' must count one more piece", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+assumptions = ["2026-12-31, integration 98: OPEN JOINT, core-proof @ 47eb633e (not integrated yet): rows 4 and 5 count states on the circle and the step to the algebra of the interior uses an infinite line, which no row states; one more sentence is proposed, its place is being decided, and Astra finds it not enough alone", "VERDICT; replaces R15927 and amends R15920", "whoever read row 2 as 'we look only at lowest order' must count one more piece", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
 evidence = ["agents/opus-5.5-high/reports/core-review28.md", "notes/e6-transposition-331.md"]
 
 [[result]]

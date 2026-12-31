@@ -776,3 +776,7 @@
 ~relevopremisa|gravedadpasos|sería otra prueba de los dos lados
 ~ochochoque|cadenaentera|sería otra prueba de la fila del 8
 ~m1higgslargo|m1higgsregla|cuenta lo que la regla deja abierto
+~unasola|ley4|segundo selector, apartado
+~trescostes|ley16|la misma conclusión por otro camino
+~trescostes|costemateria|la misma lista de costes
+~leylados|relevopremisa|usa los lados de 24 y 12

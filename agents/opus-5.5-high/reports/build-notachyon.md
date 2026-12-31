@@ -160,6 +160,8 @@ Mejorar una condición empeora la otra. Los umbrales de la cuerda no están incl
 - La cancelación de D usa la parte de Cartan; la de F no aplica sin supersimetría y el potencial de los escalares no está calculado.
 - A mitad del encargo otro agente borró por error la carpeta temporal común. *No se ha perdido nada:* todo estaba en la rama y las listas se han vuelto a generar.
 
+**Corrección (31 de diciembre de 2026, de [build-n138](build-n138.md), apartado 2.6).** La cancelación de D en N138 usaba el signo contrario al esperado en el término del U(1) anómalo: R17440 debe quedar como «open». Y los tres SU(3) ocultos de N138 solo encierran si sus campos de más se hacen pesados. La lista de profundidad 28 ya está completa, y en ella el escalar que falta aquí sí existe.
+
 ## 5. Fichas propuestas (títulos en inglés)
 
 | ID | Título | Estado |

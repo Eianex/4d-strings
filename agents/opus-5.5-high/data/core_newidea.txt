@@ -1,0 +1,16 @@
+D | ways with sides 24+24, 24+12, 12+12 | second term (R^2) present?
+4 | 2 1 1 | False
+5 | 3 2 1 | True
+6 | 3 2 1 | True
+7 | 3 2 1 | True
+explicit triple, D >= 5: K(a,b,c) = -1
+  E(e,e,c) = 1  E(a,b,c) = 0
+transverse directions n | values of e_ik e_jk d_i d_j h over patterns of the wave
+2 (D = 4) ['0']
+3 (D = 5) ['-2', '1']
+4 (D = 6) ['-2', '2']
+5 (D = 7) ['-2', '3']
+6 (D = 8) ['-2', '4']
+7 (D = 9) ['-2', '5']
+8 (D = 10) ['-2', '6']
+9 (D = 11) ['-2', '7']

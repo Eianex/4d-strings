@@ -1,0 +1,31 @@
+Loop: identity gets w^-2 = 1 with w = exp(2 pi i Delta/24): Delta = [-12, 0, 12]
+6 + 6, massless helicities: {'2': 1, '3/2': 2, '1': 1, '1/2': 2, '0': 4, '-1/2': 2, '-1': 1, '-3/2': 2, '-2': 1}
+6 + 6, bosons = fermions and spin matches sign, all level pairs up to 10 : True
+6 + 6, positive SO(3) multiplets in all level pairs (0,0 = with circle momentum): True
+6 + 6, one side alone fills SO(3) at level: {0: False, 1: True, 2: False, 3: True, 4: True, 5: True, 6: True, 7: True, 8: True, 9: True, 10: True}
+
+Least (cost, content), own spin on the colour side / not there:
+  weak: ['2/9', '16/3'] / ['49/264', '49/11']
+  weak+Y: ['25/96', '25/4'] / ['2/9', '16/3']
+  colour: ['25/72', '25/3'] / ['19/60', '38/5']
+  colour+weak+Y: ['121/280', '363/35'] / ['49/120', '49/5']
+
+Both costs below 1. m = 6 - 4(a+b) = levels in the joining besides the graviton partner:
+  3 + 3: m = 5, 2(a+b) whole: False, light in the same field: no, no colour
+  15 + 3: m = 3, 2(a+b) whole: False, light in the same field: own spin on the big side = 3/4, colour fits
+  6 + 6: m = 4, 2(a+b) whole: True, light in the same field: no, no colour
+  18 + 6: m = 2, 2(a+b) whole: True, light in the same field: own spin on the big side = 1/2, colour fits
+  9 + 9: m = 3, 2(a+b) whole: False, light in the same field: no, colour fits
+  12 + 12: m = 2, 2(a+b) whole: True, light in the same field: yes, colour fits
+  kept by loop + joining weight + whole powers + colour, no use of light: ['18 + 6', '12 + 12']
+
+Hand of the antiparticle. CRT reflects one direction and conjugates.
+  D = 3: fast none, at rest same
+  D = 4: fast opposite, at rest none
+  D = 5: fast none, at rest opposite
+  D = 6: fast same, at rest none
+  D = 7: fast none, at rest same
+  D = 8: fast opposite, at rest none
+  D = 9: fast none, at rest opposite
+  D = 10: fast same, at rest none
+  D = 11: fast none, at rest same

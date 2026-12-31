@@ -6,6 +6,9 @@
    the same marks and the same splitting.
 3. Exact numbers of the four lines: sides, ceilings, room of colour in even D, the 12 + 12 corner.
 
+31 Dec 2026, integration 95: rows 2, 3, 4, 7, 9, 12, 13 and F3, F4 follow core-review19,
+core-review20, core-balance and core-measured; the hand now also uses row 9.
+
 Run: python agents/opus-5.5-high/scripts/core_law4.py   (less than a second)
 """
 
@@ -17,24 +20,24 @@ DEDUCED = "deduced (R15241), not a condition"  # core-lasttwo, 31 Dec 2026
 # name -> (mark, number of separate pieces the row holds)
 NEW = {
     "1 closed and oriented": (IMPOSED, 2),
-    "2 weak": (IMPOSED, 1),
-    "3 flat, constant, one time, no walls": (EXTRA, 1),
-    "4 small part apart, separate energies, one vacuum": (IMPOSED, 3),
+    "2 weak; collisions with poles only": (IMPOSED, 2),
+    "3 flat, constant, one time and one space at least, no walls": (EXTRA, 1),
+    "4 small part apart, finitely many states below each energy": (IMPOSED, 2),
     "5 positive probabilities": (IMPOSED, 1),
     "6 antiparticles: local, positive energy": (EXTRA, 1),
-    "7 gravity is a vibration": (IMPOSED, 1),
+    "7 gravity is a vibration of that same string": (IMPOSED, 1),
     "8 forces and quarks are vibrations": (IMPOSED, 1),
-    "9 relativity of collisions; gravity pulls every string by its momentum": (EXTRA, 1),
+    "9 collisions obey relativity, any mass and any D": (EXTRA, 1),
     "10 gravity reads no second conserved turn": (DEDUCED, 1),
     "11 one fast observer: sum of local pieces, length = push": (IMPOSED, 4),
-    "12 strings join at a point, one rule, no mark": (IMPOSED, 3),
-    "13 charge sums close (one loop)": (IMPOSED, 1),
+    "12 three strings join at a point, no mark": (IMPOSED, 2),
+    "13 charge sums close (one loop), curvature too": (IMPOSED, 1),
 }
 FACTS = {
     "F1 quarks have spin 1/2": OBS,
     "F2 four boxes of fast quarks": OBS,
-    "F3 SU(3), SU(2), equal count, only 3 and 3bar": OBS,
-    "F4 quarks and W light against the string": EXTRA,
+    "F3 SU(3), SU(2), every quark has mass, colour whole, only 3 and 3bar": OBS,
+    "F4 quarks and W light, not massless, against the string": EXTRA,
 }
 # third edition: name -> (mark, pieces, fate)
 OLD = {
@@ -63,7 +66,7 @@ LEMMAS = {
     "sides": ["1", "2", "3", "4", "5", "7", "9", "10", "11", "12"],
     "ceiling 26": ["sides"],
     "ceiling 10": ["sides", "8", "F1"],
-    "hand": ["3", "F2"],
+    "hand": ["3", "9", "F2"],  # core-review19: relativity also here
     "odd": ["hand"],
     "2, 6, 10": ["hand", "6"],
     "colour not on 12": ["sides", "8", "12", "F3"],

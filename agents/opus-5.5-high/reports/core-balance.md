@@ -5,6 +5,8 @@
 
 # core-balance: ¿hace falta decir «tantos quarks como antiquarks zurdos»?
 
+> **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15400 a R15407. Programa repetido, misma salida. *R15405 y R15407 entran como heurísticos:* a mano. Las palabras de F3 y F4 están en [core-law4](core-law4.md). La hipótesis `HBalance` de Lean no cambia.
+
 ## Una página para el propietario
 
 **La pregunta.** En 4 dimensiones las cuentas obligan a que haya tantos quarks zurdos como antiquarks zurdos. En 8 lo poníamos como dato. ¿Se puede deducir?

@@ -7,6 +7,8 @@
 
 # core-four66: ¿aguantan los choques del 6 + 6?
 
+> **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15360 a R15366. Programa repetido, misma salida. *R15363 entra como heurístico:* descansa en R15362, la extensión a cuerdas pesadas, que es a mano. `core-review21` la está leyendo; sin conclusiones. La unión en un punto sigue impuesta.
+
 ## Una página para el propietario
 
 **La pregunta.** Había una cuerda sobre el papel con sitio 6 en cada lado. Sus vibraciones cuadraban, pero nadie había mirado sus choques. ¿Es una teoría honesta fuera de la ley?

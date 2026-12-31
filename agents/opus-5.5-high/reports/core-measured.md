@@ -7,6 +7,8 @@
 
 # core-measured: ¿qué premisas de la ley están medidas?
 
+> **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15420 a R15426. Programa repetido, misma salida. *R15421 entra como heurístico:* el teorema es conocido, pero se ha leído solo el resumen y el paso a cuerdas pesadas es a mano. R15425 y R15426, órdenes de magnitud, también. Los cinco cambios de la sección 7 están en [core-law4](core-law4.md).
+
 ## Una página para el propietario
 
 **La pregunta.** La ley se apoya en un hecho físico: la gravedad tira igual de todo, primero de la masa y después del giro. ¿Está medido?

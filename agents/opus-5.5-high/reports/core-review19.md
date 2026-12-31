@@ -7,6 +7,8 @@
 
 # core-review19: el borrador entero, leído como enemigo
 
+> **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15320 a R15327. Programa repetido, misma salida. *R15320 a R15323 entran como heurísticos, por debajo de lo propuesto:* son a mano y descansan en R15241, R15081 y R15180. Los siete cambios de palabras están en [core-law4](core-law4.md). La objeción que queda en la sección 4 tiene respuesta: la igualdad sale de que todos los quarks pesan (R15405, [core-balance](core-balance.md)). Astra ha leído después el mecanismo del paso 1 y pide escribir unas juntas; la nota está en core-law4.
+
 ## Una página para el propietario
 
 **La pregunta.** Las piezas del borrador se habían leído una a una. ¿Aguanta la cadena entera usando *solo* las 12 condiciones escritas?

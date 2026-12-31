@@ -780,3 +780,6 @@
 ~trescostes|ley16|la misma conclusión por otro camino
 ~trescostes|costemateria|la misma lista de costes
 ~leylados|relevopremisa|usa los lados de 24 y 12
+~leymaquina|relevopremisa|usa sus frases como hipótesis
+~seisseis|restadoce|el ejemplo de 6 + 6
+~quarkspesan|ley4|el dato que quita el 8

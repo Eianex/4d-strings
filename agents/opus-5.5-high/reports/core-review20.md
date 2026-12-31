@@ -5,6 +5,8 @@
 
 # core-review20: ¿dice Lean lo mismo que la ley?
 
+> **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15380 a R15387. Programa repetido, misma salida. *R15382, R15384, R15385 y R15387 entran como heurísticos:* a mano o por lectura. `CoreLaw.lean` compilado otra vez, en local, un archivo. Las palabras de la sección 4 están en [core-law4](core-law4.md), salvo F3, que lleva las de [core-balance](core-balance.md), más recientes.
+
 ## Una página para el propietario
 
 **La pregunta.** Una máquina comprobó que once frases llevan al 4. ¿Son esas once frases *las de la ley*?

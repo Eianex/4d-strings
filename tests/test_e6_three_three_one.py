@@ -11717,3 +11717,80 @@ def test_r16670_r16967_integration_103() -> None:
     pairs = text("core_pairs61.txt")
     after = pairs.split("Qb 26.0 111.0 parity 1", 1)[1]
     assert after.lstrip().startswith("product of W (14,")
+
+
+def test_r16977_r17239_integration_104() -> None:
+    """Integration 104: order-three currents, the 3 that adds matter, triplet families, S."""
+    import math
+    from fractions import Fraction as Fr
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # one current of order N along k directions: weight k(N - k)/(2N); norm D(3 - D)/3
+    def weight(k: int, n: int) -> Fr:
+        return Fr(k * (n - k), 2 * n)
+
+    assert [weight(k, 3) for k in range(1, 5)] == [Fr(1, 3), Fr(1, 3), 0, Fr(-2, 3)]
+    assert max(k for k in range(1, 9) if weight(k, 3) >= 0) == 3
+    assert weight(4, 4) == 0 and weight(5, 4) < 0
+    assert [Fr(d * (3 - d), 3) for d in (3, 4)] == [0, Fr(-4, 3)]
+    cubic = text("build_cubic.txt")
+    assert "order 3: spin 4/3; k = 1..6: 1/3 1/3 0 -2/3 -5/3 -3" in cubic
+    assert "order 3, D = 3: 0 | order 3, D = 4: -4/3" in cubic
+
+    # first new state of two coloured fields: M = g M_P / sqrt 6, alpha = 1/25
+    g = math.sqrt(4 * math.pi / 25)
+    assert math.isclose(g * 2.435e18 / math.sqrt(6), 7.0e17, rel_tol=0.01)
+    assert "(9.755782397,)" in text("build_mix.txt")
+    assert round(6 / 9.755782397, 3) == 0.615
+
+    # the 3 adds matter of one hand: 306 fields; it removes one gravitino, 182 bosons
+    three = text("build_three.txt")
+    assert "level 0: helicity {'1/2': 306, '0': 612, '-1/2': 306}" in three
+    assert "level 0: helicity {'3/2': 1, '1': 182," in three
+    assert "level 1/3: spin {'1': 1152, '1/2': 21618, '0': 39780} states 86472" in three
+    assert 1152 * 3 + 21618 * 2 + 39780 == 86472
+
+    # literal union of the two 3 + 1: ten-dimensional colour, never whole charges below k_3 = 3
+    one31 = text("build_one31.txt")
+    assert "('F', 0, (3, 3, 3, 3, 3)) 10" in one31
+    assert "('separates', True, 'Q + u + e = 0'): 162" in one31
+    assert "('separates', True, 'Q + u + e = 0'): 18" in one31
+
+    # masses of a family triplet: antisymmetric (0, m, m); S_i h_j - (2/3)(h.S) delta_ij
+    assert math.isclose(6.503854931 / 9.755782397, 2 / 3, rel_tol=1e-8)
+    parallel = sorted(abs(x) for x in (1 - 2 / 3, -2 / 3, -2 / 3))
+    assert math.isclose(parallel[1] / parallel[0], 2) and parallel[1] == parallel[2]
+    assert "sizes {9.7558: 216, 6.5039: 216, 3.2519: 108}" in text("build_heavyone.txt")
+    assert "V_cb between 0.0728 and 0.1937" in text("build_triplet.txt")
+
+    # charm asks S / M_P; without S the neutrino comes out about three times too light
+    steps = text("build_steps.txt")
+    for y_c, n, s in ((0.00136 - 0.00021, 3.983, 4.05e-4), (0.00136 + 0.00021, 3.161, 7.00e-4)):
+        assert math.isclose(y_c / (n * g), s, rel_tol=0.01)  # y_c = N g S / M_P
+    assert "a. S/M_P from the charm: 4.05e-04 to 7.00e-04" in steps
+    assert "m_nu = N g^2 v^3/(M_P m_c) = ['1.5e-02', '1.8e-02'] eV" in steps
+    assert 2.7 < 0.050 / 0.018 < 0.050 / 0.015 < 3.4
+
+    # planes as families: all clean, and hypercharge too large
+    planes = text("build_planefam.txt")
+    assert "in the classes t, w, tw, ttw: 6588 of 6588" in planes
+    assert "in the classes t, w, tw, ttw: 2118 of 6144" in planes
+    assert "offsets (0, 1, 2) : one Higgs [1. 0. 0.]" in planes
+    assert "offsets (0, 0, 0) : one Higgs [1. 1. 0.]" in planes
+    cases = json.loads(text("build_planefam.json"))
+    assert len(cases) == 15 and all(abs(c["k_Y"] - 17 / 3) < 1e-3 for c in cases)
+    assert all("Q*" not in c["content"] and c["content"]["Q"] == 3 for c in cases)
+
+    # M55: the net Q sit in one of the two colour copies; core-exists5: one ratio
+    lock = text("build_lock.txt").split("== m55", 1)[1]
+    assert "Q {(('0', '3b'), 'field'): 4, (('3b', '0'), 'field'): 3," in lock
+    assert "(('0', '3'), 'mirror'): 1, (('3', '0'), 'mirror'): 3}" in lock
+    assert (4 - 1, 3 - 3) == (3, 0)
+    exists = text("core_exists5.txt")
+    assert "[ok] K: all four tables, copies included" in exists
+    assert "one ratio c = 1/12" in exists

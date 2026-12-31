@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Precisión de build-mix (R17122, R17124): «el bottom es cero hasta cuatro campos» vale para d406 y d407. En S1a hay otro quark down, por d233, con acoplo de 0,0093 como mucho y un solo valor. Los dos acoplos que quedaron sin calcular, con los campos 96 y 93, son cero. *Aviso:* `m30_quartic.lam` puede dar un falso 1,150 π o 2,301 π cuando el coeficiente es cero; `build_steps.lam` lo corrige.
+
 **Decisión del 4D que esta nota cambia:** M30 sigue siendo la base, pero por una razón más corta. Da un quark top y un tau pesados con acoplos calculados. El bottom **no** es pesado a la vez en los tres vacíos guardados. El próximo vacío debe cumplir una condición concreta sobre dos valores neutros (apartado 5).
 
 # M30-COUPLINGS: cuánto valen los acoplos de la familia pesada de M30

@@ -11095,9 +11095,73 @@ Informe `core-pairs61.md`. *Un autor. No repetido al integrar: se ha leído la s
 - **Top:** de 172,2 a 168,7 GeV (R16905). *No es una predicción: el acoplo directo se exigió de antemano.*
 - M61 sigue de candidata, sin pasar delante. El punto de 38 valores se cierra.
 
+## 667. Después de la supercuerda: qué añade el 3, qué masas obliga una familia y el número del segundo escalón (R16977 a R17239)
+
+Informes `build-*`, `core-review42` a `45`, `core-exists5` y `core-clean`. *Un autor por resultado, sin lector. Nivel árbol y supersimetría. Ningún número medido queda reproducido. La ley sigue congelada en la octava edición.*
+
+**1. La misma cuerda con el 3 y sin él** (`build-three`, E₈ × E₈ × E₆, laboratorio).
+
+- Sin masa: el 3 quita un gravitino y 182 fuerzas, no añade ninguna, y trae 306 campos (R17067). La materia sin espejo aparece con él.
+- Peldaños: α′M²/4 = 1/3 solo existe con el 3, con 86.472 estados. *El 1/6 ya está sin él* (R17068).
+- De 2.880 términos cúbicos, 1.440 necesitan el 3 (R17070). Entre ellos u d d: el protón no queda protegido (R17077).
+- *Falla:* dos SU(3) escondidos, 3 + 3 = 6 familias netas, y k_Y = 17/3 (R17075).
+
+**2. Cuatro quarks con gravedad** (`build-amp`).
+
+- Gravitón y fuerzas salen en un solo término, con g² = 4κ²/α′ (R17109).
+- Primer estado nuevo de dos campos con color: α′M²/4 = 1/6, un triplete de color de espín 0 (R17111). Con α = 1/25, M = g M_P/√6 = 7,0 · 10¹⁷ GeV y anchura 2,8 · 10¹⁶ GeV (R17117).
+
+**3. Una corriente de orden N en k direcciones** (`build-cubic`). El campo conjunto pesa
+
+$$h_k=\frac{k\,(N-k)}{2N}.$$
+
+- N = 3: 1/3, 1/3, 0, −2/3. Como mucho tres direcciones. Para cuatro hace falta N ≥ 4 (R17127, R17128).
+- *Alcance:* un par de corrientes, coordenadas libres, fase que es un número. Varias corrientes a la vez, sin mirar.
+
+**4. Color, planos y familia** (`build-one31`, `build-lock`).
+
+- El centro del color, atado al tercio de vuelta derecho, deja siempre un decuplete de color sin masa y de una mano: con tres copias de nivel uno, *la unión literal de los dos 3 + 1 queda excluida* (R17089).
+- Dentro de la corriente, choca con las cargas enteras de lo que no tiene color (R17152). Con la familia no choca (R17158), pero los planos deben girar también a la izquierda (R17159).
+- De los cuatro SU(3) de E₈, solo el de familia deja familias completas (R17091).
+- Cuerda 7 + 7 + 4: tres familias, k_Y/k₂ = 5/3, D = 0. *Abierta, no candidata:* el up pide seis campos, y el down y el leptón no tienen ninguno con tres valores o menos (R17096, R17097).
+
+**5. Masas de una familia triple** (`build-triplet`, `build-heavyone`).
+
+| Q y su pareja | Masas a primer orden |
+|---|---|
+| 3 y 3 de la misma fuerza | (0, m, m) |
+| 3 y 3̄ de la misma fuerza | (m, m, m) |
+| 3 y neutro, o triplete de otra fuerza | (0, 0, m) |
+
+- (R17179.) La mezcla con una entrada directa más da V_cb entre 0,073 y 0,194; medido, 0,0411 (R17185).
+- Las ocho filas guardadas con el tercer caso no juntan las dos copias del color y de la fuerza débil (R17189). *Esto limita R17188: aquella cuenta era solo de cargas.*
+- Fila 349, lectura 5: el término es 9,756 S_i h_j − 6,504 (h·S) δ_ij. Uno pesado solo si S y h son perpendiculares (R17193). En reserva.
+
+**6. Una familia por plano** (`build-planefam`). Q, u y el Higgs llevan índice de familia y de plano, desplazados entre sí.
+
+- Desplazamientos iguales, (m, m, 0). Distintos, (m, 0, 0). *Son distintos justo cuando la operación saca el color y la fuerza débil de su SU(5) común* (R17198).
+- Todas las cuerdas de la clase con las dos fuerzas separadas y tres familias netas son limpias en las clases giradas: 6.588 de 6.588 (R17201). También salen 0, 4 y 6 familias.
+- 27 espectros con cargas enteras y tres familias limpias, *todos con k_Y = 17/3* (R17203). Ninguno trae Q de sobra, así que las fuerzas no se juntan (R17206).
+
+**7. El segundo escalón** (`build-mix`, `build-steps`). En M30, la constante del término de cuatro campos es G = 7,7432 o 9,7558 (R17121). El número N delante de S/M_P es 3,161 o 3,983.
+
+- El charm pide S/M_P de 4,0 a 7,0 · 10⁻⁴ (R17218).
+- Si el charm usa un valor y el neutrino el peldaño k = 1, S se cancela:
+
+$$m_\nu=\frac{N g^2 v^3}{M_P\,m_c}=0{,}015\ \text{a}\ 0{,}018\ \text{eV},\qquad\text{medido }0{,}050\ \text{eV}.$$
+
+- (R17220.) *Un número y un peldaño elegidos.* En los puntos guardados de M30 esos términos están apagados (R17223).
+- M56: el campo 25 daría masa a un segundo up; apagado en todo lo guardado, solo por cargas (R17170).
+
+**8. De la ley, solo apuntes.** El último paso y el descarte del 8 salen otra vez (R16977 a R16981, R17017 a R17020, R17037), por el mismo modelo. `core-clean` (R17007 a R17013) es un borrador sin releer. Una cuerda de ejemplo tiene espacio plano a todo orden de la serie, por teoremas publicados aplicados a mano (R16996); la lectura de F3 queda abierta (R17005). *Duda sin veredicto:* la frase de (J) sobre los movimientos puede fallar para campos de unión de peso total 3 (`core-review45`).
+
+**Corregido.** R10322: «el bottom de M30 no tiene masa» vale para dos de sus Q. Aviso en `m30_quartic.lam`: no sumaba todos los puntos fijos. R16904: su programa necesita archivos que no están en el repositorio.
+
 ## Siguiente paso
 
-**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ a84e41ce entero, empezando por el lema 2, paso A (sección 662). *Pregunta exacta:* ¿se deduce de las filas que los campos de un trozo generan movimientos que conservan los estados buenos? Para la 104 y sin conclusiones aquí: `core-review42` (R16977 a R16981) y `core-exists5` (R16992 a R16998), acabados, y `core-clean` (R17007 a R17016), en marcha. *Cerrado:* deducir la familia finita (665), (S′) (665) y el punto de 38 valores de M61 (666).
+**Lo primero.** Construir: una familia por plano con dos copias de nuestras fuerzas, la salida conocida hacia k_Y = 5/3 (sección 667, punto 6). *Pregunta exacta:* ¿hay una cuerda con tres familias limpias, k_Y/k₂ = 5/3 y desplazamientos distintos para Q y u? En marcha y sin conclusiones aquí: `build-onetop`, `build-stairs56` y `build-ladder`. *Cerrado:* la unión literal de los dos 3 + 1, el color atado a los planos y las ocho filas de R17188 (667). La ley no se toca salvo que un error alcance algo en uso.
+
+Anteriores (31 de diciembre, decimocuarta entrada): **Lo primero.** Fundamentos: que otro modelo lea `core-final` @ a84e41ce entero, empezando por el lema 2, paso A (sección 662). *Pregunta exacta:* ¿se deduce de las filas que los campos de un trozo generan movimientos que conservan los estados buenos? Para la 104 y sin conclusiones aquí: `core-review42` (R16977 a R16981) y `core-exists5` (R16992 a R16998), acabados, y `core-clean` (R17007 a R17016), en marcha. *Cerrado:* deducir la familia finita (665), (S′) (665) y el punto de 38 valores de M61 (666).
 
 Anteriores (31 de diciembre, decimotercera entrada): **Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 6215f48f entero, empezando por el lema 2, pasos A, C y F, y por (T) (sección 655). Dentro de casa: la errata del lema 2, paso F. Acabados, para la 103 y sin conclusiones aquí: `core-review37` (R16670 a R16677), `core-review38` (R16738 a R16743), `core-tremor` (R16690 a R16696) y `core-weigh` (R16710 a R16716). Para atacar: (O), con su −2 y su tabla de usos. *Cerrado:* (B) (657), la segunda salida como camino con menos frases (658), más consecuencias de la ley (659) y los dos productos cortos de M62 (660).
 

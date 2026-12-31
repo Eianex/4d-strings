@@ -4,6 +4,78 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (decimoquinta entrada) · De demostrar a construir: qué añade el 3 y por qué solo un quark pesa mucho
+
+**Dónde estamos.** La cadena 26 → 10 → 4 queda congelada como estaba: octava edición, con condiciones, a orden más bajo. No hay edición nueva. Desde hoy las cuatro plazas construyen, y la pregunta es otra: *¿qué física nueva viene después de la supercuerda?*
+
+> **Lo mejor de hoy.** Si cada familia de quarks va atada a un plano escondido, *la operación que separa el color de la fuerza débil deja un solo quark up pesado,* como en la naturaleza. La cuerda donde lo hemos visto no es nuestro mundo: sus fuerzas no casan.
+
+Todo lo que sigue es de un autor por resultado, **sin lector**, en la primera aproximación (nivel árbol) y con supersimetría. **Ningún número medido queda reproducido.**
+
+**1. Qué añade el 3.** Hemos construido la misma cuerda dos veces, con la operación de orden tres y sin ella, y hemos restado (R17067, R17068, *por código*).
+
+| Sin masa | Sin el 3 | Con el 3 |
+|---|---:|---:|
+| Gravitón | 1 | 1 |
+| Fuerzas | 352 | 170 |
+| Campos nuevos de materia | – | 306 |
+| ¿Se distingue la materia de una mano? | no | **sí** |
+
+El 2 trajo una clase nueva de partícula, los fermiones. *El 3 no trae ninguna clase nueva: trae materia de una sola mano,* que es la que siente la fuerza débil.
+
+Cómo salen las copias: el 3 parte una fuerza grande en dos, y una de las dos queda escondida. Esa tiene tres «colores» propios, y cada uno es una familia. *Qué falla:* hay dos fuerzas escondidas así, y salen 3 + 3 = 6 familias. Además, el protón no queda protegido (R17075, R17077).
+
+**2. Su huella.** Hemos calculado el choque completo de cuatro quarks, con gravedad y fuerzas en la misma fórmula (R17108, R17109). Sea M₁ la masa del primer peldaño de una cuerda corriente. Los peldaños nuevos van de sexto en sexto en la masa al cuadrado:
+
+> 1/6, luego 2/6, luego 3/6…, hasta 6/6, que es el corriente
+
+El primero es una partícula hecha por **dos quarks distintos**, de masa M₁ ÷ √6 = 0,41 × M₁. Con gluones o gravitones no aparece (R17111, R17115). *Qué falla:* pesa unos 7 × 10¹⁷ GeV, y un acelerador llega a unos 10⁴. No se verá directamente.
+
+*Corrección.* Decíamos que los sextos los trae el 3. El peldaño 1/6 ya está con el 2 solo; el que solo trae el 3 es el 2/6 (R17068).
+
+**3. Una sola corriente de orden tres lleva tres direcciones, no cuatro.** En la supercuerda, cada coordenada tiene un compañero en la superficie de la cuerda, unido por una corriente de orden dos. Probamos con orden tres. Juntar k compañeros cuesta k × (3 − k) ÷ 6:
+
+- k = 1: 1 × 2 ÷ 6 = 1/3
+- k = 2: 2 × 1 ÷ 6 = 1/3
+- k = 3: 3 × 0 ÷ 6 = 0
+- k = 4: 4 × (−1) ÷ 6 = **−2/3**
+
+Un coste negativo da probabilidades negativas. *Luego la «tercera cuerda» en 4 dimensiones no sale de una sola corriente así* (R17127). Varias a la vez, no se ha mirado.
+
+**4. Los planos no son los colores; pueden ser las familias.** Había una idea bonita: tres planos giran y uno no, tres colores y un leptón. ¿Es la misma operación? **No,** por dos caminos distintos:
+
+- atados, queda siempre una partícula sin masa con diez colores y una sola mano, que nadie ha visto (R17089; con seis copias o más del color, sin mirar);
+- la corriente que los ataría cambia el color y no la carga, y eso choca con que todo lo que no tiene color lleve carga entera (R17152).
+
+De las cuatro fuerzas de tres que caben en un bloque E₈, solo la de **familia** deja familias completas al atarla a los planos (R17091). De paso ha salido una cuerda nueva aquí, 7 + 7 + 4, con tres familias y cargas enteras. *Queda abierta, no es candidata:* su quark up necesita seis campos para pesar (R17096, R17097).
+
+**5. Qué masas obliga una familia triple.** En la naturaleza, de los tres quarks up uno pesa muchísimo más que los otros dos: (0, 0, m), más o menos.
+
+1. *Las dos mitades del quark cuelgan de la misma fuerza escondida.* Sale (0, m, m): dos pesados iguales. Al revés de lo observado (R17179).
+2. *Cuelgan de fuerzas distintas.* Sale (0, 0, m). Es lo que buscamos.
+3. *¿Lo hace alguna cuerda guardada?* Había ocho filas que podían, contando solo cargas. **Las ocho fallan:** ninguna junta sus dos copias del color y de la fuerza débil (R17189). Otra, la fila 349, casi llega, pero hay que elegir a mano hacia dónde mira el Higgs. En reserva.
+4. *Una familia por plano.* Aquí sale solo. Si el color y la fuerza débil van juntos, dos iguales. **Si la operación los separa, uno solo** (R17198).
+
+*Qué falla en el punto 4.* Hay 27 cuerdas con tres familias limpias y cargas enteras, y en 15 hay un punto en equilibrio hasta tres campos. En todas k_Y = 17/3, y no 5/3: k_Y es el número que dice cómo se compara la hipercarga con las otras dos fuerzas. Con 17/3 las tres no se juntan (R17203, R17206). Los leptones salen dos iguales. Y atar familias a planos *no explica por qué son tres:* también salen 0, 4 y 6.
+
+**6. El segundo escalón ya tiene número.** Un quark ligero puede pesar gracias a un campo encendido S. La regla es: *cada campo de más multiplica la masa por S ÷ M_P,* y S es pequeño frente a M_P, la escala de la gravedad. Faltaba el número de delante. Es **3,16 o 3,98** (R17121). Con cinco campos o más, queda para otra entrega.
+
+Con él sale una relación. Si el charm usa un campo S, y el neutrino el peldaño del medio, S se cancela:
+
+> masa del neutrino ≈ 0,015 a 0,018 eV. Medido: 0,050 eV
+
+*El orden de magnitud es bueno; el número, unas tres veces corto* (R17220). En M30 los términos existen, pero sus puntos guardados los tienen apagados, y ahí un neutrino pesaría demasiado (R17223). En M56, un solo campo, el 25, daría masa a un segundo quark up y dejaría ligero al tercero. Está apagado en todo lo guardado (R17170; *solo por cargas*).
+
+**De la ley, solo apuntes.**
+
+- Repasos del mismo modelo: el último paso y el descarte del 8 salen otra vez, sin error encontrado. No son lectores de fuera.
+- Una cuerda de ejemplo tiene espacio plano en todos los órdenes, por teoremas publicados aplicados a mano (R16996). *Nunca será candidata,* y falta decidir cómo se lee el hecho F3.
+- **Duda abierta, sin veredicto:** la frase de los movimientos puede fallar para algunos campos de unión. Está anotada en [core-law](agents/opus-5.5-high/reports/core-law.md).
+
+**Correcciones.** «El bottom de M30 no tiene masa» vale para dos de sus quarks down; otro sí la tiene, pequeña (R10322). El programa que juzgó las parejas de M61 no se puede repetir solo con lo que hay en el repositorio (R16904).
+
+**Qué viene.** La misma idea de una familia por plano, con dos copias de nuestras fuerzas, que es la salida conocida hacia 5/3. En marcha, sin conclusiones aquí: `build-onetop`, `build-stairs56` y `build-ladder`.
+
 ## 31 de diciembre de 2026 (decimocuarta entrada) · La ley, octava edición: tres huecos encontrados y arreglados
 
 **Dónde estamos.**

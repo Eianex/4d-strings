@@ -1,0 +1,144 @@
+== rows
+   row 366 {('with Q mirrors', 'joined: weak only'): 4, ('with Q mirrors', 'joined: neither'): 4, ('three Q, no mirror', 'joined: neither'): 4, ('three Q, no mirror', 'joined: weak only'): 2, ('with Q mirrors', 'joined: colour only'): 4, ('three Q, no mirror', 'joined: colour only'): 2} | readings with both joined in the scan: 0 with D = 0: 0 []
+   row 354 {('with Q mirrors', 'joined: weak only'): 11, ('with Q mirrors', 'joined: neither'): 6, ('three Q, no mirror', 'joined: neither'): 15, ('three Q, no mirror', 'joined: weak only'): 4, ('with Q mirrors', 'joined: colour only'): 8, ('three Q, no mirror', 'joined: colour only'): 4} | readings with both joined in the scan: 0 with D = 0: 0 []
+   row 344 {('with Q mirrors', 'joined: weak only'): 4, ('three Q, no mirror', 'joined: neither'): 4, ('with Q mirrors', 'joined: neither'): 2, ('three Q, no mirror', 'joined: weak only'): 2, ('with Q mirrors', 'joined: colour only'): 2, ('three Q, no mirror', 'joined: colour only'): 2} | readings with both joined in the scan: 0 with D = 0: 0 []
+   row 355 {('with Q mirrors', 'joined: weak only'): 8, ('three Q, no mirror', 'joined: neither'): 16, ('with Q mirrors', 'joined: colour only'): 8} | readings with both joined in the scan: 0 with D = 0: 0 []
+   row 146 {('with Q mirrors', 'joined: neither'): 28, ('with Q mirrors', 'joined: weak only'): 28, ('three Q, no mirror', 'joined: weak only'): 24, ('with Q mirrors', 'joined: colour only'): 20, ('three Q, no mirror', 'joined: colour only'): 12, ('with Q mirrors', 'joined: BOTH'): 4} | readings with both joined in the scan: 1 with D = 0: 1 [(12, 9)]
+   row 289 {('with Q mirrors', 'joined: weak only'): 17, ('three Q, no mirror', 'joined: weak only'): 7, ('three Q, no mirror', 'joined: colour only'): 7, ('with Q mirrors', 'joined: colour only'): 12} | readings with both joined in the scan: 0 with D = 0: 0 []
+   row 145 {('with Q mirrors', 'joined: neither'): 28, ('with Q mirrors', 'joined: weak only'): 32, ('three Q, no mirror', 'joined: weak only'): 20, ('with Q mirrors', 'joined: colour only'): 20, ('three Q, no mirror', 'joined: colour only'): 12, ('with Q mirrors', 'joined: BOTH'): 4} | readings with both joined in the scan: 1 with D = 0: 1 [(9, 6)]
+   row 394 {('three Q, no mirror', 'joined: weak only'): 48, ('with Q mirrors', 'joined: weak only'): 48, ('three Q, no mirror', 'joined: colour only'): 16, ('with Q mirrors', 'joined: colour only'): 16} | readings with both joined in the scan: 0 with D = 0: 0 []
+== classes
+   signature 0: (Q Qb u ub d db e eb L Lb) = (12, 9, 6, 3, 12, 9, 4, 1, 19, 16); rows [(121, 0), (122, 0), (132, 0), (133, 0), (146, 0), (187, 0), (198, 0), (199, 0), (211, 0), (212, 0), (362, 0), (407, 0)]; F = 0 at cubic order: 12 of 12
+      colour in [1, 3] weak in [5, 9] ; forces that turn one Q into another: {'SU(3)#6': 'touched', 'SU(3)#7': 'touched'} ; other factors that carry Y: [('SU(6)#0', 'steps of Y on its roots', [-1.0, -0.0, 1.0], 'touched by a value:', False, 'by any neutral field:', False), ('SU(2)#8', 'steps of Y on its roots', [-1.0, 1.0], 'touched by a value:', False, 'by any neutral field:', True)] ; roots 76
+   signature 1: (Q Qb u ub d db e eb L Lb) = (9, 6, 3, 0, 9, 6, 4, 1, 19, 16); rows [(145, 0), (188, 0)]; F = 0 at cubic order: 2 of 2
+      colour in [1, 5] weak in [3, 9] ; forces that turn one Q into another: {'SU(3)#2': 'touched', 'SU(3)#4': 'touched'} ; other factors that carry Y: [('SU(6)#0', 'steps of Y on its roots', [-1.0, -0.0, 1.0], 'touched by a value:', False, 'by any neutral field:', False), ('SU(2)#8', 'steps of Y on its roots', [-1.0, 1.0], 'touched by a value:', False, 'by any neutral field:', True)] ; roots 76
+   signature 2: (Q Qb u ub d db e eb L Lb) = (8, 5, 8, 5, 13, 10, 11, 8, 15, 12); rows [(271, 0), (274, 0), (310, 0), (313, 0)]; F = 0 at cubic order: 4 of 4
+      colour in [1, 2] weak in [3, 5] ; forces that turn one Q into another: {} ; other factors that carry Y: [('SU(3)#4', 'steps of Y on its roots', [-1.0, 0.0, 1.0], 'touched by a value:', True, 'by any neutral field:', True), ('SU(2)#6', 'steps of Y on its roots', [-1.0, 1.0], 'touched by a value:', True, 'by any neutral field:', True)] ; roots 70
+   signature 3: (Q Qb u ub d db e eb L Lb) = (3, 0, 5, 2, 10, 7, 11, 8, 19, 16); rows [(349, 2), (360, 0), (361, 0), (373, 2), (374, 1), (405, 5), (406, 5), (428, 2)]; F = 0 at cubic order: 8 of 8
+      colour in [0, 1] weak in [3, 4] ; forces that turn one Q into another: {'SU(3)#6': 'touched'} ; other factors that carry Y: [('SU(3)#2', 'steps of Y on its roots', [-1.0, 0.0, 1.0], 'touched by a value:', True, 'by any neutral field:', True), ('SU(3)#5', 'steps of Y on its roots', [-1.0, 0.0, 1.0], 'touched by a value:', True, 'by any neutral field:', True)] ; roots 58
+   signature 4: (Q Qb u ub d db e eb L Lb) = (3, 0, 5, 2, 10, 7, 17, 14, 19, 16); rows [(349, 4), (360, 3), (361, 4), (373, 4), (374, 3), (405, 1), (406, 0), (428, 4)]; F = 0 at cubic order: 8 of 8
+      colour in [1, 6] weak in [2, 3] ; forces that turn one Q into another: {'SU(3)#5': 'touched'} ; other factors that carry Y: [('SU(3)#0', 'steps of Y on its roots', [-1.0, 0.0, 1.0], 'touched by a value:', True, 'by any neutral field:', True)] ; roots 58
+   signature 5: (Q Qb u ub d db e eb L Lb) = (3, 0, 6, 3, 9, 6, 13, 10, 28, 25); rows [(349, 5), (360, 4), (361, 6), (373, 5), (374, 4), (405, 2), (406, 1), (428, 5)]; F = 0 at cubic order: 8 of 8
+      colour in [1, 6] weak in [3, 10] ; forces that turn one Q into another: {'SU(3)#0': 'touched'} ; other factors that carry Y: [('SU(3)#5', 'steps of Y on its roots', [-1.0, 0.0, 1.0], 'touched by a value:', True, 'by any neutral field:', True), ('SU(2)#9', 'steps of Y on its roots', [-1.0, 1.0], 'touched by a value:', True, 'by any neutral field:', True)] ; roots 58
+   signature 6: (Q Qb u ub d db e eb L Lb) = (3, 0, 6, 3, 9, 6, 10, 7, 22, 19); rows [(350, 5), (393, 3), (395, 4), (427, 5)]; F = 0 at cubic order: 4 of 4
+      colour in [0, 5] weak in [3, 10] ; forces that turn one Q into another: {'SU(3)#1': 'NOT touched'} ; other factors that carry Y: [('SU(3)#2', 'steps of Y on its roots', [-1.0, 0.0, 1.0], 'touched by a value:', False, 'by any neutral field:', True), ('SU(2)#9', 'steps of Y on its roots', [-1.0, 1.0], 'touched by a value:', False, 'by any neutral field:', True)] ; roots 58
+   signature 7: (Q Qb u ub d db e eb L Lb) = (3, 0, 3, 0, 6, 3, 19, 16, 22, 19); rows [(350, 7), (393, 8), (395, 8), (427, 7)]; F = 0 at cubic order: 0 of 4
+      colour in [2, 5] weak in [0, 9] ; forces that turn one Q into another: {'SU(3)#4': 'touched'} ; other factors that carry Y: [('SU(3)#3', 'steps of Y on its roots', [-1.0, 0.0, 1.0], 'touched by a value:', True, 'by any neutral field:', True), ('SU(2)#10', 'steps of Y on its roots', [-1.0, 1.0], 'touched by a value:', True, 'by any neutral field:', True)] ; roots 58
+== orders
+   signature 5, row 349 reading 5: neutral 59, allowed by D = 0 of the commuting charges 59, on at the stored point 54
+      family force #0: Q is ['3#0'], neutral fields {'-': 44, '3b#0': 9, '3#0': 6}; |value|^2 on each hidden index at the stored point: [('3', 0.013), ('3', 0.051), ('3', 0.06), ('3b', 0.427), ('3b', 0.466), ('3b', 0.474)]
+      Q u Higgs with 0 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 1 values: allowed by charge 192, also by the right rule 156
+         Q: ['3#0 3#1 2#10']
+         one Higgs 3#0 3b#5 2#10 with one value 3b#0 3#5 2#9: 2 entries, 1 Q and 2 u (24 pairs; value on at the stored point: True)
+         one Higgs 3#0 3b#5 2#10 with one value 3b#0 3#5 2#9: 6 entries, 3 Q and 6 u (12 pairs; value on at the stored point: True)
+         one Higgs 3b#2 3#3 2#9 with one value 3#2 3b#3 2#10: 6 entries, 3 Q and 6 u (6 pairs; value on at the stored point: True)
+           120  u 3b#0 3b#1 2#9 | Higgs 3#0 3b#5 2#10 | values 3b#0 3#5 2#9 | all on at the stored point: True
+            36  u 3b#0 3b#1 2#9 | Higgs 3b#2 3#3 2#9 | values 3#2 3b#3 2#10 | all on at the stored point: True
+      Q d Higgs with 0 values: allowed by charge 3, also by the right rule 3
+         Q: ['3#0 3#1 2#10']
+             3  d 3b#0 3b#1 | Higgs 2#10 | values  | all on at the stored point: True
+== orders
+   signature 3, row 349 reading 2: neutral 79, allowed by D = 0 of the commuting charges 79, on at the stored point 71
+      family force #6: Q is ['3b#6'], neutral fields {'-': 64, '3#6': 15}; |value|^2 on each hidden index at the stored point: [('3', 1.794), ('3', 1.794), ('3', 1.794)]
+      Q u Higgs with 0 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 1 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 2 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 3 values: allowed by charge 243, also by the right rule 243
+         Q: ['3#1 3#4 3b#6']
+           192  u 3#0 3b#5 2#10 | Higgs 3b#2 3#3 2#9 | values 3#2 3#5 3#6 x 3b#0 3b#1 2#9 x 3b#3 3b#4 2#10 | all on at the stored point: True
+            24  u 3#0 3b#5 2#10 | Higgs 3b#2 3#3 | values 3#2 3#5 3#6 x 3b#0 3b#1 x 3b#3 3b#4 2#10 | all on at the stored point: False
+            24  u 3#0 3b#5 | Higgs 3b#2 3#3 2#9 | values 3#2 3#5 3#6 x 3b#0 3b#1 2#9 x 3b#3 3b#4 | all on at the stored point: False
+             3  u 3#0 3b#5 | Higgs 3b#2 3#3 | values 3#2 3#5 3#6 x 3b#0 3b#1 x 3b#3 3b#4 | all on at the stored point: False
+      Q d Higgs with 0 values: allowed by charge 0, also by the right rule 0
+      Q d Higgs with 1 values: allowed by charge 0, also by the right rule 0
+      Q d Higgs with 2 values: allowed by charge 0, also by the right rule 0
+      Q d Higgs with 3 values: allowed by charge 1944, also by the right rule 1944
+         Q: ['3#1 3#4 3b#6']
+           768  d 3#0 3b#5 2#10 | Higgs 3b#3 3b#4 2#10 | values 3#2 3#5 3#6 x 3b#0 3b#1 2#9 x 3b#2 3#3 2#9 | all on at the stored point: True
+           768  d 3#0 3b#5 2#10 | Higgs 3b#2 3#3 2#9 | values 3#2 3#5 3#6 x 3b#0 3b#1 2#9 x 3b#3 3b#4 2#10 | all on at the stored point: True
+            96  d 3#0 3b#5 2#10 | Higgs 3b#3 3b#4 2#10 | values 3#2 3#5 3#6 x 3b#0 3b#1 x 3b#2 3#3 | all on at the stored point: False
+            96  d 3#0 3b#5 2#10 | Higgs 3b#2 3#3 | values 3#2 3#5 3#6 x 3b#0 3b#1 x 3b#3 3b#4 2#10 | all on at the stored point: False
+            96  d 3#0 3b#5 | Higgs 3b#3 3b#4 | values 3#2 3#5 3#6 x 3b#0 3b#1 2#9 x 3b#2 3#3 2#9 | all on at the stored point: True
+            96  d 3#0 3b#5 | Higgs 3b#2 3#3 2#9 | values 3#2 3#5 3#6 x 3b#0 3b#1 2#9 x 3b#3 3b#4 | all on at the stored point: False
+            12  d 3#0 3b#5 | Higgs 3b#3 3b#4 | values 3#2 3#5 3#6 x 3b#0 3b#1 x 3b#2 3#3 | all on at the stored point: False
+            12  d 3#0 3b#5 | Higgs 3b#2 3#3 | values 3#2 3#5 3#6 x 3b#0 3b#1 x 3b#3 3b#4 | all on at the stored point: False
+== orders
+   signature 4, row 349 reading 4: neutral 91, allowed by D = 0 of the commuting charges 91, on at the stored point 85
+      family force #5: Q is ['3#5'], neutral fields {'-': 52, '3#5': 12, '3b#5': 27}; |value|^2 on each hidden index at the stored point: [('3', 0.62), ('3', 1.151), ('3', 1.457), ('3b', 0.62), ('3b', 1.151), ('3b', 1.457)]
+      Q u Higgs with 0 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 1 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 2 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 3 values: allowed by charge 81, also by the right rule 81
+         Q: ['3#2 3#5 3#6']
+            72  u 3b#0 3b#1 2#9 | Higgs 3b#3 3b#4 | values 3#0 3b#5 x 3#1 3#4 3b#6 x 3b#2 3#3 2#9 | all on at the stored point: False
+             9  u 3b#0 3b#1 | Higgs 3b#3 3b#4 | values 3#0 3b#5 x 3#1 3#4 3b#6 x 3b#2 3#3 | all on at the stored point: False
+      Q d Higgs with 0 values: allowed by charge 0, also by the right rule 0
+      Q d Higgs with 1 values: allowed by charge 0, also by the right rule 0
+      Q d Higgs with 2 values: allowed by charge 0, also by the right rule 0
+      Q d Higgs with 3 values: allowed by charge 2592, also by the right rule 2592
+         Q: ['3#2 3#5 3#6']
+          1152  d 3b#0 3b#1 2#9 | Higgs 3b#3 3b#4 2#10 | values 3#0 3b#5 2#10 x 3#1 3#4 3b#6 x 3b#2 3#3 2#9 | all on at the stored point: True
+          1152  d 3b#0 3b#1 2#9 | Higgs 3b#2 3#3 2#9 | values 3#0 3b#5 2#10 x 3#1 3#4 3b#6 x 3b#3 3b#4 2#10 | all on at the stored point: True
+           144  d 3b#0 3b#1 | Higgs 3b#3 3b#4 2#10 | values 3#0 3b#5 2#10 x 3#1 3#4 3b#6 x 3b#2 3#3 | all on at the stored point: False
+           144  d 3b#0 3b#1 | Higgs 3b#2 3#3 | values 3#0 3b#5 2#10 x 3#1 3#4 3b#6 x 3b#3 3b#4 2#10 | all on at the stored point: True
+== orders
+   signature 7, row 350 reading 7: neutral 65, allowed by D = 0 of the commuting charges 65, on at the stored point 50
+      family force #4: Q is ['3#4'], neutral fields {'-': 41, '3b#4': 24}; |value|^2 on each hidden index at the stored point: [('3b', 0.283), ('3b', 0.289), ('3b', 0.323)]
+      Q u Higgs with 0 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 1 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 2 values: allowed by charge 0, also by the right rule 0
+      Q u Higgs with 3 values: allowed by charge 108, also by the right rule 108
+         Q: ['3#0 3#4 3#5']
+           108  u 3#1 3#2 3#3 | Higgs 3#6 2#9 2#10 | values 3b#0 3b#1 2#9 x 3b#2 3b#5 3b#6 x 3b#3 3b#4 2#10 | all on at the stored point: True
+      Q d Higgs with 0 values: allowed by charge 0, also by the right rule 0
+      Q d Higgs with 1 values: allowed by charge 0, also by the right rule 0
+      Q d Higgs with 2 values: allowed by charge 0, also by the right rule 0
+      Q d Higgs with 3 values: allowed by charge 702, also by the right rule 702
+         Q: ['3#0 3#4 3#5']
+           216  d 3#1 3#2 3#3 | Higgs 3b#0 3b#1 | values 3#6 2#10 x 3b#2 3b#5 3b#6 x 3b#3 3b#4 2#10 | all on at the stored point: True
+           216  d 3#1 3#2 3#3 | Higgs 3#6 2#9 | values 3b#0 3b#1 2#9 x 3b#2 3b#5 3b#6 x 3b#3 3b#4 | all on at the stored point: False
+           216  d 3#1 3#2 3#3 | Higgs 3#6 2#9 2#10 | values 3b#0 3b#1 2#9 x 3b#2 3b#5 3b#6 x 3b#3 3b#4 2#10 | all on at the stored point: True
+            54  d 3#1 3#2 3#3 | Higgs 3b#0 3b#1 | values 3#6 x 3b#2 3b#5 3b#6 x 3b#3 3b#4 | all on at the stored point: False
+== one
+   cubic terms among neutral fields: {'3b#3 3b#4 * 3b#3 3b#4 2#10 * 3b#3 3b#4 2#10': 12, '2#9 * 3#3 3#4 2#9 * 3b#3 3b#4': 3, '2#9 * 3#0 3b#5 * 3b#0 3#5 2#9': 6}
+   value 15 alone, gives an up mass: False; D = 0 of the whole group with both copies joined: no solution
+   value 23 alone, gives an up mass: True; D = 0 of the whole group with both copies joined: [('3b#3 3b#4', 0.01), ('3b#3 3b#4 2#10', 0.01), ('3b#3 3b#4 2#10', 0.01), ('3b#0 3#5 2#9', 1.0), ('3#0 3b#5', 1.0), ('3#1 3#4 3b#6', 0.01), ('3#1 3#4 3b#6', 0.01), ('3#1 3#4 3b#6', 0.01), ('2#9', 1.0)]
+   value 24 alone, gives an up mass: True; D = 0 of the whole group with both copies joined: [('3b#3 3b#4', 20.0), ('3b#3 3b#4 2#10', 20.0), ('3b#3 3b#4 2#10', 20.0), ('3b#0 3#5 2#9', 1.0), ('3#0 3b#5', 1.0), ('3#1 3#4 3b#6', 20.0), ('3#1 3#4 3b#6', 20.0), ('3#1 3#4 3b#6', 20.0), ('2#9', 1.0)]
+   D = F = 0 (cubic) with the value on one family index: smallest V = 0.2265, largest |F| = 0.443 NOT reached
+== masses
+   row 349 reading 5: V = 2.9e-27; dimension broken, left (47, 33); forces no value touches ['SU(3)#7', 'SU(3)#8']; light u, d {'u': 6, 'd': 9}
+      massless up Higgs 10 {'2#10': 0.0, '3#0 3b#5 2#10': 6.0, '3#3 3#4 2#9': 3.0, '3b#2 3#3 2#9': 0.0, '3b#3 3b#4': 1.0} 
+      massless down Higgs 13 {'2#10': 1.0, '3#0 3b#5 2#10': 0.0, '3#2 3b#3 2#10': 2.0, '3#3 3#4 2#9': 3.0, '3b#2 3#3': 0.0, '3b#2 3#3 2#9': 3.0, '3b#3 3b#4 2#10': 4.0}
+      terms 540, invariants 2, sizes {9.7558: 216, 6.5039: 216, 3.2519: 108}, fit error 1e-13; massless Higgs directions that couple 3; masses / (c g |S| h / M_P), |S| = all values with index 3b: [[5.43, 1.357, 1.357], [5.759, 0.018, 0.0], [5.759, 0.018, 0.0]]
+         fixed grid of all directions: largest mass 3.36 to 5.75; second / first: median 0.72; share of directions below 0.1 and 0.3: 0.0000, 0.0318
+      terms 540, invariants 2, sizes {9.7558: 216, 6.5039: 216, 3.2519: 108}, fit error 1e-13; massless Higgs directions that couple 3; masses / (c g |S| h / M_P), |S| = all values with index 3b: [[5.43, 1.357, 1.357], [5.759, 0.017, 0.0], [5.759, 0.017, 0.0]]
+         fixed grid of all directions: largest mass 3.36 to 5.75; second / first: median 0.72; share of directions below 0.1 and 0.3: 0.0000, 0.0319
+      Q u Higgs, 0 values on:  {}
+      Q u Higgs, 1 values on:  {('3#0 3b#5 2#10', '3b#0 3b#1 2#9', '3b#0 3#5 2#9'): (120, 'massless part of these Higgs', 6.0), ('3b#2 3#3 2#9', '3b#0 3b#1 2#9', '3#2 3b#3 2#10'): (36, 'massless part of these Higgs', 0.0)}
+      Q d Higgs, 0 values on:  {('2#10', '3b#0 3b#1', ''): (3, 'massless part of these Higgs', 1.0)}
+      Q d Higgs, 1 values on:  {('3#2 3b#3 2#10', '3b#0 3b#1', '3b#2 3#3'): (9, 'massless part of these Higgs', 2.0), ('3b#2 3#3', '3b#0 3b#1', '3#2 3b#3 2#10'): (9, 'massless part of these Higgs', 0.0), ('3#0 3b#5 2#10', '3b#0 3b#1 2#9', '3b#0 3#5 2#9'): (60, 'massless part of these Higgs', 0.0), ('3#2 3b#3 2#10', '3b#0 3b#1 2#9', '3b#2 3#3 2#9'): (36, 'massless part of these Higgs', 2.0), ('3b#2 3#3 2#9', '3b#0 3b#1 2#9', '3#2 3b#3 2#10'): (36, 'massless part of these Higgs', 3.0)}
+== masses
+   row 360 reading 4: V = 1.5e-28; dimension broken, left (48, 32); forces no value touches ['SU(3)#7', 'SU(3)#8']; light u, d {'u': 6, 'd': 9}
+      massless up Higgs 10 {'2#10': 0.0, '3#0 3b#4 2#10': 6.0, '3#2 3#6': 1.0, '3b#2 3#3 2#9': 0.0, '3b#2 3b#6 2#9': 3.0} 
+      massless down Higgs 13 {'2#10': 1.0, '3#0 3b#4 2#10': 0.0, '3#2 3#6 2#10': 4.0, '3#2 3b#3 2#10': 2.0, '3b#2 3#3': 0.036, '3b#2 3#3 2#9': 2.964, '3b#2 3b#6 2#9': 3.0}
+      terms 540, invariants 2, sizes {9.7558: 216, 6.5039: 216, 3.2519: 108}, fit error 1e-13; massless Higgs directions that couple 3; masses / (c g |S| h / M_P), |S| = all values with index 3b: [[5.924, 1.481, 1.481], [6.265, 0.475, 0.0], [6.265, 0.475, 0.0]]
+         fixed grid of all directions: largest mass 3.74 to 6.27; second / first: median 0.71; share of directions below 0.1 and 0.3: 0.0003, 0.0255
+      terms 540, invariants 2, sizes {9.7558: 216, 6.5039: 216, 3.2519: 108}, fit error 1e-13; massless Higgs directions that couple 3; masses / (c g |S| h / M_P), |S| = all values with index 3b: [[5.924, 1.481, 1.481], [6.269, 0.423, 0.0], [6.269, 0.423, 0.0]]
+         fixed grid of all directions: largest mass 3.69 to 6.27; second / first: median 0.71; share of directions below 0.1 and 0.3: 0.0004, 0.0265
+      Q u Higgs, 0 values on:  {}
+      Q u Higgs, 1 values on:  {('3#0 3b#4 2#10', '3b#0 3b#1 2#9', '3b#0 3#4 2#9'): (120, 'massless part of these Higgs', 6.0), ('3b#2 3#3 2#9', '3b#0 3b#1 2#9', '3#2 3b#3 2#10'): (36, 'massless part of these Higgs', 0.0)}
+      Q d Higgs, 0 values on:  {('2#10', '3b#0 3b#1', ''): (3, 'massless part of these Higgs', 1.0)}
+      Q d Higgs, 1 values on:  {('3#2 3b#3 2#10', '3b#0 3b#1', '3b#2 3#3'): (9, 'massless part of these Higgs', 2.0), ('3b#2 3#3', '3b#0 3b#1', '3#2 3b#3 2#10'): (9, 'massless part of these Higgs', 0.036), ('3#0 3b#4 2#10', '3b#0 3b#1 2#9', '3b#0 3#4 2#9'): (60, 'massless part of these Higgs', 0.0), ('3#2 3b#3 2#10', '3b#0 3b#1 2#9', '3b#2 3#3 2#9'): (36, 'massless part of these Higgs', 2.0), ('3b#2 3#3 2#9', '3b#0 3b#1 2#9', '3#2 3b#3 2#10'): (36, 'massless part of these Higgs', 2.964)}
+== masses
+   row 361 reading 6: V = 1.2e-26; dimension broken, left (46, 34); forces no value touches ['SU(3)#7', 'SU(3)#8']; light u, d {'u': 6, 'd': 9}
+      massless up Higgs 10 {'2#10': 0.0, '3#0 3b#5 2#10': 6.0, '3#2 3#6 2#9': 3.0, '3b#2 3b#6': 1.0, '3b#4 3#6 2#9': 0.0} 
+      massless down Higgs 13 {'2#10': 1.0, '3#0 3b#5 2#10': 0.0, '3#2 3#6 2#9': 3.0, '3#4 3b#6 2#10': 2.0, '3b#2 3b#6 2#10': 4.0, '3b#4 3#6': 0.141, '3b#4 3#6 2#9': 2.859}
+      terms 540, invariants 2, sizes {9.7558: 216, 6.5039: 216, 3.2519: 108}, fit error 1e-13; massless Higgs directions that couple 3; masses / (c g |S| h / M_P), |S| = all values with index 3b: [[5.501, 1.375, 1.375], [5.747, 1.009, 0.0], [5.747, 1.009, 0.0]]
+         fixed grid of all directions: largest mass 3.44 to 5.83; second / first: median 0.71; share of directions below 0.1 and 0.3: 0.0002, 0.0273
+      terms 540, invariants 2, sizes {9.7558: 216, 6.5039: 216, 3.2519: 108}, fit error 1e-13; massless Higgs directions that couple 3; masses / (c g |S| h / M_P), |S| = all values with index 3b: [[5.501, 1.375, 1.375], [5.749, 1.001, 0.0], [5.749, 1.001, 0.0]]
+         fixed grid of all directions: largest mass 3.44 to 5.83; second / first: median 0.71; share of directions below 0.1 and 0.3: 0.0003, 0.0279
+      Q u Higgs, 0 values on:  {}
+      Q u Higgs, 1 values on:  {('3#0 3b#5 2#10', '3b#0 3b#1 2#9', '3b#0 3#5 2#9'): (120, 'massless part of these Higgs', 6.0), ('3b#4 3#6 2#9', '3b#0 3b#1 2#9', '3#4 3b#6 2#10'): (36, 'massless part of these Higgs', 0.0)}
+      Q d Higgs, 0 values on:  {('2#10', '3b#0 3b#1', ''): (3, 'massless part of these Higgs', 1.0)}
+      Q d Higgs, 1 values on:  {('3#4 3b#6 2#10', '3b#0 3b#1', '3b#4 3#6'): (9, 'massless part of these Higgs', 2.0), ('3b#4 3#6', '3b#0 3b#1', '3#4 3b#6 2#10'): (9, 'massless part of these Higgs', 0.141), ('3#0 3b#5 2#10', '3b#0 3b#1 2#9', '3b#0 3#5 2#9'): (60, 'massless part of these Higgs', 0.0), ('3#4 3b#6 2#10', '3b#0 3b#1 2#9', '3b#4 3#6 2#9'): (36, 'massless part of these Higgs', 2.0), ('3b#4 3#6 2#9', '3b#0 3b#1 2#9', '3#4 3b#6 2#10'): (36, 'massless part of these Higgs', 2.859)}

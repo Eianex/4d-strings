@@ -121,7 +121,7 @@ El fallo aguanta en todos. *M_R no: depende de los ochos, y va de 5 · 10¹⁰ a
 ## 5. Límites
 
 - *Fuerzas:* un lazo, sin umbrales de la cuerda. Los 764 escalares, salvo un Higgs y un (4,1,2), se suponen pesados en la cuerda. Si pesan 50 veces menos, el fallo puede cambiar en algunas décimas o más: es lo primero que hay que calcular.
-- *Lista de reglas:* completa en orden tres para el lugar 0 de 10:0, 9:0, 11:0 y 8:0 (en 8:0 el programa de D = 0 falló en algunas, sin contar). En las hermanas solo hay un punto por tipo, x = 0,6, y en 9:0 y 11:0 solo 24 de 54 tipos. En 10:0, las fuerzas exactas solo en los dos conjuntos mayores de cada uno de los 41 tipos que podían cerrar: 82 puntos, de los que 5 tipos quedan por debajo de 1. Las masas miran hasta 4 campos grandes y 2 que rompen.
+- *Lista de reglas:* completa en orden tres para el lugar 0 de 10:0, 9:0, 11:0 y 8:0 (en 8:0 el programa de D = 0 falló en una regla, no contada). En las hermanas solo hay un punto por tipo, x = 0,6, y en 9:0 y 11:0 solo 24 de 54 tipos. En 10:0, las fuerzas exactas solo en los dos conjuntos mayores de cada uno de los 41 tipos que podían cerrar: 82 puntos, de los que 5 tipos quedan por debajo de 1. Las masas miran hasta 4 campos grandes y 2 que rompen.
 - *La regla elige qué campos se encienden.* No he demostrado que el potencial los encienda.
 - *SU(8):* los dos finales los conozco por resúmenes de búsqueda; no he abierto los artículos.
 - *Frase de la lista de 32 que rompe:* la supersimetría del espacio y el tiempo.

@@ -4,7 +4,66 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (undécima entrada) · La ley, quinta edición: sale 4, y queda un paso por confirmar
+
+**Dónde estamos.**
+
+> **D = 4, con 11 condiciones, 8 suposiciones con nombre y un paso por confirmar (que una unión con la gravedad, leída al revés, es la misma), a orden más bajo. Si falla una de las dos suposiciones que solo sirven para descartar el 8, sale 4 u 8.**
+
+Es un **argumento a mano**, con comprobaciones pequeñas por código. *A orden más bajo* quiere decir: con el primer término de la serie en la fuerza. La ley está en [core-law](agents/opus-5.5-high/reports/core-law.md) y la prueba en [core-final](agents/opus-5.5-high/reports/core-final.md) (R16180).
+
+**1. Un día de reparaciones.** Al escribir la prueba de una vez se pudo leer de una vez. Han salido siete fallos, ya arreglados o retirados, y un octavo cuyo arreglo está por confirmar. *Astra es otro modelo. El lector en frío es otra sesión del nuestro.*
+
+| | Qué fallaba | Quién lo vio | Qué se ha hecho |
+|---|---|---|---|
+| 1 | en 8 dimensiones suponíamos que B, el pariente del gravitón, es uno solo | Astra | un argumento por un camino suyo: cada B va con su gravitón, y en un mundo solo cabe uno (R16193) |
+| 2 | una suposición que usábamos en silencio: que una cuerda muy corta, al unirse, actúa en un punto | Astra, y aparte el lector en frío | tiene nombre, (O): es la octava (R16199) |
+| 3 | un paso de la antipartícula no valía si dos partículas pesan igual | el lector en frío | arreglado (R16243) |
+| 4 | otro paso de la antipartícula usaba una positividad que no vale a momento complejo | Astra | se gira el choque entero antes de mirar dentro (R16287) |
+| 5 | dimos por deducido un número, el −2 que dice cuándo empieza a notarse la cuerda corta | Astra | **retirado:** va dentro de (O) (R16280) |
+| 6 | en 5 dimensiones faltaba un campo en la lista. No lo vimos ni el autor ni el lector | Astra | el campo se descarta; nada cambia (R16284) |
+| 7 | decíamos que nuestro gravitón tira de la antipartícula | Astra | frase retirada: no hacía falta (R16290) |
+| **8** | **una unión con la gravedad, leída al revés, es la misma** | Astra | **hay una prueba escrita (R16292); Astra es favorable a la idea y pide tres precisiones** |
+
+El octavo pesa. *Si su prueba falla, pasa a ser una novena suposición,* y de ella cuelgan el 24, el 12, el 26, el 10 y el quitar el 8. Lo único que no depende de él es «4, 8, 12, 16…».
+
+**2. Qué ha salido.**
+
+1. *Cada lado de la cuerda tiene sitio 24 o sitio 12.* Salen de sitio = 24 × coste: 24 × 1 = 24 y 24 × 1/2 = 12.
+2. *Los topes.* 24 + 2 = 26. Con un quark, cada dirección ocupa 3/2: 12 ÷ (3/2) + 2 = 10.
+3. *Los quarks.* La mano quita 5, 6, 7, 9 y 10. Las cuentas de cargas quitan el 8. Queda **4**.
+
+**Lo que cuesta:**
+
+> 8 condiciones impuestas + 3 extrapoladas = 11
+> 11 + 1 paso por confirmar = 12, *y aparte las 8 suposiciones*
+
+Ayer eran 12 condiciones. La antipartícula ha salido de la lista y ha dejado a la vista el paso 8. *No es un ahorro todavía: es saber mejor qué falta.*
+
+La ley **selecciona** el 4 a partir de quarks como los nuestros. No dice por qué el mundo es así, y 26 y 10 son topes.
+
+**3. La antipartícula, por dos caminos.** Que cada partícula con carga traiga otra de igual masa y carga contraria ya no se pide: se deduce (R16189). Una segunda sesión lo demostró *sin mirar la primera prueba* (R16340), y encontró la misma idea: girar el choque entero. Astra es favorable a los pasos 2 a 7. *Es la misma línea y el mismo modelo dos veces, no un árbitro de fuera.*
+
+**4. Una idea que no ha compensado.** ¿Se pueden cambiar las ocho suposiciones por una sola frase? La frase era: «una cuerda se puede cortar por cualquier anillo, y da igual por dónde».
+
+- Tal como suena es falsa. En un ejemplo, cortar por un sitio da −2514 y por otro −1535. *Comprobado por código.*
+- Corregida, necesita cinco cláusulas y paga cuatro de las ocho. *Pide más de lo que ahorra.*
+
+Se deja de lado (R16300). Deja algo útil: esas cuatro son consecuencias de la definición habitual de una cuerda, no caprichos nuestros. Por eso ahora van en un paquete, aunque siguen contando como cuatro.
+
+**5. Lo que comprueba la máquina.** *Comprobado en Lean: es lógica y aritmética, no física.* El teorema parte ahora de once hipótesis, y cuatro son pasos hechos a mano (R16266). Además **no está vacío:** hay un mundo de 4 dimensiones que las cumple todas a la vez (R16264). *Límite:* los números del color y de la débil están escritos a mano, y su lado de 12 no es una cuerda relativista completa (R16268).
+
+**6. Qué sigue abierto.**
+
+- El fallo 8: la prueba con las tres precisiones de Astra, y que alguien lea ese texto.
+- Si las ocho suposiciones son ciertas. *No conocemos una cuerda que las rompa; eso no es una prueba.*
+- Que otro modelo lea el texto entero. Astra lo ha leído por partes y no lo certifica.
+
+**Qué viene.** El texto de ese paso, ya corregido, entra en la próxima integración, y una lectura en frío de la prueba entera (`core-review34`). También entran una versión de la ley en seis frases (`core-short5`) y una prueba del «no 8» en cuerdas concretas (`core-real8`). Sigue en marcha `core-ratio62`, la pareja de M62. *De ninguno hay conclusiones aquí.* Las candidatas a ser nuestro mundo no cambian: M1 sigue de referencia.
+
 ## 31 de diciembre de 2026 (décima entrada) · Escribir la prueba entera ha enseñado los huecos. Hoy la ley da «4 u 8»
+
+> *Nota de la undécima entrada:* esta entrada queda como estaba. Donde dice «4 u 8» y «12 condiciones», hoy es 4 con 11 condiciones, 8 suposiciones y un paso por confirmar.
 
 **1. Qué hemos hecho.** La ley 26 → 10 → 4 estaba demostrada a trozos, en muchos informes. La hemos escrito de una sola vez, con las mismas palabras de principio a fin (R15960 a R15968). *Eso es lo que ha enseñado los huecos:* un trozo daba por hecho algo que otro no había dicho.
 

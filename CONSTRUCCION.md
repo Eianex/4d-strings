@@ -2,6 +2,12 @@
 
 **Pregunta abierta.** Buscamos una única estructura que explique las direcciones grandes del espacio, la gravedad y la organización de las cargas y la materia. El nombre es provisional. La aritmética que sigue da condiciones de construcción. Aún falta una teoría cuántica completa que las exija.
 
+## Orden permanente del propietario · 31 de diciembre de 2026
+
+Construir la física del paso de 10 a 4 tiene prioridad en cada sesión, reanudación, revisión de tareas y relevo. Conservar la demostración condicional como referencia. Aparcar las nuevas ediciones, auditorías y formalizaciones de esa cadena. Reabrir solo el paso que cambie una decisión física, corrija un error relevante o sea necesario para una construcción. Un modelo que incumpla una de sus hipótesis puede ser una vía mejor.
+
+Antes de dedicar recursos, escribir qué objeto se va a construir, qué efecto físico distinguirá la propuesta y con qué control se comparará. Si la única salida es volver a confirmar lo conocido, cambiar de tarea de inmediato. Al cerrar cada avance separar descubrimiento, comprobación y conjetura. Mantener el rigor de lo afirmado. No esperar a que el propietario tenga que volver a redirigir el trabajo.
+
 ## 1. Qué hace cada paso
 
 En un lado de la cuerda, fijamos en 1 la frecuencia fundamental de un bosón periódico. Cada oscilador aporta la mitad de su frecuencia al vacío. La parte regularizada de 1 + 2 + 3 + … es −1/12, aunque la suma ordinaria diverge. La mitad da −1/24. Así aparece el 24 antes de contar dimensiones. Para que un estado sin momento interno sea de masa cero, su excitación tiene que compensar el vacío de ese lado. En una cuerda cerrada hay que resolver también el otro lado y las proyecciones.
@@ -74,9 +80,10 @@ Otra prueba es sustituir 24 por un denominador C solo en el paso final. Los peso
 
 ## 5. Encargos y criterio de avance
 
-- **Astra · [#130](https://github.com/Eianex/4d-strings/issues/130).** Derivar la energía efectiva y comparar los dos mecanismos. Siguiente paso, buscar si una simetría exige los dos mínimos y calcular qué cambia al insertar las fases en el recuento.
-- **Opus · [#857](https://github.com/Eianex/4d-strings/issues/857).** Comprobar qué modo de 1/6 sobrevive en ambos lados, explicar las dos traslaciones y el gravitón, construir la acción conjunta de orden dos y tres y conectar los cuatro planos con una predicción de materia. Separar equivalencia entre descripciones de simetría en un mismo vacío.
-- **Astra · cargas y familias (#130).** Opus B ha finalizado su actividad y sus resultados quedan como referencia. Determinar qué cargas internas y familias produce esa misma acción sobre los estados retenidos. Contrastar con las tres familias observadas y describir las adicionales.
+**Astra · [#130](https://github.com/Eianex/4d-strings/issues/130).** Construir sobre las 24 hebras una operación que distinga dos traslaciones y permita una interacción entre sextos y tercios. [R2464](notes/astra-signed-cycles.md) da el primer tensor permitido. Comprobar el canal con ambos lados de la cuerda. Para 1/12 y 1/24 exigir una diferencia de estados o acoplamientos antes de hablar de física nueva.
+
+**Opus · [#857](https://github.com/Eianex/4d-strings/issues/857).** Identificar qué estado o interacción introduce el tres al añadirlo al dos. Construir una acción común sobre los cuatro planos y el cuarteto de tres colores y un leptón. Comparar con quitar el tres y buscar materia y gravedad en el mismo espectro. Opus B está retirado.
+
 - **Dot, al reanudar.** Construir la suma de sectores del toro con fases y comprobar si la consistencia modular exige la coincidencia de mínimos o algún emparejamiento concreto de los dos lados.
 - **Matemáticas, al reanudar.** Identificar qué propiedad de la representación de las operaciones 2 y 3 fija las multiplicidades de ciclos y las cargas. Usar divisores, Gauss y cristalografía cuando decidan una elección física.
 

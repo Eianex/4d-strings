@@ -12,6 +12,12 @@ D = 4 intuition in [docs/origin/conversacion-original.md](docs/origin/conversaci
 
 ## Prioridad central del propietario · 29 de diciembre de 2026 · todas las ramas
 
+### Orden permanente del propietario · 31 de diciembre de 2026
+
+Construir la física del paso de 10 a 4 tiene prioridad en cada sesión, reanudación, revisión de tareas y relevo. Conservar la demostración condicional como referencia. Aparcar las nuevas ediciones, auditorías y formalizaciones de esa cadena. Reabrir solo el paso que cambie una decisión física, corrija un error relevante o sea necesario para una construcción. Un modelo que incumpla una de sus hipótesis puede ser una vía mejor.
+
+Antes de dedicar recursos, escribir qué objeto se va a construir, qué efecto físico distinguirá la propuesta y con qué control se comparará. Si la única salida es volver a confirmar lo conocido, cambiar de tarea de inmediato. Al cerrar cada avance separar descubrimiento, comprobación y conjetura. Mantener el rigor de lo afirmado. No esperar a que el propietario tenga que volver a redirigir el trabajo.
+
 Leer [CONSTRUCCION.md](CONSTRUCCION.md) antes de elegir trabajo en cada sesión, relevo o reanudación. Esta prioridad sustituye las colas científicas anteriores. El objetivo es deducir la ley 26 → 10 → 4 de los primos 2 y 3, con el coste de la primera excitación y la energía de vacío por vibración calculados juntos.
 
 - Paso 1. D = 2 + 24 ÷ 1 = 26

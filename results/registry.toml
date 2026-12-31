@@ -36992,3 +36992,15 @@ date = "2026-12-30"
 depends_on = ["R2462", "R2463"]
 assumptions = ["D=4, normalized scalar primitive orbit, no turned left pole, three free turned right planes, factorizable ordinary bosonic sector trace under S before projection. No symmetric left rotation assumed."]
 evidence = ["notes/astra-eight-integrality.md", "tests/test_astra_eight_integrality.py::test_spin_sign", "tests/test_astra_eight_integrality.py::test_thirds", "tests/test_astra_eight_integrality.py::test_direct_trace", "tests/test_astra_eight_integrality.py::test_mixed_sign"]
+
+[[result]]
+id = "R2464"
+title = "Signed reversal leaves two invariant shifts and allows a mixed sixth–third cubic on two copies of cycles 1,2,3,6"
+owner = "astra"
+claim_issue = 1239
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["Two copies, simultaneous cycle shift, reversal with minus sign exactly on nontrivial cycles. Finite representation only, no claim of a physical amplitude."]
+evidence = ["notes/astra-signed-cycles.md", "tests/test_astra_signed_cycles.py::test_translation_candidates", "tests/test_astra_signed_cycles.py::test_sixth_to_third"]

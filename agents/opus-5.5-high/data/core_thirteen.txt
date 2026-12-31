@@ -1,0 +1,10 @@
+1. SU(9)^2 string: ten-form = (36/144)(tr C^3 + tr C'^3)(tr F^2 + tr F'^2 - p1): True, 20 random fields
+2. projected world: roots 10 + rank 8 -> SU(3) x SU(2)_w x SU(2)_b x U(1)^4
+   left fermions: {'ccb': 6, 'cwa': 6, 'wbs': 4} = (3,2,1) + (3bar,1,2) + (1,2,2)
+   smallest finite turn with the same massless content: order 6 alpha 1, beta 0 in units 1/n
+   ten-form = tr C^3 (tr W^2 - tr W_b^2)/12, no tr C^3 tr C^2 and no tr C^3 p1: True
+   one field with k3 = 1 needs alpha = 0 and alpha = 1/12 at once: unpaid
+   quark x antiquark x scalar wbs uses the nine indices once each: SU(9) invariant, True
+3. five real massless legs in D = 8: k2 e2 k3 e3 k4 e4 k5 e5 determinant = 4.312, not zero
+4. form left by F^F^F in D = 8: 2 -> a colour-neutral potential with two indices
+   tree count for the three sums: tr C^3 tr C^2, tr C^3 tr W^2, tr C^3 p1 = (b/144, N/12, -b/144)

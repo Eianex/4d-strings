@@ -4,6 +4,8 @@
 
 # core-m1both: ¿familias y fuerzas a la vez en M1?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** Los acoplos up con el Higgs 14.0 llevaban un coeficiente puesto a mano que, calculado, sale compatible con cero (R15562, R15567).
+
 > **Nota del 30 de diciembre de 2026, integración 86.** Los fallos de las fuerzas estaban inflados por ir a saltos en la intensidad común (R13925). Sin saltos: de 0 a 0,2 con factor 3 y de 0,8 a 1,3 sin margen, de 10⁷ a 10¹⁰ GeV.
 
 > **Nota del 30 de diciembre de 2026, integración 84.** Hoja rehecha en los puntos de ocho campos (`core-m1sheet`): el error de las fuerzas casi no cambia (R13662) y el mínimo del protón es de 8,3 · 10⁹ a 1,6 · 10¹⁰ GeV con la vara común (R13665). A P1 y P2 les quedan 11 direcciones sin fijar (R13501).

@@ -7,6 +7,8 @@
 
 # core-review18: lectura hostil del paso 1 por la gravedad
 
+> **Nota del 31 de diciembre de 2026, integración 96.** La ley en vigor es ya la cuarta edición, [core-law](core-law.md) (R15200); la tercera está entera en [core-law3](core-law3.md). Las 69 son columnas de una tabla de prueba, no una lista completa (R15507); la prueba general es R15502, a mano. R15180 baja a heurístico.
+
 > **Nota del 31 de diciembre de 2026, integración 95.** **Astra ha leído la sección 2:** los 69 son columnas de una tabla de prueba, no operadores independientes ni un teorema de que no falte ninguno. Lo que pide escribir está en la nota de [core-law4](core-law4.md). «6 + 6 sigue vivo sin la unión en un punto» vale a tres cuerdas; con cuatro cae, con hipótesis (R15363).
 
 > **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15180 a R15187. Programa repetido, misma salida. *Mismo modelo que el autor: no es una revisión de fuera.* **P5′ ya se deduce, con hipótesis** ([core-lasttwo](core-lasttwo.md), R15241). «P3 pide más que 2a» sigue siendo cierto, y está ya en 2b y 2c de core-law (R15244).

@@ -2,6 +2,8 @@
 
 # core-leave: ¿una historia nos deja en 4? ¿Y hacia dónde empuja la fuerza oculta de M56?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** **Vuelto a mirar** con tasas publicadas en [core-history](core-history.md) (R15480 a R15486): las cuerdas enrolladas no eligen el 4.
+
 > **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13680 a R13690 (sin R13684); un autor. Repetidos los programas, misma salida. Un test rehace el máximo en el punto cerrado.
 
 ## Una página para el propietario

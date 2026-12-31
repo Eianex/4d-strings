@@ -4,7 +4,82 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (séptima entrada) · La ley estrena cuarta edición: la frase más rara sobre la superficie ya no se impone. Y al top de M1 le falta peso
+
+**1. La ley, cuarta edición (R15200, con R15500 a R15510 y R15580 a R15587).** *Argumento a mano, con hipótesis. Astra ha leído trozos; nadie de otro modelo ha leído la ley entera.*
+
+La ley es una lista de frases sobre la cuerda. Con ellas y con cuatro hechos de los quarks solo queda el 4. Una de las frases era difícil de creer: «la superficie de la cuerda es igual para todos los observadores». **Ya no se impone.** Lo que la prueba necesitaba de ella sale de dos cosas más sencillas:
+
+1. la gravedad tira de toda cuerda;
+2. las cuerdas se unen en un punto.
+
+De ahí sale que cada lado de la cuerda tiene sitio 24 o sitio 12, y lo demás es contar:
+
+| paso | cuenta | queda |
+|---|---|---:|
+| 1. Lado de 24 | 24 + 2 | **26**, como mucho |
+| 2. Lado de 12, por el giro del quark | 12 ÷ (3/2) + 2 | **10**, como mucho |
+| 3. ¿Y 8? | quedan 12 − 9 = 3, y el color pide 4 | no cabe |
+| 4. La mano del quark | deja 4, 8, 12… | **4** |
+
+*Qué cuesta.* «Se unen en un punto» sostiene ahora también el 24 y el 12. Y dos condiciones dicen más que antes: el tirón de una cuerda muy floja no tiene saltos, y lo que se descarta no toca las direcciones grandes.
+
+| las 12 condiciones | cuántas |
+|---|---:|
+| puestas a mano | 9 |
+| medidas en nuestro mundo y llevadas más lejos | 3 |
+| medidas justo donde la ley las usa | **0** |
+
+**Lo que no hace.** *Selecciona* el 4; no da una causa. No usa el 1/6. Y se lee a orden más bajo: sin supersimetría, al orden siguiente el vacío tiene energía y el espacio deja de ser plano. La edición anterior se guarda entera.
+
+**2. Lo que ha corregido Astra.** Es otro modelo. Su lectura ha cambiado cuatro cosas:
+
+- nuestros «69 términos» eran casillas de una tabla, no una lista completa. *La prueba nueva ya no usa la tabla;*
+- una ecuación nuestra estaba mal. *Se ha cambiado, y la conclusión aguanta;*
+- en el paso que descarta un segundo giro había un salto. *Lo reparó Astra;*
+- en la cuenta de cargas de 8 dimensiones faltaba un paso. *Está cubierto, con hipótesis.*
+
+*No ha auditado la redacción final ni ha repetido los programas.*
+
+**3. Al menos una cuerda cumple la lista (R15460 a R15468).** *Por código las partículas y las masas; a mano varias condiciones. Un autor.*
+
+Una ley que nadie pudiera cumplir no serviría. La cuerda **M50-26**, que ya teníamos guardada, vive en 4 dimensiones, no tiene supersimetría y da masa a sus 48 estados con color. **Es un ejemplo, no una candidata:** varios quarks pesan lo mismo, le sobran parejas y lleva cargas como 0,056. *Falta mirar en ella una frase, la del tirón sin saltos,* que se escribió después.
+
+**4. Lo que no ha salido.**
+
+- **Las cuerdas enrolladas no explican el 4 (R15480 a R15487).** La idea era que solo 3 direcciones se soltaran y crecieran. En nuestras cuerdas no hay nada que enrollar en las otras seis. En las demás, el 3 sale el más probable solo si se elige la intensidad de las fuerzas. *Cierra esta historia, no todas.*
+- **«Las cargas tienen que cuadrar» no sale gratis (R15520 a R15526).** Se puede quitar esa condición, pero hay que poner otra sobre los choques. *La hemos cambiado por esa, que es más clara.* Siguen siendo 12.
+- **Los choques no sustituyen a la superficie (R15540 a R15545).** Saldrían tres condiciones y entrarían cuatro. *A cambio dan un control por otro camino:* con la fórmula de la cuerda, las probabilidades dejan de ser positivas justo por encima de 26 y de 10.
+- **Espacio plano al orden siguiente (R15620 a R15627).** Con lados 24 y 12, que cada término de esa energía sea cero *es lo mismo que* tener supersimetría. No pide un giro de tres. *Un autor; discrepa de un artículo y se está releyendo.*
+
+**5. M1: al top le falta peso (R15560 a R15568).** *Numérico, un programa, un autor.*
+
+Decíamos que con el campo 104 encendido M1 tenía a la vez las tres fuerzas, el Higgs y el protón. **En esos dos puntos el top falla:**
+
+| | top que sale | margen |
+|---|---:|---:|
+| punto P1 | 25 GeV | 19 a 52 |
+| punto P2 | 124 GeV | 78 a 168 |
+| medido | **172,6 GeV** | |
+
+Un número que habíamos supuesto igual a 1 sale −0,002 ± 0,001. Además, el Higgs ligero de esos puntos no es el que tiene el acoplo grande con el top. *Fallan los puntos, no la cuerda.* Con el otro Higgs saldrían 174 GeV, pero eso distingue poco: casi cualquier acoplo grande da entre 170 y 185.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| la ley en vigor es la tercera edición | la cuarta (R15200) |
+| los «69 operadores» son todos los posibles (R15180) | casillas de una tabla; la prueba general es otra, a mano |
+| las sumas de cargas «son cero» | *cierran*, contando lo que paga otro campo |
+| M1 con el 104: fuerzas, Higgs y protón (R13769) | cierto, pero el top falla ahí |
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61.** Medidas reproducidas sin elegirlas: ninguna.
+
+**Qué viene.** El cimiento: qué mantiene plano el espacio al orden siguiente. En marcha y sin conclusiones: `core-flatsix`, `core-sumrule` y, para M1, `core-top104`, que mira si el otro Higgs puede ser el ligero.
+
 ## 31 de diciembre de 2026 (sexta entrada) · El borrador de la ley, leído entero, aguanta. Una máquina ha seguido la cadena. Y 6 + 6 cae solo
+
+> **Correcciones, 31 de diciembre, séptima entrada.** El borrador es ya la ley en vigor, cuarta edición. Las juntas que pedía Astra están escritas, a mano. `core-repair1`, `core-exists`, `core-history` y `core-thirteen` están integrados.
 
 **1. El borrador, leído como enemigo (R15320 a R15327).** *A mano. Segundo lector de nuestra misma línea.*
 
@@ -980,6 +1055,8 @@ En M60, las reglas que podrían proteger al protón son 100 de 500 y 130 de 1440
 
 **5. M1, en corto.**
 
+> **Corrección, 31 de diciembre, séptima entrada.** *El top falla en esos puntos:* sale a 25 y a 124 GeV, y pesa 172,6. Las tres intensidades, el Higgs y el protón siguen cabiendo; el top, no (R15563, R15564).
+
 - **Sitio entre el protón y el Higgs (R13880 a R13889).** Con el campo 104 encendido, las supercompañeras pueden pesar entre 1,5 · 10⁷ y 1,0 · 10⁸ GeV. *Solo si los dos Higgs se reparten el trabajo casi a medias* (tan β cerca de 1). Con un reparto de 1,5 a 1 el hueco se cierra. Sin el 104 no cabe: faltan 10 veces en P1 y 25 en P2. *Un lazo, un autor.*
 - **Qué la tumbaría (R13940 a R13951).** Algo que se vea, nunca el silencio. Una carga fraccionaria libre tumba su clase. Un gluino de 3 TeV que viva menos de 0,1 milmillonésimas de segundo, o una compañera de quark a la vista, tumba los puntos con el 104. No ver romperse el protón no tumba nada: Hyper-Kamiokande cubre una sexta parte de la ventana. Una dimensión que solo sienta la gravedad tumbaría la ley. Ninguna prueba nace del camino 26 → 10 → 4.
 - **Trece cuerdas con un solo Higgs ligero por una simetría (R13720 a R13733).** Ninguna mejora a M1. M45 tiene un solo top, pero su equilibrio no cierra a cinco campos. En la 390 y la 438 el charm sale igual o casi igual de pesado que el top. Las tres quedan en reserva y las otras diez, apartadas.
@@ -1052,6 +1129,8 @@ En la segunda hay una cuerda con **una sola familia**, toda carga suelta entera 
 - las fuerzas fallan por 1,1 a 1,9, cuando se admite 0,5.
 
 No es una demostración de todo a todo orden: cuatro ecuaciones muy largas no se han visto, y casi todos los números largos son sorteados. Seguimos trabajando con los puntos P1 y P2.
+
+> **Corrección, 31 de diciembre, séptima entrada.** *El top falla en esos puntos:* sale a 25 y a 124 GeV, y pesa 172,6. Las tres intensidades, el Higgs y el protón siguen cabiendo; el top, no (R15563, R15564).
 
 **4. M1 con un campo más, el 104 (R13760 a R13769, R13840 a R13849).** M1, con un campo más encendido, tiene un punto elegido a mano donde el equilibrio se cumple hasta ocho campos, quedan justo nuestras 12 fuerzas, y las tres intensidades, el Higgs y el protón caben a la vez, con poco margen. No es todavía un vacío: con diez, once y doce campos quedan empujones sin resolver.
 

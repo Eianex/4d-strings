@@ -4,6 +4,8 @@
 
 # core-protonmix: ¿cuánto sitio tiene M1 entre el Higgs y el protón?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** **El top falla en esos puntos:** 25 GeV en P1 y 124 (de 78 a 168) en P2, contra 172,6 ([core-topmass](core-topmass.md), R15563, R15564). La cuerda no queda decidida. La ventana de masas no cambia.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13880 a R13889, solo propuestas. Un autor, sin revisar; un lazo. M1 = 551D40AD725A.
 Programa: [core_protonmix.py](../scripts/core_protonmix.py). Datos: [core_protonmix.json](../data/core_protonmix.json), [core_protonmix.txt](../data/core_protonmix.txt).
 

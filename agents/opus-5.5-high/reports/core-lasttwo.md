@@ -7,6 +7,8 @@
 
 # core-lasttwo: ¿se pueden deducir las dos últimas frases del paso 1?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** La ley en vigor es ya la cuarta edición, [core-law](core-law.md) (R15200); la tercera está entera en [core-law3](core-law3.md). El paso 1 de 1.2 es ahora R15506, con R15505 como condición suficiente; lo de la sección 5 está en esa edición.
+
 > **Nota del 31 de diciembre de 2026, integración 95.** **Correcciones:** el paso 1 de 1.2 falla entre dos sectores con un gravitón cada uno, 1 − 1 = 0, y se repara dentro de cada uno (R15320). Que nada sin masa gire 3 o más no hace falta suponerlo (R15321). Astra ha leído 1.2: que el residuo del choque de frente se pueda invertir es una condición suficiente, aún sin deducir. *Sección 4:* sin la 9 la prueba no excluye 6 + 6, pero lo excluye su propio giro 3/2 (R15363). No usar R15244 para decir que la 12 «no es nueva».
 
 > **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15240 a R15247. Programa repetido, misma salida. *R15240 y R15241 entran como heurísticos, por debajo de lo propuesto:* el programa no comprueba 1.1 ni 1.2, pasos 1 a 3, y nadie más los ha leído. **Los dos pasos más débiles:** que la matriz del choque se pueda invertir (1.2, paso 1) y que lo que hay en el punto de unión no dependa del momento (2.2, paso 4). El texto de la sección 5 está ya en [core-law4](core-law4.md).

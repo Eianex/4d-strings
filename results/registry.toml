@@ -72577,7 +72577,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R10864", "R13680"]
-assumptions = ["by hand; uses also Astra's R2451", "no process known from the string without the turn to the one with it; not shown impossible", "one author, unreviewed"]
+assumptions = ["by hand; uses also Astra's R2451", "no process known from the string without the turn to the one with it; not shown impossible", "one author, unreviewed", "2026-12-31, integration 96: see R15484 and R15486"]
 evidence = ["agents/opus-5.5-high/reports/core-leave.md", "agents/opus-5.5-high/scripts/core_leave_meet.py", "agents/opus-5.5-high/data/core_leave_meet.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -72589,7 +72589,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = []
-assumptions = ["type II rates: the order of magnitude holds, the factor does not", "IMPOSED: a closed small start, the first expansion and the number of wound strings", "run again while integrating: same output", "one author, unreviewed"]
+assumptions = ["type II rates: the order of magnitude holds, the factor does not", "IMPOSED: a closed small start, the first expansion and the number of wound strings", "run again while integrating: same output", "one author, unreviewed", "2026-12-31, integration 96: the window with a still dilaton selects nothing, since the unfreed directions do not stay small (R15483)"]
 evidence = ["agents/opus-5.5-high/reports/core-leave.md", "agents/opus-5.5-high/scripts/core_leave_meet.py", "agents/opus-5.5-high/data/core_leave_meet.txt", "notes/e6-transposition-331.md", "arXiv:0908.0955", "arXiv:hep-th/0409162"]
 
 [[result]]
@@ -72601,7 +72601,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13680", "R13681", "R13682"]
-assumptions = ["VERDICT for strings with a right-only turn; other histories not looked at", "so 4 is SELECTED, not explained", "one author, unreviewed"]
+assumptions = ["VERDICT for strings with a right-only turn; other histories not looked at", "so 4 is SELECTED, not explained", "one author, unreviewed", "2026-12-31, integration 96: checked again with published rates and three histories (R15486): it closes wound strings, not every history"]
 evidence = ["agents/opus-5.5-high/reports/core-leave.md", "agents/opus-5.5-high/scripts/core_leave_meet.py", "agents/opus-5.5-high/data/core_leave_meet.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -72853,8 +72853,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13660"]
-assumptions = ["one solution of the equilibrium per point, eight draws of the masses: the spread is not a statistical error", "only the command `forces P1` was run again while integrating, same numbers; the rest read from the stored output", "one author, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r13500_r13712_integration_84", "agents/opus-5.5-high/reports/core-m1sheet.md", "agents/opus-5.5-high/scripts/core_m1sheet.py", "agents/opus-5.5-high/data/core_m1sheet.json", "agents/opus-5.5-high/data/core_m1sheet.txt", "notes/e6-transposition-331.md"]
+assumptions = ["one solution of the equilibrium per point, eight draws of the masses: the spread is not a statistical error", "only the command `forces P1` was run again while integrating, same numbers; the rest read from the stored output", "one author, unreviewed", "2026-12-31, integration 96: one of the couplings behind the up masses is now computed and compatible with zero (R15562)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13500_r13712_integration_84", "agents/opus-5.5-high/reports/core-m1sheet.md", "agents/opus-5.5-high/scripts/core_m1sheet.py", "agents/opus-5.5-high/data/core_m1sheet.json", "agents/opus-5.5-high/data/core_m1sheet.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-topmass.md"]
 
 [[result]]
 id = "R13662"
@@ -73107,8 +73107,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13763", "R13665"]
-assumptions = ["checked by a second program of the same line and model (R13840 to R13849); solved to eight fields only: NOT a vacuum", "eight draws, one loop; margin to the ceiling only 1.2, and the ceiling is that of one error", "ESTIMATE of the floor with the ruler of R13421", "products with 104.0 to six values, without the exact zero rule", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 85: CORRECTED: the title said 1.8 to 2.0, an effect of a 0.5 grid (R13845); the ceiling assumes tan beta 1, no stop mixing and one error (R13847); floor confirmed by R13846", "2026-12-30, integration 86: CORRECTED: the title did not say d = 1. With the mixing that M1 gives the floor is about 1.5e7 GeV (0.8e7 to 2.1e7) (R13882, R13887)"]
-evidence = ["tests/test_e6_three_three_one.py::test_r13740_r13870_integration_85", "agents/opus-5.5-high/reports/core-dpair.md", "agents/opus-5.5-high/scripts/core_dpair.py", "agents/opus-5.5-high/data/core_dpair.json", "agents/opus-5.5-high/data/core_dpair.txt", "notes/e6-transposition-331.md"]
+assumptions = ["checked by a second program of the same line and model (R13840 to R13849); solved to eight fields only: NOT a vacuum", "eight draws, one loop; margin to the ceiling only 1.2, and the ceiling is that of one error", "ESTIMATE of the floor with the ruler of R13421", "products with 104.0 to six values, without the exact zero rule", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 85: CORRECTED: the title said 1.8 to 2.0, an effect of a 0.5 grid (R13845); the ceiling assumes tan beta 1, no stop mixing and one error (R13847); floor confirmed by R13846", "2026-12-30, integration 86: CORRECTED: the title did not say d = 1. With the mixing that M1 gives the floor is about 1.5e7 GeV (0.8e7 to 2.1e7) (R13882, R13887)", "2026-12-31, integration 96: the top fails at these points: 25 GeV at P1 and 124 GeV (78 to 168) at P2, against 172.6 (R15563, R15564); the string is not decided (R15568)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13740_r13870_integration_85", "agents/opus-5.5-high/reports/core-dpair.md", "agents/opus-5.5-high/scripts/core_dpair.py", "agents/opus-5.5-high/data/core_dpair.json", "agents/opus-5.5-high/data/core_dpair.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-topmass.md"]
 
 [[result]]
 id = "R13765"
@@ -73119,8 +73119,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13763", "R13665"]
-assumptions = ["checked by a second program of the same line and model (R13840 to R13849); solved to eight fields only: NOT a vacuum", "eight draws, one loop; both values CHOSEN", "the second up quark comes out at 0.4, nearly another top", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 85: CORRECTED: the title said floor 9.7e7 to 9.9e7, 0.26 to 0.71 and 3 of 8; eight draws and a 0.5 grid (R13845, R13846)", "2026-12-30, integration 86: its floor is the case of full mixing too; with the mixing of M1 about 1.4e7 GeV (0.8e7 to 2.6e7) (R13887)"]
-evidence = ["tests/test_e6_three_three_one.py::test_r13740_r13870_integration_85", "agents/opus-5.5-high/reports/core-dpair.md", "agents/opus-5.5-high/scripts/core_dpair.py", "agents/opus-5.5-high/data/core_dpair.json", "agents/opus-5.5-high/data/core_dpair.txt", "notes/e6-transposition-331.md"]
+assumptions = ["checked by a second program of the same line and model (R13840 to R13849); solved to eight fields only: NOT a vacuum", "eight draws, one loop; both values CHOSEN", "the second up quark comes out at 0.4, nearly another top", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 85: CORRECTED: the title said floor 9.7e7 to 9.9e7, 0.26 to 0.71 and 3 of 8; eight draws and a 0.5 grid (R13845, R13846)", "2026-12-30, integration 86: its floor is the case of full mixing too; with the mixing of M1 about 1.4e7 GeV (0.8e7 to 2.6e7) (R13887)", "2026-12-31, integration 96: the top fails at these points: 25 GeV at P1 and 124 GeV (78 to 168) at P2, against 172.6 (R15563, R15564); the string is not decided (R15568)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13740_r13870_integration_85", "agents/opus-5.5-high/reports/core-dpair.md", "agents/opus-5.5-high/scripts/core_dpair.py", "agents/opus-5.5-high/data/core_dpair.json", "agents/opus-5.5-high/data/core_dpair.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-topmass.md"]
 
 [[result]]
 id = "R13766"
@@ -73160,15 +73160,15 @@ evidence = ["agents/opus-5.5-high/reports/core-dpair.md", "agents/opus-5.5-high/
 
 [[result]]
 id = "R13769"
-title = "Verdict: M1 can have forces, Higgs and proton at one point solved to eight fields, at the price of R13766"
+title = "Verdict: M1 can have forces, Higgs and proton at one point solved to eight fields, at the price of R13766, but the top fails there (R15563, R15564)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13764", "R13765", "R13766"]
-assumptions = ["checked by a second program of the same line and model (R13840 to R13849); solved to eight fields only: NOT a vacuum", "VERDICT; string, 38 fields, two values, one Higgs, m_S and gauginos CHOSEN; no measured number reproduced", "one author, unreviewed", "2026-12-30, integration 85: 'at one point' means with the most favourable Higgs ceiling (R13847); pushes at ten, eleven and twelve fields stay unresolved", "2026-12-30, integration 86: with the mixing that M1 gives there is a window of about seven, 1.5e7 to 1.0e8 GeV, only if tan beta is near 1 (R13887)"]
-evidence = ["agents/opus-5.5-high/reports/core-dpair.md", "agents/opus-5.5-high/scripts/core_dpair.py", "agents/opus-5.5-high/data/core_dpair.json", "agents/opus-5.5-high/data/core_dpair.txt", "notes/e6-transposition-331.md"]
+assumptions = ["checked by a second program of the same line and model (R13840 to R13849); solved to eight fields only: NOT a vacuum", "VERDICT; string, 38 fields, two values, one Higgs, m_S and gauginos CHOSEN; no measured number reproduced", "one author, unreviewed", "2026-12-30, integration 85: 'at one point' means with the most favourable Higgs ceiling (R13847); pushes at ten, eleven and twelve fields stay unresolved", "2026-12-30, integration 86: with the mixing that M1 gives there is a window of about seven, 1.5e7 to 1.0e8 GeV, only if tan beta is near 1 (R13887)", "2026-12-31, integration 96: CORRECTED: the top fails at these points: 25 GeV at P1 and 124 GeV (78 to 168) at P2, against 172.6 (R15563, R15564)", "2026-12-31, integration 96: the stored up couplings, 0.27 at P1 and 0.67 to 0.70 at P2, came from a coefficient put by hand (R15567)"]
+evidence = ["agents/opus-5.5-high/reports/core-dpair.md", "agents/opus-5.5-high/scripts/core_dpair.py", "agents/opus-5.5-high/data/core_dpair.json", "agents/opus-5.5-high/data/core_dpair.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-topmass.md"]
 
 [[result]]
 id = "R13780"
@@ -74115,8 +74115,8 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13882", "R13884", "R13886"]
-assumptions = ["VERDICT, provisional; closes at tan beta 1.5 and, at central values, with full mixing", "m_S, gauginos and tan beta CHOSEN; not a vacuum (R13842, R13848)", "2026-12-30: whether tan beta is near 1 in M1 is not settled; core-tan1 is parked", "status given by the author: VERDICT, provisional", "one author, unreviewed", "one loop; no second program", "NOT run again while integrating; stored output read"]
-evidence = ["agents/opus-5.5-high/reports/core-protonmix.md", "agents/opus-5.5-high/scripts/core_protonmix.py", "agents/opus-5.5-high/data/core_protonmix.txt", "agents/opus-5.5-high/data/core_protonmix.json", "notes/e6-transposition-331.md"]
+assumptions = ["VERDICT, provisional; closes at tan beta 1.5 and, at central values, with full mixing", "m_S, gauginos and tan beta CHOSEN; not a vacuum (R13842, R13848)", "2026-12-30: whether tan beta is near 1 in M1 is not settled; core-tan1 is parked", "status given by the author: VERDICT, provisional", "one author, unreviewed", "one loop; no second program", "NOT run again while integrating; stored output read", "2026-12-31, integration 96: the top fails at these points: 25 GeV at P1 and 124 GeV (78 to 168) at P2, against 172.6 (R15563, R15564); the string is not decided (R15568)"]
+evidence = ["agents/opus-5.5-high/reports/core-protonmix.md", "agents/opus-5.5-high/scripts/core_protonmix.py", "agents/opus-5.5-high/data/core_protonmix.txt", "agents/opus-5.5-high/data/core_protonmix.json", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-topmass.md"]
 
 [[result]]
 id = "R13888"
@@ -74247,8 +74247,8 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13181", "R13401", "R12420", "R13843"]
-assumptions = ["nothing in the table tests the path 26, 10, 4", "status given by the author: verdict, uses R13181, R13401 to R13412, R12420, R13843", "one author, unreviewed", "run again while integrating: same output", "2026-12-31, integration 90: the line of the balance test needs 'vibrations' (R14641)"]
-evidence = ["agents/opus-5.5-high/reports/core-kills.md", "agents/opus-5.5-high/scripts/core_kills.py", "agents/opus-5.5-high/data/core_kills.txt", "notes/e6-transposition-331.md"]
+assumptions = ["nothing in the table tests the path 26, 10, 4", "status given by the author: verdict, uses R13181, R13401 to R13412, R12420, R13843", "one author, unreviewed", "run again while integrating: same output", "2026-12-31, integration 90: the line of the balance test needs 'vibrations' (R14641)", "2026-12-31, integration 96: the top fails at these points: 25 GeV at P1 and 124 GeV (78 to 168) at P2, against 172.6 (R15563, R15564); the string is not decided (R15568)"]
+evidence = ["agents/opus-5.5-high/reports/core-kills.md", "agents/opus-5.5-high/scripts/core_kills.py", "agents/opus-5.5-high/data/core_kills.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-topmass.md"]
 
 [[result]]
 id = "R13941"
@@ -78404,14 +78404,14 @@ evidence = ["agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-hig
 
 [[result]]
 id = "R14707"
-title = "VERDICT: from the observed quark to D = 4 the chain is closed with hypotheses; its premise P4 (each side counts separately) is deduced in the covariant class of R14782 and imposed outside it; it links the quarks to D = 4 and does not explain the 4. List of premises in force: R14792"
+title = "VERDICT: from the observed quark to D = 4 the chain is closed with hypotheses; its premise P4 (each side counts separately) is deduced in the covariant class of R14782 and imposed outside it; it links the quarks to D = 4 and does not explain the 4. List of premises in force: R15200"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14463", "R14706", "R13001", "R13141"]
-assumptions = ["VERDICT; not a proof without P1 to P4", "OBSERVED IN 4D: gravity and relativity; quarks with spin 1/2, a hand and colour; the weak force acts on left quarks and on no left antiquark; no more left quarks than left antiquarks; with colour and one hand, only triplets and antitriplets; before the Higgs and without mirror pairs", "COUNTEREXAMPLE that would falsify it: a string with P1 to P4, these facts and D not 4", "Astra (another model, hers) read this text and sees no counterexample under its conditions; she has not reviewed the premises P1 and P3 nor the references; the final pass has been read by nobody else", "tree level", "one author, one code", "2026-12-31, integration 91: CORRECTED: the reference list of premises is that of R14780. P4 is withdrawn in the covariant class of R14782 and imposed outside it. 'Same strength everywhere and always' was missing (R14761)", "2026-12-31, integration 92: the list in force is the third edition, R14792; 'odd D have no hand' must read 'a quark at nearly the speed of light has no hand in odd D' (R14963)"]
+assumptions = ["VERDICT; not a proof without P1 to P4", "OBSERVED IN 4D: gravity and relativity; quarks with spin 1/2, a hand and colour; the weak force acts on left quarks and on no left antiquark; no more left quarks than left antiquarks; with colour and one hand, only triplets and antitriplets; before the Higgs and without mirror pairs", "COUNTEREXAMPLE that would falsify it: a string with P1 to P4, these facts and D not 4", "Astra (another model, hers) read this text and sees no counterexample under its conditions; she has not reviewed the premises P1 and P3 nor the references; the final pass has been read by nobody else", "tree level", "one author, one code", "2026-12-31, integration 91: CORRECTED: the reference list of premises is that of R14780. P4 is withdrawn in the covariant class of R14782 and imposed outside it. 'Same strength everywhere and always' was missing (R14761)", "2026-12-31, integration 92: the list in force is the third edition, R14792; 'odd D have no hand' must read 'a quark at nearly the speed of light has no hand in odd D' (R14963)", "2026-12-31, integration 96: the list in force is the fourth edition, R15200"]
 evidence = ["agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78820,7 +78820,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14740", "R14741", "R14743", "R14747", "R11820"]
 assumptions = ["VERDICT", "CORRECTED before registering (R14786): the report said 'three turned planes' as the third step", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14749"
@@ -79036,7 +79036,7 @@ state = "superseded"
 date = "2026-12-31"
 depends_on = ["R14720", "R14726", "R14782", "R14706", "R13001", "R14789"]
 assumptions = ["VERDICT; not reviewed from outside", "OBSERVED: quarks with spin 1/2; the weak force acts on left quarks and on no left antiquark; as many left antiquarks as left quarks; with colour and one hand only 3 and 3bar; SU(3) and SU(2)", "Astra (another model, hers) read section 2.2 (the deduction of P4) and found no counterexample, and asked for three hypotheses that are now in the list; the final pass has been read by nobody else", "weak premise: one surface equal for every observer, own spin local also towards time (R14825)", "'linearly': see R14784", "registered as heuristic: it rests on verdicts", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 reason = "Third edition of the list: oriented string, one time, no walls, positive energies and the hand of a FAST quark were missing, and 'linearly' is not needed (R14960 to R14969)"
 superseded_by = "R14792"
 
@@ -79050,7 +79050,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14606", "R14720"]
 assumptions = ["proposed as symbolic, registered as heuristic because R14606 is a conjecture here", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14782"
@@ -79062,7 +79062,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14720", "R14726", "R14709", "R14790", "R14791"]
 assumptions = ["CLASS: strings with the full technical list, local representatives of both kinds, NS and R; outside it P4 stays imposed", "read by Astra (hers): in favour, no counterexample; the shortcut of 2.2 c and the row of g' are hers", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14783"
@@ -79074,7 +79074,8 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14792"]
 assumptions = ["'left open' means not excluded by this chain, not that such a string exists", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 92: CORRECTED with the third edition: 'oriented', the antiparticle (locality and positive energy) and 'fast' were not in the account; 'linear closure' leaves it", "2026-12-31, integration 93: without 'weak force read unbroken, quarks and W light against the string' only D = 8 returns (R15065); 'the discards respect the rules' behaves like the other first-step premises"]
-evidence = ["tests/test_e6_three_three_one.py::test_r14620_r14869_integration_91", "agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14620_r14869_integration_91", "agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+survives = [{ id = "R14792", why = "it describes the third edition, which is kept whole as core-law3.md; its account of who uses what is a statement about that text", evidence = "agents/opus-5.5-high/reports/core-law3.md" }]
 
 [[result]]
 id = "R14784"
@@ -79086,7 +79087,7 @@ state = "superseded"
 date = "2026-12-31"
 depends_on = ["R14782", "R14726"]
 assumptions = ["core-review13 did not review the rest of core-law; retitled while integrating with both readings", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 reason = "'Linearly' is not used anywhere: linear closure is a consequence of the weights (R14968, redone in R14793)"
 superseded_by = "R14968"
 
@@ -79100,7 +79101,8 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14783", "R14792"]
 assumptions = ["D = 2 and 3 fall by the hand of the quark, without step 1: asking for D at least 4 in step 1 (R14824) does not assume the 4", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 92: linear closure added (R14968); the bound D >= 4 lives only inside step 1"]
-evidence = ["tests/test_e6_three_three_one.py::test_r14620_r14869_integration_91", "agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14620_r14869_integration_91", "agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+survives = [{ id = "R14792", why = "it describes the third edition, which is kept whole as core-law3.md; its list of unused premises is a statement about that text", evidence = "agents/opus-5.5-high/reports/core-law3.md" }]
 
 [[result]]
 id = "R14786"
@@ -79112,7 +79114,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14681"]
 assumptions = ["wording", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14787"
@@ -79124,7 +79126,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14720", "R14726", "R14444", "R11285", "R14420"]
 assumptions = ["by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["tests/test_e6_three_three_one.py::test_r14620_r14869_integration_91", "agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14620_r14869_integration_91", "agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14788"
@@ -79136,7 +79138,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = []
 assumptions = ["by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["tests/test_e6_three_three_one.py::test_r14620_r14869_integration_91", "agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14620_r14869_integration_91", "agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14789"
@@ -79148,7 +79150,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14724"]
 assumptions = ["gaps found by Astra (hers); the deduction of 3' for averages has been read by nobody else", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 92: CORRECTED: 'under linear closure' removed, 'oriented' and 'total rotations' added; the step 'zero norm, hence W = 0' was false and its proof is now that of R14966; the own spin S survives too (R14967)"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14790"
@@ -79160,7 +79162,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14720"]
 assumptions = ["by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14791"
@@ -79172,7 +79174,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = []
 assumptions = ["argument by Astra (hers)", "by hand; the program only keeps the account of which lemma uses which premise, it does not prove the lemmas", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14800"
@@ -79243,8 +79245,8 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14804", "R14800"]
-assumptions = ["VERDICT", "chosen in M1: the string, 38 fields on, two or three values, one tuned Higgs, tan beta near 1, superpartner masses, one phase; balance to nine fields, fails at ten; with field 104 on, to eight", "verdicts on stored results; the table inherits the limits of each report", "one author, one code, unreviewed from outside", "2026-12-31, integration 93: the light Higgs by order was looked at (R14909): P1 and P2 need one tuned number; the order of the candidates does not change"]
-evidence = ["agents/opus-5.5-high/reports/core-best.md", "agents/opus-5.5-high/scripts/core_best.py", "agents/opus-5.5-high/data/core_best.txt", "notes/e6-transposition-331.md"]
+assumptions = ["VERDICT", "chosen in M1: the string, 38 fields on, two or three values, one tuned Higgs, tan beta near 1, superpartner masses, one phase; balance to nine fields, fails at ten; with field 104 on, to eight", "verdicts on stored results; the table inherits the limits of each report", "one author, one code, unreviewed from outside", "2026-12-31, integration 93: the light Higgs by order was looked at (R14909): P1 and P2 need one tuned number; the order of the candidates does not change", "2026-12-31, integration 96: the top fails at these points: 25 GeV at P1 and 124 GeV (78 to 168) at P2, against 172.6 (R15563, R15564); the string is not decided (R15568)"]
+evidence = ["agents/opus-5.5-high/reports/core-best.md", "agents/opus-5.5-high/scripts/core_best.py", "agents/opus-5.5-high/data/core_best.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-topmass.md"]
 
 [[result]]
 id = "R14820"
@@ -79552,11 +79554,13 @@ title = "VERDICT, third edition of the law in one text, the list of premises in 
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-31"
 depends_on = ["R14720", "R14726", "R14782", "R14706", "R13001", "R14821", "R14822", "R14960", "R14963", "R14966", "R14967", "R14968", "R14969"]
 assumptions = ["VERDICT; replaces the wording of R14780; no new physics", "IMPOSED: the list of section 1 of the report. Weakest premise: one surface for every observer with local own spin, also towards time", "OBSERVED: quarks with spin 1/2; at nearly the speed of light the weak force acts on left quarks and on no left antiquark; as many left antiquarks as left quarks; with colour and one hand only 3 and 3bar", "'closed' stays because of the open case R14846", "Astra (another model, hers) has read parts of the earlier ones and has not seen the correction on odd D", "registered as heuristic: it rests on verdicts", "program run again while integrating: same output; it keeps the account of who uses what and checks hands and weights, it does not prove the lemmas", "one author, one code, unreviewed from outside", "2026-12-31, integration 93: THREE PHRASES ADDED (R15065, R15066), nothing else changes: the step D = 8 reads the weak force unbroken, with quark and W masses small against the string; the discards also respect the surface rules; 'weak force' means the W, since right-handed quarks feel the Z. Step 1 is stated for D >= 4. The list has now been read by a second reader of the same line (R15068), by nobody outside", "2026-12-31, integration 94: NOT CHANGED; a conditional draft without imposing premise 3 is R15200 (core-law4.md), waiting for a reader outside this line"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review15.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review15.md"]
+superseded_by = "R15200"
+reason = "replaced by the fourth edition: premise 3 is deduced in what the proof used of it; the text is kept whole in core-law3.md"
 
 [[result]]
 id = "R14793"
@@ -79568,7 +79572,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R14721", "R14821", "R14822"]
 assumptions = ["by hand, same line", "FIRST POINT TO ATTACK: step 3 of section 1.3, the own spin", "that the own spin exists point by point stays imposed; only its survival is deduced", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 93: hypothesis written: without 'respects the rules' G can be lost (R15066)"]
-evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review15.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law3.md", "agents/opus-5.5-high/scripts/core_law.py", "agents/opus-5.5-high/data/core_law.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review15.md"]
 
 [[result]]
 id = "R14960"
@@ -80723,6 +80727,7 @@ date = "2026-12-31"
 depends_on = ["R14792"]
 assumptions = ["by hand; the masses are small at the energies seen, extrapolated to the string", "'weak force' in the table of the hand means the W: right-handed quarks feel the Z", "second reader of the same line and the same model as the authors, not an outside review", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-review15.md", "agents/opus-5.5-high/scripts/core_review15.py", "agents/opus-5.5-high/data/core_review15.txt", "notes/e6-transposition-331.md"]
+survives = [{ id = "R14792", why = "the fact it adds, weak force unbroken and light quarks, is F4 of the fourth edition and does not depend on premise 3", evidence = "agents/opus-5.5-high/reports/core-law.md" }]
 
 [[result]]
 id = "R15066"
@@ -80936,11 +80941,13 @@ title = "The law with premise 3 replaced in both uses has four sentences and 15 
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-31"
 depends_on = ["R15127", "R15046"]
 assumptions = ["DRAFT for comparison, not adopted; the count of conditions depends on how they are split", "four of the conditions are still sentences about the surface that nobody has seen", "the law (R14792) does not use it: the proof in force for D = 8 is still that of core-law and core-joints3", "program run again while integrating: same output", "second reader: core-review17 (R15160-R15166), same line and model, not an outside review", "CORRECTED (core-review17): 15 conditions, not 16; what core-partner changes is not counted", "2026-12-31, integration 94: this count is old: see R15201 and R15200 (conditional draft)"]
 evidence = ["agents/opus-5.5-high/reports/core-d8join.md", "agents/opus-5.5-high/scripts/core_d8join.py", "agents/opus-5.5-high/data/core_d8join.txt", "notes/e6-transposition-331.md"]
+superseded_by = "R15201"
+reason = "count of a draft that was never adopted; the count in force is that of R15201 and R15200"
 
 [[result]]
 id = "R15080"
@@ -80951,8 +80958,8 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["EXTRAPOLATED: the pull of gravity up to first order, measured in 4D for light things, is the same for heavy strings", "steps 3, 5, 6, 7 and 8 of section 1.2 are by hand; the program does not check them", "POSSIBLE FUTURE REPLACEMENT of premise 3 in step 1; the law (R14792) does not use it", "second reader core-review18 (R15180-R15187), same line and model: holds with hypotheses", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: only the leading pull of gravity is needed: the equal pull on spin and the absence of a second turn are deduced, with hypotheses (R15241); gravity sees the sum of the two sides and the split comes from the pointlike joining (R15182); a source for the first order at any mass: R15202", "2026-12-31, integration 95: CORRECTED (R15422, R15421): 'measured in 4D for light things' holds for mass and for rolling bodies, NOT for the own spin of a particle; and the leading pull on heavy strings is deduced from the relativity of collisions, by hand, for strings that can be made from ours"]
-evidence = ["agents/opus-5.5-high/reports/core-partner.md", "agents/opus-5.5-high/scripts/core_partner.py", "agents/opus-5.5-high/data/core_partner.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/reports/core-measured.md"]
+assumptions = ["EXTRAPOLATED: the pull of gravity up to first order, measured in 4D for light things, is the same for heavy strings", "steps 3, 5, 6, 7 and 8 of section 1.2 are by hand; the program does not check them", "POSSIBLE FUTURE REPLACEMENT of premise 3 in step 1; the law (R14792) does not use it", "second reader core-review18 (R15180-R15187), same line and model: holds with hypotheses", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: only the leading pull of gravity is needed: the equal pull on spin and the absence of a second turn are deduced, with hypotheses (R15241); gravity sees the sum of the two sides and the split comes from the pointlike joining (R15182); a source for the first order at any mass: R15202", "2026-12-31, integration 95: CORRECTED (R15422, R15421): 'measured in 4D for light things' holds for mass and for rolling bodies, NOT for the own spin of a particle; and the leading pull on heavy strings is deduced from the relativity of collisions, by hand, for strings that can be made from ours", "2026-12-31, integration 96: complete towers after the projection and the extraction by modes are now written in core-repair1 (R15500 to R15504), by hand; Astra read a first version of part of it"]
+evidence = ["agents/opus-5.5-high/reports/core-partner.md", "agents/opus-5.5-high/scripts/core_partner.py", "agents/opus-5.5-high/data/core_partner.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/reports/core-measured.md", "agents/opus-5.5-high/reports/core-repair1.md"]
 
 [[result]]
 id = "R15081"
@@ -80963,8 +80970,8 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15080"]
-assumptions = ["EXTRAPOLATED: the pull of gravity up to first order, measured in 4D for light things, is the same for heavy strings", "steps 3, 5, 6, 7 and 8 of section 1.2 are by hand; the program does not check them", "FIRST POINT TO ATTACK: that every first-order term with one alpha is own spin or a phase", "POSSIBLE FUTURE REPLACEMENT of premise 3 in step 1; the law (R14792) does not use it", "second reader core-review18 (R15180-R15187), same line and model: holds with hypotheses", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: CORRECTED (R15180): the piece without oscillator cannot mix the two sides, so the whole boost goes side by side; W = 0 of step 3 is not needed, only that three strings do not see it", "2026-12-31, integration 94: the leading pull is enough (R15241)", "2026-12-31, integration 95: CORRECTED (R15422): 'measured in 4D for light things' holds for mass and for rolling bodies, not for own spin"]
-evidence = ["agents/opus-5.5-high/reports/core-partner.md", "agents/opus-5.5-high/scripts/core_partner.py", "agents/opus-5.5-high/data/core_partner.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/reports/core-measured.md"]
+assumptions = ["EXTRAPOLATED: the pull of gravity up to first order, measured in 4D for light things, is the same for heavy strings", "steps 3, 5, 6, 7 and 8 of section 1.2 are by hand; the program does not check them", "FIRST POINT TO ATTACK: that every first-order term with one alpha is own spin or a phase", "POSSIBLE FUTURE REPLACEMENT of premise 3 in step 1; the law (R14792) does not use it", "second reader core-review18 (R15180-R15187), same line and model: holds with hypotheses", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: CORRECTED (R15180): the piece without oscillator cannot mix the two sides, so the whole boost goes side by side; W = 0 of step 3 is not needed, only that three strings do not see it", "2026-12-31, integration 94: the leading pull is enough (R15241)", "2026-12-31, integration 95: CORRECTED (R15422): 'measured in 4D for light things' holds for mass and for rolling bodies, not for own spin", "2026-12-31, integration 96: complete towers after the projection and the extraction by modes are now written in core-repair1 (R15500 to R15504), by hand; Astra read a first version of part of it"]
+evidence = ["agents/opus-5.5-high/reports/core-partner.md", "agents/opus-5.5-high/scripts/core_partner.py", "agents/opus-5.5-high/data/core_partner.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/reports/core-measured.md", "agents/opus-5.5-high/reports/core-repair1.md"]
 
 [[result]]
 id = "R15082"
@@ -80975,8 +80982,8 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15080", "R15081", "R14460", "R14464"]
-assumptions = ["EXTRAPOLATED: the pull of gravity up to first order, measured in 4D for light things, is the same for heavy strings", "if one more term with one alpha appears at first order, the closure of step 9 falls and premise 3 stays", "it does not give the 4, the 1/6 or the primes 2 and 3", "POSSIBLE FUTURE REPLACEMENT of premise 3 in step 1; the law (R14792) does not use it", "second reader core-review18 (R15180-R15187), same line and model: holds with hypotheses", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: CORRECTED: the title said \"from gravity alone\"", "2026-12-31, integration 94: needs positive norms in the interior (R15184)", "2026-12-31, integration 94: needs that gravity reads no second conserved turn (P5'), deduced with hypotheses in R15241", "2026-12-31, integration 94: D >= 4 is a premise that works (R15282), and the graviton must be a vibration of that same string (R15283)", "2026-12-31, integration 94: 28 classes of published strings give no counterexample (R15289)", "2026-12-31, integration 95: Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 95: CORRECTED (R15422): the equal pull is measured for mass and for rolling bodies, not for own spin"]
-evidence = ["agents/opus-5.5-high/reports/core-partner.md", "agents/opus-5.5-high/scripts/core_partner.py", "agents/opus-5.5-high/data/core_partner.txt", "tests/test_e6_three_three_one.py::test_r15080_r15166_integration_93", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/reports/core-measured.md"]
+assumptions = ["EXTRAPOLATED: the pull of gravity up to first order, measured in 4D for light things, is the same for heavy strings", "if one more term with one alpha appears at first order, the closure of step 9 falls and premise 3 stays", "it does not give the 4, the 1/6 or the primes 2 and 3", "POSSIBLE FUTURE REPLACEMENT of premise 3 in step 1; the law (R14792) does not use it", "second reader core-review18 (R15180-R15187), same line and model: holds with hypotheses", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: CORRECTED: the title said \"from gravity alone\"", "2026-12-31, integration 94: needs positive norms in the interior (R15184)", "2026-12-31, integration 94: needs that gravity reads no second conserved turn (P5'), deduced with hypotheses in R15241", "2026-12-31, integration 94: D >= 4 is a premise that works (R15282), and the graviton must be a vibration of that same string (R15283)", "2026-12-31, integration 94: 28 classes of published strings give no counterexample (R15289)", "2026-12-31, integration 95: Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 95: CORRECTED (R15422): the equal pull is measured for mass and for rolling bodies, not for own spin", "2026-12-31, integration 96: complete towers after the projection and the extraction by modes are now written in core-repair1 (R15500 to R15504), by hand; Astra read a first version of part of it"]
+evidence = ["agents/opus-5.5-high/reports/core-partner.md", "agents/opus-5.5-high/scripts/core_partner.py", "agents/opus-5.5-high/data/core_partner.txt", "tests/test_e6_three_three_one.py::test_r15080_r15166_integration_93", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/reports/core-measured.md", "agents/opus-5.5-high/reports/core-repair1.md"]
 
 [[result]]
 id = "R15083"
@@ -81244,15 +81251,15 @@ evidence = ["agents/opus-5.5-high/reports/core-newidea.md", "agents/opus-5.5-hig
 
 [[result]]
 id = "R15180"
-title = "Of the 69 local operators of total weight 3 for a short graviton of helicity +2, only (own spin or phase) x dX+ DX+ and one-sided pieces without oscillator survive when every matrix element must carry eps.p; mixed left-right operators and a spin-two current times alpha^- fall"
+title = "Of the 69 columns of an ansatz of total weight 3 for a short graviton of helicity +2, only (own spin or phase) x dX+ DX+ and one-sided pieces without oscillator survive when every matrix element must carry eps.p; mixed left-right operators and a spin-two current times alpha^- fall"
 owner = "opus-5.5-high"
 claim_issue = 606
-status = "symbolic"
+status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R15080"]
-assumptions = ["modes up to 2, one transverse plane, different modes of an interior field taken as independent; more directions and the geometric part by hand", "FIRST POINT TO ATTACK together with R15241", "second reader of core-partner, same line and same model as the author: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output", "2026-12-31, integration 95: WORDS (Astra): the 69 are columns of an ansatz, not independent operators nor a completeness theorem; still to be written: that complete towers of X survive the projection, and that a field invisible at leading order does not return through the change of coordinates. Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law"]
-evidence = ["agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/scripts/core_review18.py", "agents/opus-5.5-high/data/core_review18.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "notes/e6-transposition-331.md"]
+depends_on = ["R15080", "R15507"]
+assumptions = ["modes up to 2, one transverse plane, different modes of an interior field taken as independent; more directions and the geometric part by hand", "FIRST POINT TO ATTACK together with R15241", "second reader of core-partner, same line and same model as the author: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output", "2026-12-31, integration 95: WORDS (Astra): the 69 are columns of an ansatz, not independent operators nor a completeness theorem; still to be written: that complete towers of X survive the projection, and that a field invisible at leading order does not return through the change of coordinates. Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 96: LOWERED from symbolic to heuristic: the program checks an ansatz of 69 columns, not a complete set (R15507). The general proof, without a table, is R15502, by hand"]
+evidence = ["agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/scripts/core_review18.py", "agents/opus-5.5-high/data/core_review18.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-repair1.md"]
 
 [[result]]
 id = "R15181"
@@ -81263,8 +81270,8 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15080"]
-assumptions = ["P5' was imposed here; it is now deduced with hypotheses (R15241)", "source for the first order at any mass and spin, if gravity is geometric: R15202", "second reader of core-partner, same line and same model as the author: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output"]
-evidence = ["agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/scripts/core_review18.py", "agents/opus-5.5-high/data/core_review18.txt", "arXiv:1706.00759", "arXiv:1512.00803", "notes/e6-transposition-331.md"]
+assumptions = ["P5' was imposed here; it is now deduced with hypotheses (R15241)", "source for the first order at any mass and spin, if gravity is geometric: R15202", "second reader of core-partner, same line and same model as the author: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output", "2026-12-31, integration 96: P5' is now closed by R15505 and R15506, by hand"]
+evidence = ["agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/scripts/core_review18.py", "agents/opus-5.5-high/data/core_review18.txt", "arXiv:1706.00759", "arXiv:1512.00803", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-repair1.md"]
 
 [[result]]
 id = "R15182"
@@ -81323,7 +81330,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15182", "R15183"]
-assumptions = ["PRECISION (R15244): the joining asks more than premise 2a, but it is already in 2b and 2c of core-law", "the covariant form is not shown", "second reader of core-partner, same line and same model as the author: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output"]
+assumptions = ["PRECISION (R15244): the joining asks more than premise 2a, but it is already in 2b and 2c of core-law", "the covariant form is not shown", "second reader of core-partner, same line and same model as the author: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output", "2026-12-31, integration 96: PRECISION: not premise 3 written in another way; only the own turn and push on physical strings are rebuilt (R15502)"]
 evidence = ["agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/scripts/core_review18.py", "agents/opus-5.5-high/data/core_review18.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -81335,20 +81342,20 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15180", "R15181", "R15182", "R15183", "R15184", "R15185", "R15186"]
-assumptions = ["VERDICT; the report lists P5' too, since then deduced (R15241)", "IMPOSED: closed weak string in flat space, one fast observer, pointlike joining, positive norms, gravity is a vibration of the string", "EXTRAPOLATED: the pull of gravity, measured in 4D for light things, on heavy strings", "it does not give the 4 or the 1/6", "second reader of core-partner, same line and same model as the author: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output", "2026-12-31, integration 95: Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 95: CORRECTED (R15422): the equal pull is measured for mass and for rolling bodies, not for own spin"]
-evidence = ["agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/scripts/core_review18.py", "agents/opus-5.5-high/data/core_review18.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-measured.md"]
+assumptions = ["VERDICT; the report lists P5' too, since then deduced (R15241)", "IMPOSED: closed weak string in flat space, one fast observer, pointlike joining, positive norms, gravity is a vibration of the string", "EXTRAPOLATED: the pull of gravity, measured in 4D for light things, on heavy strings", "it does not give the 4 or the 1/6", "second reader of core-partner, same line and same model as the author: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output", "2026-12-31, integration 95: Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 95: CORRECTED (R15422): the equal pull is measured for mass and for rolling bodies, not for own spin", "2026-12-31, integration 96: the joints Astra asked for are written (R15500 to R15510); the law in force is now R15200 and uses it"]
+evidence = ["agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/scripts/core_review18.py", "agents/opus-5.5-high/data/core_review18.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-measured.md", "agents/opus-5.5-high/reports/core-repair1.md"]
 
 [[result]]
 id = "R15200"
-title = "CONDITIONAL VERDICT, draft of a fourth edition: 26, 10 and 4 with premise 3 as a consequence instead of an input, from twelve conditions (nine imposed, three observed in 4D and extrapolated) and the quark facts; it does not explain the 4 and does not use 1/6"
+title = "VERDICT, fourth edition of the law, in force: 26 and 10 as ceilings and 4, read at lowest order, from twelve conditions (nine imposed, three observed in 4D and extrapolated, none measured where used) and the quark facts; what the proof used of premise 3 is deduced from the pull of gravity and the pointlike joining; it selects the 4 and does not explain it, and does not use 1/6"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R15201", "R15187", "R15241", "R15161", "R15163", "R15126", "R13001", "R14963", "R15320", "R15405", "R15421"]
-assumptions = ["CONDITIONAL DRAFT, not adopted: the reference is still the third edition (R14792, core-law.md); no reader outside this line", "the count depends on how the sentences are grouped: 12 rows against 17, imposed 9 against 15", "UPDATED while integrating with section 5 of core-lasttwo: condition 10 (no second conserved turn) moves from imposed to deduced; the report said thirteen and ten", "weakest steps: core-review18 2.1 (list of operators), core-lasttwo 1.2 step 1 (invertible collision matrix) and 2.2 step 4 (what sits at the joining does not depend on q)", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: the draft read whole by a second reader of the same line holds with changes of words (R15327), now applied with those of core-review20, core-four66 and core-balance: core-law4.md, clean edition. Still 12 rows, nine imposed; Astra has not read step 1. Its F3 now says 'every quark has a mass and colour stays whole' instead of equal numbers", "2026-12-31, integration 95: Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 95: condition 9 is now only the relativity of collisions, with any mass and in any D; that gravity pulls every string by its momentum is deduced (R15421). None of the twelve conditions is measured where the law uses it (R15420)"]
-evidence = ["agents/opus-5.5-high/reports/core-law4.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review19.md", "agents/opus-5.5-high/reports/core-review20.md", "agents/opus-5.5-high/reports/core-balance.md", "agents/opus-5.5-high/reports/core-measured.md"]
+depends_on = ["R15201", "R15187", "R15241", "R15161", "R15163", "R15126", "R13001", "R14963", "R15320", "R15405", "R15421", "R15502", "R15506", "R15587"]
+assumptions = ["VERDICT; replaces the third edition (R14792, kept whole in core-law3.md) since integration 96. Until then it was a conditional draft", "the count depends on how the sentences are grouped: 12 rows against 17, imposed 9 against 15", "UPDATED while integrating with section 5 of core-lasttwo: condition 10 (no second conserved turn) moves from imposed to deduced; the report said thirteen and ten", "weakest steps: core-review18 2.1 (list of operators), core-lasttwo 1.2 step 1 (invertible collision matrix) and 2.2 step 4 (what sits at the joining does not depend on q)", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: the draft read whole by a second reader of the same line holds with changes of words (R15327), now applied with those of core-review20, core-four66 and core-balance: core-law4.md, clean edition. Still 12 rows, nine imposed; Astra has not read step 1. Its F3 now says 'every quark has a mass and colour stays whole' instead of equal numbers", "2026-12-31, integration 95: Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 95: condition 9 is now only the relativity of collisions, with any mass and in any D; that gravity pulls every string by its momentum is deduced (R15421). None of the twelve conditions is measured where the law uses it (R15420)", "2026-12-31, integration 96: IN FORCE. Condition 13 is now a sentence about collisions (R15587), condition 2 asks a regular soft pull and condition 4 that discards leave X alone (R15500, R15502). Still twelve, nine imposed, three extrapolated, zero measured where used", "2026-12-31, integration 96: Astra (another model) read the first version of core-repair1, sections 1, 2.3, 3.2 and 4, and wrote part of the proofs; nobody of another model has read the final wording, nor the whole law", "2026-12-31, integration 96: at one loop without supersymmetry condition 3 fails (R15465): the law is read at lowest order, except the charge sums of condition 13", "2026-12-31, integration 96: the Lean file CoreLaw.lean is untouched and its hypotheses are no longer word by word those of this edition"]
+evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review19.md", "agents/opus-5.5-high/reports/core-review20.md", "agents/opus-5.5-high/reports/core-balance.md", "agents/opus-5.5-high/reports/core-measured.md", "agents/opus-5.5-high/reports/core-repair1.md", "agents/opus-5.5-high/reports/core-review22.md", "tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96"]
 
 [[result]]
 id = "R15201"
@@ -81359,8 +81366,8 @@ status = "symbolic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15080", "R15081", "R15082", "R15180", "R15160", "R15161", "R15162", "R15163"]
-assumptions = ["CONDITIONAL DRAFT, not adopted: the reference is still the third edition (R14792, core-law.md); no reader outside this line", "bookkeeping: the program follows a table written by hand and does not prove the lemmas", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: CORRECTED: the hand also uses condition 9, relativity (R15325); the program table now says so. For 12 + 12 the short forms of lemmas 1 and 2 and the parity are not needed either, given R15323; Astra's algebra lemma stays"]
-evidence = ["agents/opus-5.5-high/reports/core-law4.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review19.md"]
+assumptions = ["CONDITIONAL DRAFT, not adopted: the reference is still the third edition (R14792, core-law.md); no reader outside this line", "bookkeeping: the program follows a table written by hand and does not prove the lemmas", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: CORRECTED: the hand also uses condition 9, relativity (R15325); the program table now says so. For 12 + 12 the short forms of lemmas 1 and 2 and the parity are not needed either, given R15323; Astra's algebra lemma stays", "2026-12-31, integration 96: this edition is now the law in force"]
+evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review19.md"]
 
 [[result]]
 id = "R15202"
@@ -81372,7 +81379,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = []
 assumptions = ["abstract, introduction and section 2 of the source read; it assumes a covariant action", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law4.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "arXiv:1706.00759", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "arXiv:1706.00759", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R15203"
@@ -81384,19 +81391,19 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R15080", "R15082", "R15241"]
 assumptions = ["by hand", "CONDITIONAL DRAFT, not adopted: the reference is still the third edition (R14792, core-law.md); no reader outside this line", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law4.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R15204"
-title = "Premise 3 does not vanish for free: one fast observer alone asks less, but with the pull of gravity and pointlike joining at small nonzero momentum it returns premise 3 in light-cone form; what is gained is a cause for the own spin of each side"
+title = "Premise 3 does not vanish for free: one fast observer alone asks less, but with the pull of gravity, the extraction by modes and pointlike joining at small nonzero momentum the own turn and push of each side are rebuilt on physical strings; the full premise, for every observer, is not shown and not used"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R15186"]
-assumptions = ["VERDICT", "what is left of premise 3 sits in \"length = p+\" and \"strings join at one point\" (R15247)", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law4.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "notes/e6-transposition-331.md"]
+depends_on = ["R15186", "R15502"]
+assumptions = ["VERDICT", "what is left of premise 3 sits in \"length = p+\" and \"strings join at one point\" (R15247)", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside", "2026-12-31, integration 96: CORRECTED (core-repair1): the title said that the three return premise 3; what returns is its use in the proof"]
+evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-repair1.md"]
 
 [[result]]
 id = "R15205"
@@ -81408,7 +81415,8 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R15160", "R15161", "R15162", "R15163", "R14792"]
 assumptions = ["by hand; PROPOSED, core-law.md has not been changed", "program run again while integrating; its table was then updated with R15241", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-law4.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "notes/e6-transposition-331.md"]
+survives = [{ id = "R14792", why = "it says which lemmas that edition could drop, and the fourth has dropped them", evidence = "agents/opus-5.5-high/reports/core-law.md" }]
 
 [[result]]
 id = "R15206"
@@ -81422,7 +81430,7 @@ reason = "Answered: yes, and with less than general covariance; the relativity o
 date = "2026-12-31"
 depends_on = ["R15181", "R15202"]
 assumptions = ["question of the draft, answered the same day"]
-evidence = ["agents/opus-5.5-high/reports/core-law4.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "notes/e6-transposition-331.md"]
+evidence = ["agents/opus-5.5-high/reports/core-law.md", "agents/opus-5.5-high/scripts/core_law4.py", "agents/opus-5.5-high/data/core_law4.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R15220"
@@ -81565,8 +81573,8 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15240"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic by hand): the program checks only the covariance step and the example", "WEAKEST STEP: 1.2 step 1, that the collision matrix is invertible at almost every angle because gravity dominates near the forward direction", "also used: a single graviton, and nothing massless with spin above 2", "it is the argument of Coleman and Mandula reduced to what is needed; no novelty claimed", "consequence: the equal pull on spin is deduced too", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: 'a single graviton' is not in the list before the sides are known: with one graviton per sector step 1 fails between sectors, 1 - 1 = 0; repaired inside each sector (R15320). 'Nothing massless with spin above 2' need not be assumed (R15321)", "2026-12-31, integration 95: Astra: an invertible residue of the forward pole, for each mass, is a sufficient condition that is not derived yet; finite multiplicity must be written. Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law"]
-evidence = ["agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/scripts/core_lasttwo.py", "agents/opus-5.5-high/data/core_lasttwo.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "arXiv:hep-th/9605147", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review19.md"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic by hand): the program checks only the covariance step and the example", "WEAKEST STEP: 1.2 step 1, that the collision matrix is invertible at almost every angle because gravity dominates near the forward direction", "also used: a single graviton, and nothing massless with spin above 2", "it is the argument of Coleman and Mandula reduced to what is needed; no novelty claimed", "consequence: the equal pull on spin is deduced too", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: 'a single graviton' is not in the list before the sides are known: with one graviton per sector step 1 fails between sectors, 1 - 1 = 0; repaired inside each sector (R15320). 'Nothing massless with spin above 2' need not be assumed (R15321)", "2026-12-31, integration 95: Astra: an invertible residue of the forward pole, for each mass, is a sufficient condition that is not derived yet; finite multiplicity must be written. Astra (another model) read core-partner 1.2, core-review18 section 2 and core-lasttwo 1.2, and nothing else: favourable to the mechanism, but she keeps the old premise 3 until some joints are written (core-repair1, running). Not a review of the whole law", "2026-12-31, integration 96: step 1 is now R15506, with R15505 as the sufficient condition: by hand, no table"]
+evidence = ["agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/scripts/core_lasttwo.py", "agents/opus-5.5-high/data/core_lasttwo.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "arXiv:hep-th/9605147", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review19.md", "agents/opus-5.5-high/reports/core-repair1.md"]
 
 [[result]]
 id = "R15242"
@@ -81603,6 +81611,7 @@ date = "2026-12-31"
 depends_on = ["R14792"]
 assumptions = ["by hand", "WEAKEST STEP: 2.2 step 4, that what sits at the joining point does not depend on q; for the side of 12 only an abstract was read", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: do not use it to say that condition 12 is not a new premise; the draft now says 'it seems to be 2b and 2c' (core-review19, 2.1)"]
 evidence = ["agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/scripts/core_lasttwo.py", "agents/opus-5.5-high/data/core_lasttwo.txt", "arXiv:0909.4675", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review19.md"]
+survives = [{ id = "R14792", why = "it compares two sentences, that of the third edition and the pointlike joining; both texts are kept", evidence = "agents/opus-5.5-high/reports/core-law3.md" }]
 
 [[result]]
 id = "R15245"
@@ -81961,7 +81970,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15240", "R15241"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic, by hand)", "the program checks the two small matrices only", "also used: the pulls of spin 2 can be measured together (arXiv:hep-th/0007220, abstract only)", "second reader, same line and model as the authors: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic, by hand)", "the program checks the two small matrices only", "also used: the pulls of spin 2 can be measured together (arXiv:hep-th/0007220, abstract only)", "second reader, same line and model as the authors: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output", "2026-12-31, integration 96: in the proof in force this repair is replaced by R15506, which splits the strings into worlds"]
 evidence = ["agents/opus-5.5-high/reports/core-review19.md", "agents/opus-5.5-high/scripts/core_review19.py", "agents/opus-5.5-high/data/core_review19.txt", "tests/test_e6_three_three_one.py::test_r15320_r15407_integration_95", "arXiv:hep-th/0007220", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -81973,7 +81982,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15240", "R15241"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic, by hand)", "only the rank of the conserved charges, D = 4, 6, 8 and 10, is by code", "second reader, same line and model as the authors: not an outside review", "program run again while integrating: same output"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic, by hand)", "only the rank of the conserved charges, D = 4, 6, 8 and 10, is by code", "second reader, same line and model as the authors: not an outside review", "program run again while integrating: same output", "2026-12-31, integration 96: included in R15506"]
 evidence = ["agents/opus-5.5-high/reports/core-review19.md", "agents/opus-5.5-high/scripts/core_review19.py", "agents/opus-5.5-high/data/core_review19.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -82045,7 +82054,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15200", "R15247", "R15320", "R15321", "R15322", "R15323", "R15324", "R15325", "R15326"]
-assumptions = ["VERDICT; the list of 69 operators (R15180) and the exponents of core-partner were not redone", "second reader, same line and model as the authors: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "no world found that meets the list with D other than 4: a search without success, not a proof", "program run again while integrating: same output"]
+assumptions = ["VERDICT; the list of 69 operators (R15180) and the exponents of core-partner were not redone", "second reader, same line and model as the authors: not an outside review", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "no world found that meets the list with D other than 4: a search without success, not a proof", "program run again while integrating: same output", "2026-12-31, integration 96: the draft was adopted as fourth edition with the joints written; Astra read part of them and not the final wording, so the condition of this title is met only in part"]
 evidence = ["agents/opus-5.5-high/reports/core-review19.md", "agents/opus-5.5-high/scripts/core_review19.py", "agents/opus-5.5-high/data/core_review19.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -82273,7 +82282,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15380", "R15126"]
-assumptions = ["the logic is formal (CoreLaw.law_four_gravity); HEURISTIC that the own spin enters with that sign for every interior", "it uses that the sum with curvature closes too (condition 13)", "second reader, same line and model as the authors: not an outside review", "program run again while integrating: same output"]
+assumptions = ["the logic is formal (CoreLaw.law_four_gravity); HEURISTIC that the own spin enters with that sign for every interior", "it uses that the sum with curvature closes too (condition 13)", "second reader, same line and model as the authors: not an outside review", "program run again while integrating: same output", "2026-12-31, integration 96: it asks for something outside the list: that the sum with curvature closes too, which rests on the literature (R15524). A control, not a second proof"]
 evidence = ["agents/opus-5.5-high/reports/core-review20.md", "agents/opus-5.5-high/scripts/core_review20.py", "agents/opus-5.5-high/data/core_review20.txt", "tests/test_e6_three_three_one.py::test_r15320_r15407_integration_95", "lean:FourDStrings.CoreLaw.law_four_gravity", "lean/FourDStrings/CoreLaw.lean", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -82599,3 +82608,797 @@ date = "2026-12-31"
 depends_on = []
 assumptions = ["order of magnitude, by hand", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-measured.md", "agents/opus-5.5-high/scripts/core_measured.py", "agents/opus-5.5-high/data/core_measured.txt", "arXiv:1006.5425", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15460"
+title = "Three sector-0 scalars with one right-moving state and charges a1 + a2 + a3 = 0, a_i.a_j = -1, give an exact tree-level flat line; it gives a mass proportional to v to the states of sectors 0 and 3 with p.a != 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["by hand; the program checks only the Gram matrix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists.md", "agents/opus-5.5-high/scripts/core_exists.py", "agents/opus-5.5-high/data/core_exists.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15461"
+title = "M50-26 (row 26 of the one-line list of core_m50.json): three quark doublets, no left antiquark doublet, b = 0, only 3 and 3bar; two commuting flat lines give mass to all 48 coloured states with colour unbroken"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15460"]
+assumptions = ["M50-26 is an EXAMPLE of the list, not a candidate", "the three heavy upper quarks weigh the same, and so do the three lower ones; two extra quark pairs", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-exists.md", "agents/opus-5.5-high/scripts/core_exists.py", "agents/opus-5.5-high/data/core_exists.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15462"
+title = "On those lines a charge vector exists with quark charges 2/3 and -1/3, neutral lines, no loop mass for the photon and no net handed charge; colourless states then have fractional charges"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15460"]
+assumptions = ["M50-26 is an EXAMPLE of the list, not a candidate", "colourless states with charges such as 0.056: not our world", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-exists.md", "agents/opus-5.5-high/scripts/core_exists.py", "agents/opus-5.5-high/data/core_exists.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15463"
+title = "Of the 65 stored readings with colour only in sectors 0 and 3 and no mirror doublet, none gives mass to every coloured state on such lines with the stored electric charge; four do if the charge is left free"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15460"]
+assumptions = ["complete only over that stored subset; no statement about other strings", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-exists.md", "agents/opus-5.5-high/scripts/core_exists.py", "agents/opus-5.5-high/data/core_exists.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15464"
+title = "At lowest order M50-26 meets the 12 conditions and F1 to F4 of core-law4, once condition 13 says \"close\" instead of \"are zero\"; conditions 4, 6, 9, 12 and one step of 5 and 11 rest on arguments by hand in the turned sectors"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15461", "R15462", "R15466"]
+assumptions = ["M50-26 is an EXAMPLE of the list, not a candidate", "CLOSED BEFORE conditions 2 and 4 got their new phrases: the regular soft pull of condition 2 has not been checked for it; that of condition 4 holds for inner turns (core-repair1, section 1)", "without supersymmetry condition 3 fails at one loop (R15465)", "it does not deduce the 4: the string was already chosen in 4D", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists.md", "agents/opus-5.5-high/scripts/core_exists.py", "agents/opus-5.5-high/data/core_exists.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15465"
+title = "The list is consistent only when read at lowest order plus closure of the one-loop charge sums; without supersymmetry the one-loop vacuum energy breaks condition 3 at any nonzero coupling"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R11109", "R6053"]
+assumptions = ["program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 96: sharper (R15621): with sides 24 and 12, a one-loop energy that vanishes term by term needs a common supercharge"]
+evidence = ["agents/opus-5.5-high/reports/core-exists.md", "agents/opus-5.5-high/scripts/core_exists.py", "agents/opus-5.5-high/data/core_exists.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15466"
+title = "Condition 13 read literally (the sums are zero) fails for M1 and M50-26; both close with the two-index field"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R7151", "R7980"]
+assumptions = ["program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-exists.md", "agents/opus-5.5-high/scripts/core_exists.py", "agents/opus-5.5-high/data/core_exists.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15467"
+title = "M1 fails F2 at its symmetric point and meets it only after pairing one mirror doublet, at points solved to finite order; masses of all its quarks are allowed, not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R13125", "R13161", "R13307", "R13308"]
+assumptions = ["by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15468"
+title = "M53 gives mass to all coloured states on such a line, but its mirror doublet has a mass of the order of the W mass, so F2 fails there"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["by hand on printed charges; proposed as symbolic, entered as heuristic", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-exists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15480"
+title = "At strength 1/25 the ratio of releasing meetings to expansion in the dense phase grows as sqrt(d): 26 to 78 for d = 1 to 9 with the published bonus, 0.015 to 0.044 without; it never singles out three"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["published type II rates, extrapolated to our strings", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-history.md", "agents/opus-5.5-high/scripts/core_history.py", "agents/opus-5.5-high/data/core_history.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15481"
+title = "In the dilute phase the ratio is below 1 for every d from 1 to 9 and falls with d; at d = 3 it is 0.046 (dilaton moving) and 0.038 (still) at size 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["published type II rates, extrapolated to our strings", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-history.md", "agents/opus-5.5-high/scripts/core_history.py", "agents/opus-5.5-high/data/core_history.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15482"
+title = "From the dilute phase at 1/25: with a moving dilaton 3 directions are never freed in six starts (2 are in four); with a still dilaton 3 are freed and 4 are not, a window from below 0.0005 to 0.4 or more"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["published type II rates, extrapolated to our strings", "a chosen list of starts; the window is a feature of a still dilaton, and R15483 removes its use", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-history.md", "agents/opus-5.5-high/scripts/core_history.py", "agents/opus-5.5-high/data/core_history.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15483"
+title = "With a still dilaton the push on each of n equally wound directions of nine is 1/4 - 1/n, outwards for six: they do not stay small, so the window selects nothing"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["case of a known effect; no novelty claimed", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-history.md", "agents/opus-5.5-high/scripts/core_history.py", "agents/opus-5.5-high/data/core_history.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15484"
+title = "For strings with six directions turned on one side only the history has no choice to make: three directions have a size from the start"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R10864", "R13680"]
+assumptions = ["by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-history.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15485"
+title = "From size one at 1/25 thermal expansion grows space by about 1 % or less; reaching the dilute phase costs about exp(-2600) for d = 1 and exp(-5400) for d of 3 or more"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["dense-phase entropy and lowest-order equations", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-history.md", "agents/opus-5.5-high/scripts/core_history.py", "agents/opus-5.5-high/data/core_history.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15486"
+title = "Verdict: the wound-string history is not a cause of D = 4; three is most likely only for a chosen strength near 1/10 or for assumed repeated size jumps"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15480", "R15481", "R15482", "R15483", "R15484", "R15485", "R13681"]
+assumptions = ["VERDICT for wound strings; it does not say that no history can be a cause", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-history.md", "agents/opus-5.5-high/scripts/core_history.py", "agents/opus-5.5-high/data/core_history.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15487"
+title = "2 + 2 = 4 and 2 + 24/12 = 4 stay a coincidence: the worldsheet is the same in the three steps and the ceiling is not"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R10866"]
+assumptions = ["program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-history.md", "agents/opus-5.5-high/scripts/core_history.py", "agents/opus-5.5-high/data/core_history.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15500"
+title = "If the discards and new sectors leave dX single valued and the inner energies are bounded below, the projected string space is (all oscillators of X) times an inner space with full inner Virasoro action; an inner pair appears in strings exactly when its level mismatch is an integer, and then with any oscillators up to one level condition"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-repair1.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15501"
+title = "Extraction by one changed occupation on each side with heavy common spectators: mixed inner fields fall at power zero of eps.p, and [L_-1,[Lbar_-1,K_11]] = h hbar K_00 recovers the zero mode; inner modes and the mass need not be independent symbols"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15500"]
+assumptions = ["by hand; signs and 252 transitions by code", "Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-repair1.md", "agents/opus-5.5-high/scripts/core_repair1.py", "agents/opus-5.5-high/data/core_repair1.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15502"
+title = "Among all local fields of total weight at most 3 and any D >= 4, a first-order pull proportional to eps.p leaves only (own spin or phase) times dX DX+ and one-sided pieces without oscillator; the current of own spin 2, without charge, needs both graviton helicities to be excluded"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15500"]
+assumptions = ["replaces the proof of R15180; uses the regular soft pull, imposed in condition 2", "proposed as symbolic by hand, entered as heuristic", "Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-repair1.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15503"
+title = "No field of weight 1 invisible at leading order returns at first order: a mixed one vanishes, and a one-sided one without charge would already give a pole in eps.p at leading order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15502"]
+assumptions = ["example by code", "Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-repair1.md", "agents/opus-5.5-high/scripts/core_repair1.py", "agents/opus-5.5-high/data/core_repair1.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15504"
+title = "Invisible fields of weight 2 are derivatives of weight 1 fields, (1,1) fields without zero mode, and pairs dX S with cancelling charges; the first are absorbed exactly, G(dC) = (:TC:)_0 - C_0 L_0 - C_0, the second leave nothing visible, the third vanish by varying the mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15502"]
+assumptions = ["by hand; identities on 575 strings by code", "Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-repair1.md", "agents/opus-5.5-high/scripts/core_repair1.py", "agents/opus-5.5-high/data/core_repair1.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15505"
+title = "Sufficient condition for P5': the residue of the forward pole is invertible on an open set of s for each mass; two nearby angles are enough"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15240"]
+assumptions = ["Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-repair1.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15506"
+title = "That condition follows from tree poles, finitely many strings of each mass including zero, positive norms, D >= 4, relativity and the pull of gravity on every string with couplings regular for soft massless strings: leading pulls of spin 3 or more vanish, spin 2 pulls commute and split strings into worlds, and inside each world the leading residue is a positive number"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15505", "R15508", "R15509", "R15510"]
+assumptions = ["WEAKEST STEP according to its author: the regular soft pull, which is imposed; small matrices by code", "Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-repair1.md", "agents/opus-5.5-high/scripts/core_repair1.py", "agents/opus-5.5-high/data/core_repair1.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15507"
+title = "The 18 and 69 of R15180 are columns of an ansatz, 3 + 3 x 5 and 4 + 3 x 19 + 8, not independent operators nor a completeness theorem; eight columns with derivatives of mixed fields are redundant by parts"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["a count; it corrects the words of R15180", "Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-repair1.md", "agents/opus-5.5-high/scripts/core_repair1.py", "agents/opus-5.5-high/data/core_repair1.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15508"
+title = "At order zero a massless particle of integer spin j with symmetric polarisation pulls on massive strings as (e.p)^j times a hermitian matrix, for D >= 4 and couplings regular as q -> 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["proof by Astra, rederived", "Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-repair1.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15509"
+title = "Massless particles of mixed symmetry (D >= 6) and antisymmetric tensors have no pull at order zero on massive strings: the shifts e_i -> e_i + b_i q of each row are independent when the rows are independent modulo q; with q = lambda e_2 and the row e_2 + t f, f one more null vector, t -> 0 and then lambda -> 0 give zero; needs one common Taylor term for all complex directions of q, in tensors without high duals; in D = 4 this speaks of a regular B field, not of a scalar in another description"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["step t, lambda by Astra, rederived; tensors of SO(6) by code", "Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-repair1.md", "agents/opus-5.5-high/scripts/core_repair1.py", "agents/opus-5.5-high/data/core_repair1.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15510"
+title = "In the forward limit t -> 0, q -> 0 at fixed s, t A receives nothing from the exchange of any massless fermion at tree level, for regular vertices and relativistic normalisation; A itself may grow as 1/sqrt(t)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["proof by Astra, rederived", "Astra (another model) read the first version of sections 1, 2.3, 3.2 and 4; not the final wording", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-repair1.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15520"
+title = "The main removal of D = 8 needs exactly two one-loop sums, tr C^3 tr C^2 and tr C^3 tr W^2, both without curvature; tr C^3 p1 enters only the second proof for 24 + 12"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14706", "R15382", "R15400"]
+assumptions = ["by reading the three proofs; with a single two-index field (core-review22)", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-thirteen.md", "agents/opus-5.5-high/scripts/core_thirteen.py", "agents/opus-5.5-high/data/core_thirteen.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15521"
+title = "COUNTEREXAMPLE at lowest order: the states of the D = 8 string SU(9)^2 neutral under two generic turns, with nothing added, meet every condition of the draft law without loops, with (3,2,1) + (3bar,1,2) + (1,2,2) left-handed and balanced colour, and leave tr C^3 tr W^2 / 12 unpaid; so condition 13 does not follow at lowest order. It meets the conditions, not all the facts"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R8224", "R15400"]
+assumptions = ["CORRECTED (R15585): F3 fails at its resting point, so it is not a world of eight dimensions with the four facts", "content and sums by code; closure of the set by hand", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-thirteen.md", "agents/opus-5.5-high/scripts/core_thirteen.py", "agents/opus-5.5-high/data/core_thirteen.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15522"
+title = "If collisions of massless forces are relativistic, have only particle poles and conserve probability also in the first handed effect of one loop, and with F3, F4 and one two-index field, the two sums of R15520 must be paid"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15520", "R15523"]
+assumptions = ["CORRECTED (core-review22): only the handed part of conditions 5, 6 and 9 is asked at one loop; the sums with curvature are not covered", "D = 4 and 6 in the literature; D = 8 by hand", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-thirteen.md", "arXiv:1307.4065", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15523"
+title = "In D = 8 only a neutral massless two-index field can pay them: contact terms correct the two trace factors with opposite signs, and the pole between two and three gauge fields leaves 8 - 6 = 2 antisymmetric indices"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15203", "R13006"]
+assumptions = ["the proof was not enough; completed by R15582 and R15583. Signs: +2 for the trio, -3 for the pair (R15581)", "pieces from the literature, by hand", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-thirteen.md", "arXiv:1402.7062", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15524"
+title = "For sides 24 + 12 in any even D the sums, curvature included, also follow from a complete string loop, without spacetime supersymmetry; that completeness is not in the list and does not follow from it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15521"]
+assumptions = ["Lerche, Schellekens and Warner, Lattices and strings, section 9; the source was not opened by the second reader", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-thirteen.md", "doi:10.1016/0370-1573(89)90077-X", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15525"
+title = "Order of reading: all conditions at lowest order, and only the handed part of 5, 6 and 9 also at one loop; the vacuum energy does not enter the sums"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["CORRECTED (core-review22): the report read 5, 6 and 9 whole at one loop", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-thirteen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15526"
+title = "VERDICT: condition 13 is deduced with one more hypothesis; the draft has 11 conditions, 8 imposed and 3 extrapolated, but 5, 6 and 9 ask for more, so nothing is gained in content"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "superseded"
+date = "2026-12-31"
+superseded_by = "R15587"
+reason = "condition 13 is exchanged, not removed: 12 conditions, 9 imposed"
+depends_on = ["R15521", "R15522", "R15525"]
+assumptions = ["by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-thirteen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15540"
+title = "On one chiral side at the first heavy level the scalar made by two massless vectors has squared strength (26 - D)(D - 2)^2 / (8(D - 1)) for cost 1 and 4(10 - D)(D - 2)^2 / (D - 1) for cost 1/2, up to a positive normalisation; the zeros are the known critical dimensions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-collide.md", "agents/opus-5.5-high/scripts/core_collide.py", "agents/opus-5.5-high/data/core_collide.txt", "arXiv:2201.11575", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15541"
+title = "The tree-level closed formula for four massless neutral states (graviton, B field, dilaton) has negative spin 0 or 2 strengths at the first heavy level above D = 26 for sides of cost 1 + 1 and above D = 10 for 1/2 + 1/2 and 1 + 1/2; with gravitons alone the spin 0, spin 2 and (h1 h2)n three-form channels of levels 1 and 2 allow D = 11 when a side has cost 1/2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15540"]
+assumptions = ["it supposes the closed formula of the string; necessary conditions only", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-collide.md", "agents/opus-5.5-high/scripts/core_collide.py", "agents/opus-5.5-high/data/core_collide.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15542"
+title = "The ceiling depends on the external particle: 23 for the bare Virasoro-Shapiro formula of massless scalars (arXiv:2412.13368, reproduced) and none up to D = 40 for four closed tachyons at levels 0 to 8"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["exact fractions up to the levels printed", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-collide.md", "agents/opus-5.5-high/scripts/core_collide.py", "agents/opus-5.5-high/data/core_collide.txt", "arXiv:2412.13368", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15543"
+title = "For four equal polarisations off the scattering plane the cost 1 side at the first heavy level is proportional to t^2 + t + 4, with no real zero, so the minimal-zeros hypothesis of arXiv:2508.09246 does not cover the graviton of a cost 1 side literally"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["reading of the paper by hand", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-collide.md", "agents/opus-5.5-high/scripts/core_collide.py", "agents/opus-5.5-high/data/core_collide.txt", "arXiv:2508.09246", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15544"
+title = "VERDICT: conditions 1, 11 and 12 of the draft law cannot be exchanged for a sentence on collisions with the published theorems: they fix a four-scalar formula, while 26 and 10 enter with the spin factor of each side, imposed by hand; three conditions out, four in, and the steps on colour and spin 1/2 are lost"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15541", "R15542", "R15543", "R15200"]
+assumptions = ["with the theorems found; a search without success is not an impossibility", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-collide.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15545"
+title = "IDEA: completeness from gravitational scattering (arXiv:2605.20319) might give a reason for condition 8, that quarks and forces are vibrations of the same string"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["IDEA, nothing computed", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-collide.md", "arXiv:2605.20319", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15560"
+title = "The exact top coupling 34.0 98.0 51.0 of M1 is 2^(-1/6) g_st = 2^(1/3) g = 1.26 g, not 0.891 g"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R6741"]
+assumptions = ["the light commands were run again while integrating, same output; the integrals of the coefficients were NOT", "also numerical: 0.8909 in units of g_st", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/scripts/core_topmass.py", "agents/opus-5.5-high/data/core_topmass.txt", "agents/opus-5.5-high/data/core_topmass.json", "agents/opus-5.5-high/reports/core-topmass-criterion.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15561"
+title = "At P1 and P2 of M1 with field 104.0 on, the light H_u is 14.0, whose up couplings need at least two values; the coefficients of 126.0 98.0 (52.0 109.0 120.0), 41.0 36.0 (3.0 89.0) and 34.0 42.0 (2.0 89.0) are 0.630, 0.794 and 0.794"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["the light commands were run again while integrating, same output; the integrals of the coefficients were NOT", "the weight of 14.0, over 99 %, comes from core-tan1, a parked branch that is not integrated", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/scripts/core_topmass.py", "agents/opus-5.5-high/data/core_topmass.txt", "agents/opus-5.5-high/data/core_topmass.json", "agents/opus-5.5-high/reports/core-topmass-criterion.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15562"
+title = "The coefficient of 41.0 42.0 14.0 52.0 109.0 131.0, which gave the top there, is -0.0018 +- 0.0009, compatible with zero, while the integral of its modulus is about 0.49; no exact rule found"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["the light commands were run again while integrating, same output; the integrals of the coefficients were NOT", "one engine; a NUMERICAL zero, two errors away from it, not proved", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/scripts/core_topmass.py", "agents/opus-5.5-high/data/core_topmass.txt", "agents/opus-5.5-high/data/core_topmass.json", "agents/opus-5.5-high/reports/core-topmass-criterion.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15563"
+title = "At P1 with 104.0 = 0.05 the top mass is 25 GeV, band 19 to 52, so the point fails"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15561", "R15562", "R13764"]
+assumptions = ["the light commands were run again while integrating, same output; the integrals of the coefficients were NOT", "the weight of 14.0, over 99 %, comes from core-tan1, a parked branch that is not integrated", "corrections of size |v|^2 estimated, not computed", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/scripts/core_topmass.py", "agents/opus-5.5-high/data/core_topmass.txt", "agents/opus-5.5-high/data/core_topmass.json", "agents/opus-5.5-high/reports/core-topmass-criterion.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15564"
+title = "At P2 with 104.0 = 0.2 and 56.0 = 0.01 the top mass is 124 GeV, band 78 to 168; only all uncertainties pushed together reach 174"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15561", "R15562", "R13765"]
+assumptions = ["the light commands were run again while integrating, same output; the integrals of the coefficients were NOT", "the weight of 14.0, over 99 %, comes from core-tan1, a parked branch that is not integrated", "corrections of size |v|^2 estimated, not computed: the largest uncertainty", "with the coefficient assumed before it gave 172.4 GeV: a coincidence", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/scripts/core_topmass.py", "agents/opus-5.5-high/data/core_topmass.txt", "agents/opus-5.5-high/data/core_topmass.json", "agents/opus-5.5-high/reports/core-topmass-criterion.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15565"
+title = "If the light H_u were entirely 51.0, the exact coupling would give a top of 174 GeV, band 171 to 185, with tan beta 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15560"]
+assumptions = ["the light commands were run again while integrating, same output; the integrals of the coefficients were NOT", "an assumption, not a point of M1", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/scripts/core_topmass.py", "agents/opus-5.5-high/data/core_topmass.txt", "agents/opus-5.5-high/data/core_topmass.json", "agents/opus-5.5-high/reports/core-topmass-criterion.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15566"
+title = "With tan beta fixed by the Higgs mass and superpartners at 1.5e7 to 1e8 GeV, string couplings from 0.7 to 2 times g all give a top of 170 to 185 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15560"]
+assumptions = ["the light commands were run again while integrating, same output; the integrals of the coefficients were NOT", "so hitting 172.6 would only say that the coupling is large", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/scripts/core_topmass.py", "agents/opus-5.5-high/data/core_topmass.txt", "agents/opus-5.5-high/data/core_topmass.json", "agents/opus-5.5-high/reports/core-topmass-criterion.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15567"
+title = "The stored up couplings 0.27 and 0.67 to 0.70 of those points came from a coefficient of modulus one put by hand"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15562"]
+assumptions = ["the light commands were run again while integrating, same output; the integrals of the coefficients were NOT", "CORRECTION of stored tables", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/scripts/core_topmass.py", "agents/opus-5.5-high/data/core_topmass.txt", "agents/opus-5.5-high/data/core_topmass.json", "agents/opus-5.5-high/reports/core-topmass-criterion.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15568"
+title = "M1 does not predict the top mass: its two best points fail and the string is not decided"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15563", "R15564", "R15565", "R15566"]
+assumptions = ["the light commands were run again while integrating, same output; the integrals of the coefficients were NOT", "VERDICT; the criterion was written before the calculation", "whether 51.0 can be the light Higgs with 104.0 on is being looked at in core-top104, without conclusions yet", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/scripts/core_topmass.py", "agents/opus-5.5-high/data/core_topmass.txt", "agents/opus-5.5-high/data/core_topmass.json", "agents/opus-5.5-high/reports/core-topmass-criterion.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15580"
+title = "In D = 8 the change of the handed five-gauge-boson one-loop amplitude under e -> k is five numbers; contact terms move exactly the vectors of zero sum, so the sum is the only obstruction, and it is the one-loop charge sum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["second reader of core-thirteen, same line and same model: not an outside review", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-review22.md", "agents/opus-5.5-high/scripts/core_review22.py", "agents/opus-5.5-high/data/core_review22.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15581"
+title = "The contact omega3{45} ^ omega5{123} changes by +2 per leg of the trio and -3 per leg of the pair (Astra's result, reproduced); the two variation lines of arXiv:1402.7062 have the labels exchanged"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15580"]
+assumptions = ["second reader of core-thirteen, same line and same model: not an outside review", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-review22.md", "agents/opus-5.5-high/scripts/core_review22.py", "agents/opus-5.5-high/data/core_review22.txt", "arXiv:1402.7062", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15582"
+title = "With finite spin and any number of derivatives, only a massless field with two antisymmetric indices can carry the pole that pays the D = 8 sums; hooks with matter loops on the three-boson side are excluded only by the string spectrum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15580"]
+assumptions = ["by hand with exact three-point checks", "second reader of core-thirteen, same line and same model: not an outside review", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-review22.md", "agents/opus-5.5-high/scripts/core_review22.py", "agents/opus-5.5-high/data/core_review22.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15583"
+title = "A massless field with two or three antisymmetric indices has no one-momentum coupling to a gauge boson, so the payer is neutral; that there is only one is not a consequence of collisions, and two of them could pay"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15582"]
+assumptions = ["the soft theorem is quoted from memory", "second reader of core-thirteen, same line and same model: not an outside review", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-review22.md", "agents/opus-5.5-high/scripts/core_review22.py", "agents/opus-5.5-high/data/core_review22.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15584"
+title = "A shifting scalar can pay tr C^3 tr W^2 only by giving mass to the weak force; at 1/alpha = 25 that stays weak up to the string only if m_W is above about 3e-5 string masses, so F4 excludes it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15581"]
+assumptions = ["order of magnitude", "second reader of core-thirteen, same line and same model: not an outside review", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-review22.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15585"
+title = "The neutral-state truncation of R15521 meets the conditions without loops but not F3: the only colour-preserving value that gives quark mass costs energy at lowest order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15521", "R15403"]
+assumptions = ["second reader of core-thirteen, same line and same model: not an outside review", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-review22.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15586"
+title = "The vacuum push at one loop does not enter the obstruction: it is the derivative of the lowest-order amplitude with respect to the coupling; so only the handed part has to be asked at one loop"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15580"]
+assumptions = ["second reader of core-thirteen, same line and same model: not an outside review", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-review22.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15587"
+title = "VERDICT: core-thirteen holds with hypotheses; condition 13 is exchanged for a sentence about collisions, not removed: 12 conditions, 9 imposed, 3 extrapolated"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15522", "R15582", "R15583", "R15586", "R15203"]
+assumptions = ["VERDICT", "second reader of core-thirteen, same line and same model: not an outside review", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-review22.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15620"
+title = "A finite group acting on the four right-moving charges with determinant 1, each element fixing some charge, fixes a common one: the average of det(1 - g) is 2 + n6 - 2 n4, so n4 = 1 + n6/2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["conjecture of arXiv:1710.09237; no written proof found, with one search; no novelty claimed", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:1710.09237", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15621"
+title = "In D = 4 with sides 24 and 12, a one-loop integrand that vanishes for every tau implies N = 1 + n/2 supercharges, n the inner weight-1/2 fields of the 12 side; hence no term-by-term cancellation without supersymmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15620"]
+assumptions = ["by hand; the theorem of the proto-graviton for any interior", "it does not say that the integrated energy cannot vanish with a non-zero integrand: no example known in D = 4", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:1502.03087", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15622"
+title = "The heterotic Gepner orbifolds of arXiv:2102.00683, classes (1) and (2), have a supercharge in the sector 4K or 2K, which repeats the unturned left side with the sign (-1)^beta"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15621"]
+assumptions = ["CONTRADICTS THE SOURCE, not discussed with its authors: the first thing another reader should check", "theta functions compared to 1e-13; the Gepner part by hand", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:2102.00683", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15623"
+title = "With sides 12 and 12 the mechanism works for the quaternion group of order 8 and for Z3 x Z3 with a non-commuting shift, so vanishing one-loop energy asks for no genuine order three and does not exclude it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["phases and commutation checked, not the lattice, the levels or the spectra", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:2602.07113", "arXiv:2607.15349", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15624"
+title = "The order-4 phases printed in arXiv:2602.07113, section 5.2, leave f g^-1 without a supercharge; other order-4 phases satisfy the condition"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["it looks like a misprint of the source", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:2602.07113", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15625"
+title = "Quarks with colour and weak force, no equal-mass partners and term-by-term vanishing one-loop energy do not fit together in a weakly coupled closed string in D = 4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15621", "R11000", "R15260"]
+assumptions = ["one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15626"
+title = "The one-loop zero of the order-2 type II models does not extend to a pointwise zero at two loops"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["one author, not reviewed; being reread in core-flatsix", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "arXiv:hep-th/9912074", "arXiv:hep-th/0312181", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15627"
+title = "For two commuting turns of prime order p the mechanism needs 1 + p charges out of 8, and torus lattices leave only p = 2 and 3; either one suffices"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:2602.07113", "notes/e6-transposition-331.md"]

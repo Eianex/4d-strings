@@ -1,0 +1,22 @@
+1. contact terms: change of each leg, in units of eps(others)
+   [[0, 0, 0, -1, 1], [0, 0, 1, 0, -1], [0, -1, 0, 0, 1], [1, 0, 0, 0, -1]] same at a second random point: True
+   rank 4 sum over the five legs [0, 0, 0, 0]
+   three colour legs alike (a), two weak alike (b): need [3*a + 2*b] = 0
+   can they undo one equal unit on each leg?  False
+2. two-form exchange: value 55903976/41 changes [0, 0, 0, 1, 1] sum 2
+3. loop: int d^8l m^2/(l^2+m^2)^5 / pi^4 = 1/24
+4. traces over a multiplet, /5!
+   (3,1): tr C^5 - 5/6 trC2 trC3 = 0
+   (3,2) - 2(3,1): -c1*c2*w**2*(c1 + c2)/2  / (trC3 trW2) = 1/12
+5. omega3{45} ^ omega5{123}: change per leg [4, 4, 4, -6, -6] sum 0
+6. (gluon, gluon, X), exact: [independent terms, gauge-invariant ones]
+   two-form, 0 momenta: [1, 0]
+   two-form, 2 momenta: [2, 1]
+   three-form, 1 momenta: [1, 0]
+   hook (2,1), 1 momenta: [2, 0]
+   hook (2,1), 3 momenta: [2, 1]
+   (2,1,1), 2 momenta: [1, 0]
+7. (gluon, X, Xbar) with one momentum, the coupling that a charge needs:
+   X with 1 antisymmetric indices: [3, 1]
+   X with 2 antisymmetric indices: [3, 0]
+   X with 3 antisymmetric indices: [3, 0]

@@ -4,6 +4,8 @@
 
 # core-dpair: ¿por qué es ligera la pareja d de M1, y qué la cura?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** **El top falla en esos puntos:** 25 GeV en P1 y 124 (de 78 a 168) en P2, contra 172,6 ([core-topmass](core-topmass.md), R15563, R15564). La cuerda no queda decidida. El acoplo mayor de los quarks up que se daba aquí, 0,27 en P1 y 0,67 a 0,70 en P2, llevaba un coeficiente puesto a mano; calculado sale compatible con cero (R15562, R15567).
+
 > **Nota del 30 de diciembre de 2026, integración 88.** **CORRECCIÓN:** el número del producto de doce campos sí se puede calcular con el programa de cuatro campos girados (R13907). No se ha hecho.
 
 > **Nota del 30 de diciembre de 2026, integración 86.** El suelo del protón de este informe supone mezcla total de familias. Con la que sale en M1 baja a 1,5 · 10⁷ GeV en P1 y 1,4 · 10⁷ en P2, y queda un hueco de unas siete veces hasta el Higgs, solo si tan β está cerca de 1 (R13882, R13887).

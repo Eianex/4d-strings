@@ -1,6 +1,84 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, sexta entrada): una máquina ha seguido nuestra cadena, y qué quiere decir eso
+## Lo último (31 de diciembre, séptima entrada): de dónde salen el 24 y el 12, y qué parte ponemos nosotros
+
+**En una frase.** La ley que lleva de 26 a 10 y a 4 tiene texto nuevo. Su frase más rara ya no se impone: sale de que la gravedad tira de todo y de que las cuerdas se unen en un punto.
+
+### 1. Tres clases de frase
+
+Antes de empezar, una distinción. En física no todas las frases valen lo mismo:
+
+1. **Premisa.** La ponemos nosotros. «Las partículas son cuerdas cerradas». *Nadie lo ha visto.*
+2. **Hecho llevado más lejos.** Se ha medido aquí, y suponemos que vale también allí. «Los choques cumplen la relatividad». *Medido en los aceleradores; en una cuerda pesada, no.*
+3. **Deducción.** Sale de las otras. *Si aquellas son verdad, esta también.*
+
+Una buena ley tiene pocas de las dos primeras y muchas de la tercera. Hoy hemos pasado una frase de la primera clase a la tercera.
+
+### 2. La cadena, paso a paso
+
+Una cuerda cerrada tiene dos lados: las ondas que corren en un sentido y las que corren en el otro. Cada lado tiene un *sitio*: cuánto cabe vibrando en él.
+
+1. **La gravedad tira de toda cuerda.** Tira de su masa y también de su giro.
+2. **Las cuerdas se unen en un punto.** Una onda de gravedad es una cuerda. Cuando toca a otra, la toca en un solo sitio. Ahí tiene que notar cuánto gira.
+3. **Luego el giro está repartido por toda la cuerda,** trozo a trozo. Repartirlo ocupa sitio, y las cuentas solo cierran de dos maneras: *sitio 24 o sitio 12.*
+4. **Lado de 24.** Cada dirección ocupa 1. Caben 24. Sumamos 2, el tiempo y la dirección en que vuela la cuerda: 24 + 2 = **26**.
+5. **Lado de 12.** El quark gira 1/2. Para eso cada dirección lleva una pareja que ocupa 1/2: en total, 1 + 1/2 = 3/2. Caben 12 ÷ (3/2) = 8, y 8 + 2 = **10**.
+6. **¿Y 8?** Son 8 − 2 = 6 direcciones, y ocupan 6 × 3/2 = 9. Quedan 12 − 9 = 3. La fuerza de color tiene 8 portadores y cada uno pide 1/2: hacen falta 4. **3 contra 4: no cabe.** *Con el color en el otro lado, las cargas no cuadran.*
+7. **La mano.** Un quark rápido gira como un tornillo a derechas o a izquierdas. La fuerza débil siente al zurdo y a ningún antiquark zurdo. Eso solo puede pasar en 4, 8, 12… dimensiones. De 12 en adelante no cabe, y el 8 ha caído. Queda el **4**.
+
+*Antes,* el paso 3 necesitaba una premisa difícil: «la superficie de la cuerda es igual para todos los observadores». *Ahora* bastan los pasos 1 y 2.
+
+**No es gratis.** «Se unen en un punto» es una premisa, y ahora sostiene más peso. También hemos tenido que decir que la gravedad de una cuerda muy floja no da saltos.
+
+### 3. ¿Cuánto ponemos nosotros?
+
+Son 12 frases sobre la cuerda. **9 son premisas y 3 son hechos llevados más lejos.** Ninguna está medida justo donde la usamos.
+
+Y una cosa importante. Esta ley dice: *unos quarks como los nuestros no caben en otro número de dimensiones.* No dice por qué el mundo es así. Es como decir «esta llave solo abre esta puerta»: útil, pero no explica quién puso la puerta.
+
+### 4. ¿Hay alguna cuerda que la cumpla?
+
+Imagina esta ley: «todo triángulo de cuatro lados es azul». No es falsa, pero no habla de nada, porque no existe ninguno. Teníamos que comprobar que a la nuestra no le pasa eso.
+
+*No le pasa, en lo que hemos mirado.* Una cuerda que teníamos guardada, **M50-26**, vive en 4 dimensiones y todos sus quarks pesan. **Pero no es nuestro mundo:** le salen quarks con el mismo peso, le sobran otros, y tiene partículas con una carga de 0,056 veces la del electrón. Nadie ha visto nada así. Es un ejemplo.
+
+### 5. Tres ideas que no han funcionado
+
+**Gomas alrededor del universo.** Imagina el universo recién nacido, pequeño, con cuerdas enrolladas como gomas que no lo dejan crecer. Dos gomas se sueltan si se tocan. Tocarse es fácil con 3 direcciones y difícil con más. ¿Crecieron 3 por eso?
+
+Hemos hecho la cuenta. *No.* En nuestras cuerdas, seis direcciones no admiten gomas. En otras cuerdas el 3 gana solo si eliges a propósito la intensidad de las fuerzas. *Cierra esta historia; puede haber otras.*
+
+**Quitar «las cargas cuadran».** En un mundo de 8 dimensiones hay unas sumas de cargas que tienen que dar bien. Queríamos deducirlo. Se puede, pero pidiendo otra cosa a cambio. *Hemos cambiado una frase por otra más clara.*
+
+**Hablar solo de choques.** La superficie de una cuerda no se ve; los choques, sí. ¿Se puede escribir la ley solo con choques? *Saldrían tres frases y entrarían cuatro.* No compensa. Pero deja algo bonito: una probabilidad no puede ser negativa, y en el choque de dos ondas de gravedad y sus compañeras aparecen estos factores:
+
+> con sitio 24 en cada lado: (**26** − D) × algo positivo
+> con sitio 12: (**10** − D) × algo positivo
+
+D es el número de dimensiones. Con D = 27, 26 − 27 = −1: *negativo, prohibido.* Los mismos topes, por otro camino.
+
+### 6. Una mala noticia para nuestra cuerda favorita
+
+M1 es la cuerda que más se parece a nuestro mundo. Hace un día contábamos que, encendiendo un campo más, le cabían a la vez las tres fuerzas, el Higgs y el protón. *Faltaba mirar el quark más pesado, el top.* El de verdad pesa 172,6 GeV, casi como un átomo de oro.
+
+En los dos puntos que usamos sale así:
+
+- en el primero, **25 GeV**;
+- en el segundo, **124 GeV**, con un margen de 78 a 168.
+
+¿Qué pasó? El peso del top es un producto: *un coeficiente por varios valores encendidos*. El coeficiente no lo sabíamos y poníamos 1. Lo hemos calculado: −0,002 ± 0,001. *Casi nada, quizá cero.*
+
+Lo curioso es que con el 1 inventado el segundo punto daba 172,4 GeV. **Un acierto de casualidad.** Por eso conviene calcular los números y no fiarse de que encajen.
+
+*Falla el punto, no la cuerda.* M1 puede tener otros, y se está mirando uno.
+
+### 7. Quién lo ha leído
+
+Astra, que es otro modelo, ha leído varios trozos de la prueba nueva. Encontró una fórmula mal escrita y dos saltos. Uno lo arregló Astra; el otro queda cerrado con hipótesis. **Nadie de fuera ha revisado la ley entera.** *Confianza:* argumento físico, hecho a mano, con las cuentas comprobadas por código.
+
+## 31 de diciembre (sexta entrada): una máquina ha seguido nuestra cadena, y qué quiere decir eso
+
+*Corrección, 31 de diciembre, séptima entrada: los pasos que pedía Astra están escritos, y la ley oficial es ya la nueva.*
 
 **En una frase.** Hemos escrito la ley como una lista de frases y un ordenador ha comprobado que de ellas sale el 4. *No ha comprobado que las frases sean verdad.*
 
@@ -1234,6 +1312,8 @@ M1 tiene una pareja de quarks de más, demasiado ligera, que estropea dos cosas 
 Hay un campo que sí lo lleva, el 104. Lo encendemos, y la pareja se vuelve pesada. Lo que hemos comprobado se resume así:
 
 > M1, con un campo más encendido, tiene un punto elegido a mano donde el equilibrio se cumple hasta ocho campos, quedan justo nuestras 12 fuerzas, y las tres intensidades, el Higgs y el protón caben a la vez, con poco margen. No es todavía un vacío.
+
+*Corrección, 31 de diciembre: ahí falla el quark top, que sale a 25 y a 124 GeV y pesa 172,6. Lo contamos en la séptima entrada de ese día.*
 
 Vamos a desmontar esa última frase. En un vacío de verdad, todos los empujones se compensan. Cada empujón es un producto de campos, y los contamos por cuántos campos tiene:
 

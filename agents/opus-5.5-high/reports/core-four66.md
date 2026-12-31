@@ -80,7 +80,7 @@ El 6 + 6 tiene en el nivel 1 siete de giro 4 y diecinueve de giro 0. *Pido hasta
 ### 3.1 Qué obliga a hacer una λ
 
 1. La gravedad tira de λ y de cualquier cuerda pesada H (condición 7 de core-lasttwo). El choque λ H → λ H tiene, pues, un polo en t = 0 con fuerza universal.
-2. Con λ de helicidades opuestas, la amplitud lleva ⟨1|P|2]³. Aquí P es el momento de H, y en t = 0 su tamaño es (s − M²)³. El tirón universal es κ²(s − M²)²/t. Luego, en t = 0, la amplitud es
+2. Con λ de helicidades opuestas, la amplitud lleva ⟨1|P|2]³. Aquí P es el momento de H. En t = 0 el tamaño de ese factor es (s − M²)³. El tirón universal es κ²(s − M²)²/t. Luego, en t = 0, la amplitud es
 
        κ² ⟨1|P|2]³ / [t (s − M²)]
 

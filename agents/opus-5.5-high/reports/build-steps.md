@@ -1,5 +1,5 @@
 **Qué se ha construido:** la escalera de masas con un solo valor encendido S, para quarks y para neutrinos, con los coeficientes que la cuerda da calculados. Incluye la lista de peldaños de neutrino que M30 permite.
-**Qué predicción cambia:** con el S que pide el quark charm, el mejor peldaño de neutrino da entre 0,01 y 0,03 eV, frente a los 0,05 eV medidos. La tensión baja de «dos órdenes» a un factor entre 2 y 5. No hace falta una segunda escala por órdenes de magnitud. Los vacíos guardados de M30 no usan ese peldaño.
+**Qué predicción cambia:** con el S que pide el quark charm, el mejor peldaño de neutrino da entre 0,013 y 0,028 eV, y en M30 la mitad como mucho por pareja, frente a los 0,05 eV medidos. La tensión baja de «dos órdenes» a un factor entre 2 y 8. No hace falta una segunda escala por órdenes de magnitud. Los vacíos guardados de M30 no usan ese peldaño.
 **Qué es nuevo y qué es comprobación:** nuevos en este repositorio son el reparto de peldaños de M30 y del laboratorio, y la relación entre el charm y el neutrino en la que S desaparece. Es conocido el mecanismo del balancín (un neutrino derecho pesado hace ligero al normal), también el tamaño de S con un U(1) anómalo, y que el balancín pide masas cercanas a 10¹⁵ GeV.
 
 # build-steps: un valor S, ¿cuántas masas? (R17217 a R17226 propuestos)
@@ -27,22 +27,22 @@ Cada acoplo de arriba **añade** valores S y la masa de abajo los **quita**. Con
 m = (número) × g × (v² / M_P) × (M_P / S)ᵏ, con k = valores de abajo − valores de arriba.
 
 1. k = 0: unos 3 × 10⁻⁵ eV. S no aparece.
-2. k = 1: de **0,010 a 0,027 eV**.
+2. k = 1: de **0,013 a 0,028 eV**, si todo el Higgs participa en los dos acoplos.
 3. k = 2: de 4 a 17 eV.
 
-De un peldaño al siguiente se multiplica por M_P / S y por el cociente de los números. Lo medido, 0,050 eV, queda justo encima del peldaño k = 1.
+De un peldaño al siguiente se multiplica por M_P / S y por el cociente de los números. Lo medido, 0,050 eV, queda entre dos y cuatro veces por encima del peldaño k = 1.
 
 **Paso 4. ¿Qué peldaños existen?** Miro parejas directas n, n′, sin cadenas de varios n.
 
 - **k = 2 no aparece en M30.** Era la opción de unos 2 eV del encargo.
-- **k = 1 sí aparece en M30.** Uno de los n se une a L sin valores. El otro necesita un valor, y la masa que los junta necesita dos.
+- **k = 1 sí aparece en M30.** Uno de los n se une a L sin valores. El otro necesita un valor, y la masa que los junta necesita dos. Pero esos dos acoplos usan Higgs distintos. El Higgs ligero se reparte entre ellos, y una pareja da como mucho la mitad: de 0,006 a 0,014 eV.
 - La forma más simple de k = 1 sería un n con masa a un valor y los dos acoplos sin valores. No existe ni en M30 ni en E8 × E8 × E6.
 
 **Paso 5. Lo que sale en palabras de partículas.** Si el charm y el neutrino usan el mismo S con esos peldaños, S se cancela:
 
 masa del neutrino ≈ N × g² × v³ / (M_P × masa del charm) ≈ **0,015 a 0,018 eV**.
 
-Se queda corta en un factor 3. Con las incertidumbres declaradas, entre 2 y 5.
+Se queda corta en un factor 3. Con las incertidumbres declaradas, entre 2 y 4. En M30, con una sola pareja, entre 4 y 8.
 
 **Paso 6. Lo que falla.**
 
@@ -63,7 +63,8 @@ Se queda corta en un factor 3. Con las incertidumbres declaradas, entre 2 y 5.
 | Masa de n con un valor | – | g S = 0,7 a 1,2 × 10¹⁵ GeV | – |
 | Masa de n con dos valores | – | N g S² / M_P = 0,9 a 3,4 × 10¹² GeV | – |
 | Neutrino, k = 0 | – | 2,8 a 3,5 × 10⁻⁵ eV | 0,050 eV |
-| Neutrino, k = 1 | – | 0,010 a 0,027 eV | 0,050 eV |
+| Neutrino, k = 1 | – | 0,013 a 0,028 eV | 0,050 eV |
+| Lo mismo en M30, una pareja | – | hasta 0,006 a 0,014 eV | 0,050 eV |
 | Neutrino, k = 2 | – | 4,5 a 17 eV | 0,050 eV |
 
 **Balance:** un número continuo elegido (S), un peldaño elegido (k = 1), y una medida reproducida solo en orden de magnitud.
@@ -107,7 +108,9 @@ Factores de combinación, *symbolic*: con cuatro campos distintos, W = λ n n′
 | (0, 1, 2) | 1 | **6** |
 | (1, 1, 2) | 0 | 4 |
 
-- **Las seis parejas de k = 1** juntan a 171 o 180 con 33, 59, 376 o 385. Las dos primeras usan S = 294 con 379 o 380.
+- **Las seis parejas de k = 1** juntan a 171 o 180 con 33, 59, 376 o 385. Todas tienen N = 3,161 en la masa, sumando en cuadrado las dos copias. El segundo acoplo tiene N = 3,161 con 376 o 385, y 3,983 con 33 o 59.
+- **La más cómoda es 171 con 385, o 180 con 376.** Su acoplo sin valores usa los Higgs 164 y 165. El otro usa los del top, 245 y 246, con el campo 18 encendido. La masa pide otros dos valores: por ejemplo 31 o 57, con 279 o 280.
+- **La mitad por pareja.** El producto de dos partes distintas de un Higgs de tamaño uno no pasa de 1/2. Las dos parejas anteriores unen los mismos neutrinos y podrían sumarse. *Symbolic, a partir de la lista.*
 - **Qué familia.** El n 171 se une a los neutrinos 237 y 238, y el 180, a 188 y 189. No son los del tau: el doblete del tau es el 334 y 335, y su n es el 351.
 - **Dos masas iguales.** Una pareja n, n′ que se une a dos neutrinos distintos da dos neutrinos con la misma masa. Para separarlos hace falta otro término. *Symbolic.*
 - **El Higgs se reparte.** El top usa los Higgs 245 y 246. Ningún L H n sin valores los usa. Por tanto y_top² + y_ν² ≤ g². Si el top gasta una parte del Higgs, al neutrino le queda menos. *Symbolic, a partir de la lista.*
@@ -153,7 +156,7 @@ El U(1) anómalo fija la suma de los valores, no cada uno. Un campo concreto pue
 1. **Calcular un vacío de M30 con F = 0** donde el peldaño k = 1 no se pueda encender.
 2. **Un término de cinco campos** que dé masa al charm o al neutrino por encima de estos peldaños.
 3. **Cadenas de varios n.** Pueden dar otros valores de k. Aquí solo hay parejas directas, salvo en los vacíos guardados, donde la matriz está entera.
-4. **Un S distinto para cada término.** En k = 1 de M30 entran tres campos S diferentes. Con valores distintos el resultado se mueve en proporción.
+4. **Un S distinto para cada término.** En k = 1 de M30 entran tres campos S diferentes (18, 31 y 279, por ejemplo). Con valores distintos el resultado se mueve en proporción.
 
 ## 7. Estado de cada afirmación
 
@@ -181,10 +184,10 @@ El U(1) anómalo fija la suma de los valores, no cada uno. Un campo concreto pue
 |---|---|---|
 | R17217 | symbolic | *With one value S the seesaw mass is a number times g v^2/M_P times (M_P/S)^k, k = values in the heavy mass minus values in the two Yukawas* |
 | R17218 | numerical | *The charm Yukawa at 2e16 GeV taken from the four-field coupling with N = 3.161 to 3.983 and alpha = 1/25 asks S/M_P = 4.0e-4 to 7.0e-4* |
-| R17219 | heuristic | *With that S the steps k = 0, 1, 2 give 3e-5, 0.010 to 0.027 and 4.5 to 17 eV; the measured 0.050 eV lies a factor 2 to 5 above k = 1* |
+| R17219 | heuristic | *With that S the steps k = 0, 1, 2 give 3e-5, 0.013 to 0.028 and 4.5 to 17 eV; the measured 0.050 eV lies a factor 2 to 4 above k = 1* |
 | R17220 | symbolic | *If the charm uses one value and the neutrino k = 1, S cancels: m_nu = N g^2 v^3/(M_P m_c), 0.015 to 0.018 eV* |
 | R17221 | numerical | *M30 has 15 terms L H n and 65 terms n n S at first order, and no L L H H term* |
-| R17222 | numerical | *In M30 no direct pair of right-handed neutrinos with two first-order L H n couplings gets a mass with one or two values; six pairs realise k = 1 with one first-order and one second-order coupling* |
+| R17222 | numerical | *In M30 no direct pair of right-handed neutrinos with two first-order L H n couplings gets a mass with one or two values; six pairs realise k = 1 with one first-order and one second-order coupling, through different Higgs doublets, so one pair gives at most half of that step* |
 | R17223 | numerical | *In the stored directions S1a, S1b, S1c of M30 no light neutrino gets a seesaw mass through four fields; in S1a and S1c one couples at 0.2 to 0.4 to a neutral field that is still massless* |
 | R17224 | numerical | *In E8 x E8 x E6 with exp(2 pi i Y) and whole charges (k_Y = 17/3) both L H n and n n S exist at first order, but no n n S joins two n that have L H n* |
 | R17225 | numerical | *M30 has no anomalous U(1), so D = 0 leaves the size of S free; in its sisters S2 and S4 the smallest solution has S/M_P = 0.056 in the largest fields* |
@@ -194,7 +197,14 @@ R17227 a R17236 quedan libres.
 
 ## 9. Siguiente paso exacto
 
-Ver si D = 0 y F = 0 hasta seis campos admiten en M30 una dirección con 294 y 379 encendidos (o 255 y 379), el S que da el acoplo de 33 o 59 con L y H, y 171 o 180 sin masa a un valor. Es una pregunta de sí o no sobre cargas, con la búsqueda de `m30_direction.py`. Si la respuesta es no, M30 no puede dar masa a los neutrinos con su peldaño bueno.
+Ver si D = 0 y F = 0 hasta seis campos admiten en M30 una dirección con estas condiciones:
+
+1. el campo 18 encendido;
+2. una pareja de masa encendida: (31 o 57) con (279 o 280), (32 o 58) con (277 o 278), o (34 o 60) con (273 o 274);
+3. 171 y 385, o 180 y 376, sin masa a un valor;
+4. un Higgs ligero que contenga a la vez 164 o 165 y 245 o 246.
+
+Es una pregunta de sí o no sobre cargas y rangos, con la búsqueda de `m30_direction.py`. Si la respuesta es no, quedan las parejas con 33 y 59. Si tampoco sirven, M30 no puede dar masa a los neutrinos con su peldaño bueno.
 
 ## 10. Archivos
 

@@ -221,6 +221,9 @@ def ladder():
                 res[(*sorted((a, b)), c)].append((n, f[:2]))
     for k, v in sorted(res.items()):
         print("steps (L H N, L H N', N N') =", k, "power of S in m_nu:", k[0] + k[1] - k[2], "pairs", len(v), v[:6])
+    good = sorted({i for n, _ in res[0, 1, 2] for i in n})
+    print("couplings L H N S of the k = 1 fields:", [(x, round(float(number(Q, x)[0]), 3)) for x in quartets(NU, HU, [i for i in good if i in second], S) if number(Q, x)[0] > 1e-9])
+    print("masses N N' S S' of the k = 1 pairs:", [(x, round(float(number(Q, x)[0]), 3)) for n, _ in res[0, 1, 2] for x in quartets([n[0]], [n[1]], S, S) if number(Q, x)[0] > 1e-9])
     print("Higgs of first-order L H N:", sorted({h for v in lh.values() for _, h in v}), "; of L H N S:", sorted({h for v in second.values() for _, h, _ in v}), "; of the top: 245, 246")
 
 
@@ -369,7 +372,7 @@ def numbers():
         print(f"S/M_P {e:.2e}: M step 1 {M1:.2e}, M step 2 {M2[0]:.2e} to {M2[1]:.2e} GeV")
         ev = 1e9 * v * v
         print("   m_nu in eV without running: power 0 (y1 y2/M1, y2 y2/M2, or L L H H)", [f"{g * n * ev / mp:.1e}" for n in (3.161, 3.983)],
-              "| power -1 (y1 y1/M1)", f"{g * g * ev / M1:.1e}", "| (y1 y2/M2)", f"{g * y2[0] * ev / M2[1]:.1e} to {g * y2[1] * ev / M2[0]:.1e}", "| power -2 (y1 y1/M2)", [f"{g * g * ev / m:.1e}" for m in M2])
+              "| power -1 (y1 y1/M1)", f"{g * g * ev / M1:.1e}", "| (y1 y2/M2)", f"{g * y2[0] * ev / M2[0]:.1e} to {g * y2[1] * ev / M2[0]:.1e}", "| power -2 (y1 y1/M2)", [f"{g * g * ev / m:.1e}" for m in M2])
     print("S/M_P that gives 0.050 eV with y1 y1/M1:", f"{g * v * v * 1e9 / .05 / mp:.2e}", "; with y1 y1/M2:", f"{(g * v * v * 1e9 / .05 / mp / 3.5) ** .5:.2e}")
     print("relation without S: m_nu = N g^2 v^3/(M_P m_c) =", [f"{n * g * g * v**3 / mp / mc * 1e9:.1e}" for n in (3.161, 3.983)], "eV")
     for e in (.05, .1):

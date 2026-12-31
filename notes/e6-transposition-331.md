@@ -11472,9 +11472,50 @@ Informes `build-m65two`, `build-m65coef`, `build-sixcoef`, `build-ninecoef`, `bu
 
 **5. Cargas sueltas con un escalar.** Planos: suma (1, 1, 1) (R17714). Izquierda: h₁·h₂ = n − 1 (R17715). Copias distintas si es t·t·t (R17765). Ninguna de las 18 alineadas casa todas sus medias cargas (R17719): el camino D17 a D19 descansa (R17722). La regla de las copias no cambia las masas de un escalar de D17 y D18 (R17783); D16, N138, N759, N153, S0, S5 y S12, cotas superiores (R17766).
 
+## 675. La regla de los acoplos con el 2 y el 3; M65, M56 y M61 con sus números; tres cuentas previas; el N ligero (R17602 a R17903)
+
+Informes `build-m65three`, `build-allorders`, `build-rule6`, `build-true61`, `build-m56brake`, `build-only17`, `build-only0`, `build-lightn` y `build-nextmother`. *Un autor por resultado, sin lector. Nivel árbol; las fuerzas, a uno o dos lazos. Ningún número medido queda reproducido. La ley sigue congelada.*
+
+**1. Acoplos: izquierda × derecha.**
+
+- M65: t t t Uⁿ = Λⁿ × (ℓ ÷ n!) × r(N₁) r(N₂) r(N₃), con Nᵢ campos sin girar en el plano i (R17845, *symbolic*). r = 1, −1, 2, −8, −152 en N = 0, 3, 6, 9, 12 (tres esquinas) y 1, 0, −6, 0 en N = 1, 4, 7, 10 (una); función sigma ajustada hasta N = 12, no demostrada (R17846). 6240 productos de nueve campos, 1632 no nulos, 8028 identidades de gauge (R17847).
+- Seis t: det[ωᵢ(xⱼ)] con filas iguales, cero con U de un solo plano (R17848). Explica 486 ceros; quedan 717 − 192 − 486 = **39** sin razón. Con un U de cada plano no se anulan: tamaño cercano a 4, sin tabla (R17849).
+- Giro (1, 1, 2)/6: tres girados, (A ÷ 2π)ⁿ ⟨L⟩ R (R17853). A ÷ 2π = 3,872 para (1/3, 1/3, 1/3) y 4,878 = ∛2 × 3,872 para (1/6, 1/3, 1/2) (R17854). En la segunda clase el plano 3 no se acopla (R17855); dos medios y un U, g exacto (R17856). Con cuatro girados o más, solo prueba de cero (R17857).
+- M61 y M62, con giros de orden 6 y 3: un triángulo por plano, pesos 1, ∛2 y ∛4 para (2, 2, 2), (1, 2, 3) y (1, 1, 4); sin triángulo, cero, 12 de 12 (R17873 a R17875).
+- **Familias.** Los quarks de los tres planos se acoplan con g; solo la copia girada lleva F(U) (R17850). Coeficientes reales: la fase solo puede venir del vacío (R17851). *No hay jerarquía por áreas en M65.*
+
+**2. Con esos números.**
+
+| Cuerda | Resultado | Fichas | Estado |
+|---|---|---|---|
+| M65, conjunto 18 | 558 vacíos; fiables sin fuerza de más, 98 con SU(3) y 71 con SU(2); pasan 0. En 167 queda materia oculta sin masa | R17731 a R17734, R17750 a R17756 | apartada; el conjunto 3, sin mirar |
+| M56 | 0 de 51 puntos; mejor fallo 5,9; ningún juego de los 50 neutros pares con error 0,5 en cinco gravitinos | R17770 a R17773, R17775, R17776 | de candidata a apartada con este freno |
+| M61, 38 valores | 54 de 176 productos nulos; fallo de 1,35 a 2,4 con caída de 1 a 0,6 por valor | R17876, R17877, R17903 | apartada en ese punto |
+| M62 | 93.1 · 111 nulo; el protón pide 1,9 · 10⁸ GeV o más y el Higgs admite 1,5 · 10⁸ (2,4 · 10⁸ a dos errores) | R17878, R17879, R17900 a R17902 | puntos 1 y 5, en tensión y sin freno |
+
+- **F = 0 aligera.** Con los mismos campos y valores libres, toda la SU(2) oculta de M65 pesa (R17754). En M56 no: allí mandan las cargas (R17775).
+- **La anomalía cobra.** El producto de todas las masas ocultas lleva carga −A/12, la de D = 0, para cada grupo de nivel uno (R17759). En M56: 21 valores por cargas a cualquier orden, 24 con las reglas de ceros, 27 en el punto guardado (R17757); y Σ X ≥ 21 (R17758). Techo de 1/α: 23,4, 22,6 y 22,0 para 4 · 10⁷, 10⁸ y 2 · 10⁸ GeV (R17770, *heuristic*).
+- M56: 46 de 147 productos de familia nulos (R17858); primer par de octetos, ν = 134 ± 9 (R17870); el tercero, sin número (R17872).
+
+**3. Contar antes de resolver.** Supercompañeras a 10⁸ GeV.
+
+- Adjuntas que quedan = campos (N, N̄) − (k − 1) (R17608). Octetos y tripletes: cuerda 17, 0 y 0; 1, 1 y 0; 0, 1 y 1; 24, 2 y 2 (R17603). Coste mínimo: 16,5 sin octeto, 7,5 con uno, 0 con uno y un triplete (R17609).
+- **17**, apartada: separación mínima 8,2 con cualquier masa de sus leptones (R17602). **0**, apartada: 117 · 179 · 246 · w · wtt · wtt impide la masa de la última Q sin cancelaciones (R17880); aunque valiera cero, triplete sin masa y fallo de 1,6 (R17882, R17883). *La lista 0, 1, 17, 23, 24 descansa.*
+- k × C ≈ 6 (R17836, *heuristic, en comprobación*): usa las ventanas de R17618, que suben de 1 a 3 unidades (R17774, *heuristic*).
+
+**4. Un N ligero.** La paridad de materia sola no deja ninguno (R17815). Orden 3: k = −(a + h) mód 3; orden 4: H_u H_d siempre permitido (R17816). En los contenidos 23, 24, 15 y 16, con mezcla de quarks, neto cero para todo orden 3 y 4 (R17818, R17819). En M65, orden 4 sin pedir mezcla: un N en 176 de 176 reglas, y una familia aparte (R17830, 1/40 de la lista). Por longitud, de 10⁻⁶ a 2 · 10⁻² M_s contra 2 · 10⁻⁹ o menos (R17833, sustituye a R17805). Salida más barata: un escalar por debajo de 0,06 m que decaiga el último (R17834, R17835). *El universo joven es una pregunta abierta, no un filtro.*
+
+**5. La próxima cuerda.** Listas completas en la red E₈ × E₈ × E₆, sin línea.
+
+- Tres copias: 54 con tres familias, ninguna funde color; 1080 funden todo, sin octeto (R17837).
+- Dos copias en un E₈: el 3 funde el color, el 2 la débil (R17838, exacto); 215 cuerdas, todas con (8, 2) sin pareja (R17839); k × C ≥ 12 (R17890).
+- Una copia: 12 de 227 con 3 × 27 y SU(6) oculta de materia neutra bajo E₆; índice 21 o más, crece por debajo de 18; familias en un plano, sin u d d ni top a primer orden (R17892, R17893). *Propuesta sin ficha:* línea de orden tres en el tercer plano (`build-line3`, en marcha).
+
 ## Siguiente paso
 
-**Lo primero.** La cuerda 17 con paridad 1647693 y sus acoplos de seis campos calculados (sección 674, puntos 1 y 4). *Pregunta exacta:* con esos números en lugar de los sorteados, ¿reciben masa con cuatro valores o menos sus seis parejas L y su pareja e? Antes de resolver ningún vacío, mirar si las ecuaciones F = 0 apagan justo los valores que darían esas masas. En marcha y sin conclusiones aquí: `build-allorders` (sumar la serie en los campos sin girar) y `build-lightn` (qué mantiene ligero un solo neutrino derecho). *Cerrado:* φ³ y el tercio de vuelta exacto como origen de la fase, y el camino D17 a D19. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** Los valores que pide la anomalía, cuerda por cuerda (sección 675, puntos 2 y 3; `build-anombrake`, con informe aún sin integrar). *Pregunta exacta:* con el factor corregido del freno (R17774) y el número mínimo de valores de cada cuerda guardada, contado solo con cargas, ¿en cuál queda sitio entre el techo de 1/α que pone el gravitino y el suelo que ponen nuestras tres fuerzas? Si en ninguna, k × C ≈ 6 se rehace antes de proponer otra madre. También sin conclusiones aquí: `build-line3` (una línea de orden tres en el tercer plano de la cuerda (6, 14, 119)) y `build-brane3` (tres-branas en un punto girado un tercio). *Apartadas:* M56 con este freno, el punto de 38 valores de M61, M65 en su conjunto 18, y las cuerdas 0 y 17. *Sin mirar:* el conjunto 3 de M65. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (31 de diciembre, vigésima segunda entrada): **Lo primero.** La cuerda 17 con paridad 1647693 y sus acoplos de seis campos calculados (sección 674, puntos 1 y 4). *Pregunta exacta:* con esos números en lugar de los sorteados, ¿reciben masa con cuatro valores o menos sus seis parejas L y su pareja e? Antes de resolver ningún vacío, mirar si las ecuaciones F = 0 apagan justo los valores que darían esas masas. En marcha y sin conclusiones aquí: `build-allorders` (sumar la serie en los campos sin girar) y `build-lightn` (qué mantiene ligero un solo neutrino derecho). *Cerrado:* φ³ y el tercio de vuelta exacto como origen de la fase, y el camino D17 a D19. La ley no se toca salvo que un error cambie algo que usamos.
 
 Anteriores (31 de diciembre, vigésima primera entrada): **Lo primero.** M65 con una fuerza oculta SU(2) (sección 673, puntos 1 y 4; `build-m65two`, en marcha). *Pregunta exacta:* con F resuelta hasta ocho campos desde el principio, ¿cabe el coste de sus parejas ligeras en lo que el freno SU(2) acepta, sin dejar ninguna fuerza entera de más? También en marcha y sin conclusiones aquí: `build-halfcharge` (¿puede un doblete de media carga pesar con un escalar, y no con cuatro?) y `build-onlyus` (una cuerda donde pese todo lo que no es nuestro). *Cerrado:* M70 y los desplazamientos puros de orden tres sobre M65 con el freno de su SU(6); la constante de orden 12 de M67. *Sin decidir:* la constante de 53-4. La ley no se toca salvo que un error cambie algo que usamos.
 

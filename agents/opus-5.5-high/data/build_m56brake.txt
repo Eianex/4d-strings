@@ -1,0 +1,166 @@
+## hand
+1/alpha | gravitino with P = 1 | P for 4e7, 1e8, 1e9 GeV | one common octet mass that gives it, GeV (- : more than the string scale)
+17.5 8.7e+10 | 0.00046 0.0011 0.011 | 9.4e+10 5.9e+11 5.9e+13
+19.5 1.1e+10 | 0.0035 0.0088 0.088 | 5.3e+12 3.3e+13 3.3e+15
+21 2.4e+09 | 0.016 0.041 0.41 | 1.1e+14 6.8e+14 6.8e+16
+22 8.8e+08 | 0.046 0.11 1.1 | 8.3e+14 5.2e+15 -
+22.75 4.1e+08 | 0.098 0.25 2.5 | 3.8e+15 2.4e+16 -
+23.5 1.9e+08 | 0.21 0.53 5.3 | 1.7e+16 1.1e+17 -
+24.5 6.7e+07 | 0.59 1.5 15 | 1.3e+17 - -
+25 4.0e+07 | 0.99 2.5 25 | 3.7e+17 - -
+highest 1/alpha for 4e7, 1e8, 1e9 GeV with P = 1: [25.1, 24.2, 21.9]
+powers of ten asked: 5/3 colour - hypercharge, colour alone; gauginos at 3 TeV, then those of the brake
+4e+07 24: 23.2 18.8 30.6 25.1
+1e+08 22.75: 23.3 23.1 31.8 30.1
+1e+09 21.5: 23.3 28.5 34.5 37.6
+## budget
+m_S | 1/alpha: ceiling of the brake, floor from four colour pairs at m_S | powers of ten for colour, mean colour pair GeV | sum of singles / 2 + Higgs allowed, tolerance 0.5 and 1 | the 28-value point has 20.7
+4e+07 | 25.0 18.1 | (25.0, 22.3, '1e+12', [-1.0, 1.3]) (21.5, 31.9, '4e+09', [8.1, 10.4])
+1e+08 | 24.1 19.3 | (24.1, 26.3, '1e+11', [1.8, 4.0]) (21.7, 33.0, '2e+09', [8.1, 10.4])
+2e+08 | 23.4 20.1 | (23.4, 29.4, '2e+10', [3.8, 6.1]) (21.8, 34.0, '1e+09', [8.2, 10.5])
+4e+08 | 22.8 21.0 | (22.8, 32.5, '3e+09', [5.9, 8.2]) (21.9, 34.9, '8e+08', [8.2, 10.5])
+1e+09 | 21.9 none | (21.9, 36.5, '3e+08', [8.6, 10.9])
+## ends
+gravitino | highest 1/alpha: octets with 24 values, coefficient 1, 3 | lowest 1/alpha: colour with tolerance 0.5, 1 | the same highest values with the order-one factor of build-brake (12 times less)
+2e+07 | 23.5 24.0 | 17.2 16.7 | 21.3 21.8
+4e+07 | 22.9 23.4 | 18.0 17.5 | 20.7 21.2
+1e+08 | 22.1 22.6 | 19.2 18.7 | 19.9 20.4
+2e+08 | 21.5 22.0 | 20.1 19.6 | 19.3 19.7
+3e+08 | 21.1 21.6 | 20.6 20.1 | 18.9 19.4
+4e+08 | 20.9 21.3 | 21.0 20.5 | 18.6 19.1
+5e+08 | 20.7 21.1 | 21.3 20.8 | 18.4 18.9
+1e+09 | 20.0 20.5 | 22.2 21.7 | 17.8 18.3
+## octets
+octets 0 0 values 8 neutral by charges 64 not killed 18 {'right momentum': 42, 'copies': 4, 'allowed': 18} example (75, 103, 106, 110, 166, 216, 260, 267)
+octets 0 1 values 7 neutral by charges 4 not killed 0 {'copies': 2, 'right momentum': 2} example None
+octets 0 1 values 8 neutral by charges 52 not killed 18 {'right momentum': 30, 'copies': 4, 'allowed': 18} example (46, 75, 103, 106, 110, 216, 260, 267)
+octets 0 2 values 7 neutral by charges 4 not killed 0 {'right momentum': 4} example None
+octets 0 2 values 8 neutral by charges 52 not killed 14 {'right momentum': 38, 'allowed': 14} example (46, 75, 103, 106, 110, 216, 257, 266)
+octets 1 1 values 7 neutral by charges 2 not killed 0 {'copies': 2} example None
+octets 1 1 values 8 neutral by charges 10 not killed 4 {'allowed': 4, 'right momentum': 6} example (25, 46, 75, 103, 106, 110, 216, 260)
+octets 1 2 values 7 neutral by charges 2 not killed 0 {'right momentum': 2} example None
+octets 1 2 values 8 neutral by charges 10 not killed 4 {'right momentum': 6, 'allowed': 4} example (25, 46, 75, 103, 106, 110, 216, 261)
+octets 2 2 values 7 neutral by charges 2 not killed 0 {'right momentum': 2} example None
+octets 2 2 values 8 neutral by charges 10 not killed 2 {'right momentum': 8, 'allowed': 2} example (25, 46, 75, 103, 106, 110, 217, 260)
+least orders {(0, 0): 8, (0, 1): 8, (0, 2): 8, (1, 1): 8, (1, 2): 8, (2, 2): 8}
+values in the product of the three masses, at least 24
+19.5 largest P [0.163, 0.282] largest gravitino, GeV ['1.8e+09', '3.2e+09']
+21 largest P [0.14, 0.243] largest gravitino, GeV ['3.4e+08', '5.9e+08']
+22 largest P [0.128, 0.221] largest gravitino, GeV ['1.1e+08', '1.9e+08']
+22.75 largest P [0.12, 0.207] largest gravitino, GeV ['4.9e+07', '8.4e+07']
+23.5 largest P [0.112, 0.194] largest gravitino, GeV ['2.1e+07', '3.7e+07']
+24.2 largest P [0.106, 0.183] largest gravitino, GeV ['9.7e+06', '1.7e+07']
+25 largest P [0.099, 0.171] largest gravitino, GeV ['4.0e+06', '6.9e+06']
+## why8
+the product of the three masses carries -A/12: True | neutral fields without SO(8) charge 115
+50 even fields | least number of values 21.0 | proof: a charge with q = 1 or less on every field, total 21.0 largest 1.0 | used {27: 3.0, 46: 1.0, 103: 3.0, 106: 3.0, 110: 3.0, 166: 2.0, 266: 3.0, 301: 3.0}
+every neutral field | least number of values 7.666667 | proof: a charge with q = 1 or less on every field, total 7.666667 largest 1.0 | used {123: 2.83, 158: 0.17, 174: 2.83, 246: 0.67, 264: 0.17, 265: 0.17, 266: 0.17, 293: 0.17, 297: 0.17, 301: 0.17, 302: 0.17}
+the 28 values | least number of values 27.0 | proof: a charge with q = 1 or less on every field, total 27.0 largest 1.0 | used {27: 3.0, 46: 3.0, 74: 1.0, 103: 3.0, 106: 4.0, 110: 3.0, 216: 1.0, 266: 3.0, 267: 3.0, 309: 3.0}
+## point
+1/alpha | P | gravitino, GeV | miss of (hypercharge, weak, colour), nothing moved | least miss, each pair 3 up and 10 down
+17.5 | 0.077 | 6.7e+09 | [ 9.4  9.3 17.6] | 16.1
+18.0 | 0.072 | 3.8e+09 | [ 8.2  8.5 16.7] | 15.2
+18.5 | 0.067 | 2.1e+09 | [ 7.1  7.6 15.8] | 14.4
+19.0 | 0.063 | 1.2e+09 | [ 5.9  6.8 15. ] | 13.5
+19.5 | 0.059 | 6.7e+08 | [ 4.8  5.9 14.1] | 12.6
+20.0 | 0.055 | 3.7e+08 | [ 3.6  5.1 13.2] | 11.8
+20.5 | 0.052 | 2.1e+08 | [ 2.5  4.2 12.4] | 10.9
+21.0 | 0.05 | 1.2e+08 | [ 1.3  3.4 11.5] | 10.1
+21.5 | 0.048 | 7.0e+07 | [ 0.2  2.5 10.7] | 9.2
+22.0 | 0.045 | 4.0e+07 | [-1.   1.7  9.8] | 8.4
+22.5 | 0.043 | 2.3e+07 | [-2.1  0.8  9. ] | 7.5
+23.0 | 0.041 | 1.3e+07 | [-3.3 -0.   8.1] | 6.6
+23.5 | 0.039 | 7.4e+06 | [-4.5 -0.9  7.2] | 5.8
+24.0 | 0.037 | 4.2e+06 | [-5.6 -1.7  6.4] | 4.9
+24.5 | 0.036 | 2.4e+06 | [-6.8 -2.6  5.5] | 4.8
+25.0 | 0.034 | 1.4e+06 | [-7.9 -3.4  4.7] | 5.6
+25.5 | 0.034 | 8.2e+05 | [-9.1 -4.2  3.8] | 6.7
+26.0 | 0.034 | 4.9e+05 | [-10.2  -5.1   3. ] | 7.8
+26.5 | 0.034 | 2.9e+05 | [-11.3  -5.9   2.2] | 9.0
+## stored
+point sizes0 | fields 28 sum of X 69.4 least number of values 27.0 | gravitino in the window for 1/alpha (19.5, 22.0) | least miss 8.0 at 22.0, P 0.048, gravitino 4e+07
+point sizes1 | fields 25 sum of X 46.4 least number of values 27.0 | gravitino in the window for 1/alpha (19.0, 21.5) | least miss 8.3 at 21.5, P 0.038, gravitino 6e+07
+point sizes2 | fields 28 sum of X 40.2 least number of values 27.0 | gravitino in the window for 1/alpha (18.5, 21.0) | least miss 8.6 at 21.0, P 0.022, gravitino 5e+07
+point stored | fields 27 sum of X 56.3 least number of values 27.0 | gravitino in the window for 1/alpha (19.5, 22.0) | least miss 7.8 at 22.0, P 0.05, gravitino 4e+07
+stairs 0: two components of a hidden multiplet may be on | fields 37 sum of X 9.6 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 7.8 at 21.0, P 0.23, gravitino 6e+08
+stairs 1: two components of a hidden multiplet may be on | fields 37 sum of X 9.6 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 7.8 at 21.0, P 0.23, gravitino 6e+08
+stairs 2: two components of a hidden multiplet may be on | fields 37 sum of X 9.6 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 7.8 at 21.0, P 0.23, gravitino 6e+08
+stairs 3: F and forces, 25 on | fields 35 sum of X 17.1 least number of values 16.0 | gravitino in the window for 1/alpha (20.0, 22.5) | least miss 8.2 at 20.5, P 0.088, gravitino 4e+08
+stairs 4: two components of a hidden multiplet may be on | fields 43 sum of X 17.8 least number of values 9.0 | gravitino in the window for 1/alpha (20.0, 22.5) | least miss 8.8 at 20.5, P 0.091, gravitino 4e+08
+stairs 5: and every extra pair heavy, 25 on | fields 31 sum of X 14.7 least number of values 14.0 | gravitino in the window for 1/alpha (20.0, 22.5) | least miss 7.9 at 20.5, P 0.12, gravitino 5e+08
+stairs 6: F and forces, 25 on | fields 34 sum of X 9.4 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 6.3 at 21.5, P 0.22, gravitino 3e+08
+stairs 7: two components of a hidden multiplet may be on | fields 61 sum of X 9.8 least number of values 8.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 5.9 at 22.0, P 0.22, gravitino 2e+08
+stairs 8: and every extra pair heavy, 25 on | fields 34 sum of X 9.4 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 6.3 at 21.5, P 0.22, gravitino 3e+08
+stairs 9: two components of a hidden multiplet may be on | fields 37 sum of X 9.6 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 7.8 at 21.0, P 0.23, gravitino 6e+08
+stairs 10: two components of a hidden multiplet may be on | fields 37 sum of X 9.6 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 7.8 at 21.0, P 0.23, gravitino 6e+08
+stairs 11: two components of a hidden multiplet may be on | fields 37 sum of X 9.6 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 7.8 at 21.0, P 0.23, gravitino 6e+08
+stairs 12: F and forces, 25 on | fields 34 sum of X 9.1 least number of values 8.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 8.3 at 20.5, P 0.22, gravitino 9e+08
+stairs 13: two components of a hidden multiplet may be on | fields 43 sum of X 18.3 least number of values 17.0 | gravitino in the window for 1/alpha (19.5, 22.0) | least miss 9.3 at 20.5, P 0.082, gravitino 3e+08
+stairs 14: and every extra pair heavy, 25 on | fields 31 sum of X 14.7 least number of values 14.0 | gravitino in the window for 1/alpha (20.0, 22.5) | least miss 8.1 at 21.0, P 0.12, gravitino 3e+08
+stairs 15: two components of a hidden multiplet may be on | fields 31 sum of X 9.5 least number of values 8.7 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 8.0 at 21.0, P 0.23, gravitino 6e+08
+stairs 16: two components of a hidden multiplet may be on | fields 31 sum of X 9.5 least number of values 8.7 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 8.0 at 21.0, P 0.23, gravitino 6e+08
+stairs 17: two components of a hidden multiplet may be on | fields 31 sum of X 9.5 least number of values 8.7 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 8.0 at 21.0, P 0.23, gravitino 6e+08
+stairs 18: F and forces, 25 on | fields 34 sum of X 8.2 least number of values 8.0 | gravitino in the window for 1/alpha (20.5, 23.5) | least miss 8.6 at 20.5, P 0.24, gravitino 1e+09
+stairs 19: two components of a hidden multiplet may be on | fields 43 sum of X 18.3 least number of values 17.0 | gravitino in the window for 1/alpha (19.5, 22.0) | least miss 9.0 at 20.0, P 0.074, gravitino 5e+08
+stairs 20: F and forces, 25 on | fields 35 sum of X 16.3 least number of values 9.0 | gravitino in the window for 1/alpha (20.0, 22.5) | least miss 6.0 at 22.5, P 0.11, gravitino 6e+07
+stairs 21: two components of a hidden multiplet may be on | fields 60 sum of X 9.7 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 6.3 at 21.5, P 0.22, gravitino 3e+08
+stairs 22: and every extra pair heavy, 25 on | fields 35 sum of X 16.3 least number of values 9.0 | gravitino in the window for 1/alpha (20.0, 22.5) | least miss 6.0 at 22.5, P 0.11, gravitino 6e+07
+stairs 23: two components of a hidden multiplet may be on | fields 31 sum of X 9.5 least number of values 8.7 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 8.0 at 21.0, P 0.23, gravitino 6e+08
+stairs 24: two components of a hidden multiplet may be on | fields 31 sum of X 9.5 least number of values 8.7 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 8.0 at 21.0, P 0.23, gravitino 6e+08
+stairs 25: two components of a hidden multiplet may be on | fields 31 sum of X 9.5 least number of values 8.7 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 8.0 at 21.0, P 0.23, gravitino 6e+08
+stairs 26: F and forces, 25 on | fields 34 sum of X 9.1 least number of values 8.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 8.3 at 20.5, P 0.22, gravitino 9e+08
+stairs 27: two components of a hidden multiplet may be on | fields 42 sum of X 9.3 least number of values 8.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 7.5 at 21.0, P 0.18, gravitino 4e+08
+stairs 28: free F | fields 31 sum of X 24.7 least number of values 24.0 | gravitino in the window for 1/alpha (19.0, 21.5) | least miss 8.2 at 20.0, P 0.034, gravitino 2e+08
+stairs 29: free all | fields 31 sum of X 24.6 least number of values 24.0 | gravitino in the window for 1/alpha (19.0, 21.5) | least miss 8.7 at 20.5, P 0.032, gravitino 1e+08
+stairs 30: every extra pair heavy, 25 on, off 135 | fields 33 sum of X 9.4 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 6.2 at 21.0, P 0.23, gravitino 6e+08
+stairs 31: every extra pair heavy, 25 on, off 135 | fields 33 sum of X 9.0 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 13.7 at 20.5, P 0.2, gravitino 8e+08
+stairs 32: every extra pair heavy, 25 on, off 135 | fields 28 sum of X 16.1 least number of values 16.0 | gravitino in the window for 1/alpha (20.0, 22.0) | least miss 12.3 at 20.0, P 0.087, gravitino 6e+08
+stairs 33: every extra pair heavy, 25 on, off 135 | fields 28 sum of X 16.1 least number of values 16.0 | gravitino in the window for 1/alpha (20.0, 22.0) | least miss 12.6 at 20.0, P 0.087, gravitino 6e+08
+stairs 34: every extra pair heavy, 25 on, off 135 133 134 | fields 30 sum of X 9.0 least number of values 9.0 | gravitino in the window for 1/alpha (20.5, 23.0) | least miss 9.7 at 20.5, P 0.23, gravitino 9e+08
+charm 0 | fields 18 sum of X 31.1 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 17.6 at 18.5, P 0.02, gravitino 6e+08
+charm 1 | fields 18 sum of X 31.1 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 17.5 at 18.5, P 0.02, gravitino 6e+08
+charm 2 | fields 19 sum of X 31.5 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 12.9 at 18.5, P 0.02, gravitino 6e+08
+charm 3 | fields 19 sum of X 31.6 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 13.7 at 18.5, P 0.02, gravitino 6e+08
+charm 4 | fields 19 sum of X 32.3 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 12.8 at 18.5, P 0.021, gravitino 6e+08
+charm 5 | fields 19 sum of X 31.3 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 13.0 at 18.5, P 0.019, gravitino 6e+08
+charm 6 | fields 19 sum of X 31.1 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 13.4 at 18.5, P 0.019, gravitino 6e+08
+charm 7 | fields 19 sum of X 31.4 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 13.5 at 18.5, P 0.02, gravitino 6e+08
+charm 8 | fields 19 sum of X 32.5 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 13.7 at 18.5, P 0.02, gravitino 6e+08
+charm 9 | fields 19 sum of X 31.2 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 14.2 at 18.5, P 0.019, gravitino 6e+08
+charm 10 | fields 19 sum of X 31.1 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 14.7 at 18.5, P 0.019, gravitino 6e+08
+charm 11 | fields 19 sum of X 31.2 least number of values 31.0 | gravitino in the window for 1/alpha (18.5, 20.5) | least miss 13.6 at 18.5, P 0.019, gravitino 6e+08
+## door (the first three without the condition on the octets)
+{"1/alpha": [23.2, 24.2], "m_S": "1e8", "miss allowed": "0.5", "answer": "none", "s": 20}
+{"1/alpha": [22.2, 23.2], "m_S": "1e8", "miss allowed": "0.5", "answer": "open", "s": 62}
+{"1/alpha": [21.2, 22.2], "m_S": "1e8", "miss allowed": "0.5", "answer": "none", "s": 52}
+{"1/alpha": [21.8, 22.599999999999998], "m_S": "1e8", "miss allowed": "0.5", "answer": "none", "s": 26}
+{"1/alpha": [21.0, 21.799999999999997], "m_S": "1e8", "miss allowed": "0.5", "answer": "none", "s": 14}
+{"1/alpha": [20.200000000000003, 21.0], "m_S": "1e8", "miss allowed": "0.5", "answer": "none", "s": 13}
+{"1/alpha": [19.2, 20.2], "m_S": "1e8", "miss allowed": "0.5", "answer": "none", "s": 39}
+{"1/alpha": [21.200000000000003, 22.0], "m_S": "2e8", "miss allowed": "0.5", "answer": "none", "s": 32}
+{"1/alpha": [20.0, 21.200000000000003], "m_S": "2e8", "miss allowed": "0.5", "answer": "none", "s": 29}
+{"1/alpha": [22.700000000000003, 23.5], "m_S": "4e7", "miss allowed": "0.5", "answer": "open", "s": 63}
+{"1/alpha": [21.900000000000002, 22.7], "m_S": "4e7", "miss allowed": "0.5", "answer": "none", "s": 61}
+{"1/alpha": [20.9, 21.9], "m_S": "4e7", "miss allowed": "0.5", "answer": "none", "s": 26}
+{"1/alpha": [19.9, 20.9], "m_S": "4e7", "miss allowed": "0.5", "answer": "none", "s": 14}
+{"1/alpha": [18.9, 19.9], "m_S": "4e7", "miss allowed": "0.5", "answer": "none", "s": 23}
+{"1/alpha": [17.9, 18.9], "m_S": "4e7", "miss allowed": "0.5", "answer": "none", "s": 15}
+{"1/alpha": [23.1, 23.5], "m_S": "4e7", "miss allowed": "0.5", "answer": "none", "s": 83}
+{"1/alpha": [22.7, 23.099999999999998], "m_S": "4e7", "miss allowed": "0.5", "answer": "none", "s": 78}
+{"1/alpha": [20.5, 21.700000000000003], "m_S": "3e8", "miss allowed": "0.5", "answer": "none", "s": 21}
+{"1/alpha": [22.3, 23.099999999999998], "m_S": "7e7", "miss allowed": "0.5", "answer": "none", "s": 88}
+{"1/alpha": [21.3, 22.3], "m_S": "7e7", "miss allowed": "0.5", "answer": "none", "s": 25}
+{"1/alpha": [20.3, 21.3], "m_S": "7e7", "miss allowed": "0.5", "answer": "none", "s": 31}
+{"1/alpha": [19.3, 20.3], "m_S": "7e7", "miss allowed": "0.5", "answer": "none", "s": 20}
+{"1/alpha": [18.3, 19.3], "m_S": "7e7", "miss allowed": "0.5", "answer": "none", "s": 14}
+{"1/alpha": [21.8, 22.599999999999998], "m_S": "1e8", "miss allowed": "1.0", "answer": "none", "s": 41}
+{"1/alpha": [21.0, 21.799999999999997], "m_S": "1e8", "miss allowed": "1.0", "answer": "open", "s": 63}
+{"1/alpha": [20.200000000000003, 21.0], "m_S": "1e8", "miss allowed": "1.0", "answer": "none", "s": 19}
+{"1/alpha": [18.7, 19.7], "m_S": "1e8", "miss allowed": "1.0", "answer": "none", "s": 23}
+{"1/alpha": [19.2, 20.2], "m_S": "1e8", "miss allowed": "1.0", "answer": "none", "s": 13}
+{"1/alpha": [21.0, 21.799999999999997], "m_S": "1e8", "miss allowed": "10", "answer": "open", "s": 43}
+{"1/alpha": [21.0, 21.4], "m_S": "1e8", "miss allowed": "1.0", "answer": "none", "s": 27}
+{"1/alpha": [21.400000000000002, 21.8], "m_S": "1e8", "miss allowed": "1.0", "answer": "none", "s": 37}
+## control (stored sizes put in, within 20 per cent, X at most 6)
+stored point 0: admitted, least miss 7.28 (true 8.0)
+stored point 3: admitted, least miss 7.1 (true 7.8)

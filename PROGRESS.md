@@ -4,6 +4,73 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (vigésima tercera entrada) · Una regla corta para los choques de las cuerdas; con los números verdaderos caen tres; y tres cuentas que se hacen antes de buscar un equilibrio
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hasta ahora calculábamos los choques de una cuerda uno a uno. *Hoy tenemos una regla que los da de golpe*, cuando chocan tres partículas giradas. Con esos números hemos vuelto a mirar tres cuerdas, y las tres fallan.
+
+> **Lo mejor de hoy.** El choque es un número de la izquierda por un número de la derecha. Y cuando se juntan el 2 y el 3, el tamaño sale del área de un triángulo.
+
+Un autor por resultado, **sin lector**. Primera aproximación. **Ningún número medido queda reproducido.**
+
+### Lo nuevo
+
+**1. La regla de los choques** (R17845 a R17859 y R17873 a R17875).
+
+1. **Dos lados.** En una cuerda hay ondas hacia la izquierda y hacia la derecha. La izquierda lleva las cargas; la derecha, los planos. El choque es *número izquierdo × número derecho* (*a mano, comprobado en 648 productos de seis campos y 6240 de nueve*).
+2. **Un triángulo por plano.** Un giro completo son 6 sextos. Tres partículas giradas chocan si sus giros suman 6, y solo hay tres maneras de repartirlo:
+
+| Reparto | Ángulos del triángulo | Peso de cada campo sin girar que se añade |
+|---|---|---:|
+| 2 + 2 + 2 | 60°, 60°, 60° | 1 |
+| 1 + 2 + 3 | 30°, 60°, 90° | 1,26 |
+| 1 + 1 + 4 | 30°, 30°, 120° | 1,59 |
+
+   De una fila a la siguiente se multiplica por 1,26, la raíz cúbica de 2. *Es la huella del 2 al juntarse con el 3.* Si en un plano una de las tres no gira, no hay triángulo y el choque vale cero.
+3. **Qué dice de las familias.** Los tres planos dan la misma fuerza. *Así que las áreas no hacen ligera a una familia y pesada a otra*, y tampoco crean una fase propia: sus números son reales (en M65). Las dos cosas tienen que venir de los valores del equilibrio.
+4. **Dónde se para.** Con cuatro partículas giradas o más hay que integrar. La serie de la derecha está comprobada hasta doce campos, no demostrada.
+
+**2. Con los números verdaderos caen M65, M56 y M61.**
+
+| Cuerda | Qué se ha mirado | Por qué falla | Estado |
+|---|---|---|---|
+| M65 | 169 equilibrios de fiar, con sus propios números | el equilibrio deja ligera la materia oculta, y sin ella pesada no hay freno | apartada en el grupo de campos 18; el 3, sin mirar |
+| M56 | 51 puntos guardados | con las supercompañeras de su freno, las fuerzas fallan por 5,9 como poco; se admite 1 | de candidata a **apartada** con este freno |
+| M61 | su punto de 38 valores | las fuerzas fallan por 1,4 a 2,4; se admite 0,5 | **apartada** en ese punto |
+| M62 | ocho puntos | un cero deja ligera una partícula que amenaza al protón | quedan dos puntos, *en tensión* y sin freno |
+
+Las causas son tres, y conviene mirarlas en cualquier cuerda:
+
+- **El equilibrio cobra.** En M65, con los mismos campos y valores libres, *toda* la materia oculta pesaría. La dejan ligera las relaciones que pide F = 0 (*por código*, R17754).
+- **La carga cobra.** El producto de todas las masas ocultas lleva la carga de la anomalía, la misma que el vacío tiene que compensar. En M56 cuesta **21 valores como poco** (*por código; la razón, a mano*, R17757 a R17759).
+- **Permitido no es posible.** En M56, 46 de 147 productos de masa que las cargas permitían valen cero; en M61, 54 de 176 (R17858 y R17876).
+
+*Ninguna está descartada.* Fallan con este freno y en lo que se ha mirado.
+
+**3. Tres cuentas antes de buscar un equilibrio.**
+
+1. **Octetos y tripletes que quedan** (*a mano*, R17608). Son las piezas que acercan las fuerzas. Quedan tantos como campos que funden las copias, menos (copias − 1). Con dos copias: un campo, 0; dos campos, 1; tres campos, 2. Por esta cuenta cae la **cuerda 17**: le quedan 0 y 0.
+2. **Cuántos valores piden las masas ocultas.** Es el 21 de M56, y se cuenta en segundos.
+3. **Copias por tamaño de la fuerza oculta** (*estimación*, R17836): una copia pide tamaño 6; dos, 3; tres, 2. Siempre 6. *Está en comprobación*, porque las ventanas del freno que usa acaban de subir de una a tres unidades.
+
+La **cuerda 0** pasa la primera cuenta y cae después: los campos que darían masa a su última pareja de quarks rompen el equilibrio, salvo cancelaciones que no hemos encontrado (R17880 a R17883). La lista de cuerdas con solo nuestras fuerzas descansa.
+
+**4. El neutrino ligero cuesta una familia** (R17815 a R17819 y R17830 a R17835). En la entrada anterior pedíamos a la cuerda un neutrino derecho ligero. En las cuatro cuerdas miradas, con reglas de tres o cuatro clases, *o hay uno o los quarks se mezclan*, no las dos cosas. En la naturaleza se mezclan. Lo más barato es soltar otra hipótesis: que el dilatón sea lo último que se desintegra. **El universo joven queda como pregunta abierta**, y ya no sirve para elegir cuerdas.
+
+**5. Qué cuerda buscar** (R17837 a R17839 y R17890 a R17893, *listas completas, cada una en su clase*).
+
+- *Tres copias:* de 7533 cuerdas, ninguna cumple todo.
+- *Dos copias en un solo bloque:* el 3 funde el color y el 2 funde la fuerza débil. Bonito, pero las 215 tienen una partícula sin pareja que no puede pesar.
+- *Una copia:* 12 de 227 tienen tres familias exactas y una fuerza oculta SU(6) del tamaño pedido. Le sobra materia, y al top le falta su masa a primer orden.
+
+### Correcciones del día
+
+- **El freno:** faltaba un factor de la fuerza oculta. Sus ventanas de 1/α suben de una a tres unidades (R17774, *estimación*). M65 no se ha rehecho con él.
+- **El neutrino más ligero de M65** pesa entre 10⁻⁶ y 2 × 10⁻² de la cuerda, no entre 3 × 10⁻³ y 4 × 10⁻² (R17805 pasa a R17833). La conclusión no cambia.
+- **M65** deja 15 parejas ocultas con una SU(3), no 5. M65 deja la reserva (R17487 pasa a R17753).
+- **M70:** que los productos largos deshagan sus equilibrios queda sin confirmar. Sigue descartada por su fuerza derecha.
+
+**Qué viene.** En marcha o con informe aún sin integrar, por eso *sin conclusiones aquí*: `build-anombrake`, el gravitino contado solo con las cargas, para saber qué cuerda tiene sitio; `build-line3`, una línea de orden tres en la cuerda de una copia; y `build-brane3`, *una segunda manera de construir*, con tres-branas en un punto girado un tercio.
+
 ## 31 de diciembre de 2026 (vigésima segunda entrada) · Los choques de una cuerda, calculados por primera vez y no sorteados; el universo joven pide un neutrino derecho ligero; y dos cuerdas con solo nuestras fuerzas, cada una con su fallo
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hasta hoy, para buscar un equilibrio en M65 sorteábamos la fuerza de los choques entre partículas. *Ya no hace falta en los de tres y seis campos.* El precio es que caen los equilibrios que habíamos encontrado con números sorteados.

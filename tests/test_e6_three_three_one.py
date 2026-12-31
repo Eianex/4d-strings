@@ -12513,3 +12513,70 @@ def test_r17591_r17844_integration_111() -> None:
     p24, p17 = (json.loads(text(f"build_onlyus_string{n}.json")) for n in (24, 17))
     assert (p24["string"], p24["parity"]) == (24, 0)
     assert (p17["string"], p17["parity"]) == (17, 1647693)
+
+
+def test_r17602_r17903_integration_112() -> None:
+    """Integration 112: the two rules of the couplings, M65, M56 and M61 with them, counts before a vacuum."""  # noqa: E501
+    import json
+    import math
+    import re
+    from collections import Counter
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17845, R17846: r(N) from sigma functions with g2 = 0, g3 = -1/27; product of
+    # sigma(y + z) / sigma(z) over the three zeros z of the first function (wp^3 = 1/54, wp' = 1/3)
+    top, w = 13, complex(-0.5, math.sqrt(3) / 2)
+    log = [0j] * (top + 1)  # sum of the three logarithms, linear and quadratic parts drop out
+    for turn in range(3):
+        wp = [(1 / 54) ** (1 / 3) * w**turn, 1 / 3 + 0j]
+        for k in range(top - 1):
+            square = sum(wp[i] * wp[k - i] for i in range(k + 1))
+            wp.append(6 * square / ((k + 1) * (k + 2)))
+        for k in range(top - 1):
+            log[k + 2] -= wp[k] / ((k + 1) * (k + 2))
+    f = [1 + 0j]
+    for n in range(1, top + 1):
+        f.append(sum(k * log[k] * f[n - k] for k in range(1, n + 1)) / n)
+    r = [(f[n] * math.factorial(n)).real for n in range(top)]
+    assert max(abs(r[n]) for n in range(top) if n % 3) < 1e-6
+    assert [round(r[n], 6) for n in range(0, top, 3)] == [1, -1, 2, -8, -152]
+    assert "N = 0, 3, 6, 9: [1, -1, 2, -8]" in text("build_allorders.txt")
+    # R17847: nine fields
+    nine = json.loads(text("build_allorders.json"))["nine"]
+    assert len(nine) == 1632 and all(x[-1] for x in nine)
+
+    # R17854, R17873: areas of the triangles, 1 : 2^(1/3) : 2^(2/3)
+    def area(*sixths: int) -> float:
+        return math.pi * math.prod(math.gamma(x / 6) / math.gamma(1 - x / 6) for x in sixths)
+
+    one = area(2, 2, 2)
+    assert abs(area(1, 2, 3) / one - 2 ** (1 / 3)) < 1e-12
+    assert abs(area(1, 1, 4) / one - 2 ** (2 / 3)) < 1e-12
+    assert abs(one / (2 * math.pi) - 3.872) < 1e-3
+    assert abs(area(1, 2, 3) / (2 * math.pi) - 4.878) < 1e-3
+    # R17858, R17870: mass products of M56 and its first octet term
+    rule = json.loads(text("build_rule6.json"))
+    zeros = Counter(v[0] is not None and v[0] < 1e-6 for v in rule["products"].values())
+    assert zeros[True] == 46 and sum(zeros.values()) == 147
+    assert rule["octet"]["nu"] == [134, 9]
+
+    # R17757, R17758, R17772: values of M56 by charges, and its stored points
+    brake = text("build_m56brake.txt")
+    assert re.search(r"^50 even fields \| least number of values 21\.0 ", brake, re.M)
+    assert re.search(r"^the 28 values \| least number of values 27\.0 ", brake, re.M)
+    miss = [float(x) for x in re.findall(r"^(?:point|stairs) .*least miss (\S+) at", brake, re.M)]
+    assert len(miss) >= 35 and min(miss) == 5.9
+
+    # R17837: three copies
+    mother = text("build_nextmother.txt")
+    assert "three clean families 54 with colour joins 0 weak 54" in mother
+    # R17818, R17819: with mixing, no net light neutrino for order three
+    light = text("build_lightn.txt")
+    blocks = [b for b in light.split("== rules ")[1:] if re.match(r"\d+ \d 3 mix", b)]
+    nets = [re.findall(r"by net \(N, S\): \{(.*)\}", b)[0] for b in blocks]
+    assert len(nets) >= 5 and all(n.startswith("(0, 0): ") and n.count(":") == 1 for n in nets)

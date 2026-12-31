@@ -1,6 +1,114 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, vigésima segunda entrada): dejamos de tirar los dados, el universo joven pide un neutrino ligero y dos mundos que se quedan con nuestras fuerzas
+## Lo último (31 de diciembre, vigésima tercera entrada): los choques salen de un triángulo, tres mundos que suspenden con sus números de verdad y las cuentas que se hacen antes de empezar
+
+**En una frase.** Hemos encontrado una regla corta que dice con qué fuerza chocan muchas partículas de nuestras cuerdas; al usarla, tres de nuestros mundos fallan, y ahora sabemos por qué. *Ningún número medido sale todavía.*
+
+### 1. Un choque es un producto de dos números
+
+**Paso 1. Dos lados.** Por una cuerda cerrada corren ondas en los dos sentidos. Las que van hacia la izquierda llevan las *cargas*: lo que hace que un quark sea un quark. Las que van hacia la derecha llevan los *planos*: las seis dimensiones pequeñas son tres planos, y cada partícula puede estar girada en ellos o no.
+
+**Paso 2. La regla.** Tres partículas giradas chocan con una fuerza que es
+
+> número de la izquierda × número de la derecha.
+
+No hace falta sumar infinitas cosas. Cada partícula sin girar que añades multiplica por un tamaño fijo. *Lo hemos comprobado en miles de casos.*
+
+**Paso 3. De dónde sale ese tamaño.** De un triángulo. Una vuelta entera son 6 sextos. En cada plano, los giros de las tres partículas tienen que sumar una vuelta. ¿De cuántas maneras se parte 6 en tres trozos?
+
+> 2 + 2 + 2, &nbsp; 1 + 2 + 3, &nbsp; 1 + 1 + 4.
+
+No hay más. Cada sexto es un ángulo de 30°. Así, 1 + 2 + 3 es el triángulo de 30°, 60° y 90°, *la escuadra del colegio*, y 2 + 2 + 2 es el de tres lados iguales.
+
+**Paso 4. La escalera.** El área de cada dibujo da el peso:
+
+- 2 + 2 + 2 → 1
+- 1 + 2 + 3 → 1 × 1,26 = 1,26
+- 1 + 1 + 4 → 1,26 × 1,26 = 1,59
+
+Ese 1,26 es la raíz cúbica de 2: multiplicado tres veces por sí mismo da 2. *El tercio solo da 1. El 2 aparece cuando entran los sextos y los medios.*
+
+**Paso 5. Los silencios.** Si en un plano una de las tres no gira, no hay triángulo. Sin triángulo, una partícula sin girar de ese plano no choca. La hemos comparado con una tabla antigua: doce casos así, y los doce valían cero.
+
+**¿Explica por qué el top pesa tanto y el up tan poco?** Pensábamos que quizá sí: triángulos grandes darían masas pequeñas. *No es así.* En M65 los tres planos dan la misma fuerza, así que las familias no se separan por el triángulo. Tampoco sale de ahí el ángulo que distingue materia y antimateria. Las dos cosas dependen de **qué campos se encienden** en el vacío.
+
+### 2. Tres mundos con sus números de verdad
+
+Un mundo de estos necesita tres cosas a la vez:
+
+1. *equilibrio:* que ningún campo reciba un empujón;
+2. *un freno:* una fuerza oculta que sujete el mando del volumen de las fuerzas, el dilatón;
+3. *que nuestras tres fuerzas valgan lo mismo* en la escala de la cuerda.
+
+El freno pide que la materia oculta pese mucho. Si es ligera, la fuerza oculta no se hace fuerte a tiempo. Ahí está el problema.
+
+**M65: el equilibrio cobra.** Imagina que una masa es la suma de dos números, a + b. Con a y b libres, casi nunca es cero. Pero si el equilibrio exige a + b = 0, esa masa desaparece *siempre*. En M65 pasa algo así: el equilibrio impone relaciones entre los valores, y esas relaciones apagan masas ocultas. De 169 equilibrios que nos merecen confianza, **no pasa ninguno**. La apartamos en el grupo de campos que hemos mirado; queda otro.
+
+**M56: la carga cobra.** Sus partículas ocultas necesitan masa, y una masa nace de multiplicar campos encendidos. Todas esas masas juntas llevan una carga fija que hay que reunir trozo a trozo. En M56 hacen falta *al menos 21 trozos*. Si cada uno vale la mitad:
+
+> ½ → 0,5 &nbsp; ½ × ½ → 0,25 &nbsp; ½ × ½ × ½ → 0,125 … con 21, unas 0,0000005.
+
+Por eso las masas ocultas salen por debajo de la escala de la cuerda. Para que el freno funcione las fuerzas tienen que ser más intensas, y entonces la del color llega demasiado fuerte. En sus 51 puntos guardados, **ninguno junta las tres fuerzas**: el mejor falla por 5,9 y admitíamos 1. Era una candidata, y *pasa a apartada con este freno*.
+
+**M61.** En su punto guardado las tres fuerzas fallan por entre 1,4 y 2,4, y admitíamos 0,5. Quedaba la esperanza de que los choques largos fueran más débiles. *La hemos probado y empeora.* Ese punto se aparta.
+
+**M62** aguanta a medias. Un choque que daba peso a un quark de más vale cero exacto. Ese quark queda ligero, y podría deshacer el protón. De ocho puntos quedan dos, los dos justos, y sin ninguna fuerza oculta que frene.
+
+*Apartada no quiere decir imposible.* Fallan con este freno y en los puntos que hemos mirado.
+
+### 3. Contar antes de construir
+
+Buscar un equilibrio cuesta horas. Estas cuentas cuestan segundos.
+
+**Cuenta 1. Las piezas que quedan.** Algunas cuerdas traen dos copias de nuestras fuerzas, que se funden en una. Cada campo que las funde trae una pieza útil: un **octeto** si es de color, un **triplete** si es de la fuerza débil. Esas piezas acercan las tres fuerzas. Al fundir dos copias, se pierde una:
+
+> quedan = campos que funden − (copias − 1).
+
+Con dos copias: 1 − 1 = 0; 2 − 1 = 1; 3 − 1 = 2. *Puedes seguir tú.* La **cuerda 17**, la que queríamos seguir, tiene un campo de cada clase: le quedan 0 y 0. Sin esas piezas, ninguna masa de sus leptones junta las fuerzas. **Apartada.**
+
+**Cuenta 2. Cuántos valores piden las masas ocultas.** Es el 21 de M56.
+
+**Cuenta 3. Copias × tamaño.** Según una estimación, el freno y el encuentro de las fuerzas piden a la vez que este producto valga cerca de 6:
+
+- 1 copia × fuerza oculta de tamaño 6
+- 2 copias × tamaño 3
+- 3 copias × tamaño 2
+
+*Todavía hay que comprobarla.* Hoy mismo hemos visto que al freno le faltaba un factor, y eso puede mover el 6.
+
+La **cuerda 0** pasa la primera cuenta, y aun así cae: los campos que darían peso a su último quark de más empujan a otros campos y rompen el equilibrio. Podría haber cancelaciones que lo salven; buscamos un rato y no aparecieron.
+
+### 4. El neutrino ligero sale caro
+
+En la entrada anterior contamos que el universo joven parecía pedir un **neutrino derecho** ligero. ¿Quién lo mantendría ligero?
+
+**Paso 1.** Reparte las partículas en clases, como parejas de baile: cada neutrino solo gana masa con uno de la clase contraria. Si hay uno de más, se queda sin pareja y sin masa.
+
+**Paso 2.** Con cuatro clases eso ocurre en M65. *Sobra justo uno.*
+
+**Paso 3.** Pero esa misma regla pone una familia de quarks en otra clase, y esa familia ya no se mezcla con las demás. En el laboratorio sí se mezclan. **No vale.**
+
+Quizá la idea equivocada sea otra: supusimos que el dilatón era lo último en desintegrarse. Si después cae una partícula más ligera, diluye lo que sobraba, como añadir agua a un café. Es solo una estimación, y ninguna cuerda nuestra ha mostrado esa partícula. *El universo joven queda como pregunta abierta*, no como examen para las cuerdas.
+
+### 5. Qué estamos construyendo
+
+- **Un mundo con una sola copia.** Hay 12 cuerdas con exactamente tres familias y una fuerza oculta del tamaño que pide la cuenta 3. Tienen dos fallos: demasiada materia oculta, y las tres familias en el mismo plano, así que el top no pesa al primer intento. Estamos probando a añadirles una línea girada un tercio.
+- **El freno contado solo con cargas,** para saber qué cuerda tiene sitio antes de resolver nada.
+- **Otra manera de construir:** partículas pegadas a membranas en un punto girado un tercio.
+
+De las tres pasadas todavía no contamos conclusiones.
+
+### 6. ¿Cuánto hay que creerse?
+
+- **La regla de los choques y los triángulos:** a mano, con miles de comprobaciones por código. Con cuatro partículas giradas o más ya no vale así.
+- **M65, M56, M61 y la cuerda 17:** por código, con partes estimadas. Se han mirado puntos guardados, no todo lo posible.
+- **El freno, la cuenta de 6 y el universo joven:** estimaciones.
+- **Contar octetos y tripletes:** a mano.
+- **En todo:** un solo autor, y nadie más lo ha leído. *Ningún número medido sale todavía.*
+
+**Para leer más.** Cómo dependen los choques de los campos sin girar: [hep-th/9207049](https://arxiv.org/abs/hep-th/9207049). El tamaño de esos campos: [hep-th/9202046](https://arxiv.org/abs/hep-th/9202046). La fuerza oculta que frena: [hep-th/9905015](https://arxiv.org/abs/hep-th/9905015).
+
+## 31 de diciembre (vigésima segunda entrada): dejamos de tirar los dados, el universo joven pide un neutrino ligero y dos mundos que se quedan con nuestras fuerzas
 
 **En una frase.** Hemos calculado por primera vez con qué fuerza chocan las partículas de una de nuestras cuerdas, y eso ha tumbado resultados nuestros y ha abierto un método mejor. *Ningún número medido sale todavía.*
 

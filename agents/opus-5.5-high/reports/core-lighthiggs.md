@@ -1,35 +1,37 @@
-- **Eslabón de la ley:** ninguno; es el sitio de la candidata. **Decisión en 4D que cambia:** M1 sí puede tener un Higgs ligero sin ajustarlo, pero no en los puntos con los que trabajamos.
-- **Impuesto:** la cuerda M1, supersimetría, los conjuntos de campos encendidos ya guardados, coeficientes uno.
-- **Deducido:** la identidad no pone límite útil al orden del Higgs. En P1 y P2 sale con 5 valores. En otros conjuntos guardados, con 11 a 46.
-- **Seguir o cerrar:** se cierra «P1 y P2 tienen un Higgs ligero por orden». Se abre una sola cuenta: un conjunto con Higgs largo y top corto (§6).
+- **Eslabón de la ley:** ninguno; es el sitio de la candidata. **Decisión en 4D que cambia:** en M1, un Higgs ligero sin ajuste y un top pesado no se excluyen. Los puntos de trabajo P1 y P2 no lo tienen.
+- **Impuesto:** la cuerda M1, supersimetría, los conjuntos de campos ya guardados, coeficientes uno.
+- **Deducido:** de 514 conjuntos guardados, 5 cumplen el criterio escrito antes de mirar. Solo uno, el 71, baja del límite del Higgs.
+- **Seguir o cerrar:** se cierra el recuento. Queda una cuenta en el conjunto 71: resolverlo a más de cuatro campos (§6).
 
 # core-lighthiggs: ¿puede el Higgs de M1 ser ligero porque su masa necesita muchos valores?
 
 ## Una página para el propietario
 
-**Respuesta: en P1 y P2, no; hace falta un número ajustado. En otros conjuntos de campos de M1, sí, y lo que se estropea entonces es el top.**
+**Respuesta: en P1 y P2, no; hace falta un número ajustado. En lo guardado de M1 hay un conjunto de campos, el 71, donde sale ligero sin ajustarlo y con el top pesado. Es una pista, no un punto cerrado.**
 
-**Paso 1. La idea.** Una masa sale de multiplicar valores de campos encendidos. Cada valor cuenta como un factor de 0,1 a 0,5. Con un valor, la masa es enorme. Con dos, menor. Con tres, menor aún. *Con unos treinta, cae sola hasta donde necesitamos el Higgs, sin ajustar nada.*
+**Paso 1. La idea.** Una masa sale de multiplicar valores de campos encendidos. Cada valor cuenta como un factor de 0,1 a 0,6. Con un valor, la masa es enorme. Con dos, menor. Con tres, menor aún. *Con unos treinta cae sola hasta donde necesitamos el Higgs.*
 
-**Paso 2. ¿Lo prohíbe la cuenta exacta de `core-best`?** No. Esa cuenta ata qué masas están permitidas, no cuántos valores piden. Los límites que da para el Higgs de P1 van de «menos que cero» a más de 80 valores.
+**Paso 2. ¿Lo prohíbe la cuenta exacta de `core-best`?** No. Esa cuenta ata qué masas están permitidas, no cuántos valores piden. Y el top no entra en ella.
 
-**Paso 3. Lo que dan los conjuntos guardados.**
+**Paso 3. La criba.** Criterio fijado antes: top a cero o un valor, Higgs a 25 o más, todo lo demás a 10¹² GeV o más.
 
-| Conjunto | Valores del Higgs | Su masa, GeV | Las demás parejas | Top |
+        514 conjuntos guardados  →  30 con top corto y Higgs largo  →  7 con equilibrio hallado  →  5 pasan
+
+**Paso 4. El mejor contra los de antes.**
+
+| Conjunto | Valores del Higgs | Su masa, GeV | Top | Lo que falla |
 |---|---:|---:|---|---|
-| P1 y P2 | 5 | 1,6 · 10¹⁵ | todas pesan | bien |
-| P1 y P2 con el 104 | 4 | 10¹³ a 8 · 10¹⁵ | todas pesan | bien |
-| **Conjunto 4** | **11** | **2 · 10¹³**, de 3 · 10⁹ a 2 · 10¹⁵ | todas pesan | **bien** |
-| **Conjunto 8** | **29** | **2 · 10⁴ a 5 · 10⁶** | todas pesan | **0,01: unas 50 veces pequeño** |
-| Hace falta | | menos de 1,5 · 10⁸ | | cerca de 0,5 |
+| P1 y P2 | 5 | 1,6 · 10¹⁵ | bien | el Higgs, siete cifras a mano |
+| 4 | 11 | 2 · 10¹³ | bien | el Higgs, cinco cifras |
+| 8 | 29 | 2 · 10⁴ | 50 veces pequeño | el top |
+| **71** | **28** | **1,3 · 10⁷** | **bien** | **el bottom, 2 · 10⁻⁵: demasiado ligero** |
+| Hace falta | | menos de 1,5 · 10⁸ | cerca de 0,5 | |
 
-Los conjuntos 9 y 13 se portan como el 8. *Masas con coeficientes uno: orden de magnitud, no predicción.*
+*Coeficientes uno: órdenes de magnitud.*
 
-**Paso 4. Cuánto se gana.** En P1 hay que cancelar siete cifras a mano. En el conjunto 4, unas cinco. En el 8, ninguna.
+**Paso 5. Lo que puede tumbarlo.** Un campo apagado recibe pequeños empujones y se enciende un poco. En el peor caso eso sube el Higgs del 71 a 10¹¹ GeV y borra lo ganado en el 4 y el 8. *Ese peor caso exagera:* en P1 da 0,4 a dos campos que en realidad valen 0,0003 y 0,000006. **No está decidido.**
 
-**Paso 5. Qué falta por saber.** Los conjuntos 4 y 8 tienen equilibrio con los productos de tres y cuatro campos, que son exactos. Hasta siete campos ninguna ecuación se queda con un solo producto, *pero no los he resuelto a ese orden*. P1 y P2 están resueltos hasta ocho.
-
-**Paso 6. Y después.** Esto lleva el Higgs hasta la masa de las supercompañeras, unos 10⁸ GeV. De ahí a los 125 GeV medidos sigue habiendo un ajuste, igual que en el Modelo Estándar. *No es razón para dejar M1.*
+**Paso 6. Y después.** De 10⁸ GeV a los 125 GeV medidos sigue habiendo un ajuste, como en el Modelo Estándar.
 
 **Medidas reproducidas sin elegir: ninguna. Qué añade a 26 → 10 → 4:** nada.
 
@@ -117,7 +119,7 @@ De los 24, todo contado por cargas y sin límite de longitud:
 | 15, 17 a 23 | 14 a 168 | 8 a 54 | 12 a 23 | no hallado en 15 y 17 a 20; 21 a 23 sin mirar | – |
 | 0, 3, 6, 7 | **ninguno** | 2, o ninguno | 6, 7 | 6 y 7, sí; 0 y 3 sin mirar | exactamente cero |
 
-*El patrón:* el top a primer orden solo aparece con el Higgs a 11. Con el Higgs a 14 o más, el top cuesta 6 valores o más. **Son 24 conjuntos; es lo que se ve en ellos, no una ley.**
+*El patrón de estos 24:* el top a primer orden solo aparece con el Higgs a 11. **No se mantiene en la lista entera: ver §3b.**
 
 **Las dos hojas que importan** (coeficientes uno, un punto cada una):
 
@@ -133,6 +135,56 @@ De los 24, todo contado por cargas y sin límite de longitud:
 
 En el 8 el bottom sale por encima del top, al revés que en la naturaleza. En el 4 las dos se parecen, y el up sale demasiado pesado, como en P1.
 
+## 3b. Pasada de cierre: los 514 (R14910 a R14914)
+
+Criterio escrito y guardado antes de correr: [core-lighthiggs-criterion.md](core-lighthiggs-criterion.md) (commit 250bafa7). La lista es la de R12904, rehecha: 6611, 2123 y 514, los mismos números. Datos: [core_lighthiggs_closing.json](../data/core_lighthiggs_closing.json).
+
+| Higgs, valores | Top a 0 o 1 | Top a 2 o más |
+|---|---:|---:|
+| menos de 11 | 6 | 10 |
+| 11 a 24 | 77 | 77 |
+| **25 o más** | **23** | 250 |
+| ningún producto | **7** | 64 |
+
+**De los 30**, en 7 he hallado un equilibrio con los productos exactos de tres y cuatro campos. En los otros 23 no, con uno a diez arranques y unos dos segundos cada uno: *es poca búsqueda, no una prueba.* De los 7 caen dos, el 72 y el 490, por parejas d ligeras. Quedan cinco:
+
+| Conjunto | Campos | Top | Higgs, valores | Higgs, GeV | Pareja de más más ligera, GeV |
+|---|---:|---:|---:|---:|---:|
+| **71** | 22 | 0 | 28 | **1,3 · 10⁷** | 1,2 · 10¹² |
+| 97 | 24 | 1 | 26 | 5 · 10⁹ | 4 · 10¹³ |
+| 98 | 24 | 1 | 26 | 6 · 10⁹ | 1,4 · 10¹³ |
+| 492 | 35 | 0 | 25 | 8 · 10¹⁰ | 1,1 · 10¹² |
+| 491 | 33 | 0 | 26 | 2 · 10¹¹ | 1,8 · 10¹² |
+
+Solo el 71 queda por debajo de 1,5 · 10⁸. Su hoja, en un punto, con las reglas completas hasta diez valores:
+
+        bloque del Higgs   1,2 · 10¹⁷   6,7 · 10¹³   1,2 · 10¹²   Higgs 1,3 · 10⁷
+        octeto y triplete  4,0 · 10¹⁶
+        top, charm, up         1        0,04       3 · 10⁻¹⁰
+        bottom, strange, down  2 · 10⁻⁵   3 · 10⁻⁷   6 · 10⁻¹⁰
+        tau, muon, electrón    0,3      0,04       6 · 10⁻⁹
+
+El bottom sale cientos de veces por debajo de lo que pide su masa medida, y el tau muy por encima de él. *El fallo ha pasado del top al bottom.*
+
+**¿Pelean el top y el Higgs por una razón de fondo?** No.
+1. Los quarks u se cancelan en la identidad.
+2. Los 514 conjuntos permiten el mismo acoplo del top sin ningún valor: 34.0 · 98.0 · 51.0.
+3. Lo que decide es si el campo 51.0 es el que se queda ligero. En 401 conjuntos se empareja antes con otro y el top se alarga.
+
+**Campos pequeños inducidos (R14913).** Valor inducido = empujón ÷ masa. Peor caso: el producto mayor posible, sin que nada lo cancele.
+
+| | Campos que podrían llegar a 0,4 | Higgs sin ellos | con ellos |
+|---|---:|---:|---:|
+| 71 | 2 (23.4 y 64.0) | 1,3 · 10⁷ | 10¹¹ |
+| 8 | 11 | 2 · 10⁴ | 3,5 · 10¹⁶ |
+| 4 | 10 | 2 · 10¹³ | 10¹⁷ |
+| P1, control | 11 | 1,6 · 10¹⁵ | 10¹⁶ |
+
+- *En el control exagera.* En P1, resuelto hasta ocho campos, da 0,4 a 87.1 y 94.1, que valen 3 · 10⁻⁴ y 6 · 10⁻⁶.
+- Contar solo empujones de ocho campos en adelante da casi lo mismo. El problema son campos neutros de masa muy pequeña, no el orden del empujón.
+- *Lectura:* no tumba ningún conjunto y tampoco los salva. **El Higgs ligero de 4, 8 y 71 está sin confirmar.** El 71 es el que menos depende de esto.
+- El top no se acorta: ya está a cero valores en 71 y 4. En el 8 no lo he mirado.
+
 ## 4. Un matiz a `core-best` (R14908)
 
 «Si lo de la izquierda está permitido, lo de la derecha también» es cierto para una *simetría*. No lo es siempre para un *producto*. Un producto solo multiplica valores; no puede dividir por ellos.
@@ -146,18 +198,18 @@ En el 8 el bottom sale por encima del top, al revés que en la naturaleza. En el
 - **Impuesto:** M1, D = 4, supersimetría, los conjuntos encendidos, un punto de cada familia de equilibrios, coeficientes uno. **Observado:** un Higgs ligero, el top a orden uno. **Deducido:** órdenes, límites y tamaños de este informe.
 - **Lazos y ruptura de supersimetría:** añaden al Higgs una masa del tamaño de las supercompañeras, así que ningún orden lo deja por debajo de ellas sin otro ajuste. No calculado.
 - *Permitida no es grande, y un orden no es una masa.* Los coeficientes pueden valer 0,1 o 3, o ser cero; con muchos productos parecidos se suman.
-- **Campos pequeños inducidos.** Un campo apagado que recibe un empujón vale (empujón ÷ masa), y eso divide. Puede acortar el Higgs: en P1 baja de 5 a 4 valores. En los conjuntos 4 a 14 no lo he mirado. *Es lo primero que podría tumbar el resultado de los conjuntos 8, 9 y 13.*
+- **Campos pequeños inducidos:** es el límite que más pesa; ver §3b.
 - Los 24 están contados con las cargas. En las hojas, los productos de hasta diez valores pasan las reglas completas; los más largos, solo las de selección. Los bloques del Higgs de 4 y 8 los repite un listado directo hasta ocho valores: 32 de 32 casillas.
-- Faltan los conjuntos con más de tres parejas de más por encima de cinco valores (hay 514 sin ecuación suelta en total) y los 80 originales, donde ya se sabe que una regla protege al Higgs y quita masas ligeras.
-- En 4 y 8 no he calculado fuerzas, neutrinos, protón ni la regla de ceros.
+- En 12 de los 514 conjuntos el programa paró por tiempo en alguna casilla; ahí se usa la cota inferior.
+- En 4, 8 y 71 no he calculado fuerzas, neutrinos, protón ni la regla de ceros.
 - Un valor mayor que 0,4 no achica un producto; ahí se cuenta como uno.
-- **Ejecutado:** las órdenes de [core_lighthiggs.txt](../data/core_lighthiggs.txt), una a una, y `ruff`. Ni pytest ni Lean. La media hora de máquina está gastada.
+- **Ejecutado:** las órdenes de [core_lighthiggs.txt](../data/core_lighthiggs.txt), una a una, y `ruff`. Ni pytest ni Lean.
 
-**Comparación honesta.** El Modelo Estándar ajusta el Higgs y no explica el top. P1 ajusta el Higgs y tiene el top. El conjunto 8 no ajusta el Higgs hasta 10⁸ GeV y falla el top. El 4 queda en medio. Ninguno es mejor en todo.
+**Comparación honesta.** El Modelo Estándar ajusta el Higgs y no explica el top. P1 ajusta el Higgs y tiene el top. El conjunto 8 no ajusta el Higgs hasta 10⁸ GeV y falla el top. El 4 queda en medio. El 71 no ajusta el Higgs hasta 10⁸ GeV, tiene el top y falla el bottom. Ninguno es mejor en todo.
 
 ## 6. Siguiente paso, uno
 
-**Entre los 514 conjuntos sin ecuación suelta, buscar uno con el top a cero o un valor y el Higgs a veinticinco o más.** El top se lee de la lista ya hecha de cinco valores; el Higgs, con `survivors`. Unos cinco minutos. *Si sale, es el primer punto de M1 con Higgs ligero y top pesado, y merece resolverse a siete campos. Si no sale ninguno, el Higgs de M1 se ajusta o se pierde el top, y se cierra la pregunta en lo guardado.*
+El recuento de lo guardado está hecho. No hace falta otro. **Resolver el conjunto 71 con los productos de cinco a siete campos, como se hizo con P1 y P2, y leer ahí cuánto valen de verdad 23.4 y 64.0.** *Si se quedan pequeños, M1 tiene un punto con Higgs ligero y top pesado sin ajuste, y toca el bottom. Si no, en lo guardado el Higgs de M1 se ajusta a mano, y la línea se cierra.*
 
 ## 7. Registro propuesto
 
@@ -169,15 +221,20 @@ En el 8 el bottom sale por encima del top, al revés que en la naturaleza. En el
 | R14903 | With unit coefficients the Higgs mass at the nine stored points of M1 is 1e13 to 8e15 GeV (stored draws 2e12 to 3e15), so each needs a tuned number | heuristic sizes |
 | R14904 | Of the 1636 stored cases of M1, 97 have every extra pair within five values and the Higgs at 6 to 21; of the 6611 supports 13 do, with the Higgs at 10, 12 or 17, all with a one-term equation at five or six fields | numerical, complete count |
 | R14905 | Of the supports with at most three extra pairs beyond five values, 24 keep D = 0, our twelve forces and an octet mass and have no one-term equation to seven fields; their Higgs costs 11 to 168 values or has no product | numerical, by charges |
-| R14906 | Supports 8, 9 and 13 have zeros of D and F to four fields where the Higgs mass is 2e4 to 6e6 GeV with unit coefficients and nothing tuned; at the zero of support 8 examined every extra pair is above 9e11 GeV and the top coupling is about 0.01 | numerical zeros, heuristic sizes |
-| R14907 | Among these 24 supports a first-order top coupling occurs only with the Higgs at 11 values (supports 4 and 5, 3e9 to 1e16 GeV over 39 zeros); from 14 values on the top costs six or more | numerical, by charges; 24 sets only |
+| R14906 | Supports 8, 9 and 13 have zeros of D and F to four fields only (induced values left out, see R14913) where the Higgs mass is 2e4 to 6e6 GeV with unit coefficients and nothing tuned; at the zero of support 8 examined every extra pair is above 9e11 GeV and the top coupling is about 0.01 | numerical zeros, heuristic sizes |
+| R14907 | Among these 24 supports only (not in the whole list, see R14910) a first-order top coupling occurs only with the Higgs at 11 values (supports 4 and 5, 3e9 to 1e16 GeV over 39 zeros); from 14 values on the top costs six or more | numerical, by charges; 24 sets only |
 | R14908 | A mass allowed by every symmetry can still have no product of values when some value is in no neutral product; this happens to the Higgs in 4 of the 24 supports, together with at least two ordinary masses, and not in the 37 fields of P1 and P2 | numerical, by charges |
-| R14909 | VERDICT: M1 is not forbidden a Higgs light by order; the working points P1 and P2 need one tuned number, and the stored supports that avoid it lose the top or are only solved to four fields | VERDICT, provisional |
+| R14909 | VERDICT: M1 is not forbidden a Higgs light by order; the working points P1 and P2 need one tuned number, and the stored supports that avoid it are solved only to four fields and miss another mass (the top in 8, the bottom in 71) | VERDICT, provisional |
+| R14910 | Of the 514 stored supports of M1 without a one-term equation to seven fields, 113 have the top at 0 or 1 value; 23 of them have the Higgs mass at 25 values or more and 7 have no product for it | numerical, by charges, complete list |
+| R14911 | Zeros of D and F to four fields were found in 7 of those 30; in 5 (71, 97, 98, 491, 492) every extra pair, the octet and the triplet are at 1e12 GeV or more with unit coefficients | numerical zeros, short search; heuristic sizes |
+| R14912 | At the zero of support 71 the Higgs mass is 1.3e7 GeV with a zeroth-order top coupling and nothing tuned, with a bottom coupling of about 2e-5, far too small | heuristic sizes, full selection rules to ten values |
+| R14913 | The worst case of induced small values raises the Higgs mass to 1e11 GeV in support 71 and to 3e16 and 1e17 in 8 and 4; at P1 the same estimate exceeds two known values by factors of more than a thousand, so it neither confirms nor excludes the light Higgs | heuristic upper estimate, with control |
+| R14914 | All 514 supports allow the top coupling 34.0 98.0 51.0 without any value; the top is longer in 401 of them because 51.0 is not the light Higgs, and up quarks drop out of the M1 identity, so top and light Higgs do not exclude each other by charge | numerical, by charges |
 
-R14910 a R14919 quedan libres.
+R14915 a R14919 quedan libres.
 
 **Correcciones propuestas.** R14800 y el texto de `core-best`: añadir «por simetría»; que haya un producto pide además R14908, y P1 y P2 lo cumplen. R12903 y R12904: «toda masa permitida» es por clases; en cuatro de los conjuntos que quedan falta el producto de alguna. `core-generic`, §6, y `core-best`, paso 5: el ajuste a mano no es la única salida en M1.
 
-**Mapa.** M1: candidata, primera; «Higgs ligero sin ajuste posible en otros conjuntos de campos, de momento con el top demasiado pequeño».
+**Mapa.** M1: candidata, primera; «un conjunto guardado, el 71, con Higgs ligero y top pesado a cuatro campos; falta resolverlo a más orden».
 
 — opus-5.5-high (Opus 5.6)

@@ -1,0 +1,70 @@
+strength 1/25; start at size 1: energy 987, wound strings per direction and sense 1.48
+
+TABLE 1. Q = meetings that let go / expansion
+     dense, H at its largest | dense, thermal H      | dilute R = 3: dilaton moving     | dilaton still         | dilute R = 10: moving | still
+  d    bare      with bonus  |   bare    with bonus  | speed    easy     straight       | easy      straight    | easy      straight    | easy      straight
+  1     0.015       25.9    |     2.15      3771   |  0.48      0.12      0.12      |       nan       nan |      0.41      0.41 |       nan       nan
+  2     0.021       36.7    |     3.04      5333   |  0.34     0.083     0.083      |     0.048     0.048 |     0.083     0.083 |     0.048     0.048
+  3     0.026       44.9    |     3.72      6532   |  0.25     0.046     0.046      |     0.038     0.038 |     0.014     0.014 |     0.011     0.011
+  4     0.030       51.8    |     4.30      7542   |  0.19     0.023    0.0029      |     0.023    0.0029 |    0.0021     3e-10 |    0.0021     3e-10
+  5     0.033       58.0    |     4.81      8432   |  0.15     0.011   0.00017      |     0.013   0.00019 |    0.0003   6.2e-18 |   0.00034   7.2e-18
+  6     0.036       63.5    |     5.26      9237   |  0.12     0.005   9.3e-06      |    0.0064   1.2e-05 |     4e-05   1.2e-25 |   5.2e-05   1.6e-25
+  7     0.039       68.6    |     5.69      9977   |  0.10    0.0021     5e-07      |     0.003     7e-07 |   5.2e-06   2.3e-33 |   7.3e-06   3.2e-33
+  8     0.042       73.3    |     6.08     10666   |  0.09   0.00089   2.6e-08      |    0.0014   3.9e-08 |   6.5e-07   4.1e-41 |   9.9e-07   6.3e-41
+  9     0.044       77.7    |     6.45     11313   |  0.08   0.00036   1.3e-09      |   0.00059   2.1e-09 |   7.9e-08   7.2e-49 |   1.3e-07   1.2e-48
+  growth of the still, easy ratio with size: R^((5-d)/2) with radiation, R^((3-d)/2) once wound strings weigh most
+
+TABLE 2. strings followed to the end, 1.5 per direction and sense at the start; 'free' = fewer than 1/2 left
+  R0 = 3
+   d=1 moving: free    W  0.50 R     23.5 | free    W  0.50 R     23.5 | still:
+   d=2 moving: free    W  0.50 R     41.4 | free    W  0.50 R     41.4 | still: W  0.50 free at ln R   3.9 | W  0.50 free at ln R   3.9 |
+   d=3 moving: stops   W  1.04 R     27.9 | stops   W  1.04 R     27.9 | still: W  0.50 free at ln R   6.6 | W  0.50 free at ln R   6.6 |
+   d=4 moving: stops   W  1.33 R     26.3 | stops   W  1.50 R     24.6 | still: W  1.15 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=5 moving: stops   W  1.44 R     29.6 | stops   W  1.50 R     28.9 | still: W  1.42 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=6 moving: frozen  W  1.48 R     36.5 | frozen  W  1.50 R     36.3 | still: W  1.48 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=7 moving: frozen  W  1.49 R     43.3 | frozen  W  1.50 R     43.2 | still: W  1.49 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=8 moving: frozen  W  1.50 R     44.8 | frozen  W  1.50 R     44.7 | still: W  1.50 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=9 moving: frozen  W  1.50 R       40 | frozen  W  1.50 R       40 | still: W  1.50 free at ln R   inf | W  1.50 free at ln R   inf |
+  R0 = 10
+   d=1 moving: free    W  0.50 R     38.2 | free    W  0.50 R     38.2 | still:
+   d=2 moving: free    W  0.50 R      138 | free    W  0.50 R      138 | still: W  0.50 free at ln R   4.9 | W  0.50 free at ln R   4.9 |
+   d=3 moving: stops   W  1.03 R      315 | stops   W  1.03 R      315 | still: W  0.50 free at ln R   8.9 | W  0.50 free at ln R   8.9 |
+   d=4 moving: stops   W  1.45 R      512 | stops   W  1.50 R      502 | still: W  1.40 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=5 moving: frozen  W  1.50 R      763 | frozen  W  1.50 R      763 | still: W  1.50 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=6 moving: frozen  W  1.50 R      493 | frozen  W  1.50 R      493 | still: W  1.50 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=7 moving: frozen  W  1.50 R      300 | frozen  W  1.50 R      300 | still: W  1.50 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=8 moving: frozen  W  1.50 R      202 | frozen  W  1.50 R      202 | still: W  1.50 free at ln R   inf | W  1.50 free at ln R   inf |
+   d=9 moving: frozen  W  1.50 R      148 | frozen  W  1.50 R      148 | still: W  1.50 free at ln R   inf | W  1.50 free at ln R   inf |
+
+  still dilaton, wound strings alone (no radiation), easy, R0 = 3: d=2 W 0.50 ln R 3.1; d=3 W 0.50 ln R 5.2; d=4 W 0.94 ln R inf; d=5 W 1.26 ln R inf; d=6 W 1.39 ln R inf;
+
+TABLE 3. leaving the dense phase from size 1 (no pressure): size where radiation begins, or where fewer than 1/2 string is expected; share s of the largest H needed; ln of its probability
+   d=1  24+12: R  2.95 s 0.49 ln P    -2585  | type II: R  2.95 s 0.49 ln P    -2142  | thermal s 0.0069, growth 1.38 %
+   d=2  24+12: R  2.95 s 0.64 ln P    -4398  | type II: R  2.95 s 0.64 ln P    -3643  | thermal s 0.0069, growth 0.98 %
+   d=3  24+12: R  2.77 s 0.71 ln P    -5292  | type II: R  2.95 s 0.73 ln P    -4729  | thermal s 0.0069, growth 0.80 %
+   d=4  24+12: R  2.46 s 0.72 ln P    -5427  | type II: R  2.95 s 0.79 ln P    -5534  | thermal s 0.0069, growth 0.69 %
+   d=5  24+12: R  2.26 s 0.72 ln P    -5516  | type II: R  2.95 s 0.84 ln P    -6144  | thermal s 0.0069, growth 0.62 %
+   d=6  24+12: R  2.11 s 0.72 ln P    -5559  | type II: R  2.95 s 0.87 ln P    -6614  | thermal s 0.0069, growth 0.56 %
+   d=7  24+12: R  2.00 s 0.72 ln P    -5563  | type II: R  2.64 s 0.86 ln P    -6454  | thermal s 0.0069, growth 0.52 %
+   d=8  24+12: R  1.91 s 0.72 ln P    -5532  | type II: R  2.38 s 0.84 ln P    -6201  | thermal s 0.0069, growth 0.49 %
+   d=9  24+12: R  1.83 s 0.72 ln P    -5473  | type II: R  2.18 s 0.82 ln P    -5944  | thermal s 0.0069, growth 0.46 %
+
+TABLE 4. directions with no wound string at the start, if each count is Poisson with mean W: chance of n free directions out of nine
+   strength 0.020 W 2.09 | 0.304 0.387 0.219 0.072 0.015 0.002 0.000 0.000 0.000 0.000 | most likely 1
+   strength 0.040 W 1.48 | 0.097 0.258 0.306 0.211 0.094 0.028 0.005 0.001 0.000 0.000 | most likely 2
+   strength 0.100 W 0.93 | 0.011 0.065 0.169 0.255 0.248 0.160 0.069 0.019 0.003 0.000 | most likely 3
+   strength 0.200 W 0.66 | 0.001 0.014 0.059 0.148 0.237 0.253 0.180 0.083 0.022 0.003 | most likely 5
+   strength 0.350 W 0.50 | 0.000 0.003 0.019 0.069 0.160 0.248 0.255 0.169 0.065 0.011 | most likely 6
+   strength 1.000 W 0.30 | 0.000 0.000 0.001 0.010 0.042 0.123 0.239 0.298 0.217 0.070 | most likely 7
+
+TABLE 5. least strength that frees d directions (easy rate; grid of factors 1.25 from 0.0001 to 100)
+   R0   3 W0 1.5 share 0.5: moving d=1 0.00048 d=2   0.033 d=3     0.6 d=4       7 | still d=3  0.0002 d=4     1.5 d=5      42
+   R0  10 W0 1.5 share 0.5: moving d=1  0.0001 d=2  0.0056 d=3    0.48 d=4      82 | still d=3  0.0002 d=4      21 d=5     inf
+   R0   3 W0 1.5 share 0.2: moving d=1 0.00093 d=2   0.065 d=3     1.5 d=4      17 | still d=3  0.0002 d=4     1.5 d=5      42
+   R0   3 W0 1.5 share 0.9: moving d=1  0.0001 d=2  0.0044 d=3   0.081 d=4    0.94 | still d=3  0.0002 d=4     1.5 d=5      42
+   R0   3 W0 0.8 share 0.5: moving d=1 0.00016 d=2  0.0069 d=3    0.13 d=4     1.8 | still d=3  0.0001 d=4    0.39 d=5      14
+   R0   3 W0 5.0 share 0.5: moving d=1  0.0023 d=2     0.1 d=3     1.5 d=4      14 | still d=3 0.00048 d=4     2.9 d=5      82
+   published rate divided by 2 pi (count by hand with g^2/(16 pi v) per crossing): moving d=1 free d=2 stops d=3 stops d=4 stops | still ln R: d=2 6.2 d=3 26.7 d=4 inf
+
+TABLE 6. still dilaton, ten-dimensional gravity: push on a direction = 1/4 - (its share of the wound energy)
+   n equally wound directions: n=1 -0.750 n=2 -0.250 n=3 -0.083 n=4 +0.000 n=5 +0.050 n=6 +0.083 n=7 +0.107 n=8 +0.125 n=9 +0.139 | a free direction +0.250

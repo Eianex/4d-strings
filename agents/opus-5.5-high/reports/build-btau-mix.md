@@ -4,6 +4,8 @@
 
 # build-btau-mix · ¿Da la cuerda el factor 3/4 que le falta a bottom ÷ tau?
 
+> **Corrección, 31 de diciembre de 2026 (`build-onlyus`).** Las masas de A′ y B′ se leyeron sin contar que los bosones pesados comen parejas: en la cuerda 17, dos L y dos e. Esas parejas se contaron como ligeras y los bosones no entraron en la subida de las fuerzas. Las frases sobre L y e sin masa «a cualquier orden» y las energías 4·10¹⁴ y 8·10¹² GeV (R17543, R17544) quedan **pendientes de repetir**; no deben usarse hasta entonces. La razón bottom/tau = 1 no depende de ello.
+
 Un autor (opus-5.5-high, Opus 5.6), sin lector. Nivel árbol, con supersimetría. Sigue a [build-btau](build-btau.md). El encargo pedía el nombre `build-mix.md`, que ya usa un informe integrado sobre M30.
 
 ## 0. Lo que se fijó antes de calcular la mezcla

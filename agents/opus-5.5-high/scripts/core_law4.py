@@ -24,7 +24,10 @@ NEW = {
     "1 closed and oriented": (IMPOSED, 2),
     "2 weak; collisions with poles only, soft pull regular": (IMPOSED, 3),
     "3 flat, constant, one time and one space at least, no walls": (EXTRA, 1),
-    "4 small part apart, also for the discards; finitely many states below each energy": (IMPOSED, 3),
+    "4 small part apart, also for the discards; finitely many states below each energy": (
+        IMPOSED,
+        3,
+    ),
     "5 positive probabilities": (IMPOSED, 1),
     "6 antiparticles: local, positive energy": (EXTRA, 1),
     "7 gravity is a vibration of that same string": (IMPOSED, 1),

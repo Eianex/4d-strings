@@ -11074,7 +11074,7 @@ def test_r15140_r15308_integration_94():
 
     # core-law4: 12 conditions, 9 imposed, once the second turn is deduced
     law = text("core_law4")
-    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in law  # rewritten in integration 96
+    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in law  # since integration 96
     assert "third edition: rows 17, pieces 32; imposed 15 rows" in law
     assert "10 gravity reads no second conserved turn: deduced, not a condition" in law
 
@@ -11192,3 +11192,66 @@ def test_r15320_r15407_integration_95():
     assert round((1.3e4 / string) ** 2 * 1e28, 1) == 2.3
     assert round(100 * 18.3 / 6601.8, 2) == 0.28 and round(100 * 7.2 / 39.2) == 18
     assert round(math.hypot(2.3, 1.5), 1) == 2.7
+
+
+def test_r15460_r15587_integration_96() -> None:
+    """Integration 96: the fourth edition of the law, its example, and the top of M1, by hand."""
+    import math
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # core-exists: 16 colour triplets of M50-26, as many quarks as antiquarks, all heavy
+    quarks, antiquarks = 2 + 6, 3 + 5
+    assert quarks == antiquarks and 3 * (quarks + antiquarks) == 48
+    gram = [[2, -1, -1], [-1, 2, -1], [-1, -1, 2]]
+    assert all(sum(row) == 0 for row in gram)  # a1 + a2 + a3 = 0
+    exists = text("core_exists")
+    assert "massive 48 of 48 ; massless {}" in exists and "3 and 3bar: 65" in exists
+
+    # core-history: a still dilaton pushes n of nine directions with 1/4 - 1/n
+    push = {n: Fr(1, 4) - Fr(1, n) for n in (3, 4, 5, 6, 9)}
+    assert list(push.values()) == [Fr(-1, 12), 0, Fr(1, 20), Fr(1, 12), Fr(5, 36)]
+    assert "0.046     0.046      |     0.038     0.038" in text("core_history")
+
+    # core-thirteen and core-review22: what can pay the charge sum of D = 8
+    legs = [2 * 2] * 3 + [-3 * 2] * 2
+    assert sum(legs) == 0 and 3 * 1 + 2 * 1 != 0  # one equal unit on each leg is out of reach
+    assert f"change per leg {legs} sum 0" in text("core_review22")
+    assert 8 - 3 * 2 == 2  # F^F^F leaves a potential with two indices
+    assert "2 -> a colour-neutral potential with two indices" in text("core_thirteen")
+
+    # core-repair1: columns of the old table, and the tensors of SO(6) as SU(4) labels
+    assert 3 + 3 * (4 + 1) == 18 and 4 + 3 * (14 + 4 + 1) == 61 and 61 + 8 == 69
+
+    def size(a: int, b: int, c: int) -> int:
+        up = (a + 1) * (b + 1) * (c + 1) * (a + b + 2) * (b + c + 2) * (a + b + c + 3)
+        return up // 12
+
+    assert [size(1, 0, 1), size(1, 1, 1), size(2, 0, 2), size(0, 2, 0)] == [15, 64, 84, 20]
+    repair = text("core_repair1")
+    assert all(f"{n} covariant tensors of SO(6), {n} reached" in repair for n in (15, 64, 84))
+
+    # core-collide: signs of the scalar strength around the two ceilings; no zero for the graviton
+    def one(d: int) -> Fr:
+        return Fr((26 - d) * (d - 2) ** 2, 8 * (d - 1))
+
+    def half(d: int) -> Fr:
+        return Fr(4 * (10 - d) * (d - 2) ** 2, d - 1)
+
+    assert one(25) > 0 == one(26) > one(27) and half(9) > 0 == half(10) > half(11)
+    assert 1 - 4 * 4 < 0  # discriminant of t^2 + t + 4
+    assert "11 | (1, 0, 0) | (0, 2, 0) | (1, 0, 0) | (3, 0, 0) | (2, 5, 2)" in text("core_collide")
+
+    # core-topmass: 0.891 g_st with g_st = sqrt(2) g is 1.26 g; the mean of the four runs
+    assert math.isclose(2 ** (-1 / 6) * math.sqrt(2), 2 ** (1 / 3))
+    runs = [(-0.0020, 0.0016), (-0.0021, 0.0016), (-0.0009, 0.0018), (-0.0025, 0.0026)]
+    weight = [1 / e**2 for _, e in runs]
+    mean = sum(w * x for w, (x, _) in zip(weight, runs, strict=True)) / sum(weight)
+    assert round(mean, 4) == -0.0018 and round(sum(weight) ** -0.5, 4) == 0.0009
+    top = text("core_topmass")
+    assert "A P1+0.05 top 25.0" in top and "A P2+0.2,56=0.01 top 124.3" in top
+    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in text("core_law4")

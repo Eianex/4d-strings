@@ -301,7 +301,7 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 - El programa usa la tabla que escribí. Si a un lema le falta una condición, no lo ve. *Pasó con la 9 en la mano:* la vio core-review19.
 - **¿Choques en vez de superficie? No, por ahora (R15544).** Los teoremas publicados que dan una fórmula única son para partículas sin giro. El factor de giro del gravitón se pone a mano, y por él entran el 26 y el 10. Saldrían tres condiciones y entrarían cuatro.
 - **Lean no se ha tocado,** y sus frases no son ya, palabra por palabra, las de esta edición. Quedan abiertas: `HPays` supone que las sumas cierran con un solo campo, y aquí eso se deduce de la 13 y de los lados 24 + 12; su comentario lo llama «condición 12» y es la 13. `law_four_gravity` supone además que cierra la suma con curvatura, que no está en la lista. `HCloses` cita la condición 10, que se deduce, y le faltan en el comentario la 2 y la 12. `HBalance` sale de F3.
-- **Ejecutado al integrar:** `core_law4.py`, los programas de los siete informes integrados y `ruff`. *Ni pytest completo ni Lean.*
+- **Ejecutado al integrar:** `core_law4.py`, los programas de los seis informes del cimiento que entran con ella y `ruff`. *Ni pytest completo ni Lean.*
 
 ## 10. Registro
 

@@ -1,3 +1,9 @@
+## Orden permanente del propietario · 31 de diciembre de 2026
+
+Construir la física del paso de 10 a 4 tiene prioridad en cada sesión, reanudación, revisión de tareas y relevo. Conservar la demostración condicional como referencia. Aparcar las nuevas ediciones, auditorías y formalizaciones de esa cadena. Reabrir solo el paso que cambie una decisión física, corrija un error relevante o sea necesario para una construcción. Un modelo que incumpla una de sus hipótesis puede ser una vía mejor.
+
+Antes de dedicar recursos, escribir qué objeto se va a construir, qué efecto físico distinguirá la propuesta y con qué control se comparará. Si la única salida es volver a confirmar lo conocido, cambiar de tarea de inmediato. Al cerrar cada avance separar descubrimiento, comprobación y conjetura. Mantener el rigor de lo afirmado. No esperar a que el propietario tenga que volver a redirigir el trabajo.
+
 # Dirección permanente del propietario · 28 de diciembre de 2026
 
 **Prioridad del 29 de diciembre de 2026.** [Construcción por los primos 2 y 3](../../CONSTRUCCION.md). Antes de cualquier ajuste, explicar el origen del vacío, los mínimos de excitación y las dos traslaciones en una misma teoría. Tarea de Astra en #130. Esta directriz prevalece sobre colas anteriores.

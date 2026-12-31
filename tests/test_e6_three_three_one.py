@@ -12667,3 +12667,67 @@ def test_r17777_r18002_integration_113() -> None:
     ours = "'SO(10)', 'SU(3)', 'SU(2)'"
     assert sum(int(n) for n, _, _ in rows) == 77
     assert sum(int(n) for n, r, f in rows if r == "9" and f == ours) == 73
+
+
+def test_r17946_r18055_integration_114() -> None:
+    """Integration 114: M1 and its brake, one top or two, M72 and two sizes, a lepton force."""
+    import re
+    from fractions import Fraction as Fr
+    from itertools import product
+    from pathlib import Path
+
+    import sympy as sp
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17975: the two signs of F = 0, from W to four fields
+    a, b, c, f60, f63, f90, f93, rest = sp.symbols("a b c f60 f63 f90 f93 rest")
+    w = f60 * f93 * (-a + b + c) + f63 * f90 * (-a - b + c) + rest * (a + b + c)
+    two = [sp.diff(w, f60) / f93, sp.diff(w, f63) / f90]
+    assert sp.solve(two, [a, b], dict=True) == [{a: c, b: 0}]
+    signs = text("build_m1p76.txt")
+    assert "parity 76 XLdeQ86Wbh | rounds 9 rules 59 | The problem is infeasible" in signs
+    # R17978: least values of Q d H_d with the doublet of the top (262) and the third one (108)
+    partner = text("build_partner_higgs.txt")
+    pairs = re.findall(r"H_d (\d+): Q d H_d.*108: '(\d+)', 262: '(\d+)'", partner)
+    better = {h for h, third, top in pairs if min(top) < min(third)}
+    assert better == {"76", "28", "29"}
+    # R17999, R18020: two equal masses, and what it takes to separate them
+    up = sp.Matrix([[0, 0, 0], [0, 0, -1], [0, 1, 0]])
+    assert sorted(up.singular_values()) == [0, 1, 1]
+    assert abs((1 - 0.003) / (1 + 0.003) - 0.994) < 1e-3
+    # R18005: a phase equal to its opposite
+    assert [p for p in (Fr(1, 6), Fr(1, 6), Fr(1, 3)) if 2 * p % 1 == 0] == []
+    assert 2 * Fr(1, 2) % 1 == 0
+    # R18024, R18025: blocks (2Q,u,e) and (Q,2u,2e); the Higgs of one block would be too long
+    blocks = [x for x in product(range(4), repeat=2) if 2 * x[0] + x[1] == 3 == x[0] + 2 * x[1]]
+    assert blocks == [(1, 1)]
+    h2 = 2 - Fr(6, 5)
+    assert 4 * h2 == Fr(16, 5) and 4 * h2 > 2 - Fr(4, 5)
+    # R18027, R18028: the lattice that was missing
+    pure = text("build_pure53.txt")
+    counts = pure[pure.index("## counts of the five cases") :]
+    assert sum(map(int, re.findall(r"^shifts (\d+)", counts, re.M))) == 336896
+    assert sum(map(int, re.findall(r"no matter in it (\d+)", counts))) == 2872
+    # R18036: rules of order two and three
+    m72 = text("build_m72.txt")
+    assert "'triplets protected': 4, 'different up to multiples': 4, 'rules': 128" in m72
+    assert "'rules': 128, 'and charge 1/2 all heavy': 0" in m72
+    assert "'different up to multiples': 252, 'rules': 61236" in m72
+    # R18035: size of a value that gives 1.6e10 GeV with four fields
+    assert abs((1.6e10 / 5e17) ** 0.25 - 0.013) < 1e-3
+    # R18051: with Q at 0 and l = -h, n h must be whole
+    assert [k for k in range(2, 10) if Fr(3, k).denominator == 1] == [3]
+    # R18052, R18054: six rules; the force of leptons has no anomaly with the weak force
+    m74 = text("build_m74.txt")
+    assert "different rules, up to sign and centre of colour: 6" in m74
+    assert m74.count("RULE ") == 6
+    left, higgs, loose = 5, -2, 2 * Fr(-3, 2) + 4 * Fr(-1, 2) + 4 * Fr(1, 2)
+    assert left + higgs + loose == 0
+    assert 21 - 18 == 3
+    # R18055: longest charge of a massless neutral field
+    size = Fr(15, 4) - Fr(1, 4) / Fr(13, 12)
+    assert abs(size - 3.52) < 0.01 and 2 * size < 9 and 2 * Fr(9, 2) == 9

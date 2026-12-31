@@ -1,0 +1,133 @@
+$ build_lr10.py room
+## ('SU(3) x SU(3) x SU(3)', (20, 20, 20)) ; visible neutral vectors of the class t (36 x norm, parity) {(48, 0): 1, (24, 0): 3, (48, 1): 1}
+   hidden vectors of norm 2/3: scalar 0 fermion 0 | depth of the shallowest door {72: 53, 60: 4214, 48: 33012, 36: 14886, 24: 297}
+   hidden vectors of norm 2/3: scalar 0 fermion 1 | depth of the shallowest door {72: 9, 60: 2043, 48: 12231, 36: 5697, 24: 216}
+   hidden vectors of norm 2/3: scalar 0 fermion 3 | depth of the shallowest door {72: 15, 60: 774, 48: 2298, 36: 1269, 24: 126}
+   hidden vectors of norm 2/3: scalar 0 fermion 9 | depth of the shallowest door {72: 4, 60: 13, 48: 31, 36: 18, 24: 9}
+   hidden vectors of norm 2/3: scalar 1 fermion 0 | depth of the shallowest door {60: 1665, 48: 11664, 36: 6750, 24: 162}
+   hidden vectors of norm 2/3: scalar 1 fermion 2 | depth of the shallowest door {72: 27, 60: 783, 48: 2673, 36: 1242, 24: 54}
+   hidden vectors of norm 2/3: scalar 2 fermion 1 | depth of the shallowest door {72: 6, 60: 1410, 48: 4788, 36: 2916, 24: 162}
+   hidden vectors of norm 2/3: scalar 2 fermion 7 | depth of the shallowest door {72: 3, 60: 78, 48: 192, 36: 117, 24: 27}
+   hidden vectors of norm 2/3: scalar 3 fermion 0 | depth of the shallowest door {60: 288, 48: 1080, 36: 684}
+   hidden vectors of norm 2/3: scalar 4 fermion 5 | depth of the shallowest door {72: 36, 60: 243, 48: 306, 36: 207, 24: 27}
+   hidden vectors of norm 2/3: scalar 6 fermion 3 | depth of the shallowest door {60: 99, 48: 171, 36: 81}
+## ('SU(6)', (16, 16, 16)) ; visible neutral vectors of the class t (36 x norm, parity) {(48, 0): 1, (24, 0): 3, (48, 1): 1}
+   hidden vectors of norm 2/3: scalar 0 fermion 0 | depth of the shallowest door {72: 12, 60: 994, 48: 22182, 36: 23568, 24: 1593}
+   hidden vectors of norm 2/3: scalar 0 fermion 1 | depth of the shallowest door {60: 567, 48: 8802, 36: 8667, 24: 756}
+   hidden vectors of norm 2/3: scalar 0 fermion 3 | depth of the shallowest door {60: 291, 48: 1908, 36: 1827, 24: 306}
+   hidden vectors of norm 2/3: scalar 0 fermion 9 | depth of the shallowest door {72: 1, 60: 14, 48: 22, 36: 30, 24: 9}
+   hidden vectors of norm 2/3: scalar 1 fermion 0 | depth of the shallowest door {60: 378, 48: 8037, 36: 9450, 24: 918}
+   hidden vectors of norm 2/3: scalar 1 fermion 2 | depth of the shallowest door {60: 216, 48: 2187, 36: 1836, 24: 162}
+   hidden vectors of norm 2/3: scalar 2 fermion 1 | depth of the shallowest door {60: 384, 48: 3996, 36: 3906, 24: 594}
+   hidden vectors of norm 2/3: scalar 2 fermion 7 | depth of the shallowest door {60: 42, 48: 174, 36: 153, 24: 54}
+   hidden vectors of norm 2/3: scalar 3 fermion 0 | depth of the shallowest door {60: 108, 48: 747, 36: 918, 24: 144}
+   hidden vectors of norm 2/3: scalar 4 fermion 5 | depth of the shallowest door {72: 9, 60: 198, 48: 288, 36: 243, 24: 81}
+   hidden vectors of norm 2/3: scalar 6 fermion 3 | depth of the shallowest door {60: 45, 48: 180, 36: 117, 24: 27}
+## ('SU(6)', (28, 28, 28)) ; visible neutral vectors of the class t (36 x norm, parity) {(48, 1): 1, (24, 0): 3, (48, 0): 1}
+   hidden vectors of norm 2/3: scalar 0 fermion 0 | depth of the shallowest door {84: 12, 72: 994, 60: 22182, 48: 23568, 36: 1593}
+   hidden vectors of norm 2/3: scalar 0 fermion 1 | depth of the shallowest door {72: 567, 60: 8802, 48: 8667, 36: 756}
+   hidden vectors of norm 2/3: scalar 0 fermion 3 | depth of the shallowest door {72: 291, 60: 1908, 48: 1827, 36: 306}
+   hidden vectors of norm 2/3: scalar 0 fermion 9 | depth of the shallowest door {84: 1, 72: 14, 60: 22, 48: 30, 36: 9}
+   hidden vectors of norm 2/3: scalar 1 fermion 0 | depth of the shallowest door {72: 378, 60: 8037, 48: 9450, 36: 918}
+   hidden vectors of norm 2/3: scalar 1 fermion 2 | depth of the shallowest door {72: 216, 60: 2187, 48: 1836, 36: 162}
+   hidden vectors of norm 2/3: scalar 2 fermion 1 | depth of the shallowest door {72: 384, 60: 3996, 48: 3906, 36: 594}
+   hidden vectors of norm 2/3: scalar 2 fermion 7 | depth of the shallowest door {72: 42, 60: 174, 48: 153, 36: 54}
+   hidden vectors of norm 2/3: scalar 3 fermion 0 | depth of the shallowest door {72: 108, 60: 747, 48: 918, 36: 144}
+   hidden vectors of norm 2/3: scalar 4 fermion 5 | depth of the shallowest door {84: 9, 72: 198, 60: 288, 48: 243, 36: 81}
+   hidden vectors of norm 2/3: scalar 6 fermion 3 | depth of the shallowest door {72: 45, 60: 180, 48: 117, 36: 27}
+
+$ build_lr10.py spectra   (in two runs, 0 to 1540 and 1540 to 1953)
+done 1953 of 1953 ; (tachyons 0, three clean families, breaks): number {(True, False, True): 435, (False, False, True): 2736, (True, True, True): 462, (False, False, False): 1110, (False, True, True): 1116}
+   three clean families by number of tachyons {0: 462, 4: 990, 8: 126} ; by phase {0: 756, 1: 396, 2: 426}
+
+$ build_lr10.py group
+spectra 462 contents 23
+(4, 0) x 18 SU(2) x SU(2) x SU(3) | SU(8) | SU(4) | breakers 5 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(5, 0) x 54 SU(2) x SU(2) x SU(3) | SU(8) | SU(4) | breakers 5 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(108, 0) x 9 SU(2) x SU(2) x SU(3) | SU(6) | - | breakers 5 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(111, 0) x 9 SU(2) x SU(2) x SU(3) | SU(4) x SU(4) | SU(2) x SU(2) x SU(2) | breakers 5 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(112, 0) x 27 SU(2) x SU(2) x SU(3) | SU(4) x SU(4) | SU(2) x SU(2) x SU(2) | breakers 5 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(153, 0) x 54 SU(2) x SU(2) x SU(3) | SU(3) x SU(3) x SU(3) | SU(2) x SU(2) | breakers 5 | confined by ['A2', 'A2', 'A2'] | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(207, 0) x 18 SU(2) x SU(2) x SU(3) | SU(2) x SU(5) | SU(2) x SU(2) x SU(2) x SU(2) | breakers 5 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(213, 0) x 9 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(4) | SU(3) | breakers 5 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(214, 0) x 27 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(4) | SU(3) | breakers 5 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(270, 0) x 18 SU(2) x SU(2) x SU(3) | SU(2) x SU(5) | - | breakers 5 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(613, 0) x 18 SU(2) x SU(2) x SU(3) | SU(3) x SU(4) | SU(2) x SU(2) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(631, 0) x 18 SU(2) x SU(2) x SU(3) | SU(3) x SU(4) | SU(2) x SU(2) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(657, 0) x 9 SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(672, 0) x 9 SU(2) x SU(2) x SU(3) | SU(3) x SU(3) | SU(2) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(685, 0) x 9 SU(2) x SU(2) x SU(3) | SU(3) x SU(3) | SU(2) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(974, 0) x 18 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(2) x SU(4) | SU(2) x SU(2) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(1026, 0) x 18 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(4) | SU(3) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(1080, 0) x 3 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(2) x SU(2) x SU(3) | - | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(1083, 0) x 18 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(2) x SU(2) x SU(2) | SU(2) x SU(2) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(1395, 0) x 45 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(3) | SU(2) x SU(2) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(1413, 0) x 18 SU(2) x SU(2) x SU(3) | SU(2) x SU(3) | SU(3) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(1431, 0) x 27 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(3) | SU(2) x SU(2) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+(1602, 0) x 9 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(3) | SU(3) x SU(3) | breakers 3 | confined by None | first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+
+$ build_lr10.py phases
+one in four of the clean ones:
+   68 phase 0 taken tachyons with the three phases (4, 4, 4) clean (True, True, True)
+   54 phase 0 empty tachyons with the three phases (0, 6, 6) clean (True, False, False)
+   28 phase 0 empty tachyons with the three phases (0, 4, 4) clean (True, False, False)
+   16 phase 0 taken tachyons with the three phases (2, 2, 4) clean (False, False, True)
+   14 phase 0 empty tachyons with the three phases (0, 8, 8) clean (True, False, False)
+   14 phase 0 taken tachyons with the three phases (4, 2, 2) clean (True, False, False)
+   11 phase 0 taken tachyons with the three phases (8, 8, 8) clean (True, True, True)
+   9 phase 0 taken tachyons with the three phases (2, 4, 2) clean (False, True, False)
+   6 phase 0 taken tachyons with the three phases (6, 0, 6) clean (False, True, False)
+   5 phase 0 taken tachyons with the three phases (4, 0, 4) clean (False, True, False)
+   4 phase 0 taken tachyons with the three phases (8, 0, 8) clean (False, True, False)
+   4 phase 0 taken tachyons with the three phases (4, 4, 0) clean (False, False, True)
+
+$ build_lr10.py look
+## 153 0 SU(2) x SU(2) x SU(3) | SU(3) x SU(3) x SU(3) | SU(2) x SU(2) | tachyons 0 | confined by ['A2', 'A2', 'A2']
+   fermions {'e*': 1, '(0, 0, 0, -4)': 9, '(0, 0, 0, -2)': 48, 'n': 169, '(0, 0, 0, 2)': 48, '(0, 0, 0, 4)': 9, 'e': 4, 'L': 11, '(0, 0, 1, -1)': 9, '(0, 0, 1, 1)': 9, 'H': 8, 'u': 3, '(0, 1, 0, 0)': 3, 'd': 7, 'd*': 4, '(1, 0, 0, 0)': 3, 'Q': 3}
+   scalars {'(0, 0, 0, -4)': 6, '(0, 0, 0, -2)': 15, 'n': 93, '(0, 0, 0, 2)': 18, '(0, 0, 0, 4)': 3, 'e': 5, 'L': 8, '(0, 0, 1, -1)': 3, '(0, 0, 1, 1)': 6, 'H': 3, 'u': 2, '(0, 1, 0, 0)': 3, 'd': 5, 'd*': 3, '(1, 0, 0, 0)': 3, 'Q': 2}
+   visible factors ['A1', 'A2'] roots with Y 2 their 6Y [(-6, 1), (0, 30), (6, 1)]
+   breakers [('t', [2, 0], 1, 'hidden weight', [-0.0, -0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'sees SU(4)', [0.0, 0.0]), ('t', [2, 0], 1, 'hidden weight', [0.0, -0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'sees SU(4)', [0.0, 0.0]), ('t', [2, 0], 3, 'hidden weight', [-0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'sees SU(4)', [0.0, 0.0])]
+   neutral scalar weights 93 usable 66 | anomalous trace 65.73 tr along breaker [28.0, 28.0, 36.0]
+   D = 0, breaker on : breaker 0.0 of 0.0 | fields on 0 | unbroken ['A1', 'A1', 'A1', 'A1', 'A2', 'A2', 'A2', 'A2'] | U(1) left besides Y 9 | roots with Y left 2 | D along anomalous -0.0
+   D = 0, as many as possible : breaker 0.0 of 76.0 | fields on 50 | unbroken ['A1', 'A1', 'A2', 'A2', 'A2', 'A2'] | U(1) left besides Y 1 | roots with Y left 2 | D along anomalous -0.25
+   hidden A1 T(fermions) 18.0 T(scalars) 9.0 b with all -7.67 | without scalars -4.67
+   hidden A1 T(fermions) 16.0 T(scalars) 5.0 b with all -5.0 | without scalars -3.33
+   hidden A2 T(fermions) 13.0 T(scalars) 10.0 b with all -1.0 | without scalars 2.33
+   hidden A2 T(fermions) 15.0 T(scalars) 6.0 b with all -1.0 | without scalars 1.0
+   hidden A2 T(fermions) 15.0 T(scalars) 6.0 b with all -1.0 | without scalars 1.0
+
+$ build_lr10.py flat
+(largest share of the breaker with D = 0, one-loop term can be cancelled): number {(-0.0, False): 399, (-0.0, True): 63}
+
+$ build_lr10.py forces
+breakers 5
+known, one Higgs, one breaker: M_R 1.3e+10, the three meet at 9.5e+16 GeV, 1/a 47.0
+      string scale imposed: M_R 6.2e+09, scale 2.7e+17, 1/a_Y - 5/3 a_2 -0.0, 1/a_2 47.6, colour off by +0.6
+known, one bidoublet, one breaker: M_R 2.6e+10, the three meet at 5.1e+16 GeV, 1/a 46.3
+      string scale imposed: M_R 8.1e+09, scale 2.7e+17, 1/a_Y - 5/3 a_2 +0.0, 1/a_2 47.1, colour off by +1.1
+known, three bidoublets, all breakers: M_R 2.4e+10, the three meet at 6.3e+15 GeV, 1/a 44.0
+      string scale imposed: M_R 6.6e+08, scale 2.8e+17, 1/a_Y - 5/3 a_2 +0.0, 1/a_2 44.9, colour off by +3.3
+all the fermions: M_R 6.3e+11, the three meet at 4.9e+13 GeV, 1/a 35.4
+      string scale imposed: M_R 1.4e+07, scale 1.1e+18, 1/a_Y - 5/3 a_2 -5.0, 1/a_2 3.0, colour off by +28.1
+every massless field: M_R 6.2e+11, the three meet at 3.5e+13 GeV, 1/a 33.1
+      string scale imposed: M_R 4.3e+10, scale 7.0e+17, 1/a_Y - 5/3 a_2 -11.8, 1/a_2 7.1, colour off by +21.0
+
+$ build_lr10.py energy
+pairs 243 ; largest disagreement of the constants 8e-06 ; Z(-1/tau)|tau|^2 / Z(tau) (0.999999-2e-06j)
+massless bosons - fermions: counted -288 ; from Z at tau_2 = 2, 3, 4 [-190.4, -274.9, -285.2]
+V / M_s^4, massless part alone: [0.0215, 0.0508] ; other nodes 0.0215
+the other phase 1 : Z at tau_2 = 3 6223 (grows: tachyons, 6 )
+the other phase 2 : Z at tau_2 = 3 6223 (grows: tachyons, 6 )
+
+$ build_lr10.py save agents/opus-5.5-high/data/build_lr10.json
+
+
+$ build_lr10.py where
+   17 ((0, 0), (0, 0), (0, 0), (0, 0)) clean phases 3
+   9 ((0, 1), (0, 0), (0, 0), (0, 0)) clean phases 0
+   51 ((0, 3), (0, 0), (0, 0), (0, 0)) clean phases 0
+   4 ((0, 9), (0, 0), (0, 0), (0, 0)) clean phases 0
+   27 ((1, 2), (0, 0), (0, 0), (0, 0)) clean phases 0
+   6 ((2, 1), (0, 0), (0, 0), (0, 0)) clean phases 0
+   3 ((2, 7), (0, 0), (0, 0), (0, 0)) clean phases 0
+   36 ((4, 5), (0, 0), (0, 0), (0, 0)) clean phases 0

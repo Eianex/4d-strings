@@ -116,9 +116,9 @@ La tabla del Lema 7 suma los cuadrados de los dos, y se deja el producto cruzado
 | Supercuerda de D = 10, heterótica | **F2,** por 4.1: el (3, 2) y el (3̄, 2) giran igual y la débil siente a los dos. *También F3: SU(3) no es una fuerza entera sin romper.* Pasa el Teorema 2 y toca el tope |
 | D = 8 reales de core-real8, cuerdas A y D | **F3.** Donde hay dobletes netos hay tripletes netos: b·k₂ = 12N, con b de 12 a 36. Esos tripletes no pueden pesar con el color sin romper |
 | D = 8 reales, B, C y E | **F2.** N = 0: o no hay quark con esa mano, o su conjugado gira igual |
-| Lista recortada de D = 8 (R16443, citada en core-final) | **solo la fila 13,** con (U) y (A0). *No es una cuerda entera* |
+| Cuerda A recortada a lo neutro bajo un Z₆ de sus cargas, (3,2) + 2 (3̄,1) + 2 (1,2) (R16531) | **solo la fila 13,** con (U) y (A0). *No es una cuerda entera* |
 
-*En las cinco cuerdas reales, el 8 se va con un hecho, sin (U) ni (A0). La fila 13 hace falta para quitar listas que cumplen F2 y F3, y ninguna de esas cinco lo hace.* Vale para parejas hechas con raíces, que son las recorridas.
+*En las cinco cuerdas reales, el 8 se va con un hecho, sin (U) ni (A0). La fila 13 hace falta para quitar listas que cumplen F2 y F3, y ninguna de esas cinco lo hace.* Vale para parejas hechas con raíces, que son las recorridas. *Hay un caso más, B con una débil que junta dos SU(2) (R16443):* color equilibrado y neto 4 (3,2) + (3̄,3). También lo quita F2, porque la débil siente al (3̄,3), que tiene color y gira igual.
 
 **M50-26, palabras que no cumple o no se sabe:**
 1. *Fila 2,* que el primer término aproxime un mundo con nuestra fuerza: no se sabe.
@@ -153,7 +153,7 @@ La tabla del Lema 7 suma los cuadrados de los dos, y se deja el producto cruzado
 | R16812 | The five real D = 8 strings of core-real8 are removed by F2 or F3 for every colour and weak pair made of roots; row 13 with (U) and (A0) is needed only for truncated lists | symbolic, from the exact table of R16382 |
 | R16813 | In Lemma 4 the pair C, Cbar vanishes from its non-zero modes alone, with no use of norm or adjoint | symbolic, by hand |
 
-**Dependencias:** R16808 de R16180, R16809 a R16811 y R16784; R16809 de R16783; R16811 de R16241; R16812 de R16382. Libres: R16814 a R16827.
+**Dependencias:** R16808 de R16180, R16809 a R16811 y R16784; R16809 de R16783; R16811 de R16241; R16812 de R16382, R16443 y R16531. Libres: R16814 a R16827.
 
 **Mapa:** ninguna cuerda cambia de estado. Ley, tronco: *vivo*.
 

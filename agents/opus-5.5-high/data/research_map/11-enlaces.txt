@@ -854,7 +854,7 @@
 ~trascociente|m64|la cuerda donde se ha calculado
 ~traspesar|m66|14 campos
 ~traspesar|n153|doce dobletes sin masa
-~traspesar|m64ab|la hipercarga se hace infinita
+~traspesar|m64ab|la cuenta hay que repetirla
 ~trasespejo|n759|por eso no hay equilibrio con el campo encendido
 ~trashonda|trasprofunda|la suma de 72 en cada puerta
 ~d16|trasetiquetas|todas las familias con la misma etiqueta
@@ -879,3 +879,10 @@
 ~trasfuente|m69|constante falsa al cortar en cinco campos
 ~trascoste|trasgrupo|cada fuerza oculta acepta un gasto
 ~trascoste|m65|se cuenta antes de resolver
+~trascp|trasacoplos|todos sus choques son reales
+~trasligero|m65|sin regla de leptones ni de quarks
+~trasjoven|trasdilaton|lo que deja al desintegrarse
+~trasunescalar|d19|sus medias cargas no encuentran pareja
+~trasborde|trasfuente|cuánto pueden crecer los valores
+~m64p|trasacoplos|falta calcular los suyos igual
+~c24|trasacoplos|falta calcular los suyos igual

@@ -1,0 +1,239 @@
+== charges 60
+M65: every neutral field, hidden SU(2) kept: 141 on 141 whole forces left {} extra U(1)s 0
+parities 65536 different even sets 832 with a top tried 2688 kept 1175 seconds 47
+sets 1175 kinds (fields, extra U(1)s, whole forces left, class of the Q of the top): number, first
+   (118, 1, '{}', 't') 12 82
+   (118, 1, '{}', 'U') 12 79
+   (82, 2, '{}', 't') 48 94
+   (82, 2, '{}', 'U') 48 91
+   (70, 2, '{(2, False): 1}', 't') 72 118
+   (70, 2, '{(2, False): 1}', 'U') 72 115
+   (70, 0, '{}', 't') 48 212
+   (70, 0, '{}', 'U') 48 18
+   (66, 0, '{}', 't') 84 224
+   (66, 0, '{}', 'U') 84 3
+   (62, 0, '{}', 't') 2 278
+   (62, 0, '{}', 'U') 3 578
+   (61, 2, '{(6, True): 1}', 't') 96 211
+   (61, 2, '{(6, True): 1}', 'U') 96 17
+   (61, 0, '{}', 't') 9 351
+   (61, 0, '{}', 'U') 21 0
+   (60, 0, '{}', 't') 37 235
+   (60, 0, '{}', 'U') 24 1
+   (57, 2, '{(6, True): 1}', 't') 168 223
+   (57, 2, '{(6, True): 1}', 'U') 168 2
+   (45, 4, '{(2, True): 1, (6, True): 1}', 't') 2 352
+   (45, 4, '{(2, True): 1, (6, True): 1}', 'U') 21 14
+old point su4 whole forces left {} extra U(1)s 0
+old point su3 whole forces left {} extra U(1)s 0
+old point late whole forces left {} extra U(1)s 0
+   set 82 top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] (118, 1) {'hidden': (36, 36, 36, 36), 'Q-': (3, 3, 3, 3), 'u-': (3, 3, 3, 3), 'd-': (3, 3, 3, 3), 'd': (9, 9, 9, 9), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (3, 3, 3, 6), 'e': (0, 0, 0, 3), 'octet': (0, 0, 0, 3), 'triplet': (0, 0, 0, 3)}
+   set 79 top ['51:U1/2', '61:U0/2', '14:U2/2'] (118, 1) {'hidden': (36, 36, 36, 36), 'Q-': (3, 3, 3, 3), 'u-': (3, 3, 3, 3), 'd-': (3, 3, 3, 3), 'd': (9, 9, 9, 9), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (3, 3, 3, 6), 'e': (0, 0, 0, 3), 'octet': (0, 0, 0, 3), 'triplet': (0, 0, 0, 3)}
+   set 94 top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] (82, 2) {'hidden': (36, 36, 36, 36), 'Q-': (3, 3, 3, 3), 'u-': (3, 3, 3, 3), 'd-': (3, 3, 3, 3), 'd': (9, 9, 9, 9), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (3, 3, 3, 6), 'e': (0, 0, 0, 3), 'octet': (0, 0, 0, 3), 'triplet': (0, 0, 0, 3)}
+   set 91 top ['51:U1/2', '61:U0/2', '14:U2/2'] (82, 2) {'hidden': (36, 36, 36, 36), 'Q-': (3, 3, 3, 3), 'u-': (3, 3, 3, 3), 'd-': (3, 3, 3, 3), 'd': (9, 9, 9, 9), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (3, 3, 3, 6), 'e': (0, 0, 0, 3), 'octet': (0, 0, 0, 3), 'triplet': (0, 0, 0, 3)}
+   set 212 top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] (70, 0) {'hidden': (34, 34, 34, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (5, 5, 5, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+   set 18 top ['52:U2/2', '62:U1/2', '12:U0/2'] (70, 0) {'hidden': (34, 34, 34, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (5, 5, 5, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+   set 224 top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] (66, 0) {'hidden': (36, 36, 36, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (5, 5, 5, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+   set 3 top ['52:U2/2', '62:U1/2', '12:U0/2'] (66, 0) {'hidden': (32, 32, 32, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (5, 5, 5, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+   set 278 top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] (62, 0) {'hidden': (20, 20, 20, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (5, 5, 5, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+   set 578 top ['53:U0/2', '60:U2/2', '13:U1/2'] (62, 0) {'hidden': (20, 20, 20, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (5, 5, 5, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+   set 351 top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] (61, 0) {'hidden': (20, 20, 20, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (4, 4, 4, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+   set 0 top ['52:U2/2', '62:U1/2', '12:U0/2'] (61, 0) {'hidden': (20, 20, 20, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (4, 4, 4, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+   set 235 top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] (60, 0) {'hidden': (20, 20, 20, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (4, 4, 4, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+   set 1 top ['52:U2/2', '62:U1/2', '12:U0/2'] (60, 0) {'hidden': (20, 20, 20, 36), 'Q-': (1, 1, 1, 1), 'Q': (1, 1, 1, 2), 'u-': (1, 1, 1, 1), 'u': (1, 1, 1, 2), 'd-': (4, 4, 4, 5), 'd': (6, 6, 6, 7), 'L-': (6, 6, 6, 6), 'L': (8, 8, 8, 8), 'e-': (1, 1, 1, 4), 'e': (1, 1, 1, 5), 'octet-': (0, 0, 0, 2), 'octet': (0, 0, 0, 1), 'triplet-': (0, 0, 0, 1), 'triplet': (0, 0, 0, 2)}
+== vac 18 0 55
+set 18 couplings 0 fields 70 terms of F 7422 equations 123 sets of six 44 seconds 4
+   vacuum {'on': 52, 'big': 42, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 1, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 1.0, 0.7, 0.7, 0.5, 0.4, 0.4, 0.3, 0.08, 0.002, 4e-06, 2e-16], 'check': 2e-15, 'free': 50}
+   vacuum {'on': 55, 'big': 49, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 1.0, 0.6, 0.6, 0.5, 0.4, 0.3, 0.3, 0.06, 1e-06, 3e-10, 6e-15], 'check': 1e-13, 'free': 54}
+   vacuum {'on': 52, 'big': 42, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.6, 0.4, 0.3, 0.3, 0.3, 0.3, 0.1, 0.08, 0.03, 0.02, 1e-16, 4e-17], 'check': 5e-16, 'free': 48}
+   vacuum {'on': 64, 'big': 60, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 0.7, 0.6, 0.5, 0.4, 0.4, 0.2, 0.2, 0.2, 0.1, 0.07, 0.03], 'check': 3e-15, 'free': 36}
+   vacuum {'on': 54, 'big': 47, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 1, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.9, 0.7, 0.7, 0.6, 0.5, 0.5, 0.4, 0.4, 0.3, 0.05, 0.0009, 7e-16], 'check': 5e-15, 'free': 52}
+   vacuum {'on': 56, 'big': 42, 'largest': 0.45, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.6, 0.6, 0.6, 0.5, 0.5, 0.4, 0.4, 0.3, 0.3, 0.08, 0.06, 6e-05, 2e-11, 1e-13], 'check': 9e-14, 'free': 56}
+   vacuum {'on': 53, 'big': 45, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 0.8, 0.8, 0.8, 0.7, 0.7, 0.7, 0.5, 0.2, 0.2, 0.04, 0.01, 2e-12, 6e-14], 'check': 4e-14, 'free': 54}
+   vacuum {'on': 61, 'big': 46, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.9, 0.9, 0.7, 0.6, 0.5, 0.4, 0.4, 0.4, 0.2, 0.2, 0.09, 0.05, 2e-13, 8e-14], 'check': 2e-14, 'free': 52}
+   vacuum {'on': 54, 'big': 43, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.9, 0.6, 0.5, 0.5, 0.4, 0.2, 0.2, 0.07, 0.05, 1e-07, 5e-12, 2e-16], 'check': 2e-14, 'free': 56}
+   vacuum {'on': 60, 'big': 45, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.7, 0.6, 0.6, 0.6, 0.4, 0.3, 0.3, 0.3, 0.09, 0.09, 0.0001, 9e-17], 'check': 8e-16, 'free': 52}
+   vacuum {'on': 57, 'big': 51, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [2.0, 2.0, 1.0, 0.9, 0.9, 0.6, 0.5, 0.4, 0.3, 0.09, 0.06, 0.04, 3e-14, 7e-15], 'check': 7e-14, 'free': 56}
+   joins allowed weak 2 colour 1 starts 54 vacua 14 least misses [1e-16, 3e-16, 3e-16, 6e-16, 1e-15, 2e-14] kinds 11
+== vac 18 1 80
+set 18 couplings 1 fields 70 terms of F 7422 equations 123 sets of six 44 seconds 4
+   vacuum {'on': 57, 'big': 49, 'largest': 0.73, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.7, 0.6, 0.6, 0.5, 0.5, 0.5, 0.4, 0.3, 0.2, 0.1, 0.02, 0.0003, 3e-11, 4e-14], 'check': 6e-14, 'free': 56}
+   vacuum {'on': 62, 'big': 55, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.8, 0.8, 0.6, 0.6, 0.5, 0.4, 0.3, 0.2, 0.09, 0.05, 0.0002, 7e-17], 'check': 4e-15, 'free': 52}
+   vacuum {'on': 51, 'big': 36, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 0.8, 0.7, 0.6, 0.5, 0.5, 0.5, 0.5, 0.4, 0.3, 0.2, 0.03, 2e-16, 4e-17], 'check': 1e-15, 'free': 50}
+   vacuum {'on': 54, 'big': 45, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 0.8, 0.7, 0.7, 0.6, 0.5, 0.4, 0.3, 0.09, 0.01, 5e-08, 5e-14], 'check': 4e-14, 'free': 54}
+   vacuum {'on': 53, 'big': 41, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [2.0, 1.0, 0.9, 0.6, 0.5, 0.5, 0.1, 0.07, 0.01, 9e-05, 2e-15, 2e-16, 1e-16, 3e-17], 'check': 5e-16, 'free': 50}
+   vacuum {'on': 56, 'big': 45, 'largest': 0.63, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.8, 0.5, 0.5, 0.5, 0.5, 0.4, 0.4, 0.2, 0.2, 0.1, 0.02, 0.02, 4e-13, 6e-15], 'check': 4e-14, 'free': 56}
+   vacuum {'on': 52, 'big': 35, 'largest': 0.65, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.9, 0.7, 0.4, 0.3, 0.3, 0.2, 0.2, 0.2, 0.1, 0.0004, 0.0002, 8e-05, 5e-09, 1e-09], 'check': 2e-12, 'free': 52}
+   vacuum {'on': 56, 'big': 43, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 1, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.9, 0.8, 0.7, 0.4, 0.3, 0.3, 0.3, 0.2, 0.1, 8e-05, 1e-16, 3e-17], 'check': 1e-15, 'free': 48}
+   vacuum {'on': 50, 'big': 34, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.6, 0.3, 0.3, 0.2, 0.2, 0.01, 0.005, 0.005, 0.003, 0.0005, 2e-13, 1e-17], 'check': 1e-15, 'free': 52}
+   vacuum {'on': 49, 'big': 39, 'largest': 0.67, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 0.9, 0.7, 0.6, 0.6, 0.5, 0.4, 0.2, 0.001, 0.0003, 0.0001, 5e-06, 2e-08, 1e-15], 'check': 6e-14, 'free': 52}
+   vacuum {'on': 53, 'big': 43, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [2.0, 1.0, 0.6, 0.4, 0.3, 0.3, 0.1, 0.002, 0.0009, 6e-16, 4e-16, 3e-16, 1e-16, 2e-17], 'check': 6e-16, 'free': 50}
+   vacuum {'on': 61, 'big': 55, 'largest': 0.53, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 0.9, 0.9, 0.8, 0.7, 0.6, 0.6, 0.3, 0.1, 0.1, 0.07, 0.04, 0.0008, 1e-07], 'check': 6e-14, 'free': 46}
+   vacuum {'on': 58, 'big': 49, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [2.0, 1.0, 1.0, 0.8, 0.8, 0.6, 0.5, 0.4, 0.4, 0.3, 0.2, 3e-06, 3e-08, 1e-08], 'check': 1e-13, 'free': 52}
+   vacuum {'on': 52, 'big': 44, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 1, 'whole': '{}', 'eaten': [8, 8], 'hidden': [2.0, 1.0, 0.9, 0.8, 0.8, 0.4, 0.3, 0.09, 0.06, 0.04, 0.04, 0.005, 1e-16, 4e-17], 'check': 2e-15, 'free': 54}
+   vacuum {'on': 52, 'big': 38, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.7, 0.5, 0.3, 0.3, 0.2, 0.1, 0.1, 0.07, 0.02, 0.003, 1e-16, 4e-17], 'check': 3e-16, 'free': 46}
+   joins allowed weak 2 colour 1 starts 80 vacua 20 least misses [1e-16, 1e-16, 1e-16, 2e-16, 2e-16, 2e-16] kinds 15
+== vac 18 2 75
+set 18 couplings 2 fields 70 terms of F 7422 equations 123 sets of six 44 seconds 4
+   vacuum {'on': 60, 'big': 48, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [2.0, 1.0, 0.9, 0.8, 0.6, 0.6, 0.6, 0.5, 0.3, 0.3, 0.06, 0.04, 1e-15, 1e-16], 'check': 1e-14, 'free': 50}
+   vacuum {'on': 59, 'big': 53, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 3, 'whole': '{(2, True): 1, (6, True): 1}', 'eaten': [8, 8], 'hidden': [2.0, 2.0, 1.0, 1.0, 1.0, 0.8, 0.7, 0.5, 0.4, 0.4, 0.2, 0.1, 0.09, 0.02], 'check': 2e-14, 'free': 36}
+   vacuum {'on': 58, 'big': 46, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.8, 0.6, 0.6, 0.3, 0.3, 0.2, 0.2, 0.1, 0.04, 0.003, 1e-16, 5e-17], 'check': 2e-16, 'free': 52}
+   vacuum {'on': 54, 'big': 43, 'largest': 0.79, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [2.0, 0.8, 0.7, 0.6, 0.6, 0.6, 0.5, 0.5, 0.4, 0.3, 0.2, 0.0005, 2e-16, 5e-17], 'check': 4e-15, 'free': 54}
+   vacuum {'on': 62, 'big': 49, 'largest': 0.73, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.7, 0.7, 0.5, 0.5, 0.5, 0.4, 0.3, 0.3, 0.2, 0.2, 0.2, 0.02, 0.003, 3e-16], 'check': 3e-15, 'free': 50}
+   vacuum {'on': 61, 'big': 39, 'largest': 0.68, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.7, 0.6, 0.6, 0.6, 0.4, 0.3, 0.2, 0.2, 0.2, 0.2, 0.04, 0.003, 5e-05, 3e-17], 'check': 2e-15, 'free': 52}
+   vacuum {'on': 56, 'big': 46, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.9, 0.7, 0.7, 0.6, 0.6, 0.3, 0.3, 0.1, 0.03, 0.0004, 2e-16, 3e-17], 'check': 7e-16, 'free': 54}
+   vacuum {'on': 48, 'big': 44, 'largest': 0.6, 'joins': {'colour': 1, 'weak': 1}, 'extra': 3, 'whole': '{(2, True): 1, (6, True): 1}', 'eaten': [8, 8], 'hidden': [0.8, 0.7, 0.7, 0.7, 0.5, 0.4, 0.3, 0.3, 0.2, 0.2, 0.01, 1e-08, 3e-10, 7e-17], 'check': 4e-15, 'free': 58}
+   vacuum {'on': 48, 'big': 47, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 0.8, 0.7, 0.6, 0.5, 0.5, 0.4, 0.3, 0.3, 0.2, 0.03, 0.009, 8e-12, 5e-12], 'check': 1e-11, 'free': 46}
+   vacuum {'on': 49, 'big': 43, 'largest': 0.5, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.9, 0.7, 0.7, 0.5, 0.5, 0.5, 0.4, 0.4, 0.3, 0.1, 0.1, 4e-05, 2e-15, 8e-17], 'check': 9e-15, 'free': 56}
+   vacuum {'on': 55, 'big': 24, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.8, 0.7, 0.6, 0.5, 0.3, 0.3, 0.06, 0.03, 0.01, 0.009, 0.008, 0.002, 4e-11, 2e-18], 'check': 2e-16, 'free': 52}
+   vacuum {'on': 66, 'big': 62, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [2.0, 1.0, 1.0, 1.0, 0.9, 0.8, 0.6, 0.5, 0.4, 0.3, 0.2, 0.1, 0.05, 0.03], 'check': 2e-14, 'free': 38}
+   vacuum {'on': 55, 'big': 46, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 2}, 'extra': 1, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.6, 0.6, 0.6, 0.3, 0.3, 0.3, 0.2, 0.2, 0.08, 0.06, 0.05, 1e-05, 2e-08, 3e-13], 'check': 4e-14, 'free': 56}
+   vacuum {'on': 53, 'big': 43, 'largest': 0.69, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 0.7, 0.7, 0.6, 0.5, 0.5, 0.4, 0.4, 0.4, 0.2, 0.001, 0.0009, 2e-13, 1e-14], 'check': 3e-14, 'free': 56}
+   vacuum {'on': 56, 'big': 53, 'largest': 0.6, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 0.8, 0.6, 0.5, 0.5, 0.4, 0.4, 0.4, 0.4, 0.3, 0.2, 0.001, 7e-13, 4e-15], 'check': 2e-14, 'free': 50}
+   vacuum {'on': 60, 'big': 53, 'largest': 0.78, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.8, 0.8, 0.8, 0.7, 0.6, 0.4, 0.4, 0.2, 0.2, 0.1, 0.1, 0.08, 2e-05, 8e-17], 'check': 3e-15, 'free': 50}
+   vacuum {'on': 55, 'big': 52, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 0.9, 0.7, 0.7, 0.6, 0.6, 0.4, 0.4, 0.4, 0.3, 0.08, 0.0001, 6e-12, 8e-13], 'check': 8e-13, 'free': 52}
+   vacuum {'on': 61, 'big': 46, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.8, 0.8, 0.7, 0.7, 0.5, 0.4, 0.3, 0.1, 0.03, 0.007, 8e-13, 5e-13], 'check': 9e-13, 'free': 50}
+   joins allowed weak 2 colour 1 starts 75 vacua 23 least misses [8e-17, 1e-16, 1e-16, 1e-16, 2e-16, 3e-16] kinds 18
+== vac 3 0 55
+set 3 couplings 0 fields 66 terms of F 6252 equations 108 sets of six 7 seconds 1
+   vacuum {'on': 50, 'big': 50, 'largest': 0.51, 'joins': {'colour': 1, 'weak': 1}, 'extra': 2, 'whole': '{}', 'eaten': [8, 8], 'hidden': [0.8, 0.7, 0.6, 0.5, 0.5, 0.4, 0.4, 0.3, 0.1, 6e-16, 2e-16, 2e-16, 1e-16, 4e-17], 'check': 3e-16, 'free': 50}
+   vacuum {'on': 47, 'big': 32, 'largest': 0.57, 'joins': {'colour': 1, 'weak': 1}, 'extra': 4, 'whole': '{(6, True): 2}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.8, 0.6, 0.2, 0.06, 0.05, 0.04, 3e-05, 3e-07, 4e-08, 5e-09, 4e-15, 4e-16], 'check': 9e-14, 'free': 48}
+   vacuum {'on': 53, 'big': 50, 'largest': 0.69, 'joins': {'colour': 1, 'weak': 1}, 'extra': 1, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 0.9, 0.9, 0.8, 0.7, 0.6, 0.6, 0.3, 0.2, 0.01, 4e-16, 2e-16, 6e-17, 3e-17], 'check': 5e-16, 'free': 48}
+   vacuum {'on': 49, 'big': 31, 'largest': 0.63, 'joins': {'colour': 1, 'weak': 2}, 'extra': 4, 'whole': '{(6, True): 2}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 0.8, 0.6, 0.2, 0.05, 0.04, 0.03, 0.0008, 4e-07, 7e-08, 6e-12, 1e-15, 5e-16], 'check': 2e-13, 'free': 49}
+   joins allowed weak 2 colour 1 starts 63 vacua 8 least misses [6e-15, 5e-14, 5e-14, 7e-14, 8e-14, 1e-13] kinds 4
+== vac 79 0 75
+set 79 couplings 0 fields 118 terms of F 121322 equations 228 sets of six 138 seconds 15
+   joins allowed weak 2 colour 2 starts 8 vacua 0 least misses [2e-05, 0.0001, 0.0002, 0.0003, 0.0004, 0.0005] kinds 0
+== forces
+18 0 11 {'colour': 1, 'weak': 1} largest 0.8 P 2e-04 lightest hidden 3e-02
+   masses 4 gauginos 1/20 | gravitino = superpartners 5.2e+04 1/alpha 14.6 missing (hypercharge, weak, colour) [-0.5, 0.5, -0.3] spread 1.0 | lightest hidden / hidden scale 1024.9
+   masses 4 gauginos 3 TeV | gravitino = superpartners 4.8e+04 1/alpha 14.6 missing (hypercharge, weak, colour) [-0.5, 0.5, -0.3] spread 1.0 | lightest hidden / hidden scale 1024.9
+       {'Q': [0.6, 0.5, 5e-05], 'u': [0.9, 0.9, 0.002], 'd': [1.0, 0.9, 0.8, 0.6, 0.5, 0.4, 0.4, 0.3, 0.01, 0.006, 0.004, 0.0002], 'L': [0.8, 0.7, 0.7, 0.5, 0.5, 0.2, 0.1, 0.09, 0.05, 0.04, 0.01, 0.008], 'boson L': [0.6, 0.6], 'e': [0.7, 0.4, 0.01, 0.008, 0.0003], 'boson e': [1.0, 0.9, 0.4, 0.4], 'octet': [0.02, 0.0001], 'boson octet': [0.6], 'triplet': [0.007, 0.0003], 'boson triplet': [0.2]} not eaten though broken set() seconds 7
+18 0 45 {'colour': 1, 'weak': 1} largest 0.8 P 2e-04 lightest hidden 2e-02
+   masses 4 gauginos 1/20 | gravitino = superpartners 1.2e+05 1/alpha 14.1 missing (hypercharge, weak, colour) [0.4, 0.2, -0.4] spread 0.8 | lightest hidden / hidden scale 592.5
+   masses 4 gauginos 3 TeV | gravitino = superpartners 1.4e+05 1/alpha 14.0 missing (hypercharge, weak, colour) [0.4, 0.1, -0.4] spread 0.8 | lightest hidden / hidden scale 562.3
+       {'Q': [1.0, 1.0, 0.004], 'u': [0.8, 0.7, 0.005], 'd': [0.8, 0.8, 0.7, 0.7, 0.7, 0.6, 0.006, 0.004, 0.001, 0.0005, 2e-05, 1e-05], 'L': [0.09, 0.08, 0.06, 0.06, 0.05, 0.04, 0.005, 0.004, 0.003, 0.002, 0.0008, 0.0002], 'boson L': [0.07, 0.07], 'e': [0.08, 0.05, 0.04, 0.03, 7e-05], 'boson e': [0.9, 0.9, 0.004, 0.004], 'octet': [0.07, 0.0002], 'boson octet': [1.0], 'triplet': [0.001, 9e-05], 'boson triplet': [0.09]} not eaten though broken set() seconds 6
+== forces 18 2 33 4
+18 2 33 {'colour': 1, 'weak': 1} largest 0.8 P 1e-03 lightest hidden 3e-02
+   masses 4 gauginos 1/20 | gravitino = superpartners 1.0e+05 1/alpha 15.4 missing (hypercharge, weak, colour) [-1.4, 1.4, -1.4] spread 2.8 | lightest hidden / hidden scale 729.1
+   masses 4 gauginos 3 TeV | gravitino = superpartners 1.1e+05 1/alpha 15.3 missing (hypercharge, weak, colour) [-1.3, 1.4, -1.4] spread 2.8 | lightest hidden / hidden scale 691.9
+       {'Q': [0.3, 0.2, 0.0002], 'u': [1.0, 1.0, 0.0003], 'd': [1.0, 1.0, 1.0, 0.7, 0.7, 0.6, 0.2, 0.2, 0.2, 0.02, 0.003, 0.0001], 'L': [1.0, 1.0, 0.9, 0.8, 0.7, 0.1, 0.1, 0.1, 0.07, 0.06, 0.005, 0.003], 'boson L': [0.8, 0.8], 'e': [1.0, 0.6, 0.03, 0.004, 0.0008], 'boson e': [1.0, 1.0, 1.0, 0.7], 'octet': [0.003, 3e-05], 'boson octet': [0.3], 'triplet': [0.08, 0.002], 'boson triplet': [0.1]} not eaten though broken set() seconds 6
+== walk 18 0 11 75
+18 0 11 values on 64 free real directions 22 besides 17 turns of phase
+   step 0 m 5.2e+04 1/alpha 14.6 missing [-0.5, 0.5, -0.3] spread 1.0 P 2e-04 lightest hidden 3e-02 1
+   per unit of value: weak less colour 34.7 hypercharge less both 11.5 ln of the gravitino 30.6
+   step 5 m 1.1e+05 1/alpha 14.2 missing [-0.1, -0.0, 0.1] spread 0.2 P 2e-04 lightest hidden 3e-02 61
+   END m 1.1e+05 1/alpha 14.2 missing [-0.1, -0.0, 0.1] P 2e-04 lightest hidden / hidden scale 875.4 distance 0.26 miss of D and F 6e-16 {'on': 64, 'big': 60, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 0.7, 0.6, 0.5, 0.4, 0.4, 0.2, 0.2, 0.2, 0.1, 0.07, 0.03], 'check': 4e-15} 
+      {'Q': [0.4, 0.4, 2e-05], 'u': [0.9, 0.9, 0.002], 'd': [1.0, 0.9, 0.8, 0.6, 0.5, 0.3, 0.3, 0.2, 0.03, 0.01, 0.003, 9e-05], 'L': [0.8, 0.7, 0.6, 0.5, 0.4, 0.2, 0.2, 0.1, 0.05, 0.02, 0.007, 0.006], 'boson L': [0.6, 0.6], 'e': [0.6, 0.4, 0.01, 0.01, 7e-05], 'boson e': [1.0, 1.0, 0.4, 0.4], 'octet': [0.02, 0.0001], 'boson octet': [0.4], 'triplet': [0.007, 0.0002], 'boson triplet': [0.3]}
+== walk 18 0 45 75
+18 0 45 values on 64 free real directions 22 besides 17 turns of phase
+   step 0 m 1.2e+05 1/alpha 14.1 missing [0.4, 0.2, -0.4] spread 0.8 P 2e-04 lightest hidden 2e-02 1
+   per unit of value: weak less colour 102.1 hypercharge less both 240.1 ln of the gravitino 485.7
+   step 5 m 2.0e+05 1/alpha 13.8 missing [-0.7, 0.1, 0.7] spread 1.4 P 2e-04 lightest hidden 2e-02 62
+   END m 3.1e+05 1/alpha 13.5 missing [-0.4, 0.4, -0.0] P 2e-04 lightest hidden / hidden scale 439.1 distance 0.09 miss of D and F 6e-15 {'on': 62, 'big': 54, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 1.0, 0.9, 0.8, 0.7, 0.4, 0.3, 0.2, 0.2, 0.07, 0.04, 0.02], 'check': 1e-14} 
+      {'Q': [1.0, 1.0, 0.005], 'u': [0.8, 0.7, 0.005], 'd': [0.8, 0.8, 0.7, 0.7, 0.7, 0.6, 0.005, 0.004, 0.001, 0.0003, 4e-06, 5e-07], 'L': [0.01, 0.01, 0.01, 0.008, 0.008, 0.007, 0.004, 0.003, 0.001, 0.0009, 0.0001, 9e-05], 'boson L': [0.01, 0.01], 'e': [0.04, 0.03, 0.01, 0.007, 0.0004], 'boson e': [0.8, 0.8, 0.006, 0.003], 'octet': [0.07, 0.0002], 'boson octet': [1.0], 'triplet': [0.0002, 2e-05], 'boson triplet': [0.009]}
+== walk 18 0 11 moved 60 6.7 4 gauginos 1/20 b
+18 0 11 moved values on 64 free real directions 22 besides 17 turns of phase
+   step 0 m 1.1e+05 1/alpha 14.2 missing [-0.1, -0.0, 0.1] spread 0.2 P 2e-04 lightest hidden 3e-02 1
+   per unit of value: weak less colour 68.2 hypercharge less both 47.6 ln of the gravitino 44.2
+   step 5 m 1.7e+05 1/alpha 13.9 missing [0.9, -0.9, -0.2] spread 1.8 P 2e-04 lightest hidden 3e-02 3
+   step 10 m 2.9e+05 1/alpha 13.6 missing [1.0, -1.0, -0.2] spread 2.0 P 2e-04 lightest hidden 3e-02 6
+   step 15 m 3.3e+05 1/alpha 13.5 missing [1.2, -1.2, -0.3] spread 2.4 P 2e-04 lightest hidden 3e-02 8
+   step 20 m 5.5e+05 1/alpha 13.2 missing [1.0, -1.0, -0.2] spread 2.0 P 2e-04 lightest hidden 3e-02 11
+   step 25 m 7.7e+05 1/alpha 13.0 missing [0.8, -0.8, -0.5] spread 1.6 P 2e-04 lightest hidden 3e-02 13
+   step 30 m 1.5e+06 1/alpha 12.6 missing [1.4, -1.4, -0.9] spread 2.8 P 2e-04 lightest hidden 3e-02 16
+   step 35 m 2.6e+06 1/alpha 12.2 missing [1.6, -1.6, -0.9] spread 3.2 P 2e-04 lightest hidden 3e-02 18
+   step 40 m 1.5e+06 1/alpha 12.6 missing [0.8, -0.1, -0.8] spread 1.6 P 2e-04 lightest hidden 3e-02 21
+   step 45 m 1.3e+06 1/alpha 12.7 missing [1.1, -1.0, -1.1] spread 2.2 P 2e-04 lightest hidden 3e-02 23
+   step 50 m 2.9e+06 1/alpha 12.1 missing [1.8, -1.8, -1.1] spread 3.6 P 2e-04 lightest hidden 3e-02 26
+   step 55 m 1.5e+06 1/alpha 12.5 missing [1.2, -1.2, -0.7] spread 2.4 P 2e-04 lightest hidden 3e-02 29
+   END m 9.0e+05 1/alpha 12.9 missing [0.2, 0.3, -0.3] P 2e-04 lightest hidden / hidden scale 453.5 distance 0.48 miss of D and F 5e-16 {'on': 64, 'big': 57, 'largest': 0.75, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 0.7, 0.6, 0.5, 0.4, 0.4, 0.2, 0.2, 0.2, 0.1, 0.07, 0.03], 'check': 4e-15} 
+      {'Q': [0.07, 0.06, 4e-07], 'u': [0.9, 0.8, 0.002], 'd': [1.0, 0.8, 0.8, 0.5, 0.5, 0.3, 0.06, 0.04, 0.01, 0.006, 0.001, 0.0002], 'L': [0.7, 0.6, 0.6, 0.5, 0.4, 0.03, 0.02, 0.02, 0.01, 0.01, 0.009, 5e-05], 'boson L': [0.5, 0.5], 'e': [0.5, 0.4, 0.01, 0.01, 5e-05], 'boson e': [1.0, 0.9, 0.4, 0.3], 'octet': [0.003, 2e-05], 'boson octet': [0.07], 'triplet': [0.006, 6e-05], 'boson triplet': [0.001]}
+== walk 18 0 11 moved 85 6.3 4 gauginos 1/20 c .015
+18 0 11 moved values on 64 free real directions 22 besides 17 turns of phase
+   step 0 m 1.1e+05 1/alpha 14.2 missing [-0.1, -0.0, 0.1] spread 0.2 P 2e-04 lightest hidden 3e-02 1
+   per unit of value: weak less colour 68.2 hypercharge less both 47.6 ln of the gravitino 44.2
+   step 20 m 2.9e+05 1/alpha 13.6 missing [0.9, -0.9, 0.1] spread 1.8 P 2e-04 lightest hidden 3e-02 10
+   step 40 m 3.3e+05 1/alpha 13.5 missing [1.1, -1.1, -0.1] spread 2.2 P 2e-04 lightest hidden 3e-02 20
+   step 60 m 4.3e+05 1/alpha 13.3 missing [1.0, -1.0, 0.1] spread 2.0 P 2e-04 lightest hidden 3e-02 31
+   step 80 m 3.9e+05 1/alpha 13.4 missing [1.0, -1.0, -0.1] spread 2.0 P 2e-04 lightest hidden 3e-02 42
+   step 100 m 3.9e+05 1/alpha 13.4 missing [1.0, -1.0, -0.1] spread 2.0 P 2e-04 lightest hidden 3e-02 54
+   step 120 m 4.2e+05 1/alpha 13.3 missing [0.9, -0.9, -0.1] spread 1.8 P 2e-04 lightest hidden 3e-02 64
+   step 140 m 4.6e+05 1/alpha 13.3 missing [0.9, -0.9, -0.1] spread 1.8 P 2e-04 lightest hidden 3e-02 75
+   step 160 m 4.7e+05 1/alpha 13.3 missing [0.8, -0.8, -0.1] spread 1.6 P 2e-04 lightest hidden 3e-02 85
+   END m 2.1e+05 1/alpha 13.7 missing [0.1, -0.1, -0.0] P 2e-04 lightest hidden / hidden scale 684.6 distance 0.13 miss of D and F 5e-16 {'on': 64, 'big': 59, 'largest': 0.79, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 0.7, 0.6, 0.5, 0.4, 0.4, 0.2, 0.2, 0.2, 0.1, 0.07, 0.03], 'check': 4e-15} 
+      {'Q': [0.3, 0.3, 6e-06], 'u': [0.9, 0.9, 0.002], 'd': [1.0, 0.9, 0.9, 0.6, 0.5, 0.3, 0.2, 0.2, 0.01, 0.002, 0.002, 0.0001], 'L': [0.8, 0.6, 0.6, 0.5, 0.4, 0.2, 0.2, 0.1, 0.05, 0.02, 0.008, 0.003], 'boson L': [0.6, 0.6], 'e': [0.6, 0.4, 0.02, 0.01, 2e-05], 'boson e': [1.0, 1.0, 0.4, 0.4], 'octet': [0.01, 8e-05], 'boson octet': [0.3], 'triplet': [0.007, 9e-05], 'boson triplet': [0.3]}
+== walk 18 0 45 moved 85 6.3 4 gauginos 1/20 c .01
+18 0 45 moved values on 62 free real directions 20 besides 17 turns of phase
+   step 0 m 4.6e+05 1/alpha 13.3 missing [0.2, 0.8, -0.8] spread 1.6 P 2e-04 lightest hidden 2e-02 0
+   per unit of value: weak less colour 162.7 hypercharge less both 154.1 ln of the gravitino 138.9
+   END m 3.3e+06 1/alpha 12.1 missing [-0.1, 0.1, -0.1] P 2e-04 lightest hidden / hidden scale 211.0 distance 0.01 miss of D and F 1e-15 {'on': 62, 'big': 54, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 1.0, 0.9, 0.8, 0.7, 0.4, 0.3, 0.2, 0.2, 0.07, 0.04, 0.02], 'check': 1e-14} 
+      {'Q': [1.0, 1.0, 0.004], 'u': [0.8, 0.7, 0.0007], 'd': [0.9, 0.9, 0.8, 0.8, 0.7, 0.6, 0.005, 0.001, 0.0009, 7e-06, 1e-08, 7e-10], 'L': [0.0009, 0.0009, 0.0008, 0.0008, 0.0005, 0.0004, 0.0004, 0.0003, 7e-05, 7e-05, 2e-05, 6e-06], 'boson L': [0.0008, 0.0008], 'e': [0.1, 0.1, 0.002, 0.0008, 0.0006], 'boson e': [0.9, 0.9, 0.0005, 0.0005], 'octet': [0.06, 0.0003], 'boson octet': [1.0], 'triplet': [3e-05, 1e-06], 'boson triplet': [0.001]}
+== walk 18 0 45 85 6.2 4 gauginos 1/20 joined .02
+18 0 45 values on 64 free real directions 22 besides 17 turns of phase
+   step 0 m 1.2e+05 1/alpha 14.1 missing [0.4, 0.2, -0.4] spread 0.8 P 2e-04 lightest hidden 2e-02 0
+   per unit of value: weak less colour 102.1 hypercharge less both 240.1 ln of the gravitino 485.7
+   step 20 m 8.9e+04 1/alpha 14.3 missing [0.7, 0.4, -0.7] spread 1.4 P 2e-04 lightest hidden 2e-02 10
+   step 40 m 8.9e+04 1/alpha 14.3 missing [0.2, 0.4, -0.4] spread 0.8 P 2e-04 lightest hidden 2e-02 19
+   step 60 m 1.4e+05 1/alpha 14.0 missing [0.0, 0.4, -0.4] spread 0.8 P 2e-04 lightest hidden 2e-02 29
+   step 80 m 1.0e+05 1/alpha 14.2 missing [0.1, 0.5, -0.5] spread 1.0 P 2e-04 lightest hidden 2e-02 38
+   step 100 m 9.7e+04 1/alpha 14.2 missing [-0.1, 0.5, -0.5] spread 1.0 P 2e-04 lightest hidden 2e-02 48
+   step 120 m 1.2e+05 1/alpha 14.1 missing [-0.1, 0.5, -0.5] spread 1.0 P 2e-04 lightest hidden 2e-02 57
+   step 140 m 9.4e+04 1/alpha 14.2 missing [-0.1, 0.5, -0.5] spread 1.0 P 2e-04 lightest hidden 2e-02 66
+   step 160 m 8.9e+04 1/alpha 14.3 missing [-0.1, 0.5, -0.5] spread 1.0 P 2e-04 lightest hidden 2e-02 76
+   step 180 m 1.1e+05 1/alpha 14.1 missing [0.0, 0.5, -0.5] spread 1.0 P 2e-04 lightest hidden 2e-02 85
+   END m 1.6e+05 1/alpha 13.9 missing [-0.1, 0.2, -0.2] P 2e-04 lightest hidden / hidden scale 545.8 distance 0.07 miss of D and F 1e-14 {'on': 63, 'big': 57, 'largest': 0.79, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 1.0, 0.9, 0.8, 0.7, 0.4, 0.3, 0.2, 0.2, 0.07, 0.04, 0.02], 'check': 1e-14} 
+      {'Q': [1.0, 1.0, 0.004], 'u': [0.8, 0.7, 0.005], 'd': [0.8, 0.8, 0.7, 0.7, 0.7, 0.6, 0.01, 0.01, 0.0008, 0.0005, 1e-05, 6e-06], 'L': [0.09, 0.08, 0.06, 0.06, 0.05, 0.04, 0.005, 0.004, 0.003, 0.002, 0.0002, 0.0001], 'boson L': [0.07, 0.07], 'e': [0.08, 0.05, 0.04, 0.03, 9e-05], 'boson e': [0.8, 0.8, 0.007, 0.007], 'octet': [0.06, 0.0002], 'boson octet': [1.0], 'triplet': [0.001, 0.0001], 'boson triplet': [0.09]}
+== walk 18 0 11 moved b 85 6.2 4 gauginos 1/20 joined .02
+18 0 11 moved b values on 64 free real directions 20 besides 17 turns of phase
+   step 0 m 9.0e+05 1/alpha 12.9 missing [0.2, 0.3, -0.3] spread 0.6 P 2e-04 lightest hidden 3e-02 1
+   per unit of value: weak less colour 51.5 hypercharge less both 33.5 ln of the gravitino 65.7
+   step 20 m 5.6e+05 1/alpha 13.1 missing [0.6, -0.6, -0.2] spread 1.2 P 2e-04 lightest hidden 3e-02 13
+   step 40 m 5.6e+05 1/alpha 13.1 missing [0.6, -0.6, -0.3] spread 1.2 P 2e-04 lightest hidden 3e-02 24
+   step 60 m 6.5e+05 1/alpha 13.1 missing [0.5, -0.5, -0.5] spread 1.0 P 2e-04 lightest hidden 3e-02 34
+   step 80 m 6.5e+05 1/alpha 13.1 missing [0.5, -0.4, -0.5] spread 1.0 P 2e-04 lightest hidden 3e-02 45
+   step 100 m 5.7e+05 1/alpha 13.1 missing [0.6, -0.6, -0.4] spread 1.2 P 2e-04 lightest hidden 3e-02 55
+   step 120 m 6.4e+05 1/alpha 13.1 missing [0.5, -0.5, -0.4] spread 1.0 P 2e-04 lightest hidden 3e-02 66
+   step 140 m 6.5e+05 1/alpha 13.1 missing [0.5, -0.5, -0.4] spread 1.0 P 2e-04 lightest hidden 3e-02 76
+   END m 9.0e+05 1/alpha 12.9 missing [0.2, 0.3, -0.3] P 2e-04 lightest hidden / hidden scale 453.5 distance 0.0 miss of D and F 2e-03 {'on': 64, 'big': 57, 'largest': 0.75, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 0.7, 0.6, 0.5, 0.4, 0.4, 0.2, 0.2, 0.2, 0.1, 0.07, 0.03], 'check': 4e-15} 
+      {'Q': [0.07, 0.06, 4e-07], 'u': [0.9, 0.8, 0.002], 'd': [1.0, 0.8, 0.8, 0.5, 0.5, 0.3, 0.06, 0.04, 0.01, 0.006, 0.001, 0.0002], 'L': [0.7, 0.6, 0.6, 0.5, 0.4, 0.03, 0.02, 0.02, 0.01, 0.01, 0.009, 5e-05], 'boson L': [0.5, 0.5], 'e': [0.5, 0.4, 0.01, 0.01, 5e-05], 'boson e': [1.0, 0.9, 0.4, 0.3], 'octet': [0.003, 2e-05], 'boson octet': [0.07], 'triplet': [0.006, 6e-05], 'boson triplet': [0.001]}
+== walk 18 0 45 moved c 60 7.7 4 gauginos 1/20 d .01 0
+18 0 45 moved c values on 62 free real directions 20 besides 17 turns of phase
+   step 0 m 3.3e+06 1/alpha 12.1 missing [-0.1, 0.1, -0.1] spread 0.2 P 2e-04 lightest hidden 2e-02 0
+   per unit of value: weak less colour 1247.6 hypercharge less both 1785.7 ln of the gravitino 2812.6
+   step 20 m 9.8e+05 1/alpha 12.8 missing [0.4, 0.7, -0.7] spread 1.4 P 2e-04 lightest hidden 2e-02 9
+   step 40 m 1.7e+06 1/alpha 12.5 missing [1.9, 1.4, -1.9] spread 3.8 P 2e-04 lightest hidden 2e-02 18
+   step 60 m 1.2e+06 1/alpha 12.7 missing [0.7, 1.3, -1.3] spread 2.6 P 2e-04 lightest hidden 2e-02 27
+   step 80 m 2.0e+06 1/alpha 12.4 missing [1.5, 1.0, -1.5] spread 3.0 P 2e-04 lightest hidden 2e-02 35
+   step 100 m 2.2e+06 1/alpha 12.3 missing [1.1, 1.7, -1.7] spread 3.4 P 2e-04 lightest hidden 2e-02 44
+   step 120 m 1.7e+06 1/alpha 12.5 missing [1.7, 1.3, -1.7] spread 3.4 P 2e-04 lightest hidden 2e-02 53
+   END m 3.3e+06 1/alpha 12.1 missing [-0.1, 0.1, -0.1] P 2e-04 lightest hidden / hidden scale 211.0 distance 0.0 miss of D and F 1e-15 {'on': 62, 'big': 54, 'largest': 0.8, 'joins': {'colour': 1, 'weak': 1}, 'extra': 0, 'whole': '{}', 'eaten': [8, 8], 'hidden': [1.0, 1.0, 1.0, 1.0, 0.9, 0.8, 0.7, 0.4, 0.3, 0.2, 0.2, 0.07, 0.04, 0.02], 'check': 1e-14} 
+      {'Q': [1.0, 1.0, 0.004], 'u': [0.8, 0.7, 0.0007], 'd': [0.9, 0.9, 0.8, 0.8, 0.7, 0.6, 0.005, 0.001, 0.0009, 7e-06, 1e-08, 7e-10], 'L': [0.0009, 0.0009, 0.0008, 0.0008, 0.0005, 0.0004, 0.0004, 0.0003, 7e-05, 7e-05, 2e-05, 6e-06], 'boson L': [0.0008, 0.0008], 'e': [0.1, 0.1, 0.002, 0.0008, 0.0006], 'boson e': [0.9, 0.9, 0.0005, 0.0005], 'octet': [0.06, 0.0003], 'boson octet': [1.0], 'triplet': [3e-05, 1e-06], 'boson triplet': [0.001]}
+== forces 18 0 45 moved c 4,5
+18 0 45 moved c {'colour': 1, 'weak': 1} largest 0.8 P 2e-04 lightest hidden 2e-02
+   masses 4 gauginos 1/20 | gravitino = superpartners 3.3e+06 1/alpha 12.1 missing (hypercharge, weak, colour) [-0.1, 0.1, -0.1] spread 0.2 | lightest hidden / hidden scale 211.0
+   masses 4 gauginos 3 TeV | gravitino = superpartners 6.8e+06 1/alpha 11.6 missing (hypercharge, weak, colour) [0.4, -0.3, -0.4] spread 0.8 | lightest hidden / hidden scale 162.4
+       {'Q': [1.0, 1.0, 0.004], 'u': [0.8, 0.8, 0.0008], 'd': [0.9, 0.9, 0.8, 0.8, 0.7, 0.6, 0.005, 0.001, 0.001, 7e-06, 2e-08, 8e-10], 'L': [0.0009, 0.0009, 0.0008, 0.0008, 0.0005, 0.0004, 0.0004, 0.0003, 7e-05, 7e-05, 2e-05, 6e-06], 'boson L': [0.0008, 0.0008], 'e': [0.2, 0.1, 0.003, 0.0009, 0.0006], 'boson e': [0.9, 0.9, 0.0006, 0.0005], 'octet': [0.06, 0.0003], 'boson octet': [1.0], 'triplet': [4e-05, 1e-06], 'boson triplet': [0.001]} not eaten though broken set() seconds 5
+   masses 5 gauginos 1/20 | gravitino = superpartners 4.0e+06 1/alpha 11.9 missing (hypercharge, weak, colour) [0.0, 0.4, -0.4] spread 0.8 | lightest hidden / hidden scale 190.0
+   masses 5 gauginos 3 TeV | gravitino = superpartners 8.9e+06 1/alpha 11.5 missing (hypercharge, weak, colour) [0.7, 0.1, -0.7] spread 1.4 | lightest hidden / hidden scale 154.1
+       {'Q': [0.9, 0.8, 0.007], 'u': [0.9, 0.7, 0.0008], 'd': [1.0, 1.0, 0.7, 0.5, 0.5, 0.4, 0.003, 0.001, 0.001, 3e-06, 1e-08, 5e-10], 'L': [0.001, 0.001, 0.0008, 0.0008, 0.0006, 0.0006, 0.0005, 0.0002, 8e-05, 5e-05, 2e-05, 7e-06], 'boson L': [0.0008, 0.0008], 'e': [0.2, 0.1, 0.005, 0.0008, 0.0007], 'boson e': [0.9, 0.9, 0.0006, 0.0005], 'octet': [0.06, 0.0003], 'boson octet': [1.0], 'triplet': [4e-05, 2e-06], 'boson triplet': [0.001]} not eaten though broken set() seconds 5
+18 0 11 P 2.1e-04 [('1e+05', 'left', 14.9, 'asked', 14.2, 'cost', 23.0), ('1e+06', 'left', 15.9, 'asked', 12.8, 'cost', 23.0), ('1e+07', 'left', 16.9, 'asked', 11.4, 'cost', 23.0), ('4e+07', 'left', 17.5, 'asked', 10.6, 'cost', 23.0), ('1e+08', 'left', 17.9, 'asked', 10.1, 'cost', 23.0)]
+18 0 45 P 2.1e-04 [('1e+05', 'left', 14.0, 'asked', 14.2, 'cost', 26.0), ('1e+06', 'left', 15.0, 'asked', 12.8, 'cost', 26.0), ('1e+07', 'left', 16.0, 'asked', 11.4, 'cost', 26.0), ('4e+07', 'left', 16.6, 'asked', 10.6, 'cost', 25.0), ('1e+08', 'left', 17.1, 'asked', 10.1, 'cost', 25.0)]
+18 0 45 joined P 2.1e-04 [('1e+05', 'left', 13.8, 'asked', 14.2, 'cost', 26.0), ('1e+06', 'left', 14.7, 'asked', 12.8, 'cost', 27.0), ('1e+07', 'left', 15.5, 'asked', 11.4, 'cost', 27.0), ('4e+07', 'left', 16.1, 'asked', 10.6, 'cost', 27.0), ('1e+08', 'left', 16.5, 'asked', 10.1, 'cost', 27.0)]
+18 0 45 moved c P 2.1e-04 [('1e+05', 'left', 10.8, 'asked', 14.2, 'cost', 35.0), ('1e+06', 'left', 11.6, 'asked', 12.8, 'cost', 35.0), ('1e+07', 'left', 12.5, 'asked', 11.4, 'cost', 35.0), ('4e+07', 'left', 13.1, 'asked', 10.6, 'cost', 35.0), ('1e+08', 'left', 13.4, 'asked', 10.1, 'cost', 35.0)]
+18 0 11 order 3 among the 70 largest: products 32 largest 8e-02 push on F 4e-01
+18 0 11 order 6 among the 70 largest: products 1287 largest 2e-02 push on F 2e-01
+18 0 11 order 9 among the 34 largest: products 94 largest 6e-03 push on F 7e-02
+18 0 45 order 3 among the 70 largest: products 32 largest 2e-01 push on F 8e-01
+18 0 45 order 6 among the 70 largest: products 1287 largest 7e-02 push on F 7e-01
+18 0 45 order 9 among the 34 largest: products 209 largest 2e-02 push on F 3e-01
+neutral 70
+joins ["340:w('q',0,0)/2", "416:wt('q',2,2)/2", "470:wtt('q',1,0)/2"]
+3 1 [26.3, 24.1, 22.9, 22.0]
+3 0.01 [22.0, 19.9, 18.7, 17.8]
+3 0.001 [19.9, 17.8, 16.6, 15.8]
+3 0.0003 [18.8, 16.7, 15.5, 14.7]
+2 1 [18.0, 16.6, 15.7, 15.2]
+2 0.0002 [12.8, 11.4, 10.6, 10.0]
+charge mod 3 equal to one on every field, sets 18, 79 and 3: True; products of 4, 5, 7 fields: none; of 8: none in sets 18 and 3 (direct count)
+Six products of values: the walks moved, b, c ran with the joins free; joined kept them above 0.05

@@ -259,5 +259,63 @@ def hyper():
         print("   broken above", f"{np.exp(-2 * np.pi * 5 / 36):.2f} of the string for a miss of one unit")
 
 
+class Six(Z.Sys):
+    """Sys with the products of six fields: there are none of 4, 5, 7 or 8 (every value has the same charge modulo three).  Each is a product of two cubic invariants of the whole group, one strength each; left out: the invariants of two 6bar and four 15 that are not such products"""
+
+    def __init__(s, v, E, seed=0):
+        super().__init__(v, E, 1.4, seed); g = v.g; pos = {a: i for i, a in enumerate(E)}; k = s.k; W = Q.U.monomials(v, v.even, 6, 2e8)[6]; sets = sorted({tuple(sorted(int(g.of[a]) for a in x)) for x in W.tolist()}); rng = np.random.default_rng([seed, 6]); memo = {}; s.six = C(); s.kinds = len(sets)
+        def cubic(m):
+            if m not in memo: memo[m] = g.tensors(m)
+            return memo[m]
+        for ms in sets:
+            for a in {tuple(sorted([tuple(ms[i] for i in I), tuple(ms[i] for i in range(6) if i not in I)])) for I in itertools.combinations(range(6), 3)}:
+                for x in cubic(a[0]):
+                    for y in cubic(a[1]):
+                        c = 1.4 ** rng.uniform(-1, 1) * rng.choice([-1, 1])
+                        for p, e in x.items():
+                            for q, h in y.items():
+                                if sum(z not in pos for z in p + q) <= 2: s.six[tuple(sorted(p + q))] += c * e * h
+        ix = {a: s.nF + i for i, a in enumerate(v.even)}; T = []
+        old = {a: i for i, a in enumerate(sorted(Q.binomials(v, 5)))}; ix |= old
+        for m, c in s.six.items():
+            for a in set(m):
+                if a in ix:
+                    y = list(m); y.remove(a)
+                    if all(b in pos for b in y): T.append((ix[a], [pos[b] for b in y], c * m.count(a)))
+        s.n3 = len(s.T); s.nF += len(v.even); s.Ti = np.r_[s.Ti, [z[0] for z in T]].astype(int); s.Tc = np.r_[s.Tc, [z[2] for z in T]]; s.Ty = np.vstack([np.c_[s.Ty, np.full(len(s.Ty), k)], np.array([z[1] for z in T], int).reshape(-1, 5)])
+
+    def jac(s, z):
+        k = s.k; p = np.r_[z[:k] + 1j * z[k:], 1]; n = s.n3; Ti, Tc, Ty = s.Ti, s.Tc, s.Ty; s.Ti, s.Tc, s.Ty = Ti[:n], Tc[:n], Ty[:n, :4]
+        try: J = super().jac(z)
+        finally: s.Ti, s.Tc, s.Ty = Ti, Tc, Ty
+        F = np.zeros((s.nF, k + 1), complex); V = p[Ty[n:]]
+        for i in range(5): np.add.at(F, (Ti[n:], Ty[n:, i]), Tc[n:] * np.delete(V, i, 1).prod(1))
+        F = F[:, :k]; a = len(s.J); J[a : a + 2 * s.nF] += np.vstack([np.c_[F.real, -F.imag], np.c_[F.imag, F.real]]); return J
+
+    def masses(s, p):
+        """hidden doublets with the products of three and of six fields: (masses not eaten, once per pair; number eaten; bosons squared; gauge check)"""
+        v = s.v; pos = {a: z for a, z in zip(s.E, p, strict=True)}; A, Y = max(B.hsect(v).values(), key=lambda z: len(z[0])); ia, iy = {a: i for i, a in enumerate(A)}, {a: i for i, a in enumerate(Y)}; M = np.zeros((len(A), len(Y)), complex); kp = []; G.terms(v, s.E, [(a, b) for a in A for b in Y], 1, kp)
+        for j, _, mon in kp: M[j // len(Y), j % len(Y)] += s.c([*mon, A[j // len(Y)], Y[j % len(Y)]]) * np.prod([pos[x] for x in mon])
+        for m, c in s.six.items():
+            o = [x for x in m if x not in pos]
+            if len(o) == 2 and any(x in ia for x in o) and any(x in iy for x in o): a, b = o if o[0] in ia else o[::-1]; M[ia[a], iy[b]] += c * np.prod([pos[x] for x in m if x in pos])
+        q = np.linalg.svd(v.f.roots[v.K])[2][:1].T; w = v.X[A[0]] @ q; R = v.f.roots[(abs(v.f.roots @ q - w) < 2e-3).all(1)]; W = [np.array([[sum(pos[o] * u[1] for o in s.E if (u := v.g.up(o, e * r)) and u[0] == a) for a in L] for r in R], complex) for L, e in ((A, 1), (Y, -1))]
+        n = [int(np.linalg.matrix_rank(x, tol=1e-6)) for x in W]; P = [np.linalg.svd(x)[2][k:] for x, k in zip(W, n, strict=True)]; return np.linalg.svd(P[0] @ M @ P[1].T, compute_uv=False)[::2], n, np.linalg.eigvalsh(W[0] @ W[0].conj().T / 2 + (W[1] @ W[1].conj().T).conj() / 2)[::2], float(max(abs(W[0] @ M).max(), abs(M @ W[1].T).max()))
+
+
+def six(seed="1", secs="60", key="", cap="0.8", least="0.05"):
+    """vacua with the products of six fields in F, from a stored point (shaken) or from random starts"""
+    v, E = m70(); t0 = time.time(); s = Six(v, E, int(seed)); print("couplings", seed, "sets of six multiplets", s.kinds, "monomials", len(s.six), "terms of F", len(s.Ti), "seconds", round(time.time() - t0), flush=True); J = [j for j in v.joins if set(j) <= set(E)]; W, K = ([j for j in J if bool(v.w1[j[0], :2].any()) == z] for z in (False, True)); rng = np.random.default_rng(int(seed)); D = json.loads(STORE.read_text()); i, hist = 0, []; t0 = time.time()
+    if key: z0 = np.r_[D[key]["re"], D[key]["im"]]; print("   miss at", key, f"{abs(s.f(z0)).max():.0e}", flush=True)
+    while time.time() - t0 < float(secs):
+        if key: z = z0 + rng.normal(size=2 * s.k) * .02 * i; on = [[j for j in L if abs((z0[: s.k] + 1j * z0[s.k :])[E.index(j[0])]) > .0499][0] for L in (W, K)]
+        else: z = rng.uniform(-.5, .5, 2 * s.k); on = W[i % len(W)], K[(i // len(W)) % len(K)]
+        s.low = [(E.index(j[0]), float(least) ** 2) for j in on]; i += 1; z, e = Z.newton(s, z, float(cap), 150); hist.append(float(f"{e:.0e}"))
+        if e > 1e-10: continue
+        p = z[: s.k] + 1j * z[s.k :]; m, n, mv, g = s.masses(p); a = [E[x] for x in np.nonzero(abs(p) > 1e-4)[0]]; q = np.linalg.svd(s.jac(z)[: -2 or None])[1]; ex = 17 - int(np.linalg.matrix_rank(v.X[a], tol=1e-7)); print("   vacuum: on", len(a), "largest", round(float(abs(p).max()), 2), "U(1)s", ex, "whole forces left", rest(v, a), "eaten", n, "doublets", [f"{x:.0e}" for x in m], "check", f"{g:.0e}", "free real directions with the turns", 2 * s.k - int((q > 1e-7).sum()), flush=True)
+        D = json.loads(STORE.read_text()); D[f"six {seed} {key or 'random'} {i}"] = dict(re=p.real.tolist(), im=p.imag.tolist(), fields=E, hidden=m.tolist(), bosons=mv.tolist(), eaten=n, extra=ex); STORE.write_text(json.dumps(D))
+    print("   starts", len(hist), "vacua", sum(x < 1e-10 for x in hist), "misses", sorted(hist)[:12])
+
+
 if __name__ == "__main__":
     print("==", *sys.argv[1:], flush=True); globals()[sys.argv[1]](*sys.argv[2:])

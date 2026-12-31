@@ -171,3 +171,16 @@ content 5 second whole SU(2) neutral 111 on 99 kinds of join 2 left {(6, True): 
    1/alpha 15.0, broken at 1e+08 GeV: hypercharge misses by 25.9 more
    1/alpha 15.0, broken at 1e+12 GeV: hypercharge misses by 15.4 more
    broken above 0.42 of the string for a miss of one unit
+== six 1 60 1 7 moved
+couplings 1 sets of six multiplets 180 monomials 142320 terms of F 139852 seconds 15
+   miss at 1 7 moved 1e+00
+   starts 6 vacua 0 misses [2e-07, 4e-07, 4e-07, 5e-07, 6e-07, 1e-06]
+== six 0 65
+couplings 0 sets of six multiplets 180 monomials 142320 terms of F 139852 seconds 15
+   starts 8 vacua 0 misses [8e-05, 0.0001, 0.0001, 0.0006, 0.001, 0.001, 0.003, 0.003]
+== the same start, 440 steps more (jacobian error 6e-10, gauge invariance of F 2e-15): miss 4.8e-07, 2.6e-07, 1.5e-07, 8.6e-08; fields below 0.05: 115 of 127
+== longer products at the point 1 7 moved
+order 7 among 45 largest: products 0 largest 0
+order 8 among 36 largest: products 0 largest 0
+order 9 among 20 largest: products 0 largest 0
+every field of the set has charge 1 modulo 3 under one combination of the lattice: True; products 3: 128, 4: 0, 5: 0, 6: 24432

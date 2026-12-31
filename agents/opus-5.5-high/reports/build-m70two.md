@@ -1,12 +1,12 @@
-**Qué se ha construido:** el vacío de M70 con la SU(6) oculta rota a SU(2). La débil y el color se encuentran, y el freno y nuestras fuerzas piden el mismo 1/α, cerca de 12. Pero *M70 se cierra*: en todos sus vacíos queda entera otra fuerza, una SU(3) "derecha" que mis cuentas no habían visto y que separa el hipercargado unas 28 unidades.
+**Qué se ha construido:** el vacío de M70 con la SU(6) oculta rota a SU(2), con F = 0 hasta cinco campos. Ahí la débil y el color se encuentran, y el freno y nuestras fuerzas piden el mismo 1/α, cerca de 12. *Con los productos de seis campos ese vacío no aguanta.* Y, sin depender de eso, *M70 se cierra*: en todos sus vacíos queda entera otra fuerza, una SU(3) "derecha" que mis cuentas no habían visto y que separa el hipercargado unas 28 unidades.
 **Qué predicción o elección cambia:** (1) M70 no sustituye a M65, y sus tres D y su U(1) nueva no se predicen; (2) la condición "tres familias de E6 ligeras" no era gratis: las protege esa fuerza; (3) antes de medir fuerzas hay que mirar qué fuerzas enteras dejan los valores.
 **Qué es nuevo y qué es comprobación:** nuevos aquí, el vacío con SU(2) oculta, el recuento de direcciones planas y la causa del cierre. Conocido: el grupo SU(3) × SU(3) × SU(3) dentro de E6, y que una U(1) extra puede romperse sola por sus acoplos a partículas exóticas ([Cvetič y Langacker](https://arxiv.org/abs/hep-ph/9511378), abierto el resumen). *Corrige a `build-trio` y a `build-sixthree`.*
 
 # build-m70two: M70 con la fuerza oculta SU(2)
 
-Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17641 a R17644 y R17700 a R17704, solo propuestas. Un autor, un programa, sin lector. Programa: [build_m70two.py](../scripts/build_m70two.py). Salida: [build_m70two.txt](../data/build_m70two.txt). Vacíos guardados: [build_m70two_points.json](../data/build_m70two_points.json).
+Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17641 a R17644 y R17700 a R17706, solo propuestas. Un autor, un programa, sin lector. Programa: [build_m70two.py](../scripts/build_m70two.py). Salida: [build_m70two.txt](../data/build_m70two.txt). Vacíos guardados: [build_m70two_points.json](../data/build_m70two_points.json).
 
-**Elegido:** M70, su paridad y su top, la SU(2) oculta dentro de SU(6) y el tope de 0,8 para los valores. **Calculado:** el conjunto de campos encendidos, los vacíos, las masas y qué fuerzas quedan. **No calculado:** los coeficientes, sorteados entre 0,7 y 1,4 (dos sorteos). Las cuatro dimensiones y las seis compactas están puestas de antemano.
+**Elegido:** M70, su paridad y su top, la SU(2) oculta dentro de SU(6) y el tope de 0,8 para los valores. **Calculado:** el conjunto de campos encendidos, los vacíos, las masas y qué fuerzas quedan. **No calculado:** los coeficientes, sorteados entre 0,7 y 1,4 (dos sorteos). Las masas de los pares visibles usan el producto más corto de cada pareja. Las cuatro dimensiones y las seis compactas están puestas de antemano.
 
 ## 0. Una página
 
@@ -16,7 +16,7 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17641 a R17644 y 
 
 **Paso 3. El vacío.** Con la SU(2) oculta se encienden 127 campos a la vez. Hay vacíos con D = 0 y F = 0, las dos uniones y el top. Cuatro parejas de dobletes ocultos pesan poco, porque los dos tríos no se hablan. Eso rebaja lo que pide el freno.
 
-**Paso 4. El número.** En el mejor de los 16 vacíos medidos, los supercompañeros salen entre 4 × 10⁶ y 10⁷ GeV y 1/α entre 11 y 12. Con eso la débil y el color se encuentran a una unidad. Hasta aquí, dentro del margen.
+**Paso 4. El número.** En el mejor de los 16 vacíos medidos, los supercompañeros salen entre 4 × 10⁶ y 10⁷ GeV y 1/α entre 11 y 12. Con eso la débil y el color se encuentran a una unidad. Hasta aquí, dentro del margen. Pero ese vacío solo cuenta los productos de hasta cinco campos. Con los de seis deja de serlo, y no he encontrado otro (sección C2).
 
 **Paso 5. Lo que faltaba por mirar.** Al preguntar por la U(1) nueva conté qué bosones quedan sin masa. Esperaba dos raíces, las de la SU(2) oculta. Salieron ocho. Las otras seis forman *una SU(3) entera*, y cuatro de ellas llevan hipercarga: son bosones cargados, como los W, para la parte derecha.
 
@@ -80,6 +80,18 @@ Gravitino y supercompañeros con la misma masa. El hipercargado de esta tabla *n
 
 *Conclusión honesta: que débil y color se junten es posible, no una predicción.* Sobran direcciones para elegirlo. Las fijarían los productos de seis campos y las masas de los supercompañeros. Ninguno de los dos está calculado.
 
+## C2. Los productos de seis campos: el vacío no aguanta (R17705, R17706)
+
+Aviso de `build-const`: cortar F en cinco campos no basta. Aquí es más grave que en M69.
+
+- **Qué longitudes existen.** Todos los campos del conjunto tienen la misma carga módulo 3 en una combinación de las cargas de la cuerda. Por eso un producto permitido lleva siempre un número de campos *múltiplo de 3*. No hay ninguno de 4, 5, 7 ni 8. *(symbolic: sistema lineal módulo 3; el recuento directo da 128 productos de tres campos, ninguno de cuatro ni cinco, y 24 432 de seis)*
+- **Tamaño del corte.** En el punto "1 7 movido", F falla por 1 al añadir los de seis. En M69 fallaba por 2 × 10⁻⁴. Los valores son grandes, de hasta 0,8, y el corte en cinco no era una aproximación.
+- **Resolver de nuevo.** Con los de seis en forma de invariantes exactos, 6 arranques desde ese punto y 8 al azar no dan *ningún vacío*. El mejor queda en 10⁻⁷ y baja despacio, mientras 115 de los 127 campos caen por debajo de 0,05. Los campos se apagan, como vio `build-const`. *(numerical; no prueba que no exista un vacío)*
+- **Lo primero que se omite** son los productos de nueve campos. Entre los 20 valores mayores del punto no hay ninguno. No he medido los demás.
+- *Faltan* los invariantes de dos 6bar y cuatro 15 que no son producto de dos cúbicos.
+
+**Consecuencia:** las tablas de la sección C valen solo para F cortada en cinco campos. No son un encuentro de fuerzas de M70. Tampoco lo eran los vacíos de `build-trio`, que tienen el mismo corte. El cierre de la sección D *no* usa ningún vacío.
+
 ## D. La fuerza que queda entera: el primer fallo (R17644, R17700, R17701)
 
 **Cómo se ve.** Una fuerza se rompe si algún campo encendido lleva su carga. Se toman las raíces de la cuerda sin producto con ninguno de los 127 campos.
@@ -140,8 +152,8 @@ El encargo pedía parar en el primer fallo. Estas cuentas ya estaban hechas y si
 
 | ID | Título | Estado |
 |---|---|---|
-| R17641 | M70 tiene vacíos con SU(2) oculta, D = F = 0 hasta cinco campos y cuatro parejas de dobletes tardías | numerical |
-| R17642 | En un vacío de M70, débil, color y freno coinciden a una unidad en 1/α ≈ 12, con supercompañeros de 4 × 10⁶ a 10⁷ GeV | heuristic |
+| R17641 | Con F cortada en cinco campos, M70 tiene vacíos con SU(2) oculta y cuatro parejas de dobletes tardías | numerical |
+| R17642 | En uno de esos vacíos cortados, débil, color y freno coinciden a una unidad en 1/α ≈ 12, con supercompañeros de 4 × 10⁶ a 10⁷ GeV | heuristic |
 | R17643 | Ese encuentro se elige: quedan 69 direcciones planas | numerical |
 | R17644 | En todo vacío de M70 queda entera una SU(3) derecha con bosones de hipercarga uno | symbolic |
 | R17700 | Esa fuerza desplaza el hipercargado 28,7 unidades si se rompe a 10⁷ GeV: M70 se cierra | numerical |
@@ -149,11 +161,13 @@ El encargo pedía parar en el primer fallo. Estas cuentas ya estaban hechas y si
 | R17702 | Los acoplos a las D hacen negativa la masa² de S y del neutrino derecho | heuristic |
 | R17703 | Con S y neutrinos encendidos, el protón sigue estable a todo orden por cargas; se rompe el número de leptones | numerical |
 | R17704 | Corrección: los puntos de M69 dejan entera una SU(2) o una SU(3) que toca nuestras cargas | numerical |
+| R17705 | En M70 los productos permitidos tienen 3, 6, 9… campos: ninguno de 4, 5, 7 ni 8 | symbolic |
+| R17706 | Al añadir los de seis campos, los vacíos de M70 fallan F por 1 y en 14 arranques no aparece otro | numerical |
 
-R17705 a R17709 y R17725 a R17734 quedan libres.
+R17707 a R17709 y R17725 a R17734 quedan libres.
 
 ## I. Siguiente paso exacto
 
-Un objeto: **M65 con la SU(6) oculta rota a SU(2)**, con el mismo programa. Su contenido enciende 141 de 141 campos con D = 0, no deja ninguna fuerza derecha y *ninguna* U(1) de más. Primero, el margen por escrito: el freno pediría de 12 a 17 según la rebaja, y M65 con SU(3) daba de 21 a 24. Si sus parejas tardías no bajan 1/α hasta ahí, M65 se queda con su SU(3).
+Un objeto: **M65 con la SU(6) oculta rota a SU(2)**, con el mismo programa. Su contenido enciende 141 de 141 campos con D = 0, no deja ninguna fuerza derecha y *ninguna* U(1) de más. F se resuelve desde el principio con los productos de hasta ocho campos. Primero, el margen por escrito: el freno pediría de 12 a 17 según la rebaja, y M65 con SU(3) daba de 21 a 24. Si sus parejas tardías no bajan 1/α hasta ahí, M65 se queda con su SU(3).
 
 Y una regla para toda cuerda nueva, antes de medir fuerzas: *ver qué raíces dejan enteras los valores*. Tarda un segundo.

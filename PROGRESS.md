@@ -4,6 +4,83 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (decimosexta entrada) · Un solo quark pesado en una cuerda con la buena proporción de fuerzas, y una condición nueva: sujetar al compañero de la gravedad
+
+**Dónde estamos.** Seguimos construyendo. La cadena 26 → 10 → 4 no se toca. En la entrada anterior teníamos una regla bonita, la que deja un solo quark up pesado, en una cuerda cuyas fuerzas no casaban. *Ahora la regla vive también en una cuerda con la proporción buena, 5/3.*
+
+> **Lo mejor de hoy.** *Un solo quark up pesado por una razón, no por azar,* en una cuerda con tres familias, cargas enteras y proporción 5/3: **M64.** La regla es lo que se queda. **M64, no:** mientras se escribía esto ha acabado `build-17`, y la aparta como cuerda de trabajo, porque su fuerza oculta va atada a materia cargada que no podría pesar y porque sus tres fuerzas no se juntan (*sus fichas entran en la próxima entrega*).
+
+Un autor por resultado, **sin lector**, y en la primera aproximación (nivel árbol). Salvo en el punto 2, con supersimetría. **Ningún número medido queda reproducido.**
+
+**1. La regla del único quark pesado: 3 − 1 − 1 = 1** (R17210, *a mano y por código*). Un quark up pesa cuando se juntan su mitad izquierda Q, su mitad derecha u y el Higgs. Cada uno lleva dos etiquetas de tres valores: la familia y el plano escondido.
+
+1. Encendemos un Higgs. Las cargas dejan **3** parejas (Q, u).
+2. Las tres familias tienen que ser distintas. Eso tacha **1**.
+3. Los tres planos tienen que ser distintos. Eso tacha **1** más, *si es otra pareja.*
+
+Queda 3 − 1 − 1 = 1. Si familias y planos van igual de desplazados, las dos prohibiciones tachan la misma pareja: 3 − 1 = 2 quarks iguales. *Separar el color de la fuerza débil es justo lo que los desplaza distinto.*
+
+**La cuerda.** Ponemos dos copias de nuestras fuerzas y las fundimos en una. Salen 25 contenidos con tres familias limpias y cargas enteras. En 14 hay un punto en equilibrio hasta tres campos que deja solo nuestras fuerzas, y en 11 de ellos queda un único up pesado (R17212 a R17214, *por código*). M64 es la número 17 de esa lista, con k_Y ÷ k₂ = (10/3) ÷ 2 = 5/3 (R17215). Aparece algo que no habíamos puesto: *el campo que funde las copias gasta uno de los tres planos.* Por eso el top sale solo, se mezcle como se mezcle el Higgs.
+
+*Qué falla en M64:*
+
+- siguen ligeras 5 parejas de quarks d, 4 de electrones y 9 de dobletes, aparte del Higgs. Nadie las ha visto;
+- el acoplo del top sale cerca de 1,0 en la escala de la cuerda (R17216, *estimación*). *Corregido:* el informe decía que hacía falta 0,5. No es así: con supercompañeras baja solo hasta 174 a 182 GeV, y se mide 172,6 (`build-17`);
+- la regla no protege a los leptones, y el protón no está mirado.
+
+**2. La regla no necesita supercompañeras.** Hemos dividido la cuerda por la operación que distingue cada partícula de su supercompañera, y nos hemos quedado con una de cada dos. Si Q y u se quedan como materia, *el Higgs sale obligado como Higgs* (R17288). La cuenta 3 − 1 − 1 aguanta en 7868 contenidos, sin una excepción (R17287).
+
+| | Una copia de las fuerzas | Dos copias |
+|---|---:|---:|
+| Contenidos | 5293 | 2575 |
+| Tres familias limpias y cargas enteras | 660 | 115 |
+| Y además sin taquión | **18** | **0** |
+
+Un taquión es la señal de que ese vacío se cae. *Qué se paga* (R17291 a R17296, *por código, salvo la cuenta de fuerzas, a mano*):
+
+- las 18 tienen la proporción 17/3, y las fuerzas no se juntan por encima de 5 × 10¹³ GeV con ninguna elección de masas;
+- con dos copias, que darían 5/3, *siempre* hay taquión: al menos dos;
+- nada protege al Higgs, y la energía del vacío no está calculada.
+
+*Veredicto:* para la mano, las tres familias y el top único no hace falta supersimetría. Quitarla cuesta otras cosas.
+
+**3. La escalera de masas ya tiene números hasta tres valores.** Una masa pierde tamaño con cada campo encendido S que necesita: masa ∝ N × (S ÷ M_P)ⁿ. Llamamos λ = 3,161 al primer número (R17228, R17262, R17263).
+
+| Campos encendidos | N | De dónde sale |
+|---:|---|---|
+| 1 | 3,161 o 3,983 | λ, o 1,26 × λ |
+| 2 | 12,59 (a veces el doble) | 1,26 × λ × λ |
+| 3 | de 39,8 a 109,4 | λ × λ × λ por un factor de 1,26 a 3,46 |
+
+*Cada campo de más multiplica por otro λ, más o menos.* El 1,26 es la raíz cúbica de 2. Los números de la tabla están calculados; que la pauta siga más allá, no.
+
+**Muchos peldaños no existen.** Las cargas permiten un término y la cuerda lo deja en cero. Hay una regla que tacha 920 términos con solo contar etiquetas, y los 920 son cero de verdad (R17257). No es completa: otros 146 de los 7674 que deja pasar también son cero (R17259). *Consecuencia para lo anterior:* cuando decíamos «este quark necesita al menos cuatro campos, contando solo cargas», el número verdadero puede ser mayor.
+
+**¿Y el charm?** En la cuerda S2 la propia cuerda fija el tamaño de S. Sin ajustar ese tamaño, el charm pediría tres o cuatro campos (R17266, *estimación*). *Qué falla:* con el equilibrio más sencillo, los dos quarks up ligeros pesan lo mismo, unas 90 veces el charm (R17234). Falta ver si los tres campos pueden estar encendidos a la vez.
+
+**4. M56: los tres escalones caben, pero sin proteger al protón. Camino cerrado.** Con las 192 paridades que guardan al protón, el campo 25 no se puede encender a voluntad (ya lo sabíamos, R11962). Con otras sí: salen un up pesado, uno medio y uno ligero (R17175, R17176). Ahí falla lo demás:
+
+- el tamaño del medio es *elegido,* no deducido (R17249);
+- salen dos quarks down pesados e iguales, y ninguno es pareja del top (R17250);
+- las tres fuerzas no se juntan en ese punto: error de 2,1 o más, y el límite es 0,5;
+- el protón pediría supercompañeras por encima de 8 × 10⁸ GeV.
+
+M56 sigue de candidata, sin este paso.
+
+**5. Una condición para toda cuerda de trabajo: el compañero de la gravedad.** El gravitón viene con otra partícula, el **dilatón,** cuyo valor fija la intensidad de las fuerzas. Si no pesara, tiraría de un protón entre 700 y 4400 veces más que la gravedad (R17328, *estimación a un lazo*). Y tiraría un poco distinto del titanio que del platino: unas 4 × 10¹¹ veces más de lo que permite el experimento MICROSCOPE (R17329).
+
+> Toda cuerda nuestra necesita algo que dé al dilatón una masa de **unos 0,02 eV o más, y que lo sujete.** (R17330)
+
+El tamaño es fácil. Lo difícil es sujetarlo: los empujones que conocemos lo mandan cuesta abajo (R17331, problema conocido).
+
+- **M64, punto guardado:** no le queda ninguna fuerza oculta y su supersimetría está entera. Nada le da masa. *Ese punto queda descartado* (R17333).
+- **M64, otros puntos:** los hay con una fuerza oculta SU(4) entera (R17334). Le sobra materia ligera para hacerse fuerte, y `build-17` ve que sobrará siempre.
+- **M56 y M50** tienen quien empuje, y no quien frene.
+
+**Correcciones.** La masa mínima del dilatón no es 5,1 meV sino de 17 a 21 (R12230). Las listas de M56 y de las 334 cuerdas guardadas hechas «solo por cargas» llevan ahora ese aviso (R17170 a R17172).
+
+**Qué viene.** Buscar entre las otras 24 cuerdas de la lista de M64 una que guarde la regla y no tenga sus dos defectos. En marcha, sin conclusiones aquí: `build-sisters` (esas 24), `build-charm2` (los tres campos del charm en S2) y `build-nosusy13` (sin supercompañeras, con otra proporción de fuerzas).
+
 ## 31 de diciembre de 2026 (decimoquinta entrada) · De demostrar a construir: qué añade el 3 y por qué solo un quark pesa mucho
 
 **Dónde estamos.** La cadena 26 → 10 → 4 queda congelada como estaba: octava edición, con condiciones, a orden más bajo. No hay edición nueva. Desde hoy las cuatro plazas construyen, y la pregunta es otra: *¿qué física nueva viene después de la supercuerda?*

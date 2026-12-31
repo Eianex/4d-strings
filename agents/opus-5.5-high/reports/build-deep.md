@@ -6,6 +6,8 @@
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17531 a R17536 y R17577 a R17590, solo propuestas. Un autor, sin lector, nivel árbol salvo las fuerzas (un lazo). Programa: [build_deep.py](../scripts/build_deep.py). Salidas: [build_deep.txt](../data/build_deep.txt) y [build_deep.json](../data/build_deep.json). Viene de [build-wr](build-wr.md).
 
+> **Corrección (build-color, R17582 y R17584, propuestas).** La regla de tres campos usada aquí admitía términos de una misma clase w, wt o wtt, que no conservan el momento. Con la regla corregida D16 mantiene un up por Higgs, pero le quedan cinco (2, 1, 2) ligeros en vez de ninguno, y sus fuerzas fallan un 27 % (34 % en la segunda lectura), no un 21 % (22 %). La hermana falla un 16 % o un 14 %, no un 11 %. D16 queda apartada: ver [build-color](build-color.md).
+
 ## 1. Una página para el propietario
 
 **Paso 1. La regla.** La división que quita las supercompañeras abre tres puertas por las que puede entrar un taquión. Cada puerta se cierra si los tres bloques de la cuerda, el nuestro y los dos ocultos, suman bastante profundidad:

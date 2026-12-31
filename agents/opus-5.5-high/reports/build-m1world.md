@@ -1,5 +1,7 @@
 # build-m1world: los dos mejores puntos de M1, llevados hasta el top y el bottom
 
+> **Corrección del 31 de diciembre de 2026 (build-m1p76, integración 114).** Los «imposible» de las paridades 3, 12 y 79 valen solo con una condición demasiado fuerte (R17949 pasa a R17977). La paridad 76 se cierra por los signos de F = 0 y la 72 por cargas (R17973, R17976). M1 pasa a la reserva con este freno.
+
 - **Construido:** la tabla de qué masas deciden el encuentro de fuerzas y freno, y la pareja de Higgs ligera de cada punto, con lo que da al top y al bottom.
 - **Qué cambia:** mueren los doce puntos de M1 con la SU(3) oculta entera. Donde el top sale pesado, el quark pesado de abajo queda *en otro doblete* que el top. La cuerda no muere: tres paridades (2, 72 y 76) y las dos que son su reflejo no quedan prohibidas por cargas.
 - **Nuevo y comprobación:** nuevos, la regla entre Higgs y dobletes, el programa de cargas con esa condición y 1225 partidas exactas. Se corrige además un error mío de build-m1su3.

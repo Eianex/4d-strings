@@ -1,5 +1,7 @@
 # build-pure8 · Un 3 más y una fuerza oculta sin materia
 
+> **Después de este informe (integración 114, 31 de diciembre de 2026).** M73 queda apartada: sus dos quarks pesados son iguales (R17999). M72 queda aparcada, no excluida: 43 parejas de carga 1/2 y siete de tripletes piden tamaños distintos (R18034, R18035).
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17987 a R17996, solo propuestas. Un autor, un programa por paso; sin pytest ni Lean.
 
 **Qué se construye:** la lista de cuerdas con tres familias cuya fuerza oculta, SO(8), SU(6) o SU(5), no tiene materia. De ella sale una candidata, M72.

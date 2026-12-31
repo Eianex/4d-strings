@@ -1,3 +1,5 @@
+> **Corrección del 31 de diciembre de 2026 (build-m72, integración 114).** El Higgs de 124,2 GeV y las demás cuentas de M72 piden siete parejas de tripletes hacia 1,6 · 10¹⁰ GeV. En todos los puntos calculados con ellas ligeras las fuerzas fallan (R18034 a R18036). *No cuentan como acierto*, y M72 queda aparcada.
+
 **Qué se ha construido:** el mundo de baja energía de M72, la cuerda con una SO(8) oculta sin materia y un solo top, con la escala de las supercompañeras que da la propia cuerda. Detrás, la fila de M73 y las 27 cuerdas con SO(10).
 **Qué predicción cambia:** la masa del Higgs ya no pide una escala elegida. Con la de M72 y valores iguales de los dos Higgs salen 124,2 GeV (123,2 a 124,6); medido, 125,1. El top sale como máximo 183 GeV, y 172,6 pide un número elegido más.
 **Qué es nuevo y qué es comprobación:** nuevo, las dos cotas de M72 y que en las 27 *lo que une las fuerzas y lo que da top no coinciden nunca*. Conocido: que una escala cercana a 10¹¹ GeV y valores iguales dan unos 125 GeV. **Elegidos en M72:** el reparto entre los dos Higgs, la parte del Higgs que toca al top y las masas de los pares de más.

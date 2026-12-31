@@ -67,3 +67,12 @@ Una simetría que iguale los dos Higgs pide que H_u y H_d sean opuestos y vivan 
 - *Una cuerda sobrevive* solo si tiene a la vez: m dentro de la cota del Higgs, fuerzas que cierran con su propia materia, y un top.
 
 **Predicción.** Ninguna de las 27 lo tiene todo: las de m bien no tienen top, y las que tienen top tienen m mal.
+
+### A8. M72, añadida después (a mano, antes de su cuenta)
+
+M72 viene de build-pure8 (8efec505): SO(8) oculta pura, k_Y = 13/6, un solo top, sector de un tercio. *La escribo con las 27 ya calculadas, pero antes de calcular nada de M72.*
+
+- **Escala:** 2 · 10¹⁰ GeV (8 · 10⁹ a 4 · 10¹⁰), con 1/α = 18.
+- **Higgs con valores iguales:** 124,4 GeV (123,8 a 124,8). *Debe acertar dentro de 1 GeV.*
+- **Top:** el choque es de primer orden, así que vale g como mucho, y g = 0,83. Con valores iguales nace con 0,59 y llega a m con unos 0,64. El medido es 0,53. *Espero un top de 185 a 190 GeV: demasiado pesado.* Para bajarlo a 172,6, el Higgs ligero solo puede llevar un 80 por ciento, más o menos, de los dos Higgs que tocan al top.
+- **Plano:** los dos Higgs que dan el top son del sector de un tercio. No hay plano sin girar común. *La igualdad es un número elegido.*

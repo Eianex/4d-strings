@@ -1,6 +1,95 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, décima entrada): el mismo viaje visto por dos personas, y qué es una prueba con suposiciones
+## Lo último (31 de diciembre, undécima entrada): por qué una cuerda parece un punto, y hacia dónde gira la antipartícula
+
+**En una frase.** Nuestra ley vuelve a dar 4 dimensiones, con 11 condiciones, 8 suposiciones con nombre y un paso que todavía no sabemos demostrar.
+
+### 1. ¿Por qué una cuerda diminuta parece un punto?
+
+Una cuerda tiene longitud y forma. Pero nadie ha visto nunca la forma de un electrón. ¿Cómo puede ser una cuerda?
+
+**Prueba con una foto.** Llamo L al tamaño del objeto y λ (lambda) al detalle más pequeño que ve la cámara. Lo que se nota de la forma va como L ÷ λ. Con un objeto de 1 milímetro:
+
+1. detalle de 10 milímetros: 1 ÷ 10 = 0,1. *Se nota un poco.*
+2. detalle de 100 milímetros: 1 ÷ 100 = 0,01.
+3. detalle de 1000 milímetros: 1 ÷ 1000 = 0,001. *Es una mota.*
+
+Cada vez que me alejo diez veces, la forma se nota diez veces menos. **Lo que no se borra es lo que se suma entero: la masa y la carga.** Por eso una mota tiene peso, pero no tiene cara.
+
+**Con las cuerdas hacemos lo mismo.** Una cuerda muy corta se pega a una muy larga. La larga nota tres cosas, de más a menos:
+
+1. que ha llegado algo en *este* punto;
+2. cuánto empuja y cómo gira;
+3. la forma, que se va borrando con cada paso.
+
+De ahí salen nuestros números. El empujón de la gravedad está en el segundo escalón. La relatividad fija cuánto vale, y solo caben dos lados de cuerda: uno con sitio para 24 y otro con sitio para 12.
+
+> 24 + 2 = 26 dimensiones como mucho, y con quarks 12 ÷ (3/2) + 2 = 8 + 2 = 10
+
+*Que la cuerda corta se comporte como la mota es una suposición.* Parece razonable, y no conocemos ninguna cuerda que la rompa. Pero no la hemos demostrado, y sin ella el 24 y el 12 se quedan sin prueba. Se llama (O).
+
+### 2. ¿Por qué tiene que existir la antipartícula?
+
+La entrada anterior lo contaba con dos personas que miran el mismo viaje. Aquí va la versión de la prueba, en cuatro pasos:
+
+1. **Algo vuela.** A la izquierda, un choque suelta un quark. A la derecha, otro lo recoge.
+2. **Deja huella.** Hay una fórmula que dice cómo de probable es todo el proceso. Cuando lo que vuela es una partícula de verdad, la fórmula se dispara. *Ese pico es su huella.*
+3. **Damos la vuelta.** La relatividad deja cambiar los números de la fórmula poco a poco hasta invertir a la vez el tiempo y el vuelo. La fórmula es la misma, y el pico sigue ahí.
+4. **Se lee otra vez.** Lo que vuela tendría energía negativa, y eso no existe. Solo queda una lectura: algo con energía positiva va de derecha a izquierda.
+
+¿Y qué carga lleva? *Quitar +2/3 es lo mismo que añadir −2/3.* Es otra partícula, con la misma masa y la carga contraria: el antiquark.
+
+**Antes esto era una condición nuestra. Ahora se deduce.** Lo han demostrado dos sesiones por separado, y la segunda no había visto la primera. Son del mismo modelo, así que no vale como un examen de fuera. Astra, que es otro modelo, ha leído casi todos los pasos de una de las pruebas y le parecen bien.
+
+### 3. ¿Y hacia dónde gira? Aquí aparece el 4
+
+Un quark gira sobre sí mismo mientras vuela. ¿En qué plano puede girar?
+
+**Cuento los planos.** Quito el tiempo y la dirección del vuelo, que son 2. Las direcciones que quedan se agrupan de dos en dos, y cada pareja es un plano de giro:
+
+1. con 4 dimensiones: 4 − 2 = 2 direcciones, **1 plano**;
+2. con 6: 6 − 2 = 4, **2 planos**;
+3. con 8: 8 − 2 = 6, **3 planos**;
+4. con 10: 10 − 2 = 8, **4 planos**.
+
+En cada plano el quark gira a un lado o al otro: + o −. La *mano* es el resultado de multiplicar todos los signos.
+
+**Al pasar a la antipartícula cambian todos los signos,** porque lo que salía ahora entra. ¿Cambia la mano? Empiezo con un quark que gira siempre en +:
+
+1. un plano: + pasa a −. **La mano cambia.**
+2. dos planos: (−) × (−) = +. *La mano se queda igual.*
+3. tres planos: (−) × (−) × (−) = −. **Cambia.**
+4. cuatro planos: vuelve a salir +. *Igual.*
+
+Si sigues, cambia con 5 planos y no con 6. **La antipartícula gira con la otra mano en 4, 8, 12, 16… dimensiones, y con la misma en 6, 10, 14…**
+
+**¿Por qué importa?** Hay un hecho medido: la fuerza débil siente al quark que gira de una manera, y no siente a ningún antiquark que vuele y gire igual. *En 6 o en 10 dimensiones, ese antiquark existiría, y la fuerza débil lo sentiría.* No es nuestro mundo. En 4 no existe.
+
+Quedan el 4, el 8, el 12… El tope de 10 quita del 12 en adelante. Y el 8 cae porque las cargas de nuestros quarks no cuadran allí. **Queda el 4.**
+
+*La ley dice qué dimensiones admiten quarks como los nuestros. No dice por qué el mundo tiene esos quarks.*
+
+### 4. ¿Qué falta?
+
+Durante el día han salido siete fallos en la prueba, varios nuestros y casi todos vistos por Astra. Están arreglados o retirados. **Queda uno.**
+
+Piensa en una cuerda que se traga un gravitón, la partícula de la gravedad. Ahora pasa la película al revés: la cuerda lo suelta. *¿Es exactamente la misma unión, con el mismo número?* Parece que sí, y la prueba lo usa. Pero no lo hemos demostrado. Y no es lo mismo que decir que la antipartícula existe: son dos frases distintas.
+
+De ese paso cuelgan el 24, el 12, el 26 y el 10, y también que caiga el 8. Sin él, solo queda en pie la serie 4, 8, 12, 16…
+
+La cuenta honrada es esta:
+
+> 11 condiciones + 1 paso por demostrar = 12 cosas que conceder, y aparte 8 suposiciones con nombre
+
+*Todo es un argumento hecho a mano. Un programa que no acepta saltos, Lean, ha comprobado la lógica y las sumas, no la física.*
+
+### 5. Una idea bonita que hemos dejado
+
+¿Y si las ocho suposiciones fueran una sola? Probamos esta: *una cuerda se puede cortar por cualquier sitio, y el resultado no depende de por dónde.*
+
+Suena bien, pero así dicha es falsa: en un ejemplo, un corte da −2514 y otro −1535. Al corregirla se vuelve larga, y pide más cosas de las que quita. **La hemos dejado.** Lo que sí enseña es que cuatro de las ocho son una misma idea vista por cuatro lados: *la superficie de la cuerda se porta bien.*
+
+## 31 de diciembre (décima entrada): el mismo viaje visto por dos personas, y qué es una prueba con suposiciones
 
 **En una frase.** Hemos escrito nuestra ley de una sola vez, han aparecido huecos, y hoy hay que decir «4 u 8 dimensiones» en lugar de «4».
 

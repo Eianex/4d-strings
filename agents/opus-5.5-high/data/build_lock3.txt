@@ -221,3 +221,16 @@ string (75, 29, 8, 0, 0) Higgs 29 sector 0 | rules 16384 {'three odd d, L, e': 4
    even 16 on 7 rank 4 | extra U(1) or rank left 8 | pairs of ours that charges leave massless (one is the Higgs) 97.0 | triplets of the joint SU(3) with a mass 31 of 64 | miss 9.1 x 0.3
    even 16 on 7 rank 4 | extra U(1) or rank left 8 | pairs of ours that charges leave massless (one is the Higgs) 97.0 | triplets of the joint SU(3) with a mass 31 of 64 | miss 9.1 x 0.3
 string (75, 29, 8, 0, 0) Higgs 418 sector 3 | rules 16384 {'three odd d, L, e': 4096, 'not three': 12288} | even sets 64 sizes {22: 12, 18: 22, 20: 18, 16: 6, 14: 6} | with D = 0 16 [22, 22, 22, 18, 16, 14]
+## wide (added in build-six2): parities where only the net families are odd
+string (49, 29, 5, 0, 2) sign rules 32768 | three net odd families 128 | even sets with a first-order top 32 | with D = 0 32
+   even 24 on 24 rank 12 of 12 | pairs of ours without a mass (one is the Higgs) 0 | triplets with a mass 51 of 51 | miss 4.1
+   even 24 on 24 rank 12 of 12 | pairs of ours without a mass (one is the Higgs) 0 | triplets with a mass 51 of 51 | miss 4.1
+   even 24 on 24 rank 12 of 12 | pairs of ours without a mass (one is the Higgs) 0 | triplets with a mass 51 of 51 | miss 4.1
+string (16, 47, 5, 0, 9) sign rules 32768 | three net odd families 128 | even sets with a first-order top 32 | with D = 0 32
+   even 24 on 24 rank 12 of 12 | pairs of ours without a mass (one is the Higgs) 0 | triplets with a mass 51 of 51 | miss 3.7
+   even 24 on 24 rank 12 of 12 | pairs of ours without a mass (one is the Higgs) 0 | triplets with a mass 51 of 51 | miss 3.7
+   even 24 on 24 rank 12 of 12 | pairs of ours without a mass (one is the Higgs) 0 | triplets with a mass 51 of 51 | miss 3.7
+string (75, 29, 8, 0, 0) sign rules 32768 | three net odd families 256 | even sets with a first-order top 64 | with D = 0 16
+   even 22 on 15 rank 7 of 12 | pairs of ours without a mass (one is the Higgs) 69.0 | triplets with a mass 36 of 64 | miss 5.7
+   even 22 on 15 rank 7 of 12 | pairs of ours without a mass (one is the Higgs) 69.0 | triplets with a mass 31 of 64 | miss 5.7
+   even 22 on 15 rank 7 of 12 | pairs of ours without a mass (one is the Higgs) 69.0 | triplets with a mass 36 of 64 | miss 5.7

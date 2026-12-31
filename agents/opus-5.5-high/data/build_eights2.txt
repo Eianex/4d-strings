@@ -1,0 +1,51 @@
+# build-eights2: outputs of build_eights2.py
+## sevens
+(roots of the visible force, families, number of 56): strings {(20, 6, np.float64(1.0)): 6, (20, 12, np.float64(1.0)): 2, (40, 12, np.float64(2.0)): 6, (40, 12, np.float64(4.0)): 18, (40, 24, np.float64(4.0)): 2, (72, 6, np.float64(5.0)): 8, (72, 12, np.float64(4.0)): 12}
+   (20, 6, (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), 0.0)) 6 [(9, 1, 0, 3), (9, 1, 0, 4), (9, 1, 0, 8)]
+   (20, 12, (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), 0.0)) 2 [(9, 2, 0, 5), (9, 2, 1, 5)]
+   (40, 12, (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(2.0), np.float64(1.0), 0.0)) 6 [(8, 1, 0, 0), (8, 1, 0, 2), (8, 1, 0, 9)]
+   (40, 12, (np.float64(1.0), np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(0.0), 0.0)) 6 [(8, 2, 0, 1), (8, 2, 0, 6), (8, 2, 0, 7)]
+   (40, 12, (np.float64(2.0), np.float64(1.0), np.float64(0.0), np.float64(1.0), np.float64(0.0), 0.0)) 6 [(20, 3, 0, 0), (20, 3, 0, 2), (20, 3, 0, 9)]
+   (40, 12, (np.float64(2.0), np.float64(2.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), 0.0)) 6 [(7, 3, 0, 1), (7, 3, 0, 6), (7, 3, 0, 7)]
+   (40, 24, (np.float64(2.0), np.float64(0.0), np.float64(0.0), np.float64(2.0), np.float64(0.0), 0.0)) 2 [(8, 3, 0, 5), (8, 3, 1, 5)]
+   (72, 6, (np.float64(1.0), np.float64(0.0), np.float64(3.0), np.float64(1.0), np.float64(0.0), 0.0)) 2 [(5, 1, 0, 5), (5, 1, 1, 5)]
+   (72, 6, (np.float64(1.0), np.float64(1.0), np.float64(2.0), np.float64(0.0), np.float64(1.0), 0.0)) 6 [(5, 2, 0, 3), (5, 2, 0, 4), (5, 2, 0, 8)]
+   (72, 12, (np.float64(2.0), np.float64(0.0), np.float64(0.0), np.float64(2.0), np.float64(0.0), 0.0)) 12 [(4, 3, 0, 0), (4, 3, 0, 2), (4, 3, 0, 9)]
+## hand
+nothing but three families and the Higgs pair: (4.62, 27.0, '6e+05', '4e+17', [-2.1, 2.7, 4.6])
+slopes the eights would need, colour - Y : weak - Y; free scale: {'colour 8, weak 4, Y 0.8': (1.06, 25.7, '2e+06', '9e+14', [-1.1, 1.0, -1.0]), 'colour 8, Y 3.2': (2.8, 26.9, '7e+05', '8e+16', [-2.7, 2.8, 2.7])}
+net 28: 1, b 19, eights 4: singlets, Y 1/2 + singlets, Y 1/2 | slopes (4.8, 0.0, 0.0) | eights at the scale of SU(8), exp(-S/b): (6.76, 25.7, '2e+06', '8e+13', [-6.7, 4.9, 6.8]) | at lambda A = exp(-S/24): (6.08, 26.1, '2e+06', '4e+14', [-6.1, 4.1, 6.0])
+net 28: 1, b 19, eights 4: doublet, Y 0 + singlets, Y 1/2 | slopes (2.4, 4.0, 0.0) | eights at the scale of SU(8), exp(-S/b): (5.07, 26.7, '8e+05', '5e+13', [-5.1, -2.5, 5.0]) | at lambda A = exp(-S/24): (4.67, 26.9, '7e+05', '3e+14', [-4.7, -1.7, 4.6])
+net 28: 1, b 19, eights 4: doublet, Y 0 + doublet, Y 0 | slopes (0.0, 8.0, 0.0) | eights at the scale of SU(8), exp(-S/b): (6.43, 25.9, '2e+06', '7e+13', [-0.5, -6.3, 6.4]) | at lambda A = exp(-S/24): (5.37, 26.5, '1e+06', '4e+14', [-1.4, -5.4, 5.3])
+net 28: 2, b 14, eights 8: 3+3bar, Y 1/6 + doublet, Y 0 | slopes (0.8, 4.0, 8.0) | eights at the scale of SU(8), exp(-S/b): (2.4, 23.2, '3e+07', '1e+13', [1.8, 2.3, -2.4]) | at lambda A = exp(-S/16): (2.04, 23.8, '2e+07', '3e+13', [1.1, 2.0, -2.0])
+net 28: 2, b 14, eights 8: 3+3bar, Y 1/6 + singlets, Y 1/2 | slopes (3.2, 0.0, 8.0) | eights at the scale of SU(8), exp(-S/b): (6.18, 24.9, '5e+06', '5e+12', [-4.9, 6.2, -6.2]) | at lambda A = exp(-S/16): (5.42, 25.4, '3e+06', '2e+13', [-4.9, 5.4, -5.4])
+net 28: 2, b 14, eights 8: 3+3bar, Y 5/6 + doublet, Y 0 | slopes (20.0, 4.0, 8.0) | eights at the scale of SU(8), exp(-S/b): (13.73, 17.4, '1e+10', '2e+14', [-13.7, 13.7, 10.6]) | at lambda A = exp(-S/16): (12.75, 18.2, '5e+09', '3e+14', [-12.7, 12.7, 10.1])
+net 28: 2, b 14, eights 8: doublet, Y 0 + doublet, Y 0 + doublet, Y 0 + doublet, Y 0 | slopes (0.0, 16.0, 0.0) | eights at the scale of SU(8), exp(-S/b): (13.34, 21.7, '1e+08', '2e+13', [5.2, -13.3, 13.3]) | at lambda A = exp(-S/16): (12.17, 22.4, '7e+07', '6e+13', [4.2, -12.1, 12.2])
+net 28: 2, b 14, eights 8: doublet, Y 0 + doublet, Y 0 + singlets, Y 1/2 + singlets, Y 1/2 | slopes (4.8, 8.0, 0.0) | eights at the scale of SU(8), exp(-S/b): (8.07, 24.9, '5e+06', '5e+12', [-7.8, -8.1, 8.1]) | at lambda A = exp(-S/16): (7.4, 25.3, '3e+06', '2e+13', [-7.4, -7.2, 7.4])
+net 28: 3, b 9, eights 12: 3+3bar, Y 1/6 + doublet, Y 0 + doublet, Y 0 + singlets, Y 1/2 | slopes (3.2, 8.0, 8.0) | eights at the scale of SU(8), exp(-S/b): (1.57, 20.1, '2e+10', '3e+11', [1.6, -1.5, 0.5]) | at lambda A = exp(-S/8): (1.93, 19.4, '4e+10', '1e+11', [1.9, -1.8, 0.1])
+net 28: 3, b 9, eights 12: 3+3bar, Y 1/6 + doublet, Y 0 + singlets, Y 1/2 + singlets, Y 1/2 | slopes (5.6, 4.0, 8.0) | eights at the scale of SU(8), exp(-S/b): (5.19, 20.2, '7e+08', '3e+11', [-5.2, 5.1, -2.0]) | at lambda A = exp(-S/8): (5.43, 19.5, '1e+09', '9e+10', [-5.4, 5.4, -2.4])
+net 28: 3, b 9, eights 12: 3+3bar, Y 1/6 + doublet, Y 0 + doublet, Y 0 + doublet, Y 0 | slopes (0.8, 12.0, 8.0) | eights at the scale of SU(8), exp(-S/b): (7.96, 18.5, '4e+09', '1e+12', [8.0, -7.9, 2.3]) | at lambda A = exp(-S/8): (8.79, 17.8, '7e+09', '4e+11', [8.8, -8.7, 2.1])
+net 28: 3, b 9, eights 12: 3+3bar, Y 1/6 + 3+3bar, Y 1/6 | slopes (1.6, 0.0, 16.0) | eights at the scale of SU(8), exp(-S/b): (15.98, 19.0, '2e+09', '7e+11', [5.5, 16.0, -15.9]) | at lambda A = exp(-S/8): (17.3, 18.2, '5e+09', '3e+11', [6.4, 17.3, -17.2])
+## want
+mass of the eights free, two net 28: 3+3bar + doublet : (1.06, 25.7, '2e+06', '9e+14', [-1.1, 1.0, -1.0])
+mass of the eights free, three net 28: 3+3bar + two doublets + singlets : (0.94, 22.5, '3e+08', '3e+13', [-0.1, -0.9, 0.9])
+eights at exp(-S/24), 1/alpha 21: slopes (Y, weak, colour) [7.7, 15.7, 17.9]
+eights at exp(-S/24), 1/alpha 23: slopes (Y, weak, colour) [4.2, 10.8, 12.7]
+eights at exp(-S/24), 1/alpha 25: slopes (Y, weak, colour) [1.2, 6.8, 8.6]
+eights at exp(-S/20), 1/alpha 21: slopes (Y, weak, colour) [6.4, 13.1, 14.9]
+eights at exp(-S/20), 1/alpha 23: slopes (Y, weak, colour) [3.5, 9.0, 10.6]
+eights at exp(-S/20), 1/alpha 25: slopes (Y, weak, colour) [1.0, 5.6, 7.1]
+eights at exp(-S/16), 1/alpha 21: slopes (Y, weak, colour) [5.2, 10.5, 11.9]
+eights at exp(-S/16), 1/alpha 23: slopes (Y, weak, colour) [2.8, 7.2, 8.5]
+eights at exp(-S/16), 1/alpha 25: slopes (Y, weak, colour) [0.8, 4.5, 5.7]
+eights at exp(-S/14), 1/alpha 21: slopes (Y, weak, colour) [4.5, 9.1, 10.4]
+eights at exp(-S/14), 1/alpha 23: slopes (Y, weak, colour) [2.5, 6.3, 7.4]
+eights at exp(-S/14), 1/alpha 25: slopes (Y, weak, colour) [0.7, 3.9, 5.0]
+eights at exp(-S/8), 1/alpha 21: slopes (Y, weak, colour) [2.6, 5.2, 6.0]
+eights at exp(-S/8), 1/alpha 23: slopes (Y, weak, colour) [1.4, 3.6, 4.2]
+eights at exp(-S/8), 1/alpha 25: slopes (Y, weak, colour) [0.4, 2.3, 2.9]
+## balance
+1/alpha 15 asks B / A = 19.3
+1/alpha 20 asks B / A = 55.0
+1/alpha 25 asks B / A = 156.6
+(8,5,4): B / A = 0.43 x^(-1.7) {0.37: (2.3, '1/alpha', 4.9), 0.2: (6.6, '1/alpha', 9.9), 0.1: (21.6, '1/alpha', 15.5), 0.03: (167.3, '1/alpha', 25.3)} | powers of x = 0.37 that B / A = 157 needs beyond 0.43: 5.9

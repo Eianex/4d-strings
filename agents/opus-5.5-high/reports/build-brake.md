@@ -3,6 +3,8 @@
 **Qué es nuevo y qué es comprobación:** conocido, que el freno con un campo de materia aguanta la subida y que el gaugino sale rebajado ([Löwen y Nilles](https://arxiv.org/abs/0802.1137)). Nuevo en este repositorio: las masas exactas con los campos φ y el U(1) anómalo, la regla de neutralidad, el tope de caída, la rebaja que el propio freno fija y la tabla de grupos.
 **Elegido y calculado:** *elegidos*, la energía cero (un ajuste a mano), la ventana de 10⁶ a 10⁸ GeV, K sencillo y los factores de orden uno puestos a 1. *Calculados*, masas, desplazamientos, recta y límites. *Números medidos reproducidos: ninguno.*
 
+> **Corrección (build-lift, 31 de diciembre de 2026):** que Z sea neutro bajo el U(1) anómalo es necesario, no suficiente. Tiene que anularse Σ q |F|² en *todos* los U(1) rotos que sientan nuestras partículas. Ver [build-lift](build-lift.md), sección 5.
+
 # build-brake: una fuerza oculta y una constante, hasta un universo de energía cero
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17611 a R17623, solo propuestas. Un autor, un programa, sin lector. Programa: [build_brake.py](../scripts/build_brake.py). Salida: [build_brake.txt](../data/build_brake.txt) y [build_brake.json](../data/build_brake.json). Viene de `build-su4` (rama `build-planefam` @ 102a3e66).

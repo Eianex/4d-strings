@@ -3,6 +3,8 @@
 **Qué es nuevo y qué es comprobación:** nuevos aquí, los dos filtros sobre 468 cuerdas, la rebaja que se vuelve empujón al romper la SU(6), y el método que resuelve D y F a la vez con todos los campos. Comprobación: los 25 contenidos de dos operaciones salen idénticos con el programa nuevo.
 **Elegido y calculado:** elegidos, la tercera operación, la cuerda, la paridad, el top y el mínimo de 0,05 para cada unión. Calculados, qué campos se apagan, qué fuerzas quedan, el orden de la constante y las masas. *No* calculados, los coeficientes de los acoplos: puestos entre 0,7 y 1,4.
 
+> **Corrección (31 de diciembre, en la pasada `build-sixthree`): el punto guardado de M68 NO es un vacío.** La SU(6) oculta no tiene ocho parejas 6 + 6̄: tiene dos 15, dos 6 y seis 6̄. Los acoplos 15 · 6̄ · 6̄ llevan un signo menos que este programa no ponía. Con los signos buenos no aparece ninguna solución con valores por debajo de 1 en esa combinación de paridad y top. Caen los apartados 4 y 5, los pasos 6 y 7 de la página y R17566, R17567, R17568 y R17570. Siguen en pie las cuentas de los apartados 2 y 3, salvo «8 parejas 6 + 6̄», que debe leerse «índice total 8». El programa corregido es `build_sixthree.py`.
+
 # build-quiet: una cuerda cuya fuerza oculta no lleve materia ligera
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17559 a R17576, solo propuestas. Un autor, un programa, sin lector. Programa: [build_quiet.py](../scripts/build_quiet.py). Salida: [build_quiet.txt](../data/build_quiet.txt). Punto: [build_quiet_point.json](../data/build_quiet_point.json). Listas: `data/build_quiet_hits_*.json`, `build_quiet_filter_*.json` y `build_quiet_types.json`.

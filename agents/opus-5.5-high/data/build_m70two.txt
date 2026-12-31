@@ -1,0 +1,173 @@
+== window
+1/alpha asked by the brake, two copies of ours, rebate P = 1, prefactor 1; then with prefactor 3 and 1/3
+  SU(2) {'1e+06': [18.0, 18.7, 17.3], '1e+07': [16.6, 17.3, 15.9], '1e+08': [15.2, 15.9, 14.5]} ; hidden scale (GeV; over the string) {'1e+06': ['5e+13', '8e-05'], '1e+08': ['2e+14', '4e-04']}
+  SU(3) {'1e+06': [26.3, 27.3, 25.3], '1e+07': [24.1, 25.2, 23.1], '1e+08': [22.0, 23.0, 21.0]} ; hidden scale (GeV; over the string) {'1e+06': ['5e+13', '1e-04'], '1e+08': ['3e+14', '5e-04']}
+  SU(2) with a rebate, gravitino 1e7: {1: 16.6, 0.1: 15.2, 0.01: 13.8, 0.001: 12.4}
+three light families of E6 (three D, two more pairs of doublets at the superpartner scale), nothing else: 1/alpha fixed by hypercharge alone, and the three at that point; one and two loops
+   1e+06 gauginos 3 TeV (13.5, [13.5, 19.4, 17.0]) (13.1, [13.1, 19.0, 16.1]) ; SU(2) asks 18.0
+   1e+06 1/20 (13.7, [13.7, 20.3, 17.9]) (13.3, [13.3, 19.9, 17.1]) ; SU(2) asks 18.0
+     without them, one loop 24.2
+   1e+07 gauginos 3 TeV (15.2, [15.2, 20.9, 18.8]) (15.0, [15.0, 20.6, 18.1]) ; SU(2) asks 16.6
+   1e+07 1/20 (15.6, [15.6, 22.6, 20.4]) (15.3, [15.3, 22.3, 19.8]) ; SU(2) asks 16.6
+     without them, one loop 25.0
+   1e+08 gauginos 3 TeV (17.0, [17.0, 22.5, 20.6]) (16.7, [16.7, 22.2, 20.1]) ; SU(2) asks 15.2
+   1e+08 1/20 (17.4, [17.4, 24.9, 23.0]) (17.3, [17.3, 24.6, 22.5]) ; SU(2) asks 15.2
+     without them, one loop 25.8
+== many 0 30
+couplings 0 fields 127 F 120 terms 388 starts 29 {'late pairs 2, U(1)s 4': 1, 'late pairs 3, U(1)s 2': 4, 'late pairs 3, U(1)s 4': 5, 'late pairs 4, U(1)s 2': 12, 'late pairs 4, U(1)s 4': 5, 'late pairs 5, U(1)s 2': 1, 'no solution': 1}
+measured 8 of 16
+    14.3 [-1.0, -0.6, 1.0] 0.001 {'Q': [0.6, 0.3, 0.1], 'L': [0.0003, 0.0, 0.0], 'octet': [0.1, 0.02], 'triplet': [0.4, 0.4, 0.007]}
+    6.9 [2.8, -2.8, 1.2] 0.09 {'Q': [0.1, 0.007, 0.003], 'L': [0.0002, 0.0, 0.0], 'octet': [0.009, 0.002], 'triplet': [0.07, 0.03, 0.0007]}
+    7.3 [2.8, -2.8, 1.0] 0.4 {'Q': [0.1, 0.03, 0.002], 'L': [2e-05, 0.0, 0.0], 'octet': [0.005, 0.002], 'triplet': [0.2, 0.1, 0.001]}
+    6.4 [4.1, -4.1, 0.1] 0.2 {'Q': [0.1, 0.01, 0.0004], 'L': [0.001, 0.0, 0.0], 'octet': [0.006, 0.004], 'triplet': [0.07, 0.06, 0.0001]}
+    3.9 [4.2, -4.2, -0.9] 0.01 {'Q': [0.06, 0.05, 0.04], 'L': [8e-08, 0.0, 0.0], 'octet': [1e-05, 4e-06], 'triplet': [0.1, 0.08, 6e-06]}
+    6.3 [6.7, -6.7, 2.6] 0.4 {'Q': [0.03, 0.01, 0.0008], 'L': [0.0001, 0.0, 0.0], 'octet': [0.04, 0.03], 'triplet': [0.02, 0.01, 0.0001]}
+    3.0 [3.8, -10.8, -0.3] 0.0004 {'Q': [0.1, 0.06, 7e-05], 'L': [4e-09, 0.0, 0.0], 'octet': [0.0002, 4e-05], 'triplet': [0.0001, 5e-05, 3e-05]}
+    3.0 [-0.9, -23.7, -8.6] 0.02 {'Q': [0.1, 1e-05, 3e-06], 'L': [5e-08, 0.0, 0.0], 'octet': [8e-06, 5e-06], 'triplet': [7e-06, 5e-06, 2e-06]}
+== many 1 30
+couplings 1 fields 127 F 120 terms 388 starts 30 {'late pairs 1, U(1)s 4': 1, 'late pairs 2, U(1)s 4': 3, 'late pairs 3, U(1)s 2': 1, 'late pairs 3, U(1)s 4': 4, 'late pairs 4, U(1)s 2': 10, 'late pairs 4, U(1)s 3': 1, 'late pairs 4, U(1)s 4': 8, 'no solution': 2}
+measured 8 of 11
+    12.0 [0.6, -0.6, 0.6] 0.09 {'Q': [0.2, 0.06, 0.01], 'L': [0.001, 0.0, 0.0], 'octet': [0.06, 0.03], 'triplet': [0.3, 0.2, 0.03]}
+    8.3 [2.0, -3.6, 3.6] 0.3 {'Q': [0.07, 0.01, 0.001], 'L': [5e-05, 0.0, 0.0], 'octet': [0.4, 0.1], 'triplet': [0.08, 0.05, 0.002]}
+    3.0 [3.0, -9.0, 0.2] 0.08 {'Q': [0.08, 0.0009, 0.0004], 'L': [5e-06, 0.0, 0.0], 'octet': [0.0009, 0.0002], 'triplet': [0.0004, 0.0002, 0.0002]}
+    3.0 [1.3, -13.7, -9.9] 0.008 {'Q': [0.04, 0.01, 2e-06], 'L': [2e-09, 0.0, 0.0], 'octet': [5e-07, 3e-08], 'triplet': [0.1, 0.1, 2e-07]}
+    3.0 [1.7, -13.4, -8.1] 0.01 {'Q': [0.06, 0.01, 2e-06], 'L': [5e-09, 0.0, 0.0], 'octet': [7e-07, 4e-07], 'triplet': [0.1, 0.08, 4e-08]}
+    3.0 [0.6, -15.6, -10.1] 0.001 {'Q': [0.1, 1e-05, 1e-06], 'L': [8e-07, 0.0, 0.0], 'octet': [6e-06, 5e-07], 'triplet': [0.1, 0.1, 9e-06]}
+    3.0 [0.4, -16.1, -5.8] 0.01 {'Q': [0.07, 0.0009, 2e-05], 'L': [3e-10, 0.0, 0.0], 'octet': [2e-05, 4e-06], 'triplet': [0.002, 0.001, 2e-05]}
+    3.0 [0.6, -16.8, -5.6] 0.02 {'Q': [0.02, 0.001, 9e-06], 'L': [5e-11, 0.0, 0.0], 'octet': [8e-06, 5e-06], 'triplet': [0.02, 0.01, 5e-06]}
+== hidden 0 3,1 7
+0 3 1/alpha 14.3 missing [-1.0, -0.6, 1.0] | hidden ['2e+00', '2e+00', '2e+00', '1e+00', '1e+00', '9e-01', '8e-01', '6e-01', '6e-01', '1e-03'] late ['3e-01', '2e-01', '5e-02', '6e-03'] P 9e-05 | gravitino at that 1/alpha 4e+04 hidden scale over the string 3e-05 seconds 1
+1 7 1/alpha 12.0 missing [0.6, -0.6, 0.6] | hidden ['2e+00', '2e+00', '1e+00', '1e+00', '1e+00', '9e-01', '6e-01', '4e-01', '4e-01', '9e-02'] late ['2e-01', '6e-02', '3e-02', '7e-03'] P 2e-04 | gravitino at that 1/alpha 4e+06 hidden scale over the string 1e-04 seconds 2
+== same 0 3,1 7
+0 3 mass coefficients 4 gauginos 1/20 P 9e-05 | gravitino = superpartners 9.2e+05 GeV, 1/alpha 12.4 missing [-1.4, 0.4, 1.4] spread 2.8 | lightest hidden over the hidden scale 84.5
+0 3 mass coefficients 4 gauginos 3 TeV P 9e-05 | gravitino = superpartners 1.3e+06 GeV, 1/alpha 12.2 missing [-1.1, 0.1, 1.1] spread 2.2 | lightest hidden over the hidden scale 76.1
+0 3 mass coefficients 5 gauginos 1/20 P 9e-05 | gravitino = superpartners 9.0e+05 GeV, 1/alpha 12.4 missing [-1.3, 0.3, 1.3] spread 2.6 | lightest hidden over the hidden scale 84.5
+0 3 mass coefficients 5 gauginos 3 TeV P 9e-05 | gravitino = superpartners 1.3e+06 GeV, 1/alpha 12.2 missing [-1.0, -0.1, 1.0] spread 2.0 | lightest hidden over the hidden scale 76.1
+1 7 mass coefficients 4 gauginos 1/20 P 2e-04 | gravitino = superpartners 4.4e+06 GeV, 1/alpha 11.9 missing [-0.4, -0.5, 0.5] spread 1.0 | lightest hidden over the hidden scale 63.1
+1 7 mass coefficients 4 gauginos 3 TeV P 2e-04 | gravitino = superpartners 1.1e+07 GeV, 1/alpha 11.4 missing [0.5, -0.5, 0.5] spread 1.0 | lightest hidden over the hidden scale 48.5
+1 7 mass coefficients 5 gauginos 1/20 P 2e-04 | gravitino = superpartners 4.6e+06 GeV, 1/alpha 11.9 missing [-0.5, -0.8, 0.8] spread 1.6 | lightest hidden over the hidden scale 63.1
+1 7 mass coefficients 5 gauginos 3 TeV P 2e-04 | gravitino = superpartners 1.1e+07 GeV, 1/alpha 11.3 missing [0.3, -0.9, 0.9] spread 1.8 | lightest hidden over the hidden scale 46.1
+== flow 1 7 25 moved
+1 7 fields on 114 ; free real directions of D = F = 0 69 besides 15 turns of phase
+   change per unit of value along the steepest free direction: 1/alpha of the three forces [6.4, 14.7, 5.9] ; powers of ten of the lightest mass {'L': (0.012423, 10.2), 'triplet': (0.03043, 2.2), 'octet': (0.028853, 2.4), 'Q': (0.009454, 3.4), 'e': (0.067509, 2.1)}
+   step 0 1/alpha 12.6 missing [-0.5, -0.5, 0.5] spread 1.0
+   best: 1/alpha 12.3 missing [-0.0, 0.1, -0.1] spread 0.2 distance walked 0.18 largest value 0.8 {'Q': [2.0, 1.0, 0.8, 0.2, 0.05, 0.01], 'd': [2.0, 1.0, 0.7, 0.2, 0.09, 0.02, 0.0, 0.0, 0.0], 'L': [1.0, 1.0, 1.0, 1.0, 0.8, 0.4, 0.1, 0.1, 0.1, 0.07, 0.03, 0.02, 0.002, 0.0, 0.0], 'boson L': [2.0, 0.3], 'e': [1.0, 0.07], 'boson e': [0.4], 'octet': [0.03, 0.009], 'boson octet': [2.0], 'triplet': [1.0, 1.0, 0.3, 0.1, 0.03], 'boson triplet': [2.0]} miss of D and F 1e-15
+== flow 0 3 25 moved
+0 3 fields on 96 ; free real directions of D = F = 0 53 besides 15 turns of phase
+   change per unit of value along the steepest free direction: 1/alpha of the three forces [2.1, 5.8, 3.8] ; powers of ten of the lightest mass {'L': (0.003045, 3.0), 'triplet': (0.006677, 2.7), 'octet': (0.024027, 2.9), 'Q': (0.140291, 1.0), 'e': (0.464209, 0.3)}
+   step 0 1/alpha 14.4 missing [-1.6, 0.1, 1.6] spread 3.2
+   lost 1.832023406936334e-08
+   best: 1/alpha 14.2 missing [-1.4, 0.2, 1.4] spread 2.8 distance walked 0.1 largest value 0.79 {'Q': [2.0, 1.0, 1.0, 0.6, 0.3, 0.1], 'd': [2.0, 1.0, 1.0, 0.6, 0.4, 0.2, 0.0, 0.0, 0.0], 'L': [1.0, 1.0, 0.9, 0.9, 0.7, 0.4, 0.3, 0.3, 0.3, 0.2, 0.01, 0.003, 0.0003, 0.0, 0.0], 'boson L': [1.0, 1.0], 'e': [0.9, 0.5], 'boson e': [0.8], 'octet': [0.1, 0.01], 'boson octet': [2.0], 'triplet': [1.0, 0.6, 0.4, 0.4, 0.005], 'boson triplet': [1.0]} miss of D and F 6e-16
+== same 1 7 moved 4
+1 7 moved mass coefficients 4 gauginos 1/20 P 3e-04 | gravitino = superpartners 5.7e+06 GeV, 1/alpha 11.8 missing [-0.0, 0.1, -0.1] spread 0.2 | lightest hidden over the hidden scale 92.1
+1 7 moved mass coefficients 4 gauginos 3 TeV P 3e-04 | gravitino = superpartners 1.1e+07 GeV, 1/alpha 11.5 missing [0.5, -0.4, -0.5] spread 1.0 | lightest hidden over the hidden scale 78.7
+== exotic
+   404:w021k2 first order with (Dc, D): [('407:w021k2/2', '14:U0/2'), ('461:wtt000k2/2', '112:t021k0/2')] (Hd, Hu): []
+   431:wt120k2 first order with (Dc, D): [('407:w021k2/2', '184:t102k0/2'), ('434:wt120k2/2', '13:U2/2')] (Hd, Hu): []
+   458:wtt000k2 first order with (Dc, D): [('434:wt120k2/2', '148:t210k0/2'), ('461:wtt000k2/2', '12:U1/2')] (Hd, Hu): []
+   396:w021k2 first order with (D, d): [('14:U0/2', '398:w021k2/2'), ('112:t021k0/2', '452:wtt000k2/2')] (L, Hu): []
+   423:wt120k2 first order with (D, d): [('13:U2/2', '425:wt120k2/2'), ('184:t102k0/2', '398:w021k2/2')] (L, Hu): []
+   450:wtt000k2 first order with (D, d): [('12:U1/2', '452:wtt000k2/2'), ('148:t210k0/2', '425:wt120k2/2')] (L, Hu): []
+roots that every value leaves 8 = 6 + 2 of ours + 2 of SU(2): False
+== proton 50
+U(1)s left 2 ; S {'404:w021k2': (0.882, 0.0), '431:wt120k2': (0.882, 0.0), '458:wtt000k2': (0.882, 0.0)} ; neutrinos {'396:w021k2': (-0.252, 0.845), '423:wt120k2': (-0.252, 0.845), '450:wtt000k2': (-0.252, 0.845)}
+light Dc ['407:w021k2/2', '434:wt120k2/2', '461:wtt000k2/2'] Hd ['403:w021k2/2', '430:wt120k2/2', '457:wtt000k2/2'] Hu ['405:w021k2/2', '432:wt120k2/2', '459:wtt000k2/2']
+    QQQL set {'charge': 1415}
+    QQQL +S {'charge': 1415}
+    QQQL +S+neutrinos {'charge': 1415}
+    uude set {'charge': 30}
+    uude +S {'charge': 30}
+    uude +S+neutrinos {'charge': 30}
+    udd set {'charge': 10}
+    udd +S {'charge': 10}
+    udd +S+neutrinos {'charge': 10}
+    QLd set {'charge': 311}
+    QLd +S {'charge': 311}
+    QLd +S+neutrinos {'charge': 311}
+    LLe set {'charge': 340}
+    LLe +S {'charge': 340}
+    LLe +S+neutrinos {'charge': 340}
+    Cud set {'charge': 10}
+    Cud +S {'charge': 10}
+    Cud +S+neutrinos {'charge': 10}
+    CQL set {'charge': 311}
+    CQL +S {'charge': 311}
+    CQL +S+neutrinos {'charge': 311}
+    DQQ set {'charge': 209}
+    DQQ +S {'charge': 209}
+    DQQ +S+neutrinos {'charge': 209}
+    Due set {'6': 25, '3': 35, '0': 1}
+    Due +S {'6': 25, '3': 35, '0': 1}
+    Due +S+neutrinos {'6': 25, '3': 35, '0': 1}
+    Dd set {'charge': 24}
+    Dd +S {'charge': 24}
+    Dd +S+neutrinos {'4': 17, '1': 3, '7': 4}
+    LH set {'charge': 46}
+    LH +S {'charge': 46}
+    LH +S+neutrinos {'4': 13, '7': 33}
+    hH set {'charge': 6}
+    hH +S {'4': 6}
+    hH +S+neutrinos {'4': 6}
+    DC set {'charge': 24}
+    DC +S {'4': 17, '1': 3, '7': 4}
+    DC +S+neutrinos {'4': 17, '1': 3, '7': 4}
+== singlets
+1 7 light D 3 ; weight on each D {'12:U1/2': 0.79, '13:U2/2': 0.03, '14:U0/2': 0.78, '112:t021k0/2': 0.11, '148:t210k0/2': 0.11, '184:t102k0/2': 0.97, '381:w000k2': 0.0, '444:wt210k2': 0.0, '471:wtt201k2': 0.2}
+   charges S {(0.882, 0.0)} neutrinos {(-0.252, 0.845)} ; sum of charges squared over the light fields [[13.19, -1.53], [-1.53, 14.14]]
+   start 0.7 x ours: mass^2 at the bottom (universal 1): S [-0.42, -0.15, 0.14] neutrinos [-0.34, -0.12, 0.04] D [0.09, 0.27, 0.36] Dc [0.33, 0.6, 0.93] d [0.33, 0.59, 0.94] ; ours [0.51, 0.72, 1.03] new [0.41, 0.45]
+      both on ; values (S, neutrino) over m [1.86, 1.81] ; new forces [0.86, 1.09] ; D [2.353, 1.368, 0.392]
+   start 1 x ours: mass^2 at the bottom (universal 1): S [-0.39, -0.34, 0.09] neutrinos [-0.49, -0.3, -0.12] D [0.06, 0.2, 0.24] Dc [0.27, 0.59, 0.93] d [0.23, 0.55, 0.92] ; ours [0.51, 0.72, 1.03] new [0.41, 0.45]
+      both on ; values (S, neutrino) over m [1.86, 2.1] ; new forces [0.93, 1.17] ; D [2.451, 1.493, 1.028]
+   start 1.41 x ours: mass^2 at the bottom (universal 1): S [-0.47, -0.23, -0.18] neutrinos [-0.47, -0.41, -0.07] D [0.02, 0.18, 0.2] Dc [0.24, 0.57, 0.9] d [0.23, 0.53, 0.93] ; ours [0.51, 0.72, 1.03] new [0.41, 0.45]
+      both on ; values (S, neutrino) over m [1.99, 2.09] ; new forces [0.97, 1.2] ; D [2.599, 1.601, 0.832]
+== left
+M70 with hidden SU(2): (roots, carries our charges): number {(6, True): 1}
+   fields charged under it 54 without our charges ['396:w021k2', '404:w021k2', '423:wt120k2', '431:wt120k2', '450:wtt000k2', '458:wtt000k2'] ; weights of those {(0.408, 0.707), (0.408, -0.707)} ; charge under our hypercharge of its bosons (6 = one unit) [0, 6, -6, 6, -6, 0]
+   can D = 0 switch any of them on, with every neutral field and every parity? False
+content 0 hidden SU(3) kept, every neutral field: 105 {} | everything free: 213 {}
+content 1 hidden SU(3) kept, every neutral field: 0 {(6, True): 6, (6, False): 1} | everything free: 141 {}
+content 2 hidden SU(3) kept, every neutral field: 0 {(6, True): 6, (6, False): 1} | everything free: 141 {}
+content 3 hidden SU(3) kept, every neutral field: 93 {(6, True): 1} | everything free: 201 {(6, True): 1}
+content 4 hidden SU(3) kept, every neutral field: 81 {(6, True): 2} | everything free: 189 {(6, True): 2}
+content 5 hidden SU(3) kept, every neutral field: 0 {(6, True): 6, (6, False): 1} | everything free: 147 {}
+== before
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M69 53-5 0 0 {(2, True): 1}
+M69 53-5 1 0 {(2, True): 1}
+M69 53-5 2 0 {(2, True): 1}
+M69 53-5 3 0 {(6, True): 1}
+M69 53-5 0 1 {(6, True): 1}
+M69 53-5 1 1 {(2, True): 1}
+M69 53-5 2 1 {(2, True): 1}
+M69 53-5 3 1 {(6, True): 1}
+M68 {}
+== two
+content 0 root of SU(6) neutral 141 on 141 kinds of join 2 left {} extra U(1)s 0
+content 0 first whole SU(2) neutral 183 on 180 kinds of join 2 left {(6, True): 1} extra U(1)s 3
+content 0 second whole SU(2) neutral 201 on 198 kinds of join 2 left {} extra U(1)s 1
+content 1 root of SU(6) neutral 105 on 0 kinds of join 0 left - extra U(1)s -
+content 1 first whole SU(2) neutral 111 on 108 kinds of join 2 left {(6, True): 1} extra U(1)s 3
+content 1 second whole SU(2) neutral 129 on 126 kinds of join 2 left {} extra U(1)s 1
+content 2 root of SU(6) neutral 105 on 0 kinds of join 0 left - extra U(1)s -
+content 2 first whole SU(2) neutral 117 on 108 kinds of join 2 left {(6, True): 1} extra U(1)s 3
+content 2 second whole SU(2) neutral 123 on 120 kinds of join 2 left {} extra U(1)s 1
+content 3 root of SU(6) neutral 135 on 129 kinds of join 2 left {(6, True): 1} extra U(1)s 2
+content 3 first whole SU(2) neutral 201 on 201 kinds of join 2 left {} extra U(1)s 1
+content 3 second whole SU(2) neutral 195 on 189 kinds of join 2 left {(6, True): 1} extra U(1)s 3
+content 4 root of SU(6) neutral 123 on 117 kinds of join 2 left {(6, True): 2} extra U(1)s 4
+content 4 first whole SU(2) neutral 189 on 189 kinds of join 2 left {(6, True): 1} extra U(1)s 3
+content 4 second whole SU(2) neutral 195 on 189 kinds of join 2 left {(6, True): 1} extra U(1)s 3
+content 5 root of SU(6) neutral 111 on 0 kinds of join 0 left - extra U(1)s -
+content 5 first whole SU(2) neutral 117 on 111 kinds of join 2 left {} extra U(1)s 1
+content 5 second whole SU(2) neutral 111 on 99 kinds of join 2 left {(6, True): 1} extra U(1)s 3
+== hyper
+   1/alpha 12.0, broken at 1e+06 GeV: hypercharge misses by 31.4 more
+   1/alpha 12.0, broken at 1e+07 GeV: hypercharge misses by 28.7 more
+   1/alpha 12.0, broken at 1e+08 GeV: hypercharge misses by 26.1 more
+   1/alpha 12.0, broken at 1e+12 GeV: hypercharge misses by 15.5 more
+   broken above 0.42 of the string for a miss of one unit
+   1/alpha 15.0, broken at 1e+06 GeV: hypercharge misses by 31.2 more
+   1/alpha 15.0, broken at 1e+07 GeV: hypercharge misses by 28.6 more
+   1/alpha 15.0, broken at 1e+08 GeV: hypercharge misses by 25.9 more
+   1/alpha 15.0, broken at 1e+12 GeV: hypercharge misses by 15.4 more
+   broken above 0.42 of the string for a miss of one unit

@@ -4,6 +4,8 @@
 
 # build-trio: una tercera operación que respeta los dos tríos
 
+> **Corrección (build-m70two, 31 de diciembre de 2026):** las dos U(1) que aquí quedan "de más" en M70 son parte de una SU(3) entera, con bosones de hipercarga uno. D = 0 impide romperla en cualquier vacío. El hipercargado de las tablas de este informe la omite: a 10⁷ GeV faltan 28,7 unidades más. *M70 queda cerrado.* La idea de R17640 se retira para M70. Ver [build-m70two](build-m70two.md).
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17632 a R17640, solo propuestas. Un autor, un programa, sin lector. Programa: [build_trio.py](../scripts/build_trio.py). Salida de todas las órdenes: [build_trio.txt](../data/build_trio.txt). Cuerdas: [build_trio_strings_0.json](../data/build_trio_strings_0.json). Puntos de vacío: [build_trio_points.json](../data/build_trio_points.json).
 
 **Elegido:** M65 como madre, el orden tres, la cuerda, la paridad, el top, el conjunto de campos encendidos y el tope de 0,8 para sus valores. **Calculado:** el contenido, las fuerzas que quedan, qué parejas pesan y con cuántos valores. **No calculado:** los coeficientes de los acoplos. Se sortean entre 0,7 y 1,4, uno por producto invariante, y se ha hecho dos veces. Las cuatro dimensiones y las seis coordenadas compactas están puestas de antemano.

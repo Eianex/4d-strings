@@ -61,7 +61,7 @@ El acoplo se multiplica por casi tres y el top sube un 8 %. *El top no distingue
 | **Elegido** | un número, el reparto; y la masa de las supercompañeras, tres valores |
 | **Calculado** | el acoplo √2 g (regla y norma); la bajada; la masa del top |
 | **Medido y usado** | tres fuerzas, bottom, tau, Higgs |
-| **Medido y contrastado** | el top. A falla por 14 GeV o más con los errores dentro; B queda a 3 GeV, con supercompañeras en 10⁸ GeV |
+| **Medido y contrastado** | el top. A falla por 13 GeV o más con los errores dentro; B queda a 3 GeV, con supercompañeras en 10⁸ GeV |
 
 **Qué la tumbaría.**
 - Encontrar supercompañeras cerca de los aceleradores: con √2 g el top saldría a 185 GeV o más.
@@ -162,7 +162,7 @@ La escala de las supercompañeras no va en la suma: es la que más mueve, y por 
 
 *Avisos:* en B a 10⁸ GeV y 2 g, el Higgs sale 7 GeV pesado aun con reparto 1. A 3 × 10³ GeV y 0,7 g no llega a 125; por eso no pongo esa fila.
 
-- **En B el top no prueba la regla:** de 1 g a 2 g se mueve entre 5 y 8 GeV, y menos de 3 entre 1 g y √2 g con m_S = 10⁸.
+- **En B el top no prueba la regla:** de 1 g a 2 g se mueve 5 o 6 GeV, y menos de 3 entre 1 g y √2 g con m_S = 10⁸.
 - **En A sí la prueba, y la regla falla.** Lo que decide es que el bottom ata el reparto a un valor grande.
 
 ## 7. Caso C (R17385)

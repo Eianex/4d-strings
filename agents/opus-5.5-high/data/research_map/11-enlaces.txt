@@ -870,3 +870,12 @@
 ~trasoctete|m65|sus octetos ligeros podrían ayudar
 ~trasoctete|m69|el octeto sale demasiado ligero
 ~m69|traspesar|parejas ligeras que gastan 25 a 33 unidades
+~m70|m65|una operación más sobre esta cuerda
+~trastrios|m70|los dos tríos quedan enteros
+~trasclases|m65|aquí las familias y los tríos usan el mismo tres
+~d19|traspesar|dobletes de media carga con cuatro campos
+~trasblanco|d19|por contenido acierta; con sus masas, no
+~trasfuente|m67|la constante de 12 campos cae
+~trasfuente|m69|constante falsa al cortar en cinco campos
+~trascoste|trasgrupo|cada fuerza oculta acepta un gasto
+~trascoste|m65|se cuenta antes de resolver

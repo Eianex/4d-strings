@@ -1,4 +1,4 @@
-**Decisión en 4D que cambia: la pareja 18 + 6 cae. Con eso, el paso 1 por choques deja solo 24 + 24, 24 + 12 y 12 + 12, sin la premisa «una superficie para todos los observadores». Cambia una premisa por otras; no sale gratis.**
+**Decisión en 4D que cambia: el color no quita la pareja 18 + 6. La quitan los choques de gravitones, si se añaden dos premisas: lazo completo y tirón igual de todo giro. Con ellas, el paso 1 por choques deja solo 24 + 24, 24 + 12 y 12 + 12. No sale gratis.**
 
 - **Eslabón de la ley:** paso 1, por qué los lados son de 24 y de 12.
 - **Impuesto:** cuerda cerrada y débil, unión en un punto, un lazo con solo bosones y fermiones en la superficie, y que la gravedad tire del giro igual en toda la cuerda.
@@ -11,7 +11,7 @@
 
 **La pregunta.** Tras los choques, el lazo y la luz, quedaba viva una pareja de lados además de las nuestras: sitio 18 y sitio 6, con costes 3/4 y 1/4. ¿La quita el color?
 
-**Respuesta corta.** *Cae, pero no por el color: la quita la gravedad.*
+**Respuesta corta.** *El color, no. La gravedad, sí, con dos premisas más.*
 
 **Paso 1. Cuánto gira cada mitad del gravitón.** La gravedad tira de cualquier giro con la misma fuerza. Eso obliga a una regla sencilla:
 

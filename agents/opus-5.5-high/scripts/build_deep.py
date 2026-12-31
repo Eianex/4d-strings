@@ -444,15 +444,15 @@ def content(seconds="100"):
 # ---------------------------------------------------------------- masses
 def matrix(st, on, T):
     """pairs of fermions joined at first order by the scalars that are on, with free sizes"""
-    f, keys, ons, pr, rng = st.f, collections.defaultdict(list), set(map(int, on)), {}, np.random.default_rng(1)
+    keys, ons, pr, rng, val = collections.defaultdict(list), set(map(int, on)), {}, np.random.default_rng(1), {}
     for i, x in enumerate(T.rf.tolist()):
         keys[tuple(x)].append(i)
     for c in sorted(ons):
         for z in (1, -1):
             for i, x in enumerate(T.rf):
                 for j in keys.get(tuple((-z * T.rb[c] - x).tolist()), []):
-                    if i <= j and (i, j) not in pr and any(y in ons for y in T.mass(i, j)):
-                        pr[i, j] = rng.normal(size=(f.m[i], f.m[j]))
+                    if i <= j and (i, j) not in pr and (M := T.block(i, j, ons, rng, val)) is not None:
+                        pr[i, j] = M
     return pr
 
 

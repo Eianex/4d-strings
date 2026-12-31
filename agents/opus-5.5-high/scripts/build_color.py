@@ -159,6 +159,7 @@ def ranks(st, on, I, J, pr, hf, hb):
                 return True
         return False
     a, b = (np.repeat(L, st.f.m[L]) for L in (np.array(I), np.array(J)))
+    ca, cb = (np.concatenate([np.arange(st.f.m[i]) for i in L]) for L in (a[np.r_[True, a[1:] != a[:-1]]], b[np.r_[True, b[1:] != b[:-1]]]))
     out, M = [], np.zeros((len(a), len(b)))
     for order in (1, 3):
         good = {}
@@ -167,7 +168,9 @@ def ranks(st, on, I, J, pr, hf, hb):
                 good[i, j] = ((i, j) in pr or (j, i) in pr) if order == 1 else three(i, j)
         for x, i in enumerate(a):
             for y, j in enumerate(b):
-                if good.get((i, j)):
+                if order == 1 and good.get((i, j)):                      # the copies are in the matrices of build_deep.matrix
+                    M[x, y] = pr[i, j][ca[x], cb[y]] if (i, j) in pr else pr[j, i][cb[y], ca[x]]
+                elif good.get((i, j)):
                     M[x, y] = rng.normal()
         out.append(int(np.linalg.matrix_rank(M)))
     return len(a), *out

@@ -11619,9 +11619,47 @@ Informes `build-lepton`, `build-m72vac`, `build-fewloose`, `build-turn123`, `bui
 - SU(3)³ con seis dobletes y supercompañeras en M₃: 0,42 en 7 · 10¹³ GeV (R18140); los tres pares de Higgs, elegidos. Con tres 27 y ninguna opuesta, M₃ = m (R18141, *heuristic*); SO(8) da 7 · 10⁴ GeV como mucho (R18144). *En reserva.*
 - El intercambio de las tres SU(3) une tres cuerdas; no es simetría de una (R18142).
 
+## 679. Seis entre dos con SU(8); una regla de orden tres que viene del giro; el puente; orden seis = 3 × 2 (R18081 a R18262)
+
+Informes `build-twosizes`, `build-four27`, `build-colour`, `build-six2`, `build-eights2`, `build-rule3`, `build-unit`, `build-light25`, `build-bridge` y `build-six`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. F = 0 sin resolver en todas. La ley sigue congelada.* Mismas cuentas que en la sección 678; m = escala de las supercompañeras, cerca de 10¹⁰ GeV.
+
+**1. Seis entre dos.** Giro (1, 2, 3)/6 y una línea de orden dos. El corte E₇ → SU(8) × U(1) tiene norma entera y la parte visible queda libre (R18161). Un bloque de diez guarda Q, o guarda u y e; cada Higgs sin girar tiene un Q u H y pierde su triplete (R18162).
+
+- Tres clases con seis familias y E₇ oculta entera; una cuerda de cada una da 12, 48 y 48 (R18163). En las 108, media carga = número impar de ochos (R18164).
+- (8, 5, 4): 384 campos, 25 parejas de más fuera de los ochos, un top; con D = 0 quedan solo nuestras fuerzas, SO(8) y SU(8) (R18165). Paridad exacta con 24 neutros pares (R18166). Prohíbe 28̄·8·8 y permite su cuadrado, y el freno pasa de tamaño 6 a 5 (R18167, R18168). Fallo **6,4** (R18170).
+- (3, 5, 5, 1): los ochos llevan color y fuerza débil; 0,7 *sin paridad* y a x = 0,74 (R18171).
+- Un 28 por cada 56, y siempre un número impar de 56 (R18173, R18174). Con los ochos en su sitio y nada más: 4,6 sin ellos, 2,0 con dos 28 y 1,6 con tres (R18175).
+- Tamaños 5 y 6: S = 30 ln(6B ÷ 5A). 1/α = 25 pide B/A = 157; (8, 5, 4) da 2,3, es decir 1/α ≈ 5 (R18179, R18169, *heuristic*).
+
+**2. Regla de orden tres.** W lleva 2 módulo 3 (R18202; es menos el determinante del giro en cada bloque, R18183). Masa permitida si la suma es 2; una pareja de suma 0 pesa m.
+
+- (8, 5, 4), catorce valores, D = 0: sin masa a todo orden en W justo dos Q, tres d y el par de Higgs (R18203); **0,45 a 0,72** (R18204). De 432 contenidos en m, tres pasan (R18200). *154 resultados y 1 % de contenidos buenos: se esperaba algún acierto por azar.*
+- Dos quarks de carga 2/3 sin masa a todo orden (R18205); ninguna regla de orden tres da las nueve masas (R18206). (13, 5, 5): nada baja de 1 (R18208).
+- Con anomalías iguales, nueve masas y H protegido, b₂ − b₃ ≡ 2 mod 3; las fuerzas piden 3. De 2520 contenidos, ninguno cumple las dos cosas (R18181, R18182). El giro (1, 1, 2)/6 sobre E₆ no puede tener la regla (R18183).
+
+**3. El puente.** Un neutro S de número 1 cerca de m mezcla los Q ligeros (2) con los nuevos (1) y abre el rango tres (R18209, R18210). S H_u H_d está prohibido; S² da v²/M (R18212). El top a primer orden era de los Q nuevos (R18211, *corrige `build-light25`*).
+
+- u d d está permitido con cuatro valores y el puente abre Q L d sin ninguno (R18214): unos 9 órdenes por encima de la cota, estimación.
+- Segundo juego, con paridad exacta: 0,83 a 0,92 (R18215); sus tripletes ligeros son pares y se unen a Q Q y a Q L (R18216). *Los tripletes en m tienen que ser impares.*
+
+**4. Orden seis.** W = 2, materia 1, H 0, parejas nuevas 1 y 5, un d de número 5, puente S = 4 (R18217). Cierra con 2 Q, 4 d y 1 doblete. Prohíbe μ, u d d, Q L d y L L e, y Q Q Q L sin el puente (R18218). La parte de paridad de la anomalía se cumple siempre (R18219).
+
+- (8, 5, 4): 88 juegos con regla de orden seis; ninguno da ese contenido (R18250). Q̄ impares: una en (8, 5, 4) y ninguna en (13, 5, 5) (R18251). *Las dos, cerradas como universo.*
+- Hace falta dos dieces opuestos impares y cinco cincos opuestos impares (R18252, *heuristic*).
+- *Retirado:* la unidad de más del color (R18184, R18185). La fuerza visible era una SO(10) entera; con todo el bloque la anomalía es igual en diez cuerdas (R18188). SO(10) se come dos parejas Q y una d: Q̄ libres 3 − 2 = 1, en los 96 lugares (R18260). Con una Q en m, 1,9 o más, y 0,57 con puente (R18261). R18262 sustituye a R18186. Madres E₆ de (1, 2, 3)/6, *apartadas*.
+
+**5. Lo demás.**
+
+- SU(3)³ → nosotros pide *dos* opuestas; con una queda SU(2)_R × U(1) (R18146). Fallo 0,99 y 0,66 con dos (R18148). De 729 líneas, 30 cuerdas con tres 27 limpios y ninguna con opuesta (R18149); lo mismo en las ocho madres miradas (R18180). *En reserva.*
+- (10, 21, 37): cuatro tripletes pares prohibidos a todo orden, 0,85, y el protón cae (R18152, R18153, R18155). Tres impares sin masa (R18159), con dos dobletes de más: 2,75 (R18190), y 28·8̄·8̄ prohibido para dos parejas (R18191). Ninguna SU(6) × SU(2) de las 94 llega a nosotros con campos pares (R18157). *Abierta.*
+- Dos tamaños: x = (m/M)^(1/(n−2)) (R18081). (29, 90, 254, 0, 445) y M72, búsqueda completa, nada bajo 0,5 (R18082, R18083): la primera, *apartada*. (69, 31, 24, 2, 3) pasa de 3,8 a 0,76 (R18085); sigue descartada por el protón.
+- (49, 29, 5) y (16, 47, 5) sí tienen paridad exacta; 4,1 y 3,7 (R18172, *sustituye a R18139*).
+
 ## Siguiente paso
 
-**Lo primero.** El color de (10, 21, 37) (sección 678, punto 2). *Pregunta exacta:* con x entre 0,20 y 1 y una paridad de materia exacta, ¿qué parejas de más de esa cuerda, o de las 58 de la lista sin contar, bajan 1/α del color de 30,4 hasta quedar a menos de 1 de las otras tres, sin dejar ligero el triplete de (6, 1, 1)? En marcha y sin conclusiones aquí: `build-twosizes`, `build-six2` y `build-colour`; en cola, `build-four27` (cuatro 27 y una opuesta). *Antes de cualquier cuerda:* un solo x para lo pesado y lo ligero, contado con la regla de momento derecho plano a plano (R18096). *En reserva:* las tres SU(3) iguales. *Apartadas:* M74, (10, 15, 52) y (29, 90, 254, 0, 445), con su fuerza de leptones guardada como pieza. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** Una cuerda para la regla de orden seis (sección 679, punto 4). *Pregunta exacta:* entre todas las cuerdas de tres familias ya guardadas, ¿cuáles traen, con una paridad de materia exacta, dos Q̄ impares libres o más y al menos tres o cuatro d̄ impares, una vez descontadas las que se come una fuerza al romperse? Se lee en la lista de campos, antes de buscar valores: Q̄ en total, cuatro si la fuerza visible es SO(10), tres si es SU(5) volteada, dos si ya están separadas. Después, la regla de orden seis y el puente. En marcha y sin conclusiones aquí: `build-odd3`, `build-anti` y `build-nolock`. *Por mirar otra vez:* (46, 56, 5). *Abierta:* (10, 21, 37). *En reserva:* las tres SU(3) iguales, sin cuerda. *Cerradas o apartadas:* (8, 5, 4), (13, 5, 5), las madres E₆ de (1, 2, 3)/6 y (29, 90, 254, 0, 445). La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (31 de diciembre, vigésima sexta entrada): **Lo primero.** El color de (10, 21, 37) (sección 678, punto 2). *Pregunta exacta:* con x entre 0,20 y 1 y una paridad de materia exacta, ¿qué parejas de más de esa cuerda, o de las 58 de la lista sin contar, bajan 1/α del color de 30,4 hasta quedar a menos de 1 de las otras tres, sin dejar ligero el triplete de (6, 1, 1)? En marcha y sin conclusiones aquí: `build-twosizes`, `build-six2` y `build-colour`; en cola, `build-four27` (cuatro 27 y una opuesta). *Antes de cualquier cuerda:* un solo x para lo pesado y lo ligero, contado con la regla de momento derecho plano a plano (R18096). *En reserva:* las tres SU(3) iguales. *Apartadas:* M74, (10, 15, 52) y (29, 90, 254, 0, 445), con su fuerza de leptones guardada como pieza. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 679: tres tripletes impares pueden quedar ligeros, pero vienen con dos dobletes de más y las fuerzas fallan por 2,75.)*
 
 Anteriores (31 de diciembre, vigésima quinta entrada): **Lo primero.** La fuerza de leptones de (29, 90, 254, 0, 445) (sección 677, punto 4). *Pregunta exacta:* si la rompe un neutrino derecho a una escala v baja, ¿pueden pesar más de 1000 GeV los dos dobletes de carga eléctrica 1/2 con carga −3/2, sin que Q L d pase del límite del protón? Es lo que mira `build-lepton`. En marcha también `build-m72vac` (un punto de M72 con H_d 76 y los signos de F = 0 en el programa) y `build-turn123` (el giro (1, 2, 3)/6). *Antes de cualquier cuerda:* quién es la copia sola, qué H_d acompaña al del top, y si las parejas de carga 1/2 y las que deben quedar ligeras aceptan un mismo x. *En reserva o apartado:* M1 con este freno, M72 hasta tener una regla de orden cuatro o mayor o un punto, M73. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 678: sí, con valores de carga 1 y −1, pero las fuerzas fallan y la cuerda se aparca.)*
 

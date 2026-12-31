@@ -1,5 +1,7 @@
 # build-turn123: el giro (1,2,3)/6, con tres planos distintos
 
+> **Corrección del 31 de diciembre de 2026 (build-six2, integración 116).** La condición de paridad de este informe era demasiado estricta: pedía que *todos* los Q y u fueran impares, y basta con las tres familias netas. (49,29,5) sí tiene una paridad exacta de la materia (R18172). (46,56,5), descartada aquí con la misma condición, hay que mirarla otra vez.
+
 > **Corrección del 31 de diciembre de 2026 (build-b74 y build-count74, integración 115).** En M74 el Higgs ligero de abajo *no* es el compañero exacto del de arriba. Por eso el argumento que ponía el quark b en el otro doblete no vale en ella (R18013, segunda mitad): con una dirección elegida, top y bottom van en el mismo doblete (R18019, R18070). Y M74 queda apartada por otra razón: sus fuerzas fallan por 5,6 o más (R18097). El diseño con el giro (1,2,3)/6 sigue.
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17939, R18010 a R18019 y R18070 a R18079, solo propuestas.

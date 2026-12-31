@@ -843,3 +843,15 @@
 ~trasprofunda|trassinuna|cuatro de las 18 la cumplen
 ~trascopias3|m28|con un segundo giro salen las mismas cuentas
 ~trastercios|trasregla|aquí la cuenta da 3 − 1 = 2
+~trascuna|unaconstante|la misma idea, ahora con los tamaños sujetos
+~trascuna|m66|ahí la constante es cero
+~trascuna|m67|la constante sale, la materia oculta la estropea
+~trastercera|m65|M66 y M67 nacen de M65
+~trasatadas|m65seis|de seis familias a tres
+~trasetiquetas|trasprofunda|los 16 contenidos limpios cuadran
+~trasetiquetas|trassinuna|doce de las 18 no cuadran
+~n153|trasderecha|parecía la cuerda que faltaba
+~trascociente|m64|la cuerda donde se ha calculado
+~traspesar|m66|14 campos
+~traspesar|n153|doce dobletes sin masa
+~traspesar|m64ab|la hipercarga se hace infinita

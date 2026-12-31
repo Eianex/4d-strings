@@ -1,3 +1,4 @@
+# ruff: noqa: B023, E501, E731, E741
 """build-color: how many sextets of SU(4), and how light, make the three forces of a left-right string meet; the hidden condensate; the string D17.
 Also the momentum of the right-movers in the three turned planes, as a test of every three-field term and as the rule for higher orders.
 Commands: count, momentum, contents, orders, split, prune, stairs."""

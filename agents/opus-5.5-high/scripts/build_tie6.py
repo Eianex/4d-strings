@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E731, E741
 """build-tie6: which products of the scalars of D17 give mass to its sextets of SU(4), to all orders, and what that asks of the forces.
 Needs only data/build_color.json.  Commands: allorders, dterm, tie, fit (point one); charge, symmetric, save (point two); every, broken, rest, tied (the protected vacuum); proton.
 The control of `every`: the 23 scalars of build-color give no protected field, as `allorders` finds by another method."""

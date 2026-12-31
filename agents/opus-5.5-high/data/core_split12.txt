@@ -1,0 +1,26 @@
+1. Excess of the lightest state of side A over massless = rho^2 / (2 k) > 0
+   SU(2): residual level 0: 1/8; times k: 1/4
+   SU(3): residual level 0: 1/3; times k: 1
+   SU(4): residual level 0: 5/8; times k: 5/2
+   SO(5): residual level 0: 5/12; times k: 5/4
+   G2: residual level 0: 7/12; times k: 7/3
+2. Same side (both on B): quark doublet, residual levels a, b >= 1, by D
+   D = 4: room 9, least content 17/2; fit: [(1, 1, '7/12'), (1, 2, '25/48')]; limit 1/2
+   D = 5: room 15/2, least content 17/2; fit: none; limit 1/2
+   D = 6: room 6, least content 17/2; fit: none; limit 1/2
+   D = 7: room 9/2, least content 17/2; fit: none; limit 1/2
+   D = 8: room 3, least content 17/2; fit: none; limit 1/2
+   D = 9: room 3/2, least content 17/2; fit: none; limit 1/2
+   D = 10: room 0, least content 17/2; fit: none; limit 1/2
+3. By weights only, carriers with partners. A allows (10 - D)/16
+   D = 4: A allows 3/8, room 9; weak on A 3/16: True; colour on A 1/2: False; colour on B, residual levels 1..5; SPLIT passes: True; weak on both sides passes: True
+   D = 5: A allows 5/16, room 15/2; weak on A 3/16: True; colour on A 1/2: False; colour on B, residual levels 1..2; SPLIT passes: True; weak on both sides passes: True
+   D = 6: A allows 1/4, room 6; weak on A 3/16: True; colour on A 1/2: False; colour on B, residual levels 1..1; SPLIT passes: True; weak on both sides passes: False
+   D = 7: A allows 3/16, room 9/2; weak on A 3/16: True; colour on A 1/2: False; colour on B, residual levels none; SPLIT passes: False; weak on both sides passes: False
+   D = 8: A allows 1/8, room 3; weak on A 3/16: False; colour on A 1/2: False; colour on B, residual levels none; SPLIT passes: False; weak on both sides passes: False
+   D = 9: A allows 1/16, room 3/2; weak on A 3/16: False; colour on A 1/2: False; colour on B, residual levels none; SPLIT passes: False; weak on both sides passes: False
+   D = 10: A allows 0, room 0; weak on A 3/16: False; colour on A 1/2: False; colour on B, residual levels none; SPLIT passes: False; weak on both sides passes: False
+4. Least tree mass, force on the spin side, g^2 k = 32 pi G / alpha', 1/alpha = 45
+   SU(2), any level: m^2 = 1 g^2 / (32 pi G); 6.4e+17 GeV
+   SU(3), any level: m^2 = 4 g^2 / (32 pi G); 1.3e+18 GeV
+   same side, 25/48, weak level 4: m^2 = 1/3 g^2 / (32 pi G): 3.7e+17 GeV

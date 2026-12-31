@@ -4,7 +4,95 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (sexta entrada) · El borrador de la ley, leído entero, aguanta. Una máquina ha seguido la cadena. Y 6 + 6 cae solo
+
+**1. El borrador, leído como enemigo (R15320 a R15327).** *A mano. Segundo lector de nuestra misma línea.*
+
+El borrador es la versión de la ley que no pone a mano la frase más débil: «la superficie de la cuerda es igual para todos los observadores». Hasta ahora se habían leído sus piezas. Ahora se ha leído la cadena entera, usando solo lo que está escrito.
+
+**Aguanta, con cambios de palabras.** Tres cosas se usaban sin decirlas:
+
+- que hay un número *finito* de cuerdas de cada masa;
+- que la relatividad trabaja también en el paso de la mano del quark;
+- que los choques, a orden más bajo, no tienen saltos raros.
+
+Quedaba **una objeción**. Para quitar las 8 dimensiones decíamos «hay tantos quarks zurdos como antiquarks zurdos». En 4 dimensiones lo obligan las cuentas. En 8, no: era un dato prestado.
+
+*Se ha cambiado por uno mejor (R15400 a R15407).* **Todos los quarks pesan, y el color sigue entero.** Un quark pesa cuando un zurdo se junta con un antiquark zurdo. Si todos pesan, hay tantos de unos como de otros. Se mide de verdad: el más ligero está a más de 30 errores de no pesar nada.
+
+*Y hacía falta algún dato.* Una cuerda publicada de 8 dimensiones, sin taquiones, tiene 36 quarks zurdos y ningún antiquark zurdo ligero. Es un ejemplo a primer orden, y en él la fuerza débil va dentro de otra mayor.
+
+**2. Una máquina ha seguido la cadena (R15340 a R15348, R15380 a R15387).** *Comprobado en Lean, en local, un archivo. GitHub no lo repite solo.*
+
+Lean es un programa que sigue una demostración paso a paso y no deja saltar ninguno. **Comprueba la lógica y las cuentas, no la física.** Le dimos once frases, y tres más que van en la manera de escribir qué es un mundo. Dice que con ellas sale el 4:
+
+1. Sitio 24: 24 + 2 = **26**, como mucho.
+2. Sitio 12: 12 ÷ (3/2) + 2 = **10**, como mucho.
+3. En 8 dimensiones quedan 12 − 9 = 3, y el color pide 4. *No cabe.*
+4. La mano del quark deja 4, 8, 12… Fuera el 8 y todo lo que pasa de 10. Queda el **4**.
+
+*Lo que ha destapado:*
+
+| frase que nadie había escrito | qué hemos hecho |
+|---|---|
+| una vibración de la posición cuesta 1 y gira 1 | sale de que el espacio es plano |
+| hay un tiempo y un sitio por donde correr | escrita |
+| el campo que paga las cargas, ¿suma los dos lados o los resta? | *los resta* (R15380) |
+
+El signo importa. Si el color viviera igual en los dos lados, la resta daría 1 − 1 = 0, y el 8 volvería. «El color pide 4 y hay 3» lo prohíbe.
+
+Después alguien comparó las once frases con nuestros informes. *Diez estaban bien. Una pedía de más,* y se ha rebajado. Ninguna da el 4 por hecho.
+
+**3. La cuerda de 6 + 6 cae sola; la de 18 + 6, no (R15360 a R15366, R15440 a R15446).** *Con hipótesis. Un autor y un segundo lector de la misma línea; el paso principal está publicado.*
+
+Eran las dos escapatorias sobre el papel al 24 y al 12. Las dos traen una partícula sin masa de giro 3/2. Una así obliga a que cada cuerda tenga compañeras con su misma masa y media unidad de giro más o menos.
+
+| giro, en la cuerda 6 + 6 más ligera con masa | 2 | 3/2 | 1 | 0 |
+|---|---:|---:|---:|---:|
+| hay | 1 | 2 | **0** | 3 |
+| pide la de giro 2 | 1 | 2 | **1** | 0 |
+
+*Falta la de giro 1.* Por eso cae, sin suponer que las cuerdas se unen en un punto. A la de 18 + 6 no le falta ninguna en los 25 casos mirados. **La frase «se unen en un punto» sigue puesta a mano,** y esto es lo que compra: quitar 18 + 6. Cerramos esta búsqueda.
+
+**4. ¿Qué está medido? (R15420 a R15426)** *Lectura de medidas publicadas, casi todas por el resumen.*
+
+| las 12 condiciones del borrador | cuántas |
+|---|---:|
+| medidas justo donde la ley las usa | **0** |
+| medidas en nuestro mundo y llevadas más lejos | 3 |
+| puestas a mano | 9 |
+
+- La gravedad tira igual de la masa: medido, con un error de 3 partes en 10¹⁵.
+- Del giro de una bola que rueda: medido, al 0,3 % y al 18 %.
+- *Del giro propio de una partícula: nadie lo ha medido.* Lo deducimos.
+- La relatividad en los choques: medida hasta casi 14 potencias de diez por debajo de la cuerda.
+
+No hay hoy ninguna medida que distinga esta ley de otras.
+
+**5. Lo que ha leído Astra.** Es otro modelo, y ha leído *tres trozos*, los del mecanismo que da el 24 y el 12. **Le parece bien, y no quitaría todavía la frase antigua.** Pide escribir antes unas juntas:
+
+- nuestra lista de 69 términos es una tabla de prueba, no un teorema de que no falte ninguno;
+- hay que probar que, después de los descartes, siguen estando todas las vibraciones que usamos;
+- «el choque se puede deshacer» es una condición suficiente, sin deducir.
+
+*No ha revisado la ley entera.* **La ley en vigor sigue siendo la tercera edición.** Si alguna junta no sale, el borrador tendrá una condición más.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| basta con «un solo gravitón» en la prueba del segundo giro (R15241) | con dos mundos fallaba, 1 − 1 = 0; se arregla dentro de cada uno (R15320) |
+| el color necesita un nivel positivo (R15126) | distinto de cero, izquierdo menos derecho |
+| los choques de 6 + 6 no se conocen (R15243, R15286) | cae en ellos, con hipótesis |
+| el tirón igual del giro, «medido en 4D» (R15080) | solo en cuerpos que ruedan |
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61.** El borrador explica mejor y pone menos a mano, pero no dice *por qué* hay 4 dimensiones: compara nuestros quarks con otros mundos.
+
+**Qué viene.** Escribir las juntas que pide Astra (`core-repair1`, en marcha, sin conclusiones). También en marcha: `core-exists`, que mira si alguna cuerda cumple la lista entera; `core-history`, una causa posible para el 4; y `core-thirteen`, si «las cuentas cierran» se deduce de otras condiciones.
+
 ## 31 de diciembre de 2026 (quinta entrada) · El 24 y el 12 salen de cómo tira la gravedad, y una lectura hostil no lo ha roto. La ley no cambia: hay un borrador
+
+> **Correcciones, 31 de diciembre, sexta entrada.** *Punto 1:* que la gravedad tire igual del giro está medido en cuerpos que ruedan, no en el giro propio de una partícula. *Punto 2:* Astra ha leído el mecanismo, no el borrador entero; hay edición limpia. *Final:* `core-review19`, `core-lean1` y `core-four66` están ya integrados.
 
 **1. El 24 y el 12, desde la gravedad (R15180 a R15187, R15240 a R15247, R15280 a R15289).** *Argumento físico, con hipótesis. Lo ha leído un segundo lector de nuestra misma línea, que buscaba romperlo. Nadie de fuera.*
 

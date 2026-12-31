@@ -1,5 +1,7 @@
 **SALE «4», CON 11 FILAS Y 8 SUPOSICIONES, PERO NO CON EL TEXTO 2e89b202 A LA LETRA: DOS LÍNEAS NO SIGUEN COMO ESTÁN.** (1) **Lema 7:** le falta un término, y su segunda cuenta es falsa para algunas densidades que el propio texto admite. *Es el quinto uso callado; se arregla con una elección, sin suposición nueva; sigue abierto en la pasada 18.* (2) **Lema 2, F:** pide que la familia de cada campo de unión sea finita, y la lista no lo dice. *Eso no lo vi en frío: lo vieron core-seen y Astra, y la pasada 18 ya lo pone y lo cuenta: 31 frases, no 30.* **Con los dos arreglos no encuentro ninguna línea que caiga: 4, con 11 y 8.** *A mano, un lector del mismo modelo que el autor; el Lema 7, por programa exacto. No es una certificación.*
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16808 a R16813. R16812 queda con un límite: F2 y F3 no caben juntas en un mismo fondo con la débil sin romper (R16928, R16930).
+
 - **Eslabón de la ley:** todos, 26 → 10 → 4. **Decisión en 4D que cambia:** core-final no se puede dar a otro modelo sin arreglar antes el Lema 7.
 - **Impuesto:** la sección 0 de 2e89b202 y las palabras exactas de su sección 5.
 - **Deducido:** qué líneas siguen, y el arreglo de las que no.

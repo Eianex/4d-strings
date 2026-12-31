@@ -1,5 +1,7 @@
 **CASI LISTO PARA LA OCTAVA EDICIÓN: FALTAN TRES FRASES.** De las cinco líneas, **cuatro se tienen** (Lema 7, (E2), las parejas de medios enteros y el control exacto). **En la quinta, el Lema 2, el paso C se tiene y al paso A le falla un «así que»:** no se sigue de lo escrito, y se arregla diciendo entero qué es «cerrada bajo límites» en (J). *Con las cuentas del propio texto no cuesta una frase más: siguen 31. Quien la cuente aparte tiene una más.* Las otras dos son de redacción. **El 24 y el 12 no se mueven.** *Lector del mismo modelo que el autor; a mano, y el Lema 7 por programa exacto. No es una certificación.*
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16948 a R16954. Sus tres frases están en core-final @ a84e41ce. *La primera se cuenta aparte: 32 y no 31* (R16920).
+
 - **Eslabón de la ley:** c = 24a y 2a + k + κ = 2, de donde salen 24, 12, 26 y 10. **Decisión en 4D que cambia:** si este texto pasa a ser la octava edición.
 - **Impuesto:** la lista de core-final, el Lema 1, el Lema 3 y los pasos B, D, E, F y G del Lema 2.
 - **Deducido:** qué líneas siguen, y las palabras de las que no.

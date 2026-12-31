@@ -1,5 +1,7 @@
 **A SE TIENE CON CUATRO ARREGLOS PEQUEÑOS; B SE TIENE, CON UNA FILA DE LA TABLA MAL ESCRITA Y UNA LÍNEA QUE AÑADIR. NO CAE NADA, Y LA CUENTA NO CAMBIA: 11 FILAS, 8 SUPOSICIONES, 30 FRASES.** *A mano, un lector del mismo modelo que los autores; el control de B en una cuerda girada, por programa exacto.*
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16738 a R16743. Sus arreglos están en core-final @ a84e41ce y en la octava edición de [core-law](core-law.md).
+
 - **Eslabón de la ley:** las suposiciones (W) y (O), de las que cuelgan 24, 12, 26, 10 y «no 8». **Decisión en 4D que cambia:** la próxima corrección de la séptima edición puede tomar (W₀).
 - **Impuesto:** las demás filas y suposiciones, con las palabras de core-final @ 6215f48f.
 - **Deducido:** que la pareja con logaritmo hereda lo que usa el paso C; que no hay círculo; que «igual energía» llega a cada modo que usa el Lema 6.

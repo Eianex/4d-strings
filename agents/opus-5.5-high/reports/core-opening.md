@@ -1,5 +1,7 @@
 **SÍ: AL ABRIR UNA CUERDA EN DOS, LA UNIÓN TAMBIÉN CRECE SOLO COMO UNA POTENCIA DE LA ENERGÍA, Y CON LA MISMA POTENCIA QUE AL JUNTAR DOS.** *En campos libres, por programa; en cualquier interior con norma positiva, a mano.* **No sale, en cambio, de las palabras de la lista: la frase de la fila 12 se queda.** *Un autor, mismo modelo que los demás, sin lector. La cuenta no cambia: (J) sigue dentro hasta que la lea Astra.*
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16758 a R16763. El programa se ha vuelto a ejecutar: mismas cifras. Que la unión crezca despacio sigue siendo una frase de la fila 12, no una deducción.
+
 - **Eslabón de la ley:** la suposición (J), en el Lema 2, «cada lado tiene sus Lₙ con un número c». **Decisión en 4D que cambia:** si el camino sin (J) sigue abierto. *Sigue.*
 - **Impuesto:** la teoría usual de superficies con norma positiva; cuerdas libres en el programa.
 - **Deducido:** el exponente en cada colocación de las patas; una condición más floja que también basta.

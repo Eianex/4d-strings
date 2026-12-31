@@ -1,5 +1,7 @@
 **(T) SON DOS FRASES. «Lo que puede unirse se nota» SÍ SE DEDUCE. «Los choques están hechos de las uniones» NO: hay un ejemplo que cumple todas las filas citadas, sin ella, y tiene D = 30. La cuenta no baja: 30.** **(S′) sí se puede acortar: el Lema 2 aguanta con campos sueltos y productos de dos, con un arreglo en F, línea 3. Ese arreglo también le hace falta a core-final.** *A mano, con controles exactos por programa. Un lector del mismo modelo que los autores.*
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16778 a R16784. **Dos correcciones.** (1) El ejemplo de D = 30 rompe la fila 11, y no vale para la lista entera (R16872); que (T2) no se deduce descansa en otro, R16873. (2) En la sección 4, «el cambio de c con λ no engaña a la ley» no es cierto tal cual: el lema 7 no llevaba el término cruzado, y sus cuentas solo valen para un reparto elegido (R16809, R16870, R16888).
+
 - **Eslabón de la ley:** dos premisas de 26 → 10 → 4: (T), y (S′) en el Lema 2, paso B. **Decisión en 4D que cambia:** con qué palabras se pide el puente entre la superficie y los choques, y qué cae sin él.
 - **Impuesto:** las filas y suposiciones de core-final @ 6215f48f, con sus palabras; (S″) de core-tremor @ 82d685ab.
 - **Deducido:** que una unión no nula se ve; que el Lema 10 y 4.1 no necesitan que el vértice sea la unión; que los pasos B a G no usan productos de tres.

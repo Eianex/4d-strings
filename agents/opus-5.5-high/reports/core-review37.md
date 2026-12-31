@@ -1,5 +1,7 @@
 **(J) PUEDE SALIR: LA SECCIÓN 2 DE CORE-BLIND2 CIERRA CON CUATRO ARREGLOS, Y NINGUNO ES UNA SUPOSICIÓN DEL TAMAÑO DE (J). QUEDARÍAN SIETE.** *A mano, un lector del mismo modelo que los autores. Hasta que lo lea Astra, la cuenta oficial sigue en ocho.* **Además, el paso F de core-final tiene una fórmula mal: tal como está, deja pasar medias vueltas. Se arregla en una línea.**
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16670 a R16677. **(J) no sale:** Astra leyó después el camino y faltan piezas (R16802). *Las suposiciones siguen siendo 8.*
+
 - **Eslabón de la ley:** el Lema 2, «cada lado tiene sus Lₙ con un número c». De ahí cuelgan 24, 12, 26 y 10. **Decisión en 4D que cambia:** con cuántas suposiciones se sostiene la base.
 - **Impuesto:** filas 4, 5, 7, 9, 11 y 12 de core-final, con (W), (S′) y (O).
 - **Deducido:** lo que se pedía a (J) para polinomios de campos; que el número suelto del paso C es cero.

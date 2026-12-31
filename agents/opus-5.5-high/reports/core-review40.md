@@ -1,5 +1,7 @@
 **LOS PASOS B, D, E Y G DEL LEMA 2, Y EL LEMA 1, SALEN OTRA VEZ. Ninguno se rompe.** **Pero el lema da *un* número c, no *el* número c: la energía local T no es única, y el Lema 7 solo vale con una elección buena. Falta una frase; no es una suposición nueva.** **La partición de (T) se tiene, y «4, 8, 12, …» no usa la segunda mitad. El ejemplo de D = 30 que la apoya NO es legal como está escrito: rompe la fila 11. Hay otro que sí sirve, en D = 4.** *Mismo modelo que el autor. A mano, con un control exacto.*
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16868 a R16874. El arreglo del lema 7 que toma core-final es el equivalente de core-review39 (R16888).
+
 - **Eslabón de la ley:** el Lema 2, «cada lado tiene sus Lₙ con un número c», del que cuelgan 24, 12, 26 y 10; y (T). **Decisión en 4D que cambia:** qué puede decir la octava edición que está comprobado.
 - **Impuesto:** las filas y las ocho suposiciones de core-final @ 2e89b202, secciones 0 y 5.
 - **Deducido:** Lema 1; Lema 2 B, D, E, G; que se puede elegir T para que el Lema 7 valga; que sin la segunda mitad de (T) caen 24 y 12.

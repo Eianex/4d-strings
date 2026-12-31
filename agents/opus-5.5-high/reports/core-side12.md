@@ -1,5 +1,7 @@
 **(O) SE CUMPLE EN EL LADO DE 12, TAL COMO ESTÁ ESCRITA, EN LAS CUERDAS LIBRES PROBADAS: SIN GIRAR Y GIRADAS 1/2, 1/3, 1/6 Y 2/3, CON LAS DOS CLASES DE FERMIONES.** *El empujón sale con la S y la R del Lema 6, sin ningún fallo en 71 532 elementos exactos.* **La cuenta de s = 2 sobrevive al campo que hay en el punto de unión, y solo si ese campo pesa 3/2.** *Un autor, mismo modelo que la ley. Cuerdas libres y gravitón corto: no prueba que (O) sea cierta en general.*
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16828 a R16834. Los dos programas se han vuelto a ejecutar: 71.532 casos, 0 fallos. *Es una prueba de (O) en cuerdas libres, no una demostración.*
+
 - **Eslabón de la ley:** la suposición (O), de la que cuelgan 24, 12, 26, 10 y «no 8». **Decisión en 4D que cambia:** ninguna palabra de (O) ni del Lema 6 tiene que cambiar por el lado de 12.
 - **Impuesto:** la unión usual de la cuerda del cono de luz, con la supercorriente G en el punto de unión; posiciones y fermiones libres; una cuerda corta sin medias vueltas.
 - **Deducido:** los dos primeros órdenes en ε, con C₂ y C₃; un solo factor común para todas las cuerdas; nivel 1 para S; y que fuera de energía igual solo aparece la hora de la unión.

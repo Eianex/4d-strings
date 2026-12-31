@@ -1,5 +1,7 @@
 **SÍ: LAS DOS TALLAS, LA IZQUIERDA Y LA DERECHA, SALEN ≥ 0, Y LA MÁQUINA LO COMPRUEBA SIN PEDIR QUE HAYA FINITOS CAMPOS.** *Basta con que subir sea el adjunto de bajar en los dos lados, que la talla total sea la suma de las dos y que tenga un suelo.* **Que nuestra cuerda cumpla lo del adjunto no sale del texto. Y la «familia finita» tampoco se deduce de las filas 4, 11 y 12 con (O): la cuenta se queda en 31.**
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16848 a R16856. CoreWeight.lean lo compiló solo su autor; al integrar no se ha vuelto a compilar.
+
 - **Eslabón de la ley:** Lema 2, paso F: cada campo de unión se parte en trozos con talla izquierda h y derecha b, ambas ≥ 0. De ahí cuelgan 24, 12, 26 y 10.
 - **Impuesto:** un espacio de campos ordenado por la talla total u, con normas positivas y dos escaleras que no se estorban.
 - **Deducido:** 0 ≤ R ≤ u y 0 ≤ R̄ ≤ u, con R y R̄ las dos tallas. En Lean, sin `sorry`.

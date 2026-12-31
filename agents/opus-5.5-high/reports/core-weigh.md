@@ -1,5 +1,7 @@
 **(W) SE ENCOGE, NO SE CAE. Basta pedir esto: «al estirar la cuerda, sus densidades se mezclan solo con un número finito de campos». Que cada campo tenga una talla propia, sin logaritmos, sale entonces solo.** *A mano, un autor, sin lector; el álgebra, por programa.* **La cuenta no baja:** es una frase más pequeña en el sitio de otra. 11 filas, 8 suposiciones, 30 frases.
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16710 a R16716. (W₀) está en la octava edición de [core-law](core-law.md). *Corrección:* el punto 2 de la sección 3.4 (R16713) es falso para algunas elecciones del campo V (R16783); lo que el paso F necesita está en R16798.
+
 - **Eslabón de la ley:** Lema 2, pasos B a F. De ahí cuelgan 24, 12, 26, 10 y «no 8». **Decisión en 4D que cambia:** cuánto hay que suponer para llegar al 4.
 - **Impuesto:** filas 3, 4, 5, 7, 9, 11 (con el campo V, sin (W)) y 12; (S′), (J), (R), (O); y la frase nueva, **(W₀)**.
 - **Deducido:** «presión = energía», sin tallas; la talla 2 de las densidades; que no hay logaritmos; la talla izquierda y la derecha por separado.

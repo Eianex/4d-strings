@@ -1,5 +1,7 @@
 **LA FRASE SE QUEDA: 31. UN INTENTO POR CADA CAMINO, Y NINGUNO LA DEDUCE. LA LÍNEA SE CIERRA.** *Pero ahora se sabe qué paga y qué no.* **En la recta en calma, cada campo de la unión se parte solo, sin la frase, en un número finito de trozos con tallas reales, ninguna negativa, y diferencia entera.** Lo que la frase paga es otra cosa: *que esos trozos sean campos de nuestras cuerdas, y que T los estire con esas mismas tallas.*
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16962 a R16967. La cuenta de hoy es 32, por otra frase, los movimientos (R16920). *La línea está cerrada: no repetir.*
+
 - **Eslabón de la ley:** Lema 2, paso F, «estirar un solo lado da, de cada campo de unión, una familia finita». De él cuelgan 24, 12, 26 y 10. **Decisión en 4D que cambia:** ninguna palabra de la lista; la cuenta queda en 31.
 - **Impuesto:** las filas 4, 11 y 12 y (O), como en core-final @ 375506e3. En la sección 2, también la forma usual de la unión.
 - **Deducido:** el polo de T en la unión, en los lados libres; y el reparto finito sobre la calma.

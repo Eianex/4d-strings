@@ -1,5 +1,7 @@
 **(S′) NO SE DEDUCE, NI ENTERA NI POR MITADES. Pero se puede pedir menos: basta con cada campo y con productos de dos, no con todos los polinomios. Y hay un ejemplo exacto que rompe las dos mitades: una posición en una cuesta.** *A mano, con un control exacto por programa. Un autor, sin lector.*
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16690 a R16696. (S′) no se deduce; la forma corta es una propuesta, sin adoptar.
+
 - **Eslabón:** Lema 2, paso B, «al alargar la cuerda, el trozo sigue teniendo reglas». De ahí cuelgan 24, 12, 26 y 10.
 - **Impuesto:** filas 4, 5, 7, 9, 11 y 12, con (W), (J) y (O), en las palabras de core-final @ 461cbfb6.
 - **Deducido:** el Lema 2 con una frase más corta que (S′); y que (W), normas positivas, una velocidad y las reglas de cada lado, juntas, *no* dan (S′).

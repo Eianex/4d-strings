@@ -1,5 +1,7 @@
 **SÍ HAY UN MUNDO EN UN PUNTO, M50-26, CON TODA LA TABLA LLENA A ORDEN MÁS BAJO; PERO UNA FRASE DE LA FILA 2, A LA LETRA, NO LA CUMPLE NINGÚN MUNDO DE CUATRO DIMENSIONES.** *Es «el primer término se parece a **todos** los choques».* En D = 4 la corrección a un choque suelto con gravitones o gluones es infinita, porque siempre salen otros muy blandos. *La ley concluye D = 4, luego esa palabra choca con su propia conclusión.* **Se arregla con palabras que piden menos, y ningún paso de la prueba usa lo que se quita.** Las demás parejas que tiran no se contradicen: hablan de energías distintas. Además, **ninguna cuerda con supersimetría sin romper cumple F3:** el gluon trae un compañero sin masa.
 
+> **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16928 a R16935. Leído contra 375506e3. **Los movimientos de (J), que entraron después, no se han comprobado en M50-26.** *Es un ejemplo, no una candidata.*
+
 - **Eslabón de la ley:** que su lista no esté vacía. **Decisión en 4D que cambia:** la octava edición puede decir «la lista no está vacía», con las palabras de la sección 5, y si antes cambia la fila 2.
 - **Impuesto:** la lista de core-final @ 375506e3 (11 filas, 8 suposiciones, 31 frases); la cuerda, elegida de una tabla; la teoría usual de superficies.
 - **Deducido:** qué frases tiran una de otra y por qué; el estado de (T2), la familia finita y (A0) en M50-26.

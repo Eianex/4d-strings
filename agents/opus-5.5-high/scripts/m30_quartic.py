@@ -154,7 +154,11 @@ class Quartic:
         self.c = out
 
     def lam(self, i, j, k, m):
-        """Coefficient with fermions i, j, boson k in picture -1 and boson m in picture 0; also True if a channel has a massless exchange."""
+        """Coefficient with fermions i, j, boson k in picture -1 and boson m in picture 0; also True if a channel has a massless exchange.
+
+        WARNING (build-steps, 31 December 2026): if the coefficient is zero and there is a massless pole, 1e-16 times
+        infinity can come back as a false 1.150 pi or 2.301 pi in some orders of the fields.  Use build_steps.lam.
+        """
         s, NP = self.s, self.np
         if np.abs(s.P[[i, j, k, m]].sum(0)).max() > 1e-6:
             return 0.0, False

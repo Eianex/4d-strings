@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17107 a R17117. Un autor, sin lector.
+
 **Qué se ha construido:** el choque completo, a todas las energías y a nivel árbol, de cuatro quarks en una cuerda con gravitón, fuerzas y materia de una sola mano, hecha con la operación de orden 2 × 3. Es una fórmula cerrada con seis funciones Gamma.
 **Qué predicción cambia:** cómo se vería el tercer paso. La primera partícula nueva es un escalar que nace de **dos quarks distintos**, con masa M₁ / √6, donde M₁ es la del primer nivel ordinario. En los choques de gluones no aparece nada nuevo por debajo de M₁. M30, que tiene tres familias, conserva esos polos.
 **Qué es nuevo y qué es comprobación:** nuevos en este repositorio son la tabla de polos por color, su acoplo (exactamente el de las fuerzas), las anchuras y el caso de M30. Son comprobaciones el gravitón, el gluon, el cruce y la alta energía. Que haya estados a una fracción de la masa de la cuerda ya se sabía para cuerdas abiertas (arXiv:1110.5424).

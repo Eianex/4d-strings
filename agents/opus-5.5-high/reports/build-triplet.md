@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17177 a R17188. Un autor, sin lector. *Las ocho cuerdas de la sección 5 no sirven:* build-heavyone las ha mirado y ninguna junta sus copias (R17189).
+
 **Construido:** las matrices de masa de quarks y electrones de la cuerda E8 × E8 × E6 con exp(2πiY), donde cada trío de familias cuelga de una SU(3) oculta, y lo que queda de ellas al romper esa fuerza con campos neutros de la propia cuerda.
 
 **Qué cambia:** «familias = triplete oculto» se conserva **corregido**. Vale para Q. No vale si su compañero diestro cuelga de la *misma* SU(3) en el mismo sentido: entonces las masas a primer orden son (0, m, m), lo contrario de lo observado. La forma «una pesada» pide que Q y su compañero sean tripletes de fuerzas ocultas *distintas*, o que el compañero sea neutro. Ocho cuerdas guardadas con tres familias y k_Y/k₂ = 5/3 la permiten por cargas.

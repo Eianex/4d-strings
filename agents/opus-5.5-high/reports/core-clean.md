@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17007 a R17013, todos heurísticos. Es un borrador: el texto en vigor sigue siendo core-law.md.
+
 **DRAFT, stopped on 31 December 2026 by order (the proof is frozen). It goes to the end: statement, list, 14 lemmas, three theorems, tables, limits; but it was not re-read after writing, it is longer than the 9 pages asked, core-review43 @ 9f6142bd is not in it, and the registry dependencies were not checked. No [GAP n] was found while writing. Unused sentence: 3; sentence 2 only carries the facts.**
 
 **GAPS: none left open in the text. Sentences never used: 3 (in no line at all) and 2 (in no lemma; it only carries the facts F1 to F3 to the list of strings). Sentences missing: none, but 22 must be read on all the strings of our world together (box after the list).** *By hand, one author, the same model as the author of the source text; not a certification.*

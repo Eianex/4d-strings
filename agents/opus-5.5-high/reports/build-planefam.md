@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17197 a R17209. Un autor, sin lector.
+
 **Qué se ha construido:** una cuerda en la que la familia número i vive en el plano número i. Una operación de orden tres gira los tres planos y marca la SU(3) de familia de E8. Otra gira los planos de forma distinta, ata cada plano a una familia y separa el color de la fuerza débil.
 **Qué cambia en la elección de modelo:** «tres planos = tres familias» sirve como regla de *construcción* y da un solo quark up pesado a primer orden. No sirve para llegar a nuestro mundo en esta clase: con cargas enteras obliga a k_Y = 17/3 y no trae parejas Q de más, y así las fuerzas medidas no casan.
 **Qué es nuevo y qué es comprobación:** nuevo aquí, que *la misma operación que separa color y débil deja un solo top pesado*; sin separarlos salen dos iguales. También las cuerdas del candado, con D = 0 y F = 0 a tres campos. Conocido: el acoplo «tres planos distintos y tres familias distintas», el precio 17/3 y la regla de las fuerzas (R10980).

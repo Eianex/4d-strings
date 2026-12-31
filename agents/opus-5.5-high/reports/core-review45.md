@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Sin registros: es una duda abierta, sin veredicto. Queda anotada junto a la frase de los movimientos en core-law.md y en R16920.
+
 **BORRADOR, PARADO A MEDIAS POR ORDEN DEL PROPIETARIO (31 de diciembre de 2026). SIN VEREDICTO: el ejemplo M50-26 no queda ni confirmado ni refutado aquí.** *Ningún error demostrado. Hay una duda seria, a mano y sin cerrar, sobre la cláusula nueva de (J) (sección 2), y una idea a favor del ejemplo (sección 1).*
 
 - **Eslabón de la ley:** «la lista no está vacía, a orden más bajo». **Decisión en 4D que cambia:** ninguna todavía.

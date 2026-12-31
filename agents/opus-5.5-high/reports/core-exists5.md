@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R16992 a R17005. R16996 entra como heurístico: que el espacio siga plano en cada lazo va por teoremas aplicados a mano. La lectura de F3 queda abierta. *Es un ejemplo, nunca una candidata.*
+
 **LA LEY PUEDE QUITAR «A ORDEN MÁS BAJO» DE UNA FRASE, LA DEL ESPACIO PLANO, SI ACEPTA QUE EL COLOR SEA PARTE DE UN SU(5) ANTES DE ROMPERSE LA DÉBIL.** Una cuerda con supersimetría, exacta por programa, cumple F1, F2 y F3 y tiene espacio plano a todo orden de la serie. *El espectro, las masas y las reglas van por programa. Que lo plano aguante los lazos va por teoremas publicados, aplicados a mano a esta cuerda.* **Si la lista exige un color SU(3) también antes, esta cuerda no sirve y la ley se queda como estaba.** *Es un ejemplo de que la lista se puede cumplir. No es candidata a nuestro mundo.*
 
 - **Eslabón de la ley:** que su lista no esté vacía. **Decisión en 4D que cambia:** si la frase «la lista no está vacía» lleva o no las palabras «a orden más bajo».

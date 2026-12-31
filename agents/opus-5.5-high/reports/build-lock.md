@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17147 a R17162. Un autor, sin lector.
+
 **Construido:** la corriente de orden tres puesta dentro de una cuerda de cuatro dimensiones, sobre los tres planos internos, con el espacio fuera. Probada con la SU(3) de color y con la SU(3) de familia. También los vacíos en los que color y planos quedan atados.
 
 **Qué cambia:** la corriente no admite el color y *sí admite la familia*. Pero solo si los planos giran también en la izquierda, no solo en la derecha. Entonces empareja cada familia con un campo neutro de la geometría.

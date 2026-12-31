@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Precisión de build-three (R17068): los niveles en sextos no los trae todos el 3. El nivel 1/6 ya existe con la parte de orden 2 sola; lo que solo trae el 3 es el nivel 1/3 y una parte más del 1/6.
+
 **Decisión del 4D que cambia:** dónde buscar el tercer paso completo. La quiralidad no necesita un ingrediente añadido si el elemento de orden 6 actúa **dentro** de las fuerzas (cuerda de los E8). Si solo permuta copias (cuerda de A₂¹¹), sí lo necesita, y entonces pierde la excitación neutra de 1/6.
 
 # CORE-6: la fórmula en los dos lados de una misma cuerda (R10800 a R10812 propuestos)

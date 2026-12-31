@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17189 a R17196 y R17237 a R17239. Un autor, sin lector.
+
 **Construido:** la masa de los quarks up en las cuerdas guardadas con tres Q en triplete oculto, k_Y/k₂ = 5/3, las dos copias de color y débil unidas y D = F = 0. En una clase basta **un** valor neutro, y su tamaño sale de la cuerda.
 
 **Qué elección cambia:** ninguna cuerda guardada pasa a ser la de trabajo por este camino. Las ocho filas de `build-triplet` **no** valen. Fuera de ellas, la fila 349 da un up pesado con un valor, pero «uno pesado y dos ligeros» pide elegir la dirección del Higgs. No sale por regla.

@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17087 a R17097. Un autor, sin lector.
+
 **Qué se ha construido:** (a) la cuerda pedida, con h = exp(2πi(B − L)) atada al tercio de vuelta de los tres planos; (b) una cuerda nueva de tres familias que sale de ella al añadir una segunda operación: SU(18) × SU(6), con 18 = 7 + 7 + 4 y 6 = 3 + 3.
 **Qué cambia en la elección de modelo:** la unión literal «tres planos = tres colores» se abandona. Deja una partícula sin masa de diez colores y una sola mano, que no existe. La cuerda (b) entra como **abierta**, no como candidata: tiene cargas enteras, k_Y/k₂ = 5/3 y ningún espejo de Q, u ni e, pero su top nace demasiado débil.
 **Qué es nuevo y qué es comprobación:** nuevo, la cadena de tres pasos que excluye la unión, la tabla de «cuál de las cuatro SU(3) gira» y la cuerda (b). Conocido: h es el elemento de E8 que deja E6 × SU(3), y con él cierra la cuerda de Z3 de los años ochenta.

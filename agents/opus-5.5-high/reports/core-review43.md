@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17017 a R17020. La ley está congelada: la línea de B4 no entra en core-law.
+
 **NO HAY ESCAPE: «4» SIGUE EN EL TEXTO, CON LAS MISMAS CONDICIONES. LOS PASOS 3 Y 4 DE 4.3 AGUANTAN; AL PASO 4 LE FALTA UNA LÍNEA (campos sin partícula), Y TIENE UNA PRUEBA MÁS CORTA, SIN ETIQUETAS.**
 
 - **Eslabón de la ley:** 10 → 4, el descarte del 8 (4.2 y 4.3, pasos 3 y 4, de core-final @ a84e41ce).

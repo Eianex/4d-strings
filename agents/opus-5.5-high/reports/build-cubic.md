@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17127 a R17135. Un autor, sin lector.
+
 **Qué he construido:** una superficie con una corriente de orden tres que toca varias direcciones del espacio, y la he llevado hasta cuatro. Con tres direcciones cierra. Con cuatro no: hace falta orden cuatro, y entonces cada coordenada sale doble, también el tiempo.
 
 **Qué cambia:** la «tercera cuerda» en 4D no es una superficie con una sola corriente de orden tres, bajo las condiciones del apartado 4. Se sigue por el otro camino: el tres como giro que divide la supercuerda.

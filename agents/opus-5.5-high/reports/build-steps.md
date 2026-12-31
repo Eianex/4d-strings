@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17217 a R17226. Un autor, sin lector.
+
 **Qué se ha construido:** la escalera de masas con un solo valor encendido S, para quarks y para neutrinos, con los coeficientes que la cuerda da calculados. Incluye la lista de peldaños de neutrino que M30 permite.
 **Qué predicción cambia:** con el S que pide el quark charm, el mejor peldaño de neutrino da entre 0,013 y 0,028 eV, y en M30 la mitad como mucho por pareja, frente a los 0,05 eV medidos. La tensión baja de «dos órdenes» a un factor entre 2 y 8. No hace falta una segunda escala por órdenes de magnitud. Los vacíos guardados de M30 no usan ese peldaño.
 **Qué es nuevo y qué es comprobación:** nuevos en este repositorio son el reparto de peldaños de M30 y del laboratorio, y la relación entre el charm y el neutrino en la que S desaparece. Es conocido el mecanismo del balancín (un neutrino derecho pesado hace ligero al normal), también el tamaño de S con un U(1) anómalo, y que el balancín pide masas cercanas a 10¹⁵ GeV.

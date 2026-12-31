@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17067 a R17081. Un autor, sin lector. R17081 entra como heurístico: no se ha vuelto a abrir la fuente. La corrección sobre los sextos está en R10812 y en core-both.md.
+
 **Construido:** la misma cuerda de cuatro dimensiones dos veces, con la operación de orden tres y sin ella, por un solo programa; la diferencia, estado a estado; una unión de tres con su fuerza; y la división que deshace el 3.
 
 **Qué cambia:** el 3 no trae una clase nueva de partícula, como el 1/2 trajo los fermiones. Trae *mano*, y una fuerza SU(3) oculta de la que **las familias son un triplete**. Al elegir cuerda hay que mirar de qué SU(3) oculta cuelga cada familia: aquí hay dos, y salen 3 + 3. Ese número de tres en tres no quita la vía más rápida del protón.

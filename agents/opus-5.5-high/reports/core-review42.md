@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R16977 a R16981. La ley está congelada: sus cinco líneas no entran en core-law.
+
 # core-review42: el último paso, de 10 a 4, deducido otra vez
 
 - **Eslabón de la ley:** Teorema 3, «D = 4»: Lema 10, 4.1 y 4.3 de core-final @ 12efabba.

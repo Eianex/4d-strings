@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17037 (heurístico), un solo registro puesto al integrar. *Sin comparar con las pruebas escritas.*
+
 **BORRADOR, parado por orden del 31 de diciembre. Llega hasta el paso 1: derivación propia de los Lemas 3, 4 y 5 y de la regla blanda, leyendo solo los enunciados de core-final @ a84e41ce. No he leído las pruebas del autor, así que no hay comparación. No he encontrado ningún error real.**
 
 - Eslabón de la ley: Lemas 3, 4 y 5; de ellos cuelgan el 24 y el 12 (Lema 7) y el Lema 10.

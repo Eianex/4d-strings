@@ -1,0 +1,62 @@
+== close
+weight of eps: 1/3 ; spin of the current: 4/3; content 2 + 6 = 8
+  identity: norm 3.000 (3c/8 = 3); spin-1 left over 0e+00; energy of SU(3) error 6e-17; energy of the planes error 0e+00
+  random turn of colour: norm 3.000 (3c/8 = 3); spin-1 left over 2e-16; energy of SU(3) error 6e-17; energy of the planes error 2e-16
+  G+ G+ leading term: eps_i eps_j is antisymmetric, dZbar_i dZbar_j symmetric; sum 0.0
+== centre
+B - L minus +-(centre of colour) is whole on the 240 roots of E8: [True, False]
+  values of B - L on the roots: {'4/3': 3, '2/3': 30, '0': 46, '-2/3': 30, '-4/3': 3, '1': 16, '1/3': 48, '-1/3': 48, '-1': 16}
+  roots left by exp(2 pi i (B - L)): 78 + 8 = 86 = SU(3) x E6 (8 + 78)
+  |B - L|^2 / 2 = 2/3 ; |centre|^2 / 2 = 1/3 ; differ by a vector of E8
+== string
+lowest weights in the turned sector: E8 [np.float64(0.333), np.float64(0.667), np.float64(1.0)]  planes [np.float64(0.333), np.float64(0.667), np.float64(1.0)]
+gauge bosons: 110 = SU(3) + E6 + SU(3)^3 = 8 + 78 + 24 (the second E8 is a spectator)
+(sector, colour, E6, plane SU(3) 1, 2, 3): copies
+   ('T', '1', '27', '1', '1', '3b') 3
+   ('T', '1', '27', '1', '3', '1') 3
+   ('T', '1', '27', '3', '1', '1') 3
+   ('T', '3', '1', '1', '3b', '3') 3
+   ('T', '3', '1', '3b', '1', '3') 3
+   ('T', '3', '1', '3b', '3b', '1') 3
+   ('U', '1', '1', '3b', '3b', '3') 3
+   ('U', '3b', '27', '1', '1', '1') 3
+  cubic anomaly of colour: 0
+  cubic anomaly of plane 1: 0
+  cubic anomaly of plane 2: 0
+  cubic anomaly of plane 3: 0
+== charge
+lowest weights in the turned sector: E8 [np.float64(0.333), np.float64(0.667), np.float64(1.0)]  planes [np.float64(0.333), np.float64(0.667), np.float64(1.0)]
+remainder modulo 1 of the electric charge: quark +2/3, colourless whole.  Unknown remainders: x on the 27, y on the 3 of each plane force, in thirds
+   planes without a force (any size) : solutions []
+   planes with SU(3)^3 : solutions [(1, (2, 2, 1))]
+   without a force on the planes the 81 (3b, 1) have charge 0 and colour: loose thirds
+== locks
+which common parts of colour with the planes leave some lock field neutral (1 = same, -1 = conjugate, 0 = apart):
+   planes (1, 0, 0) colour level 2 ; neutral field in (3b; planes a, b): [(1, 2), (1, 3)]
+   planes (1, 1, 0) colour level 3 ; neutral field in (3b; planes a, b): [(1, 3), (2, 3)]
+   planes (1, 1, 1) colour level 4 ; neutral field in (3b; planes a, b): []
+   planes (1, 1, -1) colour level 4 ; neutral field in (3b; planes a, b): []
+   planes (1, -1, 0) colour level 3 ; neutral field in (3b; planes a, b): [(1, 3)]
+   planes (1, -1, -1) colour level 4 ; neutral field in (3b; planes a, b): [(2, 3)]
+   planes (-1, 0, 0) colour level 2 ; neutral field in (3b; planes a, b): []
+   planes (-1, -1, 0) colour level 3 ; neutral field in (3b; planes a, b): [(1, 2)]
+   planes (-1, -1, -1) colour level 4 ; neutral field in (3b; planes a, b): [(1, 2), (1, 3), (2, 3)]
+  three by three, eps_abc, one copy: |D| 1.2e-16; |F| 0.0e+00; massless force bosons 8 of 24, of them with a part in colour 8; heavy ones, 2 M^2 / (g^2 |v|^2): {0.5: 16}
+  the current's own particle, sum_i (i, i, i), one copy: |D| 0.0e+00; |F| 0.0e+00; massless force bosons 4 of 24, of them with a part in colour 2; heavy ones, 2 M^2 / (g^2 |v|^2): {0.333: 18, 1.0: 2}
+  pair, delta_ia, one copy: |D| 1.7e+00; |F| 0.0e+00; massless force bosons 11 of 24, of them with a part in colour 8; heavy ones, 2 M^2 / (g^2 |v|^2): {0.5: 4, 0.667: 9}
+  pair, delta_ia, three copies: |D| 2.2e-16; |F| 1.2e+01; massless force bosons 8 of 24, of them with a part in colour 8; heavy ones, 2 M^2 / (g^2 |v|^2): {0.333: 8, 0.667: 8}
+after eps_abc: triplets 270 , 6b 27 , 10b 3, antitriplets 0; anomaly 0
+== family
+unturned: families 9 = 3 of the family force x 3 right planes; sizes and shapes of the planes when the left planes turn too: 9 ; when only the right side turns: 0
+turned: families (1, 27) 27 ; particles of the current G_(-2/3)|point>: 27 (trace of 3b x 3 vibrations, one per fixed point)
+dressing with a neutral field: the 3 x 27 root [-1.0, 0.0, 0.0, -1.0, 0.0, 0.0, 0.0, 0.0] is blind to 40 roots of E6 (SO(10) has 40)
+three-field coupling eps_abc eps_ijk = third derivative of det T, T = 3 x 3 matrix of sizes.  Mass pattern of the nine by direction of the Higgs:
+   locked, delta_ai : {2.0: 1, 1.0: 8}
+   one family, rank one : {1.0: 4, 0.0: 5}
+   rank two : {1.414214: 2, 1.0: 4, 0.0: 3}
+lock on, delta_ai: |D| 0.0 ; family bosons, relative M^2: {0.5: 8} ; E6 untouched
+== m55
+M55, fermions by (colour 1, colour 2); copies of one weight, field and mirror
+   Q {(('0', '3b'), 'field'): 4, (('3b', '0'), 'field'): 3, (('0', '3'), 'mirror'): 1, (('3', '0'), 'mirror'): 3}
+   u {(('3', '0'), 'field'): 1, (('0', '3'), 'field'): 3, (('3b', '0'), 'mirror'): 1}
+   d {(('0', '3'), 'field'): 13, (('3b', '3b'), 'field'): 2, (('3', '0'), 'field'): 11, (('3b', '0'), 'mirror'): 11, (('3', '3'), 'mirror'): 2, (('0', '3b'), 'mirror'): 10}

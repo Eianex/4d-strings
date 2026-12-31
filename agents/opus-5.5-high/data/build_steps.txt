@@ -1,0 +1,97 @@
+### build_steps.py numbers
+g 0.709 y_c 0.00136 +- 0.00021 ; m_c/m_t 0.00318 (SM) 0.00256 (two Higgs, superpartners)
+a. S/M_P from the charm: 4.05e-04 to 7.00e-04  S = 9.86e+14 to 1.70e+15 GeV
+   the same from the ratio to the top, y_c/y_t = N S/M_P: 7.97e-04 6.43e-04 1.00e-03
+   factor on m_nu from 1e12, 1e15 GeV down, SM [0.788 0.775]
+   factor on m_nu from 1e12, 1e15 GeV down, MSSM [0.95 1.02]
+S/M_P 4.05e-04: M step 1 6.99e+14, M step 2 8.95e+11 to 1.13e+12 GeV
+   m_nu in eV without running: power 0 (y1 y2/M1, y2 y2/M2, or L L H H) ['2.8e-05', '3.5e-05'] | power -1 (y1 y1/M1) 2.2e-02 | (y1 y2/M2) 1.7e-02 to 2.7e-02 | power -2 (y1 y1/M2) ['1.7e+01', '1.3e+01']
+S/M_P 7.00e-04: M step 1 1.21e+15, M step 2 2.67e+12 to 3.37e+12 GeV
+   m_nu in eV without running: power 0 (y1 y2/M1, y2 y2/M2, or L L H H) ['2.8e-05', '3.5e-05'] | power -1 (y1 y1/M1) 1.3e-02 | (y1 y2/M2) 1.0e-02 to 1.6e-02 | power -2 (y1 y1/M2) ['5.7e+00', '4.5e+00']
+S/M_P that gives 0.050 eV with y1 y1/M1: 1.76e-04 ; with y1 y1/M2: 7.10e-03
+relation without S: m_nu = N g^2 v^3/(M_P m_c) = ['1.5e-02', '1.8e-02'] eV
+if the string fixes S/M_P = 0.05: step 2 of quarks 0.112 to 0.141; charm asks 2.09 values if every new coefficient were one; m_nu 0.05 eV asks power -2.89
+if the string fixes S/M_P = 0.1: step 2 of quarks 0.224 to 0.282; charm asks 2.72 values if every new coefficient were one; m_nu 0.05 eV asks power -3.75
+### build_steps.py terms
+odd N 61 Counter({2: 38, 3: 16, 1: 4, 0: 3}) even S 70 odd nu 13 [188, 189, 237, 238, 329, 331, 333, 334, 335, 398, 399, 420, 421] odd mirrors [102, 104, 105, 128, 130, 131, 162, 163, 247, 248] H_u [103, 129, 164, 165, 245, 246, 338, 339]
+N without hidden non-abelian charge [115, 145, 351, 434, 435, 436, 437] S 10
+three fields NNS 65 sectors Counter({(2, 2, 2): 28, (1, 2, 3): 21, (0, 3, 3): 16}) [(9, 434, 445), (9, 435, 444), (10, 434, 443), (10, 435, 442), (11, 434, 441), (11, 435, 440), (12, 434, 439), (12, 435, 438), (18, 426, 445), (18, 430, 441), (18, 432, 439), (18, 435, 437), (19, 427, 444), (19, 431, 440), (19, 433, 438), (20, 434, 436)]
+     with S1a [(10, 434, 443), (11, 434, 441), (11, 435, 440), (19, 427, 444), (19, 431, 440), (19, 433, 438), (20, 434, 436), (93, 178, 430), (96, 179, 426), (115, 365, 437), (145, 283, 432), (258, 276, 302)]
+     with S1b [(11, 434, 441), (11, 435, 440), (18, 426, 445), (18, 430, 441), (18, 432, 439), (18, 435, 437), (19, 427, 444), (19, 431, 440), (19, 433, 438), (20, 434, 436), (93, 178, 430), (96, 179, 426)]
+     with S1c (best forces) [(10, 434, 443), (11, 434, 441), (11, 435, 440), (19, 427, 444), (19, 431, 440), (19, 433, 438), (20, 434, 436), (90, 179, 432), (93, 178, 430), (115, 365, 437), (145, 286, 426), (263, 276, 297)]
+three fields SSS 8 sectors Counter({(2, 2, 2): 4, (0, 3, 3): 2, (1, 2, 3): 2}) [(18, 428, 443), (19, 429, 442), (136, 294, 442), (144, 255, 442), (255, 281, 303), (255, 282, 302), (263, 282, 294), (264, 281, 294)]
+     with S1a []
+     with S1b []
+     with S1c (best forces) []
+three fields LLbS 11 sectors Counter({(2, 2, 2): 8, (1, 2, 3): 3}) [(128, 333, 428), (130, 331, 428), (131, 329, 428), (162, 174, 238), (162, 175, 237), (162, 183, 189), (162, 184, 188), (163, 172, 238), (163, 173, 237), (163, 181, 189), (163, 182, 188)]
+     with S1a [(162, 175, 237), (163, 181, 189)]
+     with S1b [(162, 183, 189), (163, 172, 238)]
+     with S1c (best forces) [(162, 184, 188), (163, 173, 237)]
+three fields HLN 15 sectors Counter({(2, 2, 2): 12, (1, 2, 3): 3}) [(129, 329, 432), (129, 331, 430), (129, 333, 426), (164, 171, 238), (164, 180, 189), (165, 171, 237), (165, 180, 188), (329, 338, 362), (329, 339, 361), (331, 338, 358), (331, 339, 357), (333, 338, 354), (333, 339, 353), (334, 339, 351), (335, 338, 351)]
+     with S1a [(129, 329, 432), (129, 331, 430), (129, 333, 426), (164, 171, 238), (164, 180, 189), (165, 171, 237), (165, 180, 188), (329, 338, 362), (329, 339, 361), (331, 338, 358), (331, 339, 357), (333, 338, 354)]
+     with S1b [(129, 329, 432), (129, 331, 430), (129, 333, 426), (164, 171, 238), (164, 180, 189), (165, 171, 237), (165, 180, 188), (329, 338, 362), (329, 339, 361), (331, 338, 358), (331, 339, 357), (333, 338, 354)]
+     with S1c (best forces) [(129, 329, 432), (129, 331, 430), (129, 333, 426), (164, 171, 238), (164, 180, 189), (165, 171, 237), (165, 180, 188), (329, 338, 362), (329, 339, 361), (331, 338, 358), (331, 339, 357), (333, 338, 354)]
+N with L H at first order [171, 180, 351, 353, 354, 357, 358, 361, 362, 426, 430, 432] | N with a first-order mass allowed [10, 94, 95, 115, 145, 171, 178, 179, 180, 254, 256, 257, 258, 259, 260, 261, 262, 265, 266, 275, 276, 285, 293, 295, 296, 297, 298, 299, 300, 301, 304, 305, 426, 427, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 444, 445] | both [171, 180, 426, 430, 432]
+L L H H: by charges 0, non-zero 0, coefficient zero 0
+   sectors {}
+   sizes {}
+   with the values of S1a: 0 []
+   with the values of S1b: 0 []
+   with the values of S1c (best forces): 0 []
+L H N S: by charges 112, non-zero 80, coefficient zero 32
+   sectors {(2, 1, 1, 2): 40, (2, 2, 1, 1): 8, (2, 2, 2, 0): 16, (2, 1, 2, 1): 6, (2, 1, 3, 0): 6, (3, 1, 0, 2): 32, (3, 1, 1, 1): 4}
+   sizes {0.0: 32, 0.512: 8, 0.963: 4, 1.213: 8, 2.188: 4, 2.281: 4, 2.6: 8, 2.757: 8, 2.874: 8, 3.011: 4, 3.017: 8, 3.794: 8, 3.95: 8}
+   with the values of S1a: 22 [((188, 103, 95, 181), 0.0), ((188, 103, 145, 302), 1.213), ((188, 129, 94, 384), 2.874), ((189, 103, 95, 181), 0.0), ((189, 103, 145, 302), 3.794), ((189, 129, 94, 384), 2.757), ((237, 103, 94, 175), 0.0), ((237, 129, 95, 372), 2.757), ((238, 103, 94, 175), 0.0), ((238, 129, 95, 372), 2.874), ((329, 129, 433, 19), 0.0), ((331, 129, 431, 19), 0.0)]
+   with the values of S1b: 38 [((188, 103, 94, 183), 0.0), ((188, 129, 95, 381), 2.757), ((188, 245, 385, 18), 0.963), ((188, 246, 385, 18), 3.011), ((188, 338, 297, 18), 2.188), ((188, 339, 297, 18), 2.281), ((189, 103, 94, 183), 0.0), ((189, 129, 95, 381), 2.874), ((189, 245, 385, 18), 3.011), ((189, 246, 385, 18), 0.963), ((189, 338, 297, 18), 2.281), ((189, 339, 297, 18), 2.188)]
+   with the values of S1c (best forces): 22 [((188, 103, 94, 184), 0.0), ((188, 129, 95, 381), 2.757), ((189, 103, 94, 184), 0.0), ((189, 129, 95, 381), 2.874), ((237, 103, 95, 173), 0.0), ((237, 103, 145, 263), 1.213), ((237, 129, 94, 374), 2.757), ((238, 103, 95, 173), 0.0), ((238, 103, 145, 263), 3.794), ((238, 129, 94, 374), 2.874), ((329, 129, 433, 19), 0.0), ((331, 129, 431, 19), 0.0)]
+N N S S: by charges 682, non-zero 568, coefficient zero 114
+   sectors {(0, 1, 2, 3): 5, (0, 2, 1, 3): 2, (0, 2, 2, 2): 176, (0, 3, 0, 3): 1, (1, 2, 0, 3): 15, (1, 2, 1, 2): 60, (1, 3, 0, 2): 58, (2, 2, 0, 2): 318, (2, 3, 0, 1): 28, (2, 2, 1, 1): 12, (3, 3, 0, 0): 7}
+   sizes {0.0: 114, 0.045: 4, 0.312: 4, 0.406: 48, 0.8: 4, 0.926: 4, 0.963: 48, 1.035: 4, 1.066: 12, 1.213: 8, 1.214: 4, 1.342: 6, 1.529: 48, 1.586: 4, 1.696: 4, 1.757: 4, 1.784: 4, 2.064: 48, 2.188: 8, 2.281: 8, 2.315: 4, 2.389: 4, 2.395: 48, 2.517: 4, 2.6: 26, 2.622: 4, 2.767: 48, 2.976: 12, 3.011: 48, 3.017: 26, 3.059: 4, 3.135: 48, 3.243: 4, 3.75: 6, 3.794: 8}
+   with the values of S1a: 47 [((10, 115, 365, 443), 0.0), ((10, 179, 302, 372), 1.529), ((10, 376, 176, 302), 0.963), ((10, 377, 175, 302), 3.011), ((33, 179, 294, 372), 2.064), ((33, 376, 176, 294), 0.406), ((33, 377, 175, 294), 3.135), ((59, 179, 294, 372), 2.395), ((59, 376, 176, 294), 3.135), ((59, 377, 175, 294), 0.406), ((115, 357, 58, 443), 3.017), ((115, 358, 58, 443), 2.6)]
+   with the values of S1b: 46 [((10, 179, 264, 381), 2.767), ((10, 377, 183, 264), 3.011), ((10, 385, 177, 264), 0.963), ((33, 179, 255, 381), 2.064), ((33, 377, 183, 255), 0.406), ((33, 385, 177, 255), 3.135), ((59, 179, 255, 381), 2.395), ((59, 377, 183, 255), 3.135), ((59, 385, 177, 255), 0.406), ((115, 436, 20, 365), 0.0), ((115, 439, 34, 359), 2.6), ((115, 439, 58, 364), 2.6)]
+   with the values of S1c (best forces): 46 [((10, 115, 365, 443), 0.0), ((10, 179, 263, 381), 1.529), ((10, 377, 184, 263), 3.011), ((10, 385, 176, 263), 0.963), ((33, 179, 255, 381), 2.064), ((33, 377, 184, 255), 3.135), ((33, 385, 176, 255), 0.406), ((59, 179, 255, 381), 2.395), ((59, 377, 184, 255), 0.406), ((59, 385, 176, 255), 3.135), ((115, 357, 32, 443), 2.6), ((115, 358, 32, 443), 3.017)]
+### build_steps.py ladder
+N with L H N: [171, 180, 351, 353, 354, 357, 358, 361, 362, 426, 430, 432] | N with L H N S: [33, 59, 94, 95, 145, 258, 297, 376, 385]
+steps (L H N, L H N', N N') = (0, 1, 1) power of S in m_nu: 0 pairs 3 [((145, 432), [283]), ((145, 430), [284]), ((145, 426), [286])]
+steps (L H N, L H N', N N') = (0, 1, 2) power of S in m_nu: -1 pairs 6 [((33, 171), [(294, 379), (294, 380)]), ((33, 180), [(255, 379), (255, 380)]), ((59, 171), [(294, 379), (294, 380)]), ((59, 180), [(255, 379), (255, 380)]), ((171, 385), [(31, 279), (31, 280)]), ((180, 376), [(31, 279), (31, 280)])]
+steps (L H N, L H N', N N') = (1, 1, 2) power of S in m_nu: 0 pairs 4 [((33, 376), [(176, 294), (177, 294)]), ((33, 385), [(176, 255), (177, 255)]), ((59, 376), [(176, 294), (177, 294)]), ((59, 385), [(176, 255), (177, 255)])]
+Higgs of first-order L H N: [129, 164, 165, 338, 339] ; of L H N S: [103, 129, 245, 246, 338, 339] ; of the top: 245, 246
+### build_steps.py seesaw
+N with a first-order L H N: {171: [(238, 164), (237, 165)], 180: [(189, 164), (188, 165)], 351: [(334, 339), (335, 338)], 353: [(333, 339)], 354: [(333, 338)], 357: [(331, 339)], 358: [(331, 338)], 361: [(329, 339)], 362: [(329, 338)], 426: [(333, 129)], 430: [(331, 129)], 432: [(329, 129)]}
+first-order N N' S with both N of that list: []
+electron partner of each neutrino (346, 347 are the tau's): {188: 190, 189: 191, 237: 239, 238: 240, 329: 341, 331: 343, 333: 345, 334: 346, 335: 347, 398: 400, 399: 401, 420: 422, 421: 423}
+S1a point 0 largest S/M_P 0.0006: light nu 6, light H_u 3, asymmetry 4.1e-19, poles 0, massless N 37, heavy N from 1.7e+12 to 1.3e+15 GeV
+     Yukawa with heavy N, median 0.0  with massless N, median [2.45027e-01 4.75704e-17 4.34869e-17]  seesaw masses with the heavy N in eV, median [1.514208e-32 2.384916e-49 1.363187e-50 1.448679e-53] max [4.627916e-32 1.243649e-48 9.316210e-50 2.060233e-52]
+S1a point 0 largest S/M_P 0.006: light nu 6, light H_u 3, asymmetry 5.2e-18, poles 0, massless N 37, heavy N from 1.7e+14 to 1.3e+16 GeV
+     Yukawa with heavy N, median 0.0  with massless N, median [2.45027e-01 4.82508e-18 1.35841e-18]  seesaw masses with the heavy N in eV, median [9.807600e-35 2.011783e-51 9.773544e-53 1.676916e-68] max [2.997524e-34 1.315102e-50 7.672687e-52 1.971044e-67]
+S1a point 1 largest S/M_P 0.0006: light nu 6, light H_u 3, asymmetry 3.8e-19, poles 0, massless N 37, heavy N from 1.2e+12 to 1.2e+15 GeV
+     Yukawa with heavy N, median 0.0  with massless N, median [2.08984e-01 1.28811e-17 1.42579e-18]  seesaw masses with the heavy N in eV, median [5.740911e-32 1.751143e-48 1.018456e-49 9.804633e-66] max [1.754611e-31 1.346142e-47 4.362223e-49 1.104293e-64]
+S1b point 0 largest S/M_P 0.0006: light nu 7, light H_u 3, asymmetry 6.0e-20, poles 0, massless N 27, heavy N from 1.5e+11 to 1.4e+15 GeV
+     Yukawa with heavy N, median 0.0  with massless N, median [3.12318e-14 1.95824e-16 2.55527e-30]  seesaw masses with the heavy N in eV, median [4.899732e-42 1.436439e-47 1.225768e-51 2.814519e-54] max [8.820293e-42 6.707916e-47 1.475724e-50 3.493768e-53]
+S1b point 0 largest S/M_P 0.006: light nu 7, light H_u 3, asymmetry 1.4e-18, poles 0, massless N 27, heavy N from 1.5e+13 to 1.4e+16 GeV
+     Yukawa with heavy N, median 0.0  with massless N, median [2.48761e-15 4.68086e-16 1.22531e-31]  seesaw masses with the heavy N in eV, median [3.284563e-46 1.251378e-48 1.372935e-52 5.580546e-57] max [5.743583e-46 2.236820e-48 3.889517e-51 6.382393e-56]
+S1b point 1 largest S/M_P 0.0006: light nu 7, light H_u 3, asymmetry 6.6e-20, poles 0, massless N 27, heavy N from 1.1e+11 to 1.4e+15 GeV
+     Yukawa with heavy N, median 0.0  with massless N, median [2.64882e-14 2.55002e-16 1.50364e-30]  seesaw masses with the heavy N in eV, median [2.527718e-42 2.646800e-47 5.772688e-51 3.337268e-53] max [4.547402e-42 6.656874e-47 8.482700e-50 5.143837e-52]
+S1c (best forces) point 0 largest S/M_P 0.0006: light nu 8, light H_u 3, asymmetry 4.0e-19, poles 0, massless N 35, heavy N from 7.8e+11 to 1.3e+15 GeV
+     Yukawa with heavy N, median 0.0  with massless N, median [3.49310e-01 7.01597e-17 5.84469e-18]  seesaw masses with the heavy N in eV, median [1.820345e-31 6.705897e-48 3.074079e-49 2.234231e-55] max [5.563571e-31 4.794139e-47 2.931722e-48 3.814503e-54]
+S1c (best forces) point 0 largest S/M_P 0.006: light nu 8, light H_u 3, asymmetry 2.6e-18, poles 0, massless N 35, heavy N from 7.8e+13 to 1.3e+16 GeV
+     Yukawa with heavy N, median 0.0  with massless N, median [3.49310e-01 5.80640e-17 9.50798e-18]  seesaw masses with the heavy N in eV, median [8.806064e-37 1.388807e-52 1.222964e-53 1.314589e-56] max [2.691422e-36 7.087209e-52 6.683521e-53 2.034696e-55]
+S1c (best forces) point 1 largest S/M_P 0.0006: light nu 8, light H_u 3, asymmetry 3.9e-19, poles 0, massless N 35, heavy N from 1.2e+12 to 1.4e+15 GeV
+     Yukawa with heavy N, median 0.0  with massless N, median [3.72178e-01 5.65791e-17 4.34876e-17]  seesaw masses with the heavy N in eV, median [1.004666e-30 1.960586e-46 8.749599e-47 1.879393e-47] max [3.070588e-30 5.993074e-46 4.107767e-46 1.279165e-46]
+### build_steps.py fixed
+S1 anomaly vector squared 0.0 neutral uncoloured fields 131
+   no anomalous U(1): D = 0 leaves the overall size of S free
+S2 anomaly vector squared 576.0 neutral uncoloured fields 179
+   least sum of X 0 2.0 largest X there 1.0 => root of the sum over M_P 0.0798 largest single 0.0564 fields on 2
+S4 anomaly vector squared 576.0 neutral uncoloured fields 171
+   least sum of X 0 4.3333 largest X there 1.0 => root of the sum over M_P 0.1174 largest single 0.0564 fields on 11
+### build_steps.py lab
+root of the other block of grade 0 whole charges: False
+root of the other block of grade 1 whole charges: True
+matter weights 692 ; (highest colour weight, weak weight >= 0, Y): number {('1', 0, -1.0): 60, ('1', 0, 0.0): 121, ('1', 0, 1.0): 54, ('1', 0, 2.0): 3, ('1', 1, -1.5): 3, ('1', 1, -0.5): 31, ('1', 1, 0.5): 40, ('3', 0, -0.6667): 20, ('3', 0, 0.3333): 28, ('3', 0, 1.3333): 3, ('3b', 0, -0.3333): 10, ('3b', 0, 0.6667): 5, ('3b', 1, -0.8333): 3, ('3b', 1, 0.1667): 15}
+neutral 121 Counter({0: 59, 2: 25, 3: 20, 1: 17}) nu-type 31 Counter({3: 17, 2: 14}) H_u-type 40 Counter({2: 20, 3: 20})
+L H N at first order 200 Counter({(2, 2, 2): 100, (3, 3, 0): 100}) ; neutral N in them 50
+N N S at first order 200 Counter({(0, 0, 0): 100, (1, 2, 3): 100})
+N N S with two N that have L H N: 0 Counter()
+by charges only: N with L H N S 76 ; terms N N' S S' with N from L H N, by partner {('', 'y1 y2/M2'): 1680, ('y1 y1/M2', ''): 840}
+L H N and N N S share an N: 50

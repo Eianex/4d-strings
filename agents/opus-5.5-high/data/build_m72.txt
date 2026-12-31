@@ -1,0 +1,458 @@
+##### proton
+== proton
+pure force ['D4:4'] fields 328 {'Q+': 3, 'Q-': 3, 'u': 4, 'd': 7, 'Hu-': 7, 'Hu+': 7, 'L+': 10, 'L-': 10, 'e': 3, '~Q+': 0, '~Q-': 0, '~u': 1, '~d': 4, '~e': 0, 'N': 93}
+parity: even neutral 72, on 54, U(1) left 3;  triplets T even 3 of 4, D even 3 of 7;  H_u even 7 of 7, H_d even 7 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 36 of 36
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u d D: first order 4 by parity {'ooe': 2, 'oeo': 2}; with the triplet even and matter odd: to all orders 48 of 48
+parity: even neutral 84, on 62, U(1) left 1;  triplets T even 3 of 4, D even 3 of 7;  H_u even 7 of 7, H_d even 7 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 36 of 36
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u d D: first order 4 by parity {'ooe': 2, 'oeo': 2}; with the triplet even and matter odd: to all orders 48 of 48
+parity: even neutral 72, on 54, U(1) left 3;  triplets T even 3 of 4, D even 3 of 7;  H_u even 7 of 7, H_d even 7 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 36 of 36
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u d D: first order 4 by parity {'ooe': 2, 'oeo': 2}; with the triplet even and matter odd: to all orders 48 of 48
+parity: even neutral 72, on 54, U(1) left 3;  triplets T even 3 of 4, D even 3 of 7;  H_u even 7 of 7, H_d even 7 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 36 of 36
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u d D: first order 4 by parity {'ooe': 2, 'oeo': 2}; with the triplet even and matter odd: to all orders 48 of 48
+parity: even neutral 26, on 9, U(1) left 9;  triplets T even 1 of 4, D even 1 of 7;  H_u even 1 of 7, H_d even 1 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 8 of 27
+   u d D: first order 4 by parity {'oeo': 2, 'ooe': 2}; with the triplet even and matter odd: to all orders 4 of 18
+parity: even neutral 14, on 9, U(1) left 9;  triplets T even 1 of 4, D even 1 of 7;  H_u even 1 of 7, H_d even 1 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 8 of 27
+   u d D: first order 4 by parity {'oeo': 2, 'ooe': 2}; with the triplet even and matter odd: to all orders 4 of 18
+parity: even neutral 26, on 9, U(1) left 9;  triplets T even 1 of 4, D even 1 of 7;  H_u even 1 of 7, H_d even 1 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 8 of 27
+   u d D: first order 4 by parity {'oeo': 2, 'ooe': 2}; with the triplet even and matter odd: to all orders 4 of 18
+parity: even neutral 26, on 9, U(1) left 9;  triplets T even 1 of 4, D even 1 of 7;  H_u even 1 of 7, H_d even 1 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 8 of 27
+   u d D: first order 4 by parity {'oeo': 2, 'ooe': 2}; with the triplet even and matter odd: to all orders 4 of 18
+parity: even neutral 84, on 62, U(1) left 1;  triplets T even 3 of 4, D even 3 of 7;  H_u even 7 of 7, H_d even 7 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 36 of 36
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u d D: first order 4 by parity {'ooe': 2, 'oeo': 2}; with the triplet even and matter odd: to all orders 48 of 48
+parity: even neutral 72, on 54, U(1) left 3;  triplets T even 3 of 4, D even 3 of 7;  H_u even 7 of 7, H_d even 7 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 36 of 36
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u d D: first order 4 by parity {'ooe': 2, 'oeo': 2}; with the triplet even and matter odd: to all orders 48 of 48
+parity: even neutral 72, on 54, U(1) left 3;  triplets T even 3 of 4, D even 3 of 7;  H_u even 7 of 7, H_d even 7 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 36 of 36
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u d D: first order 4 by parity {'ooe': 2, 'oeo': 2}; with the triplet even and matter odd: to all orders 48 of 48
+parity: even neutral 72, on 54, U(1) left 3;  triplets T even 3 of 4, D even 3 of 7;  H_u even 7 of 7, H_d even 7 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 36 of 36
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 27 of 27
+   u d D: first order 4 by parity {'ooe': 2, 'oeo': 2}; with the triplet even and matter odd: to all orders 48 of 48
+parity: even neutral 14, on 9, U(1) left 9;  triplets T even 1 of 4, D even 1 of 7;  H_u even 1 of 7, H_d even 1 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 8 of 27
+   u d D: first order 4 by parity {'oeo': 2, 'ooe': 2}; with the triplet even and matter odd: to all orders 4 of 18
+parity: even neutral 26, on 9, U(1) left 9;  triplets T even 1 of 4, D even 1 of 7;  H_u even 1 of 7, H_d even 1 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 8 of 27
+   u d D: first order 4 by parity {'oeo': 2, 'ooe': 2}; with the triplet even and matter odd: to all orders 4 of 18
+parity: even neutral 26, on 9, U(1) left 9;  triplets T even 1 of 4, D even 1 of 7;  H_u even 1 of 7, H_d even 1 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 8 of 27
+   u d D: first order 4 by parity {'oeo': 2, 'ooe': 2}; with the triplet even and matter odd: to all orders 4 of 18
+parity: even neutral 26, on 9, U(1) left 9;  triplets T even 1 of 4, D even 1 of 7;  H_u even 1 of 7, H_d even 1 of 10
+   Q Q T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   u e T: first order 0 by parity {}; with the triplet even and matter odd: to all orders 0 of 9
+   Q L D: first order 0 by parity {}; with the triplet even and matter odd: to all orders 8 of 27
+   u d D: first order 4 by parity {'oeo': 2, 'ooe': 2}; with the triplet even and matter odd: to all orders 4 of 18
+##### order
+== order
+neutral fields with first-order masses: {221: ['3(-2/6)'], 220: ['3(-2/6)'], 186: ['3(-2/6)'], 320: ['3(-2/6)'], 175: ['3(1/6)'], 327: ['2(0/6)']}
+== even neutral 84, all even on: on 62, U(1) left 1
+  mass (3,2) 1/6 3 x 0 shortest per row, even rows then odd:  
+  mass (3,1) -2/6 4 x 7 shortest per row, even rows then odd: [2, 2, 2] [1]
+  mass (3,1) 1/6 3 x 3 shortest per row, even rows then odd: [1, 1, 2] []
+  mass (3,1) 4/6 1 x 4 shortest per row, even rows then odd: [] [2]
+  mass (1,2) 3/6 7 x 10 shortest per row, even rows then odd: [1, 1, 1, 2, 2, 2, 2] []
+  mass (1,1) 6/6 3 x 0 shortest per row, even rows then odd:  
+  even D 54 (T0): shortest u d D 0, Q L D 2
+  even D 55 (T0): shortest u d D 0, Q L D 2
+  even D 73 (T1): shortest u d D 2, Q L D 2
+  even T 226 (T2): shortest Q Q T 1, u e T 1
+  even T 227 (T2): shortest Q Q T 1, u e T 1
+  even T 319 (T3): shortest Q Q T 3, u e T 1
+== even neutral 84, without the first-order ones: on 60, U(1) left 1
+  mass (3,2) 1/6 3 x 0 shortest per row, even rows then odd:  
+  mass (3,1) -2/6 4 x 7 shortest per row, even rows then odd: [2, 2, 2] [2]
+  mass (3,1) 1/6 3 x 3 shortest per row, even rows then odd: [2, 2, 2] []
+  mass (3,1) 4/6 1 x 4 shortest per row, even rows then odd: [] [2]
+  mass (1,2) 3/6 7 x 10 shortest per row, even rows then odd: [1, 1, 1, 2, 2, 2, 2] []
+  mass (1,1) 6/6 3 x 0 shortest per row, even rows then odd:  
+  even D 54 (T0): shortest u d D 0, Q L D 2
+  even D 55 (T0): shortest u d D 0, Q L D 2
+  even D 73 (T1): shortest u d D 2, Q L D 2
+  even T 226 (T2): shortest Q Q T 1, u e T 1
+  even T 227 (T2): shortest Q Q T 1, u e T 1
+  even T 319 (T3): shortest Q Q T 3, u e T 1
+##### decay
+== decay
+== all even on: 84 fields on; roots 72, picture changes 82
+fields u [48, 49, 89, 252] d [0, 66, 230, 231] D [54, 55, 73] [14, 15, 74] Q [108, 262, 263] [102, 256, 257] L [24, 25, 77] e [216, 217, 304] T [226, 227, 319] [224, 225, 318]
+   u d D (rows u, columns d) 0: [[2, 3, 3, 3], [0, 3, 3, 3], [3, 3, 2, 2], [3, 2, 1, 1]] 1: [[0, 3, 3, 3], [2, 3, 3, 3], [3, 3, 2, 2], [3, 2, 1, 1]] 2: [[3, 2, 2, 2], [3, 2, 2, 2], [3, 3, 3, 3], [3, 2, 2, 2]]
+   Q L D (rows Q, columns L) 0: [[3, 3, 3], [3, 3, 2], [3, 3, 2]] 1: [[3, 3, 3], [3, 3, 2], [3, 3, 2]] 2: [[3, 3, 3], [2, 2, 2], [2, 2, 2]]
+   Q Q T 0: [[99, 1, 1], [1, 3, 3], [1, 3, 3]] 1: [[99, 1, 1], [1, 3, 3], [1, 3, 3]] 2: [[3, 3, 3], [3, 3, 3], [3, 3, 3]]
+   u e T (rows u, columns e) 0: [[3, 3, 1], [3, 3, 1], [3, 3, 3], [3, 3, 3]] 1: [[3, 3, 1], [3, 3, 1], [3, 3, 3], [3, 3, 3]] 2: [[1, 1, 99], [1, 1, 99], [3, 3, 3], [3, 3, 3]]
+   mass T D [[2, 2, 2], [2, 2, 2], [2, 2, 2]]
+   neutral fields in the product of the two couplings, best choice of the light family: {'u d D, Q L D': 6, 'Q Q T, u e T': 6}  any family: {'u d D, Q L D': 2, 'Q Q T, u e T': 2}
+== without the first-order ones: 81 fields on; roots 72, picture changes 82
+fields u [48, 49, 89, 252] d [0, 66, 230, 231] D [54, 55, 73] [14, 15, 74] Q [108, 262, 263] [102, 256, 257] L [24, 25, 77] e [216, 217, 304] T [226, 227, 319] [224, 225, 318]
+   u d D (rows u, columns d) 0: [[2, 3, 3, 3], [0, 3, 3, 3], [3, 3, 2, 2], [3, 2, 1, 1]] 1: [[0, 3, 3, 3], [2, 3, 3, 3], [3, 3, 2, 2], [3, 2, 1, 1]] 2: [[3, 2, 2, 2], [3, 2, 2, 2], [3, 3, 3, 3], [3, 2, 2, 2]]
+   Q L D (rows Q, columns L) 0: [[3, 3, 3], [3, 3, 2], [3, 3, 2]] 1: [[3, 3, 3], [3, 3, 2], [3, 3, 2]] 2: [[3, 3, 3], [2, 2, 2], [2, 2, 2]]
+   Q Q T 0: [[99, 1, 1], [1, 3, 3], [1, 3, 3]] 1: [[99, 1, 1], [1, 3, 3], [1, 3, 3]] 2: [[3, 3, 3], [3, 3, 3], [3, 3, 3]]
+   u e T (rows u, columns e) 0: [[3, 3, 1], [3, 3, 1], [3, 3, 3], [3, 3, 3]] 1: [[3, 3, 1], [3, 3, 1], [3, 3, 3], [3, 3, 3]] 2: [[1, 1, 99], [1, 1, 99], [3, 3, 3], [3, 3, 3]]
+   mass T D [[2, 2, 2], [2, 2, 2], [2, 2, 2]]
+   neutral fields in the product of the two couplings, best choice of the light family: {'u d D, Q L D': 6, 'Q Q T, u e T': 6}  any family: {'u d D, Q L D': 2, 'Q Q T, u e T': 2}
+##### rule
+== rule
+== all even on: 72 on, U(1) left 3; a term of W made only of fields that are on: True
+   T D (3,-2/6) allowed even-even 9 of 9  odd-odd 4 of 4  largest rank 4 of 4
+   3(1/6) allowed even-even 9 of 9  odd-odd 0 of 0  largest rank 3 of 3
+   3(4/6) allowed even-even 0 of 0  odd-odd 4 of 4  largest rank 1 of 1
+   2(0/6) allowed even-even 20 of 64  odd-odd 18 of 36  largest rank 14 of 14
+   H_u L allowed even-even 49 of 49  odd-odd 0 of 0  largest rank 7 of 7
+   1(3/6) largest rank 43 of 43
+== without the first-order ones: 69 on, U(1) left 3; a term of W made only of fields that are on: True
+   T D (3,-2/6) allowed even-even 9 of 9  odd-odd 4 of 4  largest rank 4 of 4
+   3(1/6) allowed even-even 9 of 9  odd-odd 0 of 0  largest rank 3 of 3
+   3(4/6) allowed even-even 0 of 0  odd-odd 4 of 4  largest rank 1 of 1
+   2(0/6) allowed even-even 20 of 64  odd-odd 18 of 36  largest rank 14 of 14
+   H_u L allowed even-even 49 of 49  odd-odd 0 of 0  largest rank 7 of 7
+   1(3/6) largest rank 43 of 43
+== all even on: 84 on, U(1) left 1; a term of W made only of fields that are on: True
+   T D (3,-2/6) allowed even-even 9 of 9  odd-odd 4 of 4  largest rank 4 of 4
+   3(1/6) allowed even-even 9 of 9  odd-odd 0 of 0  largest rank 3 of 3
+   3(4/6) allowed even-even 0 of 0  odd-odd 4 of 4  largest rank 1 of 1
+   2(0/6) allowed even-even 2 of 4  odd-odd 144 of 144  largest rank 14 of 14
+   H_u L allowed even-even 49 of 49  odd-odd 0 of 0  largest rank 7 of 7
+   1(3/6) largest rank 43 of 43
+== without the first-order ones: 81 on, U(1) left 1; a term of W made only of fields that are on: True
+   T D (3,-2/6) allowed even-even 9 of 9  odd-odd 4 of 4  largest rank 4 of 4
+   3(1/6) allowed even-even 9 of 9  odd-odd 0 of 0  largest rank 3 of 3
+   3(4/6) allowed even-even 0 of 0  odd-odd 4 of 4  largest rank 1 of 1
+   2(0/6) allowed even-even 2 of 4  odd-odd 144 of 144  largest rank 14 of 14
+   H_u L allowed even-even 49 of 49  odd-odd 0 of 0  largest rank 7 of 7
+   1(3/6) largest rank 43 of 43
+== all even on: 72 on, U(1) left 3; a term of W made only of fields that are on: True
+   T D (3,-2/6) allowed even-even 9 of 9  odd-odd 4 of 4  largest rank 4 of 4
+   3(1/6) allowed even-even 9 of 9  odd-odd 0 of 0  largest rank 3 of 3
+   3(4/6) allowed even-even 0 of 0  odd-odd 4 of 4  largest rank 1 of 1
+   2(0/6) allowed even-even 20 of 64  odd-odd 18 of 36  largest rank 14 of 14
+   H_u L allowed even-even 49 of 49  odd-odd 0 of 0  largest rank 7 of 7
+   1(3/6) largest rank 43 of 43
+== without the first-order ones: 69 on, U(1) left 3; a term of W made only of fields that are on: True
+   T D (3,-2/6) allowed even-even 9 of 9  odd-odd 4 of 4  largest rank 4 of 4
+   3(1/6) allowed even-even 9 of 9  odd-odd 0 of 0  largest rank 3 of 3
+   3(4/6) allowed even-even 0 of 0  odd-odd 4 of 4  largest rank 1 of 1
+   2(0/6) allowed even-even 20 of 64  odd-odd 18 of 36  largest rank 14 of 14
+   H_u L allowed even-even 49 of 49  odd-odd 0 of 0  largest rank 7 of 7
+   1(3/6) largest rank 43 of 43
+== all even on: 72 on, U(1) left 3; a term of W made only of fields that are on: True
+   T D (3,-2/6) allowed even-even 9 of 9  odd-odd 4 of 4  largest rank 4 of 4
+   3(1/6) allowed even-even 9 of 9  odd-odd 0 of 0  largest rank 3 of 3
+   3(4/6) allowed even-even 0 of 0  odd-odd 4 of 4  largest rank 1 of 1
+   2(0/6) allowed even-even 20 of 64  odd-odd 18 of 36  largest rank 14 of 14
+   H_u L allowed even-even 49 of 49  odd-odd 0 of 0  largest rank 7 of 7
+   1(3/6) largest rank 43 of 43
+== without the first-order ones: 69 on, U(1) left 3; a term of W made only of fields that are on: True
+   T D (3,-2/6) allowed even-even 9 of 9  odd-odd 4 of 4  largest rank 4 of 4
+   3(1/6) allowed even-even 9 of 9  odd-odd 0 of 0  largest rank 3 of 3
+   3(4/6) allowed even-even 0 of 0  odd-odd 4 of 4  largest rank 1 of 1
+   2(0/6) allowed even-even 20 of 64  odd-odd 18 of 36  largest rank 14 of 14
+   H_u L allowed even-even 49 of 49  odd-odd 0 of 0  largest rank 7 of 7
+   1(3/6) largest rank 43 of 43
+== all even on: 9 on, U(1) left 9; a term of W made only of fields that are on: True
+   T D (3,-2/6) allowed even-even 0 of 1  odd-odd 1 of 18  largest rank 1 of 4
+   3(1/6) allowed even-even 0 of 9  odd-odd 0 of 0  largest rank 0 of 3
+   3(4/6) allowed even-even 0 of 1  odd-odd 0 of 0  largest rank 0 of 1
+   2(0/6) allowed even-even 0 of 36  odd-odd 0 of 64  largest rank 0 of 14
+   H_u L allowed even-even 0 of 1  odd-odd 0 of 54  largest rank 0 of 7
+   1(3/6) largest rank 13 of 43
+##### mass
+== mass
+(0; 1, 1, 1) is a whole-number sum of picture changes alone: True
+   T D (3,-2/6) rows [(189, 'T2', 'odd'), (226, 'T2', 'even'), (227, 'T2', 'even'), (319, 'T3', 'even')] columns [(12, 'T0'), (54, 'T0'), (55, 'T0'), (70, 'T1'), (73, 'T1'), (236, 'T2'), (237, 'T2')] 
+     fewest fields [[2, -1, -1, 2, -1, 99, 99], [-1, 2, 2, -1, 2, -1, -1], [-1, 2, 2, -1, 2, -1, -1], [-1, 2, 2, -1, 2, -1, -1]] number of products [5, 1, 9, 9, 6, 9, 9, 6, 8, 8, 10]
+   3(1/6) rows [(82, 'T1', 'even'), (136, 'T2', 'even'), (137, 'T2', 'even')] columns [(148, 'T2'), (149, 'T2'), (299, 'T3')] 
+     fewest fields [[2, 2, 2], [99, 99, 2], [99, 99, 2]] number of products [4, 4, 2, 4, 4]
+   3(4/6) rows [(174, 'T2', 'odd')] columns [(48, 'T0'), (49, 'T0'), (89, 'T1'), (252, 'T2')] 
+     fewest fields [[2, 2, 2, 2]] number of products [4, 4, 2, 8]
+   H_u L rows [(170, 'T2', 'even'), (196, 'T2', 'even'), (197, 'T2', 'even'), (266, 'T2', 'even'), (267, 'T2', 'even'), (309, 'T3', 'even'), (311, 'T3', 'even')] columns [(4, 'T0'), (24, 'T0'), (25, 'T0'), (77, 'T1'), (91, 'T1'), (118, 'T1'), (126, 'T2'), (127, 'T2'), (130, 'T2'), (131, 'T2')] 
+     fewest fields [[2, -1, -1, -1, 99, 99, 1, 1, 1, 1], [2, -1, -1, -1, 99, 2, 2, 2, 2, 2], [2, -1, -1, -1, 99, 2, 2, 2, 2, 2], [2, -1, -1, -1, 2, 99, 2, 2, 2, 2], [2, -1, -1, -1, 2, 99, 2, 2, 2, 2], [1, -1, -1, -1, 2, 2, 99, 99, 99, 99], [1, -1, -1, -1, 2, 2, 99, 99, 99, 99]] number of products [4, 1, 1, 1, 1, 2, 4, 1, 1, 1, 1, 2, 4, 1, 1, 1, 1, 2, 4, 1, 1, 1, 1, 2, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+real	0m18.436s
+user	0m8.048s
+sys	0m0.155s
+##### choose
+== choose
+== even neutral 84; products by number of fields: {'T D': {0: 0, 1: 2, 2: 80}, '3(1/6)': {0: 0, 1: 2, 2: 18}, 'u pair': {0: 0, 1: 0, 2: 18}, '2(0/6)': {0: 0, 1: 0, 2: 64}, 'H_u H_d': {0: 0, 1: 6, 2: 66}, 'bottom': {0: 0, 1: 81, 2: 24}, 'tau': {0: 0, 1: 74, 2: 16}, 'top': {0: 2, 1: 62, 2: 20}}
+   asked ('bottom', 'tau', 'u pair') : 68 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 284, 285, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+   asked ('bottom', 'tau') : 68 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 284, 285, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+   asked ('bottom', 'u pair') : 68 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 284, 285, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+   asked ('tau', 'u pair') : 67 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 167, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+   asked ('bottom',) : 68 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 284, 285, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+   asked ('tau',) : 68 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 284, 285, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+   asked ('u pair',) : 68 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 166, 167, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+   asked () : 68 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 284, 285, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+
+real	0m9.586s
+user	0m9.511s
+sys	0m0.204s
+##### choose3
+== choose
+== even neutral 84; products by number of fields: {'T D': {0: 0, 1: 2, 2: 80, 3: 12}, '3(1/6)': {0: 0, 1: 2, 2: 18, 3: 8}, 'u pair': {0: 0, 1: 0, 2: 18}, '2(0/6)': {0: 0, 1: 0, 2: 64}, 'H_u H_d': {0: 0, 1: 6, 2: 66}, 'bottom': {0: 0, 1: 81, 2: 24}, 'tau': {0: 0, 1: 74, 2: 16}, 'top': {0: 2, 1: 62, 2: 20}}
+   allowed at some order: {'T D (3,-2/6)': '13 of 28', '3(1/6)': '9 of 9', '3(4/6)': '4 of 4', '2(0/6)': '146 of 196', 'H_u L': '49 of 70'}
+   asked ('bottom', 'tau', 'u pair') : 68 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 284, 285, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+   allowed at some order: {'T D (3,-2/6)': '13 of 28', '3(1/6)': '9 of 9', '3(4/6)': '4 of 4', '2(0/6)': '146 of 196', 'H_u L': '49 of 70'}
+   asked ('bottom', 'tau') : 68 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 84, 87, 88, 90, 93, 110, 114, 116, 120, 164, 165, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 284, 285, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+
+real	0m10.159s
+user	0m8.637s
+sys	0m0.154s
+##### choose_p
+### without Q_L_D,u_e_T
+== choose
+== even neutral 84; products by number of fields: {'T D': {0: 0, 1: 2, 2: 80, 3: 12}, '3(1/6)': {0: 0, 1: 2, 2: 18, 3: 8}, 'u pair': {0: 0, 1: 0, 2: 18}, '2(0/6)': {0: 0, 1: 0, 2: 64}, 'H_u H_d': {0: 0, 1: 6, 2: 66}, 'bottom': {0: 0, 1: 81, 2: 24}, 'tau': {0: 0, 1: 74, 2: 16}, 'Q L D': {0: 0, 1: 0, 2: 24, 3: 718}, 'u e T': {0: 0, 1: 8, 2: 0, 3: 242}, 'Q Q T': {0: 0, 1: 8, 2: 0, 3: 233}, 'top': {0: 2, 1: 62, 2: 20}}
+   allowed at some order: {'T D (3,-2/6)': '13 of 28', '3(1/6)': '9 of 9', '3(4/6)': '4 of 4', '2(0/6)': '146 of 196', 'H_u L': '49 of 70'}
+   asked ('bottom', 'tau', 'u pair') : 60 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 42, 43, 58, 59, 62, 63, 64, 71, 72, 83, 87, 88, 90, 93, 117, 120, 152, 153, 160, 161, 164, 165, 166, 167, 179, 181, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 270, 271, 272, 273, 274, 275, 276, 277, 301, 302, 303, 305, 315, 322, 323]
+   allowed at some order: {'T D (3,-2/6)': '13 of 28', '3(1/6)': '9 of 9', '3(4/6)': '4 of 4', '2(0/6)': '146 of 196', 'H_u L': '49 of 70'}
+   asked ('bottom', 'tau') : 60 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 42, 43, 58, 59, 62, 63, 64, 71, 72, 83, 87, 88, 90, 93, 117, 120, 152, 153, 160, 161, 164, 165, 166, 167, 181, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 276, 277, 301, 302, 303, 305, 315, 322, 323]
+### without Q_L_D
+== choose
+== even neutral 84; products by number of fields: {'T D': {0: 0, 1: 2, 2: 80, 3: 12}, '3(1/6)': {0: 0, 1: 2, 2: 18, 3: 8}, 'u pair': {0: 0, 1: 0, 2: 18}, '2(0/6)': {0: 0, 1: 0, 2: 64}, 'H_u H_d': {0: 0, 1: 6, 2: 66}, 'bottom': {0: 0, 1: 81, 2: 24}, 'tau': {0: 0, 1: 74, 2: 16}, 'Q L D': {0: 0, 1: 0, 2: 24, 3: 718}, 'u e T': {0: 0, 1: 8, 2: 0, 3: 242}, 'Q Q T': {0: 0, 1: 8, 2: 0, 3: 233}, 'top': {0: 2, 1: 62, 2: 20}}
+   allowed at some order: {'T D (3,-2/6)': '13 of 28', '3(1/6)': '9 of 9', '3(4/6)': '4 of 4', '2(0/6)': '146 of 196', 'H_u L': '49 of 70'}
+   asked ('bottom', 'tau', 'u pair') : 64 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 84, 87, 88, 90, 93, 110, 114, 116, 164, 165, 166, 167, 181, 190, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 278, 279, 282, 283, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+   allowed at some order: {'T D (3,-2/6)': '13 of 28', '3(1/6)': '9 of 9', '3(4/6)': '4 of 4', '2(0/6)': '146 of 196', 'H_u L': '49 of 70'}
+   asked ('bottom', 'tau') : 64 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 42, 43, 58, 59, 62, 63, 64, 71, 72, 83, 87, 88, 90, 93, 116, 117, 120, 152, 153, 160, 161, 164, 165, 166, 167, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 253, 270, 271, 272, 273, 274, 275, 276, 277, 301, 302, 303, 305, 315, 322, 323, 324, 325]
+### without u_e_T
+== choose
+== even neutral 84; products by number of fields: {'T D': {0: 0, 1: 2, 2: 80, 3: 12}, '3(1/6)': {0: 0, 1: 2, 2: 18, 3: 8}, 'u pair': {0: 0, 1: 0, 2: 18}, '2(0/6)': {0: 0, 1: 0, 2: 64}, 'H_u H_d': {0: 0, 1: 6, 2: 66}, 'bottom': {0: 0, 1: 81, 2: 24}, 'tau': {0: 0, 1: 74, 2: 16}, 'Q L D': {0: 0, 1: 0, 2: 24, 3: 718}, 'u e T': {0: 0, 1: 8, 2: 0, 3: 242}, 'Q Q T': {0: 0, 1: 8, 2: 0, 3: 233}, 'top': {0: 2, 1: 62, 2: 20}}
+   allowed at some order: {'T D (3,-2/6)': '13 of 28', '3(1/6)': '9 of 9', '3(4/6)': '4 of 4', '2(0/6)': '146 of 196', 'H_u L': '49 of 70'}
+   asked ('bottom', 'tau', 'u pair') : 66 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 87, 88, 93, 110, 114, 115, 117, 120, 164, 165, 179, 181, 190, 191, 195, 214, 215, 218, 219, 250, 251, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 282, 283, 284, 285, 301, 302, 303, 315, 322, 323, 324, 325]
+   allowed at some order: {'T D (3,-2/6)': '13 of 28', '3(1/6)': '9 of 9', '3(4/6)': '4 of 4', '2(0/6)': '146 of 196', 'H_u L': '49 of 70'}
+   asked ('bottom', 'tau') : 66 on, U(1) left 1 [10, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 44, 45, 58, 59, 62, 63, 64, 75, 78, 83, 87, 88, 93, 110, 114, 115, 117, 120, 164, 165, 179, 181, 190, 191, 195, 214, 215, 218, 219, 250, 251, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 282, 283, 284, 285, 301, 302, 303, 315, 322, 323, 324, 325]
+##### lazy4
+== lazy
+round 0 cuts 223 : 60 on, U(1) left 1 ; products still there {('decay', 4): 24} 1 s
+round 1 cuts 241 : 58 on, U(1) left 1 ; products still there {('decay', 4): 27} 2 s
+round 2 cuts 331 : 58 on, U(1) left 1 ; products still there {('decay', 4): 24} 3 s
+round 3 cuts 373 : 59 on, U(1) left 1 ; products still there {('decay', 4): 8} 4 s
+round 4 cuts 375 : 59 on, U(1) left 1 ; products still there {} 5 s
+   ANSWER [10, 16, 17, 18, 19, 32, 33, 34, 35, 42, 43, 58, 59, 62, 63, 64, 71, 72, 87, 88, 93, 117, 120, 152, 153, 160, 161, 164, 165, 179, 181, 190, 191, 195, 212, 213, 214, 215, 218, 219, 250, 251, 270, 271, 272, 273, 274, 275, 276, 277, 284, 285, 301, 302, 303, 305, 315, 322, 323]
+##### lazy5
+== lazy
+round 0 cuts 223 : 60 on, U(1) left 1 ; products still there {('decay', 5): 27, ('decay', 4): 24} 2 s
+round 1 cuts 331 : 58 on, U(1) left 1 ; products still there {('decay', 5): 18, ('decay', 4): 27} 4 s
+round 2 cuts 430 : 58 on, U(1) left 1 ; products still there {('decay', 5): 34, ('decay', 4): 26} 6 s
+round 3 cuts 469 : 54 on, U(1) left 1 ; products still there {('decay', 5): 26} 7 s
+round 4 cuts 478 : 58 on, U(1) left 1 ; products still there {('decay', 4): 15} 9 s
+round 5 cuts 505 : 57 on, U(1) left 1 ; products still there {('decay', 5): 32, ('decay', 4): 10} 10 s
+round 6 cuts 526 : 56 on, U(1) left 1 ; products still there {('decay', 5): 3, ('decay', 4): 24} 11 s
+round 7 cuts 574 : 54 on, U(1) left 1 ; products still there {('decay', 5): 27, ('decay', 4): 4} 13 s
+round 8 cuts 595 : 54 on, U(1) left 1 ; products still there {} 16 s
+   ANSWER [10, 16, 17, 18, 19, 32, 33, 34, 35, 42, 43, 44, 45, 59, 62, 63, 64, 72, 75, 87, 88, 90, 93, 117, 120, 160, 161, 164, 165, 166, 167, 179, 195, 214, 215, 218, 219, 250, 251, 270, 271, 272, 273, 274, 275, 276, 277, 301, 302, 303, 315, 322, 323, 324]
+##### world
+== world
+W of fields that are on: {3: 2, 4: 116, 5: 4}
+mass T D (3,-2/6) (4, 7): rank with up to 1..5 fields [0, 0, 0, 1, 1] rank allowed at some order 4
+     [189, 226, 227, 319] [12, 54, 55, 70, 73, 236, 237] [[5, 99, 99, 4, 99, 4, 4], [99, 99, 99, 99, 99, 99, 99], [99, 99, 99, 99, 99, 99, 99], [99, 99, 99, 99, 99, 99, 99]]
+mass 3(1/6) (3, 3): rank with up to 1..5 fields [0, 0, 0, 2, 2] rank allowed at some order 3
+     [82, 136, 137] [148, 149, 299] [[99, 99, 99], [4, 4, 4], [4, 4, 4]]
+mass 3(4/6) (1, 4): rank with up to 1..5 fields [0, 1, 1, 1, 1] rank allowed at some order 1
+     [174] [48, 49, 89, 252] [[2, 2, 2, 2]]
+mass 2(0/6) (14, 14): rank with up to 1..5 fields [0, 0, 6, 12, 12] rank allowed at some order 14
+mass H_u L (7, 10): rank with up to 1..5 fields [2, 2, 2, 5, 5] rank allowed at some order 7
+     [170, 196, 197, 266, 267, 309, 311] [4, 24, 25, 77, 91, 118, 126, 127, 130, 131] [[5, 99, 99, 99, 4, 4, 5, 5, 1, 1], [2, 99, 99, 99, 99, 4, 99, 99, 99, 99], [2, 99, 99, 99, 99, 4, 99, 99, 99, 99], [4, 99, 99, 99, 4, 99, 4, 4, 4, 4], [4, 99, 99, 99, 4, 99, 4, 4, 4, 4], [1, 99, 99, 99, 99, 4, 99, 99, 99, 99], [1, 99, 99, 99, 99, 4, 99, 99, 99, 99]]
+mass 1(3/6) (43, 43): rank with up to 1..5 fields [18, 28, 31, 33, 33] rank allowed at some order 43
+u d D ([48, 49, 89, 252], [0, 66, 230, 231], [14, 15, 74]) orders {0: 2, 2: 11, 3: 15, 99: 20} allowed at some order 48 of 48
+Q Q T ([108, 262, 263], [102, 256, 257], [224, 225, 318]) orders {3: 4, 99: 23} allowed at some order 27 of 27
+Q L D ([np.int64(108), np.int64(262), np.int64(263)], [np.int64(24), np.int64(25), np.int64(77)], [np.int64(54), np.int64(55), np.int64(73)]) orders {6: 10, 99: 17} allowed at some order 27 of 27
+u e T ([np.int64(48), np.int64(49), np.int64(89), np.int64(252)], [np.int64(216), np.int64(217), np.int64(304)], [np.int64(226), np.int64(227), np.int64(319)]) orders {6: 16, 99: 20} allowed at some order 36 of 36
+Q Q Q L orders {99: 81} allowed 81 of 81
+top {171: [[99, 99, 99, 99], [99, 99, 99, 99], [99, 99, 99, 99]], 198: [[1, 1, 99, 99], [1, 1, 1, 99], [1, 1, 1, 99]], 199: [[1, 1, 99, 99], [1, 1, 1, 99], [1, 1, 1, 99]], 268: [[99, 99, 99, 99], [99, 99, 99, 2], [99, 99, 99, 0]], 269: [[99, 99, 99, 99], [99, 99, 99, 0], [99, 99, 99, 2]], 308: [[1, 1, 99, 99], [1, 1, 1, 99], [1, 1, 1, 99]], 310: [[1, 1, 1, 99], [1, 1, 1, 99], [1, 1, 1, 99]]}
+bottom {6: [[99, 99, 99, 99], [99, 99, 99, 99], [99, 99, 99, 99]], 92: [[99, 1, 99, 99], [99, 1, 1, 1], [99, 1, 1, 1]], 119: [[99, 99, 99, 99], [2, 99, 1, 1], [2, 99, 1, 1]], 124: [[99, 1, 99, 99], [99, 1, 1, 1], [99, 1, 1, 1]], 125: [[99, 1, 99, 99], [99, 1, 1, 1], [99, 1, 1, 1]], 128: [[99, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]], 129: [[99, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]]}
+tau {6: [[99, 99, 2], [99, 99, 2], [99, 99, 99]], 92: [[99, 99, 99], [99, 99, 99], [1, 1, 1]], 119: [[99, 99, 1], [99, 99, 1], [99, 99, 1]], 124: [[99, 99, 99], [99, 99, 99], [99, 99, 99]], 125: [[99, 99, 99], [99, 99, 99], [99, 99, 99]], 128: [[99, 99, 99], [99, 99, 99], [1, 1, 1]], 129: [[99, 99, 99], [99, 99, 99], [1, 1, 1]]}
+##### meet
+== meet
+all pairs: least miss 10.08 at x 0.1000, 1/alpha 16.0, m 2.3e+11 GeV; the three at the string [5.9, 20.8, 26.0]
+     x 0.0032: miss 16.31, 1/alpha 8.0, m 7.2e+14, x^4 M 7e+07, the three [-8.3, 10.0, 19.4]
+     x 0.0063: miss 13.44, 1/alpha 8.3, m 5.3e+14, x^4 M 1e+09, the three [-5.1, 13.1, 21.7]
+     x 0.0126: miss 12.84, 1/alpha 9.9, m 1.1e+14, x^4 M 1e+10, the three [-2.8, 14.7, 22.7]
+     x 0.0251: miss 11.96, 1/alpha 11.8, m 1.6e+13, x^4 M 2e+11, the three [-0.2, 16.0, 23.7]
+singlets of charge 1/2 taken away: least miss 3.86 at x 0.0316, 1/alpha 16.3, m 1.7e+11 GeV; the three at the string [12.4, 12.6, 20.1]
+     x 0.0032: miss 4.95, 1/alpha 11.2, m 3.0e+13, x^4 M 6e+07, the three [9.6, 6.2, 16.0]
+     x 0.0063: miss 4.66, 1/alpha 12.6, m 7.3e+12, x^4 M 8e+08, the three [10.4, 7.9, 17.1]
+     x 0.0126: miss 4.48, 1/alpha 14.1, m 1.6e+12, x^4 M 1e+10, the three [11.3, 9.6, 18.4]
+     x 0.0251: miss 4.03, 1/alpha 15.7, m 3.2e+11, x^4 M 2e+11, the three [12.1, 11.7, 19.6]
+##### bound
+== bound
+parity, 84 even pairs of charge 1/2: 43 that can have a mass with up to 1, 2, 3, 4 fields: [25, 43, 43, 43]
+   x 0.01, 1 for each field: least miss 7.21 at m 2e+11
+   x 0.01, 2 for each field: least miss 6.22 at m 1e+11
+   x 0.03, 1 for each field: least miss 5.62 at m 1e+11
+   x 0.03, 2 for each field: least miss 4.64 at m 7e+10
+   x 0.1, 1 for each field: least miss 3.88 at m 6e+10
+   x 0.1, 2 for each field: least miss 2.88 at m 4e+10
+   x 0.2, 1 for each field: least miss 2.88 at m 4e+10
+   x 0.2, 2 for each field: least miss 1.89 at m 2e+10
+   x 0.3, 1 for each field: least miss 2.28 at m 3e+10
+   x 0.3, 2 for each field: least miss 1.30 at m 2e+10
+   x 0.5, 1 for each field: least miss 1.58 at m 2e+10
+   x 0.5, 2 for each field: least miss 0.55 at m 2e+10
+no parity, all 93 pairs of charge 1/2: 43 that can have a mass with up to 1, 2, 3, 4 fields: [29, 43, 43, 43]
+   x 0.01, 1 for each field: least miss 6.78 at m 2e+11
+   x 0.01, 2 for each field: least miss 5.88 at m 1e+11
+   x 0.03, 1 for each field: least miss 5.33 at m 8e+10
+   x 0.03, 2 for each field: least miss 4.38 at m 7e+10
+   x 0.1, 1 for each field: least miss 3.70 at m 5e+10
+   x 0.1, 2 for each field: least miss 2.74 at m 4e+10
+   x 0.2, 1 for each field: least miss 2.74 at m 4e+10
+   x 0.2, 2 for each field: least miss 1.79 at m 2e+10
+   x 0.3, 1 for each field: least miss 2.19 at m 3e+10
+   x 0.3, 2 for each field: least miss 1.24 at m 2e+10
+   x 0.5, 1 for each field: least miss 1.53 at m 2e+10
+   x 0.5, 2 for each field: least miss 0.55 at m 2e+10
+##### most
+== most
+parity cuts 52 : 19 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {5: 6} 8 s
+parity cuts 56 : 19 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {6: 1, 5: 6} 12 s
+parity cuts 59 : 19 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {5: 6, 4: 4} 17 s
+parity cuts 64 : 20 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {6: 8, 5: 1, 4: 2} 27 s
+parity cuts 70 : 18 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {5: 2} 31 s
+parity cuts 71 : 19 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {5: 6} 37 s
+parity cuts 73 : 18 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {6: 1, 5: 2, 4: 4} 43 s
+parity cuts 76 : 19 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {5: 4, 4: 4} 51 s
+parity cuts 79 : 20 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {6: 1, 5: 6} 66 s
+parity cuts 82 : 18 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {6: 1, 4: 6} 72 s
+parity cuts 85 : 20 on, U(1) left 1 ; pairs of charge 1/2 with at most 2 large fields: 43 of 43 bound 43.0 ; triplet masses never allowed 0 of 22 ; first order of the others {5: 5} 87 s
+##### guard2
+== guard
+order 2: generators 15, seen by the triplets 10, not seen 5
+{'triplets protected': 4, 'different up to multiples': 4, 'rules': 128, 'and charge 1/2 all heavy': 0} and the u pair 0 0 s
+different sets 0
+##### guard3
+== guard
+order 3: generators 15, seen by the triplets 10, not seen 5
+{'triplets protected': 504, 'different up to multiples': 252, 'rules': 61236, 'and charge 1/2 all heavy': 303} and the u pair 249 2 s
+   neutral without charge 36 ON [10, 32, 33, 40, 41, 42, 43, 59, 63, 78, 83, 84, 97, 114, 146, 147, 164, 165, 179, 246, 247, 250, 272, 273, 274, 275, 282, 283, 284, 285, 303, 323, 324] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 1 0] L [2 2 2 2 0 1 2 2 1 1]
+   neutral without charge 36 ON [10, 16, 17, 32, 33, 44, 45, 59, 63, 75, 83, 84, 97, 110, 146, 147, 164, 165, 179, 244, 247, 251, 272, 273, 274, 275, 278, 279, 284, 285, 303, 322, 325] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 0 1] L [2 2 2 2 0 1 1 1 2 2]
+   neutral without charge 36 ON [10, 18, 19, 40, 41, 42, 43, 62, 63, 78, 83, 84, 97, 114, 146, 147, 164, 165, 179, 246, 247, 250, 270, 271, 274, 275, 282, 283, 284, 285, 301, 323, 324] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 1 0] L [2 2 2 2 0 1 2 2 1 1]
+   neutral without charge 36 ON [10, 16, 17, 18, 19, 44, 45, 62, 63, 75, 83, 84, 97, 110, 146, 147, 164, 165, 179, 244, 247, 251, 270, 271, 274, 275, 278, 279, 284, 285, 301, 322, 325] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 0 1] L [2 2 2 2 0 1 1 1 2 2]
+   neutral without charge 36 ON [10, 34, 35, 40, 41, 42, 43, 59, 62, 78, 83, 84, 97, 114, 146, 147, 164, 165, 179, 246, 247, 250, 270, 271, 272, 273, 282, 283, 284, 285, 302, 323, 324] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 1 0] L [2 2 2 2 0 1 2 2 1 1]
+   neutral without charge 36 ON [10, 16, 17, 34, 35, 44, 45, 59, 62, 75, 83, 84, 97, 110, 146, 147, 164, 165, 179, 244, 247, 251, 270, 271, 272, 273, 278, 279, 284, 285, 302, 322, 325] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 0 1] L [2 2 2 2 0 1 1 1 2 2]
+different sets 83 | with D = 0, by number of U(1) left: {2: 6, 4: 6, 7: 5, 8: 30, 9: 21, 10: 9, 14: 6}
+##### guard3b
+== guard
+order 3: generators 15, seen by the triplets 10, not seen 5
+{'triplets protected': 504, 'different up to multiples': 252, 'rules': 61236, 'and charge 1/2 heavy, at least 38': 17838} and the u pair 14499 1 s
+different sets 4629 | with D = 0, by number of U(1) left: {'more before D = 0': 2991, 10: 155, 11: 160, 12: 99, 13: 12, 14: 207, 2: 16, 3: 73, 4: 91, 5: 95, 6: 246, 7: 149, 8: 174, 9: 161}
+##### guard3c
+== guard
+order 3: generators 15, seen by the triplets 10, not seen 5
+{'triplets protected': 504, 'different up to multiples': 252, 'rules': 61236, 'and charge 1/2 heavy, at least 38': 17838} and the u pair 14499 1 s
+   neutral without charge 36 ON [10, 32, 33, 40, 41, 42, 43, 59, 63, 78, 83, 84, 97, 114, 146, 147, 164, 165, 179, 246, 247, 250, 272, 273, 274, 275, 282, 283, 284, 285, 303, 323, 324] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 1 0] L [2 2 2 2 0 1 2 2 1 1]
+   neutral without charge 36 ON [10, 16, 17, 32, 33, 44, 45, 59, 63, 75, 83, 84, 97, 110, 146, 147, 164, 165, 179, 244, 247, 251, 272, 273, 274, 275, 278, 279, 284, 285, 303, 322, 325] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 0 1] L [2 2 2 2 0 1 1 1 2 2]
+   neutral without charge 36 ON [10, 18, 19, 40, 41, 42, 43, 62, 63, 78, 83, 84, 97, 114, 146, 147, 164, 165, 179, 246, 247, 250, 270, 271, 274, 275, 282, 283, 284, 285, 301, 323, 324] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 1 0] L [2 2 2 2 0 1 2 2 1 1]
+   neutral without charge 36 ON [10, 16, 17, 18, 19, 44, 45, 62, 63, 75, 83, 84, 97, 110, 146, 147, 164, 165, 179, 244, 247, 251, 270, 271, 274, 275, 278, 279, 284, 285, 301, 322, 325] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 0 1] L [2 2 2 2 0 1 1 1 2 2]
+   neutral without charge 36 ON [10, 34, 35, 40, 41, 42, 43, 59, 62, 78, 83, 84, 97, 114, 146, 147, 164, 165, 179, 246, 247, 250, 270, 271, 272, 273, 282, 283, 284, 285, 302, 323, 324] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 1 0] L [2 2 2 2 0 1 2 2 1 1]
+   neutral without charge 36 ON [10, 16, 17, 34, 35, 44, 45, 59, 62, 75, 83, 84, 97, 110, 146, 147, 164, 165, 179, 244, 247, 251, 270, 271, 272, 273, 278, 279, 284, 285, 302, 322, 325] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [1 1 1 1] D [1 0 0 1 0 0 0] T' [0 0 0] D' [1 1 1] Q [0 2 2] u [2 2 1 1] H_u [0 2 2 0 0 0 1] L [2 2 2 2 0 1 1 1 2 2]
+   neutral without charge 42 ON [10, 18, 19, 34, 35, 40, 41, 42, 43, 62, 78, 84, 90, 97, 114, 120, 146, 147, 152, 153, 166, 167, 179, 191, 212, 213, 214, 215, 246, 272, 273, 274, 275, 282, 283, 303, 305, 315, 323, 324] on 28 U(1) left 2 pairs of charge 1/2 heavy at some order 35 | charges T [1 1 1 1] D [0 1 1 0 1 1 1] T' [0 0 0] D' [1 1 1] Q [2 1 1] u [2 2 0 2] H_u [1 2 2 0 0 0 2] L [0 0 0 0 1 2 2 2 1 1]
+   neutral without charge 42 ON [10, 16, 17, 18, 19, 34, 35, 44, 45, 62, 75, 84, 90, 97, 110, 120, 146, 147, 160, 161, 166, 167, 179, 195, 212, 213, 218, 219, 244, 272, 273, 274, 275, 278, 279, 303, 305, 315, 322, 325] on 28 U(1) left 2 pairs of charge 1/2 heavy at some order 35 | charges T [1 1 1 1] D [0 1 1 0 1 1 1] T' [0 0 0] D' [1 1 1] Q [2 1 1] u [2 2 0 2] H_u [1 2 2 0 0 2 0] L [0 0 0 0 1 2 1 1 2 2]
+   neutral without charge 42 ON [10, 32, 33, 34, 35, 40, 41, 42, 43, 59, 78, 84, 90, 97, 114, 120, 146, 147, 152, 153, 166, 167, 179, 191, 212, 213, 214, 215, 246, 270, 271, 274, 275, 282, 283, 301, 305, 315, 323, 324] on 28 U(1) left 2 pairs of charge 1/2 heavy at some order 35 | charges T [1 1 1 1] D [0 1 1 0 1 1 1] T' [0 0 0] D' [1 1 1] Q [2 1 1] u [2 2 0 2] H_u [1 2 2 0 0 0 2] L [0 0 0 0 1 2 2 2 1 1]
+   neutral without charge 42 ON [10, 16, 17, 32, 33, 34, 35, 44, 45, 59, 75, 84, 90, 97, 110, 120, 146, 147, 160, 161, 166, 167, 179, 195, 212, 213, 218, 219, 244, 270, 271, 274, 275, 278, 279, 301, 305, 315, 322, 325] on 28 U(1) left 2 pairs of charge 1/2 heavy at some order 35 | charges T [1 1 1 1] D [0 1 1 0 1 1 1] T' [0 0 0] D' [1 1 1] Q [2 1 1] u [2 2 0 2] H_u [1 2 2 0 0 2 0] L [0 0 0 0 1 2 1 1 2 2]
+   neutral without charge 42 ON [10, 18, 19, 32, 33, 40, 41, 42, 43, 63, 78, 84, 90, 97, 114, 120, 146, 147, 152, 153, 166, 167, 179, 191, 212, 213, 214, 215, 246, 270, 271, 272, 273, 282, 283, 302, 305, 315, 323, 324] on 28 U(1) left 2 pairs of charge 1/2 heavy at some order 35 | charges T [1 1 1 1] D [0 1 1 0 1 1 1] T' [0 0 0] D' [1 1 1] Q [2 1 1] u [2 2 0 2] H_u [1 2 2 0 0 0 2] L [0 0 0 0 1 2 2 2 1 1]
+   neutral without charge 42 ON [10, 16, 17, 18, 19, 32, 33, 44, 45, 63, 75, 84, 90, 97, 110, 120, 146, 147, 160, 161, 166, 167, 179, 195, 212, 213, 218, 219, 244, 270, 271, 272, 273, 278, 279, 302, 305, 315, 322, 325] on 28 U(1) left 2 pairs of charge 1/2 heavy at some order 35 | charges T [1 1 1 1] D [0 1 1 0 1 1 1] T' [0 0 0] D' [1 1 1] Q [2 1 1] u [2 2 0 2] H_u [1 2 2 0 0 2 0] L [0 0 0 0 1 2 1 1 2 2]
+   neutral without charge 36 ON [10, 16, 17, 18, 19, 32, 33, 34, 35, 44, 45, 72, 88, 90, 110, 116, 117, 160, 161, 164, 165, 166, 167, 181, 191, 218, 219, 250, 270, 271, 272, 273, 274, 275, 322, 325] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 38 | charges T [0 0 0 0] D [1 2 2 2 1 1 1] T' [0 0 0] D' [2 2 1] Q [2 0 0] u [0 0 2 0] H_u [2 0 0 0 0 1 0] L [0 0 0 2 1 1 2 2 1 1]
+   neutral without charge 36 ON [10, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 71, 87, 90, 114, 116, 117, 152, 153, 164, 165, 166, 167, 181, 195, 214, 215, 251, 270, 271, 272, 273, 274, 275, 323, 324] on 24 U(1) left 2 pairs of charge 1/2 heavy at some order 38 | charges T [0 0 0 0] D [1 2 2 2 1 1 1] T' [0 0 0] D' [2 2 1] Q [2 0 0] u [0 0 2 0] H_u [2 0 0 0 0 0 1] L [0 0 0 2 1 1 1 1 2 2]
+   neutral without charge 45 ON [16, 17, 18, 19, 32, 33, 34, 35, 42, 43, 71, 72, 90, 116, 117, 152, 153, 160, 161, 164, 165, 166, 167, 181, 191, 195, 212, 213, 214, 215, 218, 219, 270, 271, 272, 273, 274, 275, 276, 277, 305, 322, 323, 324, 325] on 29 U(1) left 2 pairs of charge 1/2 heavy at some order 37 | charges T [1 1 1 1] D [1 1 1 0 1 1 1] T' [0 0 0] D' [2 2 2] Q [2 1 1] u [1 1 2 1] H_u [2 1 1 1 1 0 0] L [0 0 0 0 2 2 1 1 1 1]
+   neutral without charge 44 ON [10, 16, 17, 18, 19, 32, 33, 34, 35, 44, 45, 75, 84, 90, 97, 110, 120, 146, 147, 160, 161, 166, 167, 179, 195, 212, 213, 218, 219, 244, 270, 271, 272, 273, 274, 275, 278, 279, 305, 315, 322, 325] on 28 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [0 0 0 0] D [2 1 1 2 1 1 1] T' [0 0 0] D' [2 2 2] Q [2 0 0] u [0 0 2 0] H_u [2 1 1 0 0 1 0] L [0 0 0 0 2 1 2 2 1 1]
+   neutral without charge 44 ON [10, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 78, 84, 90, 97, 114, 120, 146, 147, 152, 153, 166, 167, 179, 191, 212, 213, 214, 215, 246, 270, 271, 272, 273, 274, 275, 282, 283, 305, 315, 323, 324] on 28 U(1) left 2 pairs of charge 1/2 heavy at some order 34 | charges T [0 0 0 0] D [2 1 1 2 1 1 1] T' [0 0 0] D' [2 2 2] Q [2 0 0] u [0 0 2 0] H_u [2 1 1 0 0 0 1] L [0 0 0 0 2 1 1 1 2 2]
+   neutral without charge 44 ON [10, 16, 17, 18, 19, 32, 33, 34, 35, 44, 45, 58, 59, 62, 63, 72, 75, 83, 84, 97, 110, 120, 146, 147, 160, 161, 179, 181, 195, 244, 247, 251, 278, 279, 284, 285, 301, 302, 303, 322, 325] on 32 U(1) left 2 pairs of charge 1/2 heavy at some order 37 | charges T [0 0 0 0] D [1 2 2 1 2 2 2] T' [0 0 0] D' [2 2 2] Q [0 0 0] u [0 0 1 2] H_u [1 2 2 1 1 2 0] L [0 0 0 0 1 0 1 1 2 2]
+   neutral without charge 44 ON [10, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 59, 62, 63, 64, 71, 78, 83, 84, 97, 114, 120, 146, 147, 152, 153, 179, 181, 191, 246, 247, 250, 282, 283, 284, 285, 301, 302, 303, 323, 324] on 32 U(1) left 2 pairs of charge 1/2 heavy at some order 37 | charges T [0 0 0 0] D [1 2 2 1 2 2 2] T' [0 0 0] D' [2 2 2] Q [0 0 0] u [0 0 1 2] H_u [1 2 2 1 1 0 2] L [0 0 0 0 1 0 2 2 1 1]
+different sets 4629 | with D = 0, by number of U(1) left: {'more before D = 0': 1644, 10: 243, 11: 251, 12: 142, 13: 42, 14: 340, 2: 19, 3: 144, 4: 172, 5: 224, 6: 489, 7: 262, 8: 310, 9: 347}
+# shield1 to shield5 are identical to shield0. shield6 was cut by the clock before its last line.
+# choose* and mass were run before the fix of the products with one neutral field (see the report).
+##### shield0
+== shield
+neutral on 33 U(1) left 2
+W of fields that are on, by number of fields: {3: 7, 4: 14, 5: 11} allowed at some order: True
+mass T D (3,-2/6): pairs 4, heavy at some order 0, first orders (6 = six or more) {}
+mass 3(1/6): pairs 3, heavy at some order 0, first orders (6 = six or more) {}
+mass 3(4/6): pairs 1, heavy at some order 0, first orders (6 = six or more) {}
+mass 2(0/6): pairs 7, heavy at some order 0, first orders (6 = six or more) {}
+mass H_u L: pairs 7, heavy at some order 1, first orders (6 = six or more) {1: 1}
+mass 1(3/6): pairs 43, heavy at some order 34, first orders (6 = six or more) {1: 16, 2: 11, 3: 2, 4: 1, 5: 2, 6: 2}
+u d D: allowed at some order 13 of 196, first orders (4 = four or more) {0: 4, 2: 4, 3: 4, 4: 1}
+Q Q T: allowed at some order 16 of 36, first orders (4 = four or more) {1: 8, 3: 8}
+Q L D: allowed at some order 18 of 210, first orders (4 = four or more) {1: 12, 2: 2, 3: 3, 4: 1}
+u e T: allowed at some order 0 of 48, first orders (4 = four or more) {}
+top Q u H_u: allowed at some order 18 of 84, first orders (4 = four or more) {0: 2, 1: 12, 2: 2, 3: 2}
+bottom Q d H_d: allowed at some order 18 of 210, first orders (4 = four or more) {1: 12, 2: 2, 3: 3, 4: 1}
+tau e L H_d: allowed at some order 108 of 300, first orders (4 = four or more) {1: 44, 2: 4, 4: 60}
+forces, as they come: least miss 8.39 at x 1, m 5.8e+11 GeV, the three [6.7, 10.4, 23.2] against 15.1
+forces, doublets of zero hypercharge at m: least miss 8.39 at x 1, m 5.8e+11 GeV, the three [6.7, 10.4, 23.2] against 15.1
+forces, without the light singlets: least miss 6.65 at x 1, m 3.5e+11 GeV, the three [10.6, 9.1, 22.2] against 15.6
+##### shield6
+== shield
+neutral on 36 U(1) left 2
+W of fields that are on, by number of fields: {3: 6, 4: 50, 5: 10} allowed at some order: True
+mass T D (3,-2/6): pairs 4, heavy at some order 0, first orders (6 = six or more) {}
+mass 3(1/6): pairs 3, heavy at some order 0, first orders (6 = six or more) {}
+mass 3(4/6): pairs 1, heavy at some order 1, first orders (6 = six or more) {2: 1}
+mass 2(0/6): pairs 7, heavy at some order 3, first orders (6 = six or more) {2: 3}
+mass H_u L: pairs 7, heavy at some order 2, first orders (6 = six or more) {1: 2}
+mass 1(3/6): pairs 43, heavy at some order 38, first orders (6 = six or more) {1: 6, 2: 18, 3: 5, 5: 4, 6: 5}
+u d D: allowed at some order 46 of 196, first orders (4 = four or more) {0: 4, 1: 8, 2: 10, 3: 20, 4: 4}
+Q Q T: allowed at some order 12 of 36, first orders (4 = four or more) {4: 12}
+Q L D: allowed at some order 28 of 210, first orders (4 = four or more) {1: 20, 2: 2, 3: 2, 4: 4}
+u e T: allowed at some order 27 of 48, first orders (4 = four or more) {1: 8, 3: 1, 4: 18}
+top Q u H_u: allowed at some order 35 of 84, first orders (4 = four or more) {0: 2, 1: 16, 2: 2, 3: 10, 4: 5}
+bottom Q d H_d: allowed at some order 28 of 210, first orders (4 = four or more) {1: 20, 2: 2, 3: 2, 4: 4}
+tau e L H_d: allowed at some order 36 of 300, first orders (4 = four or more) {1: 20, 3: 4, 4: 12}
+forces, as they come: least miss 6.00 at x 1, m 1.1e+11 GeV, the three [10.7, 15.8, 22.5] against 16.7
+forces, doublets of zero hypercharge at m: least miss 6.96 at x 1, m 1.7e+11 GeV, the three [11.1, 9.5, 23.3] against 16.3
+##### shield7
+== shield
+neutral on 40 U(1) left 2
+W of fields that are on, by number of fields: {3: 6, 4: 69, 5: 10} allowed at some order: True
+mass T D (3,-2/6): pairs 4, heavy at some order 0, first orders (6 = six or more) {}
+mass 3(1/6): pairs 3, heavy at some order 0, first orders (6 = six or more) {}
+mass 3(4/6): pairs 1, heavy at some order 1, first orders (6 = six or more) {2: 1}
+mass 2(0/6): pairs 7, heavy at some order 1, first orders (6 = six or more) {2: 1}
+mass H_u L: pairs 7, heavy at some order 4, first orders (6 = six or more) {1: 2, 2: 2}
+mass 1(3/6): pairs 43, heavy at some order 35, first orders (6 = six or more) {1: 16, 2: 11, 3: 1, 4: 3, 5: 2, 6: 2}
+u d D: allowed at some order 18 of 196, first orders (4 = four or more) {0: 4, 2: 10, 3: 4}
+Q Q T: allowed at some order 16 of 36, first orders (4 = four or more) {3: 16}
+Q L D: allowed at some order 21 of 210, first orders (4 = four or more) {1: 19, 2: 2}
+u e T: allowed at some order 0 of 48, first orders (4 = four or more) {}
+top Q u H_u: allowed at some order 18 of 84, first orders (4 = four or more) {0: 2, 1: 12, 2: 2, 3: 2}
+bottom Q d H_d: allowed at some order 21 of 210, first orders (4 = four or more) {1: 19, 2: 2}
+tau e L H_d: allowed at some order 72 of 300, first orders (4 = four or more) {1: 62, 4: 10}
+forces, as they come: least miss 5.65 at x 1, m 1.0e+11 GeV, the three [11.2, 15.6, 22.4] against 16.8
+forces, doublets of zero hypercharge at m: least miss 5.65 at x 1, m 1.0e+11 GeV, the three [11.2, 13.1, 22.4] against 16.8
+forces, without the light singlets: least miss 3.63 at x 1, m 5.1e+10 GeV, the three [15.1, 14.1, 21.1] against 17.5

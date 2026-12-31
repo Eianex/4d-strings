@@ -11283,9 +11283,64 @@ Informes `build-tau`, `build-race`, `build-sisters`, `build-m65`, `build-notachy
 - X real: charm = top exacto (R17461). Un solo up: Q : u : H_u = w : 1 : w² (R17462). Up, down y leptón no pueden ser los tres únicos: el tercero queda en 1/2 o 0,577 (R17463).
 - El plano y la etiqueta del intercambio son la misma para S: la cuenta da 3 − 1 = 2 (R17464). La dirección especial falla en μ/τ = 0,577 y en un bottom igual al top (R17465).
 
+## 671. Una fuerza oculta y una constante; la regla de las dos etiquetas; bottom ÷ tau = 1; una tercera operación de orden tres; la cuerda de 5 − 2 (R17447 a R17558)
+
+Informes `build-half6`, `build-su4`, `build-lr10`, `build-wr`, `build-btau`, `build-btau-mix` y `build-five2`. *Un autor por resultado, sin lector, nivel árbol salvo donde se dice. Ningún número medido queda reproducido. La ley sigue congelada.*
+
+**1. Un condensado y una constante** (`build-su4`). W = W₀ + P e^(−aS), K = −ln(S + S̄) + Σ|φ|², P = ∏ φᵢ^nᵢ, en unidades de Planck.
+
+- ∂_S: W = −2as · P e^(−as), luego W₀ = −(1 + 2as) · P e^(−as). ∂_φ: **|φᵢ|² = nᵢ/(2as)** (R17514). D = 0 es automático: Σ nᵢqᵢ es lo que gira e^(−aS).
+- *Alcance:* a mano, K sencillo, vacío supersimétrico de energía negativa, *antes de la subida a cero*; φ solo en P. El segundo freno de R17420 es de la carrera de dos fuerzas y aquí no hace falta (R17516).
+- Con SU(4), dos copias y P = 1, x = 1/α de 14 a 25 pide |W₀| de 4 · 10⁻⁴ a 10⁻⁷ (R17515, *estimación*).
+- Cada plano tiene una simetría R exacta de orden tres (R17548). El primer producto que rompe el peso R común tiene 6 campos en M66 y 12 en M67 (R17549); 0,37¹² = 7 · 10⁻⁶.
+
+**2. Una tercera operación de orden tres, y no el 2** (`build-half6`).
+
+- *Medio giro:* los 9 que conmutan con (1, 1, 1)/3 invierten (0, 1, 2)/3 (R17489). Invertir también el desplazamiento guardando la hipercarga pide color y débil juntos, 18 de 54 candados: *lo contrario de la regla del top* (R17490).
+- *Desplazamiento de orden dos:* det(1 − t) = 27, así que es solo izquierdo (R17491). 512 cierran, 1536 casos con las fases, Q neto siempre par (R17492). *Agotamiento, para la hermana SO(8) × SU(3) y nada más.*
+- *Tercera operación:* desplazamiento oculto con traslación (1, 0, 0)/3 de los planos, sin tocar el primer E₈. Deja iguales los tres términos del top (R17494). 6075 cierres por cuerda y 27 fases (R17495). Regla de acoplos, plano a plano, con control de 1566 términos (R17547).
+- Hermana: SU(3) × SU(4) con tres familias (R17496), pero comparten de 18 a 24 estados quirales y SU(3) lleva materia nuestra (R17507). *Apartada.*
+- M65: SU(4) **limpia por cargas** en cuatro contenidos (R17508). M66 es la larga y M67 la corta.
+
+| | M66 | M67 |
+|---|---|---|
+| orden mínimo de la masa de los sextetes, certificado (R17554) | 14 | 13 |
+| mayor valor obligado por el U(1) anómalo, en unidades de cuerda (R17555) | 1,1 | 0,37 |
+| primer fallo | las fuerzas, por unas 70 unidades de 1/α (R17556) | F = 0 a tercer orden (R17557) |
+
+*Las dos, apartadas.* El U(1) de más de M66 es B − L mezclado con la hipercarga, con tres neutrinos diestros netos (R17551). Con su propia rebaja, la constante de M67 para el dilatón en 1/α cerca de 7 (R17558).
+
+**3. La regla de las dos etiquetas** (`build-wr`, corrige `build-lr10`). s = (−1)^F e^(2πi d·P) deja un sector 0 y un sector 1.
+
+- La etiqueta se conserva módulo 2 a todos los órdenes en lazos. En la clase mirada, los escalares del sector 1 tienen energía derecha −1/2, −1/6 o al menos +1/6: ninguno sin masa. *Una masa solo une fermiones de igual etiqueta* (R17523). Perturbativo.
+- `build-lr10`: con los vectores que devuelven el escalar que rompe SU(2)_R, la profundidad llega a 60/36 y la regla pide 72/36 (R17504, R17505). La fase del 3 puede cerrar ese escalón (R17506). 5859 espectros, 462 con todo, 23 contenidos (R17517).
+- **N153, descartada** (R17524, R17530): netos +6 y −6 dobletes con Y = ±1/6, uno por etiqueta. Caen los 462 (R17525). R17518, R17519 y R17522, *sustituidas*; el encuentro de sus fuerzas no es válido.
+- En los 23, dobletes atrapados = taquiones de cada una de las otras fases (R17526, *contado*). Los 16 contenidos limpios cerrados por profundidad están en equilibrio.
+- **Corregido al integrar:** de las 18 cuerdas de R17291, 6 están en equilibrio (7, 8 y 14 a 17) y 12 no; el informe decía 4 y 14. *Dos cerradas por fase no pagan: el precio no es una ley.*
+- Neutrinos: hay compañero a primer orden para una familia (R17527). V de N153 a un lazo, +0,0215 M_s⁴ (R17521), solo como control. La masa² del escalar que rompe *no está calculada*.
+
+**4. Bottom ÷ tau** (`build-btau`, `build-btau-mix`; M64). Ventana fijada antes del cálculo: 0,70 a 0,77 (R17447).
+
+- Con los tres valores 179, 208 y 253 compartidos, el cociente es **1 exacto** (R17453): m_b = 5,32 o 5,56 GeV, un 27 a 33 % de más (R17455). En las 11 cuerdas solo aparecen 1, 1/2 y 1/3, o un tau nulo (R17454, *muestreado*).
+- Coeficientes propios de seis campos: 14,9, 29,8 y 44,7 = √2 λ³ × (1/3, 2/3, 1), λ = 3,1611 (R17451, *coincidencia numérica*). *Son menores que los 63 a 109 prestados de R17435; aquel punto no se ha rehecho.*
+- **Los puntos A y B fallan F = 0** a cuatro y seis campos; los sustituyen A′ y B′ (R17538; R17452, *sustituida*).
+- Normalización 0,98 a 1,00 (R17539); mezcla fijada 1,0000 (R17540); un SU(2) oculto gira igual d y e (R17541). Un valor elegido llega a 0,82 o 0,87 (R17542). *El 3/4 no está en la cuerda.*
+- A′ y B′, **excluidos**: la hipercarga diverge a 4 · 10¹⁴ y 8 · 10¹² GeV (R17544). Hace falta que ninguna pareja pese menos de unos 10¹⁵ GeV (R17545).
+- La regla del lado derecho de 23 y 24 era incorrecta; la nueva sale de la localidad mutua y vale en las 11 (R17448, R17449).
+
+**5. La cuerda de 5 − 2 familias** (`build-five2`, [hep-ph/9705202](https://arxiv.org/abs/hep-ph/9705202)).
+
+- N solo: dos pares de dobletes y dos de tripletes sin masa para toda dirección de S (R17469).
+- Con N y ν y un Higgs ligero, 34 de 36 puntos dan dos up grandes (R17470). Un solo up, 7 puntos, todos con un triplete ligero (R17471). Las tres cosas, ninguna en 60 arranques (R17472, *búsqueda, no imposibilidad*).
+- La dirección Q, u, H_u = 1, w, w² la prohíbe D = 0 (R17473). *Cerrada como origen del top en esta cuerda; no es una prueba para la clase* (R17475).
+
+**6. Lección.** M66, N153 y M64 fallan por materia de más ligera. *Se pregunta primero* si cada pareja, visible u oculta, pesa con productos cortos; con división sin supercompañeras, además, etiqueta por etiqueta.
+
 ## Siguiente paso
 
-**Lo primero.** El bottom y el tau con los coeficientes propios de la clase (sección 670, punto 1; `build-btau`, en marcha). *Pregunta exacta:* ¿vale el primer coeficiente de tres valores del bottom de M64, campos 179, 234 y 251, con los giros (1, 1, 1)/3 y (0, 1, 2)/3, mucho menos de los 63 a 109 prestados? Si vale lo mismo, la madre tiene que admitir valores cerca de 0,06 M_P. También en marcha y sin conclusiones aquí: `build-half6` (de seis familias a tres en la hermana SO(8) × SU(3) de M65) y `build-lr10` (el escalar que rompe la débil derecha, en otra red). *Cerrado:* los dos Higgs en el plano gastado, otro desplazamiento oculto de orden tres para M65, y el intercambio de tres E₆ como madre (670). La ley no se toca salvo que un error alcance algo en uso.
+**Lo primero.** Las parejas de más, antes que ningún vacío (sección 671, punto 6; `build-onlyus`, en marcha). *Pregunta exacta:* en los 11 contenidos de dos copias con top, y con todos los campos neutros de una paridad útil encendidos, ¿cuál es el orden mínimo certificado de la masa de cada pareja de más de Q, u, d, L y e? Pasa el contenido que las tenga todas con cuatro valores o menos. También en marcha y sin conclusiones aquí: `build-quiet` (una fuerza oculta sin materia ligera) y `build-deep` (la débil derecha con el taquión cerrado por profundidad). *Cerrado:* el orden dos en la hermana SO(8) × SU(3), N153 y las 462, el 3/4 en M64 y la cuerda de 5 − 2 como origen del top (671). La ley no se toca salvo que un error alcance algo en uso.
+
+Anteriores (31 de diciembre, decimoctava entrada): **Lo primero.** El bottom y el tau con los coeficientes propios de la clase (sección 670, punto 1; `build-btau`, en marcha). *Pregunta exacta:* ¿vale el primer coeficiente de tres valores del bottom de M64, campos 179, 234 y 251, con los giros (1, 1, 1)/3 y (0, 1, 2)/3, mucho menos de los 63 a 109 prestados? Si vale lo mismo, la madre tiene que admitir valores cerca de 0,06 M_P. También en marcha y sin conclusiones aquí: `build-half6` (de seis familias a tres en la hermana SO(8) × SU(3) de M65) y `build-lr10` (el escalar que rompe la débil derecha, en otra red). *Cerrado:* los dos Higgs en el plano gastado, otro desplazamiento oculto de orden tres para M65, y el intercambio de tres E₆ como madre (670). La ley no se toca salvo que un error alcance algo en uso.
 
 Anteriores (31 de diciembre, decimoséptima entrada): **Lo primero.** Las hermanas de M64, los otros 24 contenidos con dos copias (sección 669, puntos 1 y 2), por tres filtros de cargas antes de buscar vacío. *Pregunta exacta:* ¿tiene alguno una fuerza oculta sin materia nuestra suelta, una pareja Q sin masa a primer orden y el Higgs del bottom fuera del plano gastado? En marcha y sin conclusiones aquí: `build-sisters`, `build-tau` y `build-notachyon`; `build-race`, acabado, entra en la próxima. *Cerrado:* M64 como cuerda de trabajo, top y bottom a primer orden con √2 g, el tres sobre la intensidad para nuestras fuerzas y la E₆³ a nivel uno como madre (669). La ley no se toca salvo que un error alcance algo en uso.
 

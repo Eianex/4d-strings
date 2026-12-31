@@ -148,6 +148,8 @@ Las fases de los pares que no se alcanzan desde el sector sin girar se han elegi
 - La energía es la del punto simétrico, con el dilatón sin fijar.
 - El potencial de los escalares no está calculado.
 
+**Corrección (31 de diciembre de 2026, de [build-wr](build-wr.md)).** N153 y los otros 22 contenidos quedan *descartados*. Sus campos de más están repartidos entre dos etiquetas que nunca se emparejan, y doce dobletes de N153 no pueden pesar. El supuesto «todos los campos de más son pesados» es, pues, falso. La masa² del escalar que rompe no es una segunda derivada de V, porque vive en un sector girado. Y los neutrinos de unos 10 GeV solo salían por no contar sus compañeros.
+
 ## 5. Fichas propuestas (títulos en inglés)
 
 | ID | Título | Estado |

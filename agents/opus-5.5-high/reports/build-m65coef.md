@@ -116,7 +116,7 @@ Grupo a grupo, salvo nombres y signos:
 
 En los cinco casos las soluciones se escriben con números complejos libres y coeficientes reales. Las fases se mueven sin salir de F = 0. *Ninguna queda fijada, ni en tercios ni en otro valor.* D = 0 solo elige el tamaño y el representante dentro de cada familia.
 
-**Los vacíos guardados** (numérico, orden `stored`; conjunto 18, entradas originales, sin las seis movidas o repetidas)
+**Los vacíos guardados** (numérico, orden `stored`; conjunto 18, entradas originales, sin las ocho movidas o derivadas de otras)
 
 | Sorteo | Vacíos | Parte de tres campos de F, sorteada: mediana y mayor | Parte de seis | Parte de tres campos con los acoplos exactos |
 |---|---:|---:|---:|---:|

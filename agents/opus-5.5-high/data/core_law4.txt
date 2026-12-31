@@ -1,0 +1,53 @@
+1. remove one row: dimensions not excluded by this chain (up to 40)
+   1 closed and oriented: 4, 8, 12, 16, 20, 24, ...
+   2 weak: 4, 8, 12, 16, 20, 24, ...
+   3 flat, constant, one time, no walls: 2, 3, 4, 5, 6, 7, ...
+   4 small part apart, separate energies, one vacuum: 4, 8, 12, 16, 20, 24, ...
+   5 positive probabilities: 4, 8, 12, 16, 20, 24, ...
+   6 antiparticles: local, positive energy: 2, 4, 6, 8, 10
+   7 gravity is a vibration: 4, 8, 12, 16, 20, 24, ...
+   8 forces and quarks are vibrations: 4, 8, 12, 16, 20, 24
+   9 relativity and equal pull of gravity in every collision: 4, 8, 12, 16, 20, 24, ...
+   10 gravity reads no second conserved turn: 4, 8, 12, 16, 20, 24, ...
+   11 one fast observer: sum of local pieces, length = push: 4, 8, 12, 16, 20, 24, ...
+   12 strings join at a point, one rule, no mark: 4, 8, 12, 16, 20, 24, ...
+   13 charge sums close (one loop): 4, 8
+   F1 quarks have spin 1/2: 4, 8, 12, 16, 20, 24
+   F2 four boxes of fast quarks: 2, 3, 4, 5, 6, 7, ...
+   F3 SU(3), SU(2), equal count, only 3 and 3bar: 4, 8
+   F4 quarks and W light against the string: 4, 8
+2. fate of the third edition
+   1a closed and oriented [imposed]: stays
+   1b weak [imposed]: stays
+   1c flat, constant, one time, no walls [observed in 4D, extrapolated]: stays
+   1d small part apart, energies, one vacuum [imposed]: stays
+   1e norms, also after rotating time [imposed]: shorter: row 5
+   1e antiparticles [observed in 4D, extrapolated]: stays
+   2a gravity at a point, overlap with J [imposed]: shorter: rows 7 and 9
+   2b local representatives with ghosts [imposed]: shorter: row 8
+   2c the path does not matter [imposed]: shorter: row 12
+   3 one surface for all, own spin local [imposed]: now a consequence of rows 9 to 12
+   3' discards respect sides, motions, turns [imposed]: out
+   4a local rules, no index, weight <= 2 [imposed]: out
+   4b one energy [imposed]: out: inside row 11
+   4c Q^2 = 0, rules act on all strings [imposed]: out
+   4d the usual polynomial Q [imposed]: out
+   4e hermitian Q, nothing lost [imposed]: out
+   one loop: charge sums close [imposed]: stays
+   third edition: rows 17, pieces 32; imposed 15 rows, 30 pieces; observed in 4D, extrapolated 2 rows, 2 pieces
+   draft: rows 13, pieces 21; imposed 10 rows, 18 pieces; observed in 4D, extrapolated 3 rows, 3 pieces
+   F4 (R15065) is in both lists and in neither count
+3. numbers
+   2 x cost + least level of own spin that carries the graviton, allowed 2
+     side 24: 2 + 0 = 2
+     side 12: 1 + 1 = 2
+     side 18 of 18 + 6: 3/2 + 3/2 = 3
+     side 6 of 6 + 6: 1/2 + 2 = 5/2
+   ceilings: 24 + 2 = 26; 12 / (3/2) + 2 = 10
+   colour needs 8 / 2 = 4 on a side of 12; room there:
+     D = 10: 12 - 8 x 3/2 = 0; colour does not fit
+     D = 8: 12 - 6 x 3/2 = 3; colour does not fit
+     D = 6: 12 - 4 x 3/2 = 6; colour fits
+     D = 4: 12 - 2 x 3/2 = 9; colour fits
+   the whole own spin at level 1 takes 1/2 per direction (n = 4, 6, 8)
+   12 + 12 corner: three carriers cost 3/16, there is 1/8

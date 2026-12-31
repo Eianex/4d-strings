@@ -1,0 +1,32 @@
+A. net number at (left -1, right 0) = 2 + n - 2N; zero is needed for 'each term zero'
+  B                                  operations on spinors  32  N 0  n 0  net 2
+  R9591, half turn of three planes   operations on spinors   4  N 0  n 0  net 2
+  M50, sign x third                  operations on spinors   6  N 0  n 0  net 2
+  third alone                        operations on spinors   3  N 1  n 0  net 0
+  no turn                            operations on spinors   1  N 4  n 6  net 0
+B. (S S+ S S+) = [x (1-x)]^(-3/4) (1 + r x); r = 0 or -2 from the two equal limits
+  r  0: value at x = 1 is  1; squared charge 3/4; allowed
+  r -2: value at x = 1 is -1; squared charge -5/4; negative norm, excluded
+  weight carried by the charge 3/8 = all of 3/8; level if S has charge 3/2: 3
+  exponents of the whole current: opposite hands -1, equal hands 0 (whole)
+C. price q^2/6, out of the 1/2 of a massless particle
+  forces: q in [0], price 0;  spin 0: q in [-1, 1], price 1/6
+  spin 1/2, inner charge -3/2: 1/8 + q^2/6 = 1/2  (partner of a force: real)
+  spin 1/2, inner charge -1/2: 1/8 + q^2/6 = 1/6  (matter)
+  spin 1/2, inner charge  1/2: 1/8 + q^2/6 = 1/6  (matter)
+  spin 1/2, inner charge  3/2: 1/8 + q^2/6 = 1/2  (partner of a force: real)
+  24/24 = 1;  8 x (1/24 + 1/48) = 1/2;  1/2 - 1/3 = 1/6
+D. Z = J + c, with J = 1/q + 196884 q + ...: no particle level in J, yet J is not zero
+  integral of J -25.132741229 = -8 pi -25.132741229; of 1: 1.047197551 = pi/3
+  so J: every particle level balanced, total not zero;  J + 24: total zero, terms not
+E. orders of magnitude (GeV)
+  string mass 8.6e+17; measured energy 2.5e-47 GeV^4; powers of ten 118
+  partners at 3.0e+03, V = m^4 M_s^0: explained   58, left   61
+  partners at 3.0e+03, V = m^2 M_s^2: explained   29, left   89
+  partners at 1.5e+08, V = m^4 M_s^0: explained   39, left   79
+  partners at 1.5e+08, V = m^2 M_s^2: explained   20, left   99
+  time 1/H for M50, 0.116 M_s^4      : 1e-41 s
+  time 1/H for partners 3 TeV, m^4   : 3e-13 s
+  time 1/H for partners 1.5e8, m^4   : 1e-22 s
+  1/H = one microsecond needs V^(1/4) = 1.7 GeV
+  free running of the strength: 1/g^2 grows as t^1.15 alone, as t with radiation

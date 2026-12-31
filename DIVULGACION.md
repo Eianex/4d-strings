@@ -1,6 +1,119 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, decimoctava entrada): por qué el top va primero, un mando con dos muelles y una puerta que se cierra girando
+## Lo último (31 de diciembre, decimonovena entrada): un muelle y una cuña, dos etiquetas que no se mezclan y un examen suspendido con honor
+
+**En una frase.** Hemos encontrado una manera más sencilla de sujetar el mando del volumen de las fuerzas, y una regla que explica por qué se nos caen los mundos sin supersimetría. *Varios candidatos se han quedado por el camino, y ningún número medido sale todavía.*
+
+### 1. Un muelle y una cuña
+
+El **dilatón** es un campo que hace de mando del volumen: su valor decide lo intensas que son las fuerzas. Tiene que estar sujeto. Una fuerza escondida lo empuja, pero siempre hacia el mismo lado. La vez pasada usamos dos muelles, uno contra otro. *Hoy basta uno, con una cuña.*
+
+**Paso 1.** El empujón se debilita muy deprisa al bajar el volumen. Lo escribimos así:
+
+> empujón = P × e^(−as)
+
+Aquí *s* es la posición del mando y *a* un número que depende de la fuerza escondida. El número e vale 2,718, así que cada vez que *as* sube en 1, el empujón se divide entre 2,7. P es el producto de los campos que dan masa a la materia escondida.
+
+**Paso 2.** La cuña es una constante pequeña. Si no estuviera, el mando rodaría sin parar. Con ella hay un punto donde todo queda quieto.
+
+**Paso 3, lo nuevo.** Los campos que forman P también se quedan quietos, y sabemos dónde:
+
+> tamaño del campo al cuadrado = n ÷ (2 × as)
+
+La *n* cuenta cuántas veces aparece ese campo en P. Un ejemplo: con fuerzas de intensidad parecida a la que necesitamos, as = 15,7. Un campo que aparece una vez, n = 1, se para en 1 ÷ (2 × 15,7) = 1 ÷ 31,4 = 0,032, en unidades de la masa de Planck al cuadrado. *Una sola pieza sujeta las dos cosas.*
+
+**¿De dónde sale una cuña tan pequeña?** De multiplicar muchos números menores que 1. En una de nuestras cuerdas, M67, el primer producto posible tiene 12 campos de valor 0,37:
+
+> 0,37 × 0,37 × … (12 veces) = 0,000007
+
+Es el tamaño que hace falta. *Sale de contar campos,* suponiendo que los números que van delante son parecidos a 1.
+
+**Lo que falla.** La cuenta usa las ecuaciones en su forma más sencilla y deja la energía del vacío negativa; subirla a cero está por hacer. Y las dos cuerdas donde lo probamos, M66 y M67, han caído: su materia escondida necesita 14 y 13 campos encendidos para pesar. Es el mismo truco de la cuña, pero en contra. *Si multiplicas 13 números pequeños, esa materia casi no pesa,* y frena al muelle. Con las masas de verdad, el mando de M67 se para en una fuerza casi tres veces demasiado intensa.
+
+### 2. Dos etiquetas que no se mezclan
+
+La **supersimetría** da a cada partícula una compañera que nadie ha visto. Para quitar esas compañeras dividimos la cuerda en dos, y cada partícula se queda con una etiqueta:
+
+1. **0** si ya estaba antes de dividir;
+2. **1** si aparece al dividir.
+
+En cada choque las etiquetas se suman como en un interruptor de luz: 0 + 0 = 0, 0 + 1 = 1 y 1 + 1 = 0. Pulsar dos veces lo deja como estaba.
+
+Ahora, la masa. Una partícula pesa cuando su mitad izquierda se une con una mitad derecha a través de un campo encendido. *Todos los campos que podemos encender llevan un 0.* La cuenta tiene que dar 0, así que las dos mitades llevan la misma etiqueta:
+
+> 0 con 0, sí. 1 con 1, sí. 0 con 1, nunca.
+
+**N153** era nuestra mejor cuerda sin supersimetría: ninguna compañera, ningún taquión (la señal de que el vacío se cae), tres familias. Le sobraban unas partículas:
+
+| | Etiqueta 0 | Etiqueta 1 | Suma |
+|---|---:|---:|---:|
+| Parejas débiles de más | +6 | −6 | 0 |
+
+La suma da cero, y creímos que se anulaban. *Pero los seis de un lado no pueden tocar a los seis del otro.* Quedan doce partículas dobles casi sin masa, que ya habríamos visto. N153 está **descartada,** con sus 22 hermanas. Que sus fuerzas parecieran juntarse tampoco cuenta: suponía que esas doce pesaban mucho.
+
+**Una coincidencia curiosa.** Hay dos maneras de cerrar la puerta del taquión:
+
+1. que todas las flechas de cargas sean demasiado largas para él;
+2. que haya flechas de la longitud justa, pero con la fase equivocada.
+
+La segunda parece un atajo. En las 23 cuerdas miradas se paga: *por cada taquión que se evita queda un doblete atrapado.* La primera sale gratis en las 16 que hemos mirado. Lo hemos contado, no demostrado, y conocemos dos casos más antiguos donde el atajo no cobró.
+
+### 3. Un examen con la nota puesta de antemano
+
+El quark bottom pesa 4,2 GeV y el tau 1,8. *(Un GeV es más o menos la masa de un protón.)* A la energía de la cuerda, las ecuaciones conocidas dicen que el cociente de sus acoplos tiene que ser unos 3/4. **Escribimos la ventana antes de calcular:** entre 0,70 y 0,77.
+
+En una de nuestras cuerdas, M64, el bottom y el tau nacen de los mismos tres campos, S₁, S₂ y S₃:
+
+> bottom ÷ tau = (N × S₁ × S₂ × S₃) ÷ (N′ × S₁ × S₂ × S₃) = N ÷ N′
+
+Los campos se cancelan. *Queda un número puro, sin nada que ajustar.* Y N y N′ salen iguales:
+
+> bottom ÷ tau = **1**
+
+Suspendido. El bottom pesaría entre 5,3 y 5,6 GeV, un tercio de más. Eso sí, la cuerda explica por qué los dos *se parecen,* algo que antes había que pedir a la unificación de fuerzas.
+
+¿Puede haber un 3/4 escondido? Lo hemos buscado en tres sitios:
+
+- **en el tamaño de los campos:** cambia un 2 % como mucho;
+- **mezclando el bottom con un quark pesado:** una fuerza escondida gira al bottom y al tau el mismo ángulo, y el cociente no se mueve;
+- **en las partículas de más:** lo mueven menos de un 1 %.
+
+Se puede bajar a 0,82 eligiendo un número a mano. No llega, y elegir no es predecir. *El 3/4 no está en esa cuerda.*
+
+### 4. Tres familias: el 2 no puede, otro 3 sí
+
+Teníamos una cuerda con **seis** familias y pensamos en partirla por la mitad con una operación de orden dos. No sale:
+
+1. si la operación gira planos, obliga a color y fuerza débil a ir juntos, justo lo contrario de lo que deja un solo quark top;
+2. si solo desplaza, el número de quarks de la izquierda es siempre par. Lo hemos contado en 1536 casos: 6, 4, 2, 0… *y tres es impar.*
+
+En cambio, otra operación de orden **tres** sí lleva de seis a tres, y respeta al top. *Es una puerta nueva,* y de ella salieron M66 y M67.
+
+### 5. Las tres copias en corro, puestas a prueba
+
+El otro día vimos tres copias de una fuerza que se pasan el sitio, y una suma de tres flechas que da las masas. Hay una cuerda publicada de ese tipo con 5 familias y 2 opuestas: 5 − 2 = 3. Le hemos preguntado si da un solo top.
+
+- En 34 de 36 puntos salen *dos* quarks pesados.
+- En 7 puntos sale uno solo, y siempre acompañado de una partícula de color ligera que desharía los protones. *Nuestros átomos no durarían.*
+
+Dejamos esa vía. Es una búsqueda con ordenador: que no lo hayamos encontrado no demuestra que no exista.
+
+### 6. Lo que hemos aprendido
+
+M66, N153 y M64 parecían tres historias distintas y han caído por lo mismo: **partículas de más que no consiguen pesar.** Hasta ahora lo mirábamos al final. Desde hoy es la primera pregunta.
+
+### 7. ¿Cuánto hay que creerse?
+
+- **El muelle y la cuña:** a mano, con las ecuaciones más sencillas. No hay todavía una cuerda que lo cumpla.
+- **Las dos etiquetas:** a mano, y vale a todos los órdenes del cálculo habitual. Que N153 caiga, por código.
+- **Un taquión, un doblete:** contado en 23 casos.
+- **bottom ÷ tau = 1:** por código. Las masas de las parejas de más son estimaciones.
+- **La cuerda de 5 − 2:** búsqueda acotada.
+- **En todo:** un solo autor, y nadie más lo ha leído. *Ningún número medido sale todavía.*
+
+**Para leer más.** Constantes pequeñas nacidas de productos largos: [arXiv:0812.2120](https://arxiv.org/abs/0812.2120). La cuerda de 5 − 2 familias: [hep-ph/9705202](https://arxiv.org/abs/hep-ph/9705202).
+
+## 31 de diciembre (decimoctava entrada): por qué el top va primero, un mando con dos muelles y una puerta que se cierra girando
 
 **En una frase.** La regla que dejaba un solo quark pesado explica ahora también por qué el bottom y el tau se quedan atrás, y hemos aprendido a construir cuerdas sin supersimetría que no se caen a la primera. *Los números medidos todavía no salen.*
 

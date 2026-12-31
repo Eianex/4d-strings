@@ -1,0 +1,123 @@
+== both
+
+m_S 3e+03: D_b / tan b, gluino 0.0085 higgsino 0.0026
+tau as measured                              top  190.5 | bottom   4.19 | tau  1.78 | tan b  63.7 | string: g 0.688, y_t y_b y_tau [0.972 0.972 1.303] | m_S: [0.91  0.835 0.655] Higgs 131
+tau = the same coupling                      top  190.1 | bottom   4.19 | tau  1.56 | tan b  64.9 | string: g 0.688, y_t y_b y_tau [0.972 0.972 0.972] | m_S: [0.908 0.85  0.587] Higgs 131
+bottom threshold -1 of the full size         top  189.6 | bottom   4.19 | tau  1.78 | tan b  38.3 | string: g 0.688, y_t y_b y_tau [0.973 0.973 0.498] | m_S: [0.904 0.876 0.394] Higgs 130
+bottom threshold -0.3 of the full size       top  190.0 | bottom   4.19 | tau  1.78 | tan b  53.6 | string: g 0.688, y_t y_b y_tau [0.972 0.972 0.852] | m_S: [0.907 0.857 0.552] Higgs 131
+bottom threshold +0.3 of the full size       top  191.8 | bottom   4.19 | tau  1.78 | tan b  74.8 | string: g 0.687, y_t y_b y_tau [0.972 0.972 2.999] | m_S: [0.917 0.785 0.77 ] Higgs 132
+bottom threshold +1 of the full size         no solution
+   the other way: tan b: top, bottom, no threshold {5: [186.37, 55.96], 10: [188.58, 28.32], 20: [189.19, 14.16], 30: [189.4, 9.39], 40: [189.59, 6.98], 50: [189.86, 5.51], 60: [190.26, 4.5], 70: [190.27, 3.85]}
+   share that gives the measured top         top  172.6 | bottom 130.52 | tau  1.78 | tan b   2.0 | string: g 0.687, y_t y_b y_tau [0.972 0.972 0.024] | m_S: [0.902 0.891 0.022] 
+   common start that gives both masses: 0.749 g
+
+m_S 1e+05: D_b / tan b, gluino 0.0064 higgsino 0.0023
+tau as measured                              top  195.5 | bottom   4.19 | tau  1.78 | tan b  68.0 | string: g 0.659, y_t y_b y_tau [0.931 0.931 1.456] | m_S: [0.847 0.765 0.717] Higgs 159
+tau = the same coupling                      top  195.0 | bottom   4.19 | tau  1.45 | tan b  70.3 | string: g 0.659, y_t y_b y_tau [0.932 0.932 0.932] | m_S: [0.844 0.79  0.605] Higgs 158
+bottom threshold -1 of the full size         top  194.7 | bottom   4.19 | tau  1.78 | tan b  44.2 | string: g 0.659, y_t y_b y_tau [0.932 0.932 0.596] | m_S: [0.842 0.809 0.466] Higgs 158
+bottom threshold -0.3 of the full size       top  195.1 | bottom   4.19 | tau  1.78 | tan b  59.1 | string: g 0.659, y_t y_b y_tau [0.932 0.932 0.994] | m_S: [0.844 0.787 0.624] Higgs 158
+bottom threshold +0.3 of the full size       top  196.4 | bottom   4.19 | tau  1.78 | tan b  77.0 | string: g 0.658, y_t y_b y_tau [0.931 0.931 2.785] | m_S: [0.853 0.722 0.814] Higgs 160
+bottom threshold +1 of the full size         no solution
+   the other way: tan b: top, bottom, no threshold {5: [191.82, 60.75], 10: [193.74, 30.74], 20: [194.27, 15.36], 30: [194.44, 10.18], 40: [194.59, 7.57], 50: [194.79, 5.97], 60: [195.08, 4.87], 70: [195.09, 4.18]}
+   share that gives the measured top         top  172.6 | bottom 169.86 | tau  1.78 | tan b   1.6 | string: g 0.658, y_t y_b y_tau [0.931 0.931 0.02 ] | m_S: [0.839 0.829 0.019] 
+   common start that gives both masses: 0.740 g
+
+m_S 1e+08: D_b / tan b, gluino 0.0044 higgsino 0.0019
+tau as measured                              top  201.7 | bottom   4.19 | tau  1.78 | tan b  75.8 | string: g 0.612, y_t y_b y_tau [0.865 0.865 1.655] | m_S: [0.779 0.69  0.832] Higgs 190
+tau = the same coupling                      top  201.2 | bottom   4.19 | tau  1.28 | tan b  80.3 | string: g 0.612, y_t y_b y_tau [0.865 0.865 0.865] | m_S: [0.776 0.73  0.633] Higgs 189
+bottom threshold -1 of the full size         top  201.1 | bottom   4.19 | tau  1.78 | tan b  53.6 | string: g 0.612, y_t y_b y_tau [0.865 0.865 0.764] | m_S: [0.775 0.735 0.587] Higgs 189
+bottom threshold -0.3 of the full size       top  201.4 | bottom   4.19 | tau  1.78 | tan b  68.1 | string: g 0.612, y_t y_b y_tau [0.865 0.865 1.212] | m_S: [0.777 0.711 0.747] Higgs 190
+bottom threshold +0.3 of the full size       top  202.1 | bottom   4.19 | tau  1.78 | tan b  83.3 | string: g 0.611, y_t y_b y_tau [0.865 0.865 2.586] | m_S: [0.782 0.655 0.915] Higgs 191
+bottom threshold +1 of the full size         no solution
+   the other way: tan b: top, bottom, no threshold {5: [198.89, 69.24], 10: [200.38, 35.0], 20: [200.79, 17.49], 30: [200.9, 11.6], 40: [200.99, 8.63], 50: [201.09, 6.81], 60: [201.1, 5.68], 70: [201.46, 4.65]}
+   share that gives the measured top         top  172.6 | bottom 239.71 | tau  1.78 | tan b   1.2 | string: g 0.611, y_t y_b y_tau [0.864 0.864 0.016] | m_S: [0.772 0.763 0.016] 
+   common start that gives both masses: 0.748 g
+
+m_S 1e+04: D_b / tan b, gluino 0.0077 higgsino 0.0025
+tau as measured                              top  192.4 | bottom   4.19 | tau  1.78 | tan b  65.2 | string: g 0.677, y_t y_b y_tau [0.958 0.958 1.358] | m_S: [0.885 0.807 0.677] Higgs 142
+tau = the same coupling                      top  192.0 | bottom   4.19 | tau  1.52 | tan b  66.8 | string: g 0.677, y_t y_b y_tau [0.958 0.958 0.958] | m_S: [0.882 0.826 0.594] Higgs 142
+bottom threshold -1 of the full size         top  191.5 | bottom   4.19 | tau  1.78 | tan b  40.5 | string: g 0.677, y_t y_b y_tau [0.958 0.958 0.532] | m_S: [0.879 0.849 0.42 ] Higgs 141
+bottom threshold -0.3 of the full size       top  191.9 | bottom   4.19 | tau  1.78 | tan b  55.7 | string: g 0.677, y_t y_b y_tau [0.958 0.958 0.903] | m_S: [0.882 0.829 0.578] Higgs 142
+bottom threshold +0.3 of the full size       top  193.5 | bottom   4.19 | tau  1.78 | tan b  75.5 | string: g 0.677, y_t y_b y_tau [0.957 0.957 2.898] | m_S: [0.892 0.76  0.784] Higgs 143
+bottom threshold +1 of the full size         no solution
+   the other way: tan b: top, bottom, no threshold {5: [188.45, 57.66], 10: [190.55, 29.18], 20: [191.13, 14.59], 30: [191.32, 9.67], 40: [191.5, 7.19], 50: [191.74, 5.67], 60: [192.1, 4.63], 70: [192.77, 3.82]}
+   share that gives the measured top         top  172.6 | bottom 144.54 | tau  1.78 | tan b   1.8 | string: g 0.677, y_t y_b y_tau [0.957 0.957 0.023] | m_S: [0.877 0.866 0.021] 
+   common start that gives both masses: 0.743 g
+
+m_S 4e+07: D_b / tan b, gluino 0.0046 higgsino 0.0020
+tau as measured                              top  201.0 | bottom   4.19 | tau  1.78 | tan b  74.7 | string: g 0.617, y_t y_b y_tau [0.873 0.873 1.638] | m_S: [0.786 0.696 0.816] Higgs 187
+tau = the same coupling                      top  200.6 | bottom   4.19 | tau  1.30 | tan b  78.9 | string: g 0.617, y_t y_b y_tau [0.873 0.873 0.873] | m_S: [0.782 0.735 0.629] Higgs 186
+bottom threshold -1 of the full size         top  200.5 | bottom   4.19 | tau  1.78 | tan b  52.5 | string: g 0.617, y_t y_b y_tau [0.873 0.873 0.744] | m_S: [0.781 0.742 0.572] Higgs 186
+bottom threshold -0.3 of the full size       top  200.8 | bottom   4.19 | tau  1.78 | tan b  67.0 | string: g 0.617, y_t y_b y_tau [0.873 0.873 1.189] | m_S: [0.784 0.718 0.731] Higgs 187
+bottom threshold +0.3 of the full size       top  201.5 | bottom   4.19 | tau  1.78 | tan b  82.3 | string: g 0.617, y_t y_b y_tau [0.873 0.873 2.614] | m_S: [0.789 0.661 0.9  ] Higgs 188
+bottom threshold +1 of the full size         no solution
+   the other way: tan b: top, bottom, no threshold {5: [198.15, 68.16], 10: [199.68, 34.46], 20: [200.1, 17.22], 30: [200.21, 11.42], 40: [200.31, 8.49], 50: [200.42, 6.71], 60: [200.43, 5.59], 70: [200.83, 4.57]}
+   share that gives the measured top         top  172.6 | bottom 230.70 | tau  1.78 | tan b   1.2 | string: g 0.617, y_t y_b y_tau [0.872 0.872 0.017] | m_S: [0.779 0.769 0.016] 
+   common start that gives both masses: 0.746 g
+superpartner scale that gives the Higgs mass in case A; measured top False 125.13 0.0 1.68e+03
+superpartner scale that gives the Higgs mass in case A; measured top False 127.13 0.0 2.03e+03
+superpartner scale that gives the Higgs mass in case A; measured top True 125.13 0.0 1.65e+04
+superpartner scale that gives the Higgs mass in case A; measured top True 127.13 0.0 3.17e+04
+superpartner scale that gives the Higgs mass in case A; measured top True 125.13 6.0 2.69e+03
+== bare
+measured masses taken up to 5e17 GeV: y_t, y_b, y_tau [0.39799 0.00543 0.00933] g_2 g_3 [0.5138 0.5045] y_t / g 0.782 y_t / y_b 73.3
+c 0.70: one Higgs, only the top 163.8 | the second Higgs heavy, share from the bottom 67: top 163.8
+   two light Higgses from 1 TeV, both quarks top  158.6 | bottom   4.19 | tau  1.78 | tan b  51.9 | string: g 0.512, y_t y_b y_tau [0.358 0.358 0.534] | m_S: [0.771 0.716 0.524] 
+   two light Higgses, only the top, tan b 40 top  159.9 | bottom   4.18 | tau  1.78 | tan b  40.0 | string: g 0.512, y_t y_b y_tau [0.358 0.24  0.355] | m_S: [0.779 0.552 0.404] 
+c 1.00: one Higgs, only the top 190.2 | the second Higgs heavy, share from the bottom 89: top 190.2
+   two light Higgses from 1 TeV, both quarks top  183.8 | bottom   4.19 | tau  1.78 | tan b  59.9 | string: g 0.512, y_t y_b y_tau [0.512 0.512 0.749] | m_S: [0.918 0.839 0.609] 
+   two light Higgses, only the top, tan b 40 top  186.5 | bottom   4.18 | tau  1.78 | tan b  40.0 | string: g 0.512, y_t y_b y_tau [0.512 0.251 0.359] | m_S: [0.934 0.561 0.407] 
+c 1.41: one Higgs, only the top 209.2 | the second Higgs heavy, share from the bottom 115: top 209.2
+   two light Higgses from 1 TeV, both quarks top  201.7 | bottom   4.19 | tau  1.78 | tan b  65.4 | string: g 0.512, y_t y_b y_tau [0.725 0.725 1.044] | m_S: [1.025 0.925 0.669] 
+   two light Higgses, only the top, tan b 40 top  205.8 | bottom   4.18 | tau  1.78 | tan b  40.0 | string: g 0.512, y_t y_b y_tau [0.725 0.262 0.362] | m_S: [1.05  0.567 0.41 ] 
+c 2.00: one Higgs, only the top 221.3 | the second Higgs heavy, share from the bottom 147: top 221.3
+   two light Higgses from 1 TeV, both quarks top  213.3 | bottom   4.19 | tau  1.78 | tan b  68.8 | string: g 0.512, y_t y_b y_tau [1.025 1.025 1.463] | m_S: [1.096 0.979 0.706] 
+   two light Higgses, only the top, tan b 40 top  218.3 | bottom   4.18 | tau  1.78 | tan b  40.0 | string: g 0.512, y_t y_b y_tau [1.025 0.274 0.364] | m_S: [1.127 0.571 0.411] 
+== band 3e3
+A m_S 3e+03: top 190.5, tan b 63.7; band 186 to 195, small threshold 186 to 195
+    {'top threshold +': [3.1, 63.5], 'top threshold -': [-3.2, 63.8], 'alpha_3 +': [0.5, 64.1], 'alpha_3 -': [-0.5, 63.3], 'string scale 2e16': [0.8, 64.4], 'string scale 1e18': [-0.1, 63.6], 'g = weak': [0.4, 63.8], 'g = colour': [-0.4, 63.5], '1/alpha 24': [0.8, 64.0], '1/alpha 27': [-0.1, 63.6], 'bottom threshold -0.3': [-0.5, 53.6], 'bottom threshold +0.3': [1.3, 74.8], 'bottom threshold -1': [-0.9, 38.3], 'bottom threshold +1': None, 'coupling x 0.9': [-1.9, 63.0], 'coupling x 1.1': [1.5, 64.2]}
+B m_S 3e+03: top 193.0, tan b 3.4; band 185 to 196, small threshold 185 to 196
+    {'top threshold +': [1.7, 3.0], 'top threshold -': [-1.8, 3.8], 'alpha_3 +': [0.4, 3.3], 'alpha_3 -': [-0.4, 3.4], 'string scale 2e16': [0.4, 3.3], 'string scale 1e18': [-0.1, 3.4], 'g = weak': [0.2, 3.3], 'g = colour': [-0.3, 3.4], '1/alpha 24': [0.5, 3.3], '1/alpha 27': [-0.1, 3.4], 'Higgs theory +2': [1.0, 3.7], 'Higgs theory -2': [-1.0, 3.1], 'stop mixing largest': [-6.9, 2.3], 'coupling x 0.9': [-1.2, 3.7], 'coupling x 1.1': [0.9, 3.2]}
+== band 1e5
+A m_S 1e+05: top 195.5, tan b 68.0; band 191 to 200, small threshold 192 to 200
+    {'top threshold +': [2.1, 67.8], 'top threshold -': [-2.1, 68.1], 'alpha_3 +': [0.6, 68.4], 'alpha_3 -': [-0.6, 67.6], 'string scale 2e16': [0.9, 69.0], 'string scale 1e18': [-0.2, 67.7], 'g = weak': [0.4, 68.1], 'g = colour': [-0.5, 67.8], '1/alpha 24': [1.9, 68.6], '1/alpha 27': [0.8, 68.2], 'bottom threshold -0.3': [-0.4, 59.1], 'bottom threshold +0.3': [0.9, 77.0], 'bottom threshold -1': [-0.8, 44.2], 'bottom threshold +1': None, 'coupling x 0.9': [-2.5, 67.1], 'coupling x 1.1': [1.9, 68.6]}
+B m_S 1e+05: top 183.2, tan b 1.7; band 179 to 186, small threshold 179 to 186
+    {'top threshold +': [0.6, 1.6], 'top threshold -': [-0.5, 1.8], 'alpha_3 +': [0.3, 1.7], 'alpha_3 -': [-0.3, 1.7], 'string scale 2e16': [0.2, 1.7], 'string scale 1e18': [-0.0, 1.7], 'g = weak': [0.1, 1.7], 'g = colour': [-0.1, 1.7], '1/alpha 24': [0.5, 1.6], '1/alpha 27': [0.2, 1.7], 'Higgs theory +2': [1.1, 1.8], 'Higgs theory -2': [-1.1, 1.6], 'stop mixing largest': [-3.2, 1.5], 'coupling x 0.9': [-0.7, 1.8], 'coupling x 1.1': [0.6, 1.6]}
+== band 1e8
+A m_S 1e+08: top 201.7, tan b 75.8; band 197 to 208, small threshold 197 to 208
+    {'top threshold +': [1.1, 75.6], 'top threshold -': [-1.1, 75.9], 'alpha_3 +': [0.6, 76.2], 'alpha_3 -': [-0.6, 75.3], 'string scale 2e16': [1.1, 77.5], 'string scale 1e18': [-0.2, 75.4], 'g = weak': [0.5, 76.0], 'g = colour': [-0.5, 75.6], '1/alpha 24': [4.6, 77.5], '1/alpha 27': [3.1, 76.9], 'bottom threshold -0.3': [-0.3, 68.1], 'bottom threshold +0.3': [0.4, 83.3], 'bottom threshold -1': [-0.5, 53.6], 'bottom threshold +1': None, 'coupling x 0.9': [-3.5, 74.4], 'coupling x 1.1': [2.7, 76.8]}
+B m_S 1e+08: top 175.6, tan b 1.1; band 173 to 178, small threshold 173 to 178
+    {'top threshold +': [0.1, 1.1], 'top threshold -': [-0.0, 1.1], 'alpha_3 +': [0.3, 1.1], 'alpha_3 -': [-0.3, 1.1], 'string scale 2e16': [0.1, 1.1], 'string scale 1e18': [0.0, 1.1], 'g = weak': [-0.0, 1.1], 'g = colour': [-0.0, 1.1], '1/alpha 24': [0.1, 1.0], '1/alpha 27': [0.1, 1.0], 'Higgs theory +2': [1.1, 1.1], 'Higgs theory -2': [-1.1, 1.1], 'stop mixing largest': [-1.2, 1.1], 'coupling x 0.9': [-0.2, 1.2], 'coupling x 1.1': [0.1, 1.0]}
+== control
+Standard Model at the Planck mass, y_t g_3 g_2 lambda [ 0.3832  0.4873  0.5054 -0.0151] | 1307.3536: 0.3825 0.4873 0.5057 -0.0143
+m_b(173) 2.724 GeV; y_b 0.01565
+case B m_S 1e+05, build-17: 182 (gauginos 3 TeV there) top  183.0 | bottom   4.19 | tau  1.78 | tan b   1.7 | string: g 0.659, y_t y_b y_tau [0.932 0.012 0.015] | m_S: [0.892 0.022 0.021] Higgs off 0.0
+case B m_S 1e+06, build-17: 178 (gauginos 3 TeV there) top  179.6 | bottom   4.19 | tau  1.78 | tan b   1.4 | string: g 0.642, y_t y_b y_tau [0.907 0.01  0.013] | m_S: [0.86  0.018 0.018] Higgs off 0.0
+case B m_S 1e+07, build-17: 175 (gauginos 3 TeV there) top  177.3 | bottom   4.19 | tau  1.78 | tan b   1.3 | string: g 0.626, y_t y_b y_tau [0.885 0.009 0.013] | m_S: [0.834 0.015 0.017] Higgs off 0.0
+down and up again 2.9073414861136015e-06
+== plot
+== pull
+m_S 3e+03 start 0.70 g | A: top 169.7 tan b 57 | B, tan b 3: 168.8 | B, tan b from the Higgs 40.00 (off -6.4): 173.5
+m_S 3e+03 start 1.00 g | A: top 182.7 tan b 61 | B, tan b 3: 182.9 | B, tan b from the Higgs 5.14 (off +0.0): 187.9
+m_S 3e+03 start 1.41 g | A: top 190.5 tan b 64 | B, tan b 3: 191.3 | B, tan b from the Higgs 3.38 (off +0.0): 193.0
+m_S 3e+03 start 2.00 g | A: top 195.0 tan b 65 | B, tan b 3: 196.2 | B, tan b from the Higgs 2.89 (off +0.0): 195.6
+m_S 1e+05 start 0.70 g | A: top 169.7 tan b 59 | B, tan b 3: 168.0 | B, tan b from the Higgs 4.63 (off +0.0): 171.7
+m_S 1e+05 start 1.00 g | A: top 185.6 tan b 64 | B, tan b 3: 185.0 | B, tan b from the Higgs 2.20 (off +0.0): 179.8
+m_S 1e+05 start 1.41 g | A: top 195.5 tan b 68 | B, tan b 3: 195.6 | B, tan b from the Higgs 1.70 (off +0.0): 183.2
+m_S 1e+05 start 2.00 g | A: top 201.4 tan b 70 | B, tan b 3: 201.9 | B, tan b from the Higgs 1.50 (off +0.0): 184.7
+m_S 1e+08 start 0.70 g | A: top 168.4 tan b 61 | B, tan b 3: 165.6 | B, tan b from the Higgs 3.35 (off +0.0): 166.6
+m_S 1e+08 start 1.00 g | A: top 188.4 tan b 70 | B, tan b 3: 186.8 | B, tan b from the Higgs 1.53 (off +0.0): 173.8
+m_S 1e+08 start 1.41 g | A: top 201.7 tan b 76 | B, tan b 3: 200.8 | B, tan b from the Higgs 1.11 (off +0.0): 175.6
+m_S 1e+08 start 2.00 g | A: top 210.0 tan b 79 | B, tan b 3: 209.6 | B, tan b from the Higgs 1.00 (off +6.9): 179.7
+== later
+m_S 3e+03  tan b: top, Higgs, y_b / g, y_tau / g at the string {1: [150.6, 77.0, 0.0111, 0.0139], 1.2: [161.3, 83.5, 0.0123, 0.0154], 1.5: [172.2, 93.6, 0.0143, 0.0179], 2: [182.5, 107.1, 0.0179, 0.0222], 3: [191.3, 122.0, 0.0255, 0.0315], 5: [196.4, 132.2, 0.0413, 0.0511], 10: [198.6, 137.1, 0.0822, 0.1015], 20: [198.7, 138.1, 0.1697, 0.2096], 40: [197.0, 136.7, 0.4016, 0.4979]}
+m_S 1e+05  tan b: top, Higgs, y_b / g, y_tau / g at the string {1: [158.7, 91.8, 0.012, 0.0155], 1.2: [168.7, 102.6, 0.0134, 0.0173], 1.5: [178.7, 117.2, 0.0156, 0.0201], 2: [188.0, 134.5, 0.0195, 0.0252], 3: [195.6, 151.9, 0.0278, 0.0359], 5: [199.9, 163.0, 0.0451, 0.0583], 10: [201.8, 168.2, 0.0897, 0.116], 20: [202.0, 169.1, 0.1839, 0.2386], 40: [200.8, 167.3, 0.4193, 0.5531]}
+m_S 1e+08  tan b: top, Higgs, y_b / g, y_tau / g at the string {1: [170.5, 116.5, 0.0133, 0.0186], 1.2: [179.2, 131.7, 0.0149, 0.0209], 1.5: [187.4, 149.3, 0.0174, 0.0245], 2: [194.9, 167.8, 0.0219, 0.0309], 3: [200.8, 184.5, 0.0313, 0.0445], 5: [204.2, 200.0, 0.0509, 0.0725], 10: [205.6, 200.0, 0.1011, 0.1443], 20: [205.8, 200.0, 0.2055, 0.2951], 40: [205.2, 200.0, 0.4466, 0.6589]}
+share from the Higgs mass, m_S 3e+03         top  193.0 | bottom   4.19 | tau  1.78 | tan b   3.4 | string: g 0.689, y_t y_b y_tau [0.975 0.02  0.024] | m_S: [0.964 0.046 0.036] Higgs off +0.0
+share from the Higgs mass, m_S 1e+04         top  188.7 | bottom   4.19 | tau  1.78 | tan b   2.4 | string: g 0.679, y_t y_b y_tau [0.96  0.014 0.018] | m_S: [0.936 0.032 0.026] Higgs off +0.0
+share from the Higgs mass, m_S 1e+05         top  183.2 | bottom   4.19 | tau  1.78 | tan b   1.7 | string: g 0.660, y_t y_b y_tau [0.933 0.011 0.015] | m_S: [0.894 0.022 0.02 ] Higgs off +0.0
+share from the Higgs mass, m_S 1e+06         top  179.8 | bottom   4.19 | tau  1.78 | tan b   1.4 | string: g 0.642, y_t y_b y_tau [0.908 0.01  0.013] | m_S: [0.861 0.018 0.018] Higgs off +0.0
+share from the Higgs mass, m_S 1e+07         top  177.4 | bottom   4.19 | tau  1.78 | tan b   1.2 | string: g 0.626, y_t y_b y_tau [0.886 0.009 0.013] | m_S: [0.835 0.015 0.016] Higgs off +0.0
+share from the Higgs mass, m_S 4e+07         top  176.3 | bottom   4.19 | tau  1.78 | tan b   1.2 | string: g 0.617, y_t y_b y_tau [0.873 0.009 0.012] | m_S: [0.822 0.014 0.016] Higgs off +0.0
+share from the Higgs mass, m_S 1e+08         top  175.6 | bottom   4.19 | tau  1.78 | tan b   1.1 | string: g 0.612, y_t y_b y_tau [0.865 0.009 0.012] | m_S: [0.814 0.013 0.015] Higgs off +0.0
+share from the Higgs mass, m_S 1e+09         top  174.3 | bottom   4.19 | tau  1.78 | tan b   1.0 | string: g 0.598, y_t y_b y_tau [0.846 0.008 0.012] | m_S: [0.796 0.012 0.014] Higgs off +0.0

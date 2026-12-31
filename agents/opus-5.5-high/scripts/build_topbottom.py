@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, B023
 r"""build-topbottom: the one-top rule 3 - 1 - 1 = 1 against two measured masses, top and bottom  (report build-topbottom.md, R17377 to R17396)
 
 At the string scale M:  y_t = c g, and y_b = c g too when both Higgses sit in the spent plane;  c = sqrt 2 for two fused copies, 1 for one copy;  g = mean of the weak and colour couplings there.
@@ -169,7 +169,7 @@ def fall(c, ms, tb=None, down=None, tau="measured", eps=0.0, et=0.0, M=None, a3=
     t0, key = np.log(ms), (rhs, down is None, ms)
     G, mt, share, yb, ye = LAST.get(key, (np.full(3, 0.52 if rhs is thdm else 0.70 - 0.0165 * (np.log10(ms) - 3)), 175.0, 10.0, 0.05, 0.05))
     share = tb or share
-    for n in range(200):
+    for _ in range(200):
         s = M or 5.27e17 * R2 * common(G)
         g = fix or common(G, how)
         top = c * g
@@ -180,7 +180,7 @@ def fall(c, ms, tb=None, down=None, tau="measured", eps=0.0, et=0.0, M=None, a3=
         new = (1 / G**2 + 1 / z[:3] ** 2 - 1 / x[:3] ** 2) ** -0.5
         if tb is None:  # y_b cos b (1 + eps tan b) = z
             q = x[4] / z[4]
-            fun = lambda w: np.log(q * np.cos(np.arctan(np.exp(w))) * max(1 + eps * np.exp(w), 1e-9))  # noqa: E731
+            fun = lambda w, q=q: np.log(q * np.cos(np.arctan(np.exp(w))) * max(1 + eps * np.exp(w), 1e-9))  # noqa: E731
             hi = np.log(400.0) if eps >= 0 else np.log(min(400.0, -0.97 / eps))
             aim = np.exp(brentq(fun, 0, hi)) if fun(0) * fun(hi) < 0 else np.nan
             if np.isnan(aim):
@@ -194,7 +194,7 @@ def fall(c, ms, tb=None, down=None, tau="measured", eps=0.0, et=0.0, M=None, a3=
         if tau == "measured":
             ye *= z[5] / (x[5] * np.cos(be))
         want = x[3] * np.sin(be) * (1 + et)
-        t1 = brentq(lambda m: match(m, ms, a3, mb, dr)[3] - want, 60, 300, xtol=2e-3)  # noqa: B023
+        t1 = brentq(lambda m: match(m, ms, a3, mb, dr)[3] - want, 60, min(300.0, grid(ms, a3, mb)[0].x[-1]), xtol=2e-3)
         go = abs(new - G).max() < 1e-5 and abs(t1 - mt) < 0.01 and abs(aim / share - 1) < 1e-5
         G, mt, share = new, t1, aim
         if go:
@@ -274,11 +274,11 @@ def both(c=R2):
             way[tb] = [round(float(q[k]), 2) for k in ("top", "bottom")]
         print("   the other way: tan b: top, bottom, no threshold", way)
         out[f"{ms:.0e} other way"] = way
-        t = float(np.exp(brentq(lambda w: fall(c, ms, np.exp(w), down=c)["top"] - MT, np.log(0.3), np.log(20), xtol=1e-3)))  # noqa: B023
+        t = float(np.exp(brentq(lambda w: fall(c, ms, np.exp(w), down=c)["top"] - MT, np.log(0.3), np.log(20), xtol=1e-3)))
         q = fall(c, ms, t, down=c)
         say("   share that gives the measured top", q)
         out[f"{ms:.0e} top right"] = q
-        w = brentq(lambda k: fall(k, ms, down=k)["top"] - MT, 0.6, 1.0, xtol=2e-3)  # noqa: B023
+        w = brentq(lambda k: fall(k, ms, down=k)["top"] - MT, 0.6, 1.0, xtol=2e-3)
         print(f"   common start that gives both masses: {w:.3f} g", flush=True)
         out[f"{ms:.0e} start needed"] = w
     save(f"both {c:.3f}", out)
@@ -303,7 +303,7 @@ def later():
             v[tb] = [round(r["top"], 1), round(higgs(r["top"], tb, ms), 1), round(r["y at string"][1] / r["g"], 4), round(r["y at string"][2] / r["g"], 4)]
         print(f"m_S {ms:.0e}  tan b: top, Higgs, y_b / g, y_tau / g at the string", v, flush=True)
         out[f"{ms:.0e}"] = v
-    for ms in (3e3, 1e4, 1e5, 1e6, 1e7, 4e7, 1e8, 1e9, 1e10):
+    for ms in (3e3, 1e4, 1e5, 1e6, 1e7, 4e7, 1e8, 1e9):
         t, off = share_from_higgs(R2, ms)
         r = fall(R2, ms, t)
         r["Higgs off"] = off
@@ -324,9 +324,9 @@ def bare():
     print("measured masses taken up to 5e17 GeV: y_t, y_b, y_tau", z[3:6].round(5), "g_2 g_3", z[1:3].round(4), "y_t / g", round(z[3] / common(z), 3), "y_t / y_b", round(z[3] / z[4], 1))
     out["needed"] = {"y": z[3:6], "y_t / g": z[3] / common(z)}
     for c in (0.7, 1.0, R2, 2.0):
-        m = brentq(lambda m: up(m, lambda q: q[3] - c * common(q)), 100, 300, xtol=0.05)  # noqa: B023
+        m = brentq(lambda m: up(m, lambda q: q[3] - c * common(q)), 100, 300, xtol=0.05)
         tb = (lambda q: q[3] / q[4])(low(m)(np.log(5e17)))
-        ms = brentq(lambda m: up(m, lambda q: q[3] - c * common(q) * np.sin(np.arctan(tb))), 100, 300, xtol=0.05)  # noqa: B023
+        ms = brentq(lambda m: up(m, lambda q: q[3] - c * common(q) * np.sin(np.arctan(tb))), 100, 300, xtol=0.05)
         print(f"c {c:.2f}: one Higgs, only the top {m:.1f} | the second Higgs heavy, share from the bottom {tb:.0f}: top {ms:.1f}", flush=True)
         r = fall(c, 1e3, down=c, rhs=thdm, dr=False, **M)
         say("   two light Higgses from 1 TeV, both quarks", r)
@@ -349,10 +349,10 @@ def pull():
     save("pull", out)
 
 
-def band(ms):
+def band(mass):
     """one superpartner mass per call, 3e3, 1e5 or 1e8 GeV"""
     out = {}
-    for ms in (float(ms),):
+    for ms in (float(mass),):
         def one(kind, k, c=R2):
             k = dict(k)
             sig = k.pop("sig", 0.0)
@@ -385,7 +385,7 @@ def band(ms):
             s = width(("bottom threshold -1", "bottom threshold +1"))
             print(f"{kind} m_S {ms:.0e}: top {c0['top']:.1f}, tan b {c0['tan b']:.1f}; band {c0['top'] + w[0]:.0f} to {c0['top'] + w[1]:.0f}, small threshold {c0['top'] + s[0]:.0f} to {c0['top'] + s[1]:.0f}\n    {v}", flush=True)
             out[f"{kind} {ms:.0e}"] = {"top": c0["top"], "tan b": c0["tan b"], "band": [c0["top"] + i for i in w], "band, small threshold": [c0["top"] + i for i in s], "shifts": v}
-    save(f"band {ms:.0e}", out)
+    save(f"band {float(mass):.0e}", out)
 
 
 def plot():

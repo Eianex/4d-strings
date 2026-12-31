@@ -188,7 +188,9 @@ def strict(o="69,31,24,2,3", most="4"):
         return r, min(len(I), len(J)) - got
     for k, (I, J) in kinds(q["c"], q["w"], q["y"]).items():
         r, never = ladder(I, J); f = .5 if k == ("2", 0.) else 1.; tab[k] = C({n: v * f for n, v in r.items() if v}); fam[k] = never * f
-    fam["2", 3.] -= 1                                                              # one Higgs pair stays light for good
+    # one Higgs pair stays light for good: a protected one, or the one that waits longest
+    if fam.get(("2", 3.), 0) > 0: fam["2", 3.] -= 1
+    else: tab["2", 3.][max(tab["2", 3.])] -= 1; print("   the light Higgs pair is not protected: kept by hand")
     h = X @ q["hid"].T; from_ = np.flatnonzero((abs(h) > .1).any(1)); pos = h @ np.random.default_rng(0).normal(size=h.shape[1]); hp = C()
     # hidden matter: one state of each multiplet = the one with the largest pos; its partner has the smallest among the conjugates
     key = lambda i: tuple(np.round(X[i] - np.linalg.pinv(q["hid"]) @ (q["hid"] @ X[i]), 4)) + (tuple(q["lab"][0][i]), tuple(q["lab"][1][i]))

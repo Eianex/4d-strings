@@ -3,16 +3,15 @@
 """build-m72vac, part C: whole-number programme with the signs of F = 0 for one place of build-nine31 (report build-m72vac.md)
 
 Needs WORK/place.pkl (build_onesize.py strict) and WORK/W27.pkl (build_m72vac.py exact place.pkl).
-Unknowns: which neutral fields are on, and X >= 0 with D = 0 (anomalous charge included).  Every failure becomes a rule and the programme is solved again:
+Unknowns: which neutral fields are on (as many as possible), and X >= 0 with D = 0 (anomalous charge included).  Every failure becomes a rule and the programme is solved again:
    rank   : a U(1) besides the three that no set can break is left whole -> one field outside the span must be on
    mass   : a kind of loose pair lacks masses with K fields or fewer (Hall) -> one of the products that would mend it must be on
    signs  : the exact equations F = 0 to four fields force a product of values that are on to be zero -> that set is forbidden unless a further product enters
    wait   : products with W fields or fewer that give mass to the coloured pairs without hypercharge (c) or to the weak ones of 6Y = 1 (w) are forbidden
 bottom   : one product Q d H_d with B fields or fewer for the doublet of the top
-solve K Wc Ww B SECS [nosigns] ; score: the strict count of build_onesize for a set found
+solve K Wc Ww B SECS [nosigns] TAG MISS ; waits : largest sets with waits, and what is lacking ; bottom TAG : tops and bottoms of a set found
 """
 import collections
-import itertools
 import math
 import pathlib
 import sys
@@ -87,7 +86,8 @@ def forced(on, most=4):
     return out
 
 
-def solve(K="3", Wc="1", Ww="1", B="2", secs="50", sign="signs", tag="0"):
+def solve(K="3", Wc="1", Ww="1", B="2", secs="50", sign="signs", tag="0", miss="0"):
+    """miss: loose pairs that may stay without a mass of up to K fields (of those that have one with everything on)"""
     K, Wc, Ww, B, t0 = int(K), int(Wc), int(Ww), int(B), time.time(); pk = pairs(); n = len(N); pos = {k: i for i, k in enumerate(N)}
     rows, lo, hi, prod = [], [], [], {}
     basis = np.linalg.svd(X[N])[2][:np.linalg.matrix_rank(X[N], tol=1e-6)]; Pn = X[N] @ basis.T; full = len(basis)
@@ -112,19 +112,19 @@ def solve(K="3", Wc="1", Ww="1", B="2", secs="50", sign="signs", tag="0"):
     if B:
         Q1 = at((1, 0), 1, 1)[0]; ps = [r for d in at((-1, 0), 0, 2) for h in at((0, 0), -1, -3) for r in PR.of(Q1, d, h) if len(r) <= B]
         rows.append(C([y_(r) for r in {tuple(sorted(set(r))) for r in ps}])); lo.append(1.); hi.append(np.inf)
-    need = {k: ladder(v, N)[0] for k, v in pk.items() if k[0] == "1"}; st, k_ = C(), 0
+    need = {k: ladder(v, N)[0] for k, v in pk.items() if k[0] == "1"}; less = lambda k: need[k][K - 1] - (int(miss) if k[1] == 2. else 0); st, k_ = C(), 0
     print("K", K, "Wc", Wc, "Ww", Ww, "B", B, sign, "| loose pairs with a mass of up to 1, 2, 3, 4 fields, everything on:", {f"{a}/6": v for (_, a), v in need.items()}, "asked", {f"{a}/6": v[K - 1] for (_, a), v in need.items()}, flush=True)
     while time.time() - t0 < float(secs):
         m = 2 * n + len(prod); I, J, V = zip(*[(i, j, v) for i, r in enumerate(rows) for j, v in r.items()], strict=True)
         integ = np.r_[np.ones(n), np.zeros(m - n)]; ub = np.r_[np.ones(n), np.full(n, 40.), np.ones(m - 2 * n)]
-        s = milp(np.r_[np.ones(n), np.zeros(m - n)], constraints=LinearConstraint(coo_matrix((V, (I, J)), (len(rows), m)).tocsr(), lo, hi), integrality=integ, bounds=Bounds(np.zeros(m), ub), options=dict(time_limit=max(3., float(secs) - time.time() + t0), mip_rel_gap=.3)); k_ += 1
+        s = milp(np.r_[-np.ones(n), np.zeros(m - n)], constraints=LinearConstraint(coo_matrix((V, (I, J)), (len(rows), m)).tocsr(), lo, hi), integrality=integ, bounds=Bounds(np.zeros(m), ub), options=dict(time_limit=max(3., float(secs) - time.time() + t0), mip_rel_gap=.02)); k_ += 1
         if s.x is None: print("   ", "IMPOSSIBLE" if s.status == 2 else "clock inside", "| rounds", k_, "rules", dict(st), round(time.time() - t0), "s"); return None
         on = [N[i] for i in range(n) if s.x[i] > .5]; bad = 0; z = np.linalg.svd(X[on])[2][:np.linalg.matrix_rank(X[on], tol=1e-6)]
         if len(z) < full:
             out = [i for i in range(n) if abs(X[N[i]] - (X[N[i]] @ z.T) @ z).max() > 1e-5]; rows.append({i: 1. for i in out}); lo.append(1.); hi.append(np.inf); st["rank"] += 1; bad = 1
         for k in need:
             got, _, t = ladder(pk[k], on)
-            if got[K - 1] >= need[k][K - 1]: continue
+            if got[K - 1] >= less(k): continue
             # Hall: rows reached from the unmatched ones by alternating paths see too few columns
             M = t <= K; mt = match(csr_matrix(M), "column"); inv = {int(b): a for a, b in enumerate(mt) if b >= 0}; R = {a for a in range(len(mt)) if mt[a] < 0}; S = set(); todo = list(R)
             while todo:
@@ -144,12 +144,13 @@ def solve(K="3", Wc="1", Ww="1", B="2", secs="50", sign="signs", tag="0"):
     print("    clock | rounds", k_, "rules", dict(st))
 
 
-def score(on, pk=None):
-    """every pair at M x^n with its least n when ON are on (five for what waits longer), the forbidden ones at m, hidden pairs with n = 1, 1, 3, 4, 4 as with everything on: least miss by x"""
+def score(on, pk=None, D=3, Hp=2, loose=None):
+    """every pair at M x^n with its least n when ON are on (five for what waits longer), the forbidden ones (D triplet pairs, Hp Higgs pairs besides the light one) at m, hidden pairs with n = 1, 1, 3, 4, 4 as with everything on: least miss by x.  LOOSE = what if: that share of the loose pairs, all with one field"""
     import build_pureworld as B
     pk = pk or pairs(); tab = {}
     for k, v in pk.items():
         m, al, _ = ladder(v, on); m = [0, *m]; f = .5 if k == ("2", 0.) else 1.; tab[k] = {i: (m[i] - m[i - 1]) * f for i in range(1, 5) if m[i] > m[i - 1]} | ({5: (al - m[4]) * f} if al > m[4] else {})
+    if loose is not None: tab |= {k: {1: loose * sum(v.values())} for k, v in tab.items() if k[0] == "1"}
     print("      pairs {fields: number}", {f"{a}({b:g}/6)": v for (a, b), v in tab.items()}); B.SIZE_OF_FORCE[0] = 5; wt = 1 / np.array([5 / 3, 1, 1]); res = {}
     for x in (.03, .05, .07, .1, .13, .16, .2, .25, .3):
         L, best = -math.log(x), (99,)
@@ -157,10 +158,28 @@ def score(on, pk=None):
             for f in (.2, 1., 5.):
                 m = B.brake(yy, f) * x**(13 / 5); T = math.log(B.string(yy) / m)
                 if m < 1e3: continue
-                v = (INV(m) + B.BS * T / B.PI2 - sum(slope(s) * u * min(T, k * L) for s, z in tab.items() for k, u in z.items()) / B.PI2 - (3 * slope(("3", 2.)) + 2 * slope(("2", 3.))) * T / B.PI2) * wt - yy
+                v = (INV(m) + B.BS * T / B.PI2 - sum(slope(s) * u * min(T, k * L) for s, z in tab.items() for k, u in z.items()) / B.PI2 - (D * slope(("3", 2.)) + Hp * slope(("2", 3.))) * T / B.PI2) * wt - yy
                 best = min(best, (float(abs(v).max()), float(yy), f"{m:.0e}", f, np.round(v, 2).tolist()))
         res[x] = best
     print("      least miss by x:", {x: (round(b[0], 2), b[2], b[4]) for x, b in res.items()}, flush=True)
+
+
+def waits():
+    """largest sets with D = 0 in which the coloured pairs without hypercharge wait for more than Wc fields and the weak ones for more than Ww; exact clashes of F = 0; strict count, and the same with one Higgs pair more or one triplet pair less at m"""
+    from scipy.optimize import linprog
+    pk = pairs()
+
+    def flat(on):
+        on = np.array(on); n = len(on); r = linprog(np.r_[np.zeros(n), -np.ones(n)], A_ub=np.hstack([-np.eye(n), np.eye(n)]), b_ub=np.zeros(n), A_eq=np.hstack([X[on].T, np.zeros((X.shape[1], n))]), b_eq=-q["t"] / 12, bounds=[(0, None)] * n + [(0, 1)] * n, method="highs")
+        return [int(i) for i in on[r.x[n:] > 1e-6]] if r.status == 0 else None
+    for ks in ((0, 0), (1, 0), (0, 1), (1, 1), (1, 2), (2, 3)):
+        b = [set(r) for k, W in zip((("3", 0.), ("2", 1.)), ks, strict=True) for rs in pk[k][2].values() for r in rs if len(r) <= W]; left = set(N)
+        while b: z = max(C(i for r in b for i in r).items(), key=lambda t: (t[1], t[0]))[0]; left.discard(z); b = [r for r in b if z not in r]
+        a = flat(sorted(left)); print("wait: colour", ks[0], "weak", ks[1], "| off", sorted(set(N) - set(a or [])), "| on", a and len(a), "| rank", a and int(np.linalg.matrix_rank(X[a], tol=1e-6)), "of 11 | clashes of F = 0", a and [[int(i) for i in u[0]] for u in forced(a)], flush=True)
+        if a:
+            score(a, pk)
+            if ks in ((0, 0), (1, 0), (1, 1)): print("     one Higgs pair more at m:"); score(a, pk, 3, 3); print("     one triplet pair less at m:"); score(a, pk, 2, 2)
+            for z in (1., .5, 0.) if ks in ((0, 0), (1, 0), (1, 1)) else (): print("     what if the loose pairs weigh with one field and are", z, "of what they are:"); score(a, pk, 3, 2, z)
 
 
 def bottom(tag="0"):
@@ -169,4 +188,4 @@ def bottom(tag="0"):
     for a in at((1, 0), 1, 1): print("   Q", a, "with u, by H_u", {k: [f(a, u, k) for u in at((-1, 0), 0, -4)] for k in at((0, 0), -1, 3)}, "| with d, by H_d", {k: [f(a, e, k) for e in d] for k in h})
 
 
-if __name__ == "__main__": {"solve": solve, "bottom": bottom, "all": lambda: score(N)}[sys.argv[1]](*sys.argv[2:])
+if __name__ == "__main__": {"solve": solve, "bottom": bottom, "waits": waits}[sys.argv[1]](*sys.argv[2:])

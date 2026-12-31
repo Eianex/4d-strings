@@ -1,5 +1,7 @@
 **CONSISTENTE: cinco cuerdas cerradas de D = 8 con materia de una mano, construidas y sumadas enteras con números exactos. Ninguna rompe (i) ni (ii).** *Aviso: la premisa del encargo no era exacta. En el repositorio ya había cuerdas reales de D = 8 (R8224, R8225, R8303). Eran de una sola clase: un tercio de vuelta, todas las fuerzas a nivel 1 y cuentas con decimales. Lo nuevo son media vuelta, orden 6, y una cuerda con niveles 2 y 1 a la vez.*
 
+> **Nota del 31 de diciembre de 2026, integración 101.** Registrado como R16380 a R16383. **Una frase se corrige:** «donde el color está equilibrado no queda ningún doblete de quarks» vale para fuerzas hechas de raíces, no para las que se hacen juntando dos (R16443, R12785). Un segundo programa del mismo modelo confirma B y D, y el toro de las cinco ([core-review35](core-review35.md)). Programa repetido: mismos números.
+
 - **Eslabón de la ley:** paso 3, «no 8» (core-final, 4.2 y 4.3). **Decisión en 4D que cambia:** ninguna. La mitad más cargada de suposiciones pasa su primera prueba con niveles distintos.
 - **Impuesto:** nada nuevo. Las cinco cuerdas se eligen por su estructura.
 - **Deducido:** la materia con mano, y con ella las proporciones en que paga el campo B: salen 2 y 1, justo los niveles.

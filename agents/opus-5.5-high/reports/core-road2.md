@@ -1,5 +1,7 @@
 **VEREDICTO: EN PARTE. Sin (O) salen dos cosas: contenido = 24 × coste, y que un gravitón que tira tira igual de todas las cuerdas pesadas de su mundo. No sale la lista de costes, 1 y 1/2. Para eso hay que saber cuánto pesa el punto de unión, y esa premisa parece contener (O).**
 
+> **Nota del 31 de diciembre de 2026, integración 101.** Registrado como R16460 a R16467. Astra es favorable a R16460 y a la forma restringida de R16466, en cada bloque pesado del que se tira, y deja dos puntos abiertos. R16466 sigue como conjetura. Programa repetido: mismos números.
+
 - **Eslabón de la ley:** pasos 1 y 2, el 24 y el 12. **Decisión en 4D que cambia:** si (O) falla, el 24 y el 12 siguen cayendo; ahora se sabe qué queda en pie.
 - **Impuesto:** filas 1 a 5, 7, 9, 11 y 12 de core-final, con (P), (W), (S′), (J) y (R). *Sin (O) ni los lemas 4, 6 y 7.*
 - **Deducido:** las líneas 1 a 5 de abajo.

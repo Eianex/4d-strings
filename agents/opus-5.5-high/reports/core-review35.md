@@ -1,5 +1,7 @@
 **CONFIRMADO. La materia sin masa de B y de D es la que decía core-real8, con otro programa y otro método. Las cinco cuerdas (A a E) pasan además una prueba nueva: el toro entero. Los tres arreglos son correctos y ninguno está ajustado; dos valen solo para su caso tal como están escritos.** *Aviso nuevo: en B, si la fuerza débil se hace juntando dos, aparecen dobletes de quarks con el color equilibrado. No rompe nada, pero enseña en una cuerda real que la condición «nada más con mano lleva las dos cargas» hace falta.*
 
+> **Nota del 31 de diciembre de 2026, integración 101.** Registrado como R16440 a R16443. R16442, a mano con el toro como control, entra como heurístico. Los dos programas, repetidos: mismos números.
+
 - **Eslabón de la ley:** paso 3, «no 8» (core-final, 4.3). **Decisión en 4D que cambia:** ninguna; se quita el aviso «un autor, sin revisar» de R16380 a R16383.
 - **Impuesto:** nada nuevo. Las cuerdas son las de core-real8 @ e6a79600.
 - **Deducido:** los estados, sus cargas y las sumas, desde la función del toro sin girar y el grupo modular.

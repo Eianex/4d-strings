@@ -1,5 +1,7 @@
 **SALE «4» EN core-final @ 55dbcbda, PERO CON OCHO SUPOSICIONES CON NOMBRE, NO SIETE.** La octava: *«una cuerda corta entra como una suma de campos locales»*. No está en la lista. Sin ella caen 24, 12, 26, 10 y el «no 8». **Con ella escrita, no encuentro ningún paso que falle sin arreglo.** En 4f1c4a22 salía «4 u 8»: fallaba 4.3, paso 5. *A mano, una pasada, un árbitro del mismo modelo que el autor. No es una certificación.*
 
+> **Nota del 31 de diciembre de 2026, integración 101.** La versión que leyó entera es 55dbcbda. Una segunda lectura en frío, del mismo modelo, está en [core-review34](core-review34.md). *Ninguno de los dos vio que el lema 5 usaba un valor en el momento cero; lo encontró Astra* (R16296).
+
 - **Eslabón de la ley:** todos, 26 → 10 → 4. **Decisión en 4D que cambia:** si el texto puede ir a un lector de fuera. Sí, con la suposición nueva y las diez correcciones de la sección 4.
 - **Impuesto:** 11 filas, F1 a F3 y ocho suposiciones con nombre, contando la que falta. *La fila 2 se usa más allá de lo que dice.*
 - **Deducido:** sitio 24 o 12 en cada lado; topes 26 y 10; y D = 4 frente a 8.

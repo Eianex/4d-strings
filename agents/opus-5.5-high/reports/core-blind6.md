@@ -1,5 +1,7 @@
 **MISMA FÓRMULA. El lema 6, deducido otra vez desde cero, da los mismos trozos y ninguno más; y de ellos salen solo (coste 1, contenido 24) y (coste 1/2, contenido 12).** *A mano, con un programa exacto para la lista en D = 4 y para las dos ecuaciones.*
 
+> **Nota del 31 de diciembre de 2026, integración 101.** Registrado como R16490 a R16493. *Mismo modelo, y no del todo a ciegas:* lo dice su sección 5. Programa repetido: pasa.
+
 - **Eslabón de la ley:** la fórmula del empujón, de la que cuelgan 24 y 12 (y con ellos 26 y 10). **Decisión en 4D que cambia:** ninguna; la lista de campos, que core-review34 no rehízo entera, queda rehecha.
 - **Impuesto:** core-final @ 461cbfb6, secciones 0 y 5, y los enunciados de L1 a L5, tomados como ciertos.
 - **Deducido:** qué puede llevar el empujón, y los dos valores.

@@ -1,5 +1,7 @@
 **LAS DOS PRUEBAS NUEVAS AGUANTAN, CON RETOQUES. A la ley corta le falta una frase.** *A mano, un segundo lector del mismo modelo; programa exacto para las cuentas.* El −2 sale de contar tamaños. El 8 cae sin (A0). El hueco que Astra vio en el 8 se cierra aquí con un argumento nuevo, **que aún no ha leído nadie.**
 
+> **Nota del 31 de diciembre de 2026, integración 101.** Registrado como R16400 a R16409. Su cuenta de 27 contra 28 es de antes de la frase de las cargas: la ley cuenta hoy 29 (R16480). Su arreglo del punto débil se usa en la forma de Astra, que pide menos (R16371). Programa repetido: pasa.
+
 - **Eslabón de la ley:** la cadena entera, en su versión corta. **Decisión en 4D que cambia:** hay una segunda salida del 8, sin (A0).
 - **Impuesto:** las seis frases, y una séptima que faltaba: *cómo ve la cuerda un observador muy rápido.*
 - **Deducido:** el −2; que solo cuentan los estados derechos sin masa; cero dobletes de quarks en D = 8.

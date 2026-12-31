@@ -1,5 +1,7 @@
 **CIERRA CON 11 Y 8, en core-final @ 73ce3a25, con cuatro correcciones de texto (C1 a C4) que no añaden ninguna suposición.** Un signo; una propiedad de cuerdas pesadas usada en cuerdas sin masa, con su línea para D ≥ 5; una frase de «nuestro mundo» usada en todos los campos; y un «de la misma masa». *A mano, una pasada, un lector del mismo modelo que el autor. No es una certificación, y no dice que las ocho suposiciones sean ciertas.*
 
+> **Nota del 31 de diciembre de 2026, integración 101.** Registrado como R16420 a R16426. Sus cuatro correcciones están en 461cbfb6. **R16426, la cuenta de 28, queda sustituida:** la condición de Astra saca a la vista una frase más, y son 29 (R16480). Programa repetido: pasa.
+
 - **Eslabón de la ley:** todos, 26 → 10 → 4. **Decisión en 4D que cambia:** la cuenta «11 y 8» puede escribirse sin «un paso por confirmar», *diciendo que quien lo confirma es del mismo modelo.*
 - **Impuesto:** 11 filas, F1 a F3, ocho suposiciones con nombre.
 - **Deducido:** sitio 24 o 12 en cada lado, topes 26 y 10, la antipartícula (sus cargas, si hay patas sin masa, solo para D ≥ 5) y D = 4 frente a 8.

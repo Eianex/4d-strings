@@ -1,5 +1,7 @@
 **VEREDICTO: SÍ, PERO SOLO A MANO Y PARA D ≥ 5. (O) se puede cambiar por una frase mucho más débil: «por corta que sea la cuerda que se une, su golpe no crece más deprisa que una potencia fija de 1/longitud».** La lista de campos, el −2 y el tirón igual dejan de suponerse: salen de la relatividad y de que la unión no toca lo lejano. *Un autor, sin lector. El paso nuevo es 2.2. En D = 4 está solo esbozado, y la ley no lo necesita para llegar al 4.*
 
+> **Nota del 31 de diciembre de 2026, integración 101.** Registrado como R16510 a R16517, **como propuesta sin lector.** La ley en vigor conserva (O) entre sus ocho suposiciones: ni sustituida ni deducida. La lee ahora `core-review36`. Programa repetido: pasa.
+
 - **Eslabón de la ley:** los pasos 1 y 2 (24, 12, 26, 10) y «no 8», que colgaban enteros de (O). **Decisión en 4D que cambia:** si (O) sigue siendo la suposición más débil de las ocho.
 - **Impuesto:** las 11 filas; (P), (W), (S′), (J), (R); y (B), la frase de arriba, en lugar de (O). Para «no 8», además (U), (A0) y las cargas, como antes.
 - **Deducido:** los dos primeros términos de la unión corta, el −2 incluido, para el gravitón y para las fuerzas.

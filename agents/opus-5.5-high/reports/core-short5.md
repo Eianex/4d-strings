@@ -1,5 +1,7 @@
 **LA LEY CORTA CIERRA CON SIETE FRASES, NO SEIS, Y SALE 4.** *A mano. Segunda pasada, con las correcciones de su lector, [core-review33](https://github.com/Eianex/4d-strings/blob/1d5969fd/agents/opus-5.5-high/reports/core-review33.md) @ 1d5969fd.* Faltaba decir cómo ve la cuerda un observador muy rápido. El punto más débil que señaló el lector se cierra con un arreglo de Astra, comprobado aquí (3.3). Depende de los lemas 4 a 8 de core-final @ 4a434eb2, *en revisión*.
 
+> **Nota del 31 de diciembre de 2026, integración 101.** Registrado como R16360 a R16374. Es un texto hermano de la ley, no su sustituto: la ley en vigor es la sexta edición, [core-law](core-law.md), sección 7. Donde habla de 28 frases, hoy son 29 (R16480). *Su pregunta final tiene respuesta: en el lado de 24, ningún término lleva X izquierdas fuera de la geometría* (R16492, [core-blind6](core-blind6.md)).
+
 - **Eslabón de la ley:** su enunciado corto, y una segunda salida del 8. **Decisión en 4D que cambia:** la primera página de la quinta edición, y de cuántas suposiciones cuelga «no 8».
 - **Impuesto:** frases 1, 2, 3, 5 y 6. **Observado,** lejos de la escala de la cuerda: 4 y 7.
 - **Deducido:** cada lado tiene sitio 24 o 12; los topes 26 y 10; D = 4.

@@ -10888,6 +10888,8 @@ Informe `core-lean3.md`; archivos `CorePush.lean`, `CoreNorms.lean`, `CoreLawFin
 
 ## 645. La quinta edición de la ley (R16180, R16199, R16240 a R16246, R16280 a R16293)
 
+> **Corrección, integración 101.** El paso por confirmar se ha leído y ya no se cuenta aparte; la lista tiene 29 frases, no 28. En vigor, la sexta edición: sección 650.
+
 Informes `core-law.md`, `core-final.md` @ 39c33a28 y `core-review32.md`. *A mano.*
 
 - **En vigor:** D = 4, con 11 condiciones (8 impuestas, 3 extrapoladas), 8 suposiciones con nombre y un paso por confirmar, a orden más bajo. Si falla (U) o (A0), 4 u 8. Sin (O), 4, 8, 12, 16…
@@ -10926,9 +10928,59 @@ Informe `core-lean4.md`. *Lógica y aritmética, no física.*
 - **Once hipótesis, cuatro por pasos a mano:** `Push`, `Lemma10`, `Gluon` y `OneField` (R16266).
 - **Un mundo de D = 4 las cumple todas** (R16264), con los números del color y de la débil a mano. *Su lado de 12 no es una cuerda relativista completa (R16268).*
 
+## 650. La sexta edición de la ley (R16180, R16294 a R16299, R16420 a R16425, R16480)
+
+Informes `core-law.md`, `core-final.md` @ 461cbfb6 y `core-review34.md`. *A mano.*
+
+- **En vigor:** D = 4, con 11 condiciones y 8 suposiciones con nombre, a orden más bajo. Si falla (U) o (A0), que solo sirven para descartar el 8, 4 u 8. *Nadie ha comprobado si las ocho son ciertas.*
+- **29 frases = 19 trozos + 10 (R16480).** La décima: las cargas de SU(3) × SU(2) actúan sobre todo el espectro, con una medida por fuerza. Es una extrapolación. Sin ella siguen 24, 12, 26 y 10, y vuelven D = 5 a 10.
+- **El cruce con la gravedad (R16292),** con la traza de espín, los armónicos y la i en su sitio. *Astra, favorable sobre 4a434eb2.* Deja de contarse como paso por confirmar.
+- **La regla blanda (R16296).** El lema 5, paso 3, usaba un valor en q = 0 que ninguna condición da. Ahora se deduce, con e fijo: quitados los polos, lo que queda es regular y vale cero, leído en q = λe. *Idea de Astra.* Pide polos simples y ninguno espurio: la condición 2 lo dice ya (R16298).
+- **Giros j ≥ 3 (R16297):** sin primer acoplo a cuerdas pesadas. Los que no se acoplan no se excluyen.
+- **Patas sin masa (R16422, R16299):** la forma (e·p)T sale para D ≥ 5. En D = 4 no se dice nada, y no hace falta.
+- **Lectores en frío del texto entero:** dos, los dos de nuestro modelo (R16240, R16420). Al segundo se le escaparon tres fallos que vio Astra.
+
+## 651. La ley en siete frases, y una segunda salida del 8 (R16360 a R16374, R16400 a R16409)
+
+Informes `core-short5.md` y `core-review33.md`. *A mano; el lector es del mismo modelo. Astra ha dado la identidad y la forma final del paso difícil, no ha leído el texto.*
+
+- **Siete frases, 19 trozos** (R16368). Faltaba cómo ve la superficie un observador muy rápido (R16406). *Texto hermano, no sustituto.*
+- **La segunda salida:** la traza con mano es modular de peso −3, y S₅ ÷ 5! = m × S₃ ÷ (12 × 3!). Color equilibrado da S₃ = 0, luego S₅ = 0 y N = 0 (R16363, R16404). *No usa (A0), la condición 13 ni media (U); pide la vuelta cerrada.*
+- **Sin regla de compañeras (R16371):** se comprime el conmutador del empujón a una ocupación fija de las X izquierdas, y tres vibraciones ausentes llevan el cierre a los estados que no vuelan.
+- **Comparten casi todo:** lemas 1 a 8 y 10, y seis suposiciones (R16372).
+- **El 26 y el 10 de los libros piden una regla de la superficie** que aquí no se pone (R16369, R16407).
+
+## 652. Qué queda sin (O) (R16460 a R16467)
+
+Informe `core-road2.md`. *Un autor; Astra ha leído R16460 y R16466.*
+
+- **Quedan** contenido = 24 × coste (R16461) y un gravitón de cada mano por mundo, que tira igual de toda cuerda pesada (R16460).
+- **Caen** los costes 1 y 1/2. *Contraejemplo (R16464), exacto por código:* tres posiciones y SU(2) de nivel 7 por lado, en diagonal: coste 2/9, contenido 16/3. R14881 cae si la unión conserva la trialidad (R16462), pero su coste, 1/3, vuelve con nivel 4.
+- **Abierto (Astra):** que alguna cuerda pesada sea tirada, y que todas las torres de X estén en el mismo bloque.
+- **Propuesta sin lector (R16510 a R16517, `core-lesso.md`):** para D ≥ 5, una frase más débil, (B), en el sitio de (O). *(O) sigue en la ley; ni sustituida ni deducida.*
+
+## 653. «No 8» en cinco cuerdas de D = 8 (R16380 a R16383, R16440 a R16443)
+
+Informes `core-real8.md` y `core-review35.md`. *Dos programas, dos métodos, el mismo modelo.*
+
+- **Ninguna rompe la prohibición.** La suma entera es −(T₃/144)(p₁ − Σ kᵢ zᵢ²); en D el pago sale 2 : 1, los niveles (R16380, R16381).
+- **b k₂ = 12 N** en todas las parejas leídas. *Color equilibrado implica N = 0 solo con fuerzas hechas de raíces* (R16382). Juntando dos SU(2), B da 4 (3,2) + (3̄,3) con b = 0 (R16443): es el resquicio de R12785, y F2 lo excluye.
+- **El segundo programa** coincide en B (280 por mano) y D (304), y en el toro de las cinco (R16440, R16441). Los tres arreglos se deducen (R16442).
+- *No prueban (A0), ni (U), ni la unión de B con cada fuerza.* Línea cerrada.
+
+## 654. El lema 6, deducido otra vez (R16490 a R16493, R16514)
+
+Informe `core-blind6.md`. *Mismo modelo; no del todo a ciegas.*
+
+- **Misma fórmula,** en D = 4 (109 campos por programa) y en D ≥ 5 (R16490).
+- **Con el coste libre:** a = 1 − (k + κ)/2 y contenido = 24a (R16491). El gravitón deja (1, 24) y (1/2, 12). En una línea: (2a − 1)² ≤ 0 si el giro es propio (R16514).
+- *(O) y los lemas 4 y 5 siguen siendo la entrada.*
+
 ## Siguiente paso
 
-**Lo primero.** Fundamentos: `core-final` @ 4a434eb2, con las precisiones de Astra al lema 5, paso 2 (R16292 a R16295, sección 645), entra en la integración 101; después, un lector del texto entero. Acabados, para la 101 y sin conclusiones aquí: `core-short5` (R16360 a R16367), `core-review33` (R16400 a R16409) y `core-real8` (R16380 a R16383). En marcha: `core-review34` (R16420 a R16439), lectura en frío, y `core-ratio62` (R15900 a R15919), sección 638. Para atacar: (O) y su −2. *Cerrado:* una sola frase en lugar de ocho (648) y la antipartícula como condición (646).
+**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 461cbfb6 entero (sección 650). En marcha, sin conclusiones: `core-review36` (R16550 a R16569), lectura hostil de la propuesta de la sección 652, por su apartado 2.2; `core-twocuts` (R16530 a R16549), si «no 8» se sostiene solo con la vuelta cerrada (651); y `core-ratio62` (R15900 a R15919), sección 638. Para atacar: (O) y su −2. *Cerrado:* el paso por confirmar (650) y las cuerdas de D = 8 (653).
+
+Anteriores (31 de diciembre, undécima entrada): **Lo primero.** Fundamentos: `core-final` @ 4a434eb2, con las precisiones de Astra al lema 5, paso 2 (R16292 a R16295, sección 645), entra en la integración 101; después, un lector del texto entero. Acabados, para la 101 y sin conclusiones aquí: `core-short5` (R16360 a R16367), `core-review33` (R16400 a R16409) y `core-real8` (R16380 a R16383). En marcha: `core-review34` (R16420 a R16439), lectura en frío, y `core-ratio62` (R15900 a R15919), sección 638. Para atacar: (O) y su −2. *Cerrado:* una sola frase en lugar de ocho (648) y la antipartícula como condición (646).
 
 Anteriores (31 de diciembre, décima entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-final`, quinto repaso (R16199, R16280 a R16299), con las correcciones de `core-review32` (R16240 a R16259) y (O); los dos entran en la integración 100 (secciones 639 y 641). Con eso, la quinta edición. `core-lean4` (R16260 a R16279), en Lean. Para atacar: (S′) (R16125) y (W). Candidatas: `core-ratio62` (R15900 a R15919), sección 638. *Cerrado:* el escalar que se desplaza (641), el atajo por la relatividad (640) y el ejemplo a orden más bajo (643).
 

@@ -36,7 +36,7 @@
    one loop: charge sums close [imposed]: stays
    third edition: rows 17, pieces 32; imposed 15 rows, 30 pieces; observed in 4D, extrapolated 2 rows, 2 pieces
    draft: rows 13, pieces 21; imposed 10 rows, 18 pieces; observed in 4D, extrapolated 3 rows, 3 pieces
-   F4 is missing from the third edition too (R15065): one more on each side
+   F4 (R15065) is in both lists and in neither count
 3. numbers
    2 x cost + least level of own spin that carries the graviton, allowed 2
      side 24: 2 + 0 = 2

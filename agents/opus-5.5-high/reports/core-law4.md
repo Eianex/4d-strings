@@ -45,7 +45,7 @@
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206, solo propuestas. Programa: [core_law4.py](../scripts/core_law4.py), menos de un segundo; salida: [core_law4.txt](../data/core_law4.txt). *El programa lleva la cuenta de quién usa qué, según una tabla escrita a mano. No demuestra los lemas.*
 
-**Textos que junta, leídos sin fusionar:** [core-partner @ 2048403e](https://github.com/Eianex/4d-strings/blob/2048403edc7a11fd67a214d7f3327cd91145564e/agents/opus-5.5-high/reports/core-partner.md), [core-d8join @ c64711ef](https://github.com/Eianex/4d-strings/blob/c64711ef9f604f769b363408268a9295e78c223e/agents/opus-5.5-high/reports/core-d8join.md), [core-review17 @ 5454f3b5](https://github.com/Eianex/4d-strings/blob/5454f3b5fa279dadccb363c2a53bd3b68cf6bc96/agents/opus-5.5-high/reports/core-review17.md), [core-review18 @ 35dbbd70](https://github.com/Eianex/4d-strings/blob/35dbbd70/agents/opus-5.5-high/reports/core-review18.md) y core-review15 @ fe9c1399.
+**Textos que junta, leídos en su rama:** [core-partner @ 2048403e](https://github.com/Eianex/4d-strings/blob/2048403edc7a11fd67a214d7f3327cd91145564e/agents/opus-5.5-high/reports/core-partner.md), [core-d8join @ c64711ef](https://github.com/Eianex/4d-strings/blob/c64711ef9f604f769b363408268a9295e78c223e/agents/opus-5.5-high/reports/core-d8join.md), [core-review17 @ 5454f3b5](https://github.com/Eianex/4d-strings/blob/5454f3b5fa279dadccb363c2a53bd3b68cf6bc96/agents/opus-5.5-high/reports/core-review17.md), [core-review18 @ 35dbbd70](https://github.com/Eianex/4d-strings/blob/35dbbd70/agents/opus-5.5-high/reports/core-review18.md) y core-review15 @ fe9c1399.
 
 ## 1. La lista más corta
 
@@ -82,7 +82,7 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206, s
 | **F3** | color SU(3), débil SU(2); tantos quarks como antiquarks zurdos; color con mano, solo 3 y 3̄ | observado | solo el 8 |
 | **F4** | quarks y W pesan poco frente a la cuerda; F2 y F3 se leen con la débil sin romper | extrapolado | solo el 8 |
 
-*F4 falta también en la tercera edición* (R15065). No es un precio de este borrador, y no entra en la cuenta de ninguno. Llevar F1 a F4 a otra D es comparar mundos, no dar una causa.
+*F4 está también en la tercera edición* desde la integración 93 (R15065). No es un precio de este borrador, y no entra en la cuenta de ninguno. Llevar F1 a F4 a otra D es comparar mundos, no dar una causa.
 
 ### 1.3 Qué vuelve si quito una
 
@@ -214,7 +214,7 @@ core-partner usaba la 9 en cuerdas pesadas sin una fuente que lo dijera. core-re
 
 1. **D = 8 con 24 + 12:** la prueba de tres líneas, 4 > 3, en lugar de lemas 1 y 2, paridad y no mezcla. Hay que citar [SLAC-PUB-4282](https://www.slac.stanford.edu/pubs/slacpubs/4250/slac-pub-4282.pdf): su ecuación 2.12 da la cota en la escritura habitual, y la he comprobado en el texto.
 2. **D = 8 con 12 + 12:** 3/16 > 1/8 en lugar del lema 2 y de la no mezcla. *La paridad y el lema de álgebra se quedan.*
-3. **Tres palabras de core-review15:** añadir F4; escribir «la W» en F2; en 3′, «respeta también las reglas».
+*Las tres frases de core-review15 (F4, «la W», «respeta las reglas») ya entraron con la integración 93.*
 
 *La premisa 3 quedaría entonces impuesta en un solo sitio:* el paso 1.
 
@@ -243,8 +243,7 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 ## 8. Qué impide el cambio hoy
 
 1. **Falta Astra,** en dos puntos que señala core-review18: su lista de operadores (2.1) y la condición 10.
-2. **Falta integrar** R15060 a R15068, R15080 a R15090, R15120 a R15128 y R15160 a R15187.
-3. **F4** debe entrar a la vez.
+2. **Falta integrar** R15180 a R15187, de core-review18. Los demás entraron con la integración 93, mientras escribía esto.
 
 *No impide:* core-lasttwo, que solo puede mejorar la lista. **En el lado del 8, la mano y los topes no falta nada más.** *Estado: borrador listo.*
 
@@ -277,4 +276,4 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 
 ## 11. Siguiente paso
 
-Que Astra ataque la lista de operadores de core-review18 y la condición 10. Si aguantan, quien coordine lleva a core-law la página para el propietario y las secciones 1 y 7, como cuarta edición. *Los tres cambios de la sección 6 se pueden aplicar ya.*
+Que Astra ataque la lista de operadores de core-review18 y la condición 10. Si aguantan, quien coordine lleva a core-law la página para el propietario y las secciones 1 y 7, como cuarta edición. *Los dos cambios de la sección 6 se pueden aplicar ya.*

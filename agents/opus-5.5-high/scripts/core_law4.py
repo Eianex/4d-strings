@@ -117,7 +117,7 @@ def main():
         total = tuple(map(sum, zip(*c.values(), strict=True)))
         print(f"   {label}: rows {total[0]}, pieces {total[1]};",
               "; ".join(f"{m} {n} rows, {p} pieces" for m, (n, p) in c.items()))
-    print("   F4 is missing from the third edition too (R15065): one more on each side")
+    print("   F4 (R15065) is in both lists and in neither count")
 
     print("3. numbers")
     print("   2 x cost + least level of own spin that carries the graviton, allowed 2")

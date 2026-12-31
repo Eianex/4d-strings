@@ -11,18 +11,46 @@ import sys
 import time
 
 import numpy as np
-from build_nolock import C, D, KIND, Gate, Mother, NoSusy, Orders, Place, Top, kernel, readings, sizes, strong
+from build_nolock import C, D, KIND, Gate, Mother, NoSusy, Orders, Place, Top, changes, kernel, readings, sizes, strong
 
 T8 = 1.                                                                    # weight of the forces below
 
 
-class Hol(Orders):
+class Long(Orders):
+    """after() of Orders stops at two large scalars next to the ones that break; here up to four (found missing by build-fam20)"""
+    def after(self, p, r, k):
+        with np.errstate(over="ignore"):
+            a, b = -self.left(p[None])[0], np.int64(-(r @ self.q))
+            key = int(a), int(b), k, "long"
+            if key not in self.memo:
+                n = super().after(p, r, k)
+                if n == 9 and len(self.S[1]):
+                    for m in (3, 4):
+                        A, B_ = self.S[2], self.S[m - 2]
+                        while len(self.P) < m + k:
+                            self.P.append(np.unique((self.P[-1][:, None] + self.P[1][None]).ravel()))
+                        z = a - B_[:, 0]
+                        lo, hi = np.searchsorted(A[:, 0], z), np.searchsorted(A[:, 0], z, side="right")
+                        d = [A[lo[i]:hi[i], 1] + B_[i, 1] for i in np.flatnonzero(hi > lo)]
+                        if d and np.isin(np.unique(np.concatenate(d)) - b, self.P[m + k - 1]).any():
+                            n = m
+                            break
+                self.memo[key] = n
+            return self.memo[key]
+
+
+class Hol(Long):
     def __init__(self, p, r, most=4):
         super().__init__(p, r, most)
         with np.errstate(over="ignore"):
             U = np.unique(np.c_[self.left(-p), -r @ self.q], axis=0)
             self.S = {1: U}
             self.S[2] = np.unique((U[:, None] + U[None]).reshape(-1, 2), axis=0)
+            c = (lambda c: c[c[:, 6:].sum(1) == -6])(changes()) @ self.q     # one hand: every picture change with the same sign
+            self.P = [np.array([0], np.int64)]
+            for _ in range(3):
+                self.P.append(np.unique((self.P[-1][:, None] + c[None]).ravel()))
+            assert (r[:, 6:].sum(1) == 6).all()
         self.star = {tuple(np.round(72 * a).astype(int)) + tuple(b) for a, b in zip(p, r, strict=True)}
         self.at = {n: collections.defaultdict(set) for n in (1, 2)}
         for n in (1, 2):
@@ -170,7 +198,7 @@ def close(k, num, which="0", order="3", first="0", last="10", x="0.3,0.6", each=
                 SC += g.slopes(tuple(y))[:3] / 2 / (2 * np.pi) * np.log(5e17 / (np.sqrt(abs(z["m2"]) * .37) * 7.4e17))
         print("push of the scalars on 1/alpha:", SC.round(2))
     for l, on, br in todo[int(first):int(last)]:
-        O, OL = Hol(p.b[on], p.br[on], 4), Orders(p.b[on], p.br[on], 4)
+        O, OL = Hol(p.b[on], p.br[on], 4), Long(p.b[on], p.br[on], 4)
         both = {tuple(np.round(72 * sg * p.b[i]).astype(int)) + tuple(sg * p.br[i]): (sg * p.b[i], sg * p.br[i]) for i in br for sg in (1, -1)}
         L1 = list(both.values())
         L2 = list({tuple(np.round(72 * (a + c)).astype(int)) + tuple(b + f): (a + c, b + f) for (a, b), (c, f) in itertools.combinations_with_replacement(L1, 2)}.values())

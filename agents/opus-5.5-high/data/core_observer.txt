@@ -1,0 +1,30 @@
+1a. Two positions alone, cost 1 (content of the inner part free):
+   weight 2: spins {2: 1}
+   weight 3: spins {1: 1, 3: 1}
+   weight 4: spins {0: 1, 2: 2, 4: 1}
+   any D: weight 2 = traceless symmetric: True ; weight 3 = traceless cubic + antisymmetric: True
+1b. Content 8, cost 1/3: X1 X2 Y + SU(3) lattice + 3 neutral bosons:
+   massless, weight 1/3: helicities {0: 2, -1: 2, 1: 2}
+   weight 1, mass^2 2/3: spins {0: 3, 1: 2, 2: 1}
+   weight 4/3, mass^2 1: spins {0: 4, 1: 10, 2: 4}
+   weight 2, mass^2 5/3: spins {0: 12, 1: 11, 2: 8, 3: 1}
+   control without neutral bosons, weight 1: {0: -1, 1: 2, 2: 1}
+1c. Same with SU(2)_K: cost 2/(K+2), content 48/(K+2), left for the rest after X1 X2 Y:
+   K=2: cost 1/2, content 12, rest 15/2, fits True
+   K=3: cost 2/5, content 48/5, rest 24/5, fits True
+   K=4: cost 1/3, content 8, rest 3, fits True
+   K=5: cost 2/7, content 48/7, rest 12/7, fits True
+   K=6: cost 1/4, content 6, rest 3/4, fits True
+   K=7: cost 2/9, content 16/3, rest 0, fits True
+   K=8: cost 1/5, content 24/5, rest -3/5, fits False
+2a. Joining point: rho'' = 1/(x*(x - 1)) ; rho''' = -2*(2*x - 1)/(x**2*(x - 1)**2)
+    vacuum factor, c = 24 a: exponent of b1 b2 = 1/2 - a/2
+2b. Same result at any speed: 3a/2 + h/2 = 3/2, so h = 3 - 3*a
+    momentum x own field, 0 extra derivatives: cost 1/2, pull at x=1/2,1/3,1/5: [1.0, 1.0, 1.0]
+    momentum x own field, 1 extra derivatives: cost 1/4, pull at x=1/2,1/3,1/5: [0.0, -1.414214, -3.0]
+2c. Content 8, cost 1/3 needs h = 2 but has 4/3 or 7/3
+    K=2: needed 3/2, available 3/2, equal True
+    K=3: needed 9/5, available 7/5, equal False
+    K=4: needed 2, available 4/3, equal False
+    K=6: needed 9/4, available 5/4, equal False
+2d. Three gravitons, cost 1/2: own fields give 1/(b1 b2) -> True

@@ -186,3 +186,5 @@ Después, si alguno vive: un acoplo de nueve campos, con el mismo programa y sei
 |---|---|---|
 | M65 | en estudio, más estrecho | acoplos exactos hasta ocho campos neutros; hay que resolver de nuevo sus vacíos |
 | Fase de los quarks por competencia entre tres y seis campos | abierta | acoplos reales; se mira en los vacíos nuevos |
+
+**31 de diciembre de 2026, más tarde.** [build-ninecoef](build-ninecoef.md) prueba el 1,861 = Λ³/6 para los productos con tres campos sin girar y tres de t. También corrige la frase «es lo que más amenaza a M65»: en esa parte, los productos de nueve campos pesan mucho menos que los de seis. Los que llevan seis t siguen sin calcular.

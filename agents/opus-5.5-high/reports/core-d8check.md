@@ -1,5 +1,7 @@
 # core-d8check: ¿de verdad no caben ocho dimensiones?
 
+> **Nota del 31 de diciembre de 2026, integración 95.** En R12782, «niveles positivos» vale si la débil y la hipercarga van en el mismo lado; y k₂ es el nivel izquierdo menos el derecho (R15380). La conclusión no lo usa.
+
 > **Nota del 30 de diciembre de 2026, integración 79.** **CORRECCIÓN a la frase corta** (R12991, R13000): «no es el espejo de su antiquark» se cambia por «los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente», y «nada más con mano lleva color y fuerza débil», por «con mano, solo quarks y antiquarks llevan color». La exclusión de este informe no cambia: ya hablaba de la fuerza débil.
 
 > **Nota del 30 de diciembre de 2026, integración 77.** Registrado como R12780 a R12785. Segunda derivación de la misma línea; no es una revisión de fuera. Repetido al integrar, con la misma salida. La frase corta de la ley ya lleva «cerrada» y las dos observaciones.

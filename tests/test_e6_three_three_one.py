@@ -11074,7 +11074,7 @@ def test_r15140_r15308_integration_94():
 
     # core-law4: 12 conditions, 9 imposed, once the second turn is deduced
     law = text("core_law4")
-    assert "draft: rows 12, pieces 20; imposed 9 rows" in law
+    assert "draft: rows 12, pieces 19; imposed 9 rows" in law  # integration 95 rewrote two rows
     assert "third edition: rows 17, pieces 32; imposed 15 rows" in law
     assert "10 gravity reads no second conserved turn: deduced, not a condition" in law
 
@@ -11114,3 +11114,81 @@ def test_r15140_r15308_integration_94():
     assert [2 * a + k for _, a, k in green.values()] == [Fr(1, 2), 1, 2]
     assert [gap(c, a, k, 1) for c, a, k in green.values()] == [Fr(-3, 2), -1, 0]
     assert "D = 25 True" in text("core_attack2")
+
+
+def test_r15320_r15407_integration_95():
+    """Integration 95: the numbers of its five reports by hand (Lean is checked apart)."""
+    import math
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    # core-review19: joining point per side c/16 + w/2, w = weight added with the graviton's half
+    assert Fr(24, 16) == Fr(12, 16) + Fr(6, 4) / 2 == Fr(3, 2)
+    assert Fr(6, 16) + Fr(9, 8) == Fr(3, 2)
+    # leading gravity between two sectors: one graviton, then one graviton each
+    assert [sum(a * b for a, b in zip(x, y, strict=True))
+            for x, y in (((1,), (1,)), ((1, 1), (1, 1)), ((1, 1), (1, -1)))] == [1, 2, 0]
+    assert "   9: 2, 3, 4, 5, 6, 7, 8, 9, ..." in text("core_review19")
+    law = text("core_law4")
+    assert "draft: rows 12, pieces 19; imposed 9 rows" in law
+    assert "9 collisions obey relativity, any mass and any D: 2, 3, 4, 5" in law
+
+    # core-lean1: closure on n = 1, 2; the sign of the hand
+    def gap(content, cost, level, n):
+        return (Fr(content, 12) + level - 2) * n**3 - (Fr(content, 12) - 2 * cost) * n
+
+    assert [gap(24, 1, 0, n) for n in (1, 2)] == [gap(12, Fr(1, 2), 1, n) for n in (1, 2)] == [0, 0]
+    signs = {d: -((-1) ** (d * (d - 1) // 2)) for d in range(2, 27, 2)}
+    assert [d for d, s in signs.items() if s == 1] == [2, 6, 10, 14, 18, 22, 26]
+
+    # core-review20: levels left minus right; own spin 0 on a side of 24, 1 on a side of 12
+    own = {24: 0, 12: 1}
+    assert [own[x] - own[y] for x, y in ((24, 12), (12, 12), (24, 24))] == [-1, 0, 0]
+    assert Fr(8 * 3, 3 + 3) == 4 > 12 - 6 * Fr(3, 2) == 3
+    assert "two-index field (antisym.): left 2, right -2, ratio -1" in text("core_review20")
+
+    # core-four66: 16 states without spin 1; share of spin 2 and of spin 1
+    assert 5 * 1 + 4 * 2 + 1 * 3 == 16
+    assert 2 * (2 + 1) - 2 * (2 - 1) == 4 and 1 - Fr(1, 4) == Fr(3, 4)
+    assert math.sqrt(32) / math.pi / 2 < 1
+    four = text("core_four66")
+    assert "share of spin 2 and of spin 1 asked by the collision: 1/4 3/4" in four
+    assert "6 + 6, levels (0, 0): FAILS" in four and "12 + 12, levels (3, 3): ok" in four
+
+    # core-review21: one spin 3/2 particle groups j x (1/2 + 0 + 0), so j -> 2 j, j + 1/2, j - 1/2
+    def groups(spins):
+        left, out = dict(spins), {}
+        for two_j in range(max(left) - 1, -1, -1):  # keys are twice the spin
+            n = left.get(two_j + 1, 0)
+            for key, many in ((two_j + 1, n), (two_j, 2 * n), (two_j - 1, n)):
+                if key >= 0:
+                    left[key] = left.get(key, 0) - many
+            out[two_j] = n
+        assert not any(left.values())
+        return {k: v for k, v in out.items() if v}
+
+    assert groups({4: 1, 3: 2, 2: 0, 1: 0, 0: 3}) == {3: 1, 1: -1, 0: 2}
+    assert groups({4: 1, 3: 2, 2: 27, 1: 108, 0: 138}) == {3: 1, 1: 26, 0: 56}
+    assert "18 + 6: one spin 3/2 fails at none" in text("core_review21")
+
+    # core-balance: b k2 = 12 N with b = 2N + n, never b = 0
+    def cases(doublets):
+        total = 12 * doublets
+        return [(k, total // k) for k in range(1, total + 1) if total % k == 0]
+
+    assert cases(1) == [(1, 12), (2, 6), (3, 4), (4, 3), (6, 2), (12, 1)] and len(cases(3)) == 9
+    assert all(2 + Fr(3 * k, k + 2) < 5 for k in range(1, 37))
+    assert Fr(1, 3) + Fr(3, 4 * (1 + 2)) == Fr(7, 12)
+    assert 9 + 3 * 9 == 3 * 2 + 30 == 12 * 3  # SU(9)^2, flat direction
+    assert "forces left 24 (SU(3)^3 = 24)" in text("core_balance")
+
+    # core-measured: powers of ten up to the string, and the relative errors on turn
+    string = 1.973269804e-16 / 2.3e-34  # GeV
+    assert round(math.log10(string / 1.3e4), 1) == 13.8
+    assert round((1.3e4 / string) ** 2 * 1e28, 1) == 2.3
+    assert round(100 * 18.3 / 6601.8, 2) == 0.28 and round(100 * 7.2 / 39.2) == 18
+    assert round(math.hypot(2.3, 1.5), 1) == 2.7

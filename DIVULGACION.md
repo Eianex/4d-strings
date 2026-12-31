@@ -1,6 +1,85 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, quinta entrada): qué nos dice sobre la cuerda que todo caiga igual
+## Lo último (31 de diciembre, sexta entrada): una máquina ha seguido nuestra cadena, y qué quiere decir eso
+
+**En una frase.** Hemos escrito la ley como una lista de frases y un ordenador ha comprobado que de ellas sale el 4. *No ha comprobado que las frases sean verdad.*
+
+### 1. Qué hace una máquina que comprueba demostraciones
+
+Mira este razonamiento:
+
+1. Todos los gatos vuelan.
+2. Misi es un gato.
+3. Luego Misi vuela.
+
+*Está bien razonado y es falso.* El fallo no está en el paso 3, está en la frase 1. Una máquina que comprueba demostraciones diría «correcto». Sigue cada paso y no te deja saltarte ninguno. Pero no sabe nada de gatos.
+
+La nuestra se llama **Lean**. ¿Para qué sirve entonces? Para una cosa que a las personas se nos da mal: *notar lo que has dado por hecho sin decirlo.* Si falta una frase, la prueba no cierra.
+
+### 2. La cadena que ha seguido
+
+Una cuerda cerrada tiene dos lados: las ondas que corren hacia un sentido y las que corren hacia el otro. Cada lado tiene un *sitio*, que dice cuántas cosas pueden vibrar en él. Solo valen dos: 24 y 12.
+
+1. **Con sitio 24.** Una dirección del espacio ocupa 1. Caben 24. Sumamos 2, el tiempo y la dirección en que vuela la cuerda: 24 + 2 = **26**.
+2. **Con sitio 12.** El quark gira 1/2, y para eso cada dirección lleva una pareja que ocupa 1/2. En total, 1 + 1/2 = 3/2. Caben 12 ÷ (3/2) = 8, y 8 + 2 = **10**.
+3. **¿Y 8 dimensiones?** Quitamos las 2 de siempre: 8 − 2 = 6 direcciones. Ocupan 6 × 3/2 = 9. Quedan 12 − 9 = **3**. El color, la fuerza que une a los quarks, tiene 8 portadores, y cada uno pide al menos 1/2: 8 ÷ 2 = **4**. *No cabe.*
+4. **La mano.** Un quark rápido puede girar como un tornillo a derechas o a izquierdas. La fuerza débil siente al quark zurdo y a ningún antiquark zurdo. Eso solo puede pasar en 4, 8, 12, 16… dimensiones. *Sigue tú:* de 12 en adelante no cabe, por el tope de 10. El 8 ya ha caído. Queda el **4**.
+
+Eso es lo que la máquina ha dado por bueno, con once frases escritas al principio. *Las once siguen siendo cosa nuestra.*
+
+### 3. Lo que nos ha pillado
+
+- **«Una vibración de la posición cuesta 1 y gira 1.»** La usábamos y no estaba en la lista.
+- **«Existe al menos un sitio por donde correr.»** Parece una broma. Pero un mundo de 0 dimensiones pasaba la prueba de la mano.
+- **Una resta.** En 8 dimensiones hay un campo que tiene que pagar las cuentas de cargas. ¿Suma lo que ve en los dos lados, o lo resta? *Lo resta.* Si el color estuviera igual en ambos, daría 1 − 1 = 0, y el 8 se colaría. Por eso hace falta el paso «pide 4 y hay 3».
+
+**¿Cuánta confianza?** En la lógica, mucha: *comprobado en Lean*, en nuestro ordenador. En las frases, la de antes: argumentos físicos hechos a mano.
+
+### 4. Un dato prestado, cambiado por uno medido
+
+En el paso del 8 usábamos esto: «hay tantos quarks zurdos como antiquarks zurdos». Aquí es verdad. ¿Podemos exigirlo en un mundo de 8 dimensiones? *Allí las cuentas no lo obligan.* Hay una cuerda publicada con 36 quarks zurdos y ningún antiquark zurdo ligero.
+
+Pero hay algo que vemos cada día: **los quarks pesan.** ¿Qué es pesar, para un quark?
+
+1. Sin masa, un quark zurdo sería zurdo para siempre.
+2. La masa lo une con otro: a cada quark zurdo le toca un antiquark zurdo.
+3. Si *todos* pesan, nadie se queda sin pareja.
+4. Luego hay tantos de unos como de otros.
+
+El más ligero, el quark *up*, pesa unas 4 veces lo que un electrón. Poco, pero está a más de 30 errores de medida de no pesar nada. *Es mejor dato, porque no habla de dimensiones.*
+
+### 5. Si existiera una onda de giro 3/2, todo iría en parejas
+
+Quedaba una cuerda rara sobre el papel, con sitio 6 en cada lado. Trae una partícula sin masa que gira **3/2**. Nadie ha visto una. ¿Qué pasaría si existiera?
+
+1. La gravedad tira de todo lo que tiene energía. También de esa onda. *No puede ir por libre.*
+2. Haz que choque con una cuerda y que esta se la trague. Coge una onda muy floja, casi sin energía: la cuerda se queda **con la misma masa**.
+3. Pero el giro cambia. La onda trae medio giro suelto, así que la cuerda pasa a girar *media unidad más o media menos*.
+4. Luego tiene que existir una cuerda así. Por cada una que gira 2, otra que gira 3/2. Y a esa le pasa lo mismo: otra que gira 1.
+
+*Cada partícula trae compañeras con su misma masa.* Esa idea se llama supersimetría, y no se ha observado.
+
+Ahora contamos en la cuerda de 6 + 6 más ligera con masa. De giro 2 hay 1. De giro 3/2 hay 2. De giro 1 hay **ninguna**, y hacía falta una. *No cuadra, así que esa cuerda no existe.*
+
+Hay otra lista rara, de 18 + 6. A esa no le falta ninguna compañera. **No la podemos quitar así.** Para quitarla hay que suponer que las cuerdas se unen en un solo punto, y eso lo ponemos a mano.
+
+*Confianza:* argumento físico, con el paso principal publicado por otros y las listas contadas por código.
+
+### 6. ¿Y todo esto está medido?
+
+Hemos repasado las 12 condiciones una a una. **Ninguna está medida justo donde la ley la usa.** Tres se ven en nuestro mundo y las llevamos más lejos. Nueve las ponemos a mano.
+
+Un ejemplo. La gravedad tira igual de todo: con bolas de titanio y de platino se ha comprobado hasta la decimoquinta cifra. También se ha visto que tuerce el eje de una bola que gira. *Pero el giro propio de un electrón no es el de una bola que rueda, y nadie ha medido si la gravedad lo tuerce igual.* Creemos que sí, porque lo pide la relatividad.
+
+### 7. Quién lo ha leído
+
+Astra, que es otro modelo, ha leído el trozo del que salen el 24 y el 12. *Le parece un buen mecanismo,* y pide escribir varios pasos que dábamos por claros. Hasta que estén, la ley oficial es la de antes. **Nadie de fuera ha revisado la ley entera.**
+
+Y sigue sin explicar *por qué* hay 4 dimensiones. Dice que unos quarks como los nuestros no caben en otro número.
+
+## 31 de diciembre (quinta entrada): qué nos dice sobre la cuerda que todo caiga igual
+
+*Correcciones, 31 de diciembre, sexta entrada: la gravedad tira igual del giro de una bola que rueda; del giro propio de una partícula aún no se ha medido. Y Astra ha leído ya una parte.*
 
 **En una frase.** Si la gravedad tira de una cuerda pesada como tira de una piedra, cada lado de la cuerda solo puede tener sitio 24 o sitio 12. De esos dos números salen el 26 y el 10.
 

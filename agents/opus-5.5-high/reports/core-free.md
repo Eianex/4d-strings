@@ -4,6 +4,8 @@
 
 # core-free: ¿necesita el 4 que el interior sea libre?
 
+> **Nota del 31 de diciembre de 2026, integración 95.** En R12522, k₂ es el nivel izquierdo menos el derecho (R15380).
+
 > **Nota del 31 de diciembre de 2026, integración 94.** La fuente de R12521 es la sección 2.4 de SLAC-PUB-4282, ecuaciones 2.15 y 2.16, y la 2.2 para portadores a medias entre los dos lados. Prueba en toda dimensión: R15260.
 
 > **Nota del 30 de diciembre de 2026, integración 77.** **CORRECCIÓN a R12522** (R12781, `core-d8check`): los tripletes netos por doblete son 12 ÷ k₂, sin k₃; «12 k₃ ÷ k₂» es el índice de quinto orden. La conclusión no cambia. La frase del paso 3 necesita además «cuerda cerrada», color sin mano neta y nada más con mano que lleve color y débil (R12784, R12785).

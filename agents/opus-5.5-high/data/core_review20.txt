@@ -1,0 +1,35 @@
+1. Three strings: X + gluon + gluon, gluons from a current of one side, level 1
+   graviton or dilaton (symmetric): left 2, right 2, ratio 1
+   two-index field (antisym.): left 2, right -2, ratio -1
+   gauge checks: zero for a pure change of either gluon
+2. Circle: H = dB - (A1 dA2 + A2 dA1)/2, A1 from the metric, A2 from B
+   A1 = (L + R)/r, A2 = (L - R)/r, r^2 = 2: coefficient of L dL, R dR, L dR:
+   1 -1 0
+   both turned together (L = R): total 0
+   charges of the carriers (n, w) -> (left, right) = (n + w, n - w):
+   n= 1 w= 1: left  2, right  0; L^2 - R^2 = 4
+   n=-1 w=-1: left -2, right  0; L^2 - R^2 = 4
+   n= 1 w=-1: left  0, right  2; L^2 - R^2 = -4
+   n=-1 w= 1: left  0, right -2; L^2 - R^2 = -4
+3. D = 8, tr C^3 times (tr C^2, tr W^2, p1)
+   SO(32) with colour flux, 2(3,2) + 22(3,1) + 2(3b,1): 1/6 1/6 -1/6
+   divided by the first: (+1, +1, -1): colour and weak left, own spin right -> 1 1 -1
+   one family of our quarks: 0 1/12 0
+   to be paid by alpha x (colour level L - R, weak level, own spin level L - R)
+   24 + 12: own spin level 0 - 1 = -1: alpha = 0, 1/12 unpaid
+   12 + 12: own spin level 1 - 1 = 0: says nothing about alpha
+   24 + 24: own spin level 0 - 0 = 0: says nothing about alpha
+4. Colour on both sides, D = 8, 24 + 12: rooms 18 and 3; a light octet on the side of 12
+   asks level >= 3, that is content >= 4
+   level 1: content 2, weight on the side of 12 3/4, heavy | fits in 18: True | fits in 3: True
+   level 2: content 16/5, weight on the side of 12 3/5, heavy | fits in 18: True | fits in 3: False
+   level 3: content 4, weight on the side of 12 1/2, light | fits in 18: True | fits in 3: False
+   level 4: content 32/7, weight on the side of 12 3/7, light | fits in 18: True | fits in 3: False
+   level 5: content 5, weight on the side of 12 3/8, light | fits in 18: True | fits in 3: False
+   equal levels k - k = 0 would pay the sum: '4 > 3' forbids exactly this
+5. Massless two-index fields, D = 8, six directions across
+   24 + 12: position x partner, one
+   12 + 12: partner x partner, one; and spin 1/2 x spin 1/2 when the interior allows it:
+   4 x 4: 16 states, with weights of size 1,1,0: 0; 1,0,0: 12; 1,1,1: 4; 0: 0
+   4 x 4b: 16 states, with weights of size 1,1,0: 12; 1,0,0: 0; 1,1,1: 0; 0: 4
+   the twelve weights (1,1,0) with three zeros are the 15, a two-index field

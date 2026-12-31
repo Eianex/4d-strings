@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "counts": {
   "abierto": 259,
-  "resultado": 221,
+  "resultado": 224,
   "apartado": 481,
   "descartado": 238,
   "en reserva": 200,
@@ -8696,12 +8696,18 @@
    "type": "question",
    "state": "abierto",
    "certainty": "argumento físico o estimación",
-   "name": "La premisa más débil: abierta, con un borrador condicional sin ella",
+   "name": "La premisa más débil: abierta, con un borrador que espera unas juntas",
    "cases": "2 × coste + nivel del giro = 2: el lado de 24 da 2 + 0, el de 12 da 1 + 1; 18 y 6 dan 3",
    "dates": "31 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-law4.md",
     "R15200-R15206",
+    "agents/opus-5.5-high/reports/core-review19.md",
+    "R15320-R15327",
+    "agents/opus-5.5-high/reports/core-review20.md",
+    "R15380-R15387",
+    "agents/opus-5.5-high/reports/core-measured.md",
+    "R15420-R15426",
     "agents/opus-5.5-high/reports/core-review18.md",
     "R15180-R15187",
     "agents/opus-5.5-high/reports/core-lasttwo.md",
@@ -8724,8 +8730,8 @@
     "R14880-R14888",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: el paso 1 sale de cómo tira la gravedad y ha pasado una lectura hostil de la misma línea. Falta alguien de fuera. La ley en vigor no cambia.",
-   "text": "La premisa dice que la superficie de la cuerda es igual para todos los observadores. En el borrador ya no se pone: se deduce. Un gravitón muy corto toca en un punto una cuerda que ya vibra; si nota su giro, el giro está repartido punto a punto, y solo caben lados de 24 y de 12. Se observa que la gravedad tira igual de lo que medimos; se extrapola que tire igual de cuerdas pesadas; se pone a mano que las cuerdas se unen en un punto y que un observador muy rápido las ve como una suma de trozos. La gravedad solo ve la suma de los dos lados: el reparto lo da el punto. Que no lea un segundo giro escondido ya se deduce, a mano y con hipótesis. Veintiocho clases de cuerdas publicadas, sin contraejemplo; no es una prueba. El borrador pide 9 cosas puestas a mano y la ley de hoy 15, según se agrupen. Lo más débil: la lista de términos y suponer que un choque se puede deshacer. Antes se probó con el lazo, la luz, el color y dos choques, y no bastaba."
+   "reason": "Abierta: Astra, que es otro modelo, ha leído solo el mecanismo; le parece bien, y mantiene la premisa hasta que se escriban unas juntas. La ley en vigor no cambia.",
+   "text": "La premisa dice que la superficie de la cuerda es igual para todos los observadores. En el borrador ya no se pone: se deduce. Un gravitón muy corto toca en un punto una cuerda que ya vibra; si nota su giro, el giro está repartido punto a punto, y solo caben lados de 24 y de 12. Se observa que la gravedad tira igual de la masa y de los cuerpos que ruedan; en el giro propio de una partícula nadie lo ha medido. Se extrapola que los choques cumplan la relatividad también con cuerdas pesadas, casi 14 potencias de diez más allá de lo medido; se pone a mano que las cuerdas se unen en un punto y que un observador muy rápido las ve como una suma de trozos. La gravedad solo ve la suma de los dos lados: el reparto lo da el punto. Que no lea un segundo giro escondido ya se deduce, a mano y con hipótesis. Veintiocho clases de cuerdas publicadas, sin contraejemplo; no es una prueba. El borrador pide 9 cosas puestas a mano y la ley de hoy 15, según se agrupen. El borrador se ha leído entero en nuestra línea y aguanta, con cambios de palabras. Ninguna de sus 12 condiciones está medida donde la ley la usa. Lo que falta escribir: que la lista de términos sirve después de los descartes y que un choque se puede deshacer. Antes se probó con el lazo, la luz, el color y dos choques, y no bastaba."
   },
   {
    "id": "restadoce",
@@ -8744,7 +8750,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con hipótesis: si en la superficie todo es bosón o fermión, el lazo solo admite esas parejas. No basta para sacar el 24 y el 12.",
-   "text": "Un lazo es la cuerda que se cierra en un anillo; se puede leer de dos maneras y las dos deben contar lo mismo. Hay un ejemplo de 6 + 6 en 4 dimensiones cuya cuenta cierra; sus choques no están comprobados. Lo quita el color que vemos, que pide un lado con sitio 8,33 o más. Un segundo lector de la misma línea lo ha rehecho con otro programa. Falta decir, y ya está escrito, que el lado del color tiene giro propio."
+   "text": "Un lazo es la cuerda que se cierra en un anillo; se puede leer de dos maneras y las dos deben contar lo mismo. Hay un ejemplo de 6 + 6 en 4 dimensiones cuya cuenta cierra; sus choques, con hipótesis, no, y tiene su ficha. También lo quita el color que vemos, que pide un lado con sitio 8,33 o más. Un segundo lector de la misma línea lo ha rehecho con otro programa. Falta decir, y ya está escrito, que el lado del color tiene giro propio."
   },
   {
    "id": "ochochoque",
@@ -8763,7 +8769,63 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con hipótesis, a mano: vale con lados 24 + 12 y con 12 + 12. La ley todavía no lo usa.",
-   "text": "El color no cabe en el lado de 12 y va entero en el de 24; entonces las cargas de los quarks no cuadran en 8 dimensiones. Basta un observador muy rápido y que las cuerdas se unan en un punto sin marca. Un segundo lector de la misma línea ha acortado la prueba y ha quitado una frase que sobraba. La cuenta del sitio se publicó en 1987 para la cuerda habitual. Entra en el borrador de la ley sin esa premisa, que espera una lectura de fuera."
+   "text": "El color no cabe en el lado de 12 y va entero en el de 24; entonces las cargas de los quarks no cuadran en 8 dimensiones. Basta un observador muy rápido y que las cuerdas se unan en un punto sin marca. Un segundo lector de la misma línea ha acortado la prueba y ha quitado una frase que sobraba. La cuenta del sitio se publicó en 1987 para la cuerda habitual. Que el color no quepa hace falta: el campo que paga las cargas resta los dos lados, y si el color viviera igual en ambos daría cero. Entra en el borrador de la ley sin esa premisa."
+  },
+  {
+   "id": "leymaquina",
+   "parent": "leyunica",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Una máquina ha seguido la cadena de la ley",
+   "cases": "24 + 2 = 26; 12 ÷ (3/2) + 2 = 10; 12 − 9 = 3 contra 4; queda 4",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-lean1.md",
+    "R15340-R15348",
+    "agents/opus-5.5-high/reports/core-review20.md",
+    "R15380-R15387",
+    "lean/FourDStrings/CoreLaw.lean",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: la lógica y la aritmética cierran, con once frases escritas y tres más en la manera de declarar un mundo. No comprueba física.",
+   "text": "Lean es un programa que sigue una demostración paso a paso y no acepta saltos. No sabe si las frases de partida son ciertas. Ninguna de las once sobra: si se quita una, hay números que cumplen las demás con otra dimensión. Al escribirla salieron frases calladas: que una vibración de la posición cuesta 1 y gira 1, y que hace falta un tiempo y un sitio por donde correr. Un segundo lector de la misma línea comparó las frases con los informes: una pedía de más y se ha rebajado. Comprobado en local, un archivo; GitHub no lo repite solo."
+  },
+  {
+   "id": "seisseis",
+   "parent": "relevopremisa",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Las dos escapatorias: 6 + 6 cae sola; 18 + 6, no",
+   "cases": "hacen falta 1/4 de giro 2 y 3/4 de giro 1; de giro 1 no hay ninguna",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-four66.md",
+    "R15360-R15366",
+    "agents/opus-5.5-high/reports/core-review21.md",
+    "R15440-R15446",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado con hipótesis: 6 + 6 cae sin pedir que las cuerdas se unan en un punto. Un segundo lector de la misma línea lo confirma.",
+   "text": "Era la escapatoria más cercana al 24 y al 12. Trae una partícula sin masa de giro 3/2, y una así obliga a que cada cuerda tenga una pareja con media unidad de giro más o menos. A su cuerda más ligera con masa le falta una. Chocar cuatro gravitones no basta para verlo. Que esa pareja haga falta también en cuerdas pesadas está publicado. La lista de 18 + 6 trae dos partículas así, y no le falta ninguna pareja en los 25 casos mirados: solo la quita la unión en un punto, que sigue puesta a mano. 18 + 6 es una lista de partículas; nadie conoce sus choques."
+  },
+  {
+   "id": "quarkspesan",
+   "parent": "ochochoque",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "El dato del 8: todos los quarks pesan",
+   "cases": "36 quarks zurdos y 0 antiquarks en una cuerda de 8 dimensiones; aquí, tantos como antiquarks",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-balance.md",
+    "R15400-R15407",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado con hipótesis: cambia un dato prestado por otro que se mide. No explica el 4.",
+   "text": "Para quitar las 8 dimensiones se decía «tantos quarks como antiquarks zurdos». En 4 dimensiones lo obligan las cuentas; en 8 no, y hay un ejemplo publicado, sin taquiones, a primer orden. Pero un quark pesa cuando un zurdo se junta con un antiquark zurdo. Si todos pesan y el color sigue entero, hay tantos de unos como de otros. El más ligero está a más de 30 errores de no pesar nada. El ejemplo tiene límites: la fuerza débil va dentro de otra mayor y el dilatón se mueve."
   },
   {
    "id": "unasola",
@@ -31245,6 +31307,21 @@
    "a": "leylados",
    "b": "relevopremisa",
    "label": "usa los lados de 24 y 12"
+  },
+  {
+   "a": "leymaquina",
+   "b": "relevopremisa",
+   "label": "usa sus frases como hipótesis"
+  },
+  {
+   "a": "seisseis",
+   "b": "restadoce",
+   "label": "el ejemplo de 6 + 6"
+  },
+  {
+   "a": "quarkspesan",
+   "b": "ley4",
+   "label": "el dato que quita el 8"
   }
  ]
 }

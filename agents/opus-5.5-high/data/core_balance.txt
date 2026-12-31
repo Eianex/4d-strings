@@ -1,0 +1,24 @@
+1. whole ten-form = c3 [ b (c2 - p1)/144 + N w2/12 ]; paid iff k3 = 1 and b k2 = 12 N: True
+   N = 1: (k2, b, n = net single triplets): [(1, 12, 10), (2, 6, 4), (3, 4, 2), (4, 3, 1), (6, 2, 0), (12, 1, -1)]
+   N = 3: (k2, b, n = net single triplets): [(1, 36, 30), (2, 18, 12), (3, 12, 6), (4, 9, 3), (6, 6, 0), (9, 4, -2), (12, 3, -3), (18, 2, -4), (36, 1, -5)]
+2. room used by colour (level 1) and weak force, at most 92/19 of 18; quark costs at most 7/12 of 1
+3. whole-tower count for N = 1: index k2, first term (powers of zeta), integer, energy test
+   k2 =  4: {-1: 1, 0: 1, 1: 1}  n = 1  energy test True
+   k2 =  6: {-1: 1, 1: 1}  n = 0  energy test True
+   k2 = 12: {-1: 1, 0: -1, 1: 1}  n = -1  energy test True
+   k2 = 1, 2, 3: zeta + 10, 4, 2 + 1/zeta (known generators); k2 = 1 is what SU(9)^2 gives, times 3
+4. known coloured kinds with hypercharge, any colour-free matter; b = 2*aQ - ad - au
+     0 = -(2*W + aQ)*(k2 - 1)/24
+     0 = (2*aQ*k2 - 12*aQ - ad*k2 - au*k2)/24
+     0 = -(6*W + 2*aQ*k2 - 9*aQ + 2*ad*k2 - 4*au*k2)/72
+     0 = (6*aQ*kap - 2*aQ - 3*ad*kap + 4*ad - 3*au*kap + 16*au)/144
+     0 = -(9*aQ*kap - aQ + 9*ad*kap - 4*ad - 18*au*kap + 32*au + 1296*de)/648
+   whole solutions with |numbers| <= 60: 756; levels k2 seen: [1, 2, 3, 4, 5, 6]
+   without a surplus of wrong-handed kinds (au, ad >= 0): all of the form (N, 0, 0), k2 = 6, kY = 2/3: True 60
+   case k2 = 1: au + ad = -10*aQ
+   case W = -aQ/2: au - ad = 0 ; then k2 = 6 aQ/(aQ - m), and U2 > 0 asks 10 m < aQ
+5. SU(9)^2: ten-form = (36/144) c3 (c2 + w2 - p1): True
+   a. flat direction: forces left 24 (SU(3)^3 = 24); 84 states get mass: 56 ; (3,3,3) untouched: True
+   b. generic singlets of SU(3) x SU(2), group theory only: forces left inside this SU(9) 11 (8 + 3 = 11)
+      (3,2) states 24 , (3bar,2) states 6 , (3bar,2) that get mass with a (3,2): 6 -> light doublets 3
+      single antitriplets 4 ; that get mass within the 84: 4 ; single triplets 7 + 27; net 30

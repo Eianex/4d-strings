@@ -123,10 +123,12 @@ Las 444 cuerdas con tres familias, sin taquión ni gravitino:
 | | | 89 | 1, 3, 3 | 1, 1, 1 | 0, 0, 1 |
 | | | 265 | 1, 3, 3 | 1, 2, 2 | 1, 1, 1 |
 | | | 305 | 2, 2, 2 | 0, 2, 2 | 0, 1, 1 |
-| 8:20 | 4 y −1 | 3 | la tercera sin masa | sin masa | sin masa |
-| 15:1 | 4 y −1 | 3 | la mejor: 0, 0, 3 | sin masa | dos, como mucho |
+| 8:20 | 4 y −1 | 256 | 2, 2, sin masa | 2, 2, sin masa | 2, 2, sin masa |
+| | | otros dos | sin masa | sin masa | 0 o 1, dos de ellos |
+| 15:1 | 4 y −1 | 11, 491 | 0, 0, 3 | sin masa | sin masa |
+| | | 65 | sin masa | sin masa | 2, 2, sin masa |
 
-**¿Se puede separar el top? En ninguna de las cuatro, con un Higgs ligero y por cargas.** En 10:19 y 9:18, bottom y tau salen del mismo orden que el top, o por encima, en los diez casos. Dos motivos:
+**¿Se puede separar el top? En ninguna de las cuatro, con un Higgs ligero y por cargas.** En 10:19 y 9:18, bottom y tau salen del mismo orden que el top, o por encima, en los diez casos. En 8:20, lo mismo. En 15:1 hay dos H_u que dejan dos up arriba y el bottom y el tau a cero hasta cuatro campos: están separados de más, y con dos tops. *«Sin masa» quiere decir ninguna con cuatro campos o menos.* Dos motivos:
 
 1. El bottom choca con el mismo (1,2,2) que el top. Separarlos cuesta campos, y el top ya gasta uno.
 2. Con familias en las dos mitades, H_u* hace de H_d en la otra mitad *a nivel árbol*. Es el caso contrario de las volteadas: la regla de la mano ya no protege al bottom.

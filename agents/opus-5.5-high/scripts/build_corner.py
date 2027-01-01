@@ -308,5 +308,26 @@ def four(name, ids, ang="0"):
         print("    four fields", [(f[q][1], b(f[q][0])) for q in (i, j, *op)], "sum of charges", round(float(np.abs(W.sum(0)).max()), 6), "| norms of the differences", d, "| rank broken", np.linalg.matrix_rank(W, tol=1e-6), "| roots left", [(t, w, int(sum(np.abs(x - x @ np.linalg.pinv(r) @ r).max() < 1e-6 for x in keep))) for t, r, w in G], flush=True)
 
 
+def higgs(*names_):
+    """triangles that feel the weak force (H and two partners): mean mass^2 at the origin, exact (second difference of the whole energy), by kind"""
+    tau, wt = X.points()
+    e = .06
+    dB = X.sums(tau, e, .3) - X.sums(tau, 0., 0.)
+    for name in names_:
+        with contextlib.redirect_stdout(io.StringIO()):
+            s, Q, _ = F.load(name)
+        rep, G, big = names(s)
+        weak, kinds = s.sel[3], {}
+        for t in X.triangles(Q):
+            P = Q.p[list(t)]
+            if np.abs(P @ weak).max() > 1e-6:
+                kinds.setdefault((tuple(sorted(" ".join(rep(x)[::2]) for x in P)), round(F.rule(Q, t, np.ones(3)), 4)), t)
+        if not kinds:
+            print(name, "no triangle feels the weak force", flush=True)
+        for (k, rl), t in kinds.items():
+            V, _ = X.energy(wt, X.coefs(s, Q, list(t), tau), dB)
+            print(name, t, k, "| mean mass^2 exact", round(V / (4 * np.sinh(e)**2), 4), "rule", rl, "| tachyon on the way", "yes" if X.tachyons(X.rests(name, t)) else "no", flush=True)
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])

@@ -79,3 +79,154 @@ T61:0 88,89,90 0 | triangle at the corner by the rule 0.0169
     with all | fields that feel it and can take part 14 | rank broken 2 | roots of it left 6 of which colour 6
     of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 2), ('A5', 6), ('A7', 56)] | products of two fields [[1.67, -1.33, -0.67, 0.33], [-1.33, 1.67, 0.33, -0.67], [-0.67, 0.33, 1.67, -1.33], [0.33, -0.67, -1.33, 1.67]]
     example, rank broken 2 [('15b', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15b', 'A1@3', 'box', 6, 'new', 0.25)]
+## the other strings (lines 'roots of it left' left out: they were made with a wrong root list)
+T48:0 88,89,90 60 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3', 'neutral')}
+    neutral scalars 130 of them in {('15b', 'stays'): 6, ('15', 'new'): 4, ('15b', 'new'): 4}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    example, rank broken 2 [('15b', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15b', 'A1@3', 'box', 6, 'new', 0.25)]
+T49:0 88,89,90 60 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3', 'neutral')}
+    neutral scalars 130 of them in {('15b', 'stays'): 6, ('15', 'new'): 4, ('15b', 'new'): 4}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    example, rank broken 2 [('15b', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15b', 'A1@3', 'box', 6, 'new', 0.25)]
+T62:0 88,89,90 0 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3', 'neutral')}
+    neutral scalars 130 of them in {('15b', 'stays'): 6, ('15', 'new'): 4, ('15b', 'new'): 4}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    example, rank broken 2 [('15b', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15b', 'A1@3', 'box', 6, 'new', 0.25)]
+T71:0 88,89,90 0 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3', 'neutral')}
+    neutral scalars 130 of them in {('15b', 'stays'): 6, ('15', 'new'): 4, ('15b', 'new'): 4}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    example, rank broken 2 [('15b', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15b', 'A1@3', 'box', 6, 'new', 0.25)]
+T72:0 88,89,90 0 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3', 'neutral')}
+    neutral scalars 130 of them in {('15b', 'stays'): 6, ('15', 'new'): 4, ('15b', 'new'): 4}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    example, rank broken 2 [('15b', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15b', 'A1@3', 'box', 6, 'new', 0.25)]
+T42:0 86,87,92 0 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3+A1@3', 'neutral')}
+    neutral scalars 122 of them in {('15', 'stays'): 6}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    with all | weight on the force of colour none: trapped
+T36:0 134,138,142 0 | triangle at the corner by the rule 0.0056
+    new roots 2 norm [0.667] level [3.0] inside {('A2@3', 'neutral')}
+    neutral scalars 118 of them in {('norm 0.75 class 1', 'stays'): 1, ('norm 0.75 class 3', 'stays'): 4}
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+T36:0 134,138,142 60 | triangle at the corner by the rule 0.0056
+    new roots 2 norm [0.667] level [3.0] inside {('A2@3', 'neutral')}
+    neutral scalars 118 of them in {('norm 0.75 class 1', 'stays'): 1, ('norm 0.75 class 3', 'stays'): 4}
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+## the list of build-rest35, and triangles with the weak force
+T65:0 86,90,93 60 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3+A1@3', 'neutral')}
+    neutral scalars 122 of them in {('15', 'stays'): 6}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    with all | weight on the force of colour none: trapped
+T76:0 86,90,93 60 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3+A1@3', 'neutral')}
+    neutral scalars 122 of them in {('15', 'stays'): 6}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    with all | weight on the force of colour none: trapped
+T79:0 107,108,109 60 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3', 'neutral')}
+    neutral scalars 138 of them in {('norm 0.75 class 3', 'stays'): 5, ('norm 0.75 class 1', 'stays'): 2, ('norm 0.75 class 1', 'new'): 2, ('norm 0.75 class 3', 'new'): 2}
+    with those of the origin that stay | fields that feel it and can take part 7 | rank broken 1 | roots of it left 6 of which colour 6
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 2), ('A1', 0), ('A7', 56), ('D3', 6)] | products of two fields [[1.11, -0.44, -0.67], [-0.44, 1.78, -1.33], [-0.67, -1.33, 2.0]]
+    example, rank broken 1 [('1', 'A1@3', 'box', 2, 'stays', 0.5), ('norm 0.75 class 3', 'A1@3+A1@1', 'box', 4, 'stays', 0.5), ('norm 0.75 class 1', 'A1@1', 'box', 6, 'stays', 0.5)]
+    with all | fields that feel it and can take part 11 | rank broken 1 | roots of it left 6 of which colour 6
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 2), ('A1', 0), ('A7', 56), ('D3', 6)] | products of two fields [[1.67, -1.67], [-1.67, 1.67]]
+    example, rank broken 1 [('norm 0.75 class 3', 'A1@3+A1@1', 'box', 6, 'new', 0.5), ('norm 0.75 class 1', 'A1@3+A1@1', 'box', 6, 'new', 0.5)]
+T86:0 115,116,117 60 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3', 'neutral')}
+    neutral scalars 128 of them in {('15', 'stays'): 6}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    with all | weight on the force of colour none: trapped
+T36:0 134,138,142 0 | triangle at the corner by the rule 0.0056
+    new roots 2 norm [0.667] level [3.0] inside {('A2@3', 'neutral')}
+    neutral scalars 118 of them in {('norm 0.75 class 1', 'stays'): 1, ('norm 0.75 class 3', 'stays'): 4}
+    with those of the origin that stay | fields that feel it and can take part 5 | rank broken 1 | roots of it left 6 of which colour 6
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+    with all | fields that feel it and can take part 5 | rank broken 1 | roots of it left 6 of which colour 6
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+T43:0 138,139,146 0 | triangle at the corner by the rule 0.0056
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3+A1@3+A1@3', 'neutral')}
+    neutral scalars 80 of them in {('norm 0.75 class 3', 'stays'): 3}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    with all | weight on the force of colour none: trapped
+T45:0 134,136,141 0 | triangle at the corner by the rule 0.0056
+    new roots 2 norm [0.667] level [3.0] inside {('A2@3', 'neutral')}
+    neutral scalars 118 of them in {('norm 0.75 class 1', 'stays'): 1, ('norm 0.75 class 3', 'stays'): 4}
+    with those of the origin that stay | fields that feel it and can take part 5 | rank broken 1 | roots of it left 6 of which colour 6
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+    with all | fields that feel it and can take part 5 | rank broken 1 | roots of it left 6 of which colour 6
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+T57:0 138,139,146 0 | triangle at the corner by the rule 0.0056
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3+A1@3+A1@3', 'neutral')}
+    neutral scalars 80 of them in {('norm 0.75 class 3', 'stays'): 3}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    with all | weight on the force of colour none: trapped
+T60:0 134,136,142 0 | triangle at the corner by the rule 0.0056
+    new roots 2 norm [0.667] level [3.0] inside {('A2@3', 'neutral')}
+    neutral scalars 118 of them in {('norm 0.75 class 1', 'stays'): 1, ('norm 0.75 class 3', 'stays'): 4}
+    with those of the origin that stay | fields that feel it and can take part 5 | rank broken 1 | roots of it left 6 of which colour 6
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+    with all | fields that feel it and can take part 5 | rank broken 1 | roots of it left 6 of which colour 6
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 0), ('A2', 0), ('A7', 56), ('D3', 6)] | products of two fields [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]]
+    example, rank broken 1 [('norm 0.75 class 1', 'A1@2', 'box', 0, 'stays', 0.5), ('norm 0.75 class 3', 'A1@2+A1@2', 'box', 0, 'stays', 0.5), ('1', 'A1@2', 'box', 0, 'stays', 0.5)]
+T67:0 138,143,146 0 | triangle at the corner by the rule 0.0056
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3+A1@3+A1@3', 'neutral')}
+    neutral scalars 80 of them in {('norm 0.75 class 3', 'stays'): 3}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    with all | weight on the force of colour none: trapped
+T42:0 (121, 129, 132) ('15 colour Y', '6b colour weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T42:0 (123, 127, 130) ('15 neutral', '6b weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T42:0 (124, 137, 155) ('15 colour Y', '6b colour weak Y', '6b colour weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T42:0 (129, 143, 145) ('15 Y', '6b weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T65:0 (121, 129, 132) ('15 colour Y', '6b colour weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T65:0 (123, 127, 130) ('15 neutral', '6b weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T65:0 (124, 137, 155) ('15 colour Y', '6b colour weak Y', '6b colour weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T65:0 (129, 143, 145) ('15 Y', '6b weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T76:0 (121, 129, 132) ('15 colour Y', '6b colour weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T76:0 (123, 127, 130) ('15 neutral', '6b weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T76:0 (124, 137, 155) ('15 colour Y', '6b colour weak Y', '6b colour weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T76:0 (129, 143, 145) ('15 Y', '6b weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T79:0 (139, 147, 159) ('1 weak Y', 'norm 0.75 class 1 colour weak Y', 'norm 0.75 class 3 colour Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T79:0 (140, 147, 158) ('1 weak Y', 'norm 0.75 class 1 weak Y', 'norm 0.75 class 3 Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T79:0 (140, 148, 156) ('1 weak Y', 'norm 0.75 class 1 weak Y', 'norm 0.75 class 3 neutral') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T86:0 (121, 129, 132) ('15 colour Y', '6b colour weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T86:0 (123, 127, 130) ('15 neutral', '6b weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T86:0 (124, 137, 155) ('15 colour Y', '6b colour weak Y', '6b colour weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T86:0 (129, 143, 145) ('15 Y', '6b weak Y', '6b weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T36:0 (143, 148, 160) ('1 weak Y', 'norm 0.75 class 1 colour Y', 'norm 0.75 class 3 colour weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T36:0 (144, 148, 159) ('1 weak Y', 'norm 0.75 class 1 neutral', 'norm 0.75 class 3 weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T36:0 (152, 155, 162) ('1 weak Y', 'norm 0.75 class 1 Y', 'norm 0.75 class 3 weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T43:0 (163, 171, 183) ('1 weak Y', 'norm 0.75 class 1 colour weak Y', 'norm 0.75 class 3 colour Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T43:0 (164, 171, 182) ('1 weak Y', 'norm 0.75 class 1 weak Y', 'norm 0.75 class 3 Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T43:0 (164, 172, 180) ('1 weak Y', 'norm 0.75 class 1 weak Y', 'norm 0.75 class 3 neutral') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T45:0 (143, 148, 160) ('1 weak Y', 'norm 0.75 class 1 colour Y', 'norm 0.75 class 3 colour weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T45:0 (144, 148, 159) ('1 weak Y', 'norm 0.75 class 1 neutral', 'norm 0.75 class 3 weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T45:0 (152, 155, 162) ('1 weak Y', 'norm 0.75 class 1 Y', 'norm 0.75 class 3 weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T57:0 (163, 171, 183) ('1 weak Y', 'norm 0.75 class 1 colour weak Y', 'norm 0.75 class 3 colour Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T57:0 (164, 171, 182) ('1 weak Y', 'norm 0.75 class 1 weak Y', 'norm 0.75 class 3 Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T57:0 (164, 172, 180) ('1 weak Y', 'norm 0.75 class 1 weak Y', 'norm 0.75 class 3 neutral') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T60:0 (143, 148, 160) ('1 weak Y', 'norm 0.75 class 1 colour Y', 'norm 0.75 class 3 colour weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T60:0 (144, 148, 159) ('1 weak Y', 'norm 0.75 class 1 neutral', 'norm 0.75 class 3 weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T60:0 (152, 155, 162) ('1 weak Y', 'norm 0.75 class 1 Y', 'norm 0.75 class 3 weak Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T67:0 (163, 171, 183) ('1 weak Y', 'norm 0.75 class 1 colour weak Y', 'norm 0.75 class 3 colour Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T67:0 (164, 171, 182) ('1 weak Y', 'norm 0.75 class 1 weak Y', 'norm 0.75 class 3 Y') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T67:0 (164, 172, 180) ('1 weak Y', 'norm 0.75 class 1 weak Y', 'norm 0.75 class 3 neutral') | mean mass^2 exact -0.011 rule -0.0056 | tachyon on the way yes
+T61:0 no triangle feels the weak force
+T48:0 no triangle feels the weak force

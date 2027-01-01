@@ -85,12 +85,21 @@ Se elige una fase y el tamaño x. Los productos de orden cuatro o más no están
 
 **Las demás:**
 
-| cuerdas | origen | esquina |
-|---|---|---|
-| 48, 49, 61, 62, 71, 72 | encerrado | **abierto** |
-| 42 | encerrado, seis casillas de 15 | encerrado: no aparece ningún 15 nuevo |
+Son las 17 cuerdas con un solo triángulo neutro que acaba en un mínimo. Solo por cargas: `numerical`
 
-La cuenta de cargas está hecha en las siete. La solución con F = 0, solo en la 61.
+| cuerdas | color en | origen | esquina | pendiente del triángulo con H |
+|---|---|---|---|---:|
+| **48, 49, 61, 62, 71, 72** | SU(6) | encerrado | **abierto**: 2 × (15 + 15-barra) | no hay ninguno |
+| 42, 65, 76, 86 | SU(6) | encerrado | encerrado: ningún 15 nuevo | −0,0110 |
+| 43, 57, 67 | SU(4) | encerrado | encerrado | −0,0110 |
+| 36, 45, 60 | SU(4) | ya abierto: un 4 y cuatro 4-barra | igual, nada nuevo | −0,0110 |
+| 79 | SU(4) | ya abierto | abierto, y entran 4 y 4-barra | −0,0110 |
+
+- «Abierto» quiere decir que hay cargas de suma cero que rompen la fuerza del color y dejan SU(3). Qué queda de la débil y de la derecha en las de SU(4) no lo he mirado. La solución con F = 0 solo está comprobada en la 61.
+- En la 79, el 4 y el 4-barra nuevos no bastan solos. Con una sola casilla neutra de cada, la F del triplete no se anula. Hay que usar también los del origen.
+- **Esto responde a build-rest35.** Lo que dice de las seis es cierto en el origen. En la esquina deja de serlo.
+
+**El triángulo con el Higgs.** Build-rest35 propone una cuerda donde el triángulo H + (4, 2, 1) + (4-barra, 1, 2) tenga pendiente cero, para un Higgs ligero. He sacado la pendiente exacta en todas las clases de triángulos con carga débil de la tabla, 37 en total. *Da siempre lo mismo: −0,0110 g² M_s², y el camino acaba en un taquión.* No hay pendiente cero en ninguna. En las seis gemelas de la 61 ese triángulo no existe. `numerical`
 
 ## 4. Las masas a un lazo: no están
 
@@ -122,7 +131,7 @@ La segunda es más corta y decide más: dice si la cuerda abre sola su SU(6).
 2. un triángulo neutro sin taquión;
 3. en la esquina, cajón 6, un 15 o un 20 con norma izquierda 5/3 fuera del plano. Es la única norma en la que caben. `symbolic`
 
-La tercera se mira en segundos por cuerda. Hay 76 cuerdas de las 115 con triángulo neutro sin taquión, y he mirado siete.
+La tercera se mira en segundos por cuerda. Hay 76 cuerdas de las 115 con triángulo neutro sin taquión, y he mirado 17.
 
 ## 6. Límites
 
@@ -135,7 +144,7 @@ La tercera se mira en segundos por cuerda. Hay 76 cuerdas de las 115 con triáng
 ## 7. Lo que falló de la parte A
 
 - **A5, falsa.** Sí aparecen raíces nuevas: las de norma 2/3 fuera del plano. Olvidé las clases no triviales de E6. SU(6) y SU(8) no cambian, como decía.
-- **A6, falsa.** Aposté a que no salía ningún 15 en ninguna. Sale en seis de siete.
+- **A6, falsa.** Aposté a que no salía ningún 15 en ninguna de las siete. Sale en seis.
 - **A3 y A4:** aciertan. El 15 está en R² = 5/3, cajón 6.
 
 ## 8. Títulos propuestos para el registro
@@ -146,16 +155,16 @@ La tercera se mira en segundos por cuerda. Hay 76 cuerdas de las 115 con triáng
 - **R18788** `numerical`: en la esquina aparece una SU(2) de nivel 3, y el módulo es parte de su triplete.
 - **R18789** `numerical`: la 48, 49, 61, 62, 71 y 72 ganan en la esquina dos 15 y dos 15-barra de la SU(6) del color.
 - **R18790** `symbolic`: en la 61 cuatro campos iguales dan D = F = 0 a orden cúbico y rompen SU(6) a SU(3) × U(1), con la hipercarga entera.
-- **R18791** `numerical`: la 42 sigue encerrada en la esquina.
+- **R18791** `numerical`: de las 17 cuerdas con un solo triángulo neutro sano, siete siguen encerradas en la esquina (42, 65, 76, 86, 43, 57, 67), y todo triángulo con carga débil de la tabla tiene pendiente −0,0110.
 - **R18792** `numerical`: la regla de contar yerra en 0,029 g² M_s² en la esquina de la 61.
 - **R18793** `symbolic`: toda cuerda de la esquina está unida por el módulo a una del origen con triángulo.
 - **R18794** `heuristic`: 52 sitios para la red izquierda, como mucho 104.
 
 ## 9. Siguiente paso exacto
 
-La masa a un lazo de los dos 15 nuevos de la 61 en la esquina. Falta la función de dos puntos, en los sectores donde la operación mueve las clases de SO(8), de los campos del cajón 6 por la derecha. Control obligado: el mismo programa tiene que dar +0,0462 para las dos piezas nuevas del triplete. Mientras tanto, con lo que hay: pasar `way` a las otras 69 cuerdas con triángulo neutro sano, unos 15 segundos cada una.
+La masa a un lazo de los dos 15 nuevos de la 61 en la esquina. Falta la función de dos puntos, en los sectores donde la operación mueve las clases de SO(8), de los campos del cajón 6 por la derecha. Control obligado: el mismo programa tiene que dar +0,0462 para las dos piezas nuevas del triplete. Mientras tanto, con lo que hay: pasar `way` a las otras 59 cuerdas con triángulo neutro sano, unos 15 segundos cada una.
 
-**Líneas para el mapa:** «61 y gemelas en la esquina: *candidatas*, color abierto a nivel árbol; faltan las masas a un lazo»; «42: *apartada*, color encerrado también en la esquina»; «regla de contar en la esquina: *descartada*».
+**Líneas para el mapa:** «61 y gemelas en la esquina: *candidatas*, color abierto a nivel árbol; faltan las masas a un lazo»; «42, 65, 76, 86, 43, 57 y 67: *apartadas*, color encerrado también en la esquina»; «36, 45, 60 y 79: *en reserva*, color en SU(4) ya abierto por cargas»; «regla de contar en la esquina: *descartada*».
 
 **Archivos:** `scripts/build_corner.py`, `data/build_corner.txt`. Referencias: ninguna abierta; las redes de Niemeier y la trialidad las cito de memoria.
 

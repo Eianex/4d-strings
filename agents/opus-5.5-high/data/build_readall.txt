@@ -1,0 +1,462 @@
+build-readall: outputs of scripts/build_readall.py (and _hands, _lock). Strings by labels of the five blocks (build_freeweak.py). Units g^2 M_s^2 for masses, g^2 M_s^2/48 pi^2 for the pieces
+
+## clean
+done 98186 of 98186 886 s {'tachyon': 65528, 'clean': 9402, 'gravitino': 23256} spectra 1869 up to t^7 1050
+
+## tally all.pkl
+1050 spectra
+150 cut
+323 net three
+261 way out
+95 Y
+51 Y, way out neutral for Y and lock kept
+     Y SU3 x SU2 85
+     Y SU3 x SU3 2
+     Y SU4 x SU2 6
+     Y SU6 x SU2 2
+     Y, way out, lock ('SU3 x SU2', 1.667) 12
+     Y, way out, lock ('SU3 x SU2', 2.0) 4
+     Y, way out, lock ('SU3 x SU2', 2.333) 3
+     Y, way out, lock ('SU3 x SU2', 2.667) 24
+     Y, way out, lock ('SU3 x SU2', 3.0) 6
+     Y, way out, lock ('SU3 x SU3', 3.0) 2
+     Y, way out, lock ('SU4 x SU2', 1.667) 2
+     Y, way out, lock ('SU6 x SU2', 2.667) 1
+     net three SO10 10
+     net three SU3 x SU2 248
+     net three SU3 x SU3 7
+     net three SU4 x SU2 61
+     net three SU5 x SU2 4
+     net three SU5 16
+     net three SU6 x SU2 16
+     net three SU6 18
+     places by net doublets 0 11157
+     places by net doublets 1 3211
+     places by net doublets 2 1557
+     places by net doublets 3 523
+     places by net doublets 4 262
+     places by net doublets 5 128
+     places by net doublets 6 71
+     places by net doublets 7 35
+     places by net doublets 8 4
+     places by net doublets 9 1
+     way out SU3 x SU2 248
+     way out SU3 x SU3 5
+     way out SU4 x SU2 10
+     way out SU5 x SU2 4
+     way out SU6 x SU2 3
+(107, 648, 1217, 6, 69) A1+A1+A1+A1+A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 1.667, 0, 144, ('SU2',), 97)]
+(107, 648, 1645, 50, 50) A1+A1+A1+A1+A1+A1+A2+A2 [('SU3 x SU2', 2.667, 0, 292, ('SU2', 'SU2', 'SU2'), 38), ('SU3 x SU2', 2.667, 0, 292, ('SU2', 'SU2', 'SU2'), 79), ('SU3 x SU2', 2.667, 0, 284, ('SU2', 'SU2', 'SU2'), 79)]
+(107, 648, 1764, 27, 78) A1+A1+A1+A1+A1+A2+A2+A2 [('SU3 x SU2', 2.0, 0, 340, ('SU2', 'SU3', 'SU3'), 50)]
+(107, 648, 1764, 50, 50) A1+A1+A1+A1+A1+A2+A2+A2 [('SU3 x SU2', 2.0, 0, 388, ('SU2', 'SU3', 'SU3'), 38), ('SU3 x SU2', 2.0, 0, 388, ('SU2', 'SU3', 'SU3'), 55)]
+(78, 243, 48, 9, 53) A1+A1+A1+A1+A2+A2+A5 [('SU3 x SU2', 2.667, 0, 160, ('SU6',), 105)]
+(78, 48, 996, 50, 50) A1+A1+A1+A2+A2+A5 [('SU3 x SU3', 3.0, 0, 222, ('SU6',), 69), ('SU3 x SU3', 3.0, 0, 222, ('SU6',), 65), ('SU3 x SU3', 3.0, 0, 222, ('SU6',), 69)]
+(78, 48, 1128, 17, 74) A1+A1+A1+A1+A2+A5+D3 [('SU4 x SU2', 1.667, 1, 368, ('SU2', 'SU6'), 115)]
+(107, 125, 1128, 17, 74) A1+A1+A1+A1+A1+A2+D3+D3 [('SU3 x SU2', 2.667, 0, 268, ('SU2', 'SU4'), 105)]
+(107, 217, 1217, 9, 45) A1+A1+A1+A1+A2+A5+D3 [('SU3 x SU2', 2.667, 0, 172, ('SU6',), 95)]
+(107, 973, 48, 39, 42) A1+A1+A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 2.667, 0, 124, ('SU6',), 112)]
+(107, 48, 1217, 14, 86) A1+A1+A1+A2+A5+A5 [('SU3 x SU2', 1.667, 0, 96, ('SU2',), 163), ('SU3 x SU2', 2.667, 0, 196, ('SU6',), 118)]
+(107, 48, 1217, 17, 20) A1+A1+A1+A2+A5+A5 [('SU6 x SU2', 2.667, 0, 184, ('SU6',), 142)]
+(107, 48, 1217, 17, 47) A1+A1+A1+A2+A5+A5 [('SU3 x SU2', 1.667, 0, 192, ('SU2',), 163)]
+(107, 48, 1217, 30, 57) A1+A1+A1+A2+A5+A5 [('SU3 x SU2', 1.667, 0, 72, ('SU2',), 163)]
+(107, 109, 454, 15, 26) A1+A1+A1+A2+A4+D3 [('SU3 x SU2', 2.667, 0, 248, ('SU2', 'SU4'), 77)]
+(107, 109, 1192, 18, 68) A1+A1+A1+A1+A1+A2+D3+D3 [('SU3 x SU2', 2.667, 0, 172, ('SU2', 'SU4'), 105), ('SU3 x SU2', 2.667, 0, 220, ('SU2', 'SU4'), 73)]
+(107, 109, 1192, 40, 41) A1+A1+A1+A1+A1+A2+D3+D3 [('SU4 x SU2', 1.667, 0, 336, ('SU2', 'SU2', 'SU4'), 96)]
+(243, 109, 211, 40, 59) A1+A1+A1+A1+A2+A2+D3 [('SU3 x SU2', 2.667, 0, 152, ('SU2', 'SU4'), 93)]
+(243, 109, 493, 1, 11) A1+A1+A1+A1+A1+A2+A4+D3 [('SU3 x SU2', 2.667, 0, 212, ('SU2', 'SU4'), 87)]
+(243, 109, 1073, 28, 73) A1+A1+A1+A2+A4+D3 [('SU3 x SU2', 2.667, 0, 224, ('SU2', 'SU4'), 97)]
+(107, 138, 1722, 28, 38) A1+A1+A1+A1+A2+A2+D3 [('SU3 x SU2', 2.667, 0, 240, ('SU2', 'SU4'), 71)]
+(64, 48, 183, 5, 79) A1+A1+A1+A2+A5+D3 [('SU3 x SU2', 2.667, 0, 172, ('SU6',), 95)]
+(64, 48, 664, 29, 48) A1+A1+A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 1.667, 0, 144, ('SU2',), 99)]
+(64, 48, 1248, 2, 67) A1+A1+A1+A1+A1+A2+A2+A5 [('SU3 x SU2', 3.0, 0, 246, ('SU2', 'SU6'), 89)]
+(64, 48, 1452, 2, 67) A1+A1+A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 3.0, 0, 78, ('SU6',), 87)]
+(64, 48, 1687, 2, 25) A1+A1+A1+A1+A1+A1+A2+A2+A5 [('SU3 x SU3', 3.0, 1, 222, ('SU6',), 61), ('SU3 x SU3', 3.0, 0, 222, ('SU6',), 65), ('SU3 x SU3', 3.0, 0, 222, ('SU6',), 63)]
+(64, 48, 1705, 2, 25) A1+A1+A1+A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 2.667, 0, 356, ('SU2', 'SU2', 'SU2', 'SU2'), 0)]
+(1688, 48, 1452, 8, 4) A1+A1+A1+A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 1.667, 0, 480, ('SU2', 'SU2', 'SU2', 'SU2'), 64)]
+(1688, 48, 1705, 2, 25) A1+A1+A1+A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 1.667, 0, 552, ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU6'), 0)]
+(327, 1664, 1254, 11, 1) A1+A1+A1+A1+A1+A1+A2+A2+A2 [('SU3 x SU2', 3.0, 0, 258, ('SU3', 'SU3'), 26), ('SU3 x SU2', 2.0, 0, 398, ('SU2', 'SU3', 'SU3'), 26)]
+(1309, 48, 229, 8, 54) A1+A1+A1+A1+A1+A2+A2+A5 [('SU3 x SU2', 3.0, 0, 150, ('SU6',), 89), ('SU3 x SU2', 3.0, 0, 150, ('SU6',), 89)]
+(231, 48, 1192, 8, 43) A1+A1+A1+A1+A1+A2+A5+D3 [('SU3 x SU2', 1.667, 0, 96, ('SU2',), 64)]
+(1238, 125, 1430, 8, 4) A1+A1+A1+A1+A1+A1+A1+A2+D3 [('SU3 x SU2', 2.667, 0, 272, ('SU2', 'SU2', 'SU2'), 54)]
+(64, 125, 1515, 19, 18) A1+A1+A1+A1+A1+A2+D3 [('SU3 x SU2', 2.667, 0, 272, ('SU2', 'SU2', 'SU2'), 65), ('SU3 x SU2', 2.667, 0, 264, ('SU2', 'SU2', 'SU2'), 73)]
+(1688, 125, 1394, 5, 7) A1+A1+A1+A1+A1+A1+A1+A1+A2+D3 [('SU3 x SU2', 1.667, 0, 396, ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU4'), 0), ('SU3 x SU2', 1.667, 0, 324, ('SU2', 'SU2', 'SU2', 'SU2'), 48)]
+(1688, 125, 1582, 11, 51) A1+A1+A1+A1+A1+A1+A2+A2+D3 [('SU3 x SU2', 2.667, 0, 428, ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU4'), 16)]
+(1688, 125, 1684, 5, 37) A1+A1+A1+A1+A1+A1+A1+A2+D3 [('SU3 x SU2', 2.667, 0, 272, ('SU2', 'SU2', 'SU2'), 54)]
+(1688, 125, 1684, 11, 51) A1+A1+A1+A1+A1+A1+A1+A2+D3 [('SU3 x SU2', 2.667, 0, 284, ('SU2', 'SU2', 'SU2'), 58)]
+(327, 48, 496, 32, 43) A1+A1+A2+A2+A5 [('SU3 x SU2', 3.0, 0, 114, ('SU6',), 76), ('SU3 x SU2', 3.0, 0, 114, ('SU6',), 72)]
+(327, 48, 1009, 16, 79) A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 3.0, 0, 186, ('SU6',), 74)]
+(327, 48, 1123, 19, 15) A1+A1+A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 1.667, 0, 144, ('SU2',), 99)]
+(327, 48, 1212, 19, 28) A1+A1+A1+A1+A2+A5+D3 [('SU3 x SU2', 1.667, 0, 96, ('SU2',), 113)]
+(327, 48, 1371, 5, 21) A1+A1+A1+A1+A2+A5 [('SU3 x SU2', 2.0, 0, 586, ('SU2', 'SU2', 'SU6'), 71)]
+(231, 125, 625, 8, 4) A1+A1+A1+A1+A1+A1+A2+A2+D3 [('SU3 x SU2', 2.667, 0, 428, ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU4'), 16)]
+(231, 125, 1302, 8, 4) A1+A1+A1+A1+A1+A1+A1+A2+D3 [('SU3 x SU2', 2.667, 0, 284, ('SU2', 'SU2', 'SU2'), 58)]
+(64, 1249, 623, 3, 20) A1+A1+A1+A1+A1+A1+A1+A2+D3 [('SU3 x SU2', 2.667, 0, 296, ('SU2', 'SU2', 'SU2', 'SU2', 'SU2'), 0)]
+(1341, 1657, 623, 9, 71) A1+A1+A1+A1+A1+A1+A2+A2+D3 [('SU3 x SU2', 2.667, 0, 308, ('SU2', 'SU2', 'SU2', 'SU2', 'SU4'), 18)]
+(1688, 1688, 708, 50, 50) A1+A1+A1+A2+A2+A2 [('SU3 x SU2', 2.333, 0, 322, ('SU2', 'SU2', 'SU3'), 42)]
+(97, 327, 399, 17, 47) A1+A1+A2+A2+D3 [('SU3 x SU2', 2.333, 0, 216, ('SU3', 'SU4'), 63)]
+(119, 673, 967, 17, 20) A1+A1+A1+A1+A1+A1+A2+A2 [('SU3 x SU2', 2.667, 0, 244, ('SU2', 'SU2', 'SU2'), 41), ('SU3 x SU2', 2.667, 0, 268, ('SU2', 'SU2', 'SU2'), 33), ('SU3 x SU2', 2.333, 0, 270, ('SU2', 'SU2', 'SU3'), 58)]
+(327, 259, 541, 6, 6) A1+A1+A1+A2+D4+D4 [('SU3 x SU2', 1.667, 0, 376, ('SO8', 'SU2', 'SU2'), 46), ('SU3 x SU2', 1.667, 0, 376, ('SO8', 'SU2', 'SU2'), 46)]
+
+## whole blocks: hands
+block, by norm of the highest weight: (fermions, scalars) of one hand, of the other
+5 SO10 ((1.0, ((15, 3),)), (1.25, ((3, 3),)))
+5 SO10 ((1.0, ((17, 3),)), (1.25, ((3, 3),)))
+1 SU5 ((0.8, ((4, 3), (1, 3))), (1.2, ((5, 0), (2, 0))))
+2 SU5 ((0.8, ((4, 5), (1, 4))), (1.2, ((5, 1), (2, 0))))
+1 SU5 ((0.8, ((4, 5), (1, 5))), (1.2, ((5, 0), (2, 0))))
+2 SU5 ((0.8, ((5, 4), (2, 3))), (1.2, ((5, 1), (2, 0))))
+1 SU5 ((0.8, ((5, 5), (2, 4))), (1.2, ((5, 1), (2, 0))))
+3 SU5 ((0.8, ((5, 5), (2, 5))), (1.2, ((5, 0), (2, 0))))
+2 SU5 ((0.8, ((6, 7), (3, 7))), (1.2, ((5, 0), (2, 0))))
+1 SU5 ((0.8, ((7, 7), (4, 6))), (1.2, ((5, 1), (2, 0))))
+1 SU5 ((0.8, ((7, 9), (4, 8))), (1.2, ((6, 1), (3, 0))))
+1 SU5 ((0.8, ((8, 9), (5, 8))), (1.2, ((5, 1), (2, 0))))
+1 SU5 ((0.8, ((8, 9), (5, 9))), (1.2, ((5, 0), (2, 0))))
+1 SU6 ((0.833, ((10, 8), (4, 2))), (1.333, ((4, 3), (1, 0))), (1.5, ((2, 0),)))
+3 SU6 ((0.833, ((12, 12),)), (1.333, ((6, 3),)), (1.5, ((2, 0),)))
+1 SU6 ((0.833, ((6, 2), (4, 0))), (1.333, ((1, 0),)), (1.5, ((2, 0),)))
+1 SU6 ((0.833, ((6, 2), (6, 2))), (1.333, ((1, 1), (1, 0))), (1.5, ((2, 0),)))
+8 SU6 ((0.833, ((6, 6),)), (1.333, ((3, 0),)), (1.5, ((2, 0),)))
+1 SU6 ((0.833, ((6, 6),)), (1.333, ((3, 1),)), (1.5, ((2, 0),)))
+5 SU6 ((0.833, ((6, 8), (0, 2))), (1.333, ((4, 3), (1, 0))), (1.5, ((2, 0),)))
+1 SU6 ((0.833, ((7, 8), (1, 2))), (1.333, ((4, 3), (1, 0))), (1.5, ((2, 0),)))
+2 SU6 ((0.833, ((8, 6), (2, 0))), (1.333, ((3, 1),)), (1.5, ((2, 0),)))
+6 SU6 ((0.833, ((8, 8), (2, 2))), (1.333, ((4, 3), (1, 0))), (1.5, ((2, 0),)))
+1 SU6 ((0.833, ((8, 8),)), (1.333, ((4, 1),)), (1.5, ((2, 0),)))
+
+## closed places: what the scalars leave (sizes of the root systems: 20 SU5, 30 SU6, 40 SO10, 12 SU4)
+20 SO10 leaves (40, 40) if charges need not add to zero (6, 2) odd breakers False with them (40, 40)
+4 SU3 x SU3 leaves (6, 6) if charges need not add to zero (6, 2) odd breakers False with them (6, 2)
+30 SU4 x SU2 leaves (12, 2) if charges need not add to zero (6, 2) odd breakers False with them (12, 2)
+66 SU4 x SU2 leaves (12, 2) if charges need not add to zero (6, 2) odd breakers True with them (6, 2)
+5 SU5 leaves (20, 20) if charges need not add to zero (20, 20) odd breakers False with them (20, 20)
+3 SU5 leaves (20, 20) if charges need not add to zero (20, 20) odd breakers True with them (6, 2)
+8 SU5 leaves (20, 20) if charges need not add to zero (6, 2) odd breakers False with them (20, 20)
+7 SU6 x SU2 leaves (30, 2) if charges need not add to zero (6, 2) odd breakers False with them (30, 2)
+12 SU6 x SU2 leaves (30, 2) if charges need not add to zero (6, 2) odd breakers True with them (6, 2)
+5 SU6 leaves (20, 20) if charges need not add to zero (6, 2) odd breakers False with them (20, 20)
+8 SU6 leaves (20, 20) if charges need not add to zero (6, 2) odd breakers True with them (20, 20)
+8 SU6 leaves (30, 30) if charges need not add to zero (20, 20) odd breakers True with them (20, 20)
+3 SU6 leaves (30, 30) if charges need not add to zero (6, 2) odd breakers True with them (20, 20)
+{'SU5': ((107, 27, 48, 3, 47), 'A1+A1+A1+A2+A4+A5'), 'SU6 x SU2': ((78, 36, 48, 50, 50), 'A1+A1+A2+A4+A5'), 'SU6': ((78, 36, 48, 50, 50), 'A1+A1+A2+A4+A5'), 'SU4 x SU2': ((78, 48, 1128, 17, 74), 'A1+A1+A1+A1+A2+A5+D3'), 'SO10': ((327, 3, 1, 29, 48), 'A1+A2+D5+D5'), 'SU3 x SU3': ((1688, 1688, 1213, 14, 14), 'A1+A1+A1+A1+A2+A2+D3')}
+
+## verdict
+(107, 648, 1217, 6, 69) SU3 x SU2 1.667 144 ('SU2',) | fields of the way out 97 | first -0.0169 -0.0125 -0.0169 | charged minus neutral -0.0044 | twins, third best {'Q': -4.0, 'u': -0.0, 'L': 0.0, 'e': -0.0} | odd 0.0007 | Q born in [0, 10, 10, 10, 10]
+(107, 648, 1645, 50, 50) SU3 x SU2 2.667 292 ('SU2', 'SU2', 'SU2') | fields of the way out 38 | first -0.0127 -0.0127 -0.0127 | charged minus neutral -0.0 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0401 | Q born in [0, 0, 10, 10, 10]
+(107, 648, 1645, 50, 50) SU3 x SU2 2.667 292 ('SU2', 'SU2', 'SU2') | fields of the way out 79 | first -0.0127 -0.0127 -0.0126 | charged minus neutral 0.0001 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0401 | Q born in [0, 10, 10, 10]
+(107, 648, 1645, 50, 50) SU3 x SU2 2.667 284 ('SU2', 'SU2', 'SU2') | fields of the way out 79 | first -0.0127 -0.0127 -0.0126 | charged minus neutral 0.0001 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0401 | Q born in [0, 10, 10, 10]
+(107, 648, 1764, 27, 78) SU3 x SU2 2.0 340 ('SU2', 'SU3', 'SU3') | fields of the way out 50 | first -0.0169 -0.0056 -0.0169 | charged minus neutral -0.0113 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.007 | Q born in [0, 0, 10, 10, 10]
+(107, 648, 1764, 50, 50) SU3 x SU2 2.0 388 ('SU2', 'SU3', 'SU3') | fields of the way out 38 | first -0.0169 -0.003 -0.0169 | charged minus neutral -0.0139 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0359 | Q born in [0, 0, 10, 10, 10]
+(107, 648, 1764, 50, 50) SU3 x SU2 2.0 388 ('SU2', 'SU3', 'SU3') | fields of the way out 55 | first -0.0169 -0.0169 -0.0169 | charged minus neutral -0.0 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0359 | Q born in [3, 6, 6]
+(78, 243, 48, 9, 53) SU3 x SU2 2.667 160 ('SU6',) | fields of the way out 105 | first -0.0278 -0.0202 -0.0278 | charged minus neutral -0.0076 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0183 | Q born in [0, 10, 10, 10, 10]
+(78, 48, 996, 50, 50) SU3 x SU3 3.0 222 ('SU6',) | fields of the way out 69 | first -0.0368 -0.0169 -0.0368 | charged minus neutral -0.02 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0232 | Q born in [8, 8, 8]
+(78, 48, 996, 50, 50) SU3 x SU3 3.0 222 ('SU6',) | fields of the way out 69 | first -0.0368 -0.0014 -0.0368 | charged minus neutral -0.0354 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0232 | Q born in [8, 8, 8]
+(78, 48, 1128, 17, 74) SU4 x SU2 1.667 368 ('SU2', 'SU6') | fields of the way out 115 | first -0.0253 -0.0253 -0.0236 | charged minus neutral 0.0017 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0422 | Q born in [7, 7, 9]
+(107, 125, 1128, 17, 74) SU3 x SU2 2.667 268 ('SU2', 'SU4') | fields of the way out 105 | first -0.0223 -0.0169 -0.0223 | charged minus neutral -0.0055 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0077 | Q born in [0, 8, 8, 8]
+(107, 217, 1217, 9, 45) SU3 x SU2 2.667 172 ('SU6',) | fields of the way out 95 | first -0.0261 -0.0169 -0.0261 | charged minus neutral -0.0092 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0028 | Q born in [0, 8, 10, 10]
+(107, 973, 48, 39, 42) SU3 x SU2 2.667 124 ('SU6',) | fields of the way out 112 | first -0.0169 -0.0169 -0.0153 | charged minus neutral 0.0016 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0056 | Q born in [0, 8, 10, 10]
+(107, 48, 1217, 14, 86) SU3 x SU2 2.667 196 ('SU6',) | fields of the way out 118 | first -0.0155 -0.0113 -0.0155 | charged minus neutral -0.0043 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0021 | Q born in [0, 8, 10, 10]
+(107, 48, 1217, 17, 20) SU6 x SU2 2.667 184 ('SU6',) | fields of the way out 142 | first -0.0212 -0.0212 -0.0201 | charged minus neutral 0.0012 | twins, third best {'Q': 99.0, 'u': -1.3, 'L': 99.0, 'e': 8.0} | odd -0.0197 | Q born in [1, 9, 9]
+(107, 109, 454, 15, 26) SU3 x SU2 2.667 248 ('SU2', 'SU4') | fields of the way out 77 | first -0.0253 -0.0127 -0.0253 | charged minus neutral -0.0127 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0176 | Q born in [0, 8, 10, 10]
+(107, 109, 1192, 18, 68) SU3 x SU2 2.667 172 ('SU2', 'SU4') | fields of the way out 105 | first -0.0141 -0.0084 -0.0141 | charged minus neutral -0.0056 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0091 | Q born in [0, 8, 10, 10]
+(107, 109, 1192, 18, 68) SU3 x SU2 2.667 220 ('SU2', 'SU4') | fields of the way out 73 | first -0.0141 -0.0084 -0.0141 | charged minus neutral -0.0056 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0091 | Q born in [0, 8, 10, 10]
+(107, 109, 1192, 40, 41) SU4 x SU2 1.667 336 ('SU2', 'SU2', 'SU4') | fields of the way out 96 | first -0.0169 -0.0169 -0.016 | charged minus neutral 0.0008 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0063 | Q born in [3, 3, 7]
+(243, 109, 211, 40, 59) SU3 x SU2 2.667 152 ('SU2', 'SU4') | fields of the way out 93 | first -0.0183 -0.0127 -0.0183 | charged minus neutral -0.0057 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0303 | Q born in [0, 10, 10, 10]
+(243, 109, 493, 1, 11) SU3 x SU2 2.667 212 ('SU2', 'SU4') | fields of the way out 87 | first -0.0307 -0.0273 -0.0304 | charged minus neutral -0.0031 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0331 | Q born in [0, 10, 10, 10, 10]
+(243, 109, 1073, 28, 73) SU3 x SU2 2.667 224 ('SU2', 'SU4') | fields of the way out 97 | first -0.0253 -0.0127 -0.0253 | charged minus neutral -0.0127 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0345 | Q born in [0, 8, 10, 10]
+(107, 138, 1722, 28, 38) SU3 x SU2 2.667 240 ('SU2', 'SU4') | fields of the way out 71 | first -0.0198 -0.0127 -0.0198 | charged minus neutral -0.0071 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0401 | Q born in [0, 8, 10, 10]
+(64, 48, 183, 5, 79) SU3 x SU2 2.667 172 ('SU6',) | fields of the way out 95 | first -0.0304 -0.0169 -0.0304 | charged minus neutral -0.0135 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0042 | Q born in [0, 0, 8, 8]
+(64, 48, 664, 29, 48) SU3 x SU2 1.667 144 ('SU2',) | fields of the way out 99 | first -0.0169 -0.0113 -0.0169 | charged minus neutral -0.0056 | twins, third best {'Q': -4.0, 'u': 0.0, 'L': -0.0, 'e': 0.0} | odd 0.0007 | Q born in [0, 0, 8, 8, 8]
+(64, 48, 1248, 2, 67) SU3 x SU2 3.0 246 ('SU2', 'SU6') | fields of the way out 89 | first -0.0169 -0.0115 -0.0169 | charged minus neutral -0.0054 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0049 | Q born in [8, 10, 10]
+(64, 48, 1452, 2, 67) SU3 x SU2 3.0 78 ('SU6',) | fields of the way out 87 | first -0.0169 -0.013 -0.0169 | charged minus neutral -0.0039 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0134 | Q born in [6, 6, 8]
+(64, 48, 1687, 2, 25) SU3 x SU3 3.0 222 ('SU6',) | fields of the way out 61 | first -0.0326 -0.0169 -0.0326 | charged minus neutral -0.0157 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0373 | Q born in [6, 10, 10]
+(64, 48, 1687, 2, 25) SU3 x SU3 3.0 222 ('SU6',) | fields of the way out 65 | first -0.0326 -0.0035 -0.0326 | charged minus neutral -0.0291 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0373 | Q born in [6, 10, 10]
+(64, 48, 1687, 2, 25) SU3 x SU3 3.0 222 ('SU6',) | fields of the way out 63 | first -0.0326 -0.012 -0.0326 | charged minus neutral -0.0206 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0373 | Q born in [6, 10, 10]
+(64, 48, 1705, 2, 25) SU3 x SU2 2.667 356 ('SU2', 'SU2', 'SU2', 'SU2') | fields of the way out 0 | first -0.0169 -0.0084 -0.0169 | charged minus neutral -0.0084 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0035 | Q born in [6, 6, 8]
+(1688, 48, 1452, 8, 4) SU3 x SU2 1.667 480 ('SU2', 'SU2', 'SU2', 'SU2') | fields of the way out 64 | first -0.0466 -0.0084 -0.0466 | charged minus neutral -0.0382 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.045 | Q born in [0, 0, 8, 8]
+(1688, 48, 1705, 2, 25) SU3 x SU2 1.667 552 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU6') | fields of the way out 0 | first -0.0327 -0.0084 -0.0327 | charged minus neutral -0.0243 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.038 | Q born in [0, 0, 8, 8]
+(327, 1664, 1254, 11, 1) SU3 x SU2 3.0 258 ('SU3', 'SU3') | fields of the way out 26 | first -0.0169 0.0023 -0.0169 | charged minus neutral -0.0192 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0148 | Q born in [8, 9, 10]
+(327, 1664, 1254, 11, 1) SU3 x SU2 2.0 398 ('SU2', 'SU3', 'SU3') | fields of the way out 26 | first -0.0169 0.0 -0.0169 | charged minus neutral -0.0169 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0148 | Q born in [8, 9, 10]
+(1309, 48, 229, 8, 54) SU3 x SU2 3.0 150 ('SU6',) | fields of the way out 89 | first -0.0267 -0.0138 -0.0267 | charged minus neutral -0.0129 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0106 | Q born in [8, 10, 10]
+(1238, 125, 1430, 8, 4) SU3 x SU2 2.667 272 ('SU2', 'SU2', 'SU2') | fields of the way out 54 | first -0.0228 -0.0084 -0.0228 | charged minus neutral -0.0144 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0218 | Q born in [0, 0, 8, 8]
+(64, 125, 1515, 19, 18) SU3 x SU2 2.667 272 ('SU2', 'SU2', 'SU2') | fields of the way out 65 | first -0.0194 -0.0169 -0.0194 | charged minus neutral -0.0025 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0028 | Q born in [0, 0, 0, 8, 8]
+(64, 125, 1515, 19, 18) SU3 x SU2 2.667 264 ('SU2', 'SU2', 'SU2') | fields of the way out 73 | first -0.0194 -0.0124 -0.0194 | charged minus neutral -0.0069 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0028 | Q born in [0, 0, 0, 8, 8]
+(1688, 125, 1394, 5, 7) SU3 x SU2 1.667 396 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU4') | fields of the way out 0 | first -0.0225 -0.0149 -0.0225 | charged minus neutral -0.0076 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0296 | Q born in [0, 0, 8, 8]
+(1688, 125, 1394, 5, 7) SU3 x SU2 1.667 324 ('SU2', 'SU2', 'SU2', 'SU2') | fields of the way out 48 | first -0.0225 -0.0141 -0.0225 | charged minus neutral -0.0084 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0296 | Q born in [0, 0, 8, 8]
+(1688, 125, 1582, 11, 51) SU3 x SU2 2.667 428 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU4') | fields of the way out 16 | first -0.0262 -0.0084 -0.0262 | charged minus neutral -0.0178 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0148 | Q born in [0, 0, 8, 8]
+(1688, 125, 1684, 5, 37) SU3 x SU2 2.667 272 ('SU2', 'SU2', 'SU2') | fields of the way out 54 | first -0.0228 -0.0084 -0.0228 | charged minus neutral -0.0144 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0218 | Q born in [0, 0, 8, 8]
+(1688, 125, 1684, 11, 51) SU3 x SU2 2.667 284 ('SU2', 'SU2', 'SU2') | fields of the way out 58 | first -0.0267 -0.0169 -0.0267 | charged minus neutral -0.0099 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0113 | Q born in [0, 0, 8, 8]
+(327, 48, 496, 32, 43) SU3 x SU2 3.0 114 ('SU6',) | fields of the way out 76 | first -0.0253 -0.0253 -0.0236 | charged minus neutral 0.0017 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0155 | Q born in [0, 0, 8, 8]
+(327, 48, 1009, 16, 79) SU3 x SU2 3.0 186 ('SU6',) | fields of the way out 74 | first -0.0213 -0.0113 -0.0213 | charged minus neutral -0.01 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd 0.0042 | Q born in [0, 0, 8, 8]
+(327, 48, 1123, 19, 15) SU3 x SU2 1.667 144 ('SU2',) | fields of the way out 99 | first -0.0169 -0.0113 -0.0169 | charged minus neutral -0.0056 | twins, third best {'Q': -4.0, 'u': 0.0, 'L': -0.0, 'e': 0.0} | odd 0.0007 | Q born in [0, 8, 8, 8, 8]
+(327, 48, 1212, 19, 28) SU3 x SU2 1.667 96 ('SU2',) | fields of the way out 113 | first -0.0194 -0.013 -0.0194 | charged minus neutral -0.0064 | twins, third best {'Q': -4.0, 'u': -2.0, 'L': 4.7, 'e': -2.0} | odd 0.0056 | Q born in [0, 6, 8, 10]
+(327, 48, 1371, 5, 21) SU3 x SU2 2.0 586 ('SU2', 'SU2', 'SU6') | fields of the way out 71 | first -0.0338 -0.016 -0.0338 | charged minus neutral -0.0178 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0324 | Q born in [1, 3, 7]
+(231, 125, 625, 8, 4) SU3 x SU2 2.667 428 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU4') | fields of the way out 16 | first -0.0262 -0.0084 -0.0262 | charged minus neutral -0.0178 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0148 | Q born in [0, 0, 8, 8]
+(231, 125, 1302, 8, 4) SU3 x SU2 2.667 284 ('SU2', 'SU2', 'SU2') | fields of the way out 58 | first -0.0267 -0.0169 -0.0267 | charged minus neutral -0.0099 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0113 | Q born in [0, 0, 8, 8]
+(64, 1249, 623, 3, 20) SU3 x SU2 2.667 296 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2') | fields of the way out 0 | first -0.0169 -0.0084 -0.0169 | charged minus neutral -0.0084 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0106 | Q born in [0, 0, 0, 8]
+(1341, 1657, 623, 9, 71) SU3 x SU2 2.667 308 ('SU2', 'SU2', 'SU2', 'SU2', 'SU4') | fields of the way out 18 | first -0.015 -0.0084 -0.015 | charged minus neutral -0.0065 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0084 | Q born in [0, 0, 0, 8]
+(1688, 1688, 708, 50, 50) SU3 x SU2 2.333 322 ('SU2', 'SU2', 'SU3') | fields of the way out 42 | first -0.0137 -0.0127 -0.0137 | charged minus neutral -0.0011 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0169 | Q born in [0, 0, 8, 8, 8]
+(97, 327, 399, 17, 47) SU3 x SU2 2.333 216 ('SU3', 'SU4') | fields of the way out 63 | first -0.0137 -0.0127 -0.0137 | charged minus neutral -0.0011 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0232 | Q born in [0, 0, 8, 8, 8]
+(119, 673, 967, 17, 20) SU3 x SU2 2.667 244 ('SU2', 'SU2', 'SU2') | fields of the way out 41 | first -0.0148 -0.0127 -0.0148 | charged minus neutral -0.0021 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0148 | Q born in [0, 0, 8, 8, 8]
+(119, 673, 967, 17, 20) SU3 x SU2 2.667 268 ('SU2', 'SU2', 'SU2') | fields of the way out 33 | first -0.0148 -0.0127 -0.0148 | charged minus neutral -0.0021 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0148 | Q born in [0, 0, 8, 8, 8]
+(119, 673, 967, 17, 20) SU3 x SU2 2.333 270 ('SU2', 'SU2', 'SU3') | fields of the way out 58 | first -0.0148 -0.0148 -0.0144 | charged minus neutral 0.0004 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0148 | Q born in [0, 0, 8, 8, 8]
+(327, 259, 541, 6, 6) SU3 x SU2 1.667 376 ('SO8', 'SU2', 'SU2') | fields of the way out 46 | first -0.0169 -0.0053 -0.0169 | charged minus neutral -0.0116 | twins, third best {'Q': 99.0, 'u': 99.0, 'L': 99.0, 'e': 99.0} | odd -0.0619 | Q born in [1, 8, 10]
+spectra 51 with one reading neutral first 7 with twins >= 0 43
+    64 readings
+    55 ('both', False)
+    9 ('both', True)
+    170 ('dealt at random, neutral first', False)
+    22 ('dealt at random, neutral first', True)
+    55 ('neutral first by the rule', False)
+    9 ('neutral first by the rule', True)
+    5 ('twins without the trace', '-4 to 0')
+    4 ('twins without the trace', 'below -4')
+    55 ('twins without the trace', 'positive')
+
+## final 1
+(107, 648, 1217, 6, 69) SU3 x SU2 1.667 144 ('SU2',) | odd, lowest [(0.0007, 'ours'), (0.0134, 'ours'), (0.0197, 'ours')] lowest of ours (0.0007, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (3, -0.0), (0.0, 0.0, 0.0, 1.0): (3, -4.0), (0.0, 1.0, 0.0, -0.667): (3, -4.0), (0.0, 1.0, 0.0, 0.333): (3, 0.0), (0.0, 0.0, 1.0, -0.5): (3, -2.0)}
+(107, 648, 1645, 50, 50) SU3 x SU2 2.667 292 ('SU2', 'SU2', 'SU2') | odd, lowest [(-0.0401, 'ours'), (-0.0232, 'neutral'), (-0.019, 'ours')] lowest of ours (-0.0401, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 0.5): (16, -1.3), (1.0, 0.0, 1.0, 0.167): (2, -3.0), (0.0, 0.0, 0.0, 1.0): (4, -7.0), (0.0, 1.0, 0.0, 0.333): (6, 1.3), (0.0, 0.0, 1.0, -0.5): (4, -1.3)}
+(107, 648, 1645, 50, 50) SU3 x SU2 2.667 292 ('SU2', 'SU2', 'SU2') | odd, lowest [(-0.0401, 'ours'), (-0.0232, 'neutral'), (-0.0232, 'ours')] lowest of ours (-0.0401, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (2, -3.0), (0.0, 0.0, 0.0, 1.0): (3, -6.7), (0.0, 1.0, 0.0, -0.667): (3, 1.3), (0.0, 0.0, 1.0, -0.5): (2, -1.7), (0.0, 1.0, 0.0, 0.333): (3, 5.0)}
+(107, 648, 1645, 50, 50) SU3 x SU2 2.667 284 ('SU2', 'SU2', 'SU2') | odd, lowest [(-0.0401, 'neutral'), (-0.0401, 'ours'), (-0.0232, 'ours')] lowest of ours (-0.0401, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (2, -3.0), (0.0, 0.0, 0.0, 1.0): (3, -6.7), (0.0, 1.0, 0.0, -0.667): (3, 1.3), (0.0, 0.0, 1.0, -0.5): (2, -1.7), (0.0, 1.0, 0.0, 0.333): (3, 5.0)}
+(107, 648, 1764, 27, 78) SU3 x SU2 2.0 340 ('SU2', 'SU3', 'SU3') | odd, lowest [(-0.007, 'neutral'), (-0.007, 'ours'), (-0.0063, 'neutral')] lowest of ours (-0.007, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 0.5): (4, -2.3), (1.0, 0.0, 1.0, 0.167): (1, 5.7), (0.0, 0.0, 1.0, -0.5): (1, 4.3), (0.0, 1.0, 0.0, -0.167): (4, -4.7)}
+(107, 648, 1764, 50, 50) SU3 x SU2 2.0 388 ('SU2', 'SU3', 'SU3') | odd, lowest [(-0.0359, 'neutral'), (-0.0359, 'ours'), (-0.0274, 'neutral')] lowest of ours (-0.0359, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 0.5): (4, 5.0), (1.0, 0.0, 1.0, 0.167): (1, 1.0), (0.0, 0.0, 1.0, -0.5): (1, 2.0), (0.0, 1.0, 0.0, -0.167): (4, -2.0)}
+(107, 648, 1764, 50, 50) SU3 x SU2 2.0 388 ('SU2', 'SU3', 'SU3') | odd, lowest [(-0.0359, 'ours'), (-0.0274, 'neutral'), (0.0028, 'neutral')] lowest of ours (-0.0359, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (1, 2.3), (0.0, 1.0, 0.0, -0.667): (1, 1.0), (0.0, 0.0, 0.0, -0.5): (4, 5.0), (0.0, 0.0, 0.0, 1.0): (1, -0.3), (1.0, 0.0, 0.0, 0.167): (4, -2.0)}
+(78, 243, 48, 9, 53) SU3 x SU2 2.667 160 ('SU6',) | odd, lowest [(-0.0183, 'neutral'), (-0.0183, 'ours'), (-0.0176, 'neutral')] lowest of ours (-0.0183, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (1, -0.0), (0.0, 0.0, 0.0, 1.0): (3, -14.0), (0.0, 1.0, 0.0, -0.667): (3, 2.0), (0.0, 0.0, 1.0, -0.5): (1, 7.3), (0.0, 1.0, 0.0, 0.333): (3, -0.0)}
+(78, 48, 996, 50, 50) SU3 x SU3 3.0 222 ('SU6',) | odd, lowest [(0.0232, 'neutral'), (0.0338, 'neutral'), (0.0359, 'neutral')] lowest of ours (0.0485, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 0.0, -0.333): (1, 12.0), (0.0, 0.0, 0.0, -1.0): (1, 12.0), (0.0, 0.0, 1.0, 0.5): (1, 24.0), (1.0, 0.0, 0.0, 0.667): (1, -4.0), (0.0, 1.0, 1.0, -0.167): (1, 12.0)}
+(78, 48, 996, 50, 50) SU3 x SU3 3.0 222 ('SU6',) | odd, lowest [(0.0232, 'neutral'), (0.0338, 'neutral'), (0.0359, 'neutral')] lowest of ours (0.0485, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 1.0, 0.5): (1, 12.0), (0.0, 0.0, 0.0, -1.0): (1, -3.3), (1.0, 0.0, 0.0, 0.667): (1, 12.0), (1.0, 0.0, 0.0, -0.333): (1, 24.0), (0.0, 1.0, 1.0, -0.167): (1, 12.0)}
+(78, 48, 1128, 17, 74) SU4 x SU2 1.667 368 ('SU2', 'SU6') | odd, lowest [(-0.0422, 'ours'), (-0.0091, 'ours'), (0.0183, 'ours')] lowest of ours (-0.0422, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, -0.5): (6, -1.3), (1.0, 0.0, 0.0, 0.167): (6, -6.7)}
+(107, 125, 1128, 17, 74) SU3 x SU2 2.667 268 ('SU2', 'SU4') | odd, lowest [(-0.0077, 'ours'), (0.0091, 'neutral'), (0.0091, 'ours')] lowest of ours (-0.0077, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (1, 12.0), (0.0, 0.0, 0.0, 1.0): (3, -13.3), (0.0, 1.0, 0.0, -0.667): (3, -5.3), (0.0, 1.0, 0.0, 0.333): (3, 5.3), (0.0, 0.0, 1.0, -0.5): (1, 5.3)}
+(107, 217, 1217, 9, 45) SU3 x SU2 2.667 172 ('SU6',) | odd, lowest [(-0.0028, 'neutral'), (-0.0028, 'ours'), (0.0106, 'ours')] lowest of ours (-0.0028, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (2, -7.3), (0.0, 0.0, 0.0, 1.0): (3, -16.0), (0.0, 1.0, 0.0, -0.667): (3, 1.3), (0.0, 0.0, 1.0, -0.5): (2, 9.3), (0.0, 1.0, 0.0, 0.333): (3, 14.7)}
+(107, 973, 48, 39, 42) SU3 x SU2 2.667 124 ('SU6',) | odd, lowest [(-0.0056, 'neutral'), (-0.0056, 'ours'), (0.0014, 'neutral')] lowest of ours (-0.0056, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (1, 5.3), (0.0, 0.0, 0.0, 1.0): (3, -8.0), (0.0, 1.0, 0.0, -0.667): (3, -0.0), (0.0, 1.0, 0.0, 0.333): (3, -0.0), (0.0, 0.0, 1.0, -0.5): (1, 0.0)}
+(107, 48, 1217, 14, 86) SU3 x SU2 1.667 96 ('SU2',) | odd, lowest [(-0.0021, 'ours'), (0.007, 'ours'), (0.0359, 'ours')] lowest of ours (-0.0021, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (3, -0.7), (0.0, 0.0, 0.0, 1.0): (3, -11.3), (0.0, 1.0, 0.0, -0.667): (3, -0.7), (0.0, 0.0, 1.0, -0.5): (3, 4.7), (0.0, 1.0, 0.0, 0.333): (3, 2.0)}
+(107, 48, 1217, 14, 86) SU3 x SU2 2.667 196 ('SU6',) | odd, lowest [(-0.0021, 'neutral'), (-0.0021, 'ours'), (0.007, 'ours')] lowest of ours (-0.0021, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (3, -0.7), (0.0, 0.0, 0.0, 1.0): (3, -11.3), (0.0, 1.0, 0.0, -0.667): (3, -0.7), (0.0, 0.0, 1.0, -0.5): (3, 4.7), (0.0, 1.0, 0.0, 0.333): (3, 2.0)}
+(107, 48, 1217, 17, 20) SU6 x SU2 2.667 184 ('SU6',) | odd, lowest [(-0.0197, 'ours'), (0.0197, 'ours'), (0.0232, 'ours')] lowest of ours (-0.0197, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 0.0, -0.333): (3, -0.0), (1.0, 0.0, 0.0, 0.667): (3, -6.7), (0.0, 0.0, 0.0, -1.0): (3, -5.3)}
+(107, 48, 1217, 17, 47) SU3 x SU2 1.667 192 ('SU2',) | odd, lowest [(0.0035, 'ours'), (0.0183, 'ours'), (0.019, 'ours')] lowest of ours (0.0035, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (3, 4.7), (0.0, 0.0, 0.0, 1.0): (3, -16.7), (0.0, 1.0, 0.0, -0.667): (3, -9.3), (0.0, 0.0, 1.0, -0.5): (3, -0.7), (0.0, 1.0, 0.0, 0.333): (3, 6.0)}
+(107, 48, 1217, 30, 57) SU3 x SU2 1.667 72 ('SU2',) | odd, lowest [(0.0359, 'ours'), (0.0584, 'ours'), (0.0732, 'ours')] lowest of ours (0.0359, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (3, 3.3), (0.0, 0.0, 0.0, 1.0): (3, -16.7), (0.0, 1.0, 0.0, -0.667): (3, -0.7), (0.0, 0.0, 1.0, -0.5): (3, 4.0), (0.0, 1.0, 0.0, 0.333): (3, 9.3)}
+(107, 109, 454, 15, 26) SU3 x SU2 2.667 248 ('SU2', 'SU4') | odd, lowest [(-0.0176, 'neutral'), (-0.0176, 'ours'), (-0.007, 'neutral')] lowest of ours (-0.0176, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (2, 3.7), (0.0, 0.0, 0.0, 1.0): (3, -15.0), (0.0, 1.0, 0.0, -0.667): (3, -2.0), (0.0, 1.0, 0.0, 0.333): (3, 0.7), (0.0, 0.0, 1.0, -0.5): (2, -6.7)}
+(107, 109, 1192, 18, 68) SU3 x SU2 2.667 172 ('SU2', 'SU4') | odd, lowest [(0.0091, 'neutral'), (0.0091, 'ours'), (0.0162, 'ours')] lowest of ours (0.0091, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (1, 5.3), (0.0, 0.0, 0.0, 1.0): (3, -8.0), (0.0, 1.0, 0.0, -0.667): (3, -0.0), (0.0, 1.0, 0.0, 0.333): (3, 2.0), (0.0, 0.0, 1.0, -0.5): (1, 4.0)}
+(107, 109, 1192, 18, 68) SU3 x SU2 2.667 220 ('SU2', 'SU4') | odd, lowest [(0.0091, 'ours'), (0.0162, 'neutral'), (0.0162, 'ours')] lowest of ours (0.0091, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (1, 5.3), (0.0, 0.0, 0.0, 1.0): (3, -8.0), (0.0, 1.0, 0.0, -0.667): (3, -0.0), (0.0, 1.0, 0.0, 0.333): (3, 2.0), (0.0, 0.0, 1.0, -0.5): (1, 4.0)}
+(107, 109, 1192, 40, 41) SU4 x SU2 1.667 336 ('SU2', 'SU2', 'SU4') | odd, lowest [(-0.0063, 'ours'), (-0.0014, 'ours'), (0.0141, 'ours')] lowest of ours (-0.0063, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, -0.5): (6, -1.3), (1.0, 0.0, 0.0, 0.167): (6, -6.7)}
+(243, 109, 211, 40, 59) SU3 x SU2 2.667 152 ('SU2', 'SU4') | odd, lowest [(-0.0303, 'neutral'), (-0.0303, 'ours'), (-0.0014, 'neutral')] lowest of ours (-0.0303, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (2, -0.3), (0.0, 0.0, 0.0, 1.0): (3, -9.3), (0.0, 1.0, 0.0, -0.667): (3, -1.3), (0.0, 0.0, 1.0, -0.5): (2, 3.7), (0.0, 1.0, 0.0, 0.333): (3, 5.0)}
+(243, 109, 493, 1, 11) SU3 x SU2 2.667 212 ('SU2', 'SU4') | odd, lowest [(-0.0331, 'neutral'), (-0.0331, 'ours'), (-0.0134, 'neutral')] lowest of ours (-0.0331, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (1, -0.0), (0.0, 0.0, 0.0, 1.0): (3, -12.7), (0.0, 1.0, 0.0, -0.667): (3, 3.3), (0.0, 0.0, 1.0, -0.5): (1, 3.3), (0.0, 1.0, 0.0, 0.333): (3, 6.7)}
+(243, 109, 1073, 28, 73) SU3 x SU2 2.667 224 ('SU2', 'SU4') | odd, lowest [(-0.0345, 'ours'), (-0.0049, 'ours'), (0.0091, 'ours')] lowest of ours (-0.0345, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (2, 0.7), (0.0, 0.0, 0.0, 1.0): (3, -12.7), (0.0, 1.0, 0.0, -0.667): (3, -4.0), (0.0, 1.0, 0.0, 0.333): (3, 6.0), (0.0, 0.0, 1.0, -0.5): (2, -4.0)}
+(107, 138, 1722, 28, 38) SU3 x SU2 2.667 240 ('SU2', 'SU4') | odd, lowest [(-0.0401, 'ours'), (-0.0063, 'neutral'), (-0.0063, 'ours')] lowest of ours (-0.0401, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (2, -0.0), (0.0, 0.0, 0.0, 1.0): (3, -24.0), (0.0, 1.0, 0.0, -0.667): (3, -5.3), (0.0, 1.0, 0.0, 0.333): (3, 4.0), (0.0, 0.0, 1.0, -0.5): (2, -2.7)}
+(64, 48, 183, 5, 79) SU3 x SU2 2.667 172 ('SU6',) | odd, lowest [(-0.0042, 'neutral'), (-0.0042, 'ours'), (0.0035, 'neutral')] lowest of ours (-0.0042, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 1.0): (3, -13.3), (0.0, 1.0, 0.0, -0.667): (3, 2.7), (1.0, 0.0, 1.0, 0.167): (2, -6.0), (0.0, 1.0, 0.0, 0.333): (3, 16.0), (0.0, 0.0, 1.0, -0.5): (2, 8.0)}
+(64, 48, 664, 29, 48) SU3 x SU2 1.667 144 ('SU2',) | odd, lowest [(0.0007, 'ours'), (0.0162, 'ours'), (0.0197, 'ours')] lowest of ours (0.0007, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 1.0): (3, -4.0), (0.0, 1.0, 0.0, -0.667): (3, -4.0), (1.0, 0.0, 1.0, 0.167): (3, 0.0), (0.0, 0.0, 1.0, -0.5): (3, -2.0), (0.0, 1.0, 0.0, 0.333): (3, -0.0)}
+(64, 48, 1248, 2, 67) SU3 x SU2 3.0 246 ('SU2', 'SU6') | odd, lowest [(0.0049, 'ours'), (0.0091, 'ours'), (0.012, 'ours')] lowest of ours (0.0049, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, -0.667): (1, 11.7), (0.0, 0.0, 0.0, 1.0): (1, 10.7), (0.0, 0.0, 1.0, -0.5): (1, 10.7), (0.0, 1.0, 0.0, 0.333): (1, 10.0), (1.0, 0.0, 1.0, 0.167): (1, 11.0)}
+(64, 48, 1452, 2, 67) SU3 x SU2 3.0 78 ('SU6',) | odd, lowest [(-0.0134, 'neutral'), (-0.0049, 'neutral'), (0.0042, 'ours')] lowest of ours (0.0042, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 1.0): (3, 6.3), (0.0, 1.0, 0.0, -0.667): (3, 4.0), (0.0, 0.0, 1.0, 0.5): (3, 8.0), (1.0, 0.0, 0.0, -0.333): (1, 4.0), (1.0, 0.0, 1.0, 0.167): (1, 1.7)}
+(64, 48, 1687, 2, 25) SU3 x SU3 3.0 222 ('SU6',) | odd, lowest [(0.0373, 'neutral'), (0.0514, 'neutral'), (0.0535, 'neutral')] lowest of ours (0.0598, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, -1.0): (1, 14.7), (1.0, 0.0, 0.0, 0.667): (1, -1.3), (0.0, 0.0, 1.0, 0.5): (1, 24.0), (1.0, 0.0, 0.0, -0.333): (1, 9.3), (0.0, 1.0, 1.0, -0.167): (1, 14.7)}
+(64, 48, 1687, 2, 25) SU3 x SU3 3.0 222 ('SU6',) | odd, lowest [(0.0373, 'neutral'), (0.0514, 'neutral'), (0.0535, 'neutral')] lowest of ours (0.0598, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 0.0, 0.667): (1, 14.7), (0.0, 0.0, 0.0, -1.0): (1, 14.0), (0.0, 0.0, 1.0, 0.5): (1, 9.3), (1.0, 0.0, 0.0, -0.333): (1, 24.0), (0.0, 1.0, 1.0, -0.167): (1, 14.7)}
+(64, 48, 1687, 2, 25) SU3 x SU3 3.0 222 ('SU6',) | odd, lowest [(0.0373, 'neutral'), (0.0514, 'neutral'), (0.0535, 'neutral')] lowest of ours (0.0598, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 0.0, 0.667): (1, 14.7), (0.0, 0.0, 0.0, -1.0): (1, 9.3), (0.0, 0.0, 1.0, 0.5): (1, 9.3), (1.0, 0.0, 0.0, -0.333): (1, 24.0), (0.0, 1.0, 1.0, -0.167): (1, 14.7)}
+(64, 48, 1705, 2, 25) SU3 x SU2 2.667 356 ('SU2', 'SU2', 'SU2', 'SU2') | odd, lowest [(-0.0035, 'neutral'), (-0.0035, 'ours'), (-0.0007, 'ours')] lowest of ours (-0.0035, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 1.0, -0.5): (5, 0.7), (0.0, 0.0, 0.0, -1.0): (3, 4.0), (0.0, 1.0, 0.0, 0.333): (9, 4.0), (0.0, 1.0, 0.0, -0.667): (1, 6.0), (1.0, 0.0, 1.0, 0.167): (1, 8.7)}
+(1688, 48, 1452, 8, 4) SU3 x SU2 1.667 480 ('SU2', 'SU2', 'SU2', 'SU2') | odd, lowest [(-0.045, 'neutral'), (-0.038, 'neutral'), (-0.0169, 'neutral')] lowest of ours (-0.0169, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 0.5): (8, 10.0), (0.0, 1.0, 0.0, 0.333): (3, 5.3), (0.0, 0.0, 1.0, 0.5): (1, -9.3), (0.0, 1.0, 0.0, -0.167): (8, -4.0), (0.0, 1.0, 1.0, -0.167): (1, 4.0), (0.0, 0.0, 0.0, 1.0): (3, 6.0), (0.0, 1.0, 0.0, -0.667): (3, -4.0)}
+(1688, 48, 1705, 2, 25) SU3 x SU2 1.667 552 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU6') | odd, lowest [(-0.038, 'ours'), (-0.0338, 'ours'), (-0.0169, 'ours')] lowest of ours (-0.038, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 0.5): (8, 6.0), (0.0, 1.0, 0.0, 0.333): (1, 0.7), (0.0, 0.0, 1.0, 0.5): (1, -3.3), (0.0, 1.0, 1.0, -0.167): (1, 12.0), (0.0, 1.0, 0.0, -0.167): (8, 1.3), (0.0, 0.0, 0.0, 1.0): (1, -6.0), (0.0, 1.0, 0.0, -0.667): (1, 2.0)}
+(327, 1664, 1254, 11, 1) SU3 x SU2 3.0 258 ('SU3', 'SU3') | odd, lowest [(-0.0148, 'neutral'), (-0.0127, 'ours'), (-0.0084, 'neutral')] lowest of ours (-0.0127, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 0.0, 0.667): (2, -6.0), (0.0, 0.0, 0.0, 0.333): (6, -2.0), (0.0, 0.0, 1.0, 0.5): (6, -1.3), (0.0, 0.0, 0.0, 0.667): (6, 11.7)}
+(327, 1664, 1254, 11, 1) SU3 x SU2 2.0 398 ('SU2', 'SU3', 'SU3') | odd, lowest [(-0.0148, 'neutral'), (-0.0127, 'neutral'), (-0.0127, 'ours')] lowest of ours (-0.0127, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, -1.0): (1, 6.7), (1.0, 0.0, 0.0, -0.333): (3, 3.3), (0.0, 1.0, 0.0, -0.167): (2, 6.0), (0.0, 0.0, 1.0, -0.5): (6, 1.7), (0.0, 0.0, 0.0, -0.5): (2, -2.0), (0.0, 0.0, 0.0, -0.667): (6, -6.7), (0.0, 0.0, 0.0, -0.333): (6, 11.7), (1.0, 0.0, 0.0, 0.667): (1, -5.3)}
+(1309, 48, 229, 8, 54) SU3 x SU2 3.0 150 ('SU6',) | odd, lowest [(-0.0106, 'neutral'), (-0.0084, 'neutral'), (0.0106, 'neutral')] lowest of ours (0.0274, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (5, 6.7), (0.0, 1.0, 0.0, -0.667): (1, 9.3), (0.0, 0.0, 0.0, 1.0): (1, 14.7), (0.0, 0.0, 1.0, -0.5): (5, 4.7), (1.0, 0.0, 1.0, 0.167): (1, 15.3)}
+(231, 48, 1192, 8, 43) SU3 x SU2 1.667 96 ('SU2',) | odd, lowest [(-0.0225, 'ours'), (0.0014, 'ours'), (0.0352, 'ours')] lowest of ours (-0.0225, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 1.0, -0.5): (3, 0.0), (1.0, 0.0, 1.0, 0.167): (3, 0.7), (0.0, 0.0, 0.0, 1.0): (3, -9.3), (0.0, 1.0, 0.0, -0.667): (3, 0.7), (0.0, 1.0, 0.0, 0.333): (3, 8.7)}
+(1238, 125, 1430, 8, 4) SU3 x SU2 2.667 272 ('SU2', 'SU2', 'SU2') | odd, lowest [(-0.0218, 'neutral'), (-0.0162, 'ours'), (-0.0063, 'neutral')] lowest of ours (-0.0162, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (3, -2.7), (0.0, 0.0, 0.0, -0.5): (4, 20.0), (0.0, 0.0, 0.0, 1.0): (3, 1.3), (1.0, 0.0, 1.0, 0.167): (1, 10.7), (0.0, 0.0, 1.0, -0.5): (1, 12.0), (0.0, 1.0, 0.0, -0.667): (3, -10.7), (1.0, 0.0, 0.0, 0.167): (4, 2.7)}
+(64, 125, 1515, 19, 18) SU3 x SU2 2.667 272 ('SU2', 'SU2', 'SU2') | odd, lowest [(0.0028, 'ours'), (0.0063, 'ours'), (0.0113, 'neutral')] lowest of ours (0.0028, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (3, -1.3), (0.0, 0.0, 0.0, -0.5): (2, 5.0), (0.0, 0.0, 0.0, 1.0): (3, -0.3), (0.0, 0.0, 1.0, -0.5): (1, -0.3), (1.0, 0.0, 1.0, 0.167): (1, 7.7), (0.0, 1.0, 0.0, -0.667): (3, -3.3), (1.0, 0.0, 0.0, 0.167): (2, 3.7)}
+(64, 125, 1515, 19, 18) SU3 x SU2 2.667 264 ('SU2', 'SU2', 'SU2') | odd, lowest [(0.0028, 'ours'), (0.0063, 'ours'), (0.0113, 'ours')] lowest of ours (0.0028, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, -0.5): (2, 7.7), (0.0, 0.0, 0.0, 1.0): (3, -0.3), (0.0, 1.0, 0.0, 0.333): (3, -1.3), (0.0, 0.0, 1.0, -0.5): (1, 4.7), (1.0, 0.0, 1.0, 0.167): (1, 7.7), (0.0, 1.0, 0.0, -0.667): (3, -3.3), (1.0, 0.0, 0.0, 0.167): (2, 6.3)}
+(1688, 125, 1394, 5, 7) SU3 x SU2 1.667 396 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU4') | odd, lowest [(-0.0296, 'ours'), (-0.0253, 'ours'), (-0.0113, 'ours')] lowest of ours (-0.0296, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (1, 2.7), (0.0, 0.0, 1.0, 0.5): (1, 12.0), (0.0, 1.0, 1.0, -0.167): (1, 12.0), (0.0, 0.0, 0.0, 1.0): (1, -12.0), (0.0, 1.0, 0.0, -0.667): (1, 16.0)}
+(1688, 125, 1394, 5, 7) SU3 x SU2 1.667 324 ('SU2', 'SU2', 'SU2', 'SU2') | odd, lowest [(-0.0296, 'ours'), (-0.0253, 'neutral'), (-0.0113, 'neutral')] lowest of ours (-0.0296, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, -0.5): (4, 8.7), (0.0, 1.0, 0.0, 0.333): (3, 2.7), (0.0, 0.0, 1.0, 0.5): (1, 12.0), (0.0, 1.0, 1.0, -0.167): (1, 12.0), (1.0, 0.0, 0.0, 0.167): (4, 2.0), (0.0, 0.0, 0.0, 1.0): (3, -20.0), (0.0, 1.0, 0.0, -0.667): (3, 2.0)}
+(1688, 125, 1582, 11, 51) SU3 x SU2 2.667 428 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU4') | odd, lowest [(-0.0148, 'ours'), (-0.0063, 'ours'), (0.0169, 'ours')] lowest of ours (-0.0148, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, -1.0): (1, 6.0), (1.0, 0.0, 0.0, 0.667): (1, 2.7), (1.0, 0.0, 0.0, -0.333): (1, 10.7), (1.0, 0.0, 1.0, 0.167): (1, 7.3), (0.0, 0.0, 1.0, -0.5): (1, 13.3)}
+(1688, 125, 1684, 5, 37) SU3 x SU2 2.667 272 ('SU2', 'SU2', 'SU2') | odd, lowest [(-0.0218, 'neutral'), (-0.0162, 'ours'), (-0.0063, 'neutral')] lowest of ours (-0.0162, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (3, -2.7), (0.0, 0.0, 0.0, -0.5): (4, 20.0), (1.0, 0.0, 0.0, 0.167): (4, 2.7), (0.0, 0.0, 1.0, -0.5): (1, 12.0), (0.0, 0.0, 0.0, 1.0): (3, 1.3), (1.0, 0.0, 1.0, 0.167): (1, 10.7), (0.0, 1.0, 0.0, -0.667): (3, -10.7)}
+(1688, 125, 1684, 11, 51) SU3 x SU2 2.667 284 ('SU2', 'SU2', 'SU2') | odd, lowest [(-0.0113, 'neutral'), (-0.0106, 'ours'), (-0.0063, 'neutral')] lowest of ours (-0.0106, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (1, 6.7), (0.0, 0.0, 0.0, 0.5): (4, 17.3), (0.0, 0.0, 1.0, -0.5): (1, -4.0), (0.0, 1.0, 0.0, -0.167): (4, 3.3), (1.0, 0.0, 1.0, 0.167): (1, 13.3), (0.0, 0.0, 0.0, 1.0): (1, 13.3), (0.0, 1.0, 0.0, -0.667): (1, 13.3)}
+(327, 48, 496, 32, 43) SU3 x SU2 3.0 114 ('SU6',) | odd, lowest [(-0.0155, 'neutral'), (-0.0049, 'neutral'), (0.0028, 'neutral')] lowest of ours (0.0084, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 1.0, -0.5): (5, -4.0), (0.0, 1.0, 0.0, 0.333): (5, 0.7), (0.0, 0.0, 0.0, -1.0): (1, 9.0), (0.0, 1.0, 1.0, -0.167): (1, -0.7), (1.0, 0.0, 0.0, 0.667): (1, 0.0)}
+(327, 48, 1009, 16, 79) SU3 x SU2 3.0 186 ('SU6',) | odd, lowest [(0.0042, 'neutral'), (0.0091, 'neutral'), (0.0091, 'ours')] lowest of ours (0.0091, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 1.0, -0.5): (1, 6.0), (0.0, 1.0, 0.0, 0.333): (1, 10.3), (0.0, 0.0, 0.0, -1.0): (1, 24.0), (0.0, 1.0, 1.0, -0.167): (1, 2.0), (1.0, 0.0, 0.0, 0.667): (1, 16.0)}
+(327, 48, 1123, 19, 15) SU3 x SU2 1.667 144 ('SU2',) | odd, lowest [(0.0007, 'ours'), (0.0162, 'ours'), (0.0197, 'ours')] lowest of ours (0.0007, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 1.0): (3, -4.0), (0.0, 1.0, 0.0, -0.667): (3, -4.0), (1.0, 0.0, 1.0, 0.167): (3, 0.0), (0.0, 0.0, 1.0, -0.5): (3, -2.0), (0.0, 1.0, 0.0, 0.333): (3, -0.0)}
+(327, 48, 1212, 19, 28) SU3 x SU2 1.667 96 ('SU2',) | odd, lowest [(0.0056, 'ours'), (0.012, 'ours'), (0.0359, 'ours')] lowest of ours (0.0056, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 1.0): (3, -4.0), (0.0, 1.0, 0.0, -0.667): (3, -2.0), (1.0, 0.0, 1.0, 0.167): (3, -2.0), (0.0, 0.0, 1.0, -0.5): (3, -4.0), (0.0, 1.0, 0.0, 0.333): (3, 4.7)}
+(327, 48, 1371, 5, 21) SU3 x SU2 2.0 586 ('SU2', 'SU2', 'SU6') | odd, lowest [(-0.0324, 'ours'), (-0.0274, 'ours'), (-0.0218, 'ours')] lowest of ours (-0.0324, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, -1.0): (1, 8.0), (1.0, 0.0, 0.0, -0.333): (1, 16.0), (0.0, 0.0, 0.0, -0.5): (4, 7.0), (1.0, 0.0, 0.0, 0.167): (4, 4.0), (1.0, 0.0, 0.0, 0.667): (1, 4.3)}
+(231, 125, 625, 8, 4) SU3 x SU2 2.667 428 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2', 'SU4') | odd, lowest [(-0.0148, 'ours'), (-0.0063, 'ours'), (0.0169, 'ours')] lowest of ours (-0.0148, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (1, 7.3), (0.0, 0.0, 0.0, -1.0): (1, 6.0), (1.0, 0.0, 0.0, 0.667): (1, 2.7), (0.0, 0.0, 1.0, -0.5): (1, 13.3), (1.0, 0.0, 0.0, -0.333): (1, 10.7)}
+(231, 125, 1302, 8, 4) SU3 x SU2 2.667 284 ('SU2', 'SU2', 'SU2') | odd, lowest [(-0.0113, 'neutral'), (-0.0106, 'ours'), (-0.0063, 'neutral')] lowest of ours (-0.0106, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 1.0): (1, 13.3), (0.0, 0.0, 0.0, 0.5): (4, 17.3), (1.0, 0.0, 1.0, 0.167): (1, 13.3), (0.0, 1.0, 0.0, 0.333): (1, 6.7), (0.0, 1.0, 0.0, -0.167): (4, 3.3), (0.0, 0.0, 1.0, -0.5): (1, -4.0), (0.0, 1.0, 0.0, -0.667): (1, 13.3)}
+(64, 1249, 623, 3, 20) SU3 x SU2 2.667 296 ('SU2', 'SU2', 'SU2', 'SU2', 'SU2') | odd, lowest [(-0.0106, 'ours'), (0.0063, 'ours'), (0.012, 'ours')] lowest of ours (-0.0106, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, -1.0): (1, 12.0), (0.0, 0.0, 1.0, -0.5): (1, 12.0), (0.0, 0.0, 0.0, 0.5): (4, 16.3), (1.0, 0.0, 1.0, 0.167): (1, 8.0), (1.0, 0.0, 0.0, -0.333): (1, 6.7), (1.0, 0.0, 0.0, 0.667): (1, 5.3), (0.0, 1.0, 0.0, -0.167): (4, 2.7)}
+(1341, 1657, 623, 9, 71) SU3 x SU2 2.667 308 ('SU2', 'SU2', 'SU2', 'SU2', 'SU4') | odd, lowest [(-0.0084, 'ours'), (0.0077, 'ours'), (0.0106, 'ours')] lowest of ours (-0.0084, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 0.5): (4, 17.0), (1.0, 0.0, 1.0, 0.167): (1, 1.3), (1.0, 0.0, 0.0, -0.333): (1, 8.0), (0.0, 0.0, 0.0, -1.0): (1, 10.7), (0.0, 0.0, 1.0, -0.5): (1, 8.0), (1.0, 0.0, 0.0, 0.667): (1, 0.0), (0.0, 1.0, 0.0, -0.167): (4, 4.0)}
+(1688, 1688, 708, 50, 50) SU3 x SU2 2.333 322 ('SU2', 'SU2', 'SU3') | odd, lowest [(-0.0169, 'neutral'), (-0.0084, 'neutral'), (-0.0084, 'ours')] lowest of ours (-0.0084, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(1.0, 0.0, 1.0, 0.167): (2, 2.0), (0.0, 0.0, 0.0, 1.0): (1, 2.0), (0.0, 0.0, 0.0, -0.333): (3, 2.0), (0.0, 1.0, 0.0, 0.333): (2, 2.7), (0.0, 0.0, 0.0, 0.5): (12, -1.3), (0.0, 0.0, 0.0, 0.667): (9, 0.7)}
+(97, 327, 399, 17, 47) SU3 x SU2 2.333 216 ('SU3', 'SU4') | odd, lowest [(-0.0232, 'neutral'), (-0.0106, 'neutral'), (-0.0106, 'ours')] lowest of ours (-0.0106, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 0.5): (8, 2.7), (0.0, 1.0, 0.0, 0.333): (3, -3.3), (1.0, 0.0, 1.0, 0.167): (2, 0.7), (0.0, 0.0, 0.0, 0.333): (6, -1.3), (0.0, 0.0, 0.0, 1.0): (3, -4.0), (0.0, 1.0, 0.0, -0.667): (1, 7.3), (0.0, 0.0, 0.0, 0.667): (6, 4.0)}
+(119, 673, 967, 17, 20) SU3 x SU2 2.667 244 ('SU2', 'SU2', 'SU2') | odd, lowest [(-0.0148, 'neutral'), (-0.0021, 'ours'), (0.0021, 'neutral')] lowest of ours (-0.0021, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (4, 0.7), (0.0, 0.0, 1.0, -0.5): (2, 0.0), (1.0, 0.0, 1.0, 0.167): (2, 4.7), (0.0, 0.0, 0.0, 0.5): (16, 0.0), (0.0, 0.0, 0.0, 1.0): (4, -0.7)}
+(119, 673, 967, 17, 20) SU3 x SU2 2.667 268 ('SU2', 'SU2', 'SU2') | odd, lowest [(-0.0148, 'ours'), (-0.0021, 'ours'), (0.0021, 'neutral')] lowest of ours (-0.0148, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (4, 0.7), (0.0, 0.0, 1.0, -0.5): (2, 0.0), (1.0, 0.0, 1.0, 0.167): (2, 4.7), (0.0, 0.0, 0.0, 0.5): (12, 0.7), (0.0, 0.0, 0.0, 1.0): (6, -0.7)}
+(119, 673, 967, 17, 20) SU3 x SU2 2.333 270 ('SU2', 'SU2', 'SU3') | odd, lowest [(-0.0148, 'ours'), (-0.0021, 'neutral'), (0.0021, 'ours')] lowest of ours (-0.0148, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 1.0, 0.0, 0.333): (4, 0.7), (0.0, 0.0, 1.0, -0.5): (2, 0.0), (1.0, 0.0, 1.0, 0.167): (2, 4.7), (0.0, 0.0, 0.0, 0.667): (6, 2.7), (0.0, 0.0, 0.0, 1.0): (4, -0.7), (0.0, 0.0, 0.0, 0.5): (8, 0.0)}
+(327, 259, 541, 6, 6) SU3 x SU2 1.667 376 ('SO8', 'SU2', 'SU2') | odd, lowest [(-0.0619, 'neutral'), (-0.0605, 'neutral'), (-0.0591, 'neutral')] lowest of ours (-0.0436, 'ours') | scalars without partner (colour, colour, weak, Y): (number, value) {(0.0, 0.0, 0.0, 0.5): (4, 16.3), (0.0, 0.0, 0.0, -1.0): (2, 0.7), (1.0, 0.0, 0.0, 0.667): (2, 0.7), (1.0, 0.0, 0.0, -0.333): (2, 5.3), (0.0, 1.0, 0.0, -0.167): (4, 23.3)}
+    1 neutral first no odd of ours negative net scalars -4 to 0
+    1 neutral first odd scalar of ours negative net scalars -4 to 0
+    7 neutral first odd scalar of ours negative net scalars below -4
+    9 not no odd of ours negative net scalars -4 to 0
+    4 not no odd of ours negative net scalars below -4
+    6 not no odd of ours negative net scalars positive
+    8 not odd scalar of ours negative net scalars -4 to 0
+    20 not odd scalar of ours negative net scalars below -4
+    8 not odd scalar of ours negative net scalars positive
+
+## one 327,48,496,32,43
+(327, 48, 496, 32, 43) forces [('A1', 1), ('A1', 2), ('A2', 1), ('A2', 3), ('A5', 2)] SU3 x SU2 k_Y 3.0 fractional 114 lock ('SU6',) Y by parts of each force [0.0, 0.0, 0.0, 0.0, 0.0]
+  left-handed fermions (colour, colour, weak, Y): number {(0.0, 0.0, 0.0, -1.0): 9, (0.0, 0.0, 0.0, -0.667): 15, (0.0, 0.0, 0.0, -0.333): 6, (0.0, 0.0, 0.0, 0.333): 6, (0.0, 0.0, 0.0, 0.667): 15, (0.0, 0.0, 0.0, 1.0): 12, (0.0, 0.0, 1.0, -0.5): 11, (0.0, 0.0, 1.0, 0.5): 8, (0.0, 1.0, 0.0, -0.667): 4, (0.0, 1.0, 0.0, 0.333): 14, (0.0, 1.0, 1.0, -0.167): 1, (0.0, 1.0, 1.0, 0.833): 1, (1.0, 0.0, 0.0, -0.333): 11, (1.0, 0.0, 0.0, 0.667): 1, (1.0, 0.0, 1.0, -0.833): 1, (1.0, 0.0, 1.0, 0.167): 4}
+  fermions of ordinary fields 274 of 406
+   Q u H (number, box), (number, box), (scalar, box, mass^2 by the rule) [((257, 8), (260, 8), (180, 4, -0.0091)), ((345, 8), (308, 8), (209, 4, -0.0091))]
+   Q d H (number, box), (number, box), (scalar, box, mass^2 by the rule) [((257, 8), (230, 8), (190, 4, -0.012)), ((345, 8), (318, 8), (200, 4, -0.012))]
+   L e H (number, box), (number, box), (scalar, box, mass^2 by the rule) []
+   first -0.0253 [(346, 136, 'box', 6, [0.0, 0.0, 0.0, 0.0], 0.5, -0.0127), (347, 135, 'box', 6, [0.0, 0.0, 0.0, 0.0], 0.5, -0.038)]
+   best neutral -0.0253 [(346, 136, 'box', 6, [0.0, 0.0, 0.0, 0.0], 0.5, -0.0127), (347, 135, 'box', 6, [0.0, 0.0, 0.0, 0.0], 0.5, -0.038)]
+   best charged -0.0236 [(343, 139, 'box', 6, [0.0, -1.0, 0.0, 0.667], 0.1, -0.0042), (346, 136, 'box', 6, [0.0, 0.0, 0.0, 0.0], 0.4, -0.0127), (347, 135, 'box', 6, [0.0, 0.0, 0.0, 0.0], 0.4, -0.038), (373, 133, 'box', 6, [0.0, 1.0, 0.0, -0.667], 0.1, -0.0296)]
+
+## settle 327,48,496,32,43
+exact 624 of 624 | exact - rule, root mean square 0.0056 largest 0.0191
+   anything value -0.02686 bound -0.02686 [(161, 'box', 4, [0.0, 0.0, 0.0, 0.0], 0.333, -0.0527), (166, 'box', 4, [0.0, 0.0, 0.0, 0.0], 0.333, -0.0139), (170, 'box', 4, [0.0, 0.0, 0.0, 0.0], 0.333, -0.0139)]
+   neutral value -0.02686 bound -0.02686 [(161, 'box', 4, [0.0, 0.0, 0.0, 0.0], 0.333, -0.0527), (166, 'box', 4, [0.0, 0.0, 0.0, 0.0], 0.333, -0.0139), (170, 'box', 4, [0.0, 0.0, 0.0, 0.0], 0.333, -0.0139)]
+   charged value -0.02635 bound -0.02635 [(36, 'box', 0, [0.0, 0.0, 1.0, -0.5], 0.1, -0.0069), (139, 'box', 2, [0.0, 0.0, -1.0, 0.5], 0.1, -0.0112), (213, 'box', 4, [0.0, 0.0, 0.0, 0.0], 0.3, -0.0527), (218, 'box', 4, [0.0, 0.0, 0.0, 0.0], 0.2, -0.0139), (222, 'box', 4, [0.0, 0.0, 0.0, 0.0], 0.2, -0.0139), (389, 'box', 6, [0.0, 0.0, 0.0, 0.0], 0.1, -0.0316)]
+   odd {'colour': [0.0084, 0.0276], 'neutral': [-0.015, -0.0043, 0.0032, 0.0108, 0.0134, 0.0259], 'weak': [0.0113], 'electric': [0.0387, 0.0436]}
+   ordinary {'neutral': [-0.0527, -0.0435, -0.0316, -0.0309, -0.029, -0.0288], 'weak': [-0.0365, -0.028, -0.0154, -0.015, -0.0114, -0.0112], 'colour': [-0.0291, -0.0255, -0.0146, -0.0044, -0.0037, -0.0019], 'electric': [-0.0318, -0.0296, -0.0177, -0.0086, -0.0064, -0.0044]}
+
+## exact 327,48,496,32,43 all
+n327_48_496_32_43 60 box 1 | exact 0.027601 rule 0.02674 | p . sum p of fermions 8.000 | pole 2e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 66 box 1 | exact -0.014991 rule -0.01548 | p . sum p of fermions -16.000 | pole 2e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 88 box 2 | exact -0.018149 rule -0.00422 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 89 box 2 | exact 0.009294 rule 0.00422 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 92 box 2 | exact -0.043479 rule -0.02955 | p . sum p of fermions -20.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 93 box 2 | exact -0.004427 rule -0.00000 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 99 box 2 | exact -0.011159 rule -0.00422 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 101 box 2 | exact 0.009294 rule 0.00422 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 104 box 2 | exact -0.004428 rule -0.00000 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 105 box 2 | exact -0.004427 rule -0.00000 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 155 box 3 | exact 0.036639 rule 0.03448 | p . sum p of fermions 8.000 | pole 4e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 175 box 4 | exact -0.029632 rule -0.03026 | p . sum p of fermions -16.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 176 box 4 | exact 0.024902 rule 0.02040 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 177 box 4 | exact 0.009654 rule 0.01196 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 178 box 4 | exact 0.011672 rule 0.01196 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 179 box 4 | exact -0.011371 rule -0.00915 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 181 box 4 | exact 0.013925 rule 0.01196 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 213 box 4 | exact -0.052718 rule -0.03377 | p . sum p of fermions -16.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 214 box 4 | exact -0.000204 rule 0.00422 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 217 box 4 | exact -0.025533 rule -0.02111 | p . sum p of fermions -16.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 218 box 4 | exact -0.013924 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 219 box 4 | exact 0.013518 rule 0.00844 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 222 box 4 | exact -0.013924 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 223 box 4 | exact -0.000203 rule 0.00422 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 224 box 4 | exact -0.006935 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 246 box 4 | exact -0.028841 rule -0.01689 | p . sum p of fermions -0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 247 box 4 | exact -0.015378 rule -0.00844 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 253 box 4 | exact -0.001915 rule 0.00000 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 256 box 4 | exact 0.005075 rule 0.00000 | p . sum p of fermions -0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 257 box 4 | exact 0.005075 rule 0.00000 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 258 box 4 | exact -0.001914 rule 0.00000 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 308 box 6 | exact -0.029079 rule -0.02955 | p . sum p of fermions -12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 311 box 6 | exact -0.006421 rule 0.01267 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 312 box 6 | exact -0.029047 rule -0.03800 | p . sum p of fermions -12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 313 box 6 | exact -0.003717 rule -0.01267 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 314 box 6 | exact -0.017748 rule -0.00844 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 326 box 6 | exact -0.017748 rule -0.00844 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 338 box 6 | exact -0.003748 rule -0.00422 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 341 box 6 | exact -0.031751 rule -0.01267 | p . sum p of fermions -12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 0 box 0 | exact 0.010302 rule 0.00915 | p . sum p of fermions 4.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 1 box 0 | exact -0.000423 rule 0.00070 | p . sum p of fermions -8.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 4 box 0 | exact 0.019975 rule 0.01759 | p . sum p of fermions 4.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 7 box 0 | exact 0.011659 rule 0.01196 | p . sum p of fermions 4.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 8 box 0 | exact 0.011659 rule 0.01196 | p . sum p of fermions 4.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 9 box 0 | exact -0.030878 rule -0.02603 | p . sum p of fermions -8.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 10 box 0 | exact 0.018842 rule 0.01618 | p . sum p of fermions 4.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 13 box 0 | exact -0.006928 rule 0.00000 | p . sum p of fermions -8.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 15 box 0 | exact -0.013918 rule 0.00000 | p . sum p of fermions -8.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 16 box 0 | exact -0.013918 rule 0.00000 | p . sum p of fermions -8.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 17 box 0 | exact 0.013525 rule 0.00844 | p . sum p of fermions -8.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 20 box 0 | exact -0.025527 rule -0.02111 | p . sum p of fermions 16.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 21 box 0 | exact -0.025526 rule -0.02111 | p . sum p of fermions 16.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 27 box 0 | exact -0.000196 rule 0.00422 | p . sum p of fermions -8.000 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 68 box 1 | exact 0.027601 rule 0.02674 | p . sum p of fermions 8.000 | pole 2e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 74 box 1 | exact -0.014991 rule -0.01548 | p . sum p of fermions -16.000 | pole 2e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 76 box 1 | exact 0.011294 rule 0.01267 | p . sum p of fermions 0.000 | pole 2e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 80 box 1 | exact 0.010815 rule 0.00844 | p . sum p of fermions 0.000 | pole 2e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 82 box 1 | exact 0.043630 rule 0.04222 | p . sum p of fermions 24.000 | pole 2e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 108 box 2 | exact -0.007593 rule -0.01267 | p . sum p of fermions -12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 109 box 2 | exact -0.007593 rule -0.01267 | p . sum p of fermions -12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 110 box 2 | exact -0.014583 rule -0.01267 | p . sum p of fermions -12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 113 box 2 | exact 0.017738 rule 0.01267 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 114 box 2 | exact 0.017738 rule 0.01267 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 115 box 2 | exact 0.010748 rule 0.01267 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 118 box 2 | exact 0.010748 rule 0.01267 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 121 box 2 | exact -0.028046 rule -0.02111 | p . sum p of fermions -12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 127 box 2 | exact -0.018149 rule -0.00422 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 128 box 2 | exact 0.009294 rule 0.00422 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 131 box 2 | exact -0.043479 rule -0.02955 | p . sum p of fermions -20.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 132 box 2 | exact -0.004427 rule -0.00000 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 138 box 2 | exact -0.011159 rule -0.00422 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 140 box 2 | exact 0.009294 rule 0.00422 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 143 box 2 | exact -0.004428 rule -0.00000 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 144 box 2 | exact -0.004427 rule -0.00000 | p . sum p of fermions 4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 147 box 3 | exact 0.025918 rule 0.02463 | p . sum p of fermions -8.000 | pole 4e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 153 box 3 | exact -0.004261 rule -0.00493 | p . sum p of fermions 16.000 | pole 4e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 227 box 4 | exact 0.022796 rule 0.01900 | p . sum p of fermions -12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 228 box 4 | exact 0.002430 rule 0.00211 | p . sum p of fermions -0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 229 box 4 | exact -0.007415 rule -0.00633 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 231 box 4 | exact 0.001283 rule -0.00211 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 232 box 4 | exact 0.016264 rule 0.01900 | p . sum p of fermions -0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 233 box 4 | exact 0.001684 rule 0.00211 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 204 box 4 | exact -0.029632 rule -0.03026 | p . sum p of fermions -16.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 205 box 4 | exact 0.024902 rule 0.02040 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 206 box 4 | exact 0.009654 rule 0.01196 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 207 box 4 | exact 0.011672 rule 0.01196 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 208 box 4 | exact -0.011371 rule -0.00915 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 210 box 4 | exact 0.013925 rule 0.01196 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 194 box 4 | exact 0.022613 rule 0.02181 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 197 box 4 | exact -0.003051 rule -0.00352 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 198 box 4 | exact -0.010739 rule -0.01196 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 199 box 4 | exact -0.015010 rule -0.01196 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 201 box 4 | exact 0.019991 rule 0.01759 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 235 box 4 | exact -0.000751 rule -0.00211 | p . sum p of fermions -12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 238 box 4 | exact 0.024740 rule 0.02322 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 241 box 4 | exact -0.008618 rule -0.01055 | p . sum p of fermions 12.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 242 box 4 | exact 0.016042 rule 0.01900 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 243 box 4 | exact 0.005963 rule 0.00633 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 184 box 4 | exact 0.022613 rule 0.02181 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 187 box 4 | exact -0.003051 rule -0.00352 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 188 box 4 | exact -0.010739 rule -0.01196 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 189 box 4 | exact -0.015010 rule -0.01196 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 191 box 4 | exact 0.019991 rule 0.01759 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 161 box 4 | exact -0.052718 rule -0.03377 | p . sum p of fermions -16.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 162 box 4 | exact -0.000204 rule 0.00422 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 165 box 4 | exact -0.025533 rule -0.02111 | p . sum p of fermions -16.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 166 box 4 | exact -0.013924 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 167 box 4 | exact 0.013518 rule 0.00844 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 170 box 4 | exact -0.013924 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 171 box 4 | exact -0.000203 rule 0.00422 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 172 box 4 | exact -0.006935 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 261 box 5 | exact 0.011256 rule 0.01126 | p . sum p of fermions -8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 265 box 5 | exact 0.003188 rule 0.00281 | p . sum p of fermions 16.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 285 box 5 | exact 0.011256 rule 0.01126 | p . sum p of fermions -8.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 289 box 5 | exact 0.003188 rule 0.00281 | p . sum p of fermions 16.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 267 box 5 | exact 0.013394 rule 0.01267 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 273 box 5 | exact 0.008438 rule 0.00844 | p . sum p of fermions 0.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 279 box 5 | exact 0.038698 rule 0.03800 | p . sum p of fermions -24.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 291 box 6 | exact -0.004417 rule -0.00000 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 292 box 6 | exact -0.036478 rule -0.02955 | p . sum p of fermions 20.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 294 box 6 | exact -0.031601 rule -0.01267 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 295 box 6 | exact -0.018138 rule -0.00422 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 296 box 6 | exact -0.018138 rule -0.00422 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 297 box 6 | exact 0.009305 rule 0.00422 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 298 box 6 | exact 0.009305 rule 0.00422 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 303 box 6 | exact -0.004416 rule -0.00000 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+n327_48_496_32_43 306 box 6 | exact -0.004416 rule -0.00000 | p . sum p of fermions -4.000 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3
+
+## the fields that decide, grid 12 x 12, cut 2.0
+ n327_48_496_32_43 179 box 4 | exact -0.011621 rule -0.00915 | p . sum p of fermions 8.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 11.9 s
+ n327_48_496_32_43 213 box 4 | exact -0.055453 rule -0.03377 | p . sum p of fermions -16.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 21.4 s
+ n327_48_496_32_43 218 box 4 | exact -0.015346 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 26.1 s
+ n327_48_496_32_43 222 box 4 | exact -0.015346 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 31.5 s
+ n327_48_496_32_43 389 box 6 | exact -0.034345 rule -0.01267 | p . sum p of fermions 4.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 39.9 s
+ n327_48_496_32_43 36 box 0 | exact -0.008077 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 47.0 s
+ n327_48_496_32_43 138 box 2 | exact -0.012299 rule -0.00422 | p . sum p of fermions 4.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 55.9 s
+ n327_48_496_32_43 189 box 4 | exact -0.015424 rule -0.01196 | p . sum p of fermions 8.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 65.3 s
+ n327_48_496_32_43 161 box 4 | exact -0.055453 rule -0.03377 | p . sum p of fermions -16.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 74.7 s
+ n327_48_496_32_43 166 box 4 | exact -0.015346 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 79.5 s
+ n327_48_496_32_43 170 box 4 | exact -0.015346 rule 0.00000 | p . sum p of fermions 8.000 | pole 3e-01 grid 8 16 5 3 12 12 2.0 2e-3 | 84.9 s
+left 0
+
+## lock
+sum 0.0
+feel [('A1', 1, [0, 0, 0]), ('A1', 2, [0, 0, 0]), ('A2', 1, [0, 0, 0]), ('A2', 3, [0, 0, 0]), ('A5', 2, [0, 0, 0])]
+forces left ['SU2', 'SU3', 'SU2', 'SU6', 'SU3'] rank of the group 2
+fractional 114 that feel the largest hidden force left 114
+odd scalars along the group: slope per phi^2, neutral [(0.0, 60)] ours [(0.0, 84)]
+
+## join
+k_Y 3.0 1/alpha of Y, 2, 3 with our particles only [19.8, 47.7, 48.5] | pairs of Q, u, d, L, e [1, 1, 11, 8, 9] | least mismatch +- 2.98 at 1/alpha 5.6 | pairs x share of the range [1.0, 0.0, 9.23, 8.0, 0.0]
+k_Y 1.6667 1/alpha of Y, 2, 3 with our particles only [35.6, 47.7, 48.5] | pairs of Q, u, d, L, e [2, 0, 8, 5, 0] | least mismatch +- 0.0 at 1/alpha 32.1 | pairs x share of the range [1.46, 0.0, 1.69, 0.0, 0.0]

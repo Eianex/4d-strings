@@ -7,12 +7,15 @@ ways N MOST KINDS    : products of up to MOST fields that marry the extra pairs
 find N WANT ORDER MOST SECONDS CLOCK SIZE : a direction with D = F = 0 that marries the wanted pairs
 most N WANT ORDER TOP SECONDS CLOCK : greatest number of pairs married together
 ladder N ORDER SECONDS WANT ...     : the same for several lists
+hunt N WANT NEED ORDER SECONDS CLOCK SEED : many directions, with the pattern of each
 powers N FIELDS MOST SEEDS          : masses in a direction by powers of one size
+lifts N EXTRA        : which Yukawa products exist with any neutral fields
 twin N              : scalars against fermions with the same hidden charges and labels
 """
 import ast
 import collections
 import itertools
+import pickle
 import re
 import sys
 import time
@@ -241,63 +244,138 @@ def null(M, n):
     return np.linalg.svd(M, full_matrices=True)[0].T[len(M) - n:] if n else np.zeros((0, len(M)))
 
 
-def powers(n, on, most="7", seeds="5"):
-    """masses by powers of one size e of every neutral field: exponents of the singular values of the up, down and lepton matrices of the light families, and of the masses of the married pairs.  Coefficients: random numbers of order one; H_u, H_d get the matrix of their partners ~d, d.  MOST: fields in a product, all counted"""
-    st = Str(int(n))
-    on, top, F = [int(x) for x in on.split(",")], int(most), st.o.p.F
+def partners(st):
+    """scalar doublets H_u, H_d in the order of their partners ~d, d"""
     U, D, _ = K3.doublets(st, [])
-    c = st.o.p.g * st.S[3]
-    key = lambda p, z: (tuple(np.round(72 * (p - sum((p @ v) * v for v in np.linalg.qr(st.S.T)[0].T)), 2) + 0.), tuple(z.tolist()))
+    O = np.linalg.qr(st.S.T)[0].T
+    key = lambda p, z: (tuple((np.round(72 * (p - (O @ p) @ O), 2) + 0.).tolist()), tuple(z.tolist()))
     def match(f, sc):
-        """position in SC of the twin of each fermion F, one to one"""
         free, out = list(sc), []
         for i in f:
             j = next(x for x in free if key(st.p[x], st.z[x]) == key(st.fp[i], st.fz[i]))
             free.remove(j)
             out.append(j)
         return out
-    Ht, Dt = match(F["~d"], U), match(F["d"], D)                          # doublets in the order of their partners
-    M = {k: orders(st, st.fp[F[k]], st.fz[F[k]], st.fp[F["~" + k]], st.fz[F["~" + k]], on, min(top, 6)) for k in KIND}
+    return match(st.o.p.F["~d"], U), match(st.o.p.F["d"], D)
+
+
+def lifts(n, extra="3"):
+    """Yukawa products with up to EXTRA neutral fields (any of them, free of D and F by themselves): {(row, column, H)} order by order; H_u only that of the top"""
+    st = Str(int(n))
+    F, c, N = st.o.p.F, st.o.p.g * st.S[3], [int(a) for a in st.neutral]
+    bad = {frozenset(x) for x in K3.twins(st, N) + K3.small(st, N)}
+    Ht, Dt = partners(st)
+    wp, h = np.round(72 * st.p).astype(np.int64), np.random.default_rng(3).integers(-2**40, 2**40, 33)
+    born = lambda i: st.born((12 - int(st.o.s.out["f"][2][i, 0])) % 12, st.fz[i])
+    print("Q", [born(i) for i in F["Q"]], "u", [born(i) for i in F["u"]], "L", [born(i) for i in F["L"]], "e", [born(i) for i in F["e"]])
+    for w, A, B, H, sa, sh in (("up", F["Q"], F["u"], Ht[:1], 0., 0.), ("down", F["Q"], F["d"], Dt, c, 0.), ("lepton", F["L"], F["e"], Dt, 0., c)):
+        T = [(a, b, x, np.round(72 * (st.fp[i] - sa + st.fp[j] + st.p[k] - sh)).astype(np.int64) @ h, np.array([st.fz[i], st.fz[j], st.z[k]])) for a, i in enumerate(A) for b, j in enumerate(B) for x, k in enumerate(H)]
+        for m in range(int(extra) + 1):
+            s = np.array(list(itertools.combinations_with_replacement(N, m))).astype(int) if m else np.zeros((1, 0), int)
+            q = (wp @ h)[s].sum(1) if m else np.zeros(1, np.int64)
+            o = np.argsort(q)
+            hit = collections.defaultdict(list)
+            for a, b, x, t, z in T:
+                lo, hi = np.searchsorted(q[o], -t, "left"), np.searchsorted(q[o], -t, "right")
+                for k in o[lo:hi]:
+                    u = sorted(set(s[k].tolist()))
+                    if not any(frozenset(y) in bad for g in range(1, len(u) + 1) for y in itertools.combinations(u, g)) and st.ok(np.vstack([z, st.z[s[k]]]) if m else z):
+                        hit[a, b, x].append(tuple(s[k].tolist()))
+            print(w, "with", m, "neutral fields:", {k: (len(v), v[:3]) for k, v in sorted(hit.items())}, flush=True)
+
+
+def pattern(st, on, top=6, seeds=2, E=(.1, .05)):
+    """light content and exponents of e (one size for every neutral field) of the singular values of the married pairs and of the up, down and lepton matrices of the light families.  Coefficients: random numbers of order one; (H_u, H_d) get the matrix of their partners (~d, d)"""
+    F, c = st.o.p.F, st.o.p.g * st.S[3]
+    if not hasattr(st, "pair"):
+        st.pair = partners(st)
+    Ht, Dt = st.pair
+    M = {k: orders(st, st.fp[F[k]], st.fz[F[k]], st.fp[F["~" + k]], st.fz[F["~" + k]], on, min(top, 6)) for k in KIND if len(F["~" + k])}
     Y = {"up": orders(st, st.fp[F["Q"]], st.fz[F["Q"]], st.fp[F["u"]], st.fz[F["u"]], on, top, st.p[Ht], st.z[Ht]),
          "down": orders(st, st.fp[F["Q"]] - c, st.fz[F["Q"]], st.fp[F["d"]], st.fz[F["d"]], on, top, st.p[Dt], st.z[Dt]),
          "lepton": orders(st, st.fp[F["L"]], st.fz[F["L"]], st.fp[F["e"]], st.fz[F["e"]], on, top, st.p[Dt] - c, st.z[Dt])}
-    print("string", n, "on", on, "| products: up", len(Y["up"]), dict(C(v[0] for v in Y["up"].values())), "down", dict(C(v[0] for v in Y["down"].values())), "lepton", dict(C(v[0] for v in Y["lepton"].values())))
-    E, res = (.1, .05), collections.defaultdict(list)
-    for seed in range(int(seeds)):
+    shape = {"up": (len(F["Q"]), len(F["u"]), len(Ht)), "down": (len(F["Q"]), len(F["d"]), len(Dt)), "lepton": (len(F["L"]), len(F["e"]), len(Dt))}
+    res, made = collections.defaultdict(list), {}
+
+    def fill(d, sh, rng, e):
+        T = np.zeros(sh)
+        for k, (m, q) in d.items():
+            T[k] = rng.uniform(.5, 1.5) * rng.choice([-1, 1]) * np.sqrt(q) * e**m
+        return T
+    for seed in range(seeds):
         val = collections.defaultdict(list)
         for e in E:
             rng, K, B = np.random.default_rng(seed), {}, {}
-            def fill(d, shape, rng=rng, e=e):
-                T = np.zeros(shape)
-                for k, (m, q) in d.items():
-                    T[k] = rng.uniform(.5, 1.5) * rng.choice([-1, 1]) * np.sqrt(q) * e**m
-                return T
             for k in KIND:
-                T = fill(M[k], (len(F[k]), len(F["~" + k])))
+                T = fill(M.get(k, {}), (len(F[k]), len(F["~" + k])), rng, e)
                 sv = np.linalg.svd(T, compute_uv=False) if T.size else np.zeros(0)
-                r = int((sv > 1e-11).sum())
+                r = int((sv > 1e-10).sum())
                 K[k], B[k] = null(T, len(F[k]) - r), null(T.T, len(F["~" + k]) - r)
                 val["pairs " + k].append(sv[:r])
             Hu, Hd = B["d"], K["d"]
             for w, A, b, H in (("up", K["Q"], K["u"], Hu), ("down", K["Q"], K["d"], Hd), ("lepton", K["L"], K["e"], Hd)):
-                shape = {"up": (len(F["Q"]), len(F["u"]), len(U)), "down": (len(F["Q"]), len(F["d"]), len(D)), "lepton": (len(F["L"]), len(F["e"]), len(D))}[w]
-                T = np.einsum("ia,jb,hc,abc->ijh", A, b, H, fill(Y[w], shape))
+                T = np.einsum("ia,jb,hc,abc->ijh", A, b, H, fill(Y[w], shape[w], rng, e))
                 if T.size:
                     mix = np.random.default_rng(99).normal(size=T.shape[2])
-                    val[w, "H any mixture"].append(np.linalg.svd(T @ mix / np.linalg.norm(mix), compute_uv=False))
-                    # the Higgs that couples most: first singular direction of T seen as H -> matrices
-                    h = np.linalg.svd(T.reshape(-1, T.shape[2]))[2][0]
-                    val[w, "H that couples most"].append(np.linalg.svd(T @ h, compute_uv=False))
+                    val[w].append(np.linalg.svd(T @ mix / np.linalg.norm(mix), compute_uv=False))
+            if e == E[0] and seed == 0:
+                made = {k: (v**2).sum(0).round(2).tolist() for k, v in (*K.items(), ("H_u", Hu))}
         for k, (x, y) in val.items():
-            a = [None if min(p, q) < 1e-12 else round(float(np.log(p / q) / np.log(E[0] / E[1])), 1) for p, q in zip(x, y, strict=True)]
-            res[k].append((a, np.round(x, 4).tolist()))
-        if seed == 0:
-            print("   light: Q u d L e", [len(K[k]) for k in KIND], "extra", [len(B[k]) for k in KIND], "H_u", len(Hu), "H_d", len(Hd))
-            for nm, v, X, f in (("H_u", Hu, Ht, None), ("Q", K["Q"], None, F["Q"]), ("u", K["u"], None, F["u"]), ("d", K["d"], None, F["d"]), ("L", K["L"], None, F["L"]), ("e", K["e"], None, F["e"])):
-                w = (v**2).sum(0) if len(v) else np.zeros(0)
-                print("     light", nm, "made of", [((st.born(st.box[X[i]], st.z[X[i]]) if f is None else st.born((12 - int(st.o.s.out["f"][2][f[i], 0])) % 12, st.fz[f[i]])), i, round(float(w[i]), 2)) for i in np.flatnonzero(w > .02)])
+            res[k].append(([None if min(p, q) < 1e-9 else round(float(np.log(p / q) / np.log(E[0] / E[1])), 1) for p, q in zip(x, y, strict=True)], np.round(x, 5).tolist()))
+    light = {k: (len(made[k]) and round(sum(made[k])), len(F["~" + k]) - len(F[k]) + round(sum(made[k]))) for k in KIND}
+    return light, dict(res), made
+
+
+def born(st, i):
+    return st.born((12 - int(st.o.s.out["f"][2][i, 0])) % 12, st.fz[i])
+
+
+def powers(n, on, top="7", seeds="3"):
+    st, on = Str(int(n)), [int(x) for x in on.split(",")]
+    light, res, made = pattern(st, on, int(top), int(seeds))
+    F = st.o.p.F
+    print("string", n, "on", on, "| light (fields, antifields)", light)
+    for k, v in made.items():
+        X = [st.born(st.box[i], st.z[i]) for i in st.pair[0]] if k == "H_u" else [born(st, i) for i in F[k]]
+        print("     light", k, [(X[i], i, w) for i, w in enumerate(v) if w > .02])
     for k, v in res.items():
-        print("   ", k, "exponents", [a for a, _ in v][:3], "| values at 0.1", v[0][1], flush=True)
+        print("   ", k, "exponents", [a for a, _ in v], "| values at 0.1", v[0][1], flush=True)
+
+
+def hunt(n, want="Q!,d-0,L", need="143;144;164;191", order="4", seconds="95", clock="10", seed="0"):
+    """many directions: as most(), with one of the sets NEED on (a,b;c ...), and a random price for every field so that they differ; light content and pattern of each, kept in local/vac24_N_SEED.pkl"""
+    t0, st, rng = time.time(), Str(int(n)), np.random.default_rng(int(seed))
+    bad0 = [tuple(c) for c in K3.twins(st, st.neutral) + K3.small(st, st.neutral)]
+    bad, cuts, mass, must = {frozenset(c) for c in bad0}, list(bad0), [], set()
+    for q, w in enumerate(want.split(",")):
+        k, _, out = w.rstrip("!").partition("-")
+        m = K3.options(st, k, 6 if out else int(order), bad)
+        if out:
+            cuts += list({tuple(sorted(set(x))) for (r, c), v in m.items() if c == int(out) for x in v})
+        mass.append({(r, c): [x for x in v if len(x) + 2 <= int(order)] for (r, c), v in m.items() if not out or c != int(out)})
+        if w.endswith("!"):
+            must |= {(q, c) for c in range(len(st.o.p.F["~" + k])) if str(c) != out}
+    for g in need.split("/") if need != "-" else ():                      # one product per group G1/G2, each a;b,c
+        mass.append({(0, 0): [tuple(int(x) for x in a.split(",")) for a in g.split(";")]})
+        must.add((len(mass) - 1, 0))
+    cuts = [c for c in cuts if not any(d != c and set(d) < set(c) for d in cuts if len(d) < len(c))]
+    got_all, k = [], 0
+    while time.time() - t0 < float(seconds):
+        k += 1
+        status, on, u, got, bound = program(st, mass, must, cuts, limit=float(clock), size=.01 * (1 + 4 * rng.random(len(st.neutral))))
+        if on is None:
+            print("no set, status", status, "rounds", k, round(time.time() - t0), "s", flush=True)
+            break
+        new = {tuple(sorted(set(x))) for x, _ in K3.terms(st, on, 6)}
+        if new:
+            cuts += [c for c in new if not any(set(d) < set(c) for d in new if d != c)]
+            continue
+        light, res, _ = pattern(st, on)
+        got_all.append((on, u, light, res))
+        print("married", len(got) - need.count("/") - (need != "-"), "fields", len(on), on, "| extra", {a: b[1] for a, b in light.items()}, "|", {a: res[a][0][0] for a in ("up", "down", "lepton") if a in res}, "| round", k, round(time.time() - t0), "s", flush=True)
+        cuts.append(tuple(on))
+    print("rounds", k, "directions", len(got_all), "cuts", len(cuts))
+    pickle.dump(got_all, open(f"local/vac24_{n}_{seed}.pkl", "wb"))
 
 
 def ladder(n, order="4", seconds="25", *wants):
@@ -307,4 +385,4 @@ def ladder(n, order="4", seconds="25", *wants):
 
 
 if __name__ == "__main__":
-    {"fields": fields, "ways": ways, "find": find, "most": most, "powers": powers, "ladder": ladder, "twin": K3.twin, "whole": K3.whole, "choices": K3.choices}[sys.argv[1]](*sys.argv[2:])
+    {"fields": fields, "ways": ways, "find": find, "most": most, "powers": powers, "lifts": lifts, "hunt": hunt, "ladder": ladder, "twin": K3.twin, "whole": K3.whole, "choices": K3.choices}[sys.argv[1]](*sys.argv[2:])

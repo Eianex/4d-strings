@@ -2,9 +2,12 @@
 """build-free70: what string 70 has to break its SU(6), and directions that keep top and bottom on the same Q (report build-free70.md)
 
 Needs the local files of build_vac24.py and, for string 70, those of build_twelve.py.
-six70                : chiral scalars of string 70 by SU(6) representation, and the sign of the SU(6) generator X on every neutral component
+six70 (NAME)         : chiral scalars of string 70 by SU(6) representation, and the sign of the SU(6) generator X on every neutral component
 pairs N              : first-order tops and bottoms on the same Q: which H_u, and which two five-plets F = (d, H_d)
 same N COLUMN HOLD NEED ORDER SECONDS CLOCK SEED EXTRA : directions with D = F = 0 that keep H_u number COLUMN and the five-plets HOLD (i,j) free of any mass, with one of the sets NEED on (a,b;c ... or -); EXTRA = further rows, one of which must be married (d:2/d:8 ... or -)
+charge N OFF WANT    : can a field be on with D = 0 when the fields OFF are zero; if not, the charge that forbids it
+why N OFF BASE WANT  : the same, adding the fields that BASE and WANT exclude
+mixing N FIELDS H_u H_d,H_d+H_d ... SEEDS : masses in powers of e and the table |V| with one H_u and one H_d
 show N FIELDS SEEDS  : content and powers of e, with each light H_d alone
 """
 import collections
@@ -20,9 +23,9 @@ if sys.argv[1:2] != ["six70"]:                                            # buil
 C = collections.Counter
 
 
-def six70():
+def six70(name="70:0"):
     import build_weakthree
-    st = build_weakthree.Str("70:0")
+    st = build_weakthree.Str(name)
     r = next(r for n, r in st.names if "colour" in n)
     c = C()
     for a in range(len(st.p)):
@@ -38,8 +41,7 @@ def six70():
     X = np.linalg.svd(np.vstack([st.S[:2] @ T.T, free @ T.T]))[2][-1] @ T
     X /= np.abs(R @ X).max() / 2
     print("roots of SU(6)", len(R), "| values of X on them", sorted(C(np.round(R @ X, 3).tolist()).items()))
-    for what, P in (("neutral chiral", st.p[st.neutral]), ("all neutral, odd boxes included", st.o.s.out["s"][0][st.o.neutral] if "s" in st.o.s.out else np.zeros((0, 33)))):
-        print(what, sorted(C((np.round(P @ X, 3) + 0.).tolist()).items()))
+    print("neutral chiral", sorted(C((np.round(st.p[st.neutral] @ X, 3) + 0.).tolist()).items()))
 
 
 def pairs(n):
@@ -47,7 +49,6 @@ def pairs(n):
     F = st.o.p.F
     Hu, Hd = V.partners(st)
     c = st.o.p.g * st.S[3]
-    born = lambda i: V.born(st, i)
 
     def hit(A, B, H, sa, ok=lambda a, b: True):
         return [(a, b, h) for a, i in enumerate(A) for b, j in enumerate(B) for h, k in enumerate(H) if np.abs(st.fp[i] - sa + st.fp[j] + st.p[k]).max() < 1e-6 and st.ok([st.fz[i], st.fz[j], st.z[k]])]
@@ -57,7 +58,7 @@ def pairs(n):
         t = [(a, b) for a, b, x in up if x == h]
         for a, b in t:
             d = sorted({tuple(sorted((i, j))) for q, i, j in down if q == a})
-            print(f"     H_u {h} ({st.born(st.box[Hu[h]], st.z[Hu[h]])}): top Q{a} ({born(F['Q'][a])}) u{b} ({born(F['u'][b])}), {len(t)} with this H_u | bottom on the same Q:", [(i, j, born(F["d"][i]), born(F["d"][j])) for i, j in d] or "none")
+            print(f"     H_u {h} ({st.born(st.box[Hu[h]], st.z[Hu[h]])}): top Q{a} ({V.born(st, F['Q'][a])}) u{b} ({V.born(st, F['u'][b])}), {len(t)} with this H_u | bottom on the same Q:", [(i, j, V.born(st, F["d"][i]), V.born(st, F["d"][j])) for i, j in d] or "none")
 
 
 def same(n, column, hold, need="-", order="4", seconds="90", clock="20", seed="0", extra="-", strict="6", show="0", allq="1"):
@@ -142,5 +143,39 @@ def why(n, off, base, want):
             charge(n, ",".join(map(str, sorted(out))), ",".join(map(str, sorted(on))))
 
 
+def mixing(n, on, hu, hds, seeds="4", top="7"):
+    """with one H_u (number) and one H_d (each number of HDS, or a+b for an equal mixture), projected on the light ones: powers of e of the up, down and lepton masses, and the table |V| (rows up quarks, columns down quarks, heaviest first) at e = 0.1 and 0.05"""
+    st, on, top = V.Str(int(n)), [int(x) for x in on.split(",")], int(top)
+    F, c = st.o.p.F, st.o.p.g * st.S[3]
+    Ht, Dt = V.partners(st)
+    M = {k: V.orders(st, st.fp[F[k]], st.fz[F[k]], st.fp[F["~" + k]], st.fz[F["~" + k]], on, 6) for k in V.KIND if len(F["~" + k])}
+    Y = {"up": V.orders(st, st.fp[F["Q"]], st.fz[F["Q"]], st.fp[F["u"]], st.fz[F["u"]], on, top, st.p[Ht], st.z[Ht]),
+         "down": V.orders(st, st.fp[F["Q"]] - c, st.fz[F["Q"]], st.fp[F["d"]], st.fz[F["d"]], on, top, st.p[Dt], st.z[Dt]),
+         "lepton": V.orders(st, st.fp[F["L"]], st.fz[F["L"]], st.fp[F["e"]], st.fz[F["e"]], on, top, st.p[Dt] - c, st.z[Dt])}
+    shape = {"up": (len(F["Q"]), len(F["u"]), len(Ht)), "down": (len(F["Q"]), len(F["d"]), len(Dt)), "lepton": (len(F["L"]), len(F["e"]), len(Dt))}
+
+    def fill(d, sh, rng, e):
+        T = np.zeros(sh)
+        for k, (m, q) in d.items():
+            T[k] = rng.uniform(.5, 1.5) * rng.choice([-1, 1]) * np.sqrt(q) * e**m
+        return T
+    for hd in hds.split(","):
+        for seed in range(int(seeds)):
+            out = []
+            for e in (.1, .05):
+                rng, K, B = np.random.default_rng(seed), {}, {}
+                for k in V.KIND:
+                    T = fill(M.get(k, {}), (len(F[k]), len(F["~" + k])), rng, e)
+                    r = int((np.linalg.svd(T, compute_uv=False) > 1e-10).sum()) if T.size else 0
+                    K[k], B[k] = V.null(T, len(F[k]) - r), V.null(T.T, len(F["~" + k]) - r)
+                h = B["d"].T @ B["d"] @ np.eye(len(Ht))[int(hu)]
+                g = K["d"].T @ K["d"] @ sum(np.eye(len(Dt))[int(x)] for x in hd.split("+"))
+                h, g = h / np.linalg.norm(h), g / np.linalg.norm(g)
+                R = [np.linalg.svd(np.einsum("ia,jb,h,abh->ij", K[A], K[b], H, fill(Y[w], shape[w], rng, e))) for w, A, b, H in (("up", "Q", "u", h), ("down", "Q", "d", g), ("lepton", "L", "e", g))]
+                out.append(([x[1][:3] for x in R], np.abs(R[0][0].T @ R[1][0])))
+            ex = [[None if min(a, b) < 1e-9 else round(float(np.log2(a / b)), 1) for a, b in zip(x, y, strict=True)] for x, y in zip(out[0][0], out[1][0], strict=True)]
+            print("  H_u", hu, "H_d", hd, "seed", seed, "| up, down, lepton powers", ex, "| at 0.1", [np.round(x, 4).tolist() for x in out[0][0]], "| V at 0.1", np.round(out[0][1], 3).tolist(), "| V at 0.05", np.round(out[1][1], 3).tolist(), flush=True)
+
+
 if __name__ == "__main__":
-    {"six70": six70, "pairs": pairs, "same": same, "charge": charge, "why": why, "show": lambda n, on, seeds="3", top="7": V.powers(n, on, top, seeds, " " + ",".join(f"{.001 * (i + 1):.3f}" for i in range(len(V.Str(int(n)).o.p.F["d"]))))}[sys.argv[1]](*sys.argv[2:])
+    {"six70": six70, "pairs": pairs, "same": same, "charge": charge, "why": why, "mixing": mixing, "show": lambda n, on, seeds="3", top="7": V.powers(n, on, top, seeds, " " + ",".join(f"{.001 * (i + 1):.3f}" for i in range(len(V.Str(int(n)).o.p.F["d"]))))}[sys.argv[1]](*sys.argv[2:])

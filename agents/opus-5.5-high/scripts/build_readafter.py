@@ -1,8 +1,11 @@
 # ruff: noqa: E501, E731, E741, N803, N806
 """build-readafter: let the string turn on its first group, and look for colour, weak force and charge in what is left (report build-readafter.md)
-Strings: K:NUM = two operations (build_choose.string), 12:73 and 12:112 = one operation of order twelve, 6:I = one of order six (I of build_onetest).
+Strings: K:NUM = two operations (build_choose.string), 12:73 and 12:112 = one operation of order twelve, six:I = one of order six (I of build_onetest).
 
 read NAME...              : places at the origin, first group by the masses on disk or by the rule, places after it
+light NAME PICK         : what stays light after the first group
+drag NAME...             : scalars of the division pulled down by the first group
+down NAME...              : from its first group to SU(3) x SU(2) x U(1) alone
 twin K:NUM               : a string with a mirror: which of the two SU(3) survives
 many K,K.. SECONDS        : the same for every stored string of two operations, one line each, to local/readafter/many.pkl
 """
@@ -206,6 +209,19 @@ def tell(s, P, a, b, c):
     return sorted(set(out))
 
 
+def off(s, P, a, b, c, y):
+    """left vectors of the states whose charge is out of the grid of the Standard Model"""
+    out = []
+    for k in "fs":
+        p, best = s.out[k][0], None
+        for sg in (1, -1):
+            z = p @ y + sg * (p @ (a + 2 * b)) / 3 + (p @ c) / 2
+            g = np.abs(z - np.round(z)) > 1e-3
+            best = g if best is None or g.sum() < best.sum() else best
+        out.append(p[best])
+    return out
+
+
 def first(P, mu, bad, need=None, free=None, limit=40):
     """steepest group with charge zero, closed (integer program of build_thirteen)"""
     from scipy.optimize import Bounds, LinearConstraint, milp
@@ -230,7 +246,12 @@ def first(P, mu, bad, need=None, free=None, limit=40):
 def load(nm):
     """string, rule, masses of its ordinary scalars, indices of these, source of the masses"""
     k, num = nm.split(":")
-    if k in ("12", "6") and (k == "12" and int(num) > 50):
+    one = None
+    if k == "six":
+        import build_onetest as O
+        s, one = O.One(O.load()[int(num)]), int(num)
+        Q = O.Rule(s)
+    elif k == "12" and int(num) > 50:
         import build_onetest12 as Z
         s = Z.string(f"{num}:0")
         Q = Z.Rule12(s)
@@ -239,7 +260,7 @@ def load(nm):
         s = string(k, num)
         Q = Rule(s)
     import build_onetest as O
-    m, comp = O.rule_masses(s, Q)
+    m, comp = O.rule_masses(s, Q, one)
     src = "rule"
     if nm == "12:73":                                                     # exact masses of build-exact73 (its data file, as local/readafter/exact73.txt)
         for row in open(DIR + "exact73.txt"):
@@ -402,6 +423,149 @@ def whole(Q, s, on, u, tries=12):
         M = np.array(rows)
         best = max(best, len(M) - np.linalg.matrix_rank(np.c_[M.real, M.imag], 1e-6))
     return int(best), int((np.abs(H @ Q.p[on].T).max(1) < 1e-6).sum() + len(less(L, Q.p[on])))
+
+
+def zero(P):
+    """rows of P that can take part in a sum with charge zero and positive weights (linear programs)"""
+    from scipy.optimize import linprog
+    u, s, vt = np.linalg.svd(P, full_matrices=False)
+    R, out = P @ vt[:(s > 1e-8).sum()].T, np.zeros(len(P), bool)
+    for i in range(len(P)):
+        if not out[i]:
+            r = linprog(np.zeros(len(P)), A_eq=R.T, b_eq=np.zeros(R.shape[1]), bounds=[(1 if j == i else 0, None) for j in range(len(P))], method="highs")
+            if r.status == 0:
+                out |= r.x > 1e-9
+    return out
+
+
+def down(*names):
+    """after its own first group: can the fields that carry neither colour, weak force nor Y' finish the work down to SU(3) x SU(2)?"""
+    for nm in names:
+        t0 = time.time()
+        s, Q, m, N, src = load(nm)
+        P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+        v, lo, u = first(P, m[N], bad)
+        on = np.flatnonzero(u > 1e-6)
+        got, g, d = places(s, P[on])
+        H = np.array([h for h in s.roots if np.abs(P[on] @ h).max() < 1e-6])
+        print("STRING", nm, src, "first", round(v, 5), "bound", round(lo, 5), [(int(N[i]), round(float(u[i]), 3), round(float(m[N[i]]), 4)) for i in on], "| forces", g, "| generators (found, by roots)", whole(Q, s, N[on], u[on]), flush=True)
+        z = np.flatnonzero(Q.hand == 0)                                    # scalars of the division: tree mass^2 per unit of sum phi^2 along this group
+        if len(z):
+            K = sum(w * Q.contact(N[i], z) for i, w in zip(on, u[on], strict=True))
+            k = int(np.argmin(K))
+            print("   division scalars", len(z), "| least sum u c along the group", round(float(K[k]), 4), "| how many negative", int((K < -1e-4).sum()), "| one-loop mass^2 of the least", round(Q.mass(z[k])[0], 4), "| most negative one-loop mass^2 of all", round(min(Q.mass(i)[0] for i in z[:: max(1, len(z) // 60)]), 4), flush=True)
+        flat = bad[:, on].sum(1) == 0                                      # fields that the first group leaves without mass at tree level
+        flat[on] = False
+        g2 = first(P, m[N], bad, free=flat)
+        if g2:
+            o2 = np.flatnonzero(g2[2] > 1e-6)
+            print("   second group, by the masses of the origin and among the", int(flat.sum()), "fields still without tree mass:", round(g2[0], 5), "bound", round(g2[1], 5), [(int(N[i]), round(float(m[N[i]]), 4)) for i in o2], end=" | ")
+            b2 = brief(s, P[np.r_[on, o2]])
+            print("forces", b2[0], "U(1)", b2[1], "sites with total three", b2[2], "with Y", b2[3], flush=True)
+        for x in got:
+            if x[4] is None:
+                continue
+            a, b, c, pl = x[4]
+            big = next((X for X in simple(H) if name(X) == "A7"), None)
+            for (y, B), tl in zip(pl.sol, [tell(s, type("o", (), {"sol": [z], "total": pl.total}), a, b, c)[0] for z in pl.sol], strict=True):
+                z = np.flatnonzero((np.abs(P @ np.array([a, b, c, y]).T).max(1) < 1e-6) & (np.abs(P @ B.T).max(1) < 1e-6 if len(B) else True))
+                ok = z[zero(P[z])] if len(z) else z
+                own = [h for h in H if len(ok) == 0 or np.abs(P[ok] @ h).max() < 1e-6]
+                F = simple(np.array(own))
+                A = next(name(X) for X in F if np.abs(X - a).max(1).min() < 1e-6)
+                W = next(name(X) for X in F if np.abs(X - c).max(1).min() < 1e-6)
+                loose = off(s, pl, a, b, c, y)
+                loose = "no SU(8)" if big is None else sum(int((np.abs(p @ big.T).max(1) < 1e-6).sum()) for p in loose)
+                print("   place", x[:2], "off the grid and not under SU(8):", loose, "| U(1) left with all on:", len(less(span(s.out["f"][0], H), np.vstack([s.out["f"][0].sum(0)[None], P[ok], *([np.array(own)] if own else [])]))), "| Y (k_Y, free, off the grid, states)", tl, "| sin^2", round(1 / (1 + tl[0]), 4), "| neutral fields", len(z), "that can enter a sum zero", len(ok), "of negative mass^2 at the origin", int((m[N[ok]] < 0).sum()), "| with all of them on: colour in", A, "weak in", W, "| forces", "+".join(sorted(map(name, F))), flush=True)
+        print("  ", round(time.time() - t0), "s", flush=True)
+
+
+def charges(P, a, b, c, y, net):
+    """name under SU(3) x SU(2) x U(1)' of left vectors, on the side where the three families are (3,2) with 1/6"""
+    n = np.round(P @ np.array([a, b, c]).T).astype(int)
+    q = np.round(P @ y * (1 if net > 0 else 1), 4) + 0.
+    col = np.where((n[:, :2] == 0).all(1), "1", np.where([tuple(x) in {(1, 0), (-1, 1), (0, -1)} for x in n[:, :2].tolist()], "3", np.where([tuple(x) in {(0, 1), (1, -1), (-1, 0)} for x in n[:, :2].tolist()], "3b", "8")))
+    if net < 0:
+        col = np.where(col == "3", "3b", np.where(col == "3b", "3", col))
+    return [(x, int(abs(w)) + 1, round(float(z), 3) + 0.) for x, w, z in zip(col, n[:, 2], q, strict=True)]
+
+
+def light(nm, pick="0"):
+    """after the first group: which fermions get a mass from it, what is left, ordinary scalars by kind, products Q u H"""
+    s, Q, m, N, src = load(nm)
+    P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+    v, lo, u = first(P, m[N], bad)
+    on = np.flatnonzero(u > 1e-6)
+    got, g, d = places(s, P[on])
+    a, b, c, pl = [x[4] for x in got if x[4] is not None and x[4][3].sol][int(pick)]
+    y = pl.sol[0][0]
+    f, rf, _ = s.out["f"]
+    key = lambda w, r: tuple(w.tolist()) + tuple(r.tolist())
+    wf = np.round(72 * f).astype(int)
+    at = {key(w, r): i for i, (w, r) in enumerate(zip(wf, rf, strict=True))}
+    kf, ks = charges(f, a, b, c, y, pl.total), charges(Q.p, a, b, c, y, pl.total)
+    big = next((X for X in simple(np.array(s.roots)) if name(X) == "A7"), None)
+    hid = np.abs(f @ big.T).max(1) > 1e-6
+    dim = lambda k: {"1": 1, "3": 3, "3b": 3, "8": 8}[k[0]] * k[1]
+    M = np.zeros((len(f), len(f)))                                         # mass matrix by products of three with the fields on (either hand), entries drawn
+    rng = np.random.default_rng(0)
+    for i in N[on]:
+        for w, r in ((Q.w[i], Q.r[i]), (Q.w[Q.conj[i]], Q.r[Q.conj[i]])):
+            for x in range(len(f)):                                        # fermion + fermion + scalar: scalars of Q.F are minus the sum of labels
+                j = at.get(key(w - wf[x], r - rf[x]))
+                if j is not None:
+                    M[x, j] = M[j, x] = rng.uniform(.5, 1.5)
+    rk = np.linalg.matrix_rank(M)
+    print("STRING", nm, src, "on", [(int(N[i]), ks[N[i]]) for i in on], "| fermions", len(f), "with mass from the group", int(rk))
+    _, comp = connected_components(M != 0)
+    left = C()
+    for k in sorted(set(kf)):
+        for h in (False, True):
+            v = np.array([i for i in range(len(f)) if kf[i] == k and hid[i] == h], int)
+            if len(v):
+                left[("SU(8)" if h else "", *k)] = (len(v) / dim(k), (len(v) - np.linalg.matrix_rank(M[v])) / dim(k))
+    print("   fermions by kind (colour, weak dimension, Y'): (copies before, copies without mass)")
+    for k, z in sorted(left.items(), key=str):
+        print("     ", k, z)
+    kinds = collections.defaultdict(list)
+    for i in N:
+        kinds[ks[i]].append(i)
+    flat = {int(N[i]) for i in np.flatnonzero(bad[:, on].sum(1) == 0)}
+    print("   ordinary scalars by kind: least mass^2, and least among those the group leaves alone")
+    for k, z in sorted(kinds.items(), key=lambda q: min(m[q[1]])):
+        w = [i for i in z if int(i) in flat]
+        print("     ", k, "copies", len(z) / dim(k), "| least", round(float(m[z].min()), 4), "| flat", len(w) / dim(k), round(float(m[w].min()), 4) if w else None, "| negative", sum(m[i] < 0 for i in w) / dim(k), "under SU(8)", sum(np.abs(Q.p[i] @ big.T).max() > 1e-6 for i in z) / dim(k))
+    top = collections.defaultdict(set)
+    qi, ui = [i for i in range(len(f)) if kf[i] == ("3", 2, .167)], [i for i in range(len(f)) if kf[i][0] == "3b" and kf[i][1] == 1 and kf[i][2] == -.667]
+    for i in qi:
+        for j in ui:
+            h = Q.at.get(key(wf[i] + wf[j], rf[i] + rf[j]))
+            if h is not None:
+                top[int(h)].add((i, j))
+    print("   products Q u H:", [(h, ks[h], round(float(m[h]), 4), "flat" if h in flat or int(Q.conj[h]) in flat else "", len(z)) for h, z in sorted(top.items(), key=lambda q: m[q[0]])][:16], flush=True)
+
+
+def drag(*names):
+    """scalars of the division that the first group itself pulls down, by kind under the SU(3) x SU(2) x U(1)' that is left"""
+    for nm in names:
+        s, Q, m, N, src = load(nm)
+        P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+        v, lo, u = first(P, m[N], bad)
+        on = np.flatnonzero(u > 1e-6)
+        z = np.flatnonzero(Q.hand == 0)
+        K = sum(w * Q.contact(N[i], z) for i, w in zip(on, u[on], strict=True)) if len(z) else np.zeros(0)
+        print("STRING", nm, src, round(v, 5), "| division scalars", len(z), "pulled down", int((K < -1e-4).sum()), flush=True)
+        for x in places(s, P[on])[0]:
+            if x[4] is None:
+                continue
+            a, b, c, pl = x[4]
+            big = next((X for X in simple(np.array(s.roots)) if name(X) == "A7"), None)
+            for y, _B in pl.sol:
+                k, d = charges(Q.p[z], a, b, c, y, pl.total), collections.defaultdict(list)
+                for i, q in enumerate(k):
+                    if K[i] < -1e-4:
+                        d[("SU(8) " if big is not None and np.abs(Q.p[z[i]] @ big.T).max() > 1e-6 else "") + f"({q[0]},{q[1]}) {q[2]}"].append(K[i])
+                print("   place", x[:2], "k_Y", round(2 * float(y @ y), 4), "| pulled:", {q: (len(w), round(float(min(w)), 3)) for q, w in sorted(d.items(), key=lambda r: min(r[1]))}, flush=True)
 
 
 def twin(nm):

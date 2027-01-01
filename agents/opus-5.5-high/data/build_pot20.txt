@@ -1,0 +1,375 @@
+# build_pot20.py, outputs (1 January 2027); needs the masses of build_loop20.py and the lists of build_nolock.py in local/
+
+$ build_pot20.py facts 10 local/loop20/part_10_42_0.41.pkl
+scalars 764 of each hand Counter({6: 318, -6: 318, 0: 128}) fields 318 neutral 124
+scalars that feel SU(8): Counter({(0, 0.875): 128, (6, 1.5): 28, (-6, 1.5): 28}) hand of 67, 70, 78, 87: [6, 6, 6, 6]
+products of three fields: 416 | by kind [(('(4,2,1)', '(4,2,1)', '(6,1,1)'), 144), (('(1,1,1)', '(1,1,1)', '(1,1,1)'), 112), (('(1,1,1)', '(6,1,1)', '(6,1,1)'), 48), (('(1,1,1)', '(4,2,1)', '(4b,2,1)'), 40), (('(1,2,2)', '(4,2,1)', '(4b,1,2)'), 32), (('(4b,2,1)', '(4b,2,1)', '(6,1,1)'), 24), (('(1,2,2)', '(4,1,2)', '(4b,2,1)'), 16)]
+point local/loop20/part_10_42_0.41.pkl 35 values 5 breakers
+F terms inside the point: products with two fields on [((96, 467, 493), 3), ((476, 662, 681), 3), ((485, 571, 675), 3), ((485, 651, 688), 3), ((493, 624, 699), 3), ((553, 571, 585), 3), ((558, 571, 580), 3), ((588, 601, 620), 3), ((590, 599, 620), 3), ((626, 647, 658), 3), ((636, 637, 658), 3)]
+most even values: least u / sum 0.0172 slope sum mu u / sum u 0.0351 | least and largest slope over D = 0 -0.0435 0.0692
+least slope of a D = 0 direction that has each field on (0.001 at least): {27: -0.0432, 55: -0.0432, 96: -0.0434, 109: -0.0432, 459: -0.043, 467: -0.0434, 476: -0.0433, 485: -0.0433, 492: -0.0435, 493: -0.0435, 553: -0.0432, 558: -0.0432, 571: -0.0432, 580: -0.0432, 585: -0.0432, 588: -0.0432, 590: -0.0432, 591: -0.0432, 599: -0.0432, 601: -0.0432, 602: -0.0432, 620: -0.0432, 624: -0.0434, 626: -0.0432, 636: -0.0432, 637: -0.0432, 647: -0.0432, 651: -0.0433, 658: -0.0433, 662: -0.0433, 675: -0.0432, 680: -0.0431, 681: -0.0433, 688: -0.0432, 699: -0.0434}
+all neutral fields: 124 negative 32
+   D = 0 direction with slope -0.0435 fields [(492, np.float64(-0.0435)), (493, np.float64(-0.0435))] u [0.5, 0.5] | right [[3, 3, 0], [3, 3, 0]] F inside []
+   D = 0 direction with slope -0.0435 fields [(491, np.float64(-0.0435)), (494, np.float64(-0.0435))] u [0.5, 0.5] | right [[3, 3, 0], [3, 3, 0]] F inside []
+   D = 0 direction with slope -0.0329 fields [(56, np.float64(-0.0055)), (110, np.float64(-0.0466)), (111, np.float64(-0.0466))] u [0.333, 0.333, 0.333] | right [[0, 0, 6], [0, 0, 6], [0, 0, 6]] F inside []
+   D = 0 direction with slope -0.0329 fields [(56, np.float64(-0.0055)), (109, np.float64(-0.0466)), (112, np.float64(-0.0466))] u [0.333, 0.333, 0.333] | right [[0, 0, 6], [0, 0, 6], [0, 0, 6]] F inside []
+   D = 0 direction with slope -0.0317 fields [(109, np.float64(-0.0466)), (466, np.float64(-0.0049)), (491, np.float64(-0.0435))] u [0.333, 0.333, 0.333] | right [[0, 0, 6], [3, 3, 0], [3, 3, 0]] F inside [(109, 136, 161)]
+   D = 0 direction with slope -0.0317 fields [(110, np.float64(-0.0466)), (465, np.float64(-0.0049)), (491, np.float64(-0.0435))] u [0.333, 0.333, 0.333] | right [[0, 0, 6], [3, 3, 0], [3, 3, 0]] F inside [(110, 135, 161)]
+   D = 0 direction with slope -0.0189 fields [(465, np.float64(-0.0049)), (467, np.float64(-0.0225)), (470, np.float64(-0.0049)), (493, np.float64(-0.0435))] u [0.25, 0.25, 0.25, 0.25] | right [[3, 3, 0], [3, 3, 0], [3, 3, 0], [3, 3, 0]] F inside [(96, 137, 163), (111, 140, 163)]
+   D = 0 direction with slope -0.0189 fields [(466, np.float64(-0.0049)), (468, np.float64(-0.0225)), (469, np.float64(-0.0049)), (491, np.float64(-0.0435))] u [0.25, 0.25, 0.25, 0.25] | right [[3, 3, 0], [3, 3, 0], [3, 3, 0], [3, 3, 0]] F inside [(96, 138, 161), (109, 136, 161)]
+   D = 0 direction with slope -0.0173 fields [(53, np.float64(-0.0565)), (55, np.float64(0.0146)), (465, np.float64(-0.0049)), (467, np.float64(-0.0225))] u [0.25, 0.25, 0.25, 0.25] | right [[0, 6, 0], [0, 6, 0], [3, 3, 0], [3, 3, 0]] F inside []
+   D = 0 direction with slope -0.0173 fields [(52, np.float64(-0.0565)), (55, np.float64(0.0146)), (465, np.float64(-0.0049)), (468, np.float64(-0.0225))] u [0.25, 0.25, 0.25, 0.25] | right [[0, 6, 0], [0, 6, 0], [3, 3, 0], [3, 3, 0]] F inside []
+   D = 0 direction with slope -0.0173 fields [(25, np.float64(-0.0565)), (55, np.float64(0.0146)), (465, np.float64(-0.0049)), (467, np.float64(-0.0225))] u [0.25, 0.25, 0.25, 0.25] | right [[6, 0, 0], [0, 6, 0], [3, 3, 0], [3, 3, 0]] F inside [(25, 55, 111)]
+   D = 0 direction with slope -0.0173 fields [(24, np.float64(-0.0565)), (55, np.float64(0.0146)), (465, np.float64(-0.0049)), (468, np.float64(-0.0225))] u [0.25, 0.25, 0.25, 0.25] | right [[6, 0, 0], [0, 6, 0], [3, 3, 0], [3, 3, 0]] F inside []
+   D = 0 direction with slope -0.012 fields [(56, np.float64(-0.0055)), (466, np.float64(-0.0049)), (467, np.float64(-0.0225)), (468, np.float64(-0.0225)), (469, np.float64(-0.0049))] u [0.2, 0.2, 0.2, 0.2, 0.2] | right [[0, 0, 6], [3, 3, 0], [3, 3, 0], [3, 3, 0], [3, 3, 0]] F inside [(56, 137, 164), (56, 138, 162)]
+   D = 0 direction with slope -0.0044 fields [(56, np.float64(-0.0055)), (466, np.float64(-0.0049)), (468, np.float64(-0.0225)), (469, np.float64(-0.0049)), (470, np.float64(-0.0049)), (475, np.float64(0.0083)), (476, np.float64(0.0083)), (561, np.float64(-0.0699)), (662, np.float64(0.0286)), (663, np.float64(0.0286))] u [0.065, 0.129, 0.129, 0.161, 0.032, 0.097, 0.097, 0.097, 0.097, 0.097] | right [[0, 0, 6], [3, 3, 0], [3, 3, 0], [3, 3, 0], [3, 3, 0], [3, 3, 0], [3, 3, 0], [2, 2, 2], [2, 2, 2], [2, 2, 2]] F inside [(56, 138, 162), (145, 179, 289), (145, 280, 300), (145, 281, 298), (146, 179, 288), (146, 280, 299), (146, 281, 297)]
+   D = 0 direction with slope -0.0023 fields [(56, np.float64(-0.0055)), (465, np.float64(-0.0049)), (468, np.float64(-0.0225)), (469, np.float64(-0.0049)), (470, np.float64(-0.0049)), (475, np.float64(0.0083)), (663, np.float64(0.0286)), (697, np.float64(-0.0113))] u [0.105, 0.053, 0.211, 0.053, 0.105, 0.158, 0.158, 0.158] | right [[0, 0, 6], [3, 3, 0], [3, 3, 0], [3, 3, 0], [3, 3, 0], [3, 3, 0], [2, 2, 2], [1, 1, 4]] F inside [(56, 138, 162), (145, 231, 315), (145, 281, 298)]
+   no other negative D = 0 direction among the 109 left; least slope 0.0085
+all fields, charged too: least slope -0.0435 [(492, '(1,1,1)', np.float64(-0.0435)), (493, '(1,1,1)', np.float64(-0.0435))]
+
+$ build_pot20.py facts 9 local/loop20/part_9_45_0.45.pkl
+scalars 764 of each hand Counter({6: 318, -6: 318, 0: 128}) fields 318 neutral 124
+scalars that feel SU(8): Counter({(0, 0.875): 128, (6, 1.5): 28, (-6, 1.5): 28}) hand of 67, 70, 78, 87: 
+products of three fields: 346 | by kind [(('(1,1,1)', '(1,1,1)', '(1,1,1)'), 102), (('(1,2,2)', '(4,2,1)', '(4b,1,2)'), 64), (('(4b,1,2)', '(4b,1,2)', '(6,1,1)'), 48), (('(4,2,1)', '(4,2,1)', '(6,1,1)'), 48), (('(1,1,1)', '(4,2,1)', '(4b,2,1)'), 24), (('(4b,2,1)', '(4b,2,1)', '(6,1,1)'), 24), (('(1,2,2)', '(4,1,2)', '(4b,2,1)'), 16), (('(1,1,1)', '(1,2,2)', '(1,2,2)'), 12), (('(1,1,1)', '(4,1,2)', '(4b,1,2)'), 8)]
+point local/loop20/part_9_45_0.45.pkl 30 values 5 breakers
+F terms inside the point: products with two fields on [((21, 49, 102), 3), ((23, 47, 102), 2), ((23, 51, 106), 3), ((24, 46, 102), 2), ((25, 49, 106), 3), ((101, 451, 469), 0), ((106, 439, 483), 3), ((483, 557, 675), 2), ((483, 610, 698), 2), ((483, 648, 681), 2), ((484, 557, 674), 2), ((484, 608, 698), 2), ((484, 646, 681), 2), ((487, 661, 686), 2), ((488, 660, 686), 2), ((625, 643, 656), 3), ((632, 636, 656), 2), ((634, 635, 656), 2)]
+most even values: least u / sum 0.0164 slope sum mu u / sum u 0.0252 | least and largest slope over D = 0 -0.0002 0.0536
+least slope of a D = 0 direction that has each field on (0.001 at least): {21: -0.0001, 23: -0.0002, 25: -0.0001, 46: -0.0, 49: -0.0002, 51: -0.0001, 102: -0.0, 106: -0.0001, 439: -0.0001, 456: -0.0002, 483: -0.0001, 487: -0.0, 539: -0.0002, 557: -0.0, 563: -0.0001, 568: -0.0002, 608: -0.0, 625: -0.0002, 634: -0.0001, 636: -0.0002, 643: -0.0001, 646: -0.0, 656: -0.0001, 660: -0.0001, 674: -0.0002, 679: -0.0002, 681: -0.0001, 686: -0.0001, 696: -0.0001, 698: -0.0}
+all neutral fields: 124 negative 32
+   D = 0 direction with slope -0.0457 fields [(595, np.float64(-0.015)), (597, np.float64(-0.018)), (618, np.float64(-0.1042))] u [0.333, 0.333, 0.333] | right [[2, 2, 2], [2, 2, 2], [2, 2, 2]] F inside [(200, 215, 236), (202, 213, 236)]
+   D = 0 direction with slope -0.0397 fields [(595, np.float64(-0.015)), (644, np.float64(-0.014)), (679, np.float64(-0.0933)), (687, np.float64(-0.0367))] u [0.25, 0.25, 0.25, 0.25] | right [[2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4]] F inside []
+   D = 0 direction with slope -0.0275 fields [(51, np.float64(-0.0209)), (52, np.float64(0.0099)), (595, np.float64(-0.015)), (644, np.float64(-0.014)), (647, np.float64(-0.0532)), (687, np.float64(-0.0367)), (698, np.float64(-0.0351))] u [0.133, 0.067, 0.2, 0.067, 0.133, 0.2, 0.2] | right [[0, 6, 0], [0, 0, 6], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4]] F inside []
+   D = 0 direction with slope -0.0262 fields [(595, np.float64(-0.015)), (597, np.float64(-0.018)), (687, np.float64(-0.0367)), (698, np.float64(-0.0351))] u [0.25, 0.25, 0.25, 0.25] | right [[2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4]] F inside []
+   D = 0 direction with slope -0.0168 fields [(564, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (597, np.float64(-0.018)), (674, np.float64(-0.0241)), (698, np.float64(-0.0351))] u [0.143, 0.143, 0.143, 0.286, 0.143, 0.143] | right [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4]] F inside [(146, 182, 292), (207, 215, 227)]
+   D = 0 direction with slope -0.0168 fields [(478, np.float64(-0.0327)), (566, np.float64(0.0064)), (673, np.float64(-0.0241))] u [0.333, 0.333, 0.333] | right [[3, 3, 0], [2, 2, 2], [1, 1, 4]] F inside [(146, 184, 291)]
+   D = 0 direction with slope -0.0149 fields [(52, np.float64(0.0099)), (564, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (597, np.float64(-0.018)), (644, np.float64(-0.014)), (672, np.float64(-0.036)), (674, np.float64(-0.0241))] u [0.067, 0.133, 0.133, 0.133, 0.2, 0.067, 0.133, 0.133] | right [[0, 0, 6], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4]] F inside [(146, 182, 292), (207, 215, 227)]
+   D = 0 direction with slope -0.0129 fields [(38, np.float64(0.0123)), (545, np.float64(-0.0325)), (564, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (597, np.float64(-0.018)), (644, np.float64(-0.014)), (674, np.float64(-0.0241))] u [0.071, 0.071, 0.143, 0.143, 0.143, 0.214, 0.071, 0.143] | right [[0, 6, 0], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4]] F inside [(146, 182, 292), (207, 215, 227)]
+   D = 0 direction with slope -0.0129 fields [(38, np.float64(0.0123)), (566, np.float64(0.0064)), (574, np.float64(-0.0325)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (597, np.float64(-0.018)), (644, np.float64(-0.014)), (673, np.float64(-0.0241))] u [0.071, 0.143, 0.071, 0.143, 0.143, 0.214, 0.071, 0.143] | right [[0, 6, 0], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4]] F inside [(146, 184, 291), (207, 215, 227)]
+   D = 0 direction with slope -0.0118 fields [(38, np.float64(0.0123)), (556, np.float64(-0.0284)), (564, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (597, np.float64(-0.018)), (644, np.float64(-0.014)), (674, np.float64(-0.0241))] u [0.091, 0.091, 0.182, 0.091, 0.091, 0.182, 0.091, 0.182] | right [[0, 6, 0], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4]] F inside [(146, 182, 292), (207, 215, 227)]
+   D = 0 direction with slope -0.0103 fields [(38, np.float64(0.0123)), (51, np.float64(-0.0209)), (106, np.float64(0.022)), (564, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (597, np.float64(-0.018)), (644, np.float64(-0.014)), (674, np.float64(-0.0241))] u [0.091, 0.091, 0.045, 0.136, 0.136, 0.091, 0.136, 0.091, 0.182] | right [[0, 6, 0], [0, 6, 0], [0, 0, 6], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4]] F inside [(23, 51, 106), (146, 182, 292), (207, 215, 227)]
+   D = 0 direction with slope -0.0103 fields [(38, np.float64(0.0123)), (51, np.float64(-0.0209)), (53, np.float64(0.022)), (562, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (597, np.float64(-0.018)), (644, np.float64(-0.014)), (673, np.float64(-0.0241)), (675, np.float64(-0.0241))] u [0.091, 0.091, 0.045, 0.136, 0.136, 0.091, 0.136, 0.091, 0.045, 0.136] | right [[0, 6, 0], [0, 6, 0], [0, 0, 6], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4]] F inside [(22, 51, 53), (146, 180, 293), (207, 215, 227)]
+   D = 0 direction with slope -0.0103 fields [(38, np.float64(0.0123)), (51, np.float64(-0.0209)), (105, np.float64(0.022)), (562, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (597, np.float64(-0.018)), (644, np.float64(-0.014)), (675, np.float64(-0.0241))] u [0.091, 0.091, 0.045, 0.136, 0.136, 0.091, 0.136, 0.091, 0.182] | right [[0, 6, 0], [0, 6, 0], [0, 0, 6], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4]] F inside [(24, 51, 105), (146, 180, 293), (207, 215, 227)]
+   D = 0 direction with slope -0.0065 fields [(51, np.float64(-0.0209)), (456, np.float64(-0.0101)), (459, np.float64(0.0149)), (562, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (677, np.float64(-0.0129)), (699, np.float64(-0.0057))] u [0.1, 0.1, 0.1, 0.2, 0.1, 0.2, 0.1, 0.1] | right [[0, 6, 0], [3, 3, 0], [3, 3, 0], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4]] F inside []
+   D = 0 direction with slope -0.0065 fields [(25, np.float64(-0.0208)), (456, np.float64(-0.0101)), (459, np.float64(0.0149)), (562, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (677, np.float64(-0.0129)), (699, np.float64(-0.0057))] u [0.1, 0.1, 0.1, 0.2, 0.1, 0.2, 0.1, 0.1] | right [[6, 0, 0], [3, 3, 0], [3, 3, 0], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4]] F inside []
+   D = 0 direction with slope -0.0062 fields [(456, np.float64(-0.0101)), (562, np.float64(0.0064)), (564, np.float64(0.0064)), (566, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (644, np.float64(-0.014)), (656, np.float64(-0.0183)), (695, np.float64(-0.0057)), (699, np.float64(-0.0057))] u [0.062, 0.187, 0.062, 0.062, 0.125, 0.187, 0.062, 0.063, 0.063, 0.125] | right [[3, 3, 0], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4]] F inside []
+   D = 0 direction with slope -0.0062 fields [(562, np.float64(0.0064)), (589, np.float64(-0.0137)), (595, np.float64(-0.015)), (644, np.float64(-0.014)), (677, np.float64(-0.0129)), (695, np.float64(-0.0057)), (699, np.float64(-0.0057))] u [0.273, 0.091, 0.182, 0.091, 0.091, 0.091, 0.182] | right [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4], [1, 1, 4]] F inside []
+   D = 0 direction with slope -0.0062 fields [(562, np.float64(0.0064)), (582, np.float64(-0.0149)), (589, np.float64(-0.0137)), (644, np.float64(-0.014)), (677, np.float64(-0.0129)), (695, np.float64(-0.0057)), (699, np.float64(-0.0057))] u [0.273, 0.182, 0.091, 0.091, 0.091, 0.091, 0.182] | right [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [1, 1, 4], [1, 1, 4], [1, 1, 4]] F inside []
+   no other negative D = 0 direction among the 106 left; least slope 0.0044
+all fields, charged too: least slope -0.0511 [(42, '(1,2,2)', np.float64(-0.0619)), (52, '(1,1,1)', np.float64(0.0099)), (595, '(1,1,1)', np.float64(-0.015)), (618, '(1,1,1)', np.float64(-0.1042)), (630, '(1,2,2)', np.float64(-0.0142)), (644, '(1,1,1)', np.float64(-0.014)), (647, '(1,1,1)', np.float64(-0.0532)), (679, '(1,1,1)', np.float64(-0.0933))]
+
+$ build_pot20.py signs 10
+roots that move scalars 39 | products 416 signs Counter({1: 210, -1: 206}) | change of W under a root, relative, largest 6.023953712213626e-17
+gradient -1587.8123379025053 -1587.812337600083
+finite rotation: V 7227.377066565457 -> 7227.377066565457
+finite rotation: V 7227.377066565457 -> 7227.3770665654565
+finite rotation: V 7227.377066565457 -> 7227.377066565456
+
+$ build_pot20.py signs 9
+roots that move scalars 39 | products 346 signs Counter({1: 184, -1: 162}) | change of W under a root, relative, largest 5.4175878210345865e-17
+gradient -3040.1289044675646 -3040.128904073348
+finite rotation: V 6771.431684947542 -> 6771.431684947539
+finite rotation: V 6771.431684947542 -> 6771.4316849475435
+finite rotation: V 6771.431684947542 -> 6771.431684947542
+
+$ build_pot20.py flat 10 local/loop20/part_10_42_0.41.pkl local/pot20/ff35.pkl
+local/loop20/part_10_42_0.41.pkl | tree-level V / g^2 with all 35 values^2 between 0.25 and 1 (times t^2 if they are between 0.25 t and t): least of 12 searches [2.0625 2.0625 2.0625 2.0625]
+pairs of fields on inside a product 33 | largest part with D = 0 and F = 0: 11 rank 10 -> 6 | mean mu 0.0348 least slope 0.0257 [109, 558, 585, 591, 602, 620, 637, 647, 681, 688, 699]
+roots left with the breakers 64 -> 64 | roots without them 72 72
+
+$ build_pot20.py flat 10 local/loop20/point_10_0_0_3_0_42_0.41.pkl local/pot20/ff42.pkl
+local/loop20/point_10_0_0_3_0_42_0.41.pkl | tree-level V / g^2 with all 42 values^2 between 0.25 and 1 (times t^2 if they are between 0.25 t and t): least of 12 searches [2.6218 2.6218 2.6218 2.6218]
+pairs of fields on inside a product 42 | largest part with D = 0 and F = 0: 23 rank 10 -> 9 | mean mu 0.0256 least slope 0.0284 [26, 27, 54, 55, 109, 110, 459, 467, 476, 557, 558, 584, 585, 591, 602, 620, 626, 637, 674, 675, 680, 688, 699]
+roots left with the breakers 64 -> 64 | roots without them 72 72
+
+$ build_pot20.py flat 10 local/loop20/p31.pkl local/pot20/ff31.pkl
+local/loop20/p31.pkl | tree-level V / g^2 with all 31 values^2 between 0.25 and 1 (times t^2 if they are between 0.25 t and t): least of 12 searches [1.5134 1.5134 1.5134 1.5134]
+pairs of fields on inside a product 22 | largest part with D = 0 and F = 0: 21 rank 10 -> 10 | mean mu 0.0518 least slope 0.0111 [12, 40, 53, 55, 459, 468, 558, 559, 585, 586, 588, 609, 611, 634, 647, 663, 670, 678, 683, 691, 697]
+roots left with the breakers 64 -> 64 | roots without them 72 72
+
+$ build_pot20.py flat 9 local/loop20/part_9_45_0.45.pkl local/pot20/ff30.pkl
+local/loop20/part_9_45_0.45.pkl | tree-level V / g^2 with all 30 values^2 between 0.25 and 1 (times t^2 if they are between 0.25 t and t): least of 12 searches [1.7739 1.7739 1.7739 1.7739]
+pairs of fields on inside a product 27 | largest part with D = 0 and F = 0: 17 rank 10 -> 9 | mean mu 0.0248 least slope -0.0002 [21, 23, 25, 46, 439, 456, 539, 563, 568, 625, 634, 636, 646, 674, 679, 686, 696]
+roots left with the breakers 64 -> 64 | roots without them 72 72
+
+$ build_pot20.py zero 10 local/loop20/point_10_0_0_3_0_42_0.41.pkl local/pot20/z42.pkl
+local/loop20/point_10_0_0_3_0_42_0.41.pkl | fields 42 rank 10 | different zeros 21 of 40 | ranks Counter({np.int64(9): 7, np.int64(7): 5, np.int64(8): 5, np.int64(6): 3, np.int64(2): 1})
+   rank 9 slope 0.0306 fields 25 (26, 27, 54, 55, 109, 110, 459, 467, 476, 557, 558, 584, 585, 591, 602, 620, 626, 636, 637, 647, 674, 675, 680, 688, 699)
+   rank 9 slope 0.0317 fields 25 (26, 27, 54, 55, 109, 110, 459, 467, 476, 557, 558, 584, 585, 591, 602, 620, 626, 636, 637, 647, 651, 674, 675, 680, 699)
+   rank 9 slope 0.0351 fields 24 (26, 27, 54, 55, 109, 110, 467, 476, 557, 558, 584, 585, 591, 602, 620, 626, 636, 637, 647, 674, 675, 680, 688, 699)
+   rank 9 slope 0.036 fields 19 (109, 110, 459, 467, 476, 557, 558, 584, 585, 591, 602, 620, 626, 637, 674, 675, 680, 688, 699)
+   rank 9 slope 0.0368 fields 23 (26, 27, 54, 55, 109, 110, 467, 476, 557, 558, 584, 585, 591, 602, 620, 636, 637, 647, 651, 674, 675, 680, 699)
+   rank 9 slope 0.0369 fields 22 (26, 27, 54, 55, 109, 110, 467, 476, 557, 558, 584, 585, 591, 602, 620, 636, 647, 651, 674, 675, 680, 699)
+
+$ build_pot20.py left 10 local/pot20/z42.pkl local/pot20/p25.pkl
+   fields 25 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0306
+   fields 25 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0317
+   fields 24 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0351
+   fields 19 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.036
+   fields 23 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0368
+   fields 22 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0369
+   fields 23 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0374
+   fields 24 rank alone 8 | with ours and breakers 21 of 22 | roots left 64 | slope 0.0284
+   fields 25 rank alone 8 | with ours and breakers 21 of 22 | roots left 64 | slope 0.0341
+   fields 25 rank alone 8 | with ours and breakers 21 of 22 | roots left 64 | slope 0.0348
+   fields 25 rank alone 8 | with ours and breakers 21 of 22 | roots left 64 | slope 0.0348
+   fields 19 rank alone 8 | with ours and breakers 21 of 22 | roots left 64 | slope 0.0364
+   kept (26, 27, 54, 55, 109, 110, 459, 467, 476, 557, 558, 584, 585, 591, 602, 620, 626, 636, 637, 647, 674, 675, 680, 688, 699)
+
+$ build_pot20.py zero 9 local/loop20/point_9_0_0_3_0_45_0.45.pkl local/pot20/z45.pkl
+local/loop20/point_9_0_0_3_0_45_0.45.pkl | fields 45 rank 10 | different zeros 12 of 40 | ranks Counter({np.int64(9): 7, np.int64(10): 3, np.int64(8): 2})
+   rank 10 slope 0.0076 fields 35 (20, 21, 23, 24, 25, 46, 47, 49, 50, 51, 439, 456, 539, 557, 563, 568, 608, 610, 624, 625, 632, 634, 635, 636, 643, 645, 646, 648, 674, 675, 679, 681, 686, 696, 698)
+   rank 10 slope 0.0085 fields 34 (20, 21, 23, 24, 25, 46, 47, 49, 50, 51, 439, 456, 539, 563, 568, 608, 610, 624, 625, 632, 634, 635, 636, 643, 645, 646, 648, 674, 675, 679, 681, 686, 696, 698)
+   rank 10 slope 0.0199 fields 33 (20, 21, 23, 24, 25, 46, 47, 49, 51, 439, 456, 539, 563, 568, 608, 610, 624, 625, 632, 634, 635, 636, 643, 645, 646, 648, 674, 675, 679, 681, 686, 696, 698)
+   rank 9 slope 0.0042 fields 32 (23, 24, 25, 47, 49, 50, 51, 439, 456, 483, 484, 487, 488, 539, 563, 568, 624, 625, 632, 634, 635, 636, 643, 645, 646, 648, 660, 661, 674, 675, 679, 696)
+   rank 9 slope 0.0072 fields 35 (20, 21, 23, 24, 25, 46, 47, 49, 50, 51, 439, 456, 483, 484, 487, 488, 539, 563, 568, 624, 625, 632, 634, 635, 636, 643, 645, 646, 648, 660, 661, 674, 675, 679, 696)
+   rank 9 slope 0.0151 fields 32 (20, 21, 23, 24, 25, 46, 47, 49, 50, 51, 439, 456, 483, 484, 539, 563, 568, 624, 625, 632, 634, 635, 636, 643, 645, 646, 648, 674, 675, 679, 686, 696)
+
+$ build_pot20.py left 9 local/pot20/z45.pkl local/pot20/p35.pkl
+   fields 35 rank alone 10 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0076
+   fields 34 rank alone 10 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0085
+   fields 33 rank alone 10 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0199
+   fields 32 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0042
+   fields 35 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0072
+   fields 32 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0151
+   fields 34 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0157
+   fields 34 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0161
+   fields 33 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0181
+   fields 34 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0183
+   fields 30 rank alone 8 | with ours and breakers 21 of 22 | roots left 64 | slope 0.0113
+   fields 29 rank alone 8 | with ours and breakers 21 of 22 | roots left 64 | slope 0.0123
+   kept (20, 21, 23, 24, 25, 46, 47, 49, 50, 51, 439, 456, 539, 557, 563, 568, 608, 610, 624, 625, 632, 634, 635, 636, 643, 645, 646, 648, 674, 675, 679, 681, 686, 696, 698)
+
+$ build_pot20.py sharp 9 local/pot20/z45.pkl
+zero (20, 21, 23) ... 35 fields: largest D or F 6.2e-16 | values^2 (sum 1.0 ) {20: 0.0078, 21: 0.0059, 23: 0.0035, 24: 0.0012, 25: 0.0031, 46: 0.0038, 47: 0.0113, 49: 0.0258, 50: 0.0086, 51: 0.0223, 439: 0.0145, 456: 0.0137, 539: 0.1474, 557: 0.0001, 563: 0.0135, 568: 0.0169, 608: 0.0001, 610: 0.0, 624: 0.0573, 625: 0.0043, 632: 0.0076, 634: 0.0034, 635: 0.01, 636: 0.1622, 643: 0.0036, 645: 0.0123, 646: 0.0005, 648: 0.0002, 674: 0.1392, 675: 0.0498, 679: 0.1915, 681: 0.0163, 686: 0.0311, 696: 0.0111, 698: 0.0001} | slope 0.0076
+products of a field on with a breaker: [] | two breakers [(101, 451, 469)]
+   least slope on the zeros: -0.0002 tree part 8.5e-09 fields 6 rank 19 {568: 0.25, 635: 0.09, 636: 0.16, 674: 0.16, 675: 0.09, 679: 0.25}
+   least slope on the zeros: -0.0002 tree part 8.5e-09 fields 6 rank 19 {568: 0.25, 635: 0.05, 636: 0.2, 674: 0.2, 675: 0.05, 679: 0.25}
+   least slope on the zeros: -0.0002 tree part 8.5e-09 fields 6 rank 19 {568: 0.25, 635: 0.16, 636: 0.09, 674: 0.09, 675: 0.16, 679: 0.25}
+   least slope on the zeros: -0.0002 tree part 8.5e-09 fields 6 rank 19 {568: 0.25, 635: 0.14, 636: 0.11, 674: 0.11, 675: 0.14, 679: 0.25}
+
+$ build_pot20.py sharp 10 local/pot20/z42.pkl
+zero (26, 27, 54) ... 25 fields: largest D or F 7.7e-16 | values^2 (sum 1.0 ) {26: 0.0028, 27: 0.0063, 54: 0.0017, 55: 0.0044, 109: 0.0021, 110: 0.0625, 459: 0.0021, 467: 0.0293, 476: 0.0466, 557: 0.1231, 558: 0.0028, 584: 0.0334, 585: 0.0546, 591: 0.0237, 602: 0.1419, 620: 0.1092, 626: 0.0103, 636: 0.0191, 637: 0.0234, 647: 0.0435, 674: 0.0194, 675: 0.0519, 680: 0.0293, 688: 0.0185, 699: 0.1383} | slope 0.0306
+products of a field on with a breaker: [] | two breakers []
+   least slope on the zeros: -0.0435 tree part 4.9e-12 fields 2 rank 16 {492: 0.5, 493: 0.5}
+   least slope on the zeros: -0.0435 tree part 4.9e-12 fields 2 rank 16 {492: 0.5, 493: 0.5}
+   least slope on the zeros: -0.0435 tree part 4.9e-12 fields 2 rank 16 {492: 0.5, 493: 0.5}
+   least slope on the zeros: -0.0435 tree part 4.9e-12 fields 2 rank 16 {492: 0.5, 493: 0.5}
+
+$ build_pot20.py held 10 local/loop20/point_10_0_0_3_0_42_0.41.pkl
+string 10 local/loop20/point_10_0_0_3_0_42_0.41.pkl 42 fields on
+   (1,2,2) (1,2,2) fields [(565, np.float64(-0.0058)), (597, np.float64(-0.0142)), (608, np.float64(-0.0142)), (632, np.float64(-0.0142)), (643, np.float64(-0.0142)), (687, np.float64(-0.0481)), (695, np.float64(-0.0481))] | orders of the products that join them [[9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9]] | pairs joined 0 without any product [565, 597, 608, 632, 643, 687, 695]
+       best least mass^2 with free D shifts: all 1.0 | those without partner 1.0
+   (6,1,1) (6,1,1) fields [(0, np.float64(0.0556)), (1, np.float64(0.0556)), (28, np.float64(0.0556)), (29, np.float64(0.0556)), (103, np.float64(0.0765)), (447, np.float64(0.0361)), (448, np.float64(0.0361))] | orders of the products that join them [[9, 3, 9, 1, 9, 2, 9], [3, 9, 1, 9, 9, 9, 9], [9, 1, 9, 3, 9, 2, 9], [1, 9, 3, 9, 9, 9, 9], [9, 9, 9, 9, 4, 9, 1], [2, 9, 2, 9, 9, 9, 9], [9, 9, 9, 9, 1, 9, 3]] | pairs joined 3 without any product []
+       best least mass^2 with free D shifts: all 1.0 | those without partner -
+   (4,2,1) (4b,2,1) fields [(11, np.float64(-0.0155)), (39, np.float64(-0.0155)), (107, np.float64(0.0354)), (108, np.float64(0.0354)), (484, np.float64(-0.0025)), (462, np.float64(0.0185)), (478, np.float64(-0.0025))] | orders of the products that join them [[9, 9], [9, 9], [1, 9], [9, 1], [9, 3]] | pairs joined 2 without any product [11, 39]
+       best least mass^2 with free D shifts: all -0.0025 | those without partner 1.0
+   (4,1,2) (4b,1,2) fields [(664, np.float64(-0.0339)), (552, np.float64(0.0344)), (579, np.float64(0.0344)), (619, np.float64(0.0083)), (657, np.float64(0.0083))] | orders of the products that join them [[9, 9, 9, 9]] | pairs joined 0 without any product [664, 552, 579, 619, 657]
+       best least mass^2 with free D shifts: all 1.0 | those without partner 1.0
+   D = 0 directions with Higgs only: slope None 7 doublet pairs
+
+$ build_pot20.py held 10 local/pot20/p25.pkl
+string 10 local/pot20/p25.pkl 25 fields on
+   (1,2,2) (1,2,2) fields [(565, np.float64(-0.0058)), (597, np.float64(-0.0142)), (608, np.float64(-0.0142)), (632, np.float64(-0.0142)), (643, np.float64(-0.0142)), (687, np.float64(-0.0481)), (695, np.float64(-0.0481))] | orders of the products that join them [[9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9]] | pairs joined 0 without any product [565, 597, 608, 632, 643, 687, 695]
+       best least mass^2 with free D shifts: all 1.0 | those without partner 1.0
+   (6,1,1) (6,1,1) fields [(0, np.float64(0.0556)), (1, np.float64(0.0556)), (28, np.float64(0.0556)), (29, np.float64(0.0556)), (103, np.float64(0.0765)), (447, np.float64(0.0361)), (448, np.float64(0.0361))] | orders of the products that join them [[9, 9, 9, 9, 9, 2, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 2, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [2, 9, 2, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9]] | pairs joined 1 without any product [1, 29, 103, 448]
+       best least mass^2 with free D shifts: all 1.0 | those without partner 1.0
+   (4,2,1) (4b,2,1) fields [(11, np.float64(-0.0155)), (39, np.float64(-0.0155)), (107, np.float64(0.0354)), (108, np.float64(0.0354)), (484, np.float64(-0.0025)), (462, np.float64(0.0185)), (478, np.float64(-0.0025))] | orders of the products that join them [[9, 9], [9, 9], [1, 9], [9, 1], [9, 4]] | pairs joined 2 without any product [11, 39]
+       best least mass^2 with free D shifts: all -0.0025 | those without partner 1.0
+   (4,1,2) (4b,1,2) fields [(664, np.float64(-0.0339)), (552, np.float64(0.0344)), (579, np.float64(0.0344)), (619, np.float64(0.0083)), (657, np.float64(0.0083))] | orders of the products that join them [[9, 9, 9, 9]] | pairs joined 0 without any product [664, 552, 579, 619, 657]
+       best least mass^2 with free D shifts: all 1.0 | those without partner 1.0
+   D = 0 directions with Higgs only: slope None 7 doublet pairs
+
+$ build_pot20.py held 9 local/pot20/p35.pkl
+string 9 local/pot20/p35.pkl 35 fields on
+   (1,2,2) (1,2,2) fields [(1, np.float64(-0.0619)), (27, np.float64(-0.0619)), (95, np.float64(-0.0311)), (444, np.float64(-0.0261)), (629, np.float64(-0.0142)), (640, np.float64(-0.0142)), (684, np.float64(-0.0481))] | orders of the products that join them [[9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9, 9, 9, 9]] | pairs joined 0 without any product [1, 27, 95, 444, 629, 640, 684]
+       best least mass^2 with free D shifts: all 1.0 | those without partner 1.0
+   (6,1,1) (6,1,1) fields [(5, np.float64(0.0184)), (31, np.float64(0.0184)), (446, np.float64(0.0034)), (561, np.float64(0.0476)), (594, np.float64(0.0622)), (607, np.float64(0.0622)), (694, np.float64(-0.0057))] | orders of the products that join them [[9, 9, 9, 9, 2, 2, 9], [9, 9, 9, 9, 2, 2, 9], [9, 9, 9, 9, 2, 2, 9], [9, 9, 9, 4, 9, 9, 3], [2, 2, 2, 9, 9, 9, 9], [2, 2, 2, 9, 9, 9, 9], [9, 9, 9, 3, 9, 9, 3]] | pairs joined 3 without any product []
+       best least mass^2 with free D shifts: all 1.0 | those without partner -
+   (4,2,1) (4b,2,1) fields [(99, np.float64(-0.019)), (477, np.float64(-0.0025)), (544, np.float64(0.0136)), (573, np.float64(0.0136)), (617, np.float64(0.0335)), (471, np.float64(-0.0025)), (669, np.float64(-0.0198))] | orders of the products that join them [[1, 9], [4, 9], [9, 9], [9, 9], [9, 3]] | pairs joined 2 without any product [544, 573]
+       best least mass^2 with free D shifts: all -0.0025 | those without partner 1.0
+   (4,1,2) (4b,1,2) fields [(450, np.float64(-0.0085)), (11, np.float64(0.0092)), (37, np.float64(0.0092)), (101, np.float64(0.01)), (655, np.float64(0.0083))] | orders of the products that join them [[9, 9, 9, 9]] | pairs joined 0 without any product [450, 11, 37, 101, 655]
+       best least mass^2 with free D shifts: all 1.0 | those without partner 1.0
+   D = 0 directions with Higgs only: slope None 7 doublet pairs
+
+$ build_pot20.py bottom 10 0.1 6 neutral 0 1
+string 10 fields neutral 124 wall 0.1 | V / g^2 of the searches [np.float64(-0.04378), np.float64(-0.04378), np.float64(-0.04378), np.float64(-0.04378), np.float64(-0.04378), np.float64(-0.04378)]
+  V -0.04378 | sum of u by kind {'(1,1,1)': 1.705} | fields above 1e-4: 19 | Cartan left at least 15 | roots that keep every value 76 | sum mu u -0.0504
+    largest [(494, '(1,1,1)', 0.107), (492, '(1,1,1)', 0.107), (467, '(1,1,1)', 0.106), (468, '(1,1,1)', 0.106), (561, '(1,1,1)', 0.103), (491, '(1,1,1)', 0.102), (493, '(1,1,1)', 0.102), (53, '(1,1,1)', 0.101), (52, '(1,1,1)', 0.101), (25, '(1,1,1)', 0.101), (24, '(1,1,1)', 0.101), (466, '(1,1,1)', 0.086), (469, '(1,1,1)', 0.086), (54, '(1,1,1)', 0.082)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.0, 0.0, 0.0]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0675, '(1,1,1;8s)': -0.0005, '(1,2,2)': -0.0725, '(4,1,2)': 0.001, '(4,2,1)': -0.0343, '(4b,1,2)': -0.0101, '(4b,2,1)': 0.0212, '(6,1,1)': 0.0421} | negative Counter({'(1,2,2)': 56, '(4,2,1)': 48, '(4b,1,2)': 32, '(1,1,1)': 15}) | shift p.d at most 0.0801
+
+$ build_pot20.py bottom 10 0.1 8 local/loop20/point_10_0_0_3_0_42_0.41.pkl 0 1
+string 10 fields local/loop20/point_10_0_0_3_0_42_0.41.pkl 42 wall 0.1 | V / g^2 of the searches [np.float64(-0.01003), np.float64(-0.01003), np.float64(-0.01003), np.float64(-0.01003), np.float64(-0.01003), np.float64(-0.01003), np.float64(-0.01003), np.float64(-0.01003)]
+  V -0.01003 | sum of u by kind {'(1,1,1)': 0.27} | fields above 1e-4: 5 | Cartan left at least 18 | roots that keep every value 74 | sum mu u -0.0114
+    largest [(492, '(1,1,1)', 0.104), (493, '(1,1,1)', 0.104), (110, '(1,1,1)', 0.028), (109, '(1,1,1)', 0.023), (620, '(1,1,1)', 0.011)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.0, 0.0, 0.0]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0597, '(1,1,1;8s)': 0.0303, '(1,2,2)': -0.0528, '(4,1,2)': -0.0387, '(4,2,1)': -0.0137, '(4b,1,2)': -0.0085, '(4b,2,1)': -0.0025, '(6,1,1)': 0.0343} | negative Counter({'(1,2,2)': 56, '(4,2,1)': 48, '(1,1,1)': 23, '(4,1,2)': 16, '(4b,1,2)': 16, '(4b,2,1)': 16}) | shift p.d at most 0.0353
+
+$ build_pot20.py bottom 9 0.1 6 neutral 0 1
+string 9 fields neutral 124 wall 0.1 | V / g^2 of the searches [np.float64(-0.0363), np.float64(-0.0363), np.float64(-0.0363), np.float64(-0.0363), np.float64(-0.0363), np.float64(-0.0363)]
+  V -0.0363 | sum of u by kind {'(1,1,1)': 1.575} | fields above 1e-4: 25 | Cartan left at least 12 | roots that keep every value 72 | sum mu u -0.0406
+    largest [(647, '(1,1,1)', 0.108), (679, '(1,1,1)', 0.106), (644, '(1,1,1)', 0.104), (633, '(1,1,1)', 0.104), (595, '(1,1,1)', 0.102), (582, '(1,1,1)', 0.102), (51, '(1,1,1)', 0.102), (25, '(1,1,1)', 0.102), (687, '(1,1,1)', 0.101), (618, '(1,1,1)', 0.1), (589, '(1,1,1)', 0.095), (602, '(1,1,1)', 0.095), (609, '(1,1,1)', 0.068), (698, '(1,1,1)', 0.047)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.0, 0.0, 0.0]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0814, '(1,1,1;8s)': 0.0036, '(1,2,2)': -0.0728, '(4,1,2)': -0.006, '(4,2,1)': 0.0001, '(4b,1,2)': -0.024, '(4b,2,1)': 0.0006, '(6,1,1)': -0.0196} | negative Counter({'(1,2,2)': 56, '(4b,1,2)': 32, '(1,1,1)': 17, '(4,1,2)': 16, '(6,1,1)': 12}) | shift p.d at most 0.0667
+
+$ build_pot20.py bottom 9 0.1 8 local/pot20/p35.pkl 0 1
+string 9 fields local/pot20/p35.pkl 35 wall 0.1 | V / g^2 of the searches [np.float64(-0.00713), np.float64(-0.00713), np.float64(-0.00713), np.float64(-0.00713), np.float64(-0.00713), np.float64(-0.00713), np.float64(-0.00713), np.float64(-0.00713)]
+  V -0.00713 | sum of u by kind {'(1,1,1)': 0.24} | fields above 1e-4: 6 | Cartan left at least 16 | roots that keep every value 72 | sum mu u -0.0112
+    largest [(679, '(1,1,1)', 0.103), (674, '(1,1,1)', 0.038), (456, '(1,1,1)', 0.037), (698, '(1,1,1)', 0.026), (563, '(1,1,1)', 0.025), (675, '(1,1,1)', 0.01)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.0, 0.0, 0.0]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0624, '(1,1,1;8s)': 0.0082, '(1,2,2)': -0.0984, '(4,1,2)': -0.0071, '(4,2,1)': 0.0064, '(4b,1,2)': -0.0153, '(4b,2,1)': 0.0079, '(6,1,1)': -0.0234} | negative Counter({'(1,2,2)': 56, '(1,1,1)': 35, '(4b,1,2)': 32, '(4,1,2)': 16, '(6,1,1)': 12}) | shift p.d at most 0.0779
+
+$ build_pot20.py bottom 10 0.1 4 all 0 2
+string 10 fields all 318 wall 0.1 | V / g^2 of the searches [np.float64(-0.13161), np.float64(-0.13161), np.float64(-0.11616), np.float64(-0.10491)]
+  V -0.13161 | sum of u by kind {'(1,2,2)': 2.872, '(1,1,1)': 1.677, '(4b,2,1)': 0.975, '(4,1,2)': 0.811, '(4,2,1)': 0.635, '(4b,1,2)': 0.335} | fields above 1e-4: 98 | Cartan left at least 7 | roots that keep every value 56 | sum mu u -0.1352
+    largest [(561, '(1,1,1)', 0.108), (494, '(1,1,1)', 0.106), (468, '(1,1,1)', 0.105), (112, '(1,1,1)', 0.104), (111, '(1,1,1)', 0.104), (693, '(1,2,2)', 0.104), (692, '(1,2,2)', 0.104), (695, '(1,2,2)', 0.104), (694, '(1,2,2)', 0.104), (684, '(1,2,2)', 0.104), (685, '(1,2,2)', 0.104), (687, '(1,2,2)', 0.104), (686, '(1,2,2)', 0.104), (492, '(1,1,1)', 0.103)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.713, 0.6622, 0.665]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [2.2412]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [2.0092]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0756, '(1,1,1;8s)': 0.017, '(1,2,2)': -0.0424, '(4,1,2)': -0.014, '(4,2,1)': -0.0015, '(4b,1,2)': -0.0, '(4b,2,1)': -0.0076, '(6,1,1)': 0.0472} | negative Counter({'(1,2,2)': 45, '(1,1,1)': 22, '(4b,2,1)': 6, '(4,1,2)': 4, '(4,2,1)': 2}) | shift p.d at most 0.0396
+  V -0.13161 | sum of u by kind {'(1,2,2)': 2.872, '(1,1,1)': 1.677, '(4b,2,1)': 0.975, '(4,1,2)': 0.811, '(4,2,1)': 0.635, '(4b,1,2)': 0.335} | fields above 1e-4: 100 | Cartan left at least 7 | roots that keep every value 56 | sum mu u -0.1352
+    largest [(561, '(1,1,1)', 0.108), (492, '(1,1,1)', 0.106), (467, '(1,1,1)', 0.105), (110, '(1,1,1)', 0.104), (109, '(1,1,1)', 0.104), (685, '(1,2,2)', 0.104), (687, '(1,2,2)', 0.104), (684, '(1,2,2)', 0.104), (686, '(1,2,2)', 0.104), (695, '(1,2,2)', 0.104), (693, '(1,2,2)', 0.104), (694, '(1,2,2)', 0.104), (692, '(1,2,2)', 0.104), (494, '(1,1,1)', 0.103)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.6402, 0.6167, 0.738]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [2.2413]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [2.0092]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0756, '(1,1,1;8s)': 0.017, '(1,2,2)': -0.0424, '(4,1,2)': -0.014, '(4,2,1)': -0.004, '(4b,1,2)': -0.0002, '(4b,2,1)': -0.0057, '(6,1,1)': 0.0472} | negative Counter({'(1,2,2)': 48, '(1,1,1)': 21, '(4,1,2)': 6, '(4b,2,1)': 4, '(4,2,1)': 3}) | shift p.d at most 0.0396
+
+######## walls
+string 10 fields neutral 124 wall 0.03 | V / g^2 of the searches [np.float64(-0.0153), np.float64(-0.0153), np.float64(-0.0153), np.float64(-0.0153)]
+  V -0.0153 | sum of u by kind {'(1,1,1)': 0.535} | fields above 1e-4: 23 | Cartan left at least 15 | roots that keep every value 76 | sum mu u -0.0173
+    largest [(561, '(1,1,1)', 0.036), (492, '(1,1,1)', 0.035), (494, '(1,1,1)', 0.035), (493, '(1,1,1)', 0.034), (491, '(1,1,1)', 0.034), (467, '(1,1,1)', 0.034), (468, '(1,1,1)', 0.034), (53, '(1,1,1)', 0.033), (52, '(1,1,1)', 0.033), (25, '(1,1,1)', 0.033), (24, '(1,1,1)', 0.033), (470, '(1,1,1)', 0.029), (465, '(1,1,1)', 0.029), (469, '(1,1,1)', 0.025)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.0, 0.0, 0.0]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0644, '(1,1,1;8s)': 0.0218, '(1,2,2)': -0.0368, '(4,1,2)': -0.0229, '(4,2,1)': -0.0225, '(4b,1,2)': 0.0116, '(4b,2,1)': 0.0107, '(6,1,1)': 0.05} | negative Counter({'(1,2,2)': 56, '(4,2,1)': 48, '(4,1,2)': 16, '(1,1,1)': 15}) | shift p.d at most 0.031
+string 10 fields neutral 124 wall 0.3 | V / g^2 of the searches [np.float64(-0.11029), np.float64(-0.11029), np.float64(-0.11029), np.float64(-0.11029)]
+  V -0.11029 | sum of u by kind {'(1,1,1)': 5.074} | fields above 1e-4: 27 | Cartan left at least 13 | roots that keep every value 74 | sum mu u -0.1226
+    largest [(492, '(1,1,1)', 0.308), (494, '(1,1,1)', 0.308), (468, '(1,1,1)', 0.307), (467, '(1,1,1)', 0.307), (561, '(1,1,1)', 0.301), (493, '(1,1,1)', 0.301), (491, '(1,1,1)', 0.301), (52, '(1,1,1)', 0.3), (53, '(1,1,1)', 0.3), (50, '(1,1,1)', 0.265), (24, '(1,1,1)', 0.247), (465, '(1,1,1)', 0.236), (55, '(1,1,1)', 0.233), (466, '(1,1,1)', 0.23)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.0, 0.0, 0.0]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0805, '(1,1,1;8s)': -0.0182, '(1,2,2)': -0.0951, '(4,1,2)': 0.0204, '(4,2,1)': -0.0374, '(4b,1,2)': -0.0296, '(4b,2,1)': 0.0243, '(6,1,1)': 0.0358} | negative Counter({'(1,2,2)': 56, '(1,1,1;8s)': 56, '(4,2,1)': 48, '(4b,1,2)': 32, '(1,1,1)': 9}) | shift p.d at most 0.1123
+string 10 fields local/loop20/point_10_0_0_3_0_42_0.41.pkl 42 wall 0.3 | V / g^2 of the searches [np.float64(-0.02743), np.float64(-0.02743), np.float64(-0.02743), np.float64(-0.02743)]
+  V -0.02743 | sum of u by kind {'(1,1,1)': 0.67} | fields above 1e-4: 5 | Cartan left at least 18 | roots that keep every value 74 | sum mu u -0.0288
+    largest [(492, '(1,1,1)', 0.304), (493, '(1,1,1)', 0.304), (109, '(1,1,1)', 0.047), (620, '(1,1,1)', 0.011), (110, '(1,1,1)', 0.003)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.0, 0.0, 0.0]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0597, '(1,1,1;8s)': 0.0303, '(1,2,2)': -0.0528, '(4,1,2)': -0.0387, '(4,2,1)': -0.0137, '(4b,1,2)': -0.0085, '(4b,2,1)': -0.0025, '(6,1,1)': 0.0343} | negative Counter({'(1,2,2)': 56, '(4,2,1)': 48, '(1,1,1)': 23, '(4,1,2)': 16, '(4b,1,2)': 16, '(4b,2,1)': 16}) | shift p.d at most 0.0449
+string 9 fields neutral 124 wall 0.03 | V / g^2 of the searches [np.float64(-0.01338), np.float64(-0.01338), np.float64(-0.01338), np.float64(-0.01338)]
+  V -0.01338 | sum of u by kind {'(1,1,1)': 0.582} | fields above 1e-4: 27 | Cartan left at least 12 | roots that keep every value 72 | sum mu u -0.0164
+    largest [(647, '(1,1,1)', 0.037), (679, '(1,1,1)', 0.037), (644, '(1,1,1)', 0.033), (633, '(1,1,1)', 0.033), (618, '(1,1,1)', 0.033), (595, '(1,1,1)', 0.033), (582, '(1,1,1)', 0.033), (687, '(1,1,1)', 0.032), (51, '(1,1,1)', 0.032), (25, '(1,1,1)', 0.032), (698, '(1,1,1)', 0.03), (672, '(1,1,1)', 0.03), (589, '(1,1,1)', 0.03), (602, '(1,1,1)', 0.03)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.0, 0.0, 0.0]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.074, '(1,1,1;8s)': 0.0079, '(1,2,2)': -0.0747, '(4,1,2)': -0.0051, '(4,2,1)': 0.005, '(4b,1,2)': -0.0166, '(4b,2,1)': 0.0009, '(6,1,1)': -0.015} | negative Counter({'(1,2,2)': 56, '(4b,1,2)': 32, '(1,1,1)': 21, '(4,1,2)': 16, '(6,1,1)': 12}) | shift p.d at most 0.0575
+string 9 fields neutral 124 wall 0.3 | V / g^2 of the searches [np.float64(-0.10011), np.float64(-0.10011), np.float64(-0.07199), np.float64(-0.07199)]
+  V -0.10011 | sum of u by kind {'(1,1,1)': 4.656} | fields above 1e-4: 29 | Cartan left at least 12 | roots that keep every value 72 | sum mu u -0.1044
+    largest [(647, '(1,1,1)', 0.308), (679, '(1,1,1)', 0.306), (644, '(1,1,1)', 0.304), (633, '(1,1,1)', 0.304), (595, '(1,1,1)', 0.303), (582, '(1,1,1)', 0.303), (51, '(1,1,1)', 0.302), (25, '(1,1,1)', 0.302), (687, '(1,1,1)', 0.302), (589, '(1,1,1)', 0.293), (602, '(1,1,1)', 0.293), (618, '(1,1,1)', 0.217), (609, '(1,1,1)', 0.189), (562, '(1,1,1)', 0.186)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [0.0, 0.0, 0.0]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [0.0]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0824, '(1,1,1;8s)': 0.0039, '(1,2,2)': -0.0733, '(4,1,2)': -0.0054, '(4,2,1)': 0.0007, '(4b,1,2)': -0.0229, '(4b,2,1)': 0.0007, '(6,1,1)': -0.0205} | negative Counter({'(1,2,2)': 56, '(4b,1,2)': 32, '(1,1,1)': 16, '(4,1,2)': 16, '(6,1,1)': 12}) | shift p.d at most 0.0671
+string 9 fields all 318 wall 0.1 | V / g^2 of the searches [np.float64(-0.17577), np.float64(-0.16338), np.float64(-0.16338)]
+  V -0.17577 | sum of u by kind {'(1,2,2)': 2.896, '(1,1,1)': 2.127, '(4,2,1)': 1.817, '(4b,2,1)': 1.095, '(4,1,2)': 0.81, '(6,1,1)': 0.538, '(4b,1,2)': 0.105} | fields above 1e-4: 136 | Cartan left at least 7 | roots that keep every value 56 | sum mu u -0.1808
+    largest [(618, '(1,1,1)', 0.108), (679, '(1,1,1)', 0.106), (647, '(1,1,1)', 0.106), (42, '(1,2,2)', 0.106), (39, '(1,2,2)', 0.106), (16, '(1,2,2)', 0.106), (13, '(1,2,2)', 0.106), (27, '(1,2,2)', 0.106), (32, '(1,2,2)', 0.106), (1, '(1,2,2)', 0.106), (6, '(1,2,2)', 0.106), (644, '(1,1,1)', 0.105), (633, '(1,1,1)', 0.105), (683, '(1,2,2)', 0.104)]
+     SU(4) mass^2 / g^2 of its Cartan vectors from the values: [1.1221, 1.1253, 1.1291]
+     SU(2)L mass^2 / g^2 of its Cartan vectors from the values: [2.9039]
+     SU(2)R mass^2 / g^2 of its Cartan vectors from the values: [1.9052]
+     masses^2 (g^2 M_s^2, walls not counted): least of each kind {'(1,1,1)': -0.0833, '(1,1,1;8s)': 0.0147, '(1,2,2)': -0.0621, '(4,1,2)': -0.0124, '(4,2,1)': -0.0129, '(4b,1,2)': 0.0001, '(4b,2,1)': -0.0149, '(6,1,1)': -0.0005} | negative Counter({'(1,2,2)': 38, '(1,1,1)': 27, '(4b,2,1)': 13, '(4,2,1)': 9, '(4,1,2)': 5}) | shift p.d at most 0.0407
+
+######## p31
+local/loop20/p31.pkl | tree-level V / g^2 with all 31 values^2 between 0.25 and 1 (times t^2 if they are between 0.25 t and t): least of 12 searches [1.5134 1.5134 1.5134 1.5134]
+pairs of fields on inside a product 22 | largest part with D = 0 and F = 0: 21 rank 10 -> 10 | mean mu 0.0518 least slope 0.0111 [12, 40, 53, 55, 459, 468, 558, 559, 585, 586, 588, 609, 611, 634, 647, 663, 670, 678, 683, 691, 697]
+roots left with the breakers 64 -> 64 | roots without them 72 72
+local/loop20/p31.pkl | fields 31 rank 10 | different zeros 7 of 20 | ranks Counter({np.int64(9): 4, np.int64(10): 3})
+   rank 10 slope 0.0239 fields 23 (12, 40, 53, 55, 459, 468, 553, 558, 559, 580, 585, 586, 588, 609, 611, 634, 647, 663, 670, 678, 683, 691, 697)
+   rank 10 slope 0.0239 fields 23 (12, 25, 26, 40, 459, 468, 553, 558, 559, 580, 585, 586, 588, 609, 611, 634, 647, 663, 670, 678, 683, 691, 697)
+   rank 10 slope 0.0264 fields 21 (12, 40, 53, 55, 459, 468, 558, 559, 585, 586, 588, 609, 611, 634, 647, 663, 670, 678, 683, 691, 697)
+   rank 9 slope 0.0109 fields 19 (53, 55, 459, 491, 494, 553, 558, 559, 580, 585, 586, 588, 609, 611, 634, 647, 683, 691, 697)
+   rank 9 slope 0.0208 fields 21 (12, 25, 40, 53, 459, 468, 553, 558, 559, 580, 585, 586, 588, 609, 611, 634, 647, 663, 678, 691, 697)
+   rank 9 slope 0.0226 fields 22 (12, 25, 40, 53, 459, 468, 558, 559, 569, 571, 585, 586, 588, 609, 611, 634, 647, 663, 670, 678, 691, 697)
+
+######## left31
+   fields 23 rank alone 10 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0239
+   fields 23 rank alone 10 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0239
+   fields 21 rank alone 10 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0264
+   fields 19 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0109
+   fields 21 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0208
+   fields 22 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0226
+   fields 22 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0241
+   kept (12, 40, 53, 55, 459, 468, 553, 558, 559, 580, 585, 586, 588, 609, 611, 634, 647, 663, 670, 678, 683, 691, 697)
+
+######## others
+local/pot20/F20.pkl | fields 43 rank 10 | different zeros 11 of 12 | ranks Counter({np.int64(9): 5, np.int64(8): 3, np.int64(7): 2, np.int64(6): 1})
+   rank 9 slope 0.0333 fields 25 (23, 27, 51, 55, 56, 96, 460, 553, 560, 570, 580, 587, 590, 591, 598, 601, 602, 609, 634, 645, 659, 670, 676, 679, 696)
+   rank 9 slope 0.0336 fields 24 (23, 27, 51, 55, 56, 96, 460, 491, 492, 553, 560, 570, 580, 587, 590, 601, 611, 621, 626, 634, 637, 645, 670, 676)
+   rank 9 slope 0.0344 fields 25 (23, 27, 51, 55, 56, 96, 460, 553, 560, 570, 580, 587, 590, 601, 621, 626, 634, 635, 637, 645, 646, 670, 676, 679, 696)
+   rank 9 slope 0.0352 fields 22 (23, 27, 51, 55, 56, 96, 553, 560, 570, 580, 587, 590, 598, 601, 609, 634, 645, 659, 670, 676, 679, 696)
+   rank 9 slope 0.0357 fields 23 (23, 27, 55, 56, 96, 460, 491, 492, 553, 560, 570, 580, 587, 590, 601, 621, 626, 634, 637, 645, 670, 676, 696)
+   rank 8 slope 0.0293 fields 21 (23, 27, 51, 55, 56, 96, 553, 560, 580, 587, 590, 598, 601, 609, 626, 634, 637, 645, 676, 679, 696)
+   fields 25 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0333
+   fields 24 rank alone 9 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0336
+local/pot20/F40.pkl | fields 40 rank 10 | different zeros 2 of 12 | ranks Counter({np.int64(7): 1, np.int64(8): 1})
+   rank 8 slope 0.01 fields 22 (56, 110, 111, 476, 485, 554, 558, 560, 581, 585, 587, 588, 590, 592, 598, 599, 601, 603, 609, 648, 650, 658)
+   rank 7 slope 0.021 fields 20 (25, 53, 56, 459, 476, 485, 554, 581, 588, 598, 599, 609, 633, 635, 644, 646, 648, 650, 697, 699)
+   fields 22 rank alone 8 | with ours and breakers 21 of 22 | roots left 64 | slope 0.01
+   fields 20 rank alone 7 | with ours and breakers 20 of 22 | roots left 66 | slope 0.021
+local/pot20/D9.pkl | fields 37 rank 10 | different zeros 4 of 12 | ranks Counter({np.int64(10): 2, np.int64(9): 2})
+   rank 10 slope 0.019 fields 31 (12, 21, 22, 38, 47, 48, 52, 106, 439, 460, 539, 551, 557, 563, 564, 568, 580, 585, 598, 610, 612, 626, 631, 647, 649, 659, 675, 676, 680, 696, 698)
+   rank 10 slope 0.0217 fields 33 (12, 21, 22, 38, 47, 48, 52, 106, 439, 460, 539, 551, 557, 563, 564, 568, 580, 585, 598, 610, 612, 626, 631, 637, 642, 647, 649, 659, 675, 676, 680, 696, 698)
+   rank 9 slope 0.0163 fields 29 (12, 38, 52, 103, 106, 439, 460, 539, 551, 557, 564, 568, 580, 585, 598, 610, 612, 626, 631, 637, 642, 647, 649, 659, 675, 676, 680, 696, 698)
+   rank 9 slope 0.0275 fields 26 (12, 21, 22, 38, 47, 48, 52, 106, 439, 460, 539, 551, 557, 563, 568, 580, 610, 612, 649, 656, 659, 675, 676, 680, 696, 698)
+   fields 31 rank alone 10 | with ours and breakers 22 of 22 | roots left 64 | slope 0.019
+   fields 33 rank alone 10 | with ours and breakers 22 of 22 | roots left 64 | slope 0.0217
+
+######## forces
+== 10 local/pot20/p23.pkl
+   (0, 0, 1, 2, 0, 0, 1, 6) on 23 breakers 5 x 0.3 MISS 0.97 MR 2.0e+11 1/alpha [24.7, 22.7, 24.3] top [[0.81, 0.0], [0.97, 0.0], [0.84, 0.0]] masses {'d': ['2e+04', '8e+04', '1e+07', '4e+07', '4e+07', '6e+10', '2e+11', '4e+15', '2e+17'], 'L': ['4e+07', '5e+09', '5e+09', '9e+12', '4e+16', '4e+16', '2e+17', '2e+17'], 'Q': ['4e+09', '9e+12'], 'u': ['2e+03', '2e+17'], 'e': ['2e+03', '2e+17']}
+   (0, 0, 1, 2, 0, 0, 1, 6) on 23 breakers 5 x 0.6 MISS 0.86 MR 5.0e+11 1/alpha [27.5, 25.8, 27.1] top [[0.73, 0.0], [0.96, 0.0], [0.82, 0.0]] masses {'d': ['3e+05', '5e+05', '3e+08', '4e+08', '4e+08', '3e+11', '5e+11', '6e+16', '3e+17'], 'L': ['4e+08', '1e+11', '1e+11', '2e+14', '2e+17', '2e+17', '3e+17', '3e+17'], 'Q': ['2e+09', '2e+14'], 'u': ['1e+05', '3e+17'], 'e': ['1e+05', '3e+17']}
+== 10 local/pot20/alt6.pkl
+   (0, 0, 0, 1, 0, 0, 1, 7) on 23 breakers 5 x 0.3 MISS 3.01 MR 4.0e+12 1/alpha [28.0, 22.0, 27.5] top [[0.81, 0.0], [0.97, 0.0], [0.84, 0.0]] masses {'d': ['3e+05', '3e+05', '3e+07', '3e+07', '3e+07', '3e+07', '4e+12', '2e+17', '2e+17'], 'L': ['7e+03', '3e+08', '1e+12', '1e+12', '3e+13', '3e+13', '4e+16', '4e+16'], 'Q': ['2e+12', '9e+12'], 'u': ['2e+17', '2e+17'], 'e': ['2e+17', '2e+17']}
+   (0, 0, 0, 1, 0, 0, 1, 7) on 23 breakers 5 x 0.6 MISS 2.70 MR 6.3e+12 1/alpha [30.1, 24.7, 30.0] top [[0.73, 0.0], [0.96, 0.0], [0.82, 0.0]] masses {'d': ['1e+07', '1e+07', '8e+07', '8e+07', '8e+07', '8e+07', '6e+12', '3e+17', '3e+17'], 'L': ['7e+04', '3e+09', '4e+12', '4e+12', '3e+14', '3e+14', '2e+17', '2e+17'], 'Q': ['3e+11', '2e+14'], 'u': ['3e+17', '3e+17'], 'e': ['3e+17', '3e+17']}
+== 9 local/pot20/qD9.pkl
+   (0, 0, 0, 0, 0, 0, 0, 0) on 31 breakers 2 x 0.3 MISS 2.76 MR 6.3e+12 1/alpha [34.1, 33.0, 28.6] top [[1.0, 0.0], [1.0, 0.0], [1.0, 0.0]] masses {'d': ['2e+03', '2e+03', '1e+04', '4e+15', '4e+15', '4e+16', '4e+16', '2e+17', '2e+17'], 'L': ['3e+13', '4e+15', '4e+15', '4e+16', '4e+16', '4e+16', '5e+16', '5e+16'], 'Q': ['9e+12', '4e+16'], 'u': ['4e+15', '4e+15'], 'e': ['4e+15', '4e+15']}
+   (0, 0, 0, 0, 0, 0, 0, 0) on 31 breakers 2 x 0.6 MISS 0.80 MR 1.6e+12 1/alpha [37.8, 36.7, 36.2] top [[1.0, 0.0], [1.0, 0.0], [1.0, 0.0]] masses {'d': ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '2e+17', '2e+17', '3e+17', '3e+17'], 'L': ['3e+14', '6e+16', '6e+16', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['2e+14', '2e+17'], 'u': ['6e+16', '6e+16'], 'e': ['6e+16', '6e+16']}
+done
+
+######## six
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+table with step 5e-3 | 568 main -293.77 contact -275.36 | m^2 / g^2 M_s^2 0.04565
+table with step 5e-3 | 635 main -467.17 contact -419.97 | m^2 / g^2 M_s^2 0.07115
+table with step 5e-3 | 674 main -237.62 contact 536.84 | m^2 / g^2 M_s^2 -0.024
+table with step 5e-3 | 679 main 551.92 contact 610.76 | m^2 / g^2 M_s^2 -0.09325
+z grid 12 x 24 | 568 main -298.64 contact -275.36 | m^2 / g^2 M_s^2 0.04604
+z grid 12 x 24 | 635 main -470.29 contact -419.97 | m^2 / g^2 M_s^2 0.0714
+z grid 12 x 24 | 674 main -242.67 contact 536.84 | m^2 / g^2 M_s^2 -0.02359
+z grid 12 x 24 | 679 main 548.99 contact 610.76 | m^2 / g^2 M_s^2 -0.09302
+tau grid | 568 main -293.76 contact -275.36 | m^2 / g^2 M_s^2 0.04565
+tau grid | 635 main -467.15 contact -419.97 | m^2 / g^2 M_s^2 0.07115
+tau grid | 674 main -237.59 contact 536.84 | m^2 / g^2 M_s^2 -0.024
+tau grid | 679 main 551.96 contact 610.77 | m^2 / g^2 M_s^2 -0.09325
+tail 2.5 | 568 main -287.28 contact -275.82 | m^2 / g^2 M_s^2 0.04516
+tail 2.5 | 635 main -473.37 contact -420.26 | m^2 / g^2 M_s^2 0.07167
+tail 2.5 | 674 main -235.35 contact 536.84 | m^2 / g^2 M_s^2 -0.02418
+tail 2.5 | 679 main 592.07 contact 611.21 | m^2 / g^2 M_s^2 -0.09651
+tail 3.5 | 568 main -295.25 contact -276.29 | m^2 / g^2 M_s^2 0.04584
+tail 3.5 | 635 main -464.28 contact -422.01 | m^2 / g^2 M_s^2 0.07108
+tail 3.5 | 674 main -238.48 contact 534.74 | m^2 / g^2 M_s^2 -0.02376
+tail 3.5 | 679 main 537.1 contact 609.43 | m^2 / g^2 M_s^2 -0.09195
+595 s
+
+## run in integration 118 (1 January 2027): $ build_loop20_forces.py one 9 local/pot20/p35.pkl, first 400 characters of each line
+   (0, 7, 1, 0, 1, 0, 0, 0) on 35 breakers 5 x 0.3 MISS 0.20 MR 1.6e+13 1/alpha [29.1, 29.2, 28.8] top [[0.85, 0.0], [0.94, 0.0], [0.86, 0.0]] masses {'d': ['4e+05', '1e+07', '5e+08', '5e+08', '5e+08', '2e+09', '2e+13', '1e+16', '2e+17'], 'L': ['3e+09', '2e+13', '1e+16', '1e+16', '4e+16', '4e+16', '4e+16', '5e+16'], 'Q': ['2e+13', '2e+13'], 'u': ['1e+16', '2e+17'], 'e': ['1e+16', '2e+17']}
+   (0, 7, 1, 0, 1, 0, 0, 0) on 35 breakers 5 x 0.6 MISS 0.10 MR 2.5e+13 1/alpha [31.3, 31.5, 31.4] top [[0.83, 0.0], [0.88, 0.0], [0.86, 0.0]] masses {'d': ['6e+07', '3e+08', '1e+09', '1e+09', '1e+09', '2e+09', '3e+13', '1e+17', '3e+17'], 'L': ['2e+10', '3e+13', '1e+17', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['4e+12', '2e+14'], 'u': ['1e+17', '3e+17'], 'e': ['1e+17', '3e+17']}

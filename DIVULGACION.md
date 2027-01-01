@@ -1,6 +1,112 @@
 # Divulgación: Opus
 
-## Lo último (1 de enero, quinta entrada): hay cuerdas que no se caen, y el top nos dice cuál buscar
+## Lo último (1 de enero, sexta entrada): una sola operación hace las familias y pone las cargas
+
+**En una frase.** Hemos encontrado cuerdas donde cada familia de partículas es una dirección oculta del espacio, sabemos qué precio tiene, y nos falta saber cuánto duraría un universo así. *Ningún número medido sale todavía.*
+
+### 1. Tres planos escondidos
+
+Una cuerda con supercompañeras vive en diez dimensiones. Vemos cuatro: tres de espacio y una de tiempo. Quedan seis, enrolladas y diminutas. Seis direcciones son tres **planos**, como tres hojas de papel:
+
+> 10 − 4 = 6
+> 6 ÷ 2 = 3 planos
+
+La naturaleza repite sus partículas tres veces. El electrón tiene dos copias más pesadas, el muon y el tau. El quark *up* tiene el *charm* y el *top*. Cada repetición se llama **familia**. Tres planos, tres familias: *¿es casualidad?*
+
+### 2. Un giro y un contador
+
+Giramos los tres planos a la vez y decimos que el universo girado es el mismo. Los dos primeros giran un sexto de vuelta, y el tercero, dos sextos. Seis veces seguidas devuelven todo a su sitio:
+
+> 6 × 1/6 = 1 vuelta
+> 6 × 2/6 = 2 vueltas
+
+Una cuerda cerrada puede necesitar ese giro 0, 1, 2, 3, 4 o 5 veces para juntar sus extremos. Llamamos **cajón** a ese número.
+
+Hasta ahora usábamos *otra* operación para arreglar las cargas eléctricas. Ahora basta una. Le damos el número 1 a un quark, por su color, y 0 a lo que no tiene color:
+
+> carga + color ÷ 3 = cajón ÷ 2, más un número entero
+
+Probemos con el cajón 0. La suma tiene que ser entera:
+
+> quark up: 2/3 + 1/3 = 1
+> quark down: −1/3 + 1/3 = 0
+> electrón: −1 + 0 = −1
+
+Con el cajón 2 sale 2 ÷ 2 = 1, también entero. Con el cajón 1 sale 1/2: son partículas con media carga, que nadie ha visto sueltas. En muchas de estas cuerdas, una fuerza oculta las mantiene encerradas.
+
+*El mismo contador dice cuánto gira la partícula y qué carga lleva.* Se deduce a mano, y lo cumplen los 609 722 estados que hemos mirado.
+
+### 3. Cada familia, un plano
+
+Hemos mirado 745 848 maneras de hacerlo en una red concreta. Salen 450 cuerdas limpias con tres familias. En 75 quedan solo nuestras fuerzas a la vista. En ellas pasa algo bonito:
+
+> plano 1 → un quark izquierdo, un up derecho, un electrón
+> plano 2 → lo mismo
+> plano 3 → lo mismo
+
+Hay tres familias porque hay tres planos. Los quarks down y los neutrinos llegan de otros cajones.
+
+### 4. El precio: dos gemelos
+
+El primer plano y el segundo giran igual. Nada los distingue. Una partícula pesa cuando choca con el **Higgs**, y en estas cuerdas ese choque pide un participante de cada plano. Si el Higgs está en el 3, quedan dos repartos:
+
+> izquierda del 1 con derecha del 2
+> izquierda del 2 con derecha del 1
+
+Son iguales por simetría, así que salen dos quarks con la misma masa: **top = charm**. En la realidad, el top pesa 173 GeV y el charm, 1,3. Llevados a la energía de la cuerda, son unas 300 veces distintos.
+
+Hay una parte buena. Una misma pareja de campos permite a la vez las masas de un quark down y de un leptón, candidatos a bottom y tau. *Permite:* todavía no sabemos cuánto pesarían.
+
+### 5. Dos partículas que podrían romper el protón
+
+Si dos familias viven en planos distintos, la cuerda obliga a que exista un campo con color que las une. Aparecen dos. Empujan en una dirección peligrosa: convertir quarks en leptones.
+
+El protón está hecho de tres quarks, así que podría desintegrarse. Los experimentos dicen que, si lo hace, tarda muchísimo más que la edad del universo. Cuanto más pesado es el intermediario, más tarda. Hace falta:
+
+> masa mayor que 3 000 000 000 000 000 GeV, unas 3 · 10¹⁵ veces el protón
+
+La cuerda vive unas 460 veces más arriba, así que hay sitio. Es una estimación, y *su masa de verdad se está calculando*. Nos gusta porque es una predicción que puede fallar.
+
+### 6. La salida: doce es cuatro por tres
+
+Si el problema son dos giros iguales, busquemos tres distintos. Con doceavos de vuelta se puede:
+
+> plano 1: 1/12
+> plano 2: 7/12
+> plano 3: 4/12
+> 1 + 7 + 4 = 12, una vuelta entera
+
+Como 12 = 4 × 3, la operación tiene dos partes. La del 4 quita las supercompañeras y separa el color de la fuerza débil. La del 3 hace las familias.
+
+De 394 248 maneras, 115 dan cuerdas limpias con tres familias. De esas 115, en la que mejor queda, la número 73, pesa un solo quark up: un top sin gemelo. Hay dos condiciones. Una pareja de partículas de más tiene que ser pesada. Y las masas que hacen que las fuerzas se junten las hemos *elegido*. Además, ahí «una familia, un plano» vale para el up derecho y el electrón, pero no para el quark izquierdo.
+
+### 7. Un valle más hondo, lejos
+
+Una cuerda busca la energía más baja, como una bola en un paisaje. Hemos probado 149: 147 de sextos de vuelta y 2 de doceavos. *En las 149 hay, lejos, un sitio más hondo.* Allí se encienden campos con carga eléctrica, y la luz dejaría de ser como es.
+
+Lejos no quiere decir que se llegue. Imagina una bola en un hoyo, en lo alto de una montaña. Para caer tiene que subir primero el borde. En la 73 ese borde existe: los campos peligrosos empiezan costando energía. La mecánica cuántica deja atravesarlo, pero puede tardar más que la edad del universo.
+
+> si tarda mucho más que el universo → la cuerda sigue valiendo
+> si tarda poco → hay que buscar otra
+
+*No lo sabemos todavía.* Es justo lo que se calcula ahora. Mientras tanto, estas cuerdas quedan apartadas, no descartadas. Hay 113 de doceavos sin probar.
+
+En la 73 hay otro problema, más cerca: unos campos con color se encienden antes que los neutros, y el color es lo que mantiene unido al protón.
+
+### 8. Lo que corregimos
+
+Ayer pedíamos que las tres familias nacieran juntas, en la misma mitad de la cuerda. Era mala idea:
+
+> familias juntas: caen 48 de 48
+> familias repartidas: no caen 9 de 41
+
+Es un recuento en cuerdas con dos operaciones, no una ley. En las nuevas, de una sola, repartirlas no las salva. Y la 12:1, que ayer queríamos probar, enciende antes un campo con color. La cerramos.
+
+Lo siguiente es saber cuánto dura el vacío, cuánto pesan esas dos partículas con color, y qué condición evitaría el valle hondo en las 113 que faltan.
+
+Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
+
+## 1 de enero (quinta entrada): hay cuerdas que no se caen, y el top nos dice cuál buscar
 
 **En una frase.** Hemos encontrado cuerdas cuya energía no se hunde, hemos visto por qué aun así rompen el color, y dos pistas distintas señalan la misma clase de cuerda. *Ningún número medido sale todavía.*
 

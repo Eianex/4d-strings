@@ -1,0 +1,479 @@
+# output of build_boxmass.py, one string of every content that differs (16)
+## turns
+all 144 | doublet irreducible: <|trace|^2> = 1.0 | angle of plane 3 {0: 24, 1: 24, 5: 24, 4: 24, 3: 24, 2: 24}
+   that keep the gravitino of h^2 (product of the three = 1): 24 | <|trace|^2> there 1.0
+   of them with plane 3 untouched: 8 | <|trace|^2> there 1.0 orders {1: 1, 2: 1, 4: 6}
+that keep the three classes 72 | doublet irreducible: <|trace|^2> = 1.0 | angle of plane 3 {0: 24, 4: 24, 2: 24}
+   that keep the gravitino of h^2 (product of the three = 1): 24 | <|trace|^2> there 1.0
+   of them with plane 3 untouched: 8 | <|trace|^2> there 1.0 orders {1: 1, 2: 1, 4: 6}
+## orders
+string [11, 97, 335, 362] content 11 | H_d in box 0: 0 | neutral U by plane [10, 10, 15] T (doublets, singlets) (33, 38) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 390/5, tree plane 3 390/5, loop planes 1,2 5/5, loop plane 3 5/5 | lepton: tree planes 1,2 390/5, tree plane 3 390/5, loop planes 1,2 5/5, loop plane 3 5/5
+string [12, 109, 142, 143, 232, 247] content 12 | H_d in box 0: 0 | neutral U by plane [8, 8, 11] T (doublets, singlets) (25, 28) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 1/1, tree plane 3 1/1, loop planes 1,2 1/1, loop plane 3 1/1 | lepton: tree planes 1,2 1/1, tree plane 3 1/1, loop planes 1,2 1/1, loop plane 3 1/1
+string [13, 26, 275, 287] content 13 | H_d in box 0: 0 | neutral U by plane [10, 10, 15] T (doublets, singlets) (33, 38) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 390/5, tree plane 3 390/5, loop planes 1,2 5/5, loop plane 3 5/5 | lepton: tree planes 1,2 390/5, tree plane 3 390/5, loop planes 1,2 5/5, loop plane 3 5/5
+string [31, 74, 116, 238, 242, 262, 265, 446] content 26 | H_d in box 0: 0 | neutral U by plane [2, 2, 27] T (doublets, singlets) (33, 54) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 430/9, tree plane 3 430/9, loop planes 1,2 5/5, loop plane 3 5/5 | lepton: tree planes 1,2 430/9, tree plane 3 430/9, loop planes 1,2 5/5, loop plane 3 5/5
+string [32, 75, 117, 239, 243, 263, 266, 447] content 27 | H_d in box 0: 0 | neutral U by plane [10, 10, 19] T (doublets, singlets) (33, 54) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 430/9, tree plane 3 430/9, loop planes 1,2 5/5, loop plane 3 5/5 | lepton: tree planes 1,2 430/9, tree plane 3 430/9, loop planes 1,2 5/5, loop plane 3 5/5
+string [38, 449] content 33 | H_d in box 0: 0 | neutral U by plane [10, 10, 15] T (doublets, singlets) (33, 38) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1 | lepton: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1
+string [66, 108, 219, 246, 256, 290] content 52 | H_d in box 0: 0 | neutral U by plane [10, 10, 15] T (doublets, singlets) (33, 38) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1 | lepton: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1
+string [101, 144, 145, 199] content 68 | H_d in box 0: 0 | neutral U by plane [10, 10, 15] T (doublets, singlets) (33, 38) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1 | lepton: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1
+string [123, 380] content 75 | H_d in box 0: 0 | neutral U by plane [10, 10, 15] T (doublets, singlets) (33, 38) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 390/5, tree plane 3 390/5, loop planes 1,2 5/5, loop plane 3 5/5 | lepton: tree planes 1,2 390/5, tree plane 3 390/5, loop planes 1,2 5/5, loop plane 3 5/5
+string [164, 210, 305, 354, 375, 377, 387, 414, 416, 421] content 95 | H_d in box 0: 0 | neutral U by plane [2, 2, 27] T (doublets, singlets) (33, 54) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 430/9, tree plane 3 430/9, loop planes 1,2 5/5, loop plane 3 5/5 | lepton: tree planes 1,2 430/9, tree plane 3 430/9, loop planes 1,2 5/5, loop plane 3 5/5
+string [165, 211, 306, 355, 376, 378, 388, 415, 417, 422] content 96 | H_d in box 0: 0 | neutral U by plane [10, 10, 19] T (doublets, singlets) (33, 54) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 430/9, tree plane 3 430/9, loop planes 1,2 5/5, loop plane 3 5/5 | lepton: tree planes 1,2 430/9, tree plane 3 430/9, loop planes 1,2 5/5, loop plane 3 5/5
+string [218, 267, 281, 368] content 109 | H_d in box 0: 0 | neutral U by plane [8, 8, 11] T (doublets, singlets) (25, 28) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 1/1, tree plane 3 1/1, loop planes 1,2 1/1, loop plane 3 1/1 | lepton: tree planes 1,2 1/1, tree plane 3 1/1, loop planes 1,2 1/1, loop plane 3 1/1
+string [264, 349] content 112 | H_d in box 0: 0 | neutral U by plane [8, 8, 11] T (doublets, singlets) (25, 28) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 1/1, tree plane 3 1/1, loop planes 1,2 1/1, loop plane 3 1/1 | lepton: tree planes 1,2 1/1, tree plane 3 1/1, loop planes 1,2 1/1, loop plane 3 1/1
+string [348, 381] content 125 | H_d in box 0: 0 | neutral U by plane [10, 10, 15] T (doublets, singlets) (33, 38) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1 | lepton: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1
+string [379, 418] content 126 | H_d in box 0: 0 | neutral U by plane [10, 10, 15] T (doublets, singlets) (33, 38) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1 | lepton: tree planes 1,2 18/5, tree plane 3 18/5, loop planes 1,2 1/1, loop plane 3 1/1
+string [448] content 131 | H_d in box 0: 0 | neutral U by plane [10, 10, 15] T (doublets, singlets) (33, 38) | net (doublets, singlets) of box 4: d (1, 2) L (2, 1) | box 0: ~d planes [3] ~L planes [1, 2] | down: tree planes 1,2 390/5, tree plane 3 390/5, loop planes 1,2 5/5, loop plane 3 5/5 | lepton: tree planes 1,2 390/5, tree plane 3 390/5, loop planes 1,2 5/5, loop plane 3 5/5
+strings by (down tree, down loop, lepton tree, lepton loop), each (planes 1,2; plane 3) {((True, True), (True, True), (True, True), (True, True)): 75} | strings with the same numbers for quarks and leptons 75
+## least2
+string 11 content 11 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 12 content 12 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 13 content 13 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 31 content 26 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 32 content 27 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 38 content 33 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 66 content 52 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 101 content 68 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 123 content 75 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 164 content 95 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 165 content 96 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 218 content 109 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 264 content 112 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 348 content 125 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 379 content 126 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+string 448 content 131 {'Q12 d H_u*': (0, 2), 'e12 L H_u*': (0, 2), 'Q3 d H_u*': (0, 2), 'e3 L H_u*': (0, 2), 'Q3 u3 H_u': (0, 0), 'Q3 u12 H_u': (0, 3), 'Q12 u3 H_u': (0, 3)}
+## light
+string 11 content 11 | d: 7 against 3, marry 3; in the tree products 7 fields, 4 light; in the loop products 7 Counter({1: 3, 2: 2}), 4 light | L: 8 against 3, marry 3; in the tree products 8 fields, 5 light; in the loop products 8 Counter({2: 3, 1: 2}), 5 light | H_u H_d (2, 5) | box-0 ~d with d (2, 5) ~L with L (2, 5)
+string 12 content 12 | d: 11 against 7, marry 5; in the tree products 1 fields, 0 light; in the loop products 1 Counter({1: 1}), 0 light | L: 10 against 5, marry 4; in the tree products 2 fields, 0 light; in the loop products 2 Counter({2: 1}), 0 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 13 content 13 | d: 7 against 3, marry 3; in the tree products 7 fields, 4 light; in the loop products 7 Counter({1: 3, 2: 2}), 4 light | L: 8 against 3, marry 3; in the tree products 8 fields, 5 light; in the loop products 8 Counter({2: 3, 1: 2}), 5 light | H_u H_d (2, 5) | box-0 ~d with d (2, 5) ~L with L (2, 5)
+string 31 content 26 | d: 11 against 7, marry 7; in the tree products 11 fields, 4 light; in the loop products 5 Counter({1: 5}), 2 light | L: 16 against 11, marry 9; in the tree products 16 fields, 7 light; in the loop products 10 Counter({2: 5}), 7 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 32 content 27 | d: 11 against 7, marry 7; in the tree products 11 fields, 4 light; in the loop products 7 Counter({1: 3, 2: 2}), 4 light | L: 16 against 11, marry 11; in the tree products 16 fields, 5 light; in the loop products 8 Counter({2: 3, 1: 2}), 5 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 38 content 33 | d: 7 against 3, marry 1; in the tree products 7 fields, 6 light; in the loop products 1 Counter({1: 1}), 0 light | L: 8 against 3, marry 2; in the tree products 8 fields, 6 light; in the loop products 2 Counter({2: 1}), 0 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 66 content 52 | d: 7 against 3, marry 1; in the tree products 7 fields, 6 light; in the loop products 1 Counter({1: 1}), 0 light | L: 8 against 3, marry 2; in the tree products 8 fields, 6 light; in the loop products 2 Counter({2: 1}), 0 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 101 content 68 | d: 7 against 3, marry 1; in the tree products 7 fields, 6 light; in the loop products 1 Counter({1: 1}), 0 light | L: 8 against 3, marry 2; in the tree products 8 fields, 6 light; in the loop products 2 Counter({2: 1}), 0 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 123 content 75 | d: 7 against 3, marry 3; in the tree products 7 fields, 4 light; in the loop products 7 Counter({1: 3, 2: 2}), 4 light | L: 8 against 3, marry 3; in the tree products 8 fields, 5 light; in the loop products 8 Counter({2: 3, 1: 2}), 5 light | H_u H_d (2, 5) | box-0 ~d with d (2, 5) ~L with L (2, 5)
+string 164 content 95 | d: 11 against 7, marry 7; in the tree products 11 fields, 4 light; in the loop products 5 Counter({1: 5}), 2 light | L: 16 against 11, marry 9; in the tree products 16 fields, 7 light; in the loop products 10 Counter({2: 5}), 7 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 165 content 96 | d: 11 against 7, marry 7; in the tree products 11 fields, 4 light; in the loop products 7 Counter({1: 3, 2: 2}), 4 light | L: 16 against 11, marry 11; in the tree products 16 fields, 5 light; in the loop products 8 Counter({2: 3, 1: 2}), 5 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 218 content 109 | d: 11 against 7, marry 5; in the tree products 1 fields, 0 light; in the loop products 1 Counter({1: 1}), 0 light | L: 10 against 5, marry 4; in the tree products 2 fields, 0 light; in the loop products 2 Counter({2: 1}), 0 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 264 content 112 | d: 11 against 7, marry 5; in the tree products 1 fields, 0 light; in the loop products 1 Counter({1: 1}), 0 light | L: 10 against 5, marry 4; in the tree products 2 fields, 0 light; in the loop products 2 Counter({2: 1}), 0 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 348 content 125 | d: 7 against 3, marry 1; in the tree products 7 fields, 6 light; in the loop products 1 Counter({1: 1}), 0 light | L: 8 against 3, marry 2; in the tree products 8 fields, 6 light; in the loop products 2 Counter({2: 1}), 0 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 379 content 126 | d: 7 against 3, marry 1; in the tree products 7 fields, 6 light; in the loop products 1 Counter({1: 1}), 0 light | L: 8 against 3, marry 2; in the tree products 8 fields, 6 light; in the loop products 2 Counter({2: 1}), 0 light | H_u H_d (2, 2) | box-0 ~d with d (2, 2) ~L with L (2, 2)
+string 448 content 131 | d: 7 against 3, marry 3; in the tree products 7 fields, 4 light; in the loop products 7 Counter({1: 3, 2: 2}), 4 light | L: 8 against 3, marry 3; in the tree products 8 fields, 5 light; in the loop products 8 Counter({2: 3, 1: 2}), 5 light | H_u H_d (2, 5) | box-0 ~d with d (2, 5) ~L with L (2, 5)
+## vacua
+string 11 content 11 | charges of neutrals 96 on {'U': 6, 'U3': 15, 'T': 71} bound -92.0 | T pair for the bottom asked True | products of three that are on {'T': 24} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('312/5', '312/5', '5/5', '5/5'), 'lepton': ('312/5', '312/5', '5/5', '5/5')}
+string 12 content 12 | charges of neutrals 72 on {'U': 8, 'U3': 11, 'T': 46} bound -65.0 | T pair for the bottom asked True | products of three that are on {} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('1/1', '1/1', '1/1', '1/1'), 'lepton': ('1/1', '1/1', '1/1', '1/1')}
+string 13 content 13 | charges of neutrals 96 on {'U': 6, 'U3': 15, 'T': 71} bound -92.0 | T pair for the bottom asked True | products of three that are on {'T': 24} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('312/5', '312/5', '5/5', '5/5'), 'lepton': ('312/5', '312/5', '5/5', '5/5')}
+string 31 content 26 | charges of neutrals 116 on {'U': 2, 'U3': 27, 'T': 79} bound -108.0 | T pair for the bottom asked True | products of three that are on {'T': 80} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('430/9', '430/9', '5/5', '5/5'), 'lepton': ('430/9', '430/9', '5/5', '5/5')}
+string 32 content 27 | charges of neutrals 116 on {'U': 6, 'U3': 19, 'T': 79} bound -104.0 | T pair for the bottom asked True | products of three that are on {'T': 80} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('336/9', '336/9', '5/5', '5/5'), 'lepton': ('336/9', '336/9', '5/5', '5/5')}
+string 38 content 33 | charges of neutrals 96 on {'U': 2, 'U3': 15, 'T': 59} bound -76.0 | T pair for the bottom asked True | products of three that are on {'T': 48} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('14/5', '14/5', '1/1', '1/1'), 'lepton': ('14/5', '14/5', '1/1', '1/1')}
+string 66 content 52 | charges of neutrals 96 on {'U': 2, 'U3': 15, 'T': 59} bound -76.0 | T pair for the bottom asked True | products of three that are on {'T': 48} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('14/5', '14/5', '1/1', '1/1'), 'lepton': ('14/5', '14/5', '1/1', '1/1')}
+string 101 content 68 | charges of neutrals 96 on {'U': 2, 'U3': 15, 'T': 59} bound -76.0 | T pair for the bottom asked True | products of three that are on {'T': 48} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('14/5', '14/5', '1/1', '1/1'), 'lepton': ('14/5', '14/5', '1/1', '1/1')}
+string 123 content 75 | charges of neutrals 96 on {'U': 6, 'U3': 15, 'T': 71} bound -92.0 | T pair for the bottom asked True | products of three that are on {'T': 24} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('312/5', '312/5', '5/5', '5/5'), 'lepton': ('312/5', '312/5', '5/5', '5/5')}
+string 164 content 95 | charges of neutrals 116 on {'U': 2, 'U3': 27, 'T': 79} bound -108.0 | T pair for the bottom asked True | products of three that are on {'T': 80} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('430/9', '430/9', '5/5', '5/5'), 'lepton': ('430/9', '430/9', '5/5', '5/5')}
+string 165 content 96 | charges of neutrals 116 on {'U': 6, 'U3': 19, 'T': 79} bound -104.0 | T pair for the bottom asked True | products of three that are on {'T': 80} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('336/9', '336/9', '5/5', '5/5'), 'lepton': ('336/9', '336/9', '5/5', '5/5')}
+string 218 content 109 | charges of neutrals 72 on {'U': 8, 'U3': 11, 'T': 46} bound -65.0 | T pair for the bottom asked True | products of three that are on {} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('1/1', '1/1', '1/1', '1/1'), 'lepton': ('1/1', '1/1', '1/1', '1/1')}
+string 264 content 112 | charges of neutrals 72 on {'U': 8, 'U3': 11, 'T': 46} bound -65.0 | T pair for the bottom asked True | products of three that are on {} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('1/1', '1/1', '1/1', '1/1'), 'lepton': ('1/1', '1/1', '1/1', '1/1')}
+string 348 content 125 | charges of neutrals 96 on {'U': 2, 'U3': 15, 'T': 59} bound -76.0 | T pair for the bottom asked True | products of three that are on {'T': 48} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('14/5', '14/5', '1/1', '1/1'), 'lepton': ('14/5', '14/5', '1/1', '1/1')}
+string 379 content 126 | charges of neutrals 96 on {'U': 2, 'U3': 15, 'T': 59} bound -76.0 | T pair for the bottom asked True | products of three that are on {'T': 48} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('14/5', '14/5', '1/1', '1/1'), 'lepton': ('14/5', '14/5', '1/1', '1/1')}
+string 448 content 131 | charges of neutrals 96 on {'U': 6, 'U3': 15, 'T': 71} bound -92.0 | T pair for the bottom asked True | products of three that are on {'T': 24} | forces left: roots of ours 8 extra U(1) 0 | products (tree 1,2; tree 3; loop 1,2; loop 3) {'down': ('312/5', '312/5', '5/5', '5/5'), 'lepton': ('312/5', '312/5', '5/5', '5/5')}
+## ours
+string 11 content 11 | pairs {(1, 1, 0): 125.5, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (1, 2, 3): 5.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0, (3, 2, 5): 1.0} | miss (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 2.929, (1, 1, 6): 2.929, (3, 1, 2): 2.929, (1, 2, 3): 2.929}
+string 12 content 12 | pairs {(1, 1, 0): 121.5, (1, 1, 3): 16.0, (1, 2, 3): 7.0, (3, 1, 2): 8.0, (3, 2, 5): 1.0} | miss (6.117, 41.5, {(3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 1.866, (3, 1, 4): 6.117, (1, 1, 6): 6.117, (3, 1, 2): 6.117, (1, 2, 3): 6.117}
+string 13 content 13 | pairs {(1, 1, 0): 125.5, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (1, 2, 3): 5.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0, (3, 2, 5): 1.0} | miss (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 2.929, (1, 1, 6): 2.929, (3, 1, 2): 2.929, (1, 2, 3): 2.929}
+string 31 content 26 | pairs {(1, 1, 0): 121.5, (1, 1, 3): 26.0, (1, 2, 0): 6.0, (1, 2, 3): 13.0, (3, 1, 1): 6.0, (3, 1, 2): 8.0, (3, 2, 5): 1.0} | miss (0.0, 22.8, {(1, 2, 0): 5.19, (3, 1, 1): 6.0, (3, 2, 5): 0.61}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 0.0, (1, 1, 6): 0.0, (3, 1, 2): 0.0, (1, 2, 3): 0.0}
+string 32 content 27 | pairs {(1, 1, 0): 121.5, (1, 1, 3): 34.0, (1, 2, 0): 6.0, (1, 2, 3): 13.0, (3, 1, 1): 6.0, (3, 1, 2): 8.0, (3, 2, 5): 1.0} | miss (0.0, 22.8, {(1, 2, 0): 5.19, (3, 1, 1): 6.0, (3, 2, 5): 0.61}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 0.0, (1, 1, 6): 0.0, (3, 1, 2): 0.0, (1, 2, 3): 0.0}
+string 38 content 33 | pairs {(1, 1, 0): 125.5, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (1, 2, 3): 5.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0, (3, 2, 5): 1.0} | miss (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 2.929, (1, 1, 6): 2.929, (3, 1, 2): 2.929, (1, 2, 3): 2.929}
+string 66 content 52 | pairs {(1, 1, 0): 125.5, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (1, 2, 3): 5.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0, (3, 2, 5): 1.0} | miss (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 2.929, (1, 1, 6): 2.929, (3, 1, 2): 2.929, (1, 2, 3): 2.929}
+string 101 content 68 | pairs {(1, 1, 0): 125.5, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (1, 2, 3): 5.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0, (3, 2, 5): 1.0} | miss (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 2.929, (1, 1, 6): 2.929, (3, 1, 2): 2.929, (1, 2, 3): 2.929}
+string 123 content 75 | pairs {(1, 1, 0): 125.5, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (1, 2, 3): 5.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0, (3, 2, 5): 1.0} | miss (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 2.929, (1, 1, 6): 2.929, (3, 1, 2): 2.929, (1, 2, 3): 2.929}
+string 164 content 95 | pairs {(1, 1, 0): 121.5, (1, 1, 3): 26.0, (1, 2, 0): 6.0, (1, 2, 3): 13.0, (3, 1, 1): 6.0, (3, 1, 2): 8.0, (3, 2, 5): 1.0} | miss (0.0, 22.8, {(1, 2, 0): 5.19, (3, 1, 1): 6.0, (3, 2, 5): 0.61}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 0.0, (1, 1, 6): 0.0, (3, 1, 2): 0.0, (1, 2, 3): 0.0}
+string 165 content 96 | pairs {(1, 1, 0): 121.5, (1, 1, 3): 34.0, (1, 2, 0): 6.0, (1, 2, 3): 13.0, (3, 1, 1): 6.0, (3, 1, 2): 8.0, (3, 2, 5): 1.0} | miss (0.0, 22.8, {(1, 2, 0): 5.19, (3, 1, 1): 6.0, (3, 2, 5): 0.61}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 0.0, (1, 1, 6): 0.0, (3, 1, 2): 0.0, (1, 2, 3): 0.0}
+string 218 content 109 | pairs {(1, 1, 0): 121.5, (1, 1, 3): 16.0, (1, 2, 3): 7.0, (3, 1, 2): 8.0, (3, 2, 5): 1.0} | miss (6.117, 41.5, {(3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 1.866, (3, 1, 4): 6.117, (1, 1, 6): 6.117, (3, 1, 2): 6.117, (1, 2, 3): 6.117}
+string 264 content 112 | pairs {(1, 1, 0): 121.5, (1, 1, 3): 16.0, (1, 2, 3): 7.0, (3, 1, 2): 8.0, (3, 2, 5): 1.0} | miss (6.117, 41.5, {(3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 1.866, (3, 1, 4): 6.117, (1, 1, 6): 6.117, (3, 1, 2): 6.117, (1, 2, 3): 6.117}
+string 348 content 125 | pairs {(1, 1, 0): 125.5, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (1, 2, 3): 5.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0, (3, 2, 5): 1.0} | miss (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 2.929, (1, 1, 6): 2.929, (3, 1, 2): 2.929, (1, 2, 3): 2.929}
+string 379 content 126 | pairs {(1, 1, 0): 125.5, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (1, 2, 3): 5.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0, (3, 2, 5): 1.0} | miss (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 2.929, (1, 1, 6): 2.929, (3, 1, 2): 2.929, (1, 2, 3): 2.929}
+string 448 content 131 | pairs {(1, 1, 0): 125.5, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (1, 2, 3): 5.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0, (3, 2, 5): 1.0} | miss (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | one more pair of (colour, weak, 6Y) {(3, 2, 1): 0.0, (3, 1, 4): 2.929, (1, 1, 6): 2.929, (3, 1, 2): 2.929, (1, 2, 3): 2.929}
+## falls
+string 11 multiplets 202 1 s
+    neutral box 0 | multiplets 8 below zero 3 | least -0.0675 largest 0.0211
+    neutral box 4 | multiplets 37 below zero 15 | least -0.0675 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 6 below zero 5 | least -0.0042 largest 0.0338
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0274 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 6 below zero 0 | least 0.0211 largest 0.0591
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 44 below zero 4 | least -0.0359 largest 0.0675
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 3 below zero 0 | least 0.0084 largest 0.0338
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.0317 with (box, mass^2, share) [(0, -0.0675, 0.25), (2, 0.0296, 0.25), (2, -0.0675, 0.25), (2, -0.0211, 0.25)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [22, 108, 22], 'weak lock': [4, 20, 4]} least -0.557 8 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (-0.0063, [(0, -0.0042, 0.25), (2, -0.0211, 0.25), (2, 0.0549, 0.0), (2, -0.0296, 0.25), (2, 0.0296, 0.25), (2, 0.0675, 0.0)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'single', 'light')] lepton [(1, 4, 'double', 'light')] | (-0.006, 'fields', 15, 'other pairs on', 1)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'double', 'light')] lepton [(1, 3, 'single', 'light')] | (0.0001, 'fields', 33, 'other pairs on', 6)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 2, 'single', 'light')] lepton [(1, 2, 'double', 'light')] | (-0.006, 'fields', 13, 'other pairs on', 1)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 1, 'double', 'light')] lepton [(1, 1, 'single', 'light')] | (0.0001, 'fields', 36, 'other pairs on', 8)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'single', 'light')] lepton [(1, 0, 'double', 'light')] | (-0.006, 'fields', 15, 'other pairs on', 1)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'single', 'light')] lepton [(3, 4, 'double', 'light')] | (-0.0011, 'fields', 37, 'other pairs on', 6)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'double', 'light')] lepton [(3, 3, 'single', 'light')] | (-0.0044, 'fields', 15, 'other pairs on', 2)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 2, 'single', 'light')] lepton [(3, 2, 'double', 'light')] | (0.0025, 'fields', 34, 'other pairs on', 6)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 1, 'double', 'light')] lepton [(3, 1, 'single', 'light')] | (-0.0044, 'fields', 16, 'other pairs on', 2)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'single', 'light')] lepton [(3, 0, 'double', 'light')] | (-0.0011, 'fields', 37, 'other pairs on', 5)
+string 12 multiplets 200 1 s
+    neutral box 0 | multiplets 6 below zero 2 | least -0.0253 largest 0.0507
+    neutral box 4 | multiplets 29 below zero 17 | least -0.0887 largest 0.0507
+    weak box 0 | multiplets 1 below zero 1 | least -0.0253 largest -0.0253
+    weak box 4 | multiplets 14 below zero 4 | least -0.0253 largest 0.076
+    colour box 0 | multiplets 8 below zero 3 | least -0.0127 largest 0.038
+    colour box 4 | multiplets 13 below zero 2 | least -0.0253 largest 0.1013
+    electric box 0 | multiplets 3 below zero 2 | least -0.0633 largest 0.038
+    electric odd boxes | multiplets 28 below zero 0 | least 0.019 largest 0.0443
+    lock box 0 | multiplets 3 below zero 0 | least 0.0507 largest 0.0507
+    lock box 4 | multiplets 9 below zero 2 | least -0.038 largest 0.0507
+    Higgs of the top (box 0): mass^2 [-0.0253]
+    least mean mass^2 over D = 0 without products of three: -0.0145 with (box, mass^2, share) [(0, -0.0253, 0.143), (2, -0.0253, 0.143), (2, -0.038, 0.143), (2, -0.038, 0.143), (2, 0.0127, 0.143), (2, 0.0127, 0.143), (2, 0.0, 0.143)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [14, 60, 14]} least -0.573 2 s
+    without falls in the odd boxes: conditions 32 | least mean mass^2 (0.0, [(2, 0.0, 0.333), (2, 0.038, 0.167), (2, 0.038, 0.167), (2, -0.038, 0.167), (2, -0.038, 0.167)]) steps 61
+    the same with each loop pair of the bottom on:
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'marries')] lepton [(3, 3, 'double', 'marries')] | (0.0008, 'fields', 29, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'marries')] lepton [(1, 3, 'double', 'marries')] | (0.0011, 'fields', 32, 'other pairs on', 1)
+string 13 multiplets 202 1 s
+    neutral box 0 | multiplets 8 below zero 3 | least -0.0675 largest 0.0211
+    neutral box 4 | multiplets 37 below zero 15 | least -0.0675 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 6 below zero 5 | least -0.0042 largest 0.0338
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0274 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 6 below zero 0 | least 0.0211 largest 0.0591
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 44 below zero 4 | least -0.0359 largest 0.0675
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 3 below zero 0 | least 0.0084 largest 0.0338
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.0317 with (box, mass^2, share) [(0, -0.0675, 0.25), (2, 0.0296, 0.25), (2, -0.0211, 0.25), (2, -0.0675, 0.25)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [22, 108, 22], 'weak lock': [4, 20, 4]} least -0.581 3 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (-0.0063, [(0, -0.0042, 0.25), (0, 0.0084, 0.0), (2, 0.0296, 0.0), (2, 0.0296, 0.25), (2, 0.0675, 0.0), (2, 0.0549, 0.0), (2, -0.0211, 0.25), (2, -0.0296, 0.0), (2, -0.0296, 0.25)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'double', 'light')] lepton [(3, 4, 'single', 'light')] | (-0.0044, 'fields', 19, 'other pairs on', 2)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'double', 'light')] lepton [(1, 4, 'single', 'light')] | (-0.0004, 'fields', 36, 'other pairs on', 6)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'light')] lepton [(3, 3, 'double', 'light')] | (-0.0018, 'fields', 37, 'other pairs on', 6)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'light')] lepton [(1, 3, 'double', 'light')] | (-0.006, 'fields', 17, 'other pairs on', 1)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 2, 'single', 'light')] lepton [(3, 2, 'double', 'light')] | (0.0029, 'fields', 35, 'other pairs on', 5)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 2, 'single', 'light')] lepton [(1, 2, 'double', 'light')] | (-0.006, 'fields', 13, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 1, 'double', 'light')] lepton [(3, 1, 'single', 'light')] | (-0.0044, 'fields', 21, 'other pairs on', 3)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 1, 'double', 'light')] lepton [(1, 1, 'single', 'light')] | (-0.0004, 'fields', 37, 'other pairs on', 6)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'single', 'light')] lepton [(3, 0, 'double', 'light')] | (0.0004, 'fields', 33, 'other pairs on', 5)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'single', 'light')] lepton [(1, 0, 'double', 'light')] | (-0.006, 'fields', 17, 'other pairs on', 1)
+string 26 multiplets 202 1 s
+    neutral box 0 | multiplets 8 below zero 3 | least -0.0675 largest 0.0211
+    neutral box 4 | multiplets 37 below zero 15 | least -0.0675 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 6 below zero 5 | least -0.0042 largest 0.0338
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0274 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 6 below zero 0 | least 0.0211 largest 0.0591
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 44 below zero 4 | least -0.0359 largest 0.0675
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 3 below zero 0 | least 0.0084 largest 0.0338
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.0317 with (box, mass^2, share) [(0, -0.0675, 0.25), (2, 0.0296, 0.25), (2, -0.0211, 0.25), (2, -0.0675, 0.25)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [22, 108, 22], 'weak lock': [4, 20, 4]} least -0.581 3 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (-0.0063, [(0, -0.0042, 0.25), (0, 0.0084, 0.0), (0, 0.0084, 0.0), (2, -0.0211, 0.0), (2, -0.0211, 0.25), (2, 0.0549, 0.0), (2, 0.0296, 0.25), (2, 0.0675, 0.0), (2, -0.0296, 0.25)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'single', 'light')] lepton [(1, 4, 'double', 'light')] | (-0.006, 'fields', 11, 'other pairs on', 1)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'single', 'light')] lepton [(3, 4, 'double', 'light')] | (-0.0018, 'fields', 37, 'other pairs on', 6)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'light')] lepton [(1, 3, 'double', 'light')] | (-0.006, 'fields', 20, 'other pairs on', 1)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'light')] lepton [(3, 3, 'double', 'light')] | (-0.0015, 'fields', 37, 'other pairs on', 5)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(3, 2, 'double', 'light')] lepton [(1, 2, 'single', 'light')] | (0.0049, 'fields', 29, 'other pairs on', 5)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 2, 'double', 'light')] lepton [(3, 2, 'single', 'light')] | (-0.0044, 'fields', 19, 'other pairs on', 2)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 1, 'single', 'light')] lepton [(1, 1, 'double', 'light')] | (-0.006, 'fields', 20, 'other pairs on', 1)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 1, 'single', 'light')] lepton [(3, 1, 'double', 'light')] | (0.0004, 'fields', 34, 'other pairs on', 5)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'double', 'light')] lepton [(1, 0, 'single', 'light')] | (0.0049, 'fields', 29, 'other pairs on', 6)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'double', 'light')] lepton [(3, 0, 'single', 'light')] | (-0.0044, 'fields', 16, 'other pairs on', 2)
+string 31 multiplets 210 1 s
+    neutral box 0 | multiplets 8 below zero 1 | least -0.0507 largest 0.0253
+    neutral box 4 | multiplets 30 below zero 9 | least -0.0464 largest 0.0549
+    weak box 0 | multiplets 1 below zero 0 | least 0.0253 largest 0.0253
+    weak box 4 | multiplets 12 below zero 9 | least -0.0718 largest 0.0169
+    weak odd boxes | multiplets 16 below zero 0 | least 0.0232 largest 0.095
+    colour box 0 | multiplets 8 below zero 3 | least -0.038 largest 0.0507
+    colour box 4 | multiplets 15 below zero 6 | least -0.0211 largest 0.0675
+    electric box 0 | multiplets 3 below zero 2 | least -0.0887 largest 0.0127
+    electric odd boxes | multiplets 40 below zero 0 | least 0.0063 largest 0.0865
+    Higgs of the top (box 0): mass^2 [0.0253]
+    least mean mass^2 over D = 0 without products of three: -0.0127 with (box, mass^2, share) [(0, 0.0253, 0.125), (0, 0.0253, 0.125), (2, -0.0084, 0.125), (2, -0.0338, 0.125), (2, -0.0084, 0.125), (2, -0.0464, 0.125), (2, -0.0084, 0.125), (2, -0.0464, 0.125)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [20, 66, 20], 'weak lock': [8, 8, 8]} least -0.539 5 s
+    without falls in the odd boxes: conditions 40 | least mean mass^2 (-0.0063, [(0, 0.0253, 0.125), (0, 0.0253, 0.0), (0, 0.0253, 0.125), (2, 0.0042, 0.125), (2, 0.0042, 0.125), (2, 0.0296, 0.0), (2, -0.0464, 0.125), (2, -0.0464, 0.125), (2, -0.0084, 0.125), (2, -0.0084, 0.125)]) steps 5
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'single', 'light')] lepton [(1, 4, 'double', 'light')] | (-0.0028, 'fields', 11, 'other pairs on', 0)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'light')] lepton [(1, 3, 'double', 'light')] | (-0.0028, 'fields', 13, 'other pairs on', 0)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 2, 'single', 'light')] lepton [(1, 2, 'double', 'light')] | (-0.0028, 'fields', 13, 'other pairs on', 0)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 1, 'single', 'light')] lepton [(1, 1, 'double', 'light')] | (-0.0028, 'fields', 13, 'other pairs on', 0)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'single', 'light')] lepton [(1, 0, 'double', 'light')] | (-0.0028, 'fields', 11, 'other pairs on', 0)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'single', 'light')] lepton [(3, 4, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'light')] lepton [(3, 3, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 2, 'single', 'light')] lepton [(3, 2, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 1, 'single', 'light')] lepton [(3, 1, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'single', 'light')] lepton [(3, 0, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+string 32 multiplets 204 2 s
+    neutral box 0 | multiplets 10 below zero 5 | least -0.0507 largest 0.0253
+    neutral box 4 | multiplets 32 below zero 18 | least -0.076 largest 0.0507
+    weak box 0 | multiplets 1 below zero 0 | least 0.0253 largest 0.0253
+    weak box 4 | multiplets 10 below zero 9 | least -0.038 largest 0.0
+    weak odd boxes | multiplets 8 below zero 0 | least 0.019 largest 0.095
+    colour box 0 | multiplets 8 below zero 3 | least -0.038 largest 0.0507
+    colour box 4 | multiplets 14 below zero 1 | least -0.0127 largest 0.0507
+    electric box 0 | multiplets 3 below zero 2 | least -0.0887 largest 0.0127
+    electric odd boxes | multiplets 40 below zero 4 | least -0.019 largest 0.0823
+    Higgs of the top (box 0): mass^2 [0.0253]
+    least mean mass^2 over D = 0 without products of three: -0.038 with (box, mass^2, share) [(0, -0.0253, 0.25), (2, -0.0507, 0.25), (2, -0.076, 0.25), (2, -0.0, 0.25)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [20, 96, 20], 'weak lock': [4, 30, 4]} least -0.663 5 s
+    without falls in the odd boxes: conditions 48 | least mean mass^2 (0.0, [(0, 0.0253, 0.0), (0, 0.0127, 0.0), (0, 0.0127, 0.0), (0, -0.0253, 0.0), (0, 0.0127, 0.0), (2, -0.0507, 0.0), (2, 0.038, 0.0), (2, -0.0, 0.167), (2, -0.0, 0.0), (2, -0.076, 0.167), (2, -0.0, 0.167), (2, -0.0, 0.167), (2, 0.038, 0.167), (2, 0.038, 0.167), (2, -0.0, 0.0), (2, 0.038, 0.0), (2, 0.038, 0.0), (2, 0.0127, 0.0), (2, -0.0253, 0.0), (2, -0.0253, 0.0)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'double', 'light')] lepton [(1, 4, 'single', 'light')] | (0.0165, 'fields', 30, 'other pairs on', 4)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'light')] lepton [(1, 3, 'double', 'light')] | (0.0025, 'fields', 18, 'other pairs on', 3)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 2, 'single', 'light')] lepton [(1, 2, 'double', 'light')] | (0.0025, 'fields', 21, 'other pairs on', 3)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 1, 'single', 'light')] lepton [(1, 1, 'double', 'light')] | (0.0025, 'fields', 23, 'other pairs on', 4)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'double', 'light')] lepton [(1, 0, 'single', 'light')] | (0.0173, 'fields', 28, 'other pairs on', 4)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'double', 'light')] lepton [(3, 4, 'single', 'light')] | (0.0025, 'fields', 18, 'other pairs on', 3)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'light')] lepton [(3, 3, 'double', 'light')] | (0.0043, 'fields', 26, 'other pairs on', 4)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 2, 'single', 'light')] lepton [(3, 2, 'double', 'light')] | (0.0043, 'fields', 26, 'other pairs on', 2)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 1, 'single', 'light')] lepton [(3, 1, 'double', 'light')] | (0.0043, 'fields', 26, 'other pairs on', 4)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'double', 'light')] lepton [(3, 0, 'single', 'light')] | (0.0025, 'fields', 21, 'other pairs on', 4)
+string 38 multiplets 260 1 s
+    neutral box 0 | multiplets 12 below zero 3 | least -0.0675 largest 0.0338
+    neutral box 4 | multiplets 46 below zero 25 | least -0.0718 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 10 below zero 1 | least -0.0169 largest 0.0296
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0148 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 11 below zero 0 | least 0.0084 largest 0.0718
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 52 below zero 12 | least -0.0359 largest 0.0654
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 6 below zero 0 | least 0.0042 largest 0.0549
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.0079 with (box, mass^2, share) [(0, 0.0084, 0.062), (2, -0.0422, 0.062), (2, -0.0084, 0.063), (2, -0.0084, 0.062), (2, 0.0169, 0.062), (2, -0.0718, 0.125), (2, -0.0084, 0.125), (2, 0.0042, 0.125), (2, -0.0084, 0.063), (2, 0.0169, 0.062), (2, 0.0169, 0.062), (2, 0.0169, 0.125)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'weak lock': [4, 24, 4], 'electric lock': [26, 142, 26]} least -0.555 9 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (0.0, [(2, -0.0422, 0.1), (2, 0.0591, 0.1), (2, -0.0169, 0.1), (2, 0.0422, 0.0), (2, 0.0422, 0.117), (2, -0.0338, 0.117), (2, -0.0338, 0.117), (2, -0.0464, 0.117), (2, 0.0675, 0.117), (2, 0.0042, 0.117)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'single', 'marries')] lepton [(3, 4, 'double', 'marries')] | (0.0044, 'fields', 28, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'single', 'marries')] lepton [(1, 4, 'double', 'marries')] | (0.0006, 'fields', 25, 'other pairs on', 1)
+string 66 multiplets 260 1 s
+    neutral box 0 | multiplets 12 below zero 3 | least -0.0675 largest 0.0338
+    neutral box 4 | multiplets 46 below zero 25 | least -0.0718 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 10 below zero 1 | least -0.0169 largest 0.0296
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0148 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 11 below zero 0 | least 0.0084 largest 0.0718
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 52 below zero 12 | least -0.0359 largest 0.0654
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 6 below zero 0 | least 0.0042 largest 0.0549
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.0225 with (box, mass^2, share) [(2, -0.0338, 0.111), (2, -0.0718, 0.111), (2, -0.0084, 0.111), (2, -0.0464, 0.111), (2, 0.0042, 0.222), (2, -0.0338, 0.222), (2, 0.0169, 0.111)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [26, 142, 26], 'weak lock': [4, 24, 4]} least -0.555 8 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (0.0, [(2, 0.0591, 0.0), (2, -0.0464, 0.167), (2, -0.0338, 0.167), (2, 0.0675, 0.167), (2, 0.0675, 0.0), (2, 0.0042, 0.167), (2, 0.0422, 0.0), (2, -0.0338, 0.167), (2, 0.0422, 0.167)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'single', 'marries')] lepton [(1, 0, 'double', 'marries')] | (0.0038, 'fields', 29, 'other pairs on', 1)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'single', 'marries')] lepton [(3, 0, 'double', 'marries')] | (0.0035, 'fields', 27, 'other pairs on', 1)
+string 101 multiplets 260 1 s
+    neutral box 0 | multiplets 12 below zero 3 | least -0.0675 largest 0.0338
+    neutral box 4 | multiplets 46 below zero 25 | least -0.0718 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 10 below zero 1 | least -0.0169 largest 0.0296
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0148 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 11 below zero 0 | least 0.0084 largest 0.0718
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 52 below zero 12 | least -0.0359 largest 0.0654
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 6 below zero 0 | least 0.0042 largest 0.0549
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.0225 with (box, mass^2, share) [(2, 0.0169, 0.111), (2, -0.0464, 0.111), (2, 0.0042, 0.222), (2, -0.0338, 0.222), (2, -0.0338, 0.111), (2, -0.0718, 0.111), (2, -0.0084, 0.111)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [26, 142, 26], 'weak lock': [4, 24, 4]} least -0.581 8 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (-0.0036, [(0, -0.0042, 0.071), (0, -0.0675, 0.071), (2, -0.0718, 0.143), (2, 0.0549, 0.071), (2, 0.0169, 0.071), (2, 0.0549, 0.071), (2, -0.0084, 0.0), (2, -0.0042, 0.143), (2, 0.0591, 0.0), (2, 0.0591, 0.071), (2, -0.0422, 0.143), (2, 0.0169, 0.071), (2, 0.0549, 0.071)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'single', 'marries')] lepton [(1, 4, 'double', 'marries')] | (-0.0036, 'fields', 13, 'other pairs on', 0)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'single', 'marries')] lepton [(3, 4, 'double', 'marries')] | (0.002, 'fields', 26, 'other pairs on', 1)
+string 123 multiplets 202 1 s
+    neutral box 0 | multiplets 8 below zero 3 | least -0.0675 largest 0.0211
+    neutral box 4 | multiplets 37 below zero 15 | least -0.0675 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 6 below zero 5 | least -0.0042 largest 0.0338
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0274 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 6 below zero 0 | least 0.0211 largest 0.0591
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 44 below zero 4 | least -0.0359 largest 0.0675
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 3 below zero 0 | least 0.0084 largest 0.0338
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.0317 with (box, mass^2, share) [(0, -0.0675, 0.25), (2, -0.0211, 0.25), (2, 0.0296, 0.25), (2, -0.0675, 0.25)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [22, 108, 22], 'weak lock': [4, 20, 4]} least -0.581 3 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (-0.0063, [(0, -0.0042, 0.25), (2, 0.0296, 0.25), (2, 0.0549, 0.0), (2, -0.0211, 0.25), (2, -0.0296, 0.25)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'single', 'light')] lepton [(3, 4, 'double', 'light')] | (-0.0015, 'fields', 37, 'other pairs on', 5)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'single', 'light')] lepton [(1, 4, 'double', 'light')] | (-0.006, 'fields', 12, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'double', 'light')] lepton [(3, 3, 'single', 'light')] | (-0.0044, 'fields', 16, 'other pairs on', 3)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'double', 'light')] lepton [(1, 3, 'single', 'light')] | (-0.0011, 'fields', 35, 'other pairs on', 5)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 2, 'single', 'light')] lepton [(3, 2, 'double', 'light')] | (0.0004, 'fields', 34, 'other pairs on', 5)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 2, 'single', 'light')] lepton [(1, 2, 'double', 'light')] | (-0.006, 'fields', 15, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 1, 'double', 'light')] lepton [(3, 1, 'single', 'light')] | (-0.0044, 'fields', 16, 'other pairs on', 3)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(3, 1, 'double', 'light')] lepton [(1, 1, 'single', 'light')] | (0.0014, 'fields', 36, 'other pairs on', 7)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'single', 'light')] lepton [(3, 0, 'double', 'light')] | (-0.0018, 'fields', 37, 'other pairs on', 5)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'single', 'light')] lepton [(1, 0, 'double', 'light')] | (-0.006, 'fields', 16, 'other pairs on', 1)
+string 164 multiplets 210 2 s
+    neutral box 0 | multiplets 8 below zero 1 | least -0.0507 largest 0.0253
+    neutral box 4 | multiplets 30 below zero 9 | least -0.0464 largest 0.0549
+    weak box 0 | multiplets 1 below zero 0 | least 0.0253 largest 0.0253
+    weak box 4 | multiplets 12 below zero 9 | least -0.0718 largest 0.0169
+    weak odd boxes | multiplets 16 below zero 0 | least 0.0232 largest 0.095
+    colour box 0 | multiplets 8 below zero 3 | least -0.038 largest 0.0507
+    colour box 4 | multiplets 15 below zero 6 | least -0.0211 largest 0.0675
+    electric box 0 | multiplets 3 below zero 2 | least -0.0887 largest 0.0127
+    electric odd boxes | multiplets 40 below zero 0 | least 0.0063 largest 0.0865
+    Higgs of the top (box 0): mass^2 [0.0253]
+    least mean mass^2 over D = 0 without products of three: -0.0127 with (box, mass^2, share) [(0, 0.0253, 0.125), (0, 0.0253, 0.125), (2, -0.0084, 0.125), (2, -0.0338, 0.125), (2, -0.0084, 0.125), (2, -0.0464, 0.125), (2, -0.0084, 0.125), (2, -0.0464, 0.125)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [20, 66, 20], 'weak lock': [8, 8, 8]} least -0.539 5 s
+    without falls in the odd boxes: conditions 40 | least mean mass^2 (-0.0063, [(0, 0.0127, 0.0), (0, 0.0253, 0.171), (0, 0.0253, 0.039), (0, 0.0253, 0.039), (2, 0.0296, 0.0), (2, 0.0042, 0.079), (2, 0.0042, 0.0), (2, 0.0042, 0.171), (2, -0.0084, 0.039), (2, -0.0084, 0.211), (2, -0.0464, 0.211), (2, -0.0464, 0.039), (2, -0.0084, 0.0)]) steps 67
+    the same with each loop pair of the bottom on:
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 8, 'single', 'light')] lepton [(3, 8, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 8, 'single', 'light')] lepton [(1, 8, 'double', 'light')] | (-0.0028, 'fields', 14, 'other pairs on', 0)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'light')] lepton [(3, 3, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'light')] lepton [(1, 3, 'double', 'light')] | (-0.0028, 'fields', 13, 'other pairs on', 0)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 2, 'single', 'light')] lepton [(3, 2, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 2, 'single', 'light')] lepton [(1, 2, 'double', 'light')] | (-0.0028, 'fields', 12, 'other pairs on', 0)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 1, 'single', 'light')] lepton [(3, 1, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 1, 'single', 'light')] lepton [(1, 1, 'double', 'light')] | (-0.0028, 'fields', 15, 'other pairs on', 0)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'single', 'light')] lepton [(3, 0, 'double', 'light')] | (0.0054, 'fields', 24, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'single', 'light')] lepton [(1, 0, 'double', 'light')] | (-0.0028, 'fields', 14, 'other pairs on', 0)
+string 165 multiplets 204 2 s
+    neutral box 0 | multiplets 10 below zero 5 | least -0.0507 largest 0.0253
+    neutral box 4 | multiplets 32 below zero 18 | least -0.076 largest 0.0507
+    weak box 0 | multiplets 1 below zero 0 | least 0.0253 largest 0.0253
+    weak box 4 | multiplets 10 below zero 9 | least -0.038 largest 0.0
+    weak odd boxes | multiplets 8 below zero 0 | least 0.019 largest 0.095
+    colour box 0 | multiplets 8 below zero 3 | least -0.038 largest 0.0507
+    colour box 4 | multiplets 14 below zero 1 | least -0.0127 largest 0.0507
+    electric box 0 | multiplets 3 below zero 2 | least -0.0887 largest 0.0127
+    electric odd boxes | multiplets 40 below zero 4 | least -0.019 largest 0.0823
+    Higgs of the top (box 0): mass^2 [0.0253]
+    least mean mass^2 over D = 0 without products of three: -0.038 with (box, mass^2, share) [(0, -0.0253, 0.25), (2, -0.0507, 0.25), (2, -0.0, 0.25), (2, -0.076, 0.25)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [20, 96, 20], 'weak lock': [4, 30, 4]} least -0.637 6 s
+    without falls in the odd boxes: conditions 48 | least mean mass^2 (0.0, [(0, -0.0253, 0.0), (0, 0.0253, 0.0), (0, -0.0253, 0.0), (0, -0.0253, 0.0), (0, 0.0127, 0.0), (0, 0.0127, 0.0), (2, 0.038, 0.0), (2, -0.0507, 0.0), (2, 0.038, 0.167), (2, 0.038, 0.0), (2, -0.0, 0.167), (2, -0.0, 0.167), (2, -0.0, 0.0), (2, 0.038, 0.167), (2, -0.0, 0.167), (2, -0.076, 0.167), (2, 0.038, 0.0), (2, 0.038, 0.0), (2, -0.0, 0.0), (2, -0.0253, 0.0), (2, -0.0253, 0.0), (2, 0.0127, 0.0)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 8, 'double', 'light')] lepton [(3, 8, 'single', 'light')] | (0.0025, 'fields', 20, 'other pairs on', 2)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 8, 'double', 'light')] lepton [(1, 8, 'single', 'light')] | None
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'light')] lepton [(3, 3, 'double', 'light')] | (0.0064, 'fields', 27, 'other pairs on', 4)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'light')] lepton [(1, 3, 'double', 'light')] | (0.0038, 'fields', 16, 'other pairs on', 0)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 2, 'single', 'light')] lepton [(3, 2, 'double', 'light')] | (0.0099, 'fields', 34, 'other pairs on', 6)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 2, 'single', 'light')] lepton [(1, 2, 'double', 'light')] | (0.0038, 'fields', 19, 'other pairs on', 0)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 1, 'double', 'light')] lepton [(3, 1, 'single', 'light')] | (0.0025, 'fields', 23, 'other pairs on', 4)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 1, 'double', 'light')] lepton [(1, 1, 'single', 'light')] | None
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'single', 'light')] lepton [(3, 0, 'double', 'light')] | (0.0049, 'fields', 27, 'other pairs on', 6)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'single', 'light')] lepton [(1, 0, 'double', 'light')] | (0.0038, 'fields', 16, 'other pairs on', 0)
+string 218 multiplets 200 1 s
+    neutral box 0 | multiplets 6 below zero 2 | least -0.0253 largest 0.0507
+    neutral box 4 | multiplets 29 below zero 17 | least -0.0887 largest 0.0507
+    weak box 0 | multiplets 1 below zero 1 | least -0.0253 largest -0.0253
+    weak box 4 | multiplets 14 below zero 4 | least -0.0253 largest 0.076
+    colour box 0 | multiplets 8 below zero 3 | least -0.0127 largest 0.038
+    colour box 4 | multiplets 13 below zero 2 | least -0.0253 largest 0.1013
+    electric box 0 | multiplets 3 below zero 2 | least -0.0633 largest 0.038
+    electric odd boxes | multiplets 28 below zero 0 | least 0.019 largest 0.0443
+    lock box 0 | multiplets 3 below zero 0 | least 0.0507 largest 0.0507
+    lock box 4 | multiplets 9 below zero 2 | least -0.038 largest 0.0507
+    Higgs of the top (box 0): mass^2 [-0.0253]
+    least mean mass^2 over D = 0 without products of three: -0.0145 with (box, mass^2, share) [(0, -0.0253, 0.143), (2, -0.0, 0.143), (2, -0.038, 0.143), (2, -0.038, 0.143), (2, 0.0127, 0.143), (2, 0.0127, 0.143), (2, -0.0253, 0.143)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [14, 60, 14]} least -0.574 2 s
+    without falls in the odd boxes: conditions 32 | least mean mass^2 (0.0, [(0, 0.0507, 0.0), (2, 0.0, 0.0), (2, 0.0, 0.333), (2, -0.038, 0.167), (2, 0.038, 0.167), (2, 0.038, 0.167), (2, -0.038, 0.167), (2, 0.0507, 0.0)]) steps 47
+    the same with each loop pair of the bottom on:
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'marries')] lepton [(3, 3, 'double', 'marries')] | (0.0008, 'fields', 29, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'marries')] lepton [(1, 3, 'double', 'marries')] | (0.0011, 'fields', 30, 'other pairs on', 1)
+string 264 multiplets 200 1 s
+    neutral box 0 | multiplets 6 below zero 2 | least -0.0253 largest 0.0507
+    neutral box 4 | multiplets 29 below zero 17 | least -0.0887 largest 0.0507
+    weak box 0 | multiplets 1 below zero 1 | least -0.0253 largest -0.0253
+    weak box 4 | multiplets 14 below zero 4 | least -0.0253 largest 0.076
+    colour box 0 | multiplets 8 below zero 3 | least -0.0127 largest 0.038
+    colour box 4 | multiplets 13 below zero 2 | least -0.0253 largest 0.1013
+    electric box 0 | multiplets 3 below zero 2 | least -0.0633 largest 0.038
+    electric odd boxes | multiplets 28 below zero 0 | least 0.019 largest 0.0443
+    lock box 0 | multiplets 3 below zero 0 | least 0.0507 largest 0.0507
+    lock box 4 | multiplets 9 below zero 2 | least -0.038 largest 0.0507
+    Higgs of the top (box 0): mass^2 [-0.0253]
+    least mean mass^2 over D = 0 without products of three: -0.0145 with (box, mass^2, share) [(0, -0.0253, 0.143), (2, -0.0, 0.143), (2, -0.038, 0.143), (2, -0.038, 0.143), (2, 0.0127, 0.143), (2, 0.0127, 0.143), (2, -0.0253, 0.143)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [14, 60, 14]} least -0.574 2 s
+    without falls in the odd boxes: conditions 32 | least mean mass^2 (0.0, [(0, 0.0507, 0.0), (2, 0.0, 0.0), (2, 0.038, 0.167), (2, 0.038, 0.167), (2, -0.038, 0.167), (2, -0.038, 0.167), (2, 0.0, 0.333)]) steps 93
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'marries')] lepton [(3, 3, 'double', 'marries')] | (0.0008, 'fields', 29, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'marries')] lepton [(1, 3, 'double', 'marries')] | (0.0011, 'fields', 31, 'other pairs on', 0)
+string 348 multiplets 260 1 s
+    neutral box 0 | multiplets 12 below zero 3 | least -0.0675 largest 0.0338
+    neutral box 4 | multiplets 46 below zero 25 | least -0.0718 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 10 below zero 1 | least -0.0169 largest 0.0296
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0148 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 11 below zero 0 | least 0.0084 largest 0.0718
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 52 below zero 12 | least -0.0359 largest 0.0654
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 6 below zero 0 | least 0.0042 largest 0.0549
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.019 with (box, mass^2, share) [(0, -0.0042, 0.25), (2, 0.0338, 0.25), (2, -0.0338, 0.25), (2, -0.0718, 0.25)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [26, 142, 26], 'weak lock': [4, 24, 4]} least -0.555 7 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (0.0, [(2, 0.0675, 0.167), (2, 0.0042, 0.167), (2, -0.0338, 0.167), (2, 0.0422, 0.167), (2, -0.0464, 0.167), (2, -0.0338, 0.167), (2, 0.0675, 0.0)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'single', 'marries')] lepton [(1, 4, 'double', 'marries')] | (0.0006, 'fields', 25, 'other pairs on', 1)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'single', 'marries')] lepton [(3, 4, 'double', 'marries')] | (0.0034, 'fields', 28, 'other pairs on', 1)
+string 379 multiplets 260 1 s
+    neutral box 0 | multiplets 12 below zero 3 | least -0.0675 largest 0.0338
+    neutral box 4 | multiplets 46 below zero 25 | least -0.0718 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 10 below zero 1 | least -0.0169 largest 0.0296
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0148 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 11 below zero 0 | least 0.0084 largest 0.0718
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 52 below zero 12 | least -0.0359 largest 0.0654
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 6 below zero 0 | least 0.0042 largest 0.0549
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.0225 with (box, mass^2, share) [(2, 0.0169, 0.111), (2, -0.0464, 0.111), (2, 0.0042, 0.222), (2, -0.0338, 0.222), (2, -0.0338, 0.111), (2, -0.0718, 0.111), (2, -0.0084, 0.111)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [26, 142, 26], 'weak lock': [4, 24, 4]} least -0.581 8 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (-0.0034, [(0, -0.0675, 0.067), (0, -0.0042, 0.133), (0, 0.0084, 0.0), (2, -0.0718, 0.133), (2, 0.0169, 0.067), (2, 0.0549, 0.067), (2, 0.0169, 0.067), (2, 0.0549, 0.067), (2, -0.0084, 0.0), (2, -0.0422, 0.133), (2, -0.0042, 0.133), (2, 0.0591, 0.067), (2, 0.0591, 0.067)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'single', 'marries')] lepton [(3, 0, 'double', 'marries')] | (0.0058, 'fields', 25, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'single', 'marries')] lepton [(1, 0, 'double', 'marries')] | (-0.0036, 'fields', 12, 'other pairs on', 0)
+string 448 multiplets 202 1 s
+    neutral box 0 | multiplets 8 below zero 3 | least -0.0675 largest 0.0211
+    neutral box 4 | multiplets 37 below zero 15 | least -0.0675 largest 0.0675
+    weak box 0 | multiplets 1 below zero 1 | least -0.0422 largest -0.0422
+    weak box 4 | multiplets 6 below zero 5 | least -0.0042 largest 0.0338
+    weak odd boxes | multiplets 8 below zero 0 | least 0.0274 largest 0.0274
+    colour box 0 | multiplets 8 below zero 5 | least -0.0169 largest 0.0464
+    colour box 4 | multiplets 6 below zero 0 | least 0.0211 largest 0.0591
+    electric box 0 | multiplets 3 below zero 2 | least -0.0549 largest 0.0464
+    electric odd boxes | multiplets 44 below zero 4 | least -0.0359 largest 0.0675
+    lock box 0 | multiplets 3 below zero 0 | least 0.0464 largest 0.0464
+    lock box 4 | multiplets 3 below zero 0 | least 0.0084 largest 0.0338
+    Higgs of the top (box 0): mass^2 [-0.0422]
+    least mean mass^2 over D = 0 without products of three: -0.0317 with (box, mass^2, share) [(0, -0.0675, 0.25), (2, 0.0296, 0.25), (2, -0.0211, 0.25), (2, -0.0675, 0.25)]
+    odd boxes against the neutral fields (kind: multiplets, pairs below the limit, multiplets with a falling D = F = 0 direction) {'electric lock': [22, 108, 22], 'weak lock': [4, 20, 4]} least -0.581 3 s
+    without falls in the odd boxes: conditions 36 | least mean mass^2 (-0.0063, [(0, -0.0042, 0.25), (0, 0.0084, 0.0), (2, -0.0211, 0.25), (2, 0.0549, 0.0), (2, 0.0296, 0.25), (2, -0.0296, 0.25), (2, -0.0296, 0.0)]) steps 150
+    the same with each loop pair of the bottom on:
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 4, 'double', 'light')] lepton [(1, 4, 'single', 'light')] | (-0.001, 'fields', 36, 'other pairs on', 5)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 3, 'single', 'light')] lepton [(1, 3, 'double', 'light')] | (-0.006, 'fields', 10, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 2, 'single', 'light')] lepton [(1, 2, 'double', 'light')] | (-0.006, 'fields', 18, 'other pairs on', 2)
+        pair ('', 2, 1) gives (plane, number of the five-bar, double, light) quark [(3, 1, 'double', 'light')] lepton [(1, 1, 'single', 'light')] | (-0.0011, 'fields', 35, 'other pairs on', 7)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(3, 0, 'single', 'light')] lepton [(1, 0, 'double', 'light')] | (-0.006, 'fields', 10, 'other pairs on', 1)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 4, 'double', 'light')] lepton [(3, 4, 'single', 'light')] | (-0.0044, 'fields', 16, 'other pairs on', 3)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 3, 'single', 'light')] lepton [(3, 3, 'double', 'light')] | (0.0004, 'fields', 34, 'other pairs on', 5)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 2, 'single', 'light')] lepton [(3, 2, 'double', 'light')] | (0.0004, 'fields', 34, 'other pairs on', 5)
+        pair ('', 1, 1) gives (plane, number of the five-bar, double, light) quark [(1, 1, 'double', 'light')] lepton [(3, 1, 'single', 'light')] | (-0.0044, 'fields', 17, 'other pairs on', 2)
+        pair ('', 1, 2) gives (plane, number of the five-bar, double, light) quark [(1, 0, 'single', 'light')] lepton [(3, 0, 'double', 'light')] | (-0.0016, 'fields', 37, 'other pairs on', 5)

@@ -4,6 +4,74 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (sexta entrada) · Una sola operación gira los planos y fija las cargas. Su precio, y una salida con tres giros distintos
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hasta ayer usábamos operaciones separadas: una giraba los planos ocultos y otra cortaba las cargas. Ahora hay cuerdas en las que **una sola hace las dos cosas**. Aquí está lo que da, lo que cuesta y lo que falta por saber.
+
+> **Lo mejor de hoy.** En 75 cuerdas hay tres familias *porque hay tres planos ocultos*. Cada plano trae un quark Q, un u y un electrón.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido, ningún vacío está resuelto y nada es candidato.**
+
+### Lo nuevo, por pasos
+
+**1. Un mismo número cuenta el giro y la carga** (R18500 a R18506).
+
+Llamamos h a la operación. Repetida seis veces, es como no hacer nada. Una cuerda cerrada puede necesitar h unas cuantas veces para cerrarse; ese número es su *cajón*: 0, 1, 2, 3, 4 o 5. Entonces:
+
+- los planos 1 y 2 dan *cajón × 1/6* de vuelta, y el 3, el doble;
+- **carga + color ÷ 3 = cajón ÷ 2**, más un número entero.
+
+Cajón par, suma entera: ahí están los quarks y los leptones. Cajón impar, media carga. *Nunca salen tercios ni sextos sueltos.* Se cumple en los 609 722 estados sin masa de 450 cuerdas, y también sale a mano. Lo elegido es que h corte la carga por la mitad; lo demás se sigue.
+
+Con esta operación hay 450 cuerdas limpias con tres familias, en una lista acotada. En 318 las medias cargas quedan encerradas. En **75** no queda más fuerza nuestra que la del color, la débil y la hipercarga.
+
+**2. El precio: dos planos gemelos** (R18507, R18508, R18548, R18549).
+
+Los planos 1 y 2 giran lo mismo. El choque que da masa a un quark up pide un campo de cada plano, con el Higgs en el 3. Quedan dos maneras iguales: Q del 1 con u del 2, y Q del 2 con u del 1. *Top y charm salen con la misma masa.* Lo impone una simetría de 72 giros. En la naturaleza, a la escala de la cuerda, el charm pesa unas 300 veces menos.
+
+**3. Bottom y tau, permitidos a la vez** (R18550 a R18552).
+
+En las 75, la misma pareja de campos permite la masa de un quark down y la de un leptón. *Permitida quiere decir eso:* las cargas la dejan. Su tamaño no está calculado. La idea de que bastara un solo campo no se cumple en ninguna.
+
+**4. Dos partículas con color, obligadas** (R18583 a R18586).
+
+Si las familias son planos, tienen que existir dos escalares nuevos con color. En las tres cuerdas comprobadas unen quarks con leptones, y podrían desintegrar el protón. Para respetar el límite medido deben pesar más de unos 3 · 10¹⁵ GeV, unas 460 veces menos que el primer escalón de la cuerda. *Es una estimación.* Su masa se está calculando.
+
+**5. La salida: 12 = 4 × 3** (R18515 a R18519).
+
+Una operación de orden doce gira los planos 1/12, 7/12 y 4/12 de vuelta. *Tres giros distintos, ningún gemelo.*
+
+1. La parte del 4 quita las supercompañeras y separa el color de la fuerza débil.
+2. La parte del 3 da las familias.
+
+Hay 115 cuerdas limpias con tres familias, 99 con la media carga encerrada. De esas 115, la que mejor queda es la **73**: un solo quark up pesado, *si* una pareja de más es pesada. Sus fuerzas se juntan eligiendo dos masas: cabe, no sale. En ella «familia = plano» vale para el u y el electrón, pero no para el Q.
+
+**6. La mala noticia: más lejos hay una región de menos energía** (R18476 a R18478, R18522 a R18524).
+
+Hemos probado 149 de estas cuerdas: las 147 distintas de orden seis, y dos de orden doce, la 73 y la 112. En las 149, si se encienden campos bastante grandes, la energía baja por debajo de la de partida, y allí la electricidad se rompe.
+
+En la 73 hay algo más cerca. Un grupo con Higgs y color baja antes que los campos neutros (−0,031 contra −0,011 como mucho).
+
+> **Lo que eso no dice.** Que exista una región más baja no significa que lleguemos a ella. En la 73 los campos de esa caída empiezan subiendo. Un vacío así puede durar más que el universo. *Cuánto duraría se está calculando.* Por eso escribimos «apartadas», no «descartadas».
+
+Las otras 113 de orden doce están sin probar.
+
+### Lo que cambia
+
+- **«Las tres familias en la misma mitad» era un mal criterio** (R18435 a R18438). En las cuerdas con dos operaciones, de 48 con las familias juntas caen las 48; de 41 repartidas, 9 no caen. *Es un recuento, no una demostración.* En las de una sola operación el reparto no salva.
+- **Un solo tamaño para bottom, tau y su mezcla** (R18539 a R18544): cerrado en las nueve cuerdas que no caen. El quark strange sale demasiado pesado.
+- **Las cinco cuerdas de ayer** (R18470 a R18475). Ninguna queda como base. La 9:20 trata bien al color, pero no rompe la fuerza de la derecha.
+- **12:1**, que íbamos a probar: enciende antes un grupo con color. *Cerrada como vacío propio.*
+- **Cuerda 12** de las 75: un informe la propuso; otro la aparta, porque su quark d se empareja con otro y se va. **La 73** se propuso como cuerda de trabajo y no lo es.
+
+**Comprobaciones, aparte.** Las 75 listas de fuerzas y los 72 giros, repetidos con igual resultado. La regla de contar partículas, contra nueve masas exactas: error de 0,004. En 10:19 había fallado por 0,025, más de lo que decíamos. *Sin explicar:* un programa cuenta 3117 desplazamientos y otro 3136. Un programa no arrancaba por una línea que faltaba; arreglado, da lo guardado.
+
+**Elegido y reproducido.** Elegidos: las cuatro dimensiones, las seis coordenadas ocultas, la red, el giro, el sitio de las fuerzas y dos masas de parejas. Salen: tres familias con sus cargas y la proporción 5/3 entre fuerzas. Reproducido: ningún número medido.
+
+**Cómo quedan.** *Resultados:* una operación para planos y cargas; orden doce con tres planos distintos. *Abiertas:* 113 cuerdas de orden doce, y 17:20, de las de antes. *En reserva:* 13:3. *Apartadas:* las 147, 73, 112, 9:20, 3:1, 16:17 y 0:14. *Cerrada:* 12:1.
+
+**Qué viene.** Cuánto vive el vacío: decide si las 149 vuelven a contar. En marcha, sin conclusiones: `build-lifetime`; `build-weakthree`, que busca romper la fuerza SU(3) donde va metida la débil en la 73; y `build-dtsplit`, la masa de los escalares con color.
+
 ## 1 de enero de 2027 (quinta entrada) · Hay cuerdas que no se caen. Y dos razones distintas piden la misma: sin fuerza de la derecha
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Buscábamos una cuerda que no se hunda ella sola. Hay cuatro. Al soltarlas hemos aprendido qué tiene que encender primero una cuerda, y eso cambia dónde buscar la siguiente.

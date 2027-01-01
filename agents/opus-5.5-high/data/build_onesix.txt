@@ -1,0 +1,139 @@
+### flipped 10
+string 10 V (10, 21, 37) | steps of the first E8 that leave SU(5): 6 | others [6, 14]
+    768 does not close
+    42 no tachyon, no superpartners
+    240 strings
+    198 tachyon
+    1 ('nets', (-1, -5, -13, 7, -5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 18)
+    1 ('nets', (-1, -5, -5, -1, -5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 10)
+    1 ('nets', (-1, -5, -5, -1, -5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    1 ('nets', (-1, -5, -5, -1, -5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 18)
+    1 ('nets', (-1, -5, 11, -17, -5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    1 ('nets', (-1, -5, 3, -9, -5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 18)
+    1 ('nets', (-1, -5, 3, -9, -5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 22)
+    1 ('nets', (-1, 7, -9, 15, 7), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    2 ('nets', (-2, -4, -4, -2, -4), 'lock', (), 'scalars like the neutrino partner', 12)
+    2 ('nets', (-2, -4, -4, -2, -4), 'lock', (), 'scalars like the neutrino partner', 16)
+    1 ('nets', (-2, -4, 0, -6, -4), 'lock', (), 'scalars like the neutrino partner', 12)
+    2 ('nets', (-2, -4, 0, -6, -4), 'lock', (), 'scalars like the neutrino partner', 16)
+    2 ('nets', (-2, -4, 4, -10, -4), 'lock', (), 'scalars like the neutrino partner', 12)
+    7 ('nets', (-3, -3, -3, -3, -3), 'lock', ('A7@2',), 'scalars like the neutrino partner', 10)
+    4 ('nets', (-3, -3, -3, -3, -3), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    1 ('nets', (-3, -3, -3, -3, -3), 'lock', ('A7@2',), 'scalars like the neutrino partner', 18)
+    1 ('nets', (-3, -3, -3, -3, -3), 'lock', ('A7@2',), 'scalars like the neutrino partner', 6)
+    2 ('nets', (-4, -2, -6, 0, -2), 'lock', (), 'scalars like the neutrino partner', 8)
+    1 ('nets', (-4, -2, 6, -12, -2), 'lock', (), 'scalars like the neutrino partner', 12)
+    1 ('nets', (-5, -1, -1, -5, -1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 10)
+    1 ('nets', (-5, -1, -1, -5, -1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 2)
+    1 ('nets', (-5, -1, -9, 3, -1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    1 ('nets', (-5, -1, -9, 3, -1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 6)
+    2 ('nets', (-6, 0, -8, 2, 0), 'lock', (), 'scalars like the neutrino partner', 8)
+    1 ('nets', (-7, 1, -15, 9, 1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 6)
+    1 ('nets', (-7, 1, 1, -7, 1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 10)
+    1 ('nets', (0, -6, -6, 0, -6), 'lock', (), 'scalars like the neutrino partner', 20)
+    1 ('nets', (0, 6, 6, 0, 6), 'lock', (), 'scalars like the neutrino partner', 20)
+    1 ('nets', (1, -7, 9, -15, -7), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    1 ('nets', (1, 5, -11, 17, 5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    1 ('nets', (1, 5, -3, 9, 5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 18)
+    1 ('nets', (1, 5, -3, 9, 5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 22)
+    1 ('nets', (1, 5, 13, -7, 5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 18)
+    1 ('nets', (1, 5, 5, 1, 5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 10)
+    1 ('nets', (1, 5, 5, 1, 5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    1 ('nets', (1, 5, 5, 1, 5), 'lock', ('A7@2',), 'scalars like the neutrino partner', 18)
+    2 ('nets', (2, 4, -4, 10, 4), 'lock', (), 'scalars like the neutrino partner', 12)
+    1 ('nets', (2, 4, 0, 6, 4), 'lock', (), 'scalars like the neutrino partner', 12)
+    2 ('nets', (2, 4, 0, 6, 4), 'lock', (), 'scalars like the neutrino partner', 16)
+    2 ('nets', (2, 4, 4, 2, 4), 'lock', (), 'scalars like the neutrino partner', 12)
+    2 ('nets', (2, 4, 4, 2, 4), 'lock', (), 'scalars like the neutrino partner', 16)
+    7 ('nets', (3, 3, 3, 3, 3), 'lock', ('A7@2',), 'scalars like the neutrino partner', 10)
+    4 ('nets', (3, 3, 3, 3, 3), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    1 ('nets', (3, 3, 3, 3, 3), 'lock', ('A7@2',), 'scalars like the neutrino partner', 18)
+    1 ('nets', (3, 3, 3, 3, 3), 'lock', ('A7@2',), 'scalars like the neutrino partner', 6)
+    1 ('nets', (4, 2, -6, 12, 2), 'lock', (), 'scalars like the neutrino partner', 12)
+    2 ('nets', (4, 2, 6, 0, 2), 'lock', (), 'scalars like the neutrino partner', 8)
+    1 ('nets', (5, 1, 1, 5, 1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 10)
+    1 ('nets', (5, 1, 1, 5, 1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 2)
+    1 ('nets', (5, 1, 9, -3, 1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 14)
+    1 ('nets', (5, 1, 9, -3, 1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 6)
+    2 ('nets', (6, 0, 8, -2, 0), 'lock', (), 'scalars like the neutrino partner', 8)
+    1 ('nets', (7, -1, -1, 7, -1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 10)
+    1 ('nets', (7, -1, 15, -9, -1), 'lock', ('A7@2',), 'scalars like the neutrino partner', 6)
+   three families: ('A1@1+A2@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 10, 536, 792)
+   three families: ('A1@1+A2@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 10, 536, 792)
+   three families: ('A1@1+A1@3+A1@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 14, 532, 676)
+   three families: ('A1@1+A1@3+A1@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 14, 532, 676)
+   three families: ('A1@1+A1@3+A1@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 10, 548, 676)
+   three families: ('A1@1+A1@3+A1@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 10, 548, 676)
+   three families: ('A1@1+A2@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 14, 456, 856)
+   three families: ('A1@1+A2@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 14, 456, 856)
+   three families: ('A1@1+A4@1+A7@2+D3@3', (3, 3, 3, 3, 3), ('A7@2',), 10, 484, 724)
+   three families: ('A1@1+A4@1+A7@2+D3@3', (-3, -3, -3, -3, -3), ('A7@2',), 10, 484, 724)
+   three families: ('A2@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 10, 468, 836)
+   three families: ('A2@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 10, 468, 836)
+   three families: ('A1@3+A1@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 6, 480, 816)
+   three families: ('A1@3+A1@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 6, 480, 816)
+   three families: ('A2@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 10, 548, 676)
+   three families: ('A2@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 10, 548, 676)
+   three families: ('A2@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 14, 532, 676)
+   three families: ('A2@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 14, 532, 676)
+   three families: ('A4@1+A7@2+D3@3', (-3, -3, -3, -3, -3), ('A7@2',), 18, 608, 896)
+   three families: ('A4@1+A7@2+D3@3', (3, 3, 3, 3, 3), ('A7@2',), 18, 608, 896)
+   three families: ('A1@1+A4@1+A7@2+D3@3', (3, 3, 3, 3, 3), ('A7@2',), 14, 452, 756)
+   three families: ('A1@1+A4@1+A7@2+D3@3', (-3, -3, -3, -3, -3), ('A7@2',), 14, 452, 756)
+   three families: ('A1@1+A4@1+A7@2+D3@3', (3, 3, 3, 3, 3), ('A7@2',), 10, 500, 692)
+   three families: ('A1@1+A4@1+A7@2+D3@3', (-3, -3, -3, -3, -3), ('A7@2',), 10, 500, 692)
+   three families: ('A1@1+A1@3+A1@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 10, 468, 836)
+   three families: ('A1@1+A1@3+A1@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 10, 468, 836)
+### door 10
+string S 0 A1@1+A2@3+A4@1+A7@2 | fermions, scalars, vectors [536, 792, 84] | extra vectors 0 | anomaly [0.0, 70.6541, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 141, '1x28b': 1, '1x70': 1, '1x8': 9, '1x8b': 5, '10x1': 6, '10bx1': 3, '5x1': 8, '5bx1': 11}
+     scalars by hand (-, 0, +) {'1x1': (117, 0, 117), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 2, 0), '1x8b': (0, 2, 0), '10x1': (1, 0, 4), '10bx1': (4, 0, 1), '5x1': (12, 0, 9), '5x8': (0, 2, 0), '5bx1': (9, 0, 12), '5bx8b': (0, 2, 0)}
+     D = 0: fields on 115 of them in a 10 or 10b 5 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (10, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+string S 1 A1@1+A1@3+A1@3+A4@1+A7@2 | fermions, scalars, vectors [532, 676, 82] | extra vectors 0 | anomaly [0.0, 61.9677, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 147, '1x28b': 1, '1x70': 1, '1x8': 9, '1x8b': 5, '10x1': 5, '10bx1': 2, '5x1': 9, '5bx1': 12}
+     scalars by hand (-, 0, +) {'1x1': (113, 0, 113), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 4, 0), '1x8b': (0, 4, 0), '10x1': (2, 0, 5), '10bx1': (5, 0, 2), '5x1': (11, 0, 8), '5bx1': (8, 0, 11)}
+     D = 0: fields on 115 of them in a 10 or 10b 7 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (10, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+string S 2 A1@1+A1@3+A1@3+A4@1+A7@2 | fermions, scalars, vectors [548, 676, 82] | extra vectors 0 | anomaly [0.0, 67.8823, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 137, '1x28b': 1, '1x70': 1, '1x8': 10, '1x8b': 6, '10x1': 6, '10bx1': 3, '5x1': 8, '5bx1': 11}
+     scalars by hand (-, 0, +) {'1x1': (123, 0, 123), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 4, 0), '1x8b': (0, 4, 0), '10x1': (1, 0, 4), '10bx1': (4, 0, 1), '5x1': (12, 0, 9), '5bx1': (9, 0, 12)}
+     D = 0: fields on 121 of them in a 10 or 10b 5 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (11, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+string S 3 A1@1+A2@3+A4@1+A7@2 | fermions, scalars, vectors [456, 856, 84] | extra vectors 0 | anomaly [0.0, 61.9677, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 119, '1x28b': 1, '1x70': 1, '1x8': 6, '1x8b': 2, '10x1': 5, '10bx1': 2, '5x1': 9, '5bx1': 12}
+     scalars by hand (-, 0, +) {'1x1': (139, 0, 139), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 12, 0), '1x8b': (0, 12, 0), '10x1': (2, 0, 5), '10bx1': (5, 0, 2), '5x1': (11, 0, 8), '5bx1': (8, 0, 11)}
+     D = 0: fields on 141 of them in a 10 or 10b 7 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (9, [1, 1, 1, 1, 1, 1, 1, 1, 1])
+string S 4 A1@1+A4@1+A7@2+D3@3 | fermions, scalars, vectors [484, 724, 90] | extra vectors 0 | anomaly [0.0, 51.8459, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 137, '1x28b': 1, '1x70': 1, '1x8': 6, '1x8b': 2, '10x1': 6, '10bx1': 3, '5x1': 8, '5bx1': 11}
+     scalars by hand (-, 0, +) {'1x1': (115, 0, 115), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 8, 0), '1x8b': (0, 8, 0), '10x1': (1, 0, 4), '10bx1': (4, 0, 1), '5x1': (12, 0, 9), '5bx1': (9, 0, 12)}
+     D = 0: fields on 113 of them in a 10 or 10b 5 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (11, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+string S 5 A2@3+A4@1+A7@2 | fermions, scalars, vectors [468, 836, 82] | extra vectors 0 | anomaly [0.0, 51.8459, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 121, '1x28b': 1, '1x70': 1, '1x8': 6, '1x8b': 2, '10x1': 6, '10bx1': 3, '5x1': 8, '5bx1': 11}
+     scalars by hand (-, 0, +) {'1x1': (139, 0, 139), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 12, 0), '1x8b': (0, 12, 0), '10x1': (1, 0, 4), '10bx1': (4, 0, 1), '5x1': (12, 0, 9), '5bx1': (9, 0, 12)}
+     D = 0: fields on 137 of them in a 10 or 10b 5 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (9, [1, 1, 1, 1, 1, 1, 1, 1, 1])
+string S 6 A1@3+A1@3+A4@1+A7@2 | fermions, scalars, vectors [480, 816, 80] | extra vectors 0 | anomaly [0.0, 61.9677, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 123, '1x28b': 1, '1x70': 1, '1x8': 6, '1x8b': 2, '10x1': 7, '10bx1': 4, '5x1': 7, '5bx1': 10}
+     scalars by hand (-, 0, +) {'1x1': (139, 0, 139), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 12, 0), '1x8b': (0, 12, 0), '10x1': (0, 0, 3), '10bx1': (3, 0, 0), '5x1': (13, 0, 10), '5bx1': (10, 0, 13)}
+     D = 0: fields on 130 of them in a 10 or 10b 0 | roots of SU(5) and other visible left 20 | U(1) left besides charge-blind ones 1 | neutral without hand 0 | heavy quarks at first order (11, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+string S 7 A2@3+A4@1+A7@2 | fermions, scalars, vectors [548, 676, 82] | extra vectors 0 | anomaly [0.0, 80.796, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 137, '1x28b': 1, '1x70': 1, '1x8': 10, '1x8b': 6, '10x1': 6, '10bx1': 3, '5x1': 8, '5bx1': 11}
+     scalars by hand (-, 0, +) {'1x1': (123, 0, 123), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 4, 0), '1x8b': (0, 4, 0), '10x1': (1, 0, 4), '10bx1': (4, 0, 1), '5x1': (12, 0, 9), '5bx1': (9, 0, 12)}
+     D = 0: fields on 121 of them in a 10 or 10b 5 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (9, [1, 1, 1, 1, 1, 1, 1, 1, 1])
+string S 8 A2@3+A4@1+A7@2 | fermions, scalars, vectors [532, 676, 82] | extra vectors 0 | anomaly [0.0, 61.9677, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 147, '1x28b': 1, '1x70': 1, '1x8': 9, '1x8b': 5, '10x1': 5, '10bx1': 2, '5x1': 9, '5bx1': 12}
+     scalars by hand (-, 0, +) {'1x1': (113, 0, 113), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 4, 0), '1x8b': (0, 4, 0), '10x1': (2, 0, 5), '10bx1': (5, 0, 2), '5x1': (11, 0, 8), '5bx1': (8, 0, 11)}
+     D = 0: fields on 115 of them in a 10 or 10b 7 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (8, [1, 1, 1, 1, 1, 1, 1, 1])
+string S 9 A4@1+A7@2+D3@3 | fermions, scalars, vectors [608, 896, 88] | extra vectors 0 | anomaly [0.0, 70.6541, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 169, '1x28b': 1, '1x70': 1, '1x8': 13, '1x8b': 9, '10x1': 4, '10bx1': 1, '5x1': 10, '5bx1': 13}
+     scalars by hand (-, 0, +) {'1x1': (85, 0, 85), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 10, 0), '1x8b': (0, 10, 0), '10x1': (3, 0, 6), '10bx1': (6, 0, 3), '5x1': (10, 0, 7), '5x8': (0, 2, 0), '5bx1': (7, 0, 10), '5bx8b': (0, 2, 0)}
+     D = 0: fields on 91 of them in a 10 or 10b 9 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (8, [1, 1, 1, 1, 1, 1, 1, 1])
+string S 10 A1@1+A4@1+A7@2+D3@3 | fermions, scalars, vectors [452, 756, 90] | extra vectors 0 | anomaly [0.0, 33.9411, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 99, '1x28b': 1, '1x70': 1, '1x8': 7, '1x8b': 3, '10x1': 5, '10bx1': 2, '5x1': 9, '5bx1': 12}
+     scalars by hand (-, 0, +) {'1x1': (153, 0, 153), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 4, 0), '1x8b': (0, 4, 0), '10x1': (2, 0, 5), '10bx1': (5, 0, 2), '5x1': (11, 0, 8), '5bx1': (8, 0, 11)}
+     D = 0: fields on 155 of them in a 10 or 10b 7 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (6, [1, 1, 1, 1, 1, 1])
+string S 11 A1@1+A4@1+A7@2+D3@3 | fermions, scalars, vectors [500, 692, 90] | extra vectors 0 | anomaly [0.0, 33.9411, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 121, '1x28b': 1, '1x70': 1, '1x8': 8, '1x8b': 4, '10x1': 6, '10bx1': 3, '5x1': 8, '5bx1': 11}
+     scalars by hand (-, 0, +) {'1x1': (131, 0, 131), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 4, 0), '1x8b': (0, 4, 0), '10x1': (1, 0, 4), '10bx1': (4, 0, 1), '5x1': (12, 0, 9), '5bx1': (9, 0, 12)}
+     D = 0: fields on 129 of them in a 10 or 10b 5 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (7, [1, 1, 1, 1, 1, 1, 1])
+string S 12 A1@1+A1@3+A1@3+A4@1+A7@2 | fermions, scalars, vectors [468, 836, 82] | extra vectors 0 | anomaly [0.0, 67.8823, 0.0833] | tachyon None gravitini 0
+     fermions {'1x1': 121, '1x28b': 1, '1x70': 1, '1x8': 6, '1x8b': 2, '10x1': 6, '10bx1': 3, '5x1': 8, '5bx1': 11}
+     scalars by hand (-, 0, +) {'1x1': (139, 0, 139), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 12, 0), '1x8b': (0, 12, 0), '10x1': (1, 0, 4), '10bx1': (4, 0, 1), '5x1': (12, 0, 9), '5bx1': (9, 0, 12)}
+     D = 0: fields on 137 of them in a 10 or 10b 5 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (7, [1, 1, 1, 1, 1, 1, 1])

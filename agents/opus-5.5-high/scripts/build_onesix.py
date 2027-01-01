@@ -96,7 +96,7 @@ class Six:
         out = {"f": [], "s": [], "v": []}
         for (a, c), R in RT[0].items():
             aa = a if a < 4 else a - 6
-            for b, t in itertools.product((0, 1), range(3)):
+            for b, t in itertools.product((0, 1) if self.M.W.any() else (0,), range(3)):
                 memo = {}
                 for (kind, cl, g, h, lab), m in C((x[0], x[1], round(x[2], 6), round(x[3], 6), x[4]) for x in R).items():
                     if cl not in memo:
@@ -210,7 +210,7 @@ def light(nm):
     """charges left after pairing equal and opposite ones: F, Fc, (6,1,1), (1,2,2)"""
     out = {}
     for n, a, b in (("F", "(4b,2,1;1)", "(4,2,1;1)"), ("Fc", "(4,1,2;1)", "(4b,1,2;1)"), ("S6", "(6,1,1;1)", "(6,1,1;1)"), ("H", "(1,2,2;1)", "(1,2,2;1)")):
-        x, y = C(nm[a]), C(-v % 3 for v in nm[b])
+        x, y = C(nm.get(a, [])), C(-v % 3 for v in nm.get(b, []))
         out[n] = [q for q in range(3) for _ in range(max(0, x[q] - y[q]))]
     return out
 
@@ -407,12 +407,25 @@ def hunt(k, num, seed, first, last):
         print("   ", v, a)
 
 
-def flipped(k):
-    """the mother of string k with W off: one step of order two d with (-1)^F that leaves SU(5) and not more from SO(10) in the first E8; all classes of d, both torsions"""
+def bare(k):
+    """mother of string k with the turn V only"""
     M = Mother(int(k))
     M.W = 0 * M.W
     M.wb, M.z, M.W2, M.VW, M.memo = [0 * y for y in M.wb], 0, 0., 0., {}
-    n, seen = C(), {}
+    return M
+
+
+def once(s):
+    """spectrum of a string without W: the code walks b = 0 and b = 1, which are then the same sector; keep b = 0"""
+    s.spectrum()
+    s.out = {q: tuple(y[v[2][:, 1] == 0] for y in v) for q, v in s.out.items()}
+    s.extra = len(s.out["v"][0]) - len(s.roots)
+    return s
+
+
+def flipped(k):
+    """the mother of string k with W off: one step of order two d with (-1)^F that leaves SU(5) and not more from SO(10) in the first E8; all classes of d, both torsions"""
+    M, n, seen = bare(k), C(), {}
     S = M.steps()
     r = B.E.comp("E8")[0]
     S[0] = [d for d in S[0] if "A4" in [y[0] for y in algebra(r[whole(r @ M.vb[0]) & whole(r @ d)])]]
@@ -430,7 +443,7 @@ def flipped(k):
             if s.gravitino():
                 n["superpartners"] += 1
                 continue
-            s.spectrum()
+            once(s)
             P, out = -s.out["f"][0], {}
             a4 = next(x for m, x, w in s.G if m == "A4" and w == 1)
             A = np.round(a4 @ a4.T)
@@ -461,5 +474,105 @@ def flipped(k):
     pickle.dump(seen, open(f"local/nolock/flip_{k}.pkl", "wb"))
 
 
+def strings5(k):
+    """the distinct three-family strings of flipped(): (key, string, place), one per mirror pair"""
+    for a, (d, e, sel) in pickle.load(open(f"local/nolock/flip_{k}.pkl", "rb")).items():
+        if set(a[1]) == {3} and a[2]:
+            s = once(NoSusy(bare(k), d, e))
+            yield a, s, Place(s, sel)
+
+
+def five(s, p, P):
+    """SU(5) x SU(8) name of every highest weight in the rows of P: dictionary name -> rows"""
+    A4, A7 = next(x for m, x, w in s.G if m == "A4" and w == 1), next(x for m, x, w in s.G if m == "A7" and w == 2)
+    def chain(r, first):
+        A = np.round(r @ r.T)
+        ends = [i for i in range(len(r)) if (A[i] == -1).sum() == 1]
+        o = [first if first is not None else ends[0]]
+        while len(o) < len(r):
+            o.append(next(i for i in range(len(r)) if A[o[-1], i] == -1 and i not in o))
+        return r[o]
+    a = p.g * p.S[0]                                                        # the chain of SU(5) starts at the colour side, so that Q, d, e.. lie in the same way in all strings
+    near = [i for i in range(4) if (np.round(A4 @ A4.T)[i] == -1).sum() == 1]
+    A4 = chain(A4, max(near, key=lambda i: abs(A4[i] @ a)))
+    D = {(0, 0, 0, 0): "1", (1, 0, 0, 0): "5", (0, 0, 0, 1): "5b", (0, 1, 0, 0): "10", (0, 0, 1, 0): "10b", (1, 0, 0, 1): "24"}
+    H = {(0,) * 7: "1", (1, 0, 0, 0, 0, 0, 0): "8", (0, 0, 0, 0, 0, 0, 1): "8b", (0, 1, 0, 0, 0, 0, 0): "28", (0, 0, 0, 0, 0, 1, 0): "28b", (0, 0, 0, 1, 0, 0, 0): "70", (1, 0, 0, 0, 0, 0, 1): "63"}
+    l, m = np.round(P @ A4.T).astype(int), np.round(P @ chain(A7, None).T).astype(int)
+    out = collections.defaultdict(list)
+    for i in np.flatnonzero((l >= 0).all(1) & (m >= 0).all(1)):
+        out[D.get(tuple(l[i].tolist()), "?"), H.get(tuple(m[i].tolist()), "?")].append(int(i))
+    return out
+
+
+def door(k):
+    """the three-family flipped SU(5) strings: whole content, breakers 10 with 10b, flat direction with only our forces left, heavy quarks at first order"""
+    for n, (a, s, p) in enumerate(strings5(k)):
+        f, b = five(s, p, p.f), five(s, p, p.b)
+        h = np.sign(p.br[:, 6:].sum(1)).astype(int)
+        print("string S", n, a[0], "| fermions, scalars, vectors", [len(s.out[q][0]) for q in "fsv"], "| extra vectors", s.extra, "| anomaly", [round(x, 4) for x in B.anomaly(s)], "| tachyon", s.tachyon(), "gravitini", s.gravitino())
+        print("     fermions", {"x".join(q): len(v) for q, v in sorted(f.items())})
+        print("     scalars by hand (-, 0, +)", {"x".join(q): tuple(int((h[v] == z).sum()) for z in (-1, 0, 1)) for q, v in sorted(b.items())})
+        on, left, u1, odd = p.flat()
+        A4 = next(x for m, x, w in s.G if m == "A4" and w == 1)
+        ch = np.abs(p.b[on] @ A4.T).max(1) > 1e-6
+        print("     D = 0: fields on", len(on), "of them in a 10 or 10b", int(ch.sum()), "| roots of SU(5) and other visible left", left, "| U(1) left besides charge-blind ones", u1, "| neutral without hand", odd, "| heavy quarks at first order", p.tops()[:2], flush=True)
+
+
+def order6(k, which, seed, many):
+    """flipped SU(5): the cube is the step of order two number WHICH of flipped() with three whole families and lock; the square is a random T of order three that keeps SU(5) x SU(8)"""
+    from types import SimpleNamespace
+    seen = [(a, v) for a, v in pickle.load(open(f"local/nolock/flip_{k}.pkl", "rb")).items() if set(a[1]) in ({3}, {-3}) and a[2]]
+    a, (d, e, sel) = seen[int(which)]
+    s = once(NoSusy(bare(k), d, e))
+    A4, A7 = next(x for m, x, w in s.G if m == "A4" and w == 1), next(x for m, x, w in s.G if m == "A7" and w == 2)
+    sel, sg = np.array(sel), np.sign(a[1][0])
+    R = Rules(SimpleNamespace(f=-s.out["f"][0], b=-s.out["s"][0]), SimpleNamespace(all=np.vstack([A4, A7])))
+    print("cube only", int(which), "of", len(seen), a, "| free charges", len(R.K))
+    rng, n = np.random.default_rng(int(seed)), C()
+    for _j in range(int(many)):
+        while True:
+            c = rng.integers(0, 3, len(R.K))
+            if c.any() and R.step(c, s)[0] == 0:
+                break
+        _, x = R.step(c, s)
+        x.spectrum()
+        lab, lb = (np.round(2 * sg * -x.out[q][0] @ sel.T).astype(int) for q in "fs")
+        net = lambda a, z=..., lab=lab: int(sum(w * (lab[z] == w * 2 * np.array(B.KIND[a])).all(1).sum() for w in (1, -1)))
+        N = tuple(net(a) for a in "QudLe")
+        n["net", N] += 1
+        n["(Q + u) / 2 =", (N[0] + N[1]) / 2] += 1
+        if len(set(N)) > 1 or abs(N[0]) != 3:
+            continue
+        t = x.out["f"][2][:, 3]
+        nu = (lb == 0).all(1) & (np.abs(x.out["s"][0] @ A4.T).max(1) > 1e-6)
+        print("   rule", "".join(map(str, c)), "+".join(sorted(f"{z}@{w}" for z, _, w in x.G)), "| Q, u by t", *[tuple(net(a, t == z) for z in range(3)) for a in "Qu"], "| lock", lock(x, SimpleNamespace(S=sel)), "| tachyon, gravitini", x.bad(), "| f, s", len(t), len(lb), "| breakers", int(nu.sum()), flush=True)
+    for q, v in sorted(n.items(), key=str):
+        print("   ", v, *q)
+
+
+def back(k, num, path):
+    """the points of the list PATH whose rule has class 0: the string is then X / T' of order six, and X = the string / T is what its cube alone gives"""
+    import ast
+    import re
+    s, p, g = load(k, num)
+    R = Rules(p, g)
+    for z in open(path):
+        m = re.search(r"(\S+) large \d+ (\[[^]]*\]) small (\[[^]]*\])", z)
+        if not m or not m[1].startswith(f"{k}_"):
+            continue
+        for c in kernel(R.Q[len(p.f):][ast.literal_eval(m[2])], len(R.K), 3):
+            k6, x = R.step(c, s)
+            if x is None:
+                print(m[1], "class", k6)
+                continue
+            print(m[1], "class 0 | tachyon, gravitini of the string / T:", x.bad())
+            x.spectrum()
+            sm(x, p.S, "   string / T", p.g)
+            lab = np.round(2 * p.g * -x.out["f"][0] @ p.S.T).astype(int)
+            t = x.out["f"][2][:, 3]
+            print("     net Q, u by t", *[[int(sum(w * ((lab == w * 2 * np.array(B.KIND[a])).all(1) & (t == y)).sum() for w in (1, -1))) for y in range(3)] for a in "Qu"], "| lock", lock(x, p))
+            print("     neutral fields the rule allows", int((R.Q[len(p.f):][p.neutral()[0]] @ c % 3 == 0).sum()), "of", len(p.neutral()[0]), flush=True)
+
+
 if __name__ == "__main__":
-    {"wanted": wanted, "divide": divide, "hunt": hunt, "flipped": flipped, "both": both, "level": level, "known": known}[sys.argv[1]](*sys.argv[2:])
+    {"wanted": wanted, "divide": divide, "hunt": hunt, "flipped": flipped, "order6": order6, "door": door, "back": back, "both": both, "level": level, "known": known}[sys.argv[1]](*sys.argv[2:])

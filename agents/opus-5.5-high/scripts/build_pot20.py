@@ -94,7 +94,7 @@ class Full(Pot):
         self.eps = lambda a, b: 1 - 2 * ((a @ T * b).sum(-1) % 2)
         cf, cr = co[:n], co[n:]
         self.co = cf
-        t3 = np.array(self.three)
+        t3 = np.array(self.three, int).reshape(-1, 3)
         self.t3, self.y = t3, self.eps(cf[t3[:, 0]], cf[t3[:, 1]]) * self.eps(cf[t3[:, 0]] + cf[t3[:, 1]], cf[t3[:, 2]])
         half = np.random.default_rng(0).normal(size=33)
         self.E = []

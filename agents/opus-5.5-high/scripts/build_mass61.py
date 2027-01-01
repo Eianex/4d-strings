@@ -585,8 +585,7 @@ class Cells(L20.Grid):
         R = .5 / np.maximum(abs(x), abs(np.sin(an)[None] / t.imag[:, None]))
         fp = 2 * PI * (-k[0] * (1 / R).mean(1) + (R * (k[3][:, None] + k[1][:, None] * np.exp(2j * an) + k[2][:, None] * np.exp(-2j * an))).mean(1)) / t.imag
         J = t.imag * ((self.th * Bn - sub).mean(1) + fp) / PI**2 / self.eta
-        self.parts = (m + c).real, (J * self.W).sum().real, float(np.abs(k[0]).max())
-        return -(m + c + (J * self.W).sum()).real / (128 * PI**4)
+        return -(mm + cc + J).real / (128 * PI**4), float(np.abs(k[0]).max())
 
 
 def full(P, f, tau, z):
@@ -620,31 +619,60 @@ def new(P):
     return out
 
 
-def mass(name, ids, ang, what, n1="8", n2="16", nx="5", ny="3", NX="8", NY="6", tail="3"):
-    P, t0 = Point(name, ids, ang), time.time()
-    G = Cells(int(n1), int(n2), float(tail), nx=int(nx), ny=int(ny), NX=int(NX), NY=int(NY))
-    P.grid(G.tall, G.zall)
-    U = F.U
+def fields(P, what):
+    """[(name, function)]: modulus, beta, new:REP (new scalars of box 6; the two hands of 15-bar are the conjugates of those of 15), numbers = scalars of the origin"""
     N = list(new(P).values()) if "new" in what or "beta" in what else []
-    todo, seen = [], set()
+    todo, seen, hide = [], set(), None
     for w in what.split(","):
         if w == "modulus":
             todo.append((w, P.modulus))
         elif w == "beta":
             f = next(f for f in N if f[0] == 0 and abs(f[1] @ f[1] - 2 / 3) < 2e-3 and f[2][3] > .9)
             todo.append((w, lambda f=f: P.beta(f)))
-        elif w.startswith("new"):                                            # new:15 = those of that representation of the force of colour
+        elif w.startswith("new"):
             for f in N:
                 l = label(P, f)
-                if f[0] == 6 and (w == "new" or l[2] == w[4:]) and l not in seen:
+                if hide is None:                                            # charges outside the forces of the corner
+                    G = np.vstack([P.s.roots[np.abs(P.s.roots @ P.al.T).max(1) < 1e-6]] + [g[1] for g in N if g[0] == 0 and abs(g[1] @ g[1] - 2 / 3) < 2e-3 and abs(g[2][3]) > .9])
+                    hide = np.eye(33) - np.linalg.pinv(G) @ G
+                c = np.round(f[1] @ hide * np.sign(f[2][1] or 1), 3) + 0.
+                l = *l, tuple(c[abs(c) > 0])
+                if f[0] == 6 and abs(f[1] @ f[1] - 5 / 3) < 2e-3 and l[2] == w.split(":")[1] and l not in seen and (len(w.split(":")) < 3 or w.split(":")[2] == ("+" if f[2][1] > 0 else "-")):
                     seen.add(l)
-                    todo.append((" ".join(map(str, l)), lambda f=f: P.six(f)))
+                    todo.append((" ".join(map(str, l[:-1])) + f" kind {len(seen)}", lambda f=f: P.six(f)))
         else:
             i = int(w)
-            todo.append((f"scalar {i} box {P.Q.sec[i][0]} rule at the origin {U * sum(E.parts(P.Q, i)):.4f}", lambda i=i: P.plain(i)))
-    for say, f in todo:
-        m = G.join(*f())
-        print(name, say, "| mass^2 at the corner", round(float(m), 6), "| pole", f"{G.c:.0e}", "same image, others, size of the odd power", np.round(G.parts, 3), "| grid", n1, n2, nx, ny, NX, NY, tail, "|", round(time.time() - t0), "s", flush=True)
+            todo.append((f"scalar {i} box {P.Q.sec[i][0]} rule at the origin {F.U * sum(E.parts(P.Q, i)):.4f}", lambda i=i: P.plain(i)))
+    return todo
+
+
+ROWS = (2., 2.25, 2.5, 2.75, 3., 3.25)
+
+
+def mass(name, ids, ang, what, n1="8", n2="12", nx="5", ny="3", NX="6", NY="5", tail="3", d="6e-3"):
+    """integral up to the cut-off, and the average over tau1 at the heights ROWS, from which the tail is read"""
+    P, t0 = Point(name, ids, ang), time.time()
+    old, Y = L20.points, float(tail)
+
+    def pts(**kw):
+        T, W = old(nx=int(nx), ny=int(ny), NX=int(NX), NY=int(NY), Y=Y)
+        r = np.array([(i + .5) / 6 - .5 + 1j * y for y in ROWS for i in range(6)])
+        return np.r_[T, r], np.r_[W, 0 * r.real]
+    L20.points = pts
+    G = Cells(int(n1), int(n2), Y)
+    L20.points = old
+    G.W[-12:] = 0
+    e = float(d) / G.d
+    z = G.z.reshape(-1, G.n)
+    z[:, 1:4] *= e
+    G.d, G.z = float(d), z.ravel()
+    G.zall[:G.main] = G.z
+    P.grid(G.tall, G.zall)
+    for say, f in fields(P, what):
+        f, mk = G.join(*f())
+        r = f[-12 - 6 * len(ROWS):-12].reshape(-1, 6).mean(1)
+        m = (f * G.W).sum()
+        print(name, say, "| up to", tail, round(m, 6), "constant tail", round(m + r[ROWS.index(Y)] / Y, 6), "| heights", " ".join(f"{y}:{x:.5f}" for y, x in zip(ROWS, r, strict=True)), "| odd power", round(mk, 3), "| grid", n1, n2, nx, ny, NX, NY, d, "|", round(time.time() - t0), "s", flush=True)
 
 
 def kinds(name, ids, ang="0"):

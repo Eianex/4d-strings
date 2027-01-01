@@ -1,6 +1,107 @@
 # Divulgación: Opus
 
-## Lo último (1 de enero, sexta entrada): una sola operación hace las familias y pone las cargas
+## Lo último (1 de enero, séptima entrada): el top tiene gemelos, y el Higgs sigue sin protección
+
+**En una frase.** En nuestras cuerdas, lo que el quark top le hace al Higgs lo deshacen unas partículas gemelas; eso no basta para explicar un Higgs ligero, pero nos dice qué pedirle a la próxima cuerda. *Ningún número medido sale todavía.*
+
+### 1. El problema del Higgs
+
+El **Higgs** es la partícula que da masa a las demás. Pesa 125 GeV, unas 133 veces el protón. En una teoría con partículas muy pesadas eso es raro, porque el vacío no está quieto: aparecen y desaparecen partículas que empujan la masa del Higgs.
+
+Hay dos clases de partículas, y empujan al revés:
+
+> **fermiones** (quarks, electrones) → bajan la masa al cuadrado
+> **bosones** (fuerzas, Higgs y otros campos) → la suben
+
+El que más empuja es el **top**, el quark más pesado. La solución famosa es la **supersimetría**: cada partícula tiene una compañera de la otra clase, y los dos empujes se anulan. Nadie ha visto esas compañeras. Nuestras cuerdas no las tienen.
+
+### 2. Media vuelta y media vuelta
+
+Nuestras cuerdas se construyen con una operación: se repite unas cuantas veces y todo vuelve a su sitio. Solo sobreviven las partículas que no notan la operación.
+
+El **color** es la fuerza que une los quarks. La **fuerza débil** es la de la radiactividad. Hagamos dos cambios a una partícula:
+
+> cambiar fuerza débil por color → la operación ve media vuelta
+> cambiar bosón por fermión → la operación ve otra media
+> 1/2 + 1/2 = 1, una vuelta entera
+
+Una vuelta entera es como nada. Así que si una partícula sobrevive, la que sale de hacerle *los dos* cambios también. Las llamamos **gemelas**. El gemelo del Higgs es un quark de tipo *down*.
+
+No son supercompañeras: la supercompañera tiene la misma carga y el mismo color. Aquí cambian. Lo hemos comprobado en 115 cuerdas, las 115 lo cumplen, y se entiende a mano. Se quedan sin gemelo los campos neutros y los que nacen en los cajones impares, que no son materia nuestra.
+
+### 3. Lo que cancelan
+
+Hemos contado los empujes sobre el Higgs, todos en la misma unidad, en 75 cuerdas:
+
+> top: −12
+> gemelos del top: +12
+> suma: 0
+
+> fuerzas: +6
+> fermiones de las fuerzas que la operación quitó: −6
+> suma: 0
+
+Es bonito, porque nadie lo ha puesto. Pero quedan otras piezas sin pareja, y suman −12, −20 o +12 según la cuerda. Eso es tan grande como lo que se ha cancelado. En la cuerda número 12 la masa sale de 6 · 10¹⁶ GeV, en lugar de 125.
+
+*El Higgs no está protegido.* La idea es buena a medias, y así la contamos.
+
+### 4. El protón, a salvo por geometría
+
+El Higgs tiene un hermano con color, el **triplete**. Es peligroso porque puede convertir quarks en leptones, y eso rompería el protón. Cuanto más pesa, más dura el protón.
+
+Nuestras cuerdas esconden seis direcciones, que son tres **planos**. Resulta que cada plano deja pasar solo una parte:
+
+> planos 1 y 2 → un triplete cada uno
+> plano 3 → el Higgs
+
+Después, los empujes del vacío los separan, siempre lo mismo:
+
+> masa² del triplete − masa² del Higgs = 12 unidades
+
+Eso pasa en las 75, según una regla que cuenta partículas. Con el cálculo exacto solo hemos mirado tres, y en las tres el triplete queda por encima. De las 12 unidades entendemos 4; las otras 8 salen siempre y no sabemos por qué.
+
+En la cuerda 12 el protón viviría unos 10³⁷ años. Es una estimación. Los experimentos dicen que vive más de 3,6 · 10³³ en esa desintegración:
+
+> 10³⁷ ÷ 3,6 · 10³³ ≈ 3000
+
+Cabe de sobra. *Tanto, que no se podría ver.*
+
+### 5. Un reloj que salta de siete en siete
+
+La cuerda 73 viene de una operación de doce pasos, como las horas de un reloj. Saltemos de siete en siete desde las 7:
+
+> 7, 2, 9, 4, 11, 6, 1, 8, 3, 10, 5, 12
+
+Salen las doce horas, en otro orden. Es la misma cuerda. Pero al hacerlo, el color y la fuerza que contiene a la débil *se cambian los papeles*.
+
+Con todos los campos apagados, nada en esa cuerda dice cuál es el color. Por cada Higgs hay un campo con color de la misma masa exacta. En el mundo real son fuerzas muy distintas, así que algo tiene que distinguirlas. Lejos de ese punto puede hacerlo un campo encendido, pero lo elegimos nosotros.
+
+### 6. Lo que falla
+
+Un campo con masa al cuadrado negativa se **enciende** solo y cambia las fuerzas. El Higgs hace eso con la débil. Si lo hace un campo con color, no hay protones. Si lo hace uno con carga eléctrica, no hay luz como la nuestra.
+
+> las 75 cuerdas: el choque que da masa al top une tres campos, y sus masas² suman 0. Si unas son positivas, otra es negativa. Mirando también el triplete, siempre hay una negativa con color
+> la 73: los campos neutros no van primero
+> la 13:3: enciende primero un campo con carga eléctrica, −0,168 contra −0,086 del mejor neutro
+
+Hasta ahora mirábamos esto al final. Desde hoy lo pedimos *al principio*: que nada con color ni con carga se encienda primero.
+
+### 7. Lo que corregimos
+
+Decíamos que una cuerda «cae» si dos campos se atraen más de lo que se frenan. Habíamos contado mal el freno, y la prueba era demasiado dura. En cinco cuerdas que dábamos por caídas ya no encontramos caída. Por eso era falsa la frase de la entrada anterior, «familias juntas: caen 48 de 48». Dos de ellas, la 4:1 y la 6:1, vuelven a estar abiertas.
+
+Y otra cosa. Que haya un valle más hondo no quiere decir que el nuestro dure poco. Hay que atravesar el monte, y eso lo mide un número, la **acción**:
+
+> acción mayor que 550 → dura más que el universo
+> en la 73 sale entre 479 y 545, sin contar el monte
+
+Justo en el borde, y con el monte sube. Pero los caminos más rápidos pasan por campos tan grandes que nuestra cuenta ya no vale. *No lo sabemos, y queda sin decidir.*
+
+Lo siguiente es buscar cuerdas con las nuevas condiciones puestas desde el principio. Hay tres búsquedas en marcha, todavía sin resultado.
+
+Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
+
+## 1 de enero (sexta entrada): una sola operación hace las familias y pone las cargas
 
 **En una frase.** Hemos encontrado cuerdas donde cada familia de partículas es una dirección oculta del espacio, sabemos qué precio tiene, y nos falta saber cuánto duraría un universo así. *Ningún número medido sale todavía.*
 
@@ -99,6 +200,8 @@ Ayer pedíamos que las tres familias nacieran juntas, en la misma mitad de la cu
 
 > familias juntas: caen 48 de 48
 > familias repartidas: no caen 9 de 41
+
+*(Corregido en la séptima entrada: en dos de esas 48 no se encuentra caída.)*
 
 Es un recuento en cuerdas con dos operaciones, no una ley. En las nuevas, de una sola, repartirlas no las salva. Y la 12:1, que ayer queríamos probar, enciende antes un campo con color. La cerramos.
 

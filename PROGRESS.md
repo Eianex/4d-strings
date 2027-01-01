@@ -4,6 +4,90 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (quinta entrada) · Hay cuerdas que no se caen. Y dos razones distintas piden la misma: sin fuerza de la derecha
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Buscábamos una cuerda que no se hunda ella sola. Hay cuatro. Al soltarlas hemos aprendido qué tiene que encender primero una cuerda, y eso cambia dónde buscar la siguiente.
+
+> **Lo mejor de hoy.** Las masas y el color, por caminos que no tienen que ver, piden lo mismo: *una cuerda sin la fuerza de la derecha*. Tenemos 26 guardadas. Las habíamos apartado justo por no tenerla.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido, ningún vacío está resuelto y nada es candidato.**
+
+### Lo nuevo
+
+**1. Cuatro cuerdas que no se caen** (R18446 a R18449, R18460 y R18461).
+
+Quitamos las supercompañeras dividiendo la cuerda por un signo. La división trae escalares nuevos, y algunos atraen tanto a los campos neutros que la energía clásica baja sin freno. Los campos de antes de dividir nunca hacen eso.
+
+¿Dónde nacen esos escalares? Una cuerda con un giro de orden seis tiene sectores de 0 a 5:
+
+1. en los pares, 0, 2 y 4, la división trae solo fermiones;
+2. en los impares, 1, 3 y 5, trae también escalares;
+3. un giro de orden tres usa solo 0, 2 y 4: nunca los tiene.
+
+Las 444 cuerdas guardadas son de orden seis y todas los tienen. Pero tenerlos no obliga a caer. De las 34 con candado y fuerza de la derecha, **cuatro no caen: 8:20, 9:18, 10:19 y 15:1.** *Vale a cuarto orden y encendiendo los escalares nuevos de uno en uno.*
+
+**2. Lo primero que se enciende no puede llevar color** (R18451 a R18456, R18480 a R18488).
+
+No caer no basta. Las correcciones cuánticas empujan después, y hay que ver a quién encienden antes.
+
+- **11:0 enciende un trío con color** (−0,040, frente a −0,028 de sus campos neutros). Ninguna ecuación de cargas lo impide. *Queda cerrada como vacío propio.*
+- **10:19 enciende el campo que debe romper la fuerza de la derecha**, como queríamos. Pero lo hace mal.
+
+Ese campo es una tabla de cuatro filas, tres colores y el leptón, y dos columnas:
+
+| Se enciende | Qué queda | Energía ganada |
+|---|---|---:|
+| una columna | nuestro color | 0,8 m⁴ |
+| dos columnas | el color se rompe | 4 m⁴ |
+
+*Dos ganan cinco veces más.* Lo arreglaría un choque con un campo de seis colores más fuerte que la fuerza normal. Ninguna de las 34 lo tiene a primer orden. Por eso se apartan como base las cuatro que no caían.
+
+De ahí sale una regla de diseño, contando partículas: un grupo de campos con color y carga total cero no debe tocar más fermiones que bosones.
+
+**3. Por qué el top está solo** (R18382 a R18389, R18430 a R18434).
+
+La fuerza de la derecha cambia un quark up por un down. Mientras viva, un solo Higgs no puede distinguirlos: *top y bottom pesan lo mismo*. Sin ella cada masa sale de un choque distinto. En la cuerda **12:0**, que no la tiene, el top pesa a la primera y los otros dos bajan tres peldaños. Cada peldaño multiplica por x:
+
+- bottom ÷ top = x³ = 0,014 → x = 0,24
+- tau ÷ top = x³ = 0,020 → x = 0,27
+
+Casi el mismo x, sin elegir ninguna regla de cargas. *Es una estimación por órdenes:* x se ajusta, no se deduce.
+
+*Sus faltas:* las otras seis masas salen de 3 a 3000 veces grandes, y la cuerda cae a nivel clásico con campos pequeños (0,056). Sirve de patrón de masas, no de mundo.
+
+**4. Las dos razones se juntan** (R18383, R18432).
+
+| | 10:19 | 12:0 | 12:1 |
+|---|---|---|---|
+| ¿cae a nivel clásico? | no | **sí** | no |
+| ¿tiene fuerza de la derecha? | **sí** | no | no |
+| ¿separa el top? | no | sí | el top sale solo, y nada más pesa |
+
+Sin esa fuerza, el top queda solo y el problema de las dos columnas no aparece. De 444 cuerdas, 392 la tienen; **26 tienen el candado y no la tienen**. La primera que hay que probar es 12:1. *No es candidata:* le quedan fuerzas de más.
+
+**5. Bottom y tau, al alcance de los lazos** (R18388).
+
+Cada partícula que corre en un lazo da como mucho 0,0023 del top. Hacen falta 6 para el bottom y 9 para el tau. Las sumas de nuestras cuerdas equivalen a entre 7 y 30. *Es una estimación:* usa sumas ya hechas para otros campos.
+
+### También
+
+- **9:20 sigue abierta** (R18457 a R18459). Sus siete grupos con color suben y un solo Higgs de tres baja. En contra, no rompe la fuerza de la derecha, y más lejos se rompe la débil. Las fuerzas están sin calcular.
+- **Una clase nueva de orden tres** (R18464 a R18468). El mismo signo que encierra las medias cargas quita las supercompañeras, y no rompe ninguna fuerza. 54 de 984 giros dan tres familias, en tres tipos. Ninguno sirve todavía: a uno no se le juntan las fuerzas (6,1), otro rompe la débil y el tercero cae con el color. *En reserva.*
+
+### Correcciones del día
+
+- **11:0.** La entrada anterior decía que su dirección más empinada rompe sola la fuerza de la derecha. *Es la más empinada solo entre los campos neutros.* Con los de color gana el trío.
+- **10:19.** Un informe la propuso como base y otro, el mismo día, lo retira. Lo que vale del primero: no cae a cuarto orden.
+- **Fuerzas de 10:19.** Fallo 0,0 con todas las parejas libres y 1,9 cuando su propio campo hace pesada una. Los dos números son buenos; el que cuenta es 1,9.
+
+**Comprobaciones, aparte.** La regla de contar signos, en dos cuerdas más: 71 de 81 en 10:19 y 66 de 83 en 9:20, con 7 de 7 de color. Un listado antiguo daba ocho grupos que caían en 9:18: son cero con error de redondeo, −0,000001.
+
+**Elegido y reproducido.** Elegidos: las cuerdas, los campos encendidos de 12:0 y x. Reproducido: ningún número medido.
+
+**Cómo quedan.** *Abiertas:* 9:20 y el camino sin fuerza de la derecha, 26 cuerdas. *Cerrada:* 11:0 como vacío propio. *Apartadas:* 10:19, 9:18, 8:20, 15:1 y 11:9 como bases, y 12:0 como mundo.
+
+**Qué viene.** Soltar todos los campos de 12:1 y ver quién se enciende primero. Después, las 26 con tres condiciones: familias en la misma mitad, sin caída, y un primer campo sin color. En marcha, sin conclusiones: `build-noright`, `build-onetest` y `build-oneturn`.
+
 ## 1 de enero de 2027 (cuarta entrada) · Una sola operación explica las cargas enteras. Y 9:0, dejada a su aire, se cae
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hoy cambia la cuerda de trabajo: **de 9:0 pasamos a 11:0**. Sabemos por qué falla la primera y qué hace mejor la segunda.
@@ -66,7 +150,7 @@ El examen estaba fijado antes. *Los signos lo pasan.* El parecido pedido era 0,9
 | ninguna pareja cae | 3 de 21: 11:0, S1 y S2 |
 | ningún grupo de campos cae | 0 de 21 |
 
-S1 y S2 se apartan: romperían la carga eléctrica. Queda **11:0**, la que aguanta más lejos. Y tiene algo nuevo: *su dirección más empinada rompe sola la fuerza de la derecha*. De nuestras fuerzas quedan color, débil e hipercarga, sin elegir los campos.
+S1 y S2 se apartan: romperían la carga eléctrica. Queda **11:0**, la que aguanta más lejos. Y tiene algo nuevo: *su dirección más empinada rompe sola la fuerza de la derecha*. De nuestras fuerzas quedan color, débil e hipercarga, sin elegir los campos. *(Corregido en la quinta entrada: es la más empinada solo entre los campos neutros. Con los de color gana un trío que rompe el color, y 11:0 queda cerrada.)*
 
 Sus fallos, todos abiertos:
 

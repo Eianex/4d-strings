@@ -13,10 +13,16 @@ judge K X ...    : exact spectrum and forces of the best points of the sieve
 second K a n     : the weaker condition on families, forces first, over all rules
 table2 K X a b s : forces and nine couplings of the types that are left
 best KEY X s n   : forces and nine couplings at one named point, s draws of the order-one numbers, n Higgs fields shown
+ff K SOURCE a b   : F = 0 and D = 0 together inside each set (needs build_pot20.py, branch build-nosusytop)
+clean K           : forces and nine couplings at the points written by ff
+nuall a b         : the same for the sets of second, a to b
+nu KEY X MR H S n  : heaviest neutrinos at a point of 10(0), needs build_nu20.py (branch build-noexo)
 fam WHAT KEY ... : an order of build_fam20 (truth, who, light, decay, charge, real, level) at a named point
 """
 import collections
+import io
 import itertools
+import pathlib
 import pickle
 import sys
 
@@ -459,11 +465,137 @@ def best(key, x="0.4,0.5,0.6,0.8", seeds="6", show="4"):
 
 F.KEYS |= {"N43": (10, 0, 0, "point_10_N43.pkl"), "N46": (10, 0, 0, "point_10_N46.pkl"), "N43c": (10, 0, 0, "point_10_N43c.pkl"), "N46c": (10, 0, 0, "point_10_N46c.pkl"), "E11": (11, 0, 0, "point_11_E11.pkl"), "E46": (11, 0, 0, "point_11_E46.pkl")}
 
+for _f in pathlib.Path("local/nolock").glob("point_*_Z*.pkl"):                   # clean points written by ff
+    F.KEYS[_f.stem.split("_")[2]] = (int(_f.stem.split("_")[1]), 0, 0, _f.name)
+
 
 def fam(what, *a):
     """an order of build_fam20 (truth, who, light, decay, charge, real, level) at one of the points found here"""
     dict(truth=F.truth, who=F.who, light=F.light, decay=F.decay, charge=F.charge, real=F.real, level=F.level, rule=F.rule)[what](*a)
 
 
+def blur(A, R):
+    return A * R.uniform(.5, 1.5, A.shape) * R.choice([-1, 1], A.shape)
+
+
+def seesaw(P, y, M, ep, W, seeds):
+    """light neutrinos in eV (seed, three) for each Higgs of W = list of {field: weight}"""
+    import build_nu20 as N
+    pari, v, out = N.pari, M / N.MS, [[] for _ in W]
+    NN, ml, D = N.value(P.NN, y, v, ep), N.value(P.T["L"], y, v, ep), {h: N.value(t, y, v, ep) for h, t in P.D.items()}
+    for seed in range(seeds):
+        R = np.random.default_rng(seed)
+        m = blur(ml, R)
+        r, q = m.shape
+        ker = pari.matrix(q, r, [pari(repr(float(z))) for z in m.T.ravel()]).matker()
+        UL = np.linalg.qr(np.array([[float(ker[a, b]) for b in range(r - q)] for a in range(r)]))[0].T
+        k = blur(NN, R)
+        k = np.triu(k) + np.triu(k, 1).T
+        k = pari.matrix(len(k), len(k), [pari(repr(float(z))) for z in k.ravel()])
+        DD = {h: blur(t, R) for h, t in D.items()}
+        for e, w in zip(out, W, strict=True):
+            d = UL @ sum(a * DD[b] for b, a in w.items())
+            d = pari.matrix(*d.shape, [pari(repr(float(z))) for z in d.ravel()])
+            w = d * k.matsolve(d.mattranspose())
+            w = (w + w.mattranspose()) / 2
+            e.append(sorted((abs(float(z)) * 174**2 / N.MS * 1e9 for z in pari.qfjacobi(w)[0]), reverse=True))
+    return [np.array(e) for e in out]
+
+
+def nu(key, x, MR, higgs, S="0", seeds="5"):
+    """condition (g) at a point of 10(0): heaviest light neutrinos for the given Higgs fields (327+0.01*246: a mixture), with the neutral matrix of build_nu20"""
+    import build_nu20 as N
+    from scipy.optimize import linear_sum_assignment
+    P = N.Point(f"local/nolock/{F.KEYS[key][3]}")
+    W = [{int(z.split("*")[-1]): float(z.split("*")[0]) if "*" in z else 1. for z in h.split("+")} for h in higgs.split(",")]
+    N.TERMS = [(0, 0, h) for w in W for h in w]
+    P.neutral()
+    c = np.array([[min((z[1] + .1 * z[3] + 1e-3 * z[0] for z in y if not z[2]), default=100.) for y in r] for r in P.NN])
+    low = (c > .9) * 1.
+    i, j = linear_sum_assignment(low)
+    free = int(low[i, j].sum())
+    i, j = linear_sum_assignment(c)
+    print(key, "neutral fermions", len(N.N0), "paired by (breakers, loops):", {round(float(k), 1): int(n) for k, n in zip(*np.unique(np.round(c[i, j], 1), return_counts=True), strict=True)}, "| without mass before the breakers, loops included:", free, flush=True)
+    for y, M, ep in itertools.product(map(float, x.split(",")), map(float, MR.split(",")), map(float, S.split(","))):
+        for h, e in zip(higgs.split(","), seesaw(P, y, M, max(ep, 1e-12), W, int(seeds)), strict=True):
+            print(f"   x {y} MR {M:.1e} S {ep:.0e} Higgs {h}: three neutrinos in eV, median", " ".join(f"{z:.0e}" for z in np.median(e, 0)), "| heaviest from", f"{e[:, 0].min():.0e} to {e[:, 0].max():.0e}", flush=True)
+
+
+def nuall(first, last, x="0.6", MR="2.5e12", higgs="246,327,373,384"):
+    """condition (g) for the different sets of large scalars of second_10_*.pkl, those with the best forces first"""
+    import build_nu20 as N
+    d = {}
+    for i in (0, 1):
+        d |= pickle.load(open(f"local/loop20/second_10_{i}.pkl", "rb"))
+    todo = sorted({(round(float(z[0][2][0]), 2), on, br) for (on, br), z in d.items()})
+    H = list(map(int, higgs.split(",")))
+    N.TERMS = [(0, 0, h) for h in H]
+    print("sets", len(todo), flush=True)
+    for z, on, br in todo[int(first):int(last)]:
+        pickle.dump((list(on), list(br), None), open("local/nolock/point20_now.pkl", "wb"))
+        P = N.Point("local/nolock/point20_now.pkl").neutral()
+        e = seesaw(P, float(x), float(MR), 1e-12, [{h: 1.} for h in H], 3)
+        print("first sieve", z, "large", len(on), "sum", sum(on), "small", br, "| heaviest neutrino, eV:", {h: f"{np.median(t[:, 0]):.0e}" for h, t in zip(H, e, strict=True)}, flush=True)
+
+
+def ff(k, source, first="0", last="999", tries="10", clock="50"):
+    """F = 0 and D = 0 together (build_pot20): random starts inside each set of large scalars of SOURCE (a name of KEYS, second or sieve); the zero that breaks most charges with the breakers of the set.  22 = no force too many"""
+    from time import time
+
+    import build_pot20 as T
+    t0 = time()
+    if int(k) == 11:                                                          # one-loop masses are not known there: zero in their place; D and F do not need them
+        T.open = lambda a, m: io.BytesIO(pickle.dumps([dict(members=slice(None), conj=slice(None), m2=0.)])) if "masses" in a else open(a, m)
+    V = T.Full(int(k))
+    V.use, mu = 0 * V.mu, V.mu
+    if source in F.KEYS:
+        sets = [(0., *map(tuple, pickle.load(open(f"local/nolock/{F.KEYS[source][3]}", "rb"))[:2]))]
+    elif source == "second":
+        d = {}
+        for i in (0, 1):
+            d |= pickle.load(open(f"local/loop20/second_{k}_{i}.pkl", "rb"))
+        sets = sorted({(round(float(z[0][2][0]), 2), tuple(on), tuple(br)) for (on, br), z in d.items()})
+    else:
+        sets = sorted({(round(float(z[0][0]), 2), tuple(z[1]), tuple(z[2])) for z in pickle.load(open(f"local/loop20/sieve_{k}.pkl", "rb")) if z[0][0] < 1})
+    by = collections.defaultdict(list)
+    for z, on, br in sets:
+        by[on].append((z, br))
+    todo = sorted(by.items(), key=lambda y: min(y[1]))
+    print("string", k, source, "sets", len(sets), "different large sets", len(todo), flush=True)
+    base = np.vstack([V.p.S, V.g.H])
+    for n, (on, brs) in enumerate(todo[int(first):int(last)], int(first)):
+        if time() - t0 > float(clock):
+            print("stopped by the clock before", n)
+            break
+        a, rng, seen = np.array([V.at[i] for i in on]), np.random.default_rng(5), {}
+        for _ in range(int(tries)):
+            h, v = T.settle(V, a, rng.normal(size=2 * len(a)) * .2, total=1.)
+            if v < 1e-9:
+                s = tuple(int(V.F[i]) for i in np.flatnonzero(np.abs(h)**2 > 1e-5))
+                seen[s] = float(mu @ np.abs(h)**2)
+        out = []
+        for s in seen:
+            for _z, br in brs:
+                o = np.r_[list(s), br].astype(int)
+                out.append((int(np.linalg.matrix_rank(np.vstack([base, V.p.b[o]]), tol=1e-6)), -int((np.abs(V.s.roots @ V.p.b[o].T).max(1) < 1e-6).sum()), len(s), s, br))
+        out.sort(reverse=True)
+        print(n, "first sieve", min(brs)[0], "large", len(on), "sum", sum(on), "| zeros", len(seen), "| best: breaks", *(f"{out[0][0]} of 22, roots {-out[0][1]}, fields {out[0][2]}, small {out[0][4]}" if out else "nothing").splitlines(), "| products inside", sum(set(t) <= set(a) for t in V.three), flush=True)
+        if out and out[0][0] == 22 and out[0][1] == -64:
+            pickle.dump((list(out[0][3]), list(out[0][4]), None), open(f"local/nolock/point_{k}_Z{sum(on)}.pkl", "wb"))
+
+
+def clean(k, x="0.6,0.45", good="0.7"):
+    """forces at every clean point (D = F = 0) of string K written by ff, and where the miss is under GOOD the nine couplings of the best Higgs fields"""
+    for key in sorted(q for q, v in F.KEYS.items() if q[0] == "Z" and v[0] == int(k)):
+        P = F.point(key)
+        for y in map(float, x.split(",")):
+            b = F.spread2(P, y, floor=2e3, SC=F.scalars(10) if int(k) == 10 else np.zeros(3))
+            print(key, "fields", len(P.on), "x", y, f"miss {b[0]:.2f} MR {b[1]:.1e} light d {[q for q in b[3]['d'] if float(q) < 1e9]}" if len(b) > 3 else "no spectrum", flush=True)
+            if b[0] < float(good):
+                for z in pattern(P, key, y, b[1] / F.MS, 3)[:3]:
+                    print(f"     Higgs {z[2]} {z[3]}: within a factor 10: {z[1]} of 8, worst 10^{z[0]:.1f} | top {z[4]:.1f} | up", " ".join(f"{q:.0e}" for q in z[5][1:3]), "| down", " ".join(f"{q:.0e}" for q in z[5][3:6]), "| lepton", " ".join(f"{q:.0e}" for q in z[5][6:]), flush=True)
+        F.NOW.pop(key, None)
+
+
 if __name__ == "__main__":
-    dict(anomaly=anomaly, rules=rules, chance=chance, points=points, cut=cut, sieve=sieve, judge=judge, fam=fam, second=second, table2=table2, best=best)[sys.argv[1]](*sys.argv[2:])
+    dict(anomaly=anomaly, rules=rules, chance=chance, points=points, cut=cut, sieve=sieve, judge=judge, fam=fam, second=second, table2=table2, best=best, nu=nu, nuall=nuall, ff=ff, clean=clean)[sys.argv[1]](*sys.argv[2:])

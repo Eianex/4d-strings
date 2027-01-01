@@ -11967,7 +11967,7 @@ La segunda columna tiene masa² (y² − 1) g² u sobre la primera. Hace falta y
 - Familias 2 + 1 entre las dos mitades: sin un neutro de la división encendido, una no se mezcla.
 - *Recuento:* once H_u con top, cinco corrientes y seis de la división. Los «diez corrientes» son cinco de 10:19 y cinco de 9:18.
 
-**7. Top solo** (R18382 a R18389, R18432, R18434). Una fuerza visible que cambie u por d, con un Higgs ligero, da bottom = top mientras viva. Se apoya en R18373, `heuristic`. De 444 cuerdas 392 la tienen; 26, con 12 contenidos, tienen el candado y no la tienen.
+**7. Top solo** (R18382 a R18389, R18432, R18434). Una fuerza visible que cambie u por d, con un Higgs ligero, da bottom = top mientras viva. Se apoya en R18373, `heuristic`. De 444 cuerdas 392 la tienen; 26, con 12 contenidos *(corregido en la sección 685: son 13 parejas espejo distintas)*, tienen el candado y no la tienen.
 
 | órdenes en x | up | down | leptón | cae en Σ φ² |
 |---|---|---|---|---:|
@@ -11983,11 +11983,90 @@ La segunda columna tiene masa² (y² − 1) g² u sobre la primera. Hace falta y
 
 **9. Candado = división, orden tres** (R18464 a R18468). Sobre A₇² D₅² menos una A₂, el signo del candado quita las supercompañeras sin romper fuerzas. 54 de 984 giros dan tres familias con k_Y = 5/3, en tres contenidos. Q1: fuerzas, 6,1. Q2: rompe la débil. Q3: cae con color, *apartada*. Q1 y Q2, *en reserva*. Una sola red mirada.
 
-**10. Estados.** *Abiertas:* 9:20; el grupo sin fuerza de la derecha, 26 cuerdas, con 12:1 por probar. *Cerrada:* 11:0 como vacío propio. *Apartadas:* 10:19, 9:18, 8:20, 15:1 y 11:9 como bases; 12:0 y 13:0 por su caída, 12:0 guardada como patrón de masas. Que algo no se haya encontrado no prueba que sea imposible.
+**10. Estados.** *Abiertas:* 9:20; el grupo sin fuerza de la derecha, 26 cuerdas, con 12:1 por probar *(cambiado en la sección 685: 9:20, apartada; 12:1, cerrada como vacío propio; 13:3, en reserva)*. *Cerrada:* 11:0 como vacío propio. *Apartadas:* 10:19, 9:18, 8:20, 15:1 y 11:9 como bases; 12:0 y 13:0 por su caída, 12:0 guardada como patrón de masas. Que algo no se haya encontrado no prueba que sea imposible.
+
+## 685. Una operación para planos y cargas; familia = plano y sus gemelos; orden doce con tres planos distintos; todas las probadas caen (R18435 a R18590)
+
+Informes `build-oneturn`, `build-threeplanes`, `build-onetest`, `build-boxmass`, `build-planeamp`, `build-noright`, `build-onehalf` y `build-whofirst`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. Nada es candidato. La ley sigue congelada.*
+
+**1. La ley de cargas con un solo generador** (R18500 a R18504). h es el giro derecho (7, 1, 2) ÷ 6 con un desplazamiento izquierdo V. Con x la raíz perdida y V · x = k ÷ 6, en el cajón a:
+
+    Q + color ÷ 3 = a k ÷ 6  (mod 1);   con k = 3, a ÷ 2
+
+Los planos 1 y 2 giran a ÷ 6 en el mismo cajón. La vuelta entera de más (el 7 en lugar de 1) quita las supercompañeras y no cambia la condición sobre V. *Impuesto:* k = 3 y la red. *Deducido:* la ley. Cumplida en 609 722 estados de 450 cuerdas.
+
+| | cuerdas |
+|---|---:|
+| V mirados, N(E₆⁴) sin una SU(3) | 745 848 |
+| con tres familias | 15 582 |
+| limpias | 450 |
+| con candado | 318 |
+| solo SU(3) × SU(2) nuestro, sin fuerza de la derecha | 75 |
+
+Con E₈ × E₈ × E₆ las familias netas son 0, 6, 9 o 18, nunca 3 (`numerical`). Con k = 2, Q + u + e = 0 a cualquier ángulo (`symbolic`).
+
+**2. Familia = plano, y su precio** (R18505 a R18514, R18548, R18549). En las 75, cada plano trae un Q, un u y un e del cajón 0. El choque Q u H a primer orden pide tres planos distintos. Con H en el plano 3:
+
+    masa ∝ ( 0  v ; v  0 )  entre los planos 1 y 2:  dos valores iguales, top = charm
+
+Con un generador de orden seis, k = 3 y familias, siempre hay dos planos gemelos. Conmutan con él 72 giros derechos, y los planos 1 y 2 son un doblete irreducible. Mientras no se encienda un campo del doblete, top = charm a todo orden (`heuristic`); uno encendido los separa solo en x² relativo. Ninguno de los 72 distingue los gemelos con media vuelta.
+
+**3. Bottom y tau** (R18550 a R18553). Las masas de d y de e se cierran por cargas a los mismos órdenes: x² y a nivel árbol, y² a un lazo, nunca una sola y. La misma pareja de campos del cajón 4 da un down y un leptón, en grupos de planos opuestos. *Permitido por cargas; tamaños sin calcular.* El d puede ser ligero en 47 de 75. En la cuerda 12, no. Con la pareja buena encendida, la menor masa² media queda entre −0,002 y +0,005: sin decidir.
+
+**4. Los choques dicen de qué plano es cada familia** (R18580 a R18590). Hay un número de familia por plano, común a Q, u y e y conservado a nivel árbol. Entre gemelos, M(1,2) ÷ M(1,1) = u ÷ s a toda energía. El término de contacto es ±½ g² ÷ M₁², invisible a nuestras energías.
+
+*Consecuencia forzada:* dos familias Q en planos no gemelos obligan a un triplete escalar de color sin masa a nivel árbol, con choque Q Q T igual a g, el del top. Son dos, planos 1 y 2. En las cuerdas 11, 12 y 13 se unen también a u₃ e₁ y u₁ e₃. Para p → K⁰ + antileptón hace falta M_T ≳ 3 · 10¹⁵ GeV, M₁ ÷ 460, si el doblete es el del charm (`heuristic`). Masa de T sin calcular: la mira `build-dtsplit`.
+
+**5. Orden doce: tres planos distintos** (R18515 a R18519, R18525). t = (1, 7, 4) ÷ 12, con una vuelta entera más.
+
+| potencia | qué hace |
+|---|---|
+| t³, orden 4 | signo de las supercompañeras; separa color y fuerza débil |
+| t⁴, orden 3 | familias |
+| t² | la cuerda madre |
+
+De 394 248 V sobre E₈ × E₈ × E₆, 66 823 tienen sitio para nuestras fuerzas, 22 529 tres familias, 115 están limpias y 99 con candado. *La 73, mejor de esas 115:* un solo up pesado a primer orden, el del plano 3, **si** la pareja u del cajón 6 pesa. Candado SU(8). Lleva de más 3 parejas Q, 1 u, 10 d, 7 L y 1 e. La débil está dentro de una SU(3). Bottom y tau salen también a primer orden. «Familia = plano» vale para u y e, no para Q. Fuerzas con fallo 0,0 eligiendo dos masas de parejas.
+
+**6. Las 149 probadas caen** (R18476 a R18479, R18520 a R18524). En una cuerda de un generador con signo y k impar, todo escalar de cajón impar lleva carga eléctrica fraccionaria (`symbolic`). Si uno se enciende, el electromagnetismo se rompe. La caída es a cuarto orden, K < −√(2q), con D = F = 0.
+
+| | probadas | caen |
+|---|---:|---:|
+| orden seis, distintas | 147 | 147 |
+| orden doce: 73 y 112 | 2 | 2 |
+| orden doce, las demás | 0 de 113 | sin probar |
+
+- 73: K = −1,375 contra −0,707. Los escalares impares empiezan en masa² ≥ +0,080 y aguantan hasta Σ φ² ≈ 0,21. Un grupo con Higgs y color, −0,0311, va antes que los neutros, acotados en −0,0113.
+- 112: el primer grupo lleva carga eléctrica, −0,034.
+- Las 147 dan la misma función de un lazo en un punto de prueba; V = +0,0132 M_s⁴ en las cinco integradas. *La igualdad de las 147 no está demostrada.*
+
+*Lo que no se sigue:* que el vacío de partida no sirva. Depende de su vida, sin calcular (`build-lifetime`).
+
+**7. El grupo de dos operaciones** (R18435 a R18439, R18470 a R18475, R18530 a R18547).
+
+- *Criterio corregido.* Con las tres familias en la misma mitad caen 48 de 48; con las familias repartidas, 9 de 41 no caen. En las de un generador el reparto no salva (R18478).
+- De las 13 parejas espejo con candado y sin fuerza de la derecha, 4 tienen las familias juntas, 1 no cae, 7 encienden primero neutros, y 0 reúnen las tres cosas.
+- 12:1: el grupo más empinado rompe el color; ningún neutro solo lo cura a primer orden. 13:3: neutros primero, pero dejan 24 multipletes de la división sin masa de árbol; neutrinos unas 2500 veces demasiado ligeros (`heuristic`).
+- Las nueve que no caen: 8:20, 9:18, 10:19, 15:1, 12:1, 0:14, 3:1, 16:17 y 17:20. En ninguna un solo tamaño y da bottom, tau y V_cb; el strange sale por encima del bottom. 17:20 es la mejor de las nueve por energía, −0,017 en neutros, pero nada rompe su SU(6) × SU(2).
+- 10:19, masas² exactas: neutros −0,041, Higgs −0,016, el que rompe −0,012, (4,2,1) −0,0004. 9:20: los que romperían, +0,022 y +0,037.
+
+**8. Dos números para lo mismo.**
+
+- Giros de orden seis en E₈ × E₈ × E₆: 3117 en `build-oneturn`, contados dos veces de manera distinta, y 3136 en `build-noexo`. *Los 19 de diferencia, sin explicar.*
+- 132 y 147: contenidos de partículas y espectros completos. Valen los dos.
+- Color de 9:20 entero hasta Σ φ² = 0,05 (cota en cualquier dirección) y 0,15 (en su descenso). Valen los dos.
+- 73, 1 ÷ α de 5,8 y 32: primera solución y acoplo más débil. Las dos con masas elegidas.
+- Fuerzas de 9:20: 0,0 con masas elegidas, 5,3 o más con parejas pesadas.
+- Error de la regla de contar: 0,004 con un generador; 0,025 en 10:19, mayor de lo que se decía.
+- `build-noright` aún llama «base» a 10:19. Manda `build-whofirst`: *apartada*.
+- `build-oneturn` señalaba la cuerda 12. Mandan `build-boxmass` y `build-onetest`: *apartada*.
+
+**9. Estados.** *Resultado:* una operación para planos y cargas; orden doce con tres planos distintos. *Abiertas:* las otras 113 de orden doce; 17:20. *En reserva:* 13:3. *Apartadas:* las 147 de orden seis, 73 y 112, que tienen una región de menos energía y una vida por calcular; 9:20, 3:1, 16:17 y 0:14. *Cerrada:* 12:1 como vacío propio. Buscar y no encontrar no prueba que sea imposible.
 
 ## Siguiente paso
 
-**Lo primero.** La cuerda 12:1 (sección 684, punto 7). *Pregunta exacta:* con todos sus campos sueltos, ¿cuál se enciende primero, y lleva color? Después, las 26 cuerdas con candado y sin fuerza de la derecha, por tres condiciones y en este orden: las tres familias en la misma mitad; ninguna caída a cuarto orden; un primer campo sin color. Lo mira `build-noright`. En marcha y sin conclusiones aquí: `build-noright`, `build-onetest` y `build-oneturn`. *Abiertas:* 9:20 y ese grupo. *En reserva:* la clase de orden tres, Q1 y Q2. *Sin calcular:* las fuerzas de 9:20; el lazo del bottom y del tau con su propia suma; el fondo de 9:0. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** La caída de la 73 (sección 685, punto 6). *Pregunta exacta, a mano:* ¿qué estado intermedio da K = −1,375, y qué condición sobre V lo quita? Con ella se filtran las otras 113 de orden doce antes de calcular nada. A la vez, dos números deciden: cuánto vive el vacío de partida (`build-lifetime`) y cuánto pesan los dos tripletes de color (`build-dtsplit`). En marcha y sin conclusiones aquí: esos dos y `build-weakthree` (romper la SU(3) que contiene a la débil en la 73). *Abiertas:* las 113 y 17:20. *En reserva:* 13:3, Q1 y Q2. *Sin calcular:* los tamaños de bottom y tau en las 75; las fuerzas y la caída de las 113. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (1 de enero de 2027, quinta entrada): **Lo primero.** La cuerda 12:1 (sección 684, punto 7). *Pregunta exacta:* con todos sus campos sueltos, ¿cuál se enciende primero, y lleva color? Después, las 26 cuerdas con candado y sin fuerza de la derecha, por tres condiciones y en este orden: las tres familias en la misma mitad; ninguna caída a cuarto orden; un primer campo sin color. Lo mira `build-noright`. En marcha y sin conclusiones aquí: `build-noright`, `build-onetest` y `build-oneturn`. *Abiertas:* 9:20 y ese grupo. *En reserva:* la clase de orden tres, Q1 y Q2. *Sin calcular:* las fuerzas de 9:20; el lazo del bottom y del tau con su propia suma; el fondo de 9:0. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 685: en 12:1 va primero un grupo con color, y se cierra como vacío propio. Pedir las tres familias en la misma mitad era un mal criterio: las 48 examinadas caen. Las fuerzas de 9:20 fallan 0,0 con masas elegidas y 5,3 o más con parejas pesadas.)*
 
 Anteriores (1 de enero de 2027, cuarta entrada): **Lo primero.** El color de 11:0 (sección 683, punto 6). *Pregunta exacta:* con sus cinco campos encendidos, ¿qué producto más corto da pareja al (6,1,1) negativo? Si existe a orden cuatro, su masa clásica gana a −0,03 con campos pequeños; si no existe a ningún orden, 11:0 se cierra. Lo mira `build-eleven`. Después, 11:9 con las dos pruebas de `build-choose`, y 9:20 si falla. En marcha y sin conclusiones aquí: `build-eleven`, `build-ladder` (qué fuerza visible separa top de bottom y tau) y `build-quiet`. *Abiertas:* 11:0, 11:9 y 9:20. *Apartadas:* 9:0, 10:0 y las trece volteadas. *Sin calcular:* el fondo de 9:0; las fuerzas de 11:0 con las masas de sus escalares; el segundo lazo. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 684: con esos cinco campos, medio (6,1,1) no tiene pareja a ningún orden; y antes que ellos se enciende un trío con color. 11:0, cerrada como vacío propio; 11:9, apartada.)*
 

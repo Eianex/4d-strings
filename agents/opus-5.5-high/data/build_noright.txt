@@ -1,0 +1,558 @@
+# build-noright: output of scripts/build_noright.py
+
+## halves 0 .. 19
+0 [0, 6] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 792 division 128
+0 [1, 5] right-handed force {'Q': (1, 2), 'u': (-1, 4), 'd': (-1, 4), 'L': (1, 2), 'e': (-1, 4)} scalars 424 division 16
+0 [2, 9] right-handed force {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} scalars 496 division 64
+0 [3, 8] right-handed force {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} scalars 560 division 64
+0 [4, 7] right-handed force {'Q': (1, 2), 'u': (-1, 4), 'd': (-1, 4), 'L': (1, 2), 'e': (-1, 4)} scalars 520 division 80
+0 [14, 15] right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 664 division 328
+1 [0, 1] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 852 division 256
+1 [7, 12] right-handed force {'Q': (3, 0), 'u': (1, 2), 'd': (1, 2), 'L': (3, 0), 'e': (1, 2)} scalars 532 division 128
+1 [8, 13] right-handed force {'Q': (5, -2), 'u': (3, 0), 'd': (3, 0), 'L': (5, -2), 'e': (3, 0)} scalars 428 division 64
+1 [9, 14] right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (3, 0), 'L': (3, 0), 'e': (3, 0)} scalars 628 division 288
+2 [0, 9] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 812 division 256
+2 [2, 14] right-handed force {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} scalars 516 division 176
+3 [0, 2] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 816 division 128
+3 [1, 3] right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 688 division 344
+4 [0, 4] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 588 division 128
+4 [1, 5] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 460 division 128
+4 [2, 3, 6, 7] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 540 division 216
+4 [18, 22] right-handed force {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} scalars 540 division 240
+4 [19, 23] right-handed force {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} scalars 716 division 448
+5 [0, 1] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 788 division 256
+5 [8, 11] right-handed force {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} scalars 500 division 192
+6 [0, 6] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 588 division 128
+6 [1, 7] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 460 division 128
+6 [2, 3, 8, 9] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 540 division 216
+6 [10, 15] right-handed force {'Q': (3, 0), 'u': (1, 2), 'd': (1, 2), 'L': (3, 0), 'e': (1, 2)} scalars 676 division 400
+6 [18, 27] right-handed force {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} scalars 624 division 392
+6 [19, 26] right-handed force {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} scalars 560 division 264
+6 [20, 25] right-handed force {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} scalars 688 division 400
+7 [0, 5] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 828 division 256
+7 [2, 3] right-handed force {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} scalars 516 division 144
+7 [6, 13] right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (3, 0), 'L': (3, 0), 'e': (3, 0)} scalars 636 division 320
+7 [16, 17] right-handed force {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} scalars 520 division 248
+8 [0, 3] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 888 division 128
+8 [20, 21] right-handed force {'Q': (4, -1), 'u': (4, -1), 'd': (4, -1), 'L': (4, -1), 'e': (4, -1)} scalars 760 division 392
+9 [0, 1] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 764 division 128
+9 [18, 19] right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 636 division 256
+10 [0, 2] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 764 division 128
+10 [1, 3] right-handed force {'Q': (1, 2), 'u': (-1, 4), 'd': (-1, 4), 'L': (1, 2), 'e': (-1, 4)} scalars 500 division 64
+10 [4, 5] no right-handed force {'Q': (3, 0), 'u': (1, 2), 'd': (1, 2), 'L': (3, 0), 'e': (1, 2)} scalars 612 division 224
+10 [8, 9] right-handed force {'Q': (-1, 4), 'u': (1, 2), 'd': (1, 2), 'L': (-1, 4), 'e': (1, 2)} scalars 532 division 128
+10 [19, 22] right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 636 division 256
+11 [0, 4] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 764 division 128
+11 [1, 5] right-handed force {'Q': (-1, 4), 'u': (1, 2), 'd': (1, 2), 'L': (-1, 4), 'e': (1, 2)} scalars 516 division 112
+11 [2, 3] right-handed force {'Q': (1, 2), 'u': (-1, 4), 'd': (-1, 4), 'L': (1, 2), 'e': (-1, 4)} scalars 516 division 80
+11 [6, 17] right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 636 division 256
+12 [0, 2] no right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 780 division 192
+12 [1, 3] no right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (12, -9), 'L': (12, -9), 'e': (0, 3)} scalars 620 division 256
+13 [0, 6] no right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 892 division 256
+13 [1, 2, 7, 8] no right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 756 division 240
+13 [3, 9] no right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (12, -9), 'L': (12, -9), 'e': (0, 3)} scalars 604 division 224
+13 [4, 5] no right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 684 division 288
+13 [10, 14] no right-handed force {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} scalars 728 division 288
+13 [11, 15] no right-handed force {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} scalars 664 division 288
+13 [12, 13] no right-handed force {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} scalars 688 division 336
+14 [0, 3] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 808 division 128
+14 [1, 2] right-handed force {'Q': (4, -1), 'u': (4, -1), 'd': (4, -1), 'L': (4, -1), 'e': (4, -1)} scalars 664 division 368
+14 [8, 18] right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (3, 0), 'L': (3, 0), 'e': (3, 0)} scalars 400 division 128
+14 [9, 19] right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (3, 0), 'L': (3, 0), 'e': (3, 0)} scalars 464 division 256
+15 [0, 15] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 808 division 128
+15 [1, 16] right-handed force {'Q': (4, -1), 'u': (4, -1), 'd': (4, -1), 'L': (4, -1), 'e': (4, -1)} scalars 664 division 368
+15 [2, 19] right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (3, 0), 'L': (3, 0), 'e': (3, 0)} scalars 424 division 128
+15 [3, 18] right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (3, 0), 'L': (3, 0), 'e': (3, 0)} scalars 488 division 256
+15 [13, 28] right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 664 division 192
+15 [14, 29] right-handed force {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} scalars 488 division 128
+16 [0, 24] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 804 division 128
+16 [13, 31] no right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (-3, 6), 'L': (-3, 6), 'e': (3, 0)} scalars 508 division 160
+16 [14, 32] no right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (-3, 6), 'L': (-3, 6), 'e': (3, 0)} scalars 508 division 144
+16 [17, 39] right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 660 division 312
+16 [18, 35] right-handed force {'Q': (-1, 4), 'u': (1, 2), 'd': (1, 2), 'L': (-1, 4), 'e': (1, 2)} scalars 468 division 88
+16 [19, 36] right-handed force {'Q': (1, 2), 'u': (-1, 4), 'd': (-1, 4), 'L': (1, 2), 'e': (-1, 4)} scalars 548 division 88
+17 [0, 11] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 804 division 128
+17 [20, 23] right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 660 division 312
+18 [0, 11] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 804 division 128
+18 [18, 21] right-handed force {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} scalars 660 division 312
+19 [0, 18] right-handed force {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} scalars 800 division 128
+19 [5, 21] right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (3, 0), 'L': (3, 0), 'e': (3, 0)} scalars 512 division 128
+19 [6, 20] right-handed force {'Q': (3, 0), 'u': (3, 0), 'd': (3, 0), 'L': (3, 0), 'e': (3, 0)} scalars 576 division 256
+19 [12, 27] right-handed force {'Q': (4, -1), 'u': (4, -1), 'd': (4, -1), 'L': (4, -1), 'e': (4, -1)} scalars 656 division 320
+19 [13, 26] right-handed force {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} scalars 528 division 128
+
+## first
+STRING 12:1 forces A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A2@1+A7@2+D3@1 | ordinary 182 {'colour': 48, 'eight, neutral': 28, 'charged': 7, 'neutral': 63, 'colour and weak': 18, 'weak': 18} masses by the rule
+   mass^2 charged            multiplets   3 negative   0 least +0.0000 largest +0.0507
+   mass^2 colour             multiplets   4 negative   1 least -0.0169 largest +0.0169
+   mass^2 colour and weak    multiplets   3 negative   0 least +0.0253 largest +0.0253
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0464 largest +0.0464
+   mass^2 neutral            multiplets  10 negative   5 least -0.1520 largest +0.0422
+   mass^2 weak               multiplets   6 negative   3 least -0.0422 largest +0.0253
+   neutral only   -0.0211  fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@3''": '0/3', "A1@3'''": '0/3', 'A2@1': '0/8'}
+   no colour      -0.0211  fields {'neutral': 8} | forces broken {'A1@3': '0/3', "A1@3''": '0/3', "A1@3'''": '0/3', 'A2@1': '0/8'}
+   with colour    -0.0296 (search cut) fields {'colour': 1, 'colour and weak': 2, 'weak': 2, 'neutral': 1} | forces broken {'weak': '0/3', 'A2@1': '3/8', 'colour SU(4)': '3/15'}
+   with weak      -0.0296  fields {'colour': 1, 'weak': 1, 'neutral': 1, 'colour and weak': 1} | forces broken {'weak': '0/3', 'A2@1': '3/8', 'colour SU(4)': '3/15'}
+   with eights    -0.0266 (search cut) fields {'colour': 2, 'eight, neutral': 4, 'colour and weak': 2, 'neutral': 1, 'weak': 2} | forces broken {"A1@3'": '0/3', 'weak': '0/3', 'A2@1': '3/8', 'colour SU(4)': '3/15'}
+   ANYTHING       -0.0296  fields {'colour': 1, 'colour and weak': 2, 'neutral': 1} | forces broken {'weak': '0/3', 'A2@1': '3/8', 'colour SU(4)': '3/15'}
+   division multiplets (kinds, negative): {('colour/neutral', False): 6, ('neutral', False): 4, ('weak', True): 2, ('neutral', True): 2} 11 s
+STRING 12:0 forces A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A2@1+A7@2+D3@1 | ordinary 294 {'neutral': 115, 'colour': 84, 'eight, neutral': 28, 'charged': 7, 'weak': 42, 'colour and weak': 18} masses by the rule
+   mass^2 charged            multiplets   3 negative   1 least -0.0169 largest -0.0000
+   mass^2 colour             multiplets   6 negative   0 least -0.0000 largest +0.0507
+   mass^2 colour and weak    multiplets   3 negative   0 least +0.0253 largest +0.0253
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0464 largest +0.0464
+   mass^2 neutral            multiplets  18 negative   3 least -0.0844 largest +0.0675
+   mass^2 weak               multiplets  12 negative   5 least -0.0422 largest +0.0253
+   neutral only   -0.0000  fields {'neutral': 7} | forces broken {'A1@3': '0/3', "A1@3''": '0/3', "A1@3'''": '0/3', 'A2@1': '0/8'}
+   no colour      -0.0380  fields {'weak': 4} | forces broken {"A1@3'": '0/3', 'weak': '0/3', 'A1@1': '0/3'}
+   with colour    -0.0290 (search cut) fields {'colour': 1, 'charged': 1, 'colour and weak': 2, 'neutral': 2, 'weak': 4} | forces broken {"A1@3'": '0/3', 'weak': '0/3', 'A1@1': '0/3', 'A2@1': '0/8', 'colour SU(4)': '0/15'}
+   with weak      -0.0380  fields {'weak': 4} | forces broken {"A1@3'": '0/3', 'weak': '0/3', 'A1@1': '0/3'}
+   with eights    -0.0245 (search cut) fields {'eight, neutral': 4, 'neutral': 4, 'weak': 4} | forces broken {"A1@3'": '0/3', "A1@3'''": '0/3', 'weak': '0/3', 'A1@1': '0/3', 'A2@1': '0/8'}
+   ANYTHING       -0.0380  fields {'weak': 4} | forces broken {"A1@3'": '0/3', 'weak': '0/3', 'A1@1': '0/3'}
+   division multiplets (kinds, negative): {('eight, charged', False): 8} 11 s
+STRING 13:0 forces A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | ordinary 318 {'weak': 42, 'colour': 84, 'neutral': 139, 'colour and weak': 18, 'eight, neutral': 28, 'charged': 7} masses by the rule
+   mass^2 charged            multiplets   5 negative   0 least +0.0000 largest +0.0844
+   mass^2 colour             multiplets  14 negative   3 least -0.0507 largest +0.0844
+   mass^2 colour and weak    multiplets   2 negative   0 least +0.0000 largest +0.0253
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0464 largest +0.0464
+   mass^2 neutral            multiplets  50 negative   9 least -0.0507 largest +0.0929
+   mass^2 weak               multiplets   8 negative   4 least -0.0422 largest +0.0253
+   neutral only   -0.0211  fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@1'": '0/3'}
+   no colour      -0.0211  fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@1'": '0/3'}
+   with colour    -0.0203  fields {'colour': 1, 'colour and weak': 2, 'neutral': 4} | forces broken {'A1@3': '0/3', 'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3', 'colour SU(4)': '3/15'}
+   with weak      -0.0198  fields {'colour and weak': 2, 'colour': 1, 'neutral': 4} | forces broken {'A1@3': '0/3', 'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3', 'colour SU(4)': '3/15'}
+   with eights    -0.0089  fields {'eight, neutral': 4, 'colour': 2, 'neutral': 5, 'weak': 2} | forces broken {'A1@3': '0/3', 'weak': '0/3', "A1@1'": '0/3', 'colour SU(4)': '10/15'}
+   ANYTHING       -0.0211  fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@1'": '0/3'}
+   division multiplets (kinds, negative): {('eight, charged', False): 14} 3 s
+STRING 13:3 forces A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | ordinary 190 {'neutral': 71, 'colour and weak': 18, 'eight, neutral': 28, 'colour': 48, 'weak': 18, 'charged': 7} masses by the rule
+   mass^2 charged            multiplets   5 negative   1 least -0.1182 largest +0.0253
+   mass^2 colour             multiplets   8 negative   2 least -0.0084 largest +0.0253
+   mass^2 colour and weak    multiplets   2 negative   0 least +0.0000 largest +0.0253
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0127 largest +0.0127
+   mass^2 neutral            multiplets  28 negative  11 least -0.0844 largest +0.0422
+   mass^2 weak               multiplets   4 negative   2 least -0.0422 largest +0.0253
+   neutral only   -0.0304  fields {'neutral': 7} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3'}
+   no colour      -0.0304  fields {'neutral': 7} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3'}
+   with colour    -0.0272 (search cut) fields {'neutral': 7, 'colour': 1, 'colour and weak': 2} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3', 'weak': '0/3', 'colour SU(4)': '3/15'}
+   with weak      -0.0163 (search cut) fields {'colour and weak': 3, 'colour': 2, 'neutral': 7, 'weak': 1} | forces broken {'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3', 'colour SU(4)': '0/15'}
+   with eights    -0.0302 (search cut) fields {'eight, neutral': 4, 'charged': 1, 'colour': 2, 'neutral': 7} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3', 'colour SU(4)': '10/15'}
+   ANYTHING       -0.0304 (search cut) fields {'neutral': 7} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3'}
+   division multiplets (kinds, negative): {('weak', False): 4, ('neutral', False): 14, ('colour/neutral', False): 4, ('weak', True): 2} 8 s
+STRING 13:1 forces A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | ordinary 258 {'weak': 42, 'colour': 84, 'neutral': 91, 'colour and weak': 18, 'charged': 7, 'eight, weak': 16} masses by the rule
+   mass^2 charged            multiplets   5 negative   3 least -0.0450 largest +0.0985
+   mass^2 colour             multiplets  14 negative   1 least -0.0253 largest +0.0957
+   mass^2 colour and weak    multiplets   2 negative   0 least +0.0239 largest +0.0436
+   mass^2 eight, weak        multiplets   1 negative   0 least +0.0352 largest +0.0352
+   mass^2 neutral            multiplets  30 negative   9 least -0.0281 largest +0.0647
+   mass^2 weak               multiplets   8 negative   2 least -0.0310 largest +0.0436
+   neutral only   -0.0008  fields {'neutral': 8} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'A1@1': '0/3', "A1@1'": '0/3'}
+   no colour      -0.0239  fields {'neutral': 3, 'weak': 2, 'charged': 1} | forces broken {'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3'}
+   with colour    -0.0114 (search cut) fields {'colour': 4, 'neutral': 4, 'weak': 2, 'charged': 1} | forces broken {'A1@3': '0/3', 'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3', 'colour SU(4)': '3/15'}
+   with weak      -0.0239  fields {'neutral': 3, 'weak': 2, 'charged': 1} | forces broken {'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3'}
+   with eights    none 
+   ANYTHING       -0.0239  fields {'neutral': 3, 'weak': 2, 'charged': 1} | forces broken {'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3'}
+   division multiplets (kinds, negative): {('colour/neutral', True): 2, ('weak', False): 6, ('colour/neutral', False): 4, ('eight, charged', False): 6, ('neutral', True): 2} 4 s
+STRING 13:2 forces A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | ordinary 258 {'weak': 42, 'colour': 84, 'neutral': 91, 'colour and weak': 18, 'charged': 7, 'eight, weak': 16} masses by the rule
+   mass^2 charged            multiplets   5 negative   1 least -0.0253 largest +0.1210
+   mass^2 colour             multiplets  14 negative   3 least -0.0253 largest +0.0760
+   mass^2 colour and weak    multiplets   2 negative   0 least +0.0464 largest +0.0661
+   mass^2 eight, weak        multiplets   1 negative   0 least +0.0422 largest +0.0422
+   mass^2 neutral            multiplets  30 negative   7 least -0.0324 largest +0.0704
+   mass^2 weak               multiplets   8 negative   0 least +0.0084 largest +0.0661
+   neutral only   -0.0158  fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@1'": '0/3'}
+   no colour      -0.0158  fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@1'": '0/3'}
+   with colour    -0.0040 (search cut) fields {'colour': 6, 'neutral': 6, 'weak': 3} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3', 'colour SU(4)': '0/15'}
+   with weak      -0.0091 (search cut) fields {'neutral': 4, 'weak': 2} | forces broken {'A1@3': '0/3', 'weak': '0/3', "A1@1'": '0/3'}
+   with eights    none 
+   ANYTHING       -0.0158 (search cut) fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@1'": '0/3'}
+   division multiplets (kinds, negative): {('weak', False): 4, ('colour/neutral', False): 6, ('weak', True): 2, ('eight, charged', False): 8, ('neutral', True): 2} 8 s
+STRING 10:4 forces A1@1+A1@1+A1@3+A1@3+A2@1+A7@2 | ordinary 194 {'neutral': 64, 'colour': 42, 'eight, neutral': 28, 'charged': 4, 'eight, weak': 32, 'weak': 24} masses by the rule
+   mass^2 charged            multiplets   3 negative   2 least -0.1013 largest +0.0253
+   mass^2 colour             multiplets  10 negative   3 least -0.0760 largest +0.0084
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0760 largest +0.0760
+   mass^2 eight, weak        multiplets   1 negative   0 least +0.0380 largest +0.0380
+   mass^2 neutral            multiplets  32 negative  20 least -0.0802 largest +0.0296
+   mass^2 weak               multiplets  12 negative   8 least -0.0436 largest +0.0352
+   neutral only   -0.0422  fields {'neutral': 2} | forces broken {}
+   no colour      -0.0422  fields {'neutral': 2} | forces broken {}
+   with colour    -0.0414  fields {'colour': 2, 'neutral': 2} | forces broken {'colour SU(4)': '3/8'}
+   with weak      -0.0377  fields {'neutral': 2, 'weak': 4} | forces broken {'weak': '0/3'}
+   with eights    -0.0236 (search cut) fields {'eight, neutral': 1, 'eight, weak': 2, 'neutral': 2} | forces broken {"A1@3'": '0/3', 'weak': '0/3'}
+   ANYTHING       -0.0422  fields {'neutral': 2} | forces broken {}
+   division multiplets (kinds, negative): {('colour', True): 4, ('weak', True): 2, ('neutral', True): 8, ('weak', False): 2, ('eight, charged', False): 4, ('colour', False): 4, ('charged', True): 2} 8 s
+STRING 13:4 forces A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | ordinary 198 {'colour': 36, 'neutral': 77, 'eight, neutral': 28, 'charged': 5, 'weak': 14, 'colour and weak': 6, 'eight, weak': 32} masses by the rule
+   mass^2 charged            multiplets   3 negative   2 least -0.0169 largest +0.0155
+   mass^2 colour             multiplets   6 negative   3 least -0.0239 largest +0.0661
+   mass^2 colour and weak    multiplets   1 negative   0 least +0.0239 largest +0.0239
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0619 largest +0.0619
+   mass^2 eight, weak        multiplets   2 negative   0 least +0.0816 largest +0.0816
+   mass^2 neutral            multiplets  25 negative  12 least -0.0858 largest +0.0310
+   mass^2 weak               multiplets   4 negative   0 least +0.0014 largest +0.0281
+   neutral only   -0.0169  fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'A1@1': '0/3', "A1@1'": '0/3'}
+   no colour      -0.0169  fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'A1@1': '0/3', "A1@1'": '0/3'}
+   with colour    -0.0169  fields {'colour': 2, 'neutral': 4} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'A1@1': '0/3', "A1@1'": '0/3', 'colour SU(4)': '8/15'}
+   with weak      -0.0135 (search cut) fields {'neutral': 7, 'weak': 2} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3', 'colour SU(4)': '8/15'}
+   with eights    -0.0049  fields {'colour': 3, 'eight, neutral': 4, 'neutral': 8, 'charged': 2} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'A1@1': '0/3', "A1@1'": '0/3', 'colour SU(4)': '0/15'}
+   ANYTHING       -0.0169  fields {'neutral': 4} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'A1@1': '0/3', "A1@1'": '0/3'}
+   division multiplets (kinds, negative): {('eight, charged', False): 6, ('weak', False): 10, ('neutral', True): 4, ('colour/neutral', False): 6} 5 s
+STRING 13:10 forces A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | ordinary 220 {'weak': 28, 'neutral': 82, 'colour and weak': 12, 'charged': 6, 'colour': 60, 'eight, weak': 32} masses by the rule
+   mass^2 charged            multiplets   4 negative   2 least -0.0042 largest +0.0436
+   mass^2 colour             multiplets  10 negative   4 least -0.0042 largest +0.0436
+   mass^2 colour and weak    multiplets   2 negative   1 least -0.0169 largest +0.0267
+   mass^2 eight, weak        multiplets   2 negative   0 least +0.0478 largest +0.0478
+   mass^2 neutral            multiplets  36 negative   5 least -0.0788 largest +0.0591
+   mass^2 weak               multiplets   8 negative   3 least -0.0169 largest +0.0267
+   neutral only   +0.0084  fields {'neutral': 4} | forces broken {'A1@3': '0/3', 'A1@1': '0/3'}
+   no colour      -0.0084  fields {'weak': 2, 'neutral': 6} | forces broken {'A1@3': '0/3', 'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '8/15'}
+   with colour    -0.0066 (search cut) fields {'weak': 3, 'neutral': 5, 'colour': 2} | forces broken {'A1@3': '0/3', 'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '8/15'}
+   with weak      -0.0084 (search cut) fields {'weak': 3, 'colour': 2, 'neutral': 5, 'charged': 1, 'colour and weak': 1} | forces broken {'A1@3': '0/3', 'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '0/15'}
+   with eights    none 
+   ANYTHING       -0.0084 (search cut) fields {'weak': 3, 'colour': 2, 'neutral': 5, 'colour and weak': 1, 'charged': 1} | forces broken {'A1@3': '0/3', 'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '0/15'}
+   division multiplets (kinds, negative): {('weak', False): 8, ('colour/neutral', True): 4, ('colour/neutral', False): 6, ('weak', True): 2, ('eight, charged', False): 8, ('neutral', True): 2} 8 s
+STRING 13:11 forces A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | ordinary 188 {'weak': 28, 'neutral': 82, 'colour and weak': 12, 'charged': 6, 'colour': 60} masses by the rule
+   mass^2 charged            multiplets   4 negative   0 least +0.0042 largest +0.0394
+   mass^2 colour             multiplets  10 negative   0 least +0.0042 largest +0.0478
+   mass^2 colour and weak    multiplets   2 negative   1 least -0.0042 largest +0.0394
+   mass^2 neutral            multiplets  36 negative   5 least -0.0830 largest +0.0929
+   mass^2 weak               multiplets   8 negative   7 least -0.0507 largest +0.0394
+   neutral only   +0.0042  fields {'neutral': 2} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3'}
+   no colour      -0.0285  fields {'weak': 2, 'charged': 1, 'neutral': 1} | forces broken {'weak': '0/3', 'A1@1': '0/3'}
+   with colour    -0.0272 (search cut) fields {'weak': 5, 'colour and weak': 1, 'colour': 2, 'neutral': 5, 'charged': 1} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '0/15'}
+   with weak      -0.0285  fields {'weak': 4, 'charged': 1, 'neutral': 1} | forces broken {'weak': '0/3', 'A1@1': '0/3'}
+   ANYTHING       -0.0285  fields {'weak': 2, 'charged': 1, 'neutral': 1} | forces broken {'weak': '0/3', 'A1@1': '0/3'}
+   division multiplets (kinds, negative): {('weak', False): 6, ('colour/neutral', False): 10, ('weak', True): 4, ('eight, charged', False): 8, ('neutral', True): 2} 4 s
+STRING 13:12 forces A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | ordinary 176 {'weak': 28, 'neutral': 88, 'colour and weak': 12, 'charged': 4, 'colour': 12, 'eight, weak': 32} masses by the rule
+   mass^2 charged            multiplets   2 negative   1 least -0.0887 largest +0.0127
+   mass^2 colour             multiplets   2 negative   1 least -0.0887 largest +0.0127
+   mass^2 colour and weak    multiplets   2 negative   1 least -0.0042 largest +0.0253
+   mass^2 eight, weak        multiplets   2 negative   0 least +0.0464 largest +0.0464
+   mass^2 neutral            multiplets  40 negative  10 least -0.0380 largest +0.0844
+   mass^2 weak               multiplets   8 negative   1 least -0.0042 largest +0.0422
+   neutral only   -0.0063 (search cut) fields {'neutral': 10} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'A1@1': '0/3'}
+   no colour      -0.0380  fields {'charged': 2} | forces broken {'A1@3': '0/3', 'colour SU(4)': '8/15'}
+   with colour    -0.0380  fields {'colour': 4} | forces broken {'A1@3': '0/3', 'colour SU(4)': '3/15'}
+   with weak      -0.0017 (search cut) fields {'weak': 2, 'neutral': 10} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'weak': '0/3', 'A1@1': '0/3'}
+   with eights    none (search cut)
+   ANYTHING       -0.0380  fields {'charged': 2, 'colour': 2} | forces broken {'A1@3': '0/3', 'colour SU(4)': '3/15'}
+   division multiplets (kinds, negative): {('colour/neutral', False): 12, ('weak', True): 8, ('colour and weak', False): 2, ('eight, charged', False): 6} 6 s
+STRING 16:13 forces A1@1+A1@1+A2@3+A7@2+D3@1 | ordinary 174 {'neutral': 70, 'weak': 16, 'colour': 30, 'charged': 2, 'eight, neutral': 28, 'colour and weak': 12, 'eight, weak': 16} masses by the rule
+   mass^2 charged            multiplets   2 negative   2 least -0.0521 largest -0.0113
+   mass^2 colour             multiplets   5 negative   1 least -0.0127 largest +0.0141
+   mass^2 colour and weak    multiplets   2 negative   0 least +0.0141 largest +0.0239
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0521 largest +0.0521
+   mass^2 eight, weak        multiplets   1 negative   0 least +0.0507 largest +0.0507
+   mass^2 neutral            multiplets  35 negative  16 least -0.0549 largest +0.0605
+   mass^2 weak               multiplets   5 negative   1 least -0.0394 largest +0.0239
+   neutral only   -0.0296  fields {'neutral': 2} | forces broken {}
+   no colour      -0.0296  fields {'neutral': 2} | forces broken {}
+   with colour    -0.0250  fields {'neutral': 3, 'colour': 3} | forces broken {'A1@1': '0/3', 'colour SU(4)': '3/15'}
+   with weak      -0.0221 (search cut) fields {'weak': 2, 'neutral': 4, 'charged': 2} | forces broken {'weak': '0/3', 'A1@1': '0/3', 'A2@3': '3/8'}
+   with eights    -0.0086 (search cut) fields {'charged': 2, 'neutral': 6, 'eight, neutral': 3, 'eight, weak': 2} | forces broken {'weak': '0/3', 'A2@3': '3/8'}
+   ANYTHING       -0.0296  fields {'neutral': 2} | forces broken {}
+   division multiplets (kinds, negative): {('eight, charged', False): 4, ('neutral', True): 4, ('colour/neutral', False): 2, ('weak', True): 2, ('weak', False): 2, ('charged/colour', False): 4, ('colour/neutral', True): 2} 4 s
+STRING 16:14 forces A1@1+A1@1+A2@3+A7@2+D3@1 | ordinary 182 {'neutral': 78, 'weak': 16, 'colour': 30, 'charged': 2, 'eight, weak': 16, 'eight, neutral': 28, 'colour and weak': 12} masses by the rule
+   mass^2 charged            multiplets   2 negative   2 least -0.0253 largest -0.0141
+   mass^2 colour             multiplets   5 negative   0 least -0.0000 largest +0.0155
+   mass^2 colour and weak    multiplets   2 negative   0 least +0.0099 largest +0.0366
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0661 largest +0.0661
+   mass^2 eight, weak        multiplets   1 negative   0 least +0.0732 largest +0.0732
+   mass^2 neutral            multiplets  35 negative  11 least -0.0380 largest +0.0760
+   mass^2 weak               multiplets   5 negative   3 least -0.0281 largest +0.0366
+   neutral only   -0.0127  fields {'neutral': 2} | forces broken {'A2@3': '3/8'}
+   no colour      -0.0127  fields {'neutral': 2} | forces broken {'A2@3': '3/8'}
+   with colour    -0.0093 (search cut) fields {'weak': 4, 'neutral': 5, 'colour': 3, 'charged': 1} | forces broken {'weak': '0/3', 'A1@1': '0/3', 'A2@3': '3/8', 'colour SU(4)': '3/15'}
+   with weak      -0.0114  fields {'neutral': 5, 'weak': 4, 'charged': 1} | forces broken {'weak': '0/3', 'A1@1': '0/3', 'A2@3': '0/8'}
+   with eights    +0.0030 (search cut) fields {'neutral': 7, 'charged': 2, 'eight, neutral': 4, 'weak': 2} | forces broken {'weak': '0/3', 'A1@1': '0/3', 'A2@3': '3/8'}
+   ANYTHING       -0.0127  fields {'neutral': 2} | forces broken {'A2@3': '3/8'}
+   division multiplets (kinds, negative): {('eight, charged', False): 4, ('neutral', True): 2, ('neutral', False): 2, ('charged/colour', False): 4, ('weak', True): 6, ('weak', False): 2} 12 s
+
+## bound, and summary by purity of the halves (three families net in one half)
+12:0   PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   8 pairs  40 flat falls 8 undecided 0 worst -0.8288
+12:1   mixed [(0, 3), (0, 3), (12, -9), (12, -9), (0, 3)]                   mult  14 pairs   0 flat falls 0 undecided 0 worst 0.0
+13:0   PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult  14 pairs  64 flat falls 14 undecided 0 worst -0.8288
+13:1   PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult  20 pairs  84 flat falls 20 undecided 0 worst -0.8275
+13:3   mixed [(0, 3), (0, 3), (12, -9), (12, -9), (0, 3)]                   mult  24 pairs  36 flat falls 0 undecided 0 worst 0.0
+13:4   mixed [(2, 1), (2, 1), (2, 1), (2, 1), (2, 1)]                       mult  26 pairs 208 flat falls 22 undecided 0 worst -0.8288
+13:10  mixed [(1, 2), (1, 2), (1, 2), (1, 2), (1, 2)]                       mult  30 pairs 128 flat falls 30 undecided 0 worst -0.8288
+13:11  mixed [(1, 2), (1, 2), (1, 2), (1, 2), (1, 2)]                       mult  30 pairs  96 flat falls 30 undecided 0 worst -0.8288
+13:12  mixed [(1, 2), (3, 0), (3, 0), (1, 2), (3, 0)]                       mult  28 pairs 152 flat falls 28 undecided 0 worst -0.8288
+10:4   mixed [(3, 0), (1, 2), (1, 2), (3, 0), (1, 2)]                       mult  26 pairs 132 flat falls 26 undecided 0 worst -0.7938
+16:13  mixed [(3, 0), (3, 0), (-3, 6), (-3, 6), (3, 0)]                     mult  20 pairs 112 flat falls 20 undecided 0 worst -0.7512
+16:14  mixed [(3, 0), (3, 0), (-3, 6), (-3, 6), (3, 0)]                     mult  20 pairs 112 flat falls 16 undecided 0 worst -0.4939
+0:0    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs   8 flat falls 4 undecided 0 worst -0.6831
+0:1    mixed [(1, 2), (-1, 4), (-1, 4), (1, 2), (-1, 4)]                    mult   8 pairs  56 flat falls 8 undecided 0 worst -0.7834
+0:2    mixed [(1, 2), (1, 2), (1, 2), (1, 2), (1, 2)]                       mult   8 pairs  48 flat falls 8 undecided 0 worst -0.7827
+0:3    mixed [(1, 2), (1, 2), (1, 2), (1, 2), (1, 2)]                       mult   8 pairs  48 flat falls 8 undecided 0 worst -0.7898
+0:4    mixed [(1, 2), (-1, 4), (-1, 4), (1, 2), (-1, 4)]                    mult  16 pairs  32 flat falls 8 undecided 0 worst -0.331
+0:14   mixed [(2, 1), (2, 1), (2, 1), (2, 1), (2, 1)]                       mult  26 pairs   0 flat falls 0 undecided 0 worst 0.0
+1:0    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs  28 flat falls 4 undecided 0 worst -0.8275
+2:0    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs   8 flat falls 4 undecided 0 worst -0.7645
+3:0    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs  12 flat falls 4 undecided 0 worst -0.5051
+3:1    mixed [(2, 1), (2, 1), (2, 1), (2, 1), (2, 1)]                       mult  28 pairs   0 flat falls 0 undecided 0 worst 0.0
+4:0    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   2 pairs   0 flat falls 2 undecided 0 worst -0.25
+4:1    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   8 pairs  32 flat falls 0 undecided 0 worst 0
+4:2    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult  20 pairs  80 flat falls 16 undecided 0 worst -0.8288
+5:0    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs   0 flat falls 2 undecided 0 worst -0.25
+6:0    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs   0 flat falls 4 undecided 0 worst -0.25
+6:1    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult  12 pairs  16 flat falls 0 undecided 0 worst 0
+6:2    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult  18 pairs  72 flat falls 14 undecided 0 worst -0.8288
+7:0    PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs  28 flat falls 4 undecided 0 worst -0.7827
+16:0   PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs  16 flat falls 4 undecided 0 worst -0.5068
+16:17  mixed [(2, 1), (2, 1), (2, 1), (2, 1), (2, 1)]                       mult  36 pairs   0 flat falls 0 undecided 0 worst 0.0
+16:18  mixed [(-1, 4), (1, 2), (1, 2), (-1, 4), (1, 2)]                     mult  20 pairs  64 flat falls 16 undecided 0 worst -0.8029
+16:19  mixed [(1, 2), (-1, 4), (-1, 4), (1, 2), (-1, 4)]                    mult  20 pairs  64 flat falls 18 undecided 0 worst -0.8275
+17:0   PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs  24 flat falls 4 undecided 0 worst -0.5072
+17:20  mixed [(2, 1), (2, 1), (2, 1), (2, 1), (2, 1)]                       mult  28 pairs   0 flat falls 0 undecided 0 worst 0.0
+18:0   PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   2 pairs  16 flat falls 2 undecided 0 worst -0.4956
+18:18  mixed [(2, 1), (2, 1), (2, 1), (2, 1), (2, 1)]                       mult  28 pairs   8 flat falls 0 undecided 0 worst 0.0
+19:0   PURE  [(0, 3), (0, 3), (0, 3), (0, 3), (0, 3)]                       mult   4 pairs   0 flat falls 4 undecided 0 worst -0.2006
+19:12  mixed [(4, -1), (4, -1), (4, -1), (4, -1), (4, -1)]                  mult  36 pairs   4 flat falls 0 undecided 0 worst 0.0
+19:13  mixed [(1, 2), (3, 0), (3, 0), (1, 2), (3, 0)]                       mult   8 pairs   0 flat falls 8 undecided 0 worst -0.1667
+
+## own 12:1 13:3 13:0 12:0 10:19
+12:1 mean -0.0211  fields [(102, 0.25, -0.0169), (246, 0.25, 0.0422), (273, 0.25, -0.152), (260, 0.25, 0.0422)] D 0.0 | division multiplets (tree mass^2 over sum phi^2, turns, one loop): number [((0.0, 1, 0.0507), 6), ((0.0, 1, 0.0675), 4), ((0.0, 3, -0.0169), 2), ((0.0, 3, -0.0), 2)]
+13:3 mean -0.0304  fields [(109, 0.1, 0.0), (57, 0.1, 0.0), (110, 0.2, -0.0844), (230, 0.1, 0.0253), (248, 0.2, -0.0507), (261, 0.2, -0.0422), (234, 0.1, 0.0253)] D 0.0 | division multiplets (tree mass^2 over sum phi^2, turns, one loop): number [((0.0, 1, 0.0169), 4), ((0.0, 1, 0.0253), 4), ((0.0, 1, 0.0338), 2), ((0.0, 1, 0.0507), 6), ((0.0, 3, -0.0), 2), ((0.0, 3, 0.0084), 4), ((0.0, 3, 0.0253), 2)]
+13:0 mean -0.0211  fields [(358, 0.25, -0.0), (373, 0.25, -0.0), (211, 0.25, -0.0422), (240, 0.25, -0.0422)] D 0.0 | division multiplets (tree mass^2 over sum phi^2, turns, one loop): number [((-0.659, 3, 0.0718), 1), ((-0.591, 3, 0.0718), 1), ((-0.379, 1, 0.076), 2), ((-0.371, 1, 0.076), 2), ((0.116, 1, 0.0549), 1), ((0.116, 1, 0.0971), 1), ((0.118, 3, 0.0971), 2), ((0.132, 3, 0.0971), 2), ((0.134, 1, 0.0549), 1), ((0.134, 1, 0.0971), 1)]
+12:0 mean -0.0000  fields [(369, 0.111, 0.0422), (365, 0.111, 0.0422), (354, 0.111, -0.0844), (406, 0.222, -0.0844), (404, 0.111, 0.0422), (396, 0.111, 0.0422), (395, 0.222, 0.0422)] D 0.0 | division multiplets (tree mass^2 over sum phi^2, turns, one loop): number [((0.0, 1, 0.0464), 4), ((0.0, 1, 0.0507), 2), ((0.0, 1, 0.0844), 2)]
+10:19 mean -0.0169  fields [(349, 0.5, -0.0169), (348, 0.5, -0.0169)] D 0.0 | division multiplets (tree mass^2 over sum phi^2, turns, one loop): number [((0.0, 1, 0.0056), 4), ((0.0, 1, 0.0225), 2), ((0.0, 1, 0.0296), 4), ((0.0, 1, 0.0422), 12), ((0.0, 1, 0.0521), 4), ((0.0, 3, -0.0099), 2), ((0.0, 3, 0.0028), 2), ((0.0, 3, 0.007), 4), ((0.0, 3, 0.0197), 2)]
+
+## half 12:1 13:3
+12:1 fermions by half {'Q': (0, 5), 'u': (0, 3), 'd': (12, 0), 'L': (12, 1), 'e': (0, 3), '~Q': (0, 2), '~u': (0, 0), '~d': (0, 9), '~L': (0, 10), '~e': (0, 0)} | neutral scalars, ordinary and division 126 136
+   up with a ordinary Higgs: 9 Higgs fields, products 6 | halves {(1, 1): 6}
+   up with a division Higgs: 12 Higgs fields, products 0 | halves {}
+   down with a ordinary Higgs: 9 Higgs fields, products 0 | halves {}
+   down with a division Higgs: 12 Higgs fields, products 24 | halves {(1, 0): 24}
+   lepton with a ordinary Higgs: 9 Higgs fields, products 3 | halves {(1, 1): 3}
+   lepton with a division Higgs: 12 Higgs fields, products 0 | halves {}
+   pairs Q (5, 2) with ordinary neutral scalars: products 6 rank 2 | halves {(1, 1): 6}
+   pairs Q (5, 2) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs u (3, 0) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs u (3, 0) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs d (12, 9) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs d (12, 9) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs L (13, 10) with ordinary neutral scalars: products 6 rank 1 | halves {(1, 1): 6}
+   pairs L (13, 10) with division neutral scalars: products 12 rank 1 | halves {(0, 1): 12}
+   pairs e (3, 0) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs e (3, 0) with division neutral scalars: products 0 rank 0 | halves {}
+13:3 fermions by half {'Q': (0, 5), 'u': (0, 3), 'd': (12, 0), 'L': (12, 1), 'e': (0, 3), '~Q': (0, 2), '~u': (0, 0), '~d': (0, 9), '~L': (0, 10), '~e': (0, 0)} | neutral scalars, ordinary and division 142 104
+   up with a ordinary Higgs: 9 Higgs fields, products 6 | halves {(1, 1): 6}
+   up with a division Higgs: 12 Higgs fields, products 0 | halves {}
+   down with a ordinary Higgs: 9 Higgs fields, products 0 | halves {}
+   down with a division Higgs: 12 Higgs fields, products 0 | halves {}
+   lepton with a ordinary Higgs: 9 Higgs fields, products 3 | halves {(1, 1): 3}
+   lepton with a division Higgs: 12 Higgs fields, products 8 | halves {(0, 1): 8}
+   pairs Q (5, 2) with ordinary neutral scalars: products 6 rank 2 | halves {(1, 1): 6}
+   pairs Q (5, 2) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs u (3, 0) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs u (3, 0) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs d (12, 9) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs d (12, 9) with division neutral scalars: products 8 rank 2 | halves {(0, 1): 8}
+   pairs L (13, 10) with ordinary neutral scalars: products 6 rank 1 | halves {(1, 1): 6}
+   pairs L (13, 10) with division neutral scalars: products 20 rank 2 | halves {(0, 1): 20}
+   pairs e (3, 0) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs e (3, 0) with division neutral scalars: products 0 rank 0 | halves {}
+
+## odd 12:1 13:3
+12:1 neutral fermions by half {0: 52, 1: 71} | number of neutral scalars: how many pairs (99: more than two)
+   Q d H_d ordinary {2: 48, 99: 12} | H_d of the division {0: 24, 1: 24, 99: 12}
+   L e H_d ordinary, L of half 0 {1: 36} | of the division {1: 24, 99: 12}
+   d pairs {2: 108} | L pairs {1: 12, 2: 108}
+   L nu H_u ordinary, same half {1: 552, 99: 72} | neutral fermions of half 0 among themselves {1: 160, 99: 2544}
+13:3 neutral fermions by half {0: 68, 1: 71} | number of neutral scalars: how many pairs (99: more than two)
+   Q d H_d ordinary {1: 8, 2: 44, 99: 8} | H_d of the division {1: 24, 99: 36}
+   L e H_d ordinary, L of half 0 {1: 36} | of the division {0: 8, 1: 16, 99: 12}
+   d pairs {1: 8, 2: 96, 99: 4} | L pairs {1: 20, 2: 96, 99: 4}
+   L nu H_u ordinary, same half {0: 16, 1: 728, 99: 72} | neutral fermions of half 0 among themselves {1: 176, 99: 4448}
+
+## content 12:1 13:3
+12:1 roots of SU(4) left by all neutral ordinary fields with D = 0: 12 of 12 | division neutrals that break it 24
+    6 half 1 ((0, 0, 0, 0), (0, 1, 0, -2))
+    12 half 0 ((0, 0, 0, 0), (1, 0, 0, 2))
+    40 half 0 ((0, 0, 0, 0),)
+    65 half 1 ((0, 0, 0, 0),)
+    3 half 1 ((0, 0, 0, 6),)
+    1 half 1 ((0, 0, 1, -3), (0, 1, 1, -5))
+    12 half 0 ((0, 0, 1, -3),)
+    3 half 1 ((0, 0, 1, 3), (0, 1, 1, 1))
+    1 half 1 ((0, 0, 1, 3), (1, 0, 1, 5))
+    6 half 1 ((0, 0, 1, 3),)
+    3 half 1 ((0, 1, 0, -2), (1, 0, 0, -4))
+    2 half 1 ((0, 1, 1, 1), (1, 0, 1, -1))
+13:3 roots of SU(4) left by all neutral ordinary fields with D = 0: 12 of 12 | division neutrals that break it 24
+    6 half 1 ((0, 0, 0, 0), (0, 1, 0, -2))
+    12 half 0 ((0, 0, 0, 0), (1, 0, 0, 2))
+    56 half 0 ((0, 0, 0, 0),)
+    65 half 1 ((0, 0, 0, 0),)
+    3 half 1 ((0, 0, 0, 6),)
+    1 half 1 ((0, 0, 1, -3), (0, 1, 1, -5))
+    12 half 0 ((0, 0, 1, -3),)
+    3 half 1 ((0, 0, 1, 3), (0, 1, 1, 1))
+    1 half 1 ((0, 0, 1, 3), (1, 0, 1, 5))
+    6 half 1 ((0, 0, 1, 3),)
+    3 half 1 ((0, 1, 0, -2), (1, 0, 0, -4))
+    2 half 1 ((0, 1, 1, 1), (1, 0, 1, -1))
+
+## running
+1 / alpha at 3.2e+17 GeV [35.7 47.6 48.3] | top, bottom, tau [0.3925 0.0056 0.0093] bottom / top 0.0143 tau / top 0.0236
+   d, L and bosons at 1 | miss 2.49 1 / alpha 37.3 | Q pairs at 6e+08 GeV (3,2) at 3e+17
+   d, L and bosons at 0.1 | miss 3.04 1 / alpha 36.2 | Q pairs at 1e+09 GeV (3,2) at 3e+17
+   d, L and bosons at 0.024 | miss 3.38 1 / alpha 35.5 | Q pairs at 2e+09 GeV (3,2) at 3e+17
+   d, L and bosons at 0.014 | miss 3.51 1 / alpha 35.3 | Q pairs at 3e+09 GeV (3,2) at 3e+17
+   d, L and bosons at 0.005 | miss 3.76 1 / alpha 34.8 | Q pairs at 4e+09 GeV (3,2) at 3e+17
+   d, L and bosons at 0.001 | miss 4.14 1 / alpha 34.0 | Q pairs at 8e+09 GeV (3,2) at 3e+17
+   d and bosons at 1 | miss 2.49 1 / alpha 37.3 | Q pairs at 6e+08 GeV (3,2) at 3e+17
+   d and bosons at 0.1 | miss 2.1 1 / alpha 36.5 | Q pairs at 3e+08 GeV (3,2) at 3e+17
+   d and bosons at 0.024 | miss 1.86 1 / alpha 36.0 | Q pairs at 2e+08 GeV (3,2) at 3e+17
+   d and bosons at 0.014 | miss 1.77 1 / alpha 35.9 | Q pairs at 2e+08 GeV (3,2) at 3e+17
+   d and bosons at 0.005 | miss 1.59 1 / alpha 35.5 | Q pairs at 1e+08 GeV (3,2) at 3e+17
+   d and bosons at 0.001 | miss 1.32 1 / alpha 35.0 | Q pairs at 9e+07 GeV (3,2) at 3e+17
+   d and L at 1 | miss 2.49 1 / alpha 37.3 | Q pairs at 6e+08 GeV (3,2) at 3e+17
+   d and L at 0.1 | miss 2.49 1 / alpha 35.1 | Q pairs at 6e+08 GeV (3,2) at 3e+17
+   d and L at 0.024 | miss 2.49 1 / alpha 33.8 | Q pairs at 6e+08 GeV (3,2) at 3e+17
+   d and L at 0.014 | miss 2.49 1 / alpha 33.2 | Q pairs at 6e+08 GeV (3,2) at 3e+17
+   d and L at 0.005 | miss 2.49 1 / alpha 32.3 | Q pairs at 6e+08 GeV (3,2) at 3e+17
+   d and L at 0.001 | miss 2.49 1 / alpha 30.7 | Q pairs at 6e+08 GeV (3,2) at 3e+17
+   only bosons at 1 | miss 2.49 1 / alpha 37.3 | Q pairs at 6e+08 GeV (3,2) at 3e+17
+   only bosons at 0.1 | miss 3.04 1 / alpha 38.4 | Q pairs at 1e+09 GeV (3,2) at 3e+17
+   only bosons at 0.024 | miss 3.38 1 / alpha 39.1 | Q pairs at 2e+09 GeV (3,2) at 3e+17
+   only bosons at 0.014 | miss 3.51 1 / alpha 39.4 | Q pairs at 3e+09 GeV (3,2) at 3e+17
+   only bosons at 0.005 | miss 3.76 1 / alpha 39.8 | Q pairs at 4e+09 GeV (3,2) at 3e+17
+   only bosons at 0.001 | miss 4.14 1 / alpha 40.6 | Q pairs at 8e+09 GeV (3,2) at 3e+17
+
+## half, the eight other strings without a fall
+10:19 fermions by half {'Q': (2, 3), 'u': (2, 3), 'd': (6, 6), 'L': (6, 5), 'e': (2, 3), '~Q': (0, 2), '~u': (0, 2), '~d': (4, 5), '~L': (4, 4), '~e': (0, 2)} | neutral scalars, ordinary and division 142 116
+   up with a ordinary Higgs: 11 Higgs fields, products 5 | halves {(1, 1): 5}
+   up with a division Higgs: 10 Higgs fields, products 6 | halves {(0, 1): 4, (1, 0): 2}
+   down with a ordinary Higgs: 11 Higgs fields, products 11 | halves {(0, 0): 4, (1, 1): 7}
+   down with a division Higgs: 10 Higgs fields, products 8 | halves {(0, 1): 4, (1, 0): 4}
+   lepton with a ordinary Higgs: 11 Higgs fields, products 6 | halves {(1, 1): 6}
+   lepton with a division Higgs: 10 Higgs fields, products 4 | halves {(0, 1): 4}
+   pairs Q (5, 2) with ordinary neutral scalars: products 3 rank 2 | halves {(1, 1): 3}
+   pairs Q (5, 2) with division neutral scalars: products 2 rank 1 | halves {(0, 1): 2}
+   pairs u (5, 2) with ordinary neutral scalars: products 5 rank 2 | halves {(1, 1): 5}
+   pairs u (5, 2) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs d (12, 9) with ordinary neutral scalars: products 12 rank 7 | halves {(0, 0): 4, (1, 1): 8}
+   pairs d (12, 9) with division neutral scalars: products 4 rank 2 | halves {(1, 0): 4}
+   pairs L (11, 8) with ordinary neutral scalars: products 4 rank 2 | halves {(1, 1): 4}
+   pairs L (11, 8) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs e (5, 2) with ordinary neutral scalars: products 5 rank 2 | halves {(1, 1): 5}
+   pairs e (5, 2) with division neutral scalars: products 0 rank 0 | halves {}
+9:18 fermions by half {'Q': (2, 3), 'u': (2, 3), 'd': (6, 6), 'L': (6, 5), 'e': (2, 3), '~Q': (0, 2), '~u': (0, 2), '~d': (4, 5), '~L': (4, 4), '~e': (0, 2)} | neutral scalars, ordinary and division 142 116
+   up with a ordinary Higgs: 11 Higgs fields, products 5 | halves {(1, 1): 5}
+   up with a division Higgs: 10 Higgs fields, products 4 | halves {(1, 0): 4}
+   down with a ordinary Higgs: 11 Higgs fields, products 7 | halves {(1, 1): 7}
+   down with a division Higgs: 10 Higgs fields, products 8 | halves {(1, 0): 8}
+   lepton with a ordinary Higgs: 11 Higgs fields, products 8 | halves {(0, 0): 2, (1, 1): 6}
+   lepton with a division Higgs: 10 Higgs fields, products 4 | halves {(0, 1): 2, (1, 0): 2}
+   pairs Q (5, 2) with ordinary neutral scalars: products 4 rank 2 | halves {(1, 1): 4}
+   pairs Q (5, 2) with division neutral scalars: products 2 rank 1 | halves {(0, 1): 2}
+   pairs u (5, 2) with ordinary neutral scalars: products 3 rank 2 | halves {(1, 1): 3}
+   pairs u (5, 2) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs d (12, 9) with ordinary neutral scalars: products 10 rank 6 | halves {(0, 0): 2, (1, 1): 8}
+   pairs d (12, 9) with division neutral scalars: products 4 rank 2 | halves {(0, 1): 2, (1, 0): 2}
+   pairs L (11, 8) with ordinary neutral scalars: products 1 rank 1 | halves {(1, 1): 1}
+   pairs L (11, 8) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs e (5, 2) with ordinary neutral scalars: products 3 rank 2 | halves {(1, 1): 3}
+   pairs e (5, 2) with division neutral scalars: products 0 rank 0 | halves {}
+8:20 fermions by half {'Q': (4, 2), 'u': (4, 2), 'd': (6, 5), 'L': (6, 4), 'e': (4, 2), '~Q': (0, 3), '~u': (0, 3), '~d': (2, 6), '~L': (2, 5), '~e': (0, 3)} | neutral scalars, ordinary and division 130 120
+   up with a ordinary Higgs: 11 Higgs fields, products 3 | halves {(1, 1): 3}
+   up with a division Higgs: 8 Higgs fields, products 6 | halves {(1, 0): 6}
+   down with a ordinary Higgs: 11 Higgs fields, products 5 | halves {(1, 1): 5}
+   down with a division Higgs: 8 Higgs fields, products 6 | halves {(1, 0): 6}
+   lepton with a ordinary Higgs: 11 Higgs fields, products 5 | halves {(0, 0): 2, (1, 1): 3}
+   lepton with a division Higgs: 8 Higgs fields, products 4 | halves {(0, 1): 2, (1, 0): 2}
+   pairs Q (6, 3) with ordinary neutral scalars: products 4 rank 2 | halves {(1, 1): 4}
+   pairs Q (6, 3) with division neutral scalars: products 4 rank 1 | halves {(0, 1): 4}
+   pairs u (6, 3) with ordinary neutral scalars: products 3 rank 2 | halves {(1, 1): 3}
+   pairs u (6, 3) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs d (11, 8) with ordinary neutral scalars: products 10 rank 6 | halves {(0, 0): 2, (1, 1): 8}
+   pairs d (11, 8) with division neutral scalars: products 4 rank 2 | halves {(0, 1): 2, (1, 0): 2}
+   pairs L (10, 7) with ordinary neutral scalars: products 1 rank 1 | halves {(1, 1): 1}
+   pairs L (10, 7) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs e (6, 3) with ordinary neutral scalars: products 3 rank 2 | halves {(1, 1): 3}
+   pairs e (6, 3) with division neutral scalars: products 0 rank 0 | halves {}
+15:1 fermions by half {'Q': (4, 2), 'u': (4, 1), 'd': (12, 5), 'L': (8, 5), 'e': (4, 1), '~Q': (0, 3), '~u': (0, 2), '~d': (8, 6), '~L': (4, 6), '~e': (0, 2)} | neutral scalars, ordinary and division 126 136
+   up with a ordinary Higgs: 11 Higgs fields, products 5 | halves {(0, 0): 4, (1, 1): 1}
+   up with a division Higgs: 20 Higgs fields, products 4 | halves {(1, 0): 4}
+   down with a ordinary Higgs: 11 Higgs fields, products 8 | halves {(0, 0): 4, (1, 1): 4}
+   down with a division Higgs: 20 Higgs fields, products 12 | halves {(0, 1): 4, (1, 0): 8}
+   lepton with a ordinary Higgs: 11 Higgs fields, products 4 | halves {(0, 0): 4}
+   lepton with a division Higgs: 20 Higgs fields, products 0 | halves {}
+   pairs Q (6, 3) with ordinary neutral scalars: products 3 rank 2 | halves {(1, 1): 3}
+   pairs Q (6, 3) with division neutral scalars: products 8 rank 3 | halves {(0, 1): 8}
+   pairs u (5, 2) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs u (5, 2) with division neutral scalars: products 4 rank 2 | halves {(0, 1): 4}
+   pairs d (17, 14) with ordinary neutral scalars: products 24 rank 8 | halves {(0, 0): 24}
+   pairs d (17, 14) with division neutral scalars: products 24 rank 6 | halves {(0, 1): 16, (1, 0): 8}
+   pairs L (13, 10) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs L (13, 10) with division neutral scalars: products 20 rank 6 | halves {(0, 1): 12, (1, 0): 8}
+   pairs e (5, 2) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs e (5, 2) with division neutral scalars: products 4 rank 2 | halves {(0, 1): 4}
+0:14 fermions by half {'Q': (2, 4), 'u': (2, 2), 'd': (4, 5), 'L': (4, 6), 'e': (2, 2), '~Q': (0, 3), '~u': (0, 1), '~d': (2, 4), '~L': (2, 5), '~e': (0, 1)} | neutral scalars, ordinary and division 130 116
+   up with a ordinary Higgs: 9 Higgs fields, products 6 | halves {(0, 0): 2, (1, 1): 4}
+   up with a division Higgs: 6 Higgs fields, products 6 | halves {(0, 1): 2, (1, 0): 4}
+   down with a ordinary Higgs: 9 Higgs fields, products 10 | halves {(0, 0): 4, (1, 1): 6}
+   down with a division Higgs: 6 Higgs fields, products 8 | halves {(0, 1): 4, (1, 0): 4}
+   lepton with a ordinary Higgs: 9 Higgs fields, products 6 | halves {(0, 0): 4, (1, 1): 2}
+   lepton with a division Higgs: 6 Higgs fields, products 6 | halves {(0, 1): 4, (1, 0): 2}
+   pairs Q (6, 3) with ordinary neutral scalars: products 6 rank 3 | halves {(1, 1): 6}
+   pairs Q (6, 3) with division neutral scalars: products 4 rank 2 | halves {(0, 1): 4}
+   pairs u (4, 1) with ordinary neutral scalars: products 1 rank 1 | halves {(1, 1): 1}
+   pairs u (4, 1) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs d (9, 6) with ordinary neutral scalars: products 3 rank 3 | halves {(1, 1): 3}
+   pairs d (9, 6) with division neutral scalars: products 8 rank 3 | halves {(0, 1): 4, (1, 0): 4}
+   pairs L (10, 7) with ordinary neutral scalars: products 6 rank 2 | halves {(1, 1): 6}
+   pairs L (10, 7) with division neutral scalars: products 4 rank 1 | halves {(0, 1): 4}
+   pairs e (4, 1) with ordinary neutral scalars: products 1 rank 1 | halves {(1, 1): 1}
+   pairs e (4, 1) with division neutral scalars: products 0 rank 0 | halves {}
+3:1 fermions by half {'Q': (2, 4), 'u': (2, 2), 'd': (4, 5), 'L': (4, 6), 'e': (2, 2), '~Q': (0, 3), '~u': (0, 1), '~d': (2, 4), '~L': (2, 5), '~e': (0, 1)} | neutral scalars, ordinary and division 138 132
+   up with a ordinary Higgs: 9 Higgs fields, products 4 | halves {(1, 1): 4}
+   up with a division Higgs: 6 Higgs fields, products 4 | halves {(1, 0): 4}
+   down with a ordinary Higgs: 9 Higgs fields, products 6 | halves {(1, 1): 6}
+   down with a division Higgs: 6 Higgs fields, products 4 | halves {(1, 0): 4}
+   lepton with a ordinary Higgs: 9 Higgs fields, products 2 | halves {(1, 1): 2}
+   lepton with a division Higgs: 6 Higgs fields, products 2 | halves {(1, 0): 2}
+   pairs Q (6, 3) with ordinary neutral scalars: products 6 rank 3 | halves {(1, 1): 6}
+   pairs Q (6, 3) with division neutral scalars: products 4 rank 2 | halves {(0, 1): 4}
+   pairs u (4, 1) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs u (4, 1) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs d (9, 6) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs d (9, 6) with division neutral scalars: products 0 rank 0 | halves {}
+   pairs L (10, 7) with ordinary neutral scalars: products 6 rank 2 | halves {(1, 1): 6}
+   pairs L (10, 7) with division neutral scalars: products 4 rank 1 | halves {(0, 1): 4}
+   pairs e (4, 1) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs e (4, 1) with division neutral scalars: products 0 rank 0 | halves {}
+16:17 fermions by half {'Q': (2, 4), 'u': (2, 2), 'd': (4, 5), 'L': (4, 6), 'e': (2, 2), '~Q': (0, 3), '~u': (0, 1), '~d': (2, 4), '~L': (2, 5), '~e': (0, 1)} | neutral scalars, ordinary and division 142 100
+   up with a ordinary Higgs: 9 Higgs fields, products 4 | halves {(1, 1): 4}
+   up with a division Higgs: 6 Higgs fields, products 4 | halves {(1, 0): 4}
+   down with a ordinary Higgs: 9 Higgs fields, products 6 | halves {(1, 1): 6}
+   down with a division Higgs: 6 Higgs fields, products 4 | halves {(1, 0): 4}
+   lepton with a ordinary Higgs: 9 Higgs fields, products 2 | halves {(1, 1): 2}
+   lepton with a division Higgs: 6 Higgs fields, products 2 | halves {(1, 0): 2}
+   pairs Q (6, 3) with ordinary neutral scalars: products 6 rank 3 | halves {(1, 1): 6}
+   pairs Q (6, 3) with division neutral scalars: products 6 rank 2 | halves {(0, 1): 6}
+   pairs u (4, 1) with ordinary neutral scalars: products 1 rank 1 | halves {(1, 1): 1}
+   pairs u (4, 1) with division neutral scalars: products 2 rank 1 | halves {(0, 1): 2}
+   pairs d (9, 6) with ordinary neutral scalars: products 3 rank 3 | halves {(1, 1): 3}
+   pairs d (9, 6) with division neutral scalars: products 6 rank 3 | halves {(1, 0): 2, (0, 1): 4}
+   pairs L (10, 7) with ordinary neutral scalars: products 6 rank 2 | halves {(1, 1): 6}
+   pairs L (10, 7) with division neutral scalars: products 10 rank 4 | halves {(0, 1): 8, (1, 0): 2}
+   pairs e (4, 1) with ordinary neutral scalars: products 1 rank 1 | halves {(1, 1): 1}
+   pairs e (4, 1) with division neutral scalars: products 2 rank 1 | halves {(0, 1): 2}
+17:20 fermions by half {'Q': (2, 4), 'u': (2, 2), 'd': (4, 5), 'L': (4, 6), 'e': (2, 2), '~Q': (0, 3), '~u': (0, 1), '~d': (2, 4), '~L': (2, 5), '~e': (0, 1)} | neutral scalars, ordinary and division 142 100
+   up with a ordinary Higgs: 9 Higgs fields, products 4 | halves {(1, 1): 4}
+   up with a division Higgs: 6 Higgs fields, products 4 | halves {(1, 0): 4}
+   down with a ordinary Higgs: 9 Higgs fields, products 6 | halves {(1, 1): 6}
+   down with a division Higgs: 6 Higgs fields, products 4 | halves {(1, 0): 4}
+   lepton with a ordinary Higgs: 9 Higgs fields, products 2 | halves {(1, 1): 2}
+   lepton with a division Higgs: 6 Higgs fields, products 2 | halves {(1, 0): 2}
+   pairs Q (6, 3) with ordinary neutral scalars: products 8 rank 3 | halves {(1, 1): 8}
+   pairs Q (6, 3) with division neutral scalars: products 6 rank 2 | halves {(0, 1): 6}
+   pairs u (4, 1) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs u (4, 1) with division neutral scalars: products 2 rank 1 | halves {(0, 1): 2}
+   pairs d (9, 6) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs d (9, 6) with division neutral scalars: products 6 rank 3 | halves {(0, 1): 4, (1, 0): 2}
+   pairs L (10, 7) with ordinary neutral scalars: products 12 rank 4 | halves {(1, 1): 12}
+   pairs L (10, 7) with division neutral scalars: products 10 rank 4 | halves {(1, 0): 2, (0, 1): 8}
+   pairs e (4, 1) with ordinary neutral scalars: products 0 rank 0 | halves {}
+   pairs e (4, 1) with division neutral scalars: products 2 rank 1 | halves {(0, 1): 2}

@@ -994,3 +994,14 @@
 ~trastrece3|trasfreno|dejó de caer
 ~trastrece3|trasprimero|falla aquí
 ~trasseis1|trasprimero|sin decidir
+~trasochotres|trassinder26|tampoco hay fuerza de la derecha
+~trasochotres|trasgemtop|tres giros distintos, un solo top
+~trasn24|trasprimero|sin decidir
+~trasencierra|trascuatro1|por qué se aparta
+~trasencierra|trassetenta|la misma trampa, por comprobar
+~trasdespues|trastrece3|aquí falla
+~trasdespues|tras73|aquí falla
+~trasmitades|trasespejo73|por qué lo tiene
+~trasmitades|trasochotres|no lo tienen
+~trassitios35|tras73|una de las nueve
+~trasmalla|trasquince2|falta repetirla

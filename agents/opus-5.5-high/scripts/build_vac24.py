@@ -7,7 +7,8 @@ ways N MOST KINDS    : products of up to MOST fields that marry the extra pairs
 find N WANT ORDER MOST SECONDS CLOCK SIZE : a direction with D = F = 0 that marries the wanted pairs
 most N WANT ORDER TOP SECONDS CLOCK : greatest number of pairs married together
 ladder N ORDER SECONDS WANT ...     : the same for several lists
-hunt N WANT NEED ORDER SECONDS CLOCK SEED : many directions, with the pattern of each
+hunt N WANT NEED ORDER SECONDS CLOCK SEED FORCE (d:2/d:8/L:6,7 = rows that must be among the married ones) : many directions, with the pattern of each
+danger N SET SET ... : signs of the light coloured scalars, and the odd scalars along each set
 powers N FIELDS MOST SEEDS          : masses in a direction by powers of one size
 lifts N EXTRA        : which Yukawa products exist with any neutral fields
 twin N              : scalars against fermions with the same hidden charges and labels
@@ -135,7 +136,7 @@ def find(n, want="Q,d-0,L", order="4", most="6", seconds="90", clock="20", size=
     print("clock, rounds", k, "cuts", len(cuts))
 
 
-def program(st, mass, must, cuts, ban=(), unit=.02, limit=20, size=.01):
+def program(st, mass, must, cuts, ban=(), unit=.02, limit=20, size=.01, force=()):
     """MILP: sum u p = 0, u > UNIT where on, no set of CUTS, at most one product per column and per row of each kind; columns of MUST = (kind, column) have one; most columns first, then fewest fields.  (status, on, u, married, bound)"""
     from scipy.optimize import Bounds, LinearConstraint, milp
     from scipy.sparse import csr_matrix
@@ -166,6 +167,11 @@ def program(st, mass, must, cuts, ban=(), unit=.02, limit=20, size=.01):
         g[q, "r", r][2 * n + k] = 1
     for (q, w, c), d in g.items():
         row(d, 1 if w == "c" and (q, c) in must else 0, 1)
+    for q, rows in force:                                                 # at least one of these rows is married
+        d = {}
+        for x in rows:
+            d |= g.get((q, "r", x), {})
+        row(d, 1, np.inf)
     if any((q, "c", c) not in g for q, c in must):
         return 2, None, None, None, None
     tot = 2 * n + len(prod)
@@ -284,7 +290,7 @@ def lifts(n, extra="3"):
             print(w, "with", m, "neutral fields:", {k: (len(v), v[:3]) for k, v in sorted(hit.items())}, flush=True)
 
 
-def pattern(st, on, top=6, seeds=2, E=(.1, .05)):
+def pattern(st, on, top=6, seeds=2, E=(.1, .05), mass=None):
     """light content and exponents of e (one size for every neutral field) of the singular values of the married pairs and of the up, down and lepton matrices of the light families.  Coefficients: random numbers of order one; (H_u, H_d) get the matrix of their partners (~d, d)"""
     F, c = st.o.p.F, st.o.p.g * st.S[3]
     if not hasattr(st, "pair"):
@@ -305,7 +311,7 @@ def pattern(st, on, top=6, seeds=2, E=(.1, .05)):
     for seed in range(seeds):
         val = collections.defaultdict(list)
         for e in E:
-            rng, K, B = np.random.default_rng(seed), {}, {}
+            rng, K, B, left = np.random.default_rng(seed), {}, {}, {}
             for k in KIND:
                 T = fill(M.get(k, {}), (len(F[k]), len(F["~" + k])), rng, e)
                 sv = np.linalg.svd(T, compute_uv=False) if T.size else np.zeros(0)
@@ -317,10 +323,21 @@ def pattern(st, on, top=6, seeds=2, E=(.1, .05)):
                 T = np.einsum("ia,jb,hc,abc->ijh", A, b, H, fill(Y[w], shape[w], rng, e))
                 if T.size:
                     mix = np.random.default_rng(99).normal(size=T.shape[2])
-                    val[w].append(np.linalg.svd(T @ mix / np.linalg.norm(mix), compute_uv=False))
+                    u, sv, _ = np.linalg.svd(T @ mix / np.linalg.norm(mix))
+                    val[w].append(sv)
+                    left[w] = u[:, 0] @ A if sv[0] > 1e-9 else None
+                    if w != "up" and mass is not None:                    # each light H_d alone, from the lowest mass^2 at the origin up
+                        x, R = np.linalg.eigh((H * mass) @ H.T)
+                        for q in range(len(x)):
+                            u, sv, _ = np.linalg.svd(T @ R[:, q])
+                            val[w, q, round(float(x[q]), 4)].append(sv)
+                            if w == "down" and sv[0] > 1e-9 and left.get("up") is not None:
+                                val["top-bottom", q].append(np.array([abs(left["up"] @ (u[:, 0] @ A))]))
+            if left.get("up") is not None and left.get("down") is not None:
+                val["top-bottom"].append(np.array([abs(left["up"] @ left["down"])]))
             if e == E[0] and seed == 0:
                 made = {k: (v**2).sum(0).round(2).tolist() for k, v in (*K.items(), ("H_u", Hu))}
-        for k, (x, y) in val.items():
+        for k, (x, y) in ((k, v) for k, v in val.items() if len(v) == 2):
             res[k].append(([None if min(p, q) < 1e-9 else round(float(np.log(p / q) / np.log(E[0] / E[1])), 1) for p, q in zip(x, y, strict=True)], np.round(x, 5).tolist()))
     light = {k: (len(made[k]) and round(sum(made[k])), len(F["~" + k]) - len(F[k]) + round(sum(made[k]))) for k in KIND}
     return light, dict(res), made
@@ -330,19 +347,20 @@ def born(st, i):
     return st.born((12 - int(st.o.s.out["f"][2][i, 0])) % 12, st.fz[i])
 
 
-def powers(n, on, top="7", seeds="3"):
+def powers(n, on, top="7", seeds="3", mass=""):
+    """MASS: mass^2 at the origin of the H_d, in the order of their partners d (from danger); then also the pattern with each light H_d alone"""
     st, on = Str(int(n)), [int(x) for x in on.split(",")]
-    light, res, made = pattern(st, on, int(top), int(seeds))
+    light, res, made = pattern(st, on, int(top), int(seeds), mass=np.array([float(x) for x in mass.split(",")]) if mass else None)
     F = st.o.p.F
     print("string", n, "on", on, "| light (fields, antifields)", light)
     for k, v in made.items():
         X = [st.born(st.box[i], st.z[i]) for i in st.pair[0]] if k == "H_u" else [born(st, i) for i in F[k]]
         print("     light", k, [(X[i], i, w) for i, w in enumerate(v) if w > .02])
     for k, v in res.items():
-        print("   ", k, "exponents", [a for a, _ in v], "| values at 0.1", v[0][1], flush=True)
+        print("   ", k, "exponents", [a for a, _ in v], "| values at 0.1", [b for _, b in v] if "top-bottom" in k else v[0][1], flush=True)
 
 
-def hunt(n, want="Q!,d-0,L", need="143;144;164;191", order="4", seconds="95", clock="10", seed="0"):
+def hunt(n, want="Q!,d-0,L", need="143;144;164;191", order="4", seconds="95", clock="10", seed="0", force="-"):
     """many directions: as most(), with one of the sets NEED on (a,b;c ...), and a random price for every field so that they differ; light content and pattern of each, kept in local/vac24_N_SEED.pkl"""
     t0, st, rng = time.time(), Str(int(n)), np.random.default_rng(int(seed))
     bad0 = [tuple(c) for c in K3.twins(st, st.neutral) + K3.small(st, st.neutral)]
@@ -359,10 +377,11 @@ def hunt(n, want="Q!,d-0,L", need="143;144;164;191", order="4", seconds="95", cl
         mass.append({(0, 0): [tuple(int(x) for x in a.split(",")) for a in g.split(";")]})
         must.add((len(mass) - 1, 0))
     cuts = [c for c in cuts if not any(d != c and set(d) < set(c) for d in cuts if len(d) < len(c))]
-    got_all, k = [], 0
+    names, got_all, k = [w.rstrip("!").partition("-")[0] for w in want.split(",")], [], 0
+    force = [(names.index(x.split(":")[0]), [int(y) for y in x.split(":")[1].split(",")]) for x in force.split("/")] if force != "-" else []
     while time.time() - t0 < float(seconds):
         k += 1
-        status, on, u, got, bound = program(st, mass, must, cuts, limit=float(clock), size=.01 * (1 + 4 * rng.random(len(st.neutral))))
+        status, on, u, got, bound = program(st, mass, must, cuts, limit=float(clock), size=.01 * (1 + 4 * rng.random(len(st.neutral))), force=force)
         if on is None:
             print("no set, status", status, "rounds", k, round(time.time() - t0), "s", flush=True)
             break
@@ -372,10 +391,76 @@ def hunt(n, want="Q!,d-0,L", need="143;144;164;191", order="4", seconds="95", cl
             continue
         light, res, _ = pattern(st, on)
         got_all.append((on, u, light, res))
-        print("married", len(got) - need.count("/") - (need != "-"), "fields", len(on), on, "| extra", {a: b[1] for a, b in light.items()}, "|", {a: res[a][0][0] for a in ("up", "down", "lepton") if a in res}, "| round", k, round(time.time() - t0), "s", flush=True)
+        print("married", len(got) - need.count("/") - (need != "-"), "fields", len(on), on, "| extra", {a: b[1] for a, b in light.items()}, "|", {a: res[a][0][0] for a in ("up", "down", "lepton") if a in res}, "| top-bottom overlap at 0.1", [x[1] for x in res.get("top-bottom", ())], "| round", k, round(time.time() - t0), "s", flush=True)
         cuts.append(tuple(on))
     print("rounds", k, "directions", len(got_all), "cuts", len(cuts))
     pickle.dump(got_all, open(f"local/vac24_{n}_{seed}.pkl", "wb"))
+
+
+def danger(n, *sets):
+    """at the origin, by the rule of order twelve (g^2 M_s^2): mass^2 of every scalar that feels our forces and stays light in the SETS (partners of the light fermions), and what each set does to the scalars of the odd boxes: start, sum K phi^2 / sum phi^2, and sum phi^2 at which one turns negative; best sizes of the same fields with D = 0"""
+    from scipy.optimize import linprog
+    st = Str(int(n))
+    s, o = st.o.s, st.o
+    FW.relabel(s, o)
+    T12 = FW.rule12()
+    Q = T12.Rule12(s)
+    m, _ = T12.O.rule_masses(s, Q)
+    at = collections.defaultdict(list)
+    for i in np.flatnonzero(Q.hand != 0):
+        at[st.key(Q.p[i]), tuple(Q.r[i].tolist())].append(int(i))
+
+    def pos(a):
+        """row of the rule for chiral field a of st"""
+        v = at[st.key(st.p[a]), tuple(st.z[a].tolist())] or at[st.key(-st.p[a]), tuple((-st.z[a]).tolist())]
+        assert len(v) == 1
+        return v[0]
+    lab, F = np.round(2 * st.p @ st.S.T).astype(int), o.p.F
+    L = {q: np.round(2 * st.fp[F[q][0]] @ st.S.T).astype(int) for q in F if len(F[q])}
+    O = np.linalg.qr(st.S.T)[0].T
+    key = lambda p, z: (tuple((np.round(72 * (p - (O @ p) @ O), 2) + 0.).tolist()), tuple(z.tolist()))
+    name = {}
+    print("string", n, "| mass^2 at the origin of the scalar partners, field by field (fermion: scalar)")
+    for f, g in (("u", "Q"), ("Q", "u"), ("Q", "e"), ("L", "d"), ("d", "H_d"), ("~d", "H_u")):
+        sc = st_doublets(st)[g] if g.startswith("H") else np.flatnonzero((lab == L[g]).all(1))
+        out = []
+        for a, i in enumerate(F[f]):
+            j = next(x for x in sc if key(st.p[x], st.z[x]) == key(st.fp[i], st.fz[i]))
+            out.append((a, born(st, i), round(float(m[pos(j)]), 4)))
+        name[f, g] = out
+        print("    ", f, ":", g, out)
+    print("     lowest neutral", sorted(round(float(m[pos(a)]), 4) for a in st.neutral)[:12])
+    odd = np.flatnonzero(Q.hand == 0)
+    start = np.array([m[i] for i in odd])
+    lb = np.round(2 * Q.p[odd] @ st.S.T).astype(int)
+    lock = np.abs(Q.p[odd] @ o.H.T).max(1) > 1e-6
+    print("     odd scalars", dict(sorted(C((round(float(x), 4), "ours" if l.any() else "no charge of ours", "lock" if k else "") for x, l, k in zip(start, lb, lock, strict=True)).items())))
+    K = np.array([Q.contact(i, np.array([pos(a) for a in st.neutral])) for i in odd])
+    if not np.abs(K).max():
+        print("no contact")
+    N = {int(a): k for k, a in enumerate(st.neutral)}
+    print("     K by neutral field: least", sorted(C(np.round(K.min(0), 3).tolist()).items()))
+    for one in sets:
+        on = [int(x) for x in one.split(",")]
+        k, P = K[:, [N[a] for a in on]], st.p[on].T
+        P, q = P[np.abs(P).max(1) > 1e-9], len(on)
+        # sizes: greatest sum phi^2 / worst fall: max t with start + X K u >= 0 -> LP in y = X u, sum y greatest
+        r = linprog(-np.ones(q), A_ub=np.vstack([-k, .01 * np.ones((q, q)) - np.eye(q)]), b_ub=np.r_[start, np.zeros(q)], A_eq=P, b_eq=np.zeros(len(P)), bounds=[(0, None)] * q, method="highs")
+        t = linprog(np.r_[np.zeros(q), -1], A_ub=np.hstack([-k, np.ones((len(k), 1))]), b_ub=np.zeros(len(k)), A_eq=np.vstack([np.c_[P, np.zeros(len(P))], np.r_[np.ones(q), 0]]), b_eq=np.r_[np.zeros(len(P)), 1], bounds=[(.01, None)] * q + [(None, None)], method="highs")
+        print("  SET", on)
+        if t.x is not None:
+            u = t.x[:q]
+            f = k @ u
+            cross = min((float(a / -b) for a, b in zip(start, f, strict=True) if b < -1e-9), default=None)
+            print("     flattest sizes (each at least 1/100): worst K", round(-t.fun, 4), "| sizes", dict(zip(on, u.round(3).tolist(), strict=True)), "| an odd scalar turns negative at sum phi^2 =", cross and round(cross, 4), "| slope of the origin, mean mass^2", round(float(sum(x * m[pos(a)] for x, a in zip(u, on, strict=True))), 4))
+        else:
+            print("     no sizes with each at least 1/100")
+        print("     greatest sum phi^2 with no odd scalar negative, each field at least 1/100:", "no limit" if r.status == 3 else (round(-r.fun, 4), dict(zip(on, r.x.round(4).tolist(), strict=True))) if r.x is not None else r.message, flush=True)
+
+
+def st_doublets(st):
+    U, D, _ = K3.doublets(st, [])
+    return {"H_u": U, "H_d": D}
 
 
 def ladder(n, order="4", seconds="25", *wants):
@@ -385,4 +470,4 @@ def ladder(n, order="4", seconds="25", *wants):
 
 
 if __name__ == "__main__":
-    {"fields": fields, "ways": ways, "find": find, "most": most, "powers": powers, "lifts": lifts, "hunt": hunt, "ladder": ladder, "twin": K3.twin, "whole": K3.whole, "choices": K3.choices}[sys.argv[1]](*sys.argv[2:])
+    {"fields": fields, "ways": ways, "find": find, "most": most, "powers": powers, "lifts": lifts, "hunt": hunt, "danger": danger, "ladder": ladder, "twin": K3.twin, "whole": K3.whole, "choices": K3.choices}[sys.argv[1]](*sys.argv[2:])

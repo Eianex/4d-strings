@@ -1,6 +1,6 @@
 **Qué se ha construido:** el vacío de la cuerda 73 en el que su SU(3) débil pasa a la SU(2) nuestra, con D = 0 y F = 0 a la vez. Quedan SU(3) × SU(2) × U(1) y el candado SU(8), y se hacen pesados todos los Q, u y e de más.
 **Qué cambia:** *73 no acaba en exactamente nuestro contenido a nivel árbol.* Sobran, como mínimo hallado, 1 pareja d, 2 parejas L y los fermiones de las fuerzas perdidas. 73 queda como **modelo de estudio del Higgs**, no como base: sigue encendiendo antes Higgs o color que neutros (build-onetest).
-**Nuevo:** la ley de los gemelos (cada escalar repite un fermión, en las 115 cuerdas) y un Higgs ligero que nadie elige. **Comprobación:** el recuento de productos y un solo quark pesado a primer orden.
+**Nuevo:** la ley de los gemelos (cada escalar con color, fuerza débil o su U(1) repite un fermión, en las 115 cuerdas) y un Higgs ligero que nadie elige. **Comprobación:** el recuento de productos y un solo quark pesado a primer orden.
 
 # build-weakthree: ¿acaba la cuerda 73 en nuestro contenido?
 
@@ -34,7 +34,7 @@ Es la mejor de 31 direcciones miradas.
 
 Visto así, el Higgs es *el giro de A respecto de B*. Nada a nivel árbol penaliza ese giro. Y este Higgs da masa a un solo quark.
 
-**Paso 6. La ley de los gemelos.** En esta clase de cuerdas cada escalar tiene un fermión gemelo, con las mismas cargas ocultas y el mismo lugar de nacimiento:
+**Paso 6. La ley de los gemelos.** En esta clase de cuerdas cada escalar con color o fuerza débil tiene un fermión gemelo, con las mismas cargas ocultas y el mismo lugar de nacimiento:
 
 | escalar | fermión gemelo |
 |---|---|
@@ -159,6 +159,7 @@ Parejas L: 2 como mínimo, igual que la cuenta. Tres H_d sobran siempre: son los
 
 ## 6. Correcciones
 
+- **Corregido en build-twinlaw:** los singletes de SU(N), como los neutros que se encienden, no tienen gemelo: p · X = 0. El enunciado de la sección 3 y R18561 valen para p · X distinto de cero.
 - A2: son 38 campos, 14 que sienten la SU(3) débil y 24 que solo sienten la SU(2) vecina. No hay conjugados contados dos veces.
 - A3: la tercera pareja Q sí recibe masa, con productos de cuatro.
 - R18518 decía que la familia pesada es la del plano 3. Con B encendido es la del cajón 6.

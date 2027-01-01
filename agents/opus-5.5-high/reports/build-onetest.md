@@ -4,6 +4,8 @@
 2. **Qué cambia.** *Ninguna queda como base.* Las 149 tienen direcciones en las que la energía baja sin freno a nivel clásico, y lo que cae lleva carga eléctrica. En 73 se enciende antes un grupo con Higgs o color que los neutros; en 112, uno con carga eléctrica.
 3. **Nuevo:** ese resultado; que repartir las familias entre cajones no salva; que las 147 tienen la misma energía de vacío, +0,0132 M_s⁴. **Comprobación:** la regla de signos contra nueve masas exactas, y el choque K de orden doce calculado desde los dos lados.
 
+> **Nota del mismo día, de build-lifetime.** «Cae» quiere decir aquí que hay una región más baja a cuarto orden, no que el vacío dure poco. En 73 la vida está sin decidir: no hay túnel rápido con campos menores que M_s. Sigue apartada por lo que enciende primero. Las masas² de 73 y 112 están en g² M_s². Los números de parejas son cotas por exceso; las direcciones planas que caen no cambian.
+
 Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18476 a R18479 y R18520 a R18529, solo propuestas. Un autor, sin lector. Datos: `data/build_onetest.txt`. Código: `scripts/build_onetest.py` (orden seis) y `scripts/build_onetest12.py` (orden doce). *La parte A, al final, se escribió y subió antes de contar.*
 
 ## Para el propietario, por pasos
@@ -26,7 +28,7 @@ Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18476 a R18479 y R1852
 
 **Paso 6. La cuerda 73, de orden doce.** Trae los tres planos distintos y muy pocos sueltos: 64, el mínimo de las 115 de su clase. No sienten ni el color ni la fuerza débil, pero sí la carga eléctrica. Y caen: K llega a −1,375, y el límite es −0,707. Los empujan seis neutros del cajón 4.
 
-*Algo mejora:* sus sueltos empiezan con masa² alta, +0,080. Siguiendo a los neutros que ella enciende, aguantan hasta φ² = 0,21 M_s² o más. En varias de orden seis caían ya en 0,03.
+*Algo mejora:* sus sueltos empiezan con masa² alta, +0,080 g² M_s². Siguiendo a los neutros que ella enciende, aguantan hasta φ² = 0,21 M_s² o más. En varias de orden seis caían ya en 0,03.
 
 **Paso 7. ¿Qué se enciende primero?** Masa² media del grupo más negativo, por la regla de signos:
 
@@ -135,9 +137,9 @@ Mirar por qué K = −1,375 aparece solo con unos pocos neutros. Es una cuenta a
 
 ## 9. Líneas para el mapa
 
-- Cuerdas de un generador de orden seis, 147 · descartadas como base · todas caen y rompen la electricidad
-- Cuerda 73 · descartada como base tal como está · cae por los cajones 3 y 9; enciende antes Higgs o color
-- Cuerda 112 · descartada como base · cae; enciende antes campos eléctricos
+- Cuerdas de un generador de orden seis, 147 · apartadas como base · todas tienen caída; las miradas, además, por sueltos negativos, color o Higgs
+- Cuerda 73 · apartada como base · enciende antes Higgs o color; hay caída por los cajones 3 y 9, con vida sin decidir
+- Cuerda 112 · apartada como base · enciende antes campos eléctricos; también hay caída, con vida sin mirar
 - Las otras 113 de orden doce · abiertas · falta la condición a mano
 
 ## A. A mano: qué cambia en mis pruebas con un solo generador h

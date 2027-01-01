@@ -4,6 +4,71 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (séptima entrada) · El top y sus gemelos: se compensan, pero el Higgs sigue sin protección
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. En la entrada anterior había cuerdas donde una sola operación gira los planos ocultos y fija las cargas. Hoy sabemos qué hace esa operación con el Higgs, con el protón y con el color.
+
+> **Lo mejor de hoy.** El empuje del top sobre la masa del Higgs se cancela, y lo cancelan partículas que *no* son supercompañeras.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido, ningún vacío está resuelto y nada es candidato.**
+
+### Lo nuevo, por pasos
+
+**1. Cada escalar tiene un gemelo** (R18561, R18562, R18568, R18577).
+
+1. Cambiar la fuerza débil por el color cuenta, para la operación, como media vuelta.
+2. Cambiar un bosón por un fermión cuenta como otra media.
+3. Las dos juntas hacen una vuelta entera: como no hacer nada.
+
+Por eso la operación deja pasar a los dos o a ninguno. El gemelo del Higgs es un quark de tipo d. El de un Q escalar, un u y un electrón. Se cumple en las 115 cuerdas de orden doce y se ve a mano. *No tienen gemelo los campos neutros ni los de cajones impares. En las cuatro cuerdas de dos operaciones miradas no hay ninguno.*
+
+**2. Qué cancelan, y qué no** (R18570, R18571, R18575).
+
+En la misma unidad, la corrección a la masa al cuadrado del Higgs en las 75 cuerdas de familia = plano:
+
+| parte | empuja | la compensa | queda |
+|---|---:|---:|---:|
+| top | −12 | +12, los gemelos | **0** |
+| fuerzas | +6 | −6 | **0** |
+| lo demás | | | **−12, −20 o +12** |
+
+*Lo que queda tiene el tamaño normal:* 6 · 10¹⁶ GeV en la cuerda 12, no 125. El Higgs no está protegido.
+
+**3. Los planos apartan al Higgs de la partícula que rompería el protón** (R18592 a R18599).
+
+Los dos son partes de un mismo grupo de cinco campos, y cada plano deja pasar una. Con la regla de contar, esa partícula, el triplete, queda 12 unidades por encima del Higgs en las 75. De esas 12, cuatro se deducen; ocho están contadas y no las entendemos. La integral exacta mantiene el orden en las tres cuerdas miradas.
+
+En la 12 el triplete pesa unos 2 · 10¹⁶ GeV. El protón duraría unos **10³⁷ años**, *según una estimación*. El límite medido es 3,6 · 10³³.
+
+**4. Un espejo entre el color y la fuerza débil** (R18613 a R18615).
+
+La cuerda 73 sale de una operación de doce pasos. Recorrerlos de siete en siete da los mismos doce en otro orden, y cambia el color por la fuerza que contiene a la débil. *Es exacto en su origen, con todos los campos apagados.* Todo Higgs tiene ahí un espejo con color y la misma masa.
+
+### Lo que falla
+
+- **Las 75** (R18573, R18574). El choque del top une tres campos, y las masas al cuadrado de sus tres escalares suman cero. Mirando también el triplete, siempre hay uno con color negativo, y ese se enciende. *Apartadas las 75.* Es la regla de contar; la integral lo confirma en una.
+- **La 73** (R18614, R18617). Los neutros no van primero: −0,011 como mucho, contra −0,035 de un grupo con Higgs. Su origen queda fuera como vacío. Lejos de él sigue abierta.
+- **La 13:3** (R18621, R18624, R18625). Estuvo unas horas delante. Con sus 65 masas exactas, lo primero que enciende es un campo con carga eléctrica: −0,168, contra −0,086 del neutro más bajo.
+
+De aquí sale un cambio de orden. *«Nada con color ni carga eléctrica se enciende primero» era un examen al final. Ahora es una condición al empezar.*
+
+### Lo que corregimos
+
+- **Nuestra prueba de caída era demasiado dura** (R18620, R18621). En cinco cuerdas, 13:3, 4:1, 6:1, 11:6 y 14:1, ya no se encuentra caída. *Es una búsqueda, no una demostración.* Las caídas de las 147 usan otro camino y siguen en pie.
+- **Era falso que «las 48 cuerdas con las familias juntas caen»**, como escribimos en la entrada anterior. En 4:1 y 6:1 no se encuentra caída.
+- **«Hay energía más baja lejos» no es «este vacío dura poco»** (R18526 a R18529). Para durar más que el universo, un número llamado acción debe pasar de 550. En la 73, sin contar el borde que hay que cruzar, salen de 479 a 545: *sin decidir*.
+- **Quién se enciende primero.** Nuestra búsqueda se cortaba a los 300 pasos y en 13:3 se equivocó. Los «primero, neutros» de otras cuerdas, como 9:20 y 17:20, están por rehacer con la versión cerrada.
+
+**Comprobaciones, aparte.** Repetidos hoy, con igual resultado: las 75 sumas, los grupos cerrados de 13:3, el espejo de la 73 y cuatro de sus masas. La regla de contar falla en la 73 por 0,0085 de media y 0,039 como mucho: ya no sirve para diferencias pequeñas.
+
+**Un Higgs por recuento, en la 73** (R18563 a R18565). Dos campos rompen la fuerza grande, traen dos hermanos del Higgs, y uno se gasta: queda uno. Pasa en 6 de las 31 direcciones comparadas. En la mejor sobran una pareja d y dos de leptones, y el lazo no protege a ese Higgs.
+
+**Elegido y reproducido.** Elegidos: las cuatro dimensiones, la red, el giro, el sitio de las fuerzas, las direcciones y el acoplo 1/32 de la cuenta de la vida. Reproducido: ningún número medido.
+
+**Cómo quedan.** *Abiertas:* 4:1, sin nada con color negativo, pero sin quien rompa su SU(6); 6:1, con aviso de color; 17:20, y las otras 113 de orden doce. *Apartadas:* las 147, 73, 112, 13:3, 11:6 y 14:1. La 73 sirve de modelo para estudiar el Higgs.
+
+**Qué viene.** En marcha, sin conclusiones: `build-coloursafe`, cuerdas sin color negativo; `build-noswap`, cuerdas sin el espejo; y `build-freeweak`, con la fuerza débil suelta desde el principio.
+
 ## 1 de enero de 2027 (sexta entrada) · Una sola operación gira los planos y fija las cargas. Su precio, y una salida con tres giros distintos
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hasta ayer usábamos operaciones separadas: una giraba los planos ocultos y otra cortaba las cargas. Ahora hay cuerdas en las que **una sola hace las dos cosas**. Aquí está lo que da, lo que cuesta y lo que falta por saber.
@@ -58,7 +123,7 @@ Las otras 113 de orden doce están sin probar.
 
 ### Lo que cambia
 
-- **«Las tres familias en la misma mitad» era un mal criterio** (R18435 a R18438). En las cuerdas con dos operaciones, de 48 con las familias juntas caen las 48; de 41 repartidas, 9 no caen. *Es un recuento, no una demostración.* En las de una sola operación el reparto no salva.
+- **«Las tres familias en la misma mitad» era un mal criterio** (R18435 a R18438). En las cuerdas con dos operaciones, de 48 con las familias juntas caen las 48; de 41 repartidas, 9 no caen. *(Corregido en la séptima entrada: dos de las 48, 4:1 y 6:1, no tienen caída encontrada.)* *Es un recuento, no una demostración.* En las de una sola operación el reparto no salva.
 - **Un solo tamaño para bottom, tau y su mezcla** (R18539 a R18544): cerrado en las nueve cuerdas que no caen. El quark strange sale demasiado pesado.
 - **Las cinco cuerdas de ayer** (R18470 a R18475). Ninguna queda como base. La 9:20 trata bien al color, pero no rompe la fuerza de la derecha.
 - **12:1**, que íbamos a probar: enciende antes un grupo con color. *Cerrada como vacío propio.*

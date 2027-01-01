@@ -212,11 +212,100 @@ def spectrum(name, ids, ang="0"):
             elif abs(q[1:].sum()) < .01:
                 odd["odd new", *rep(R), a] += 1
         small = C()
-        for (w, dim, rs, mine, bx), n in (tab + odd).items():
+        for (w, dim, rs, _, bx), n in (tab + odd).items():
             small[w, dim, rs, bx] += n
         print("   ", what, "(one hand)")
         for key, n in sorted(small.items(), key=str):
             print("       ", *key, "| states", n, flush=True)
+
+
+def way(name, ids, ang="0"):
+    """the new force; the triangle's mass by the rule at the corner; and sizes with every charge zero for the neutral scalars that feel the force of colour"""
+    s, Q, al, new, old = gather(name, ids, ang)
+    feel = lambda p: np.abs(p @ al.T).max(1) > 1e-6
+    rep, G, big = names(s)
+    # triangle: M^2 = q / 2 g^2 phi^2 for a state of left norm q in the plane
+    st = sum((1 if k == "s" else 2 if k == "v" else -2) * (2 - x[2] @ x[2]) / 2 for k, v in new.items() for x in v)
+    print(name, ids, ang, "| triangle at the corner by the rule", round(F.U * st / 2, 4))
+    nr = np.unique(np.round([x[2] for x in new["v"]], 6), axis=0) if new["v"] else np.zeros((0, 33))
+    print("    new roots", len(nr), "norm", sorted(set(np.round((nr * nr).sum(1), 3).tolist())), "level", [round(2 / float(n), 2) for n in sorted(set(np.round((nr * nr).sum(1), 3).tolist()))], "inside", {rep(x)[1:] for x in nr})
+    p, r, sec = s.out["s"]
+    on = ~((sec[:, 0] % 3 == 0) & feel(p)) & (r[:, 6:].sum(1) > 0)
+    pr = np.linalg.pinv(al) @ al
+    L = [(x - x @ pr, int(b), "stays", i) for i, (x, b) in enumerate(zip(p, sec[:, 0], strict=True)) if on[i]] + [(x[2], x[1], "new", -1) for x in new["s"] if x[3][1:].sum() > .01]
+    L = [(x, b, w, i, rep(x)) for x, b, w, i in L]
+    neu = [q for q in L if q[4][2] == "neutral"]
+    P = np.array([q[0] for q in neu])
+    six = np.array([q[4][0] != "1" for q in neu])
+    print("    neutral scalars", len(neu), "of them in", dict(C((q[4][0], q[2]) for q in neu if q[4][0] != "1")))
+    for what, use in (("those of the origin that stay", np.array([q[2] == "stays" for q in neu])), ("all", np.ones(len(neu), bool))):
+        A, m = P[use], six[use]
+        r_ = linprog(-m.astype(float), A_eq=np.r_[A.T, np.ones((1, len(A)))], b_eq=np.r_[np.zeros(33), 1.], bounds=[(0, None)] * len(A))
+        if r_.status or -r_.fun < 1e-9:
+            print("    with", what, "| weight on the force of colour", "none: trapped")
+            continue
+        # every field that can take part
+        part = []
+        for i in range(len(A)):
+            if m[i]:
+                c = np.zeros(len(A))
+                c[i] = -1
+                z = linprog(c, A_eq=np.r_[A.T, np.ones((1, len(A)))], b_eq=np.r_[np.zeros(33), 1.], bounds=[(0, None)] * len(A))
+                if -z.fun > 1e-7:
+                    part.append(i)
+        w = A[part] @ np.linalg.pinv(G[big][1]) @ G[big][1]
+        left = [x for x in inside(s, G[big][1]) if np.abs(w @ x).max() < 1e-6]
+        print("    with", what, "| fields that feel it and can take part", len(part), "| rank broken", np.linalg.matrix_rank(w, tol=1e-6), "| roots of it left", len(left), "of which colour", sum(abs(round(float(x @ s.sel[0]))) + abs(round(float(x @ s.sel[1]))) > 0 for x in left))
+        best = None
+        rng = np.random.default_rng(0)
+        for _ in range(300):
+            c = rng.uniform(.2, 1, len(A))
+            z = linprog(c, A_eq=np.r_[A.T, [m.astype(float)]], b_eq=np.r_[np.zeros(33), 1.], bounds=[(0, None)] * len(A))
+            k = np.flatnonzero(z.x > 1e-7)
+            w = A[k] @ np.linalg.pinv(G[big][1]) @ G[big][1]
+            n = np.linalg.matrix_rank(w, tol=1e-6)
+            if best is None or (-n, len(k)) < best[0]:
+                best = (-n, len(k)), k, z.x[k]
+        _, k, x = best
+        B = A[k]
+        T = s.roots[np.abs(s.roots @ al.T).max(1) < 1e-6]
+        print("    of the whole force, roots left by the example", [(t, int(sum(np.abs(x @ np.linalg.pinv(r)).max() > 1e-6 and np.abs(x - x @ np.linalg.pinv(r) @ r).max() < 1e-6 for x in T[np.abs(T @ B.T).max(1) < 1e-6]))) for t, r, _ in G], "| products of two fields", np.round(B @ B.T, 2).tolist())
+        ch = [q for q, u in zip(neu, use, strict=True) if u]
+        print("    example, rank broken", -best[0][0], [(ch[i][4][0], ch[i][4][1], "box", ch[i][1], ch[i][2], round(float(y), 3)) for i, y in zip(k, x, strict=True)], flush=True)
+
+
+def inside(s, sm):
+    """roots of the force with simple roots sm"""
+    return s.roots[np.abs(s.roots - s.roots @ np.linalg.pinv(sm) @ sm).max(1) < 1e-6]
+
+
+def four(name, ids, ang="0"):
+    """left roots of the lattice at the corner, whatever t does to them; partners of the modulus under the new SU(2); four new fields A = 1, B = eps: two pairs of opposite charge, D = F = 0"""
+    s, Q, al, new, _ = gather(name, ids, ang)
+    off, on = [0, 12, 24, 33], planes(CORNER, np.radians(float(ang)))
+    Rs = C()
+    for g, j, R, m in rest(s, al, 0):
+        n = sum(1 for q in on[j, g, 0] if abs(q + m - 2) < 2e-3)
+        b = tuple(i for i in range(3) if np.abs(R[off[i]:off[i + 1]]).max() > 1e-6)
+        Rs[b, round(m, 3)] += n
+    print(name, "left roots of the lattice by (blocks, R^2)", {k: v for k, v in Rs.items() if v})
+    beta = np.unique(np.round([x[2] for x in new["v"]], 6), axis=0)
+    ph = [x for x in new["s"] if x[1] == 0 and x[3][1:].sum() > .01]
+    print("    new fields of box 0: (plane of the right label, R . beta / beta^2, R^2)", sorted(C((int(np.argmax(np.abs(x[3][1:]))) + 1, round(float(x[2] @ beta[0] / (beta[0] @ beta[0])), 2), round(float(x[2] @ x[2]), 2)) for x in ph).items()))
+    rep, G, big = names(s)
+    f = [(x[2], rep(x[2])) for x in new["s"] if x[1] == 6 and x[3][1:].sum() > .01]
+    f = [(R, r[0]) for R, r in f if r[0] in ("15", "15b") and r[2] == "neutral"]
+    b = lambda R: round(float(R @ beta[0] / (beta[0] @ beta[0])), 2)
+    print("    neutral pieces: (kind, charge under the new SU(2))", [(k, b(R)) for R, k in f])
+    for i, j in itertools.combinations([q for q in range(len(f)) if f[q][1] == "15"], 2):
+        op = [next((q for q in range(len(f)) if np.abs(f[q][0] + f[e][0]).max() < 1e-4), None) for e in (i, j)]
+        if None in op or b(f[i][0]) == b(f[j][0]):
+            continue
+        W = np.array([f[q][0] for q in (i, j, *op)])
+        d = [round(float((x - y) @ (x - y)), 2) for x, y in itertools.combinations(W, 2)]
+        T = s.roots[np.abs(s.roots @ al.T).max(1) < 1e-6]
+        keep = T[np.abs(T @ W.T).max(1) < 1e-6]
+        print("    four fields", [(f[q][1], b(f[q][0])) for q in (i, j, *op)], "sum of charges", round(float(np.abs(W.sum(0)).max()), 6), "| norms of the differences", d, "| rank broken", np.linalg.matrix_rank(W, tol=1e-6), "| roots left", [(t, w, int(sum(np.abs(x - x @ np.linalg.pinv(r) @ r).max() < 1e-6 for x in keep))) for t, r, w in G], flush=True)
 
 
 if __name__ == "__main__":

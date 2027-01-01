@@ -1,0 +1,81 @@
+# build_corner.py, outputs (report build-corner.md)
+## spectrum T61
+T61:0 88,89,90 test at the origin, boxes of the states with momentum in the plane: here {'s': {0: 32, 6: 16}, 'f': {0: 20, 6: 16}, 'v': {0: 4}} | spectrum {'s': {0: 34, 6: 16}, 'f': {0: 20, 6: 16}, 'v': {0: 2}} plus roots 2
+    new at the corner 0 {'s': {0: 12, 6: 272}, 'f': {0: 4, 6: 128}, 'v': {0: 2}}
+    bosons - fermions: origin -48 corner -8 | roots lost 2
+    forces ['A1@3', 'A1@3', 'A1@1', 'A5@1', 'A7@2'] colour in A5
+    scalars (one hand)
+        new 1  6 | states 8
+        new 1 A1@3 0 | states 6
+        new 1 A1@3 6 | states 20
+        new 15 A1@3 6 | states 30
+        new 15b A1@3 6 | states 30
+        new 6 A1@3+A1@1 6 | states 24
+        new 6b A1@3+A1@1 6 | states 24
+        odd 1 A1@1+A7@2 1 | states 32
+        odd 1 A1@1+A7@2 11 | states 32
+        stays 1  0 | states 3
+        stays 1  2 | states 5
+        stays 1  4 | states 18
+        stays 1  6 | states 2
+        stays 1 A1@3 2 | states 12
+        stays 1 A1@3 4 | states 28
+        stays 1 A1@3 6 | states 2
+        stays 1 A1@3+A1@3 4 | states 12
+        stays 1 A7@2 0 | states 28
+        stays 1 A7@2 4 | states 56
+        stays 15b  0 | states 15
+        stays 15b  4 | states 15
+        stays 15b  6 | states 15
+        stays 6 A1@1 0 | states 12
+        stays 6 A1@1 2 | states 24
+        stays 6 A1@1 4 | states 12
+        stays 6 A1@1 6 | states 12
+        stays 6b A1@1 0 | states 12
+        stays 6b A1@1 4 | states 12
+    left-handed fermions (one hand)
+        new 1  6 | states 8
+        new 1 A1@3 0 | states 4
+        new 1 A1@3 6 | states 12
+        new 15 A1@3 6 | states 30
+        new 15b A1@3 6 | states 30
+        new 6 A1@3+A1@1 6 | states 24
+        new 6b A1@3+A1@1 6 | states 24
+        stays 1  0 | states 5
+        stays 1  10 | states 5
+        stays 1  6 | states 2
+        stays 1  8 | states 17
+        stays 1 A1@1+A7@2 1 | states 32
+        stays 1 A1@3 10 | states 12
+        stays 1 A1@3 8 | states 28
+        stays 1 A1@3+A1@3 0 | states 4
+        stays 1 A1@3+A1@3 10 | states 4
+        stays 1 A1@3+A1@3 8 | states 12
+        stays 1 A7@2 0 | states 98
+        stays 1 A7@2 8 | states 56
+        stays 15  0 | states 15
+        stays 15  10 | states 30
+        stays 15  6 | states 15
+        stays 15  8 | states 15
+        stays 15b  0 | states 15
+        stays 15b  8 | states 15
+        stays 20 A1@1 0 | states 40
+        stays 6b A1@1 0 | states 12
+        stays 6b A1@1 6 | states 12
+        stays 6b A1@1 8 | states 12
+## four T61
+T61:0 left roots of the lattice by (blocks, R^2) {((0,), np.float64(2.0)): 240, ((1,), np.float64(2.0)): 240, ((2,), np.float64(2.0)): 12, ((2,), np.float64(0.667)): 18}
+    new fields of box 0: (plane of the right label, R . beta / beta^2, R^2) [((1, -0.5, 0.67), 1), ((1, 0.5, 0.67), 1), ((2, -0.5, 0.67), 1), ((2, 0.5, 0.67), 1), ((3, -1.0, 0.67), 1), ((3, 1.0, 0.67), 1)]
+    neutral pieces: (kind, charge under the new SU(2)) [('15', 0.5), ('15b', 0.5), ('15', 0.5), ('15b', 0.5), ('15', -0.5), ('15b', -0.5), ('15', -0.5), ('15b', -0.5)]
+    four fields [('15', 0.5), ('15', -0.5), ('15b', -0.5), ('15b', 0.5)] sum of charges 0.0 | norms of the differences [0.67, 6.67, 6.0, 6.0, 6.67, 0.67] | rank broken 2 | roots left [('A1', 3, 2), ('A1', 3, 0), ('A1', 1, 2), ('A5', 1, 14), ('A7', 2, 56)]
+    four fields [('15', 0.5), ('15', -0.5), ('15b', -0.5), ('15b', 0.5)] sum of charges 0.0 | norms of the differences [2.67, 6.67, 4.0, 4.0, 6.67, 2.67] | rank broken 2 | roots left [('A1', 3, 2), ('A1', 3, 0), ('A1', 1, 2), ('A5', 1, 6), ('A7', 2, 56)]
+    four fields [('15', 0.5), ('15', -0.5), ('15b', -0.5), ('15b', 0.5)] sum of charges 0.0 | norms of the differences [2.67, 6.67, 4.0, 4.0, 6.67, 2.67] | rank broken 2 | roots left [('A1', 3, 2), ('A1', 3, 0), ('A1', 1, 2), ('A5', 1, 6), ('A7', 2, 56)]
+    four fields [('15', 0.5), ('15', -0.5), ('15b', -0.5), ('15b', 0.5)] sum of charges 0.0 | norms of the differences [0.67, 6.67, 6.0, 6.0, 6.67, 0.67] | rank broken 2 | roots left [('A1', 3, 2), ('A1', 3, 0), ('A1', 1, 2), ('A5', 1, 14), ('A7', 2, 56)]
+## way
+T61:0 88,89,90 0 | triangle at the corner by the rule 0.0169
+    new roots 2 norm [0.667] level [3.0] inside {('A1@3', 'neutral')}
+    neutral scalars 130 of them in {('15b', 'stays'): 6, ('15', 'new'): 4, ('15b', 'new'): 4}
+    with those of the origin that stay | weight on the force of colour none: trapped
+    with all | fields that feel it and can take part 14 | rank broken 2 | roots of it left 6 of which colour 6
+    of the whole force, roots left by the example [('A1', 2), ('A1', 0), ('A1', 2), ('A5', 6), ('A7', 56)] | products of two fields [[1.67, -1.33, -0.67, 0.33], [-1.33, 1.67, 0.33, -0.67], [-0.67, 0.33, 1.67, -1.33], [0.33, -0.67, -1.33, 1.67]]
+    example, rank broken 2 [('15b', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15', 'A1@3', 'box', 6, 'new', 0.25), ('15b', 'A1@3', 'box', 6, 'new', 0.25)]

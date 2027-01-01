@@ -92,14 +92,14 @@ Los 6 son el mismo conjunto visto de tres maneras, con dos o tres campos que rom
 
 | Condición | Primer cálculo de fuerzas menor que 1 | Lista completa |
 |---|---:|---:|
-| conjuntos | 89 | @ALL0 |
-| 1. nueve masas con un Higgs que da top | 89 | @ALL1 |
-| 2. pareja para el νᶜ del top | 55 | @ALL2 |
-| 3. para las tres familias | 33 | @ALL3 |
-| 4. los d ligeros son de Fᶜ | 6 | @ALL4 |
+| conjuntos | 89 | 2623 |
+| 1. nueve masas con un Higgs que da top | 89 | 2558 |
+| 2. pareja para el νᶜ del top | 55 | 1223 |
+| 3. para las tres familias | 33 | 260 |
+| 4. los d ligeros son de Fᶜ | 6 | 233 |
 
-- *Azar.* La condición 4 sola la pasan 18 de 89. Si 3 y 4 fueran independientes quedarían 33 · 18 ÷ 89 = 6,7. Quedan 6.
-- **No chocan entre sí.** La que obliga a pagar es la de los quarks nuevos: las fuerzas piden n6 de 3 o más (build-point20).
+- **En la lista completa quedan 233, pero 227 tienen un primer fallo de 3,3 o más.** Los otros 6 son los nuestros, con 0,35. *El choque está entre las fuerzas y todo lo demás, no entre los neutrinos y las masas.*
+- *Azar.* En los 89, la condición 4 sola la pasan 18 de 89. Si 3 y 4 fueran independientes quedarían 33 · 18 ÷ 89 = 6,7. Quedan 6.
 - El punto limpio de 35 campos de build-pot20 falla en la 1 y en la 2. Solo un up pesa sin v, y su neutrino mayor sale de 9 · 10⁴ a 10⁹ eV. `numerical`, ya en build-nu20 §5.
 
 ## 4. De 37 a 30 campos: D = F = 0

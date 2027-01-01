@@ -16,6 +16,7 @@ import sys
 
 import numpy as np
 from build_pot20 import ONE, Full
+from scipy.optimize import linprog
 
 C = collections.Counter
 
@@ -776,8 +777,8 @@ def cross(k, *what):
             print("   eights", l, "fields", [int(i) for i in G], "| diagonal", np.diag(M).real.round(4).tolist(), "| off-diagonal, largest", np.abs(M - np.diag(np.diag(M))).max().round(4), "| hermitian to", f"{np.abs(M - M.conj().T).max():.0e}", "other limit", f"{np.abs(M - M2).max():.0e}", "| k", e.round(4).tolist(), "sum k^2", round(float((e**2).sum()), 4), flush=True)
 
 
-def safe(k, path, out, least=".004", steps="150"):
-    """among the zeros of D and F on the fields of PATH (sum u = 1, every u above LEAST): the one whose lightest eight is heaviest"""
+def safe(k, path, out, least=".004", steps="150", cheap="0"):
+    """among the zeros of D and F on the fields of PATH (sum u = 1, every u above LEAST): the one whose lightest eight is heaviest; CHEAP = 1: the one of least one-loop slope with no negative eight; 2: without looking at the eights"""
     Q = Four(k)
     V = Q.V
     p = V.p
@@ -811,7 +812,8 @@ def safe(k, path, out, least=".004", steps="150"):
     def val(y):
         y = y / np.linalg.norm(y)
         u = y[:n]**2 + y[n:]**2
-        return np.linalg.eigvalsh(mat(y))[0] - 20 * np.maximum(lo - u, 0).sum()
+        e = np.linalg.eigvalsh(mat(y))[0]
+        return (-float(V.mu[a] @ u) - (3 * max(0., -e) if int(cheap) == 1 else 0) if int(cheap) else e) - 20 * np.maximum(lo - u, 0).sum()
     for run in range(4):
         y = x if run == 0 else Z.sharp(x + .05 * rng.normal(size=2 * n))
         y, h = y / np.linalg.norm(y), .05
@@ -836,5 +838,175 @@ def safe(k, path, out, least=".004", steps="150"):
     pickle.dump(dict(z, phi=best[:n] + 1j * best[n:]), open(out, "wb"))
 
 
+def shape():
+    """V / g^2 = mu t + g^2 t^2 / (64 pi^2) [B ln(g^2 t) + S + B c]: where it is least, for the numbers of beta and cross; c = heavy states (0.22 if they count as a cut at tau2 = 1)"""
+    eight = lambda k: (32 * sum(x**2 for x in k), 32 * sum(x**2 * np.log(abs(x)) for x in k))
+    data = {"six fields": (.0012, 3.8889, -.0223, (-.0761, -.0761, .0761, .0761)), "35 fields, even": (.0216, 2.8097, -2.7995, (-.0568, -.0008, .0316, .0735)), "35 fields, eights positive": (.0250, 3.0274, -3.1280, (.0169, .0169, .0416, .0496))}
+    t = np.geomspace(1e-4, 200, 200001)
+    for nm, (mu0, B0, S0, k) in data.items():
+        b, s = eight(k)
+        B, S = B0 + b, S0 + s
+        neg = min(k)
+        print(nm, "| B", round(B, 2), "S / B", round(S / B, 2), "| eight turns negative at sum |phi|^2 =", round(.088 / -neg, 2) if neg < 0 else "never")
+        for mu in ((.0007, .0012, .0017) if mu0 == .0012 else (mu0,)):
+            for c in (-1, 0, .22, 1):
+                V = mu * t + .37 * t**2 / 64 / np.pi**2 * (B * np.log(.37 * t) + S + B * c)
+                d = np.flatnonzero(np.diff(np.sign(np.diff(V))) > 0)
+                i = d[-1] + 1 if len(d) else 0
+                print("   mu", mu, "c", c, "| minimum at t =", round(float(t[i]), 2) if i else "0 only", "V / g^2 there", f"{V[i]:.1e}" if i else "", "| mean field x", round(.9 * float(np.sqrt(t[i] / (6 if "six" in nm else 35))), 2) if i else "")
+
+
+def start(k, fields, breakers, out, tries="30"):
+    """zero of D and F on a list of fields, every one on; then the most even one"""
+    V = Full(k)
+    on, br = ([int(i) for i in z.split(",")] for z in (fields, breakers))
+    Z, rng, best, kinds = Zero(V, [V.at[i] for i in on]), np.random.default_rng(1), None, C()
+    n = Z.n
+    for _ in range(int(tries)):
+        x = rng.normal(size=2 * n) / np.sqrt(2 * n)
+        for _it in range(60):
+            r = np.r_[Z.eq(x), x @ x - 1]
+            if np.abs(r).max() < 1e-14:
+                break
+            d = np.linalg.lstsq(np.vstack([Z.jac(x), 2 * x]), -r, rcond=1e-8)[0]
+            x = x + d * min(1, .3 / np.abs(d).max())
+        u = x[:n]**2 + x[n:]**2
+        ok = np.abs(r).max() < 1e-11
+        kinds["zero" if ok else "none", int((u > 1e-4).sum())] += 1
+        if ok and (best is None or u.min() > (best[:n]**2 + best[n:]**2).min()):
+            best = x
+    print("searches", dict(kinds), flush=True)
+    y = even(Z, best, 150)
+    u = y[:n]**2 + y[n:]**2
+    print("most even zero", f"{np.abs(Z.eq(y)).max():.1e}", "real dimension, gauge orbit", *Z.dimension(y)[:2], "| u from", u.min().round(4), "to", u.max().round(4), "| mean mu", V.mu[Z.a].mean().round(4), "slope", round(float(V.mu[Z.a] @ u / u.sum()), 4))
+    print("   mu of each", {i: round(float(V.mu[V.at[i]]), 4) for i in on})
+    pickle.dump(dict(fields=on, breakers=br, kind=(), phi=(y[:n] + 1j * y[n:]) / np.linalg.norm(y)), open(out, "wb"))
+
+
+def coloured(k, path, sizes="5,20"):
+    """masses^2 (units g^2 M_s^2) of our charged scalars with the fields of PATH on at sum |phi|^2 = T: one-loop mass at the empty point + tree + shift of D and F that the one-loop forces cause (the flat part of those forces is left aside)"""
+    V = Full(k)
+    z = pickle.load(open(path, "rb"))
+    n = len(V.F)
+    f = np.zeros(n, complex)
+    f[[V.at[i] for i in z["fields"]]] = z["phi"]
+    V.use = 0 * V.mu
+    w, X = np.linalg.eigh(V.hessian(f))
+    F = np.r_[(V.mu * f).real, (V.mu * f).imag]
+    hard = w > 1e-7
+    c = X.T @ F
+    d = -X[:, hard] @ (c[hard] / w[hard])
+    flat = X[:, ~hard] @ c[~hard]
+    d = d[:n] + 1j * d[n:]
+    print("massive directions", int(hard.sum()), "least k", w[hard].min().round(4), "| size of the one-loop force", np.linalg.norm(F).round(4), "its flat part", np.linalg.norm(flat).round(4), "mean slope", round(float(V.mu @ np.abs(f)**2), 4))
+    lab = V.P @ V.g.all.T
+    hi = (lab > -1e-6).all(1)
+    names = [V.name(i) for i in range(n)]
+    for t in map(float, sizes.split(",")):
+        h = np.sqrt(t) * f + d / np.sqrt(t)
+        D = np.abs(h)**2 @ V.P / 2
+        for nm in sorted({names[i] for i in np.flatnonzero(hi)} - {"(1,1,1)"}):
+            G = [i for i in np.flatnonzero(hi) if names[i] == nm]
+            if not G or np.abs(lab[G]).max() < 1e-6:
+                continue
+            V.use = V.mu
+            # the same charges may sit in conjugate fields of the other weight: take the block of G with all fields it mixes with
+            K = np.zeros((2 * n, 2 * len(G)))
+            for a, i in enumerate(G):
+                for s, e in ((0, 1e-4), (1, 1e-4j)):
+                    u = np.zeros(n, complex)
+                    u[i] = e
+                    g = (V.value(h + u, True)[1] - V.value(h - u, True)[1]) / 2e-4
+                    K[:, a + s * len(G)] = np.r_[g.real, g.imag]
+            mix = sorted({int(q % n) for q in np.flatnonzero(np.abs(K).max(1) > 1e-7)} | set(G))
+            B = np.zeros((2 * len(mix), 2 * len(mix)))
+            for a, i in enumerate(mix):
+                for s, e in ((0, 1e-4), (1, 1e-4j)):
+                    u = np.zeros(n, complex)
+                    u[i] = e
+                    g = (V.value(h + u, True)[1] - V.value(h - u, True)[1]) / 2e-4
+                    B[:, a + s * len(mix)] = np.r_[g[mix].real, g[mix].imag]
+            V.use = 0 * V.mu
+            e, Y = np.linalg.eigh((B + B.T) / 2)
+            own = [(round(float(e[q]), 4), int(V.F[mix[int(np.argmax(Y[:len(mix), q]**2 + Y[len(mix):, q]**2))]])) for q in range(0, len(e), 2)]
+            print("   T", t, nm, "fields", [(int(V.F[i]), round(float(V.mu[i]), 4), round(float(V.P[i] @ D), 4)) for i in G], "(number, one loop, D shift) | masses^2 (value, main field)", own[:10], flush=True)
+
+
+def colour(k, path, out, paired="", steps="80", starts="4"):
+    """is there a D shift, and a zero of D and F on the fields of PATH that causes it, with no coloured field of negative mass^2?  Coloured fields without mass from products of three; the breaker of the right-handed force may be negative; PAIRED: fields that longer products join (build_pot20.py held)"""
+    V = Full(k)
+    V.use = 0 * V.mu
+    z = pickle.load(open(path, "rb"))
+    n0 = len(V.F)
+    names = np.array([V.name(i) for i in range(n0)])
+    hi = (V.P @ V.g.all.T > -1e-6).all(1)
+    a = [V.at[i] for i in z["fields"]]
+    Z = Zero(V, a)
+    n = Z.n
+    f = np.zeros(n0, complex)
+    f[a] = z["phi"]
+    w = np.abs(f) > 1e-9
+    heavy = {i for t in V.three for i, j, l in itertools.permutations(t) if w[j] and not w[i] and not w[l]}     # joined at tree level
+    X = [i for i in np.flatnonzero(hi) if names[i] in ("(4,2,1)", "(4b,2,1)", "(6,1,1)", "(4,1,2)", "(4b,1,2)") and i not in heavy and str(int(V.F[i])) not in paired.split(",")]
+    print("coloured fields without mass at tree level", [(int(V.F[i]), str(names[i]), round(float(V.mu[i]), 4)) for i in X])
+
+    def lp(X):
+        m = len(X)
+        r = linprog(np.r_[np.zeros(33), -1], A_ub=np.c_[-V.P[X], np.ones(m)], b_ub=V.mu[X], A_eq=np.c_[V.g.all, np.zeros(len(V.g.all))], b_eq=np.zeros(len(V.g.all)), bounds=[(None, None)] * 33 + [(None, 1)], method="highs")
+        return None if r.x is None else round(-r.fun, 4), [int(V.F[i]) for i, c in zip(X, r.ineqlin.marginals, strict=True) if c < -1e-9] if r.x is not None else []
+    no_right = [i for i in X if names[i] not in ("(4,1,2)", "(4b,1,2)")]
+    left = [i for i in X if names[i] in ("(4,2,1)", "(4b,2,1)")]
+    for nm, S in (("all coloured", X), ("without those that may break the right-handed force", no_right), ("(4,2,1) and its mirror", left)):
+        print("   best least mass^2 over every D shift that leaves our forces alone,", nm, *lp(S))
+
+    for s in itertools.combinations(no_right, 3):
+        if np.abs(V.P[list(s)].sum(0)).max() < 1e-9 or np.abs(np.linalg.lstsq(V.g.all.T, V.P[list(s)].sum(0), rcond=None)[0] @ V.g.all - V.P[list(s)].sum(0)).max() < 1e-9:
+            print("   three whose charges outside our forces add up to zero", [int(V.F[i]) for i in s], "sum of masses^2", round(float(V.mu[list(s)].sum()), 4))
+
+    def shift(y):
+        """D = sum p u / 2 that answers the one-loop forces at the zero y (sum u = 1)"""
+        J = Z.jac(y)
+        c = 2 * np.r_[V.mu[a] * y[:n], V.mu[a] * y[n:]]
+        J = J * weight[:, None]
+        r = -.5 * np.linalg.lstsq(J.T, c, rcond=1e-7)[0]
+        return r[:Z.Q.shape[1]] @ basis
+
+    # D in Zero.eq are u @ Q along orthonormal combinations of the charges: V = 1/4 |u P|^2, weight 1; products: F weight 1, roots 1/sqrt2
+    _u, s, vt = np.linalg.svd(V.P[a], full_matrices=False)
+    basis = vt[s > 1e-9]
+    m0 = len(Z.eq(np.ones(2 * n)))
+    nq, nr = Z.Q.shape[1], 2 * len(Z.E)
+    weight = np.r_[np.ones(nq), np.ones(m0 - nq - nr), np.full(nr, 1 / np.sqrt(2))]
+    who = no_right
+    mass = lambda y: V.mu[who] + V.P[who] @ shift(y)
+    x = np.r_[z["phi"].real, z["phi"].imag]
+    print("start: masses^2", {int(V.F[i]): round(float(v), 4) for i, v in zip(who, mass(x), strict=True)}, flush=True)
+    rng, best = np.random.default_rng(6), None
+
+    def val(y):
+        y = y / np.linalg.norm(y)
+        return mass(y).min() - 5 * np.maximum(.002 - y[:n]**2 - y[n:]**2, 0).sum()
+    for run in range(int(starts)):
+        y = x if run == 0 else Z.sharp(x + .1 * rng.normal(size=2 * n))
+        y, h = y / np.linalg.norm(y), .05
+        for _ in range(int(steps)):
+            s, Vt = np.linalg.svd(np.vstack([Z.jac(y), 2 * y]))[1:]
+            d = (rng.normal(size=(len(Vt) - (s > 1e-7).sum())) @ Vt[(s > 1e-7).sum():])
+            d /= np.linalg.norm(d)
+            for c in (h, -h, h / 4, -h / 4):
+                q = Z.sharp(y + c * d, 6)
+                q = q / np.linalg.norm(q)
+                if np.abs(Z.eq(q)).max() < 1e-11 and val(q) > val(y):
+                    y, h = q, min(abs(c) * 2, .2)
+                    break
+            else:
+                h = max(h / 1.5, 1e-3)
+        u = y[:n]**2 + y[n:]**2
+        print("   run", run, "least coloured mass^2", round(float(mass(y).min()), 4), {int(V.F[i]): round(float(v), 4) for i, v in zip(who, mass(y), strict=True)}, "| u from", u.min().round(4), "slope", round(float(V.mu[a] @ u), 4), flush=True)
+        if best is None or val(y) > val(best):
+            best = y
+            pickle.dump(dict(z, phi=best[:n] + 1j * best[n:]), open(out, "wb"))
+
+
 if __name__ == "__main__":
-    dict(space=space, quartic=quartic, real=real, beta=beta, eights=eights, cross=cross, safe=safe)[sys.argv[1]](*sys.argv[2:])
+    dict(space=space, quartic=quartic, real=real, beta=beta, eights=eights, cross=cross, safe=safe, shape=shape, start=start, coloured=coloured, colour=colour)[sys.argv[1]](*sys.argv[2:])

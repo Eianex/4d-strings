@@ -3,6 +3,12 @@
 
 right            : massless right-moving states of the division by turned sector
 count CLOCK      : the clean strings of build-nolock: massless scalars of the division in each (goes on where it stopped)
+who ONLY CLOCK   : lock, right-handed force, blind half charges and the charges of those scalars
+flipped PATH     : the same count for the flipped strings of build-onesix (needs build_onesix.py on the path)
+mirror KINDS SEEDS WALL LAM TRIES EIGHT : fall of 9:0 with its two SU(2) exchanged
+bound K:NUM ...  : pairs that fall alone and least sum of K phi^2 over D = F = 0 directions, closed integer programme
+ours K:NUM ...   : families, pairs, forces with free masses, signs of the scalars
+bound and ours need build_choose.py (branch build-nosusytop, 853d67b8) on the path
 """
 import collections
 import pickle
@@ -200,6 +206,100 @@ def mirror(kinds="neutral,(4,2,1),(4b,2,1)", seeds="0", wall="0.3", lam="1", tri
         m = masses(O, f, c, free)
         print("    lowest masses^2 of the rest", m[0], "| together", m[1], m[2], f"{time.time() - t0:.0f} s", flush=True)
         pickle.dump((f, c, v), open(f"local/quiet_mirror_{sd}_{len(free)}_{eight}.pkl", "wb"))
+
+
+def bound(*names):
+    """for every multiplet of the division, least sum K u over the neutral fields with D = 0 and sum u = 1: strict lower limit without F, and closed search (mixed integer program) with no two fields of one product of three; cancellations between products are not covered.  Needs build_choose.py (branch build-nosusytop)"""
+    from build_choose import Rule, place, quartic
+    from scipy.optimize import Bounds, LinearConstraint, linprog, milp
+    from scipy.sparse.csgraph import connected_components
+    for nm in names:
+        t0 = time.time()
+        s, pl = place(*nm.split(":"))
+        Q = Rule(s)
+        comp = connected_components(Q.root)[1]
+        ch = np.round(2 * Q.p @ pl.S.T).astype(int)
+        r8 = next(r for x, r, w in s.G if x == "A7" and w == 2)
+        N = np.flatnonzero((ch == 0).all(1) & (np.abs(Q.p @ r8.T).max(1) < 1e-6) & (Q.hand == 6))
+        low, k0, ex, closed, alone = [], [], C(), [], 0
+        n = len(N)
+        I, J = np.nonzero(np.triu(Q.N[np.ix_(N, N)] > 0, 1))
+        ban = np.zeros((len(I), 2 * n))
+        ban[np.arange(len(I)), n + I] = ban[np.arange(len(I)), n + J] = 1
+        cons = [LinearConstraint(np.hstack([np.vstack([Q.p[N].T, np.ones(n)]), np.zeros((34, n))]), np.r_[np.zeros(33), 1] - 1e-9, np.r_[np.zeros(33), 1] + 1e-9), LinearConstraint(np.hstack([np.eye(n), -np.eye(n)]), -np.inf, 0), LinearConstraint(ban, -np.inf, 1)]
+        for c in sorted({comp[i] for i in np.flatnonzero(Q.hand == 0)}):
+            v = np.flatnonzero(comp == c)
+            if comp[Q.conj[v[0]]] < c:
+                continue
+            K = Q.contact(v[0], N)
+            alone += sum(int((Q.contact(i, N) < -(2 * max(quartic(Q, v), 0))**.5 - 1e-6).sum()) for i in (v if len(v) <= 2 else v[[0, -1]]))
+            E = K - Q.p[N] @ Q.p[v[0]] / 2
+            ex.update(E.round(3).tolist())
+            r = linprog(K, A_eq=np.vstack([Q.p[N].T, np.ones(len(N))]), b_eq=np.r_[np.zeros(33), 1], method="highs")
+            low.append(round(float(r.fun), 4) + 0.)
+            if r.fun < -1e-6:
+                z = milp(np.r_[K, np.zeros(n)], constraints=cons, integrality=np.r_[np.zeros(n), np.ones(n)], bounds=Bounds(0, 1), options=dict(time_limit=20))
+                closed.append((z.status, None if z.x is None else round(float(z.fun), 4) + 0., round(float(z.mip_dual_bound), 4) + 0. if z.mip_dual_bound is not None else None))
+            k0.append(round(float(K.min()), 3))
+        print(nm, "neutral", len(N), "multiplets", len(low), "| pairs that fall alone", alone, "| lower limits of sum K u:", sorted(C(low).items()), "| with F (0 = closed, value, limit):", sorted(C(closed).items(), key=str), "| least K", sorted(C(k0).items()), "| K - p.p/2, values", sorted(ex.items()), round(time.time() - t0), "s", flush=True)
+
+
+def miss(n, mr=None):
+    """one loop, k_Y = 5/3: least largest difference in 1 / alpha at 3e17 GeV with every pair of free mass between 1 TeV and there.  n: (colour dimension, weak dimension, 6 |Y|) -> number of pairs.  Breaking of SU(4) x SU(2)_R at the string scale"""
+    from scipy.optimize import linprog
+    T = {1: 0, 3: .5, 6: 2.5, 8: 3}
+    sp = [(k, v) for k, v in sorted(n.items()) if v and k != (1, 1, 0)]
+    b = np.array([[4 / 3 * (y / 6)**2 * c * w * .6, 4 / 3 * c * {1: 0, 2: .5, 3: 2}[w], 4 / 3 * T[c] * w] for (c, w, y), _ in sp]).T
+    top = 5.27e17 * .6
+    up = np.array([.6 * 127.95 * (1 - .2312), 127.95 * .2312, 1 / .118]) - np.array([41 / 10, -19 / 6, -7]) * np.log(top / 91.19) / 2 / np.pi
+    lg = np.log(top / 1e3) / 2 / np.pi
+    k = len(sp)
+    A = np.vstack([np.c_[-b, -np.ones(3), -np.ones(3)], np.c_[b, np.ones(3), -np.ones(3)]])
+    r = linprog(np.r_[np.zeros(k + 1), 1.], A_ub=A, b_ub=np.r_[-up, up], bounds=[(0, v * lg) for _, v in sp] + [(4, None), (0, None)], method="highs")
+    return round(float(r.fun), 3), round(float(r.x[k]), 1), {q: round(float(x / lg), 2) for (q, _), x in zip(sp, r.x, strict=False) if x > 1e-6}
+
+
+def ours(*names):
+    """content under our forces, the pairs, the miss with free masses (all pairs; without the pairs that carry SU(8)), breakers and lowest scalars by the sign rule of build_choose"""
+    from build_choose import Rule, place
+    from scipy.sparse.csgraph import connected_components
+    for nm in names:
+        s, pl = place(*nm.split(":"))
+        g = Gate(pl, 2).order()
+        H = g.H
+        a, b, x, c = pl.S
+        col = (2 * a + b) / 3, (a + 2 * b) / 3
+        y = x - (x @ a) * col[0] - (x @ b) * col[1] - (x @ c) * c / 2
+
+        def see(P, a=a, b=b, c=c, y=y, H=H):
+            l = np.round(P @ np.array([a, b, c]).T).astype(int)
+            up = (l >= 0).all(1)
+            d = {(0, 0): 1, (1, 0): 3, (0, 1): -3, (1, 1): 8, (2, 0): 6, (0, 2): -6}
+            return [(d[tuple(v[:2].tolist())], int(v[2]) + 1, round(6 * float(q @ y)) + 0, bool(np.abs(H @ q).max() > 1e-6)) for v, q in zip(l[up], P[up], strict=True)]
+        n = C(see(pl.f))
+        pairs, blind = C(), C()
+        for (d, w, q, e), v in n.items():
+            k = (-d if abs(d) in (3, 6) else d, w, -q, e)
+            m = min(v, n[k]) / (1 if k != (d, w, q, e) else 2)
+            if k > (d, w, q, e) or k == (d, w, q, e):
+                pairs[abs(d), w, abs(q)] += m
+                blind[abs(d), w, abs(q)] += 0 if e else m
+        left = {k: v - n.get((-k[0] if abs(k[0]) in (3, 6) else k[0], k[1], -k[2], k[3]), 0) for k, v in n.items()}
+        print(nm, "k_Y", round(2 * float(y @ y), 4), "| net fermions (colour, weak, 6Y, with SU(8))", {k: v for k, v in sorted(left.items()) if v > 0}, "| pairs", dict(pairs), "| of them without SU(8)", {k: v for k, v in blind.items() if v})
+        print("    miss, 1 / alpha, pairs at work: all", miss(pairs), "| without SU(8)", miss(blind))
+        Q = Rule(s)
+        comp = connected_components(Q.root)[1]
+        rows = []
+        for q in sorted({comp[i] for i in range(len(Q.p)) if Q.hand[i] in (0, 6)}):
+            v = np.flatnonzero(comp == q)
+            if Q.hand[v[0]] == 0 and comp[Q.conj[v[0]]] < q:
+                continue
+            hi = v[(Q.p[v] @ g.all.T > -1e-6).all(1)][0]
+            name = g.name(tuple(np.round(g.all @ Q.p[hi]).astype(int).tolist()))
+            rows.append((round(float(Q.mass(v[0])[0]), 4), name, "ordinary" if Q.hand[v[0]] else "division", round(float(Q.p[hi] @ Q.p[Q.hand == 6].sum(0)), 1)))
+        for z in sorted(rows):
+            if z[1] != "(1,1,1;1)":
+                print("     ", z)
 
 
 if __name__ == "__main__":

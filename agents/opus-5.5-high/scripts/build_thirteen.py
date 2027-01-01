@@ -5,7 +5,7 @@ Exact masses first: build_loop20.py masses 13 3.  Needs build_noright.py (branch
 run MODULE ORDER K:NUM ... : an order of build_noright, build_eleven or build_whofirst read at the place of build_noright (three families, lock, no right-handed force)
 mesh K NUM N1            : masses on two meshes side by side
 close K:NUM SECONDS KINDS : steepest group of each kind, closed
-group K:NUM I,J,.. SIZE    : full potential along one group, and what it breaks
+group K:NUM I,J,.. SIZE    : full potential along one group, and what it leaves
 after K:NUM               : the points of the descent
 exact K:NUM              : exact against rule, division multiplets, negative fields by charge
 """
@@ -92,7 +92,7 @@ def close(nm="13:3", limit="50", which="anything,colour,electric,weak,neutral"):
 
 
 def group(nm="13:3", on="107,224,248,246", size=".2"):
-    """full fourth-order potential along one group with equal shares; what each field is; what the group breaks; products of three of its fields with one neutral"""
+    """full fourth-order potential along one group with equal shares; what each field is; generators the group leaves untouched; products of three of its fields with one neutral"""
     place()
     from build_eleven import labels
     from build_noright import kind, load
@@ -111,7 +111,7 @@ def group(nm="13:3", on="107,224,248,246", size=".2"):
     for i in v:
         print("   field", int(Q.conj[V.F][i]), kind(V.S[i], V.hid[i]), "colour weights", V.S[i][:2].tolist(), "weak", int(V.S[i][3]), "6Y", round(6 * float(V.P[i] @ hyp), 3), "mass^2", round(float(V.mu[i]), 4), "| with a neutral field and a third one:", sorted({(kind(V.S[q], V.hid[q])) for t in V.three if i in t for p in t for q in t if p != i and q != i and p != q and V.neutral[p]}))
     lf = left(V, labels(V), v, np.ones(len(v)) * x / len(v))
-    print("   generators broken", {k: f"{p}/{q}" for k, (p, q) in lf.items()})
+    print("   generators untouched", {k: f"{p}/{q}" for k, (p, q) in lf.items()})
 
 
 def after(nm="13:3", charged="107", sizes="0.05,0.2,0.4"):

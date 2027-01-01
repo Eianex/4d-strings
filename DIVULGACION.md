@@ -73,6 +73,8 @@ Aquí t es la suma de los seis cuadrados. ¿Cuándo llega a cero?
 
 Como 0,24 es menor que 0,58, *esto pasa antes de que llegue el freno*. La partícula se enciende y rompe la fuerza débil a unos 10¹⁷ GeV. En nuestro mundo se rompe a 246 GeV, cientos de billones de veces menos. **El vacío que la cuerda elige sola no es nuestro mundo**, hasta donde lo hemos seguido. Falta ver dónde acaba.
 
+*Corrección de última hora:* un cálculo que acaba de cerrar, y que contaremos en la próxima entrega, dice que el freno del apartado 3 solo actúa si esa partícula se queda apagada. Al encenderse, la energía sigue bajando y el freno ya no la para.
+
 ### 5. N30, con los tamaños de verdad
 
 Ayer N30 juntaba las fuerzas y daba neutrinos ligeros, con los 30 campos del mismo tamaño. Pero un vacío pide que cada uno tenga el suyo. Al ponerlos quedan 19 tamaños libres, y los datos que miramos son unos 15.
@@ -108,7 +110,7 @@ Se queda corta al menos mil millones de veces. Hace falta una energía positiva 
 - *Dar el paso de dos y el de tres juntos, un paso de orden seis.* Esperábamos una carga nueva. No la hay: el tres elige una que ya estaba.
 - *Dejar el color y la fuerza débil unidos un poco más*, en una sola fuerza llamada SU(5). Salen 13 cuerdas con tres familias y sin supercompañeras. Una sigue abierta. Por sus cargas se cierran seis.
 
-Ahora seguimos a la cuerda 9:0 hacia abajo, con los seis campos y la partícula del apartado 4 encendidos a la vez, para ver dónde se para.
+Lo siguiente es contar ese último cálculo y buscar de dónde sale el segundo escalón de las masas de los quarks, el del charm.
 
 Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
 

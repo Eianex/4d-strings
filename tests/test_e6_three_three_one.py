@@ -13359,7 +13359,7 @@ def test_r18335_r18419_integration_119() -> None:
     data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
     phi, six, n30, hold, three = (
         (data / f"build_{name}.txt").read_text(encoding="utf-8")
-        for name in ("phi4", "onesix", "n30", "hold", "three")
+        for name in ("phi4", "onesix", "n30", "hold", "tristep")
     )
 
     def part(whole: str, first: str, last: str | None = None) -> str:

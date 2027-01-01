@@ -11766,7 +11766,7 @@ Informes `build-nu20`, `build-pot20`, `build-nine`, `build-point20` y `build-sis
 
 ## 682. Para qué sirve el tres; los seis campos que 9:0 enciende sola; N30 con tamaños de verdad; quién sujeta g (R18335 a R18419)
 
-Informes `build-three`, `build-phi4`, `build-hold`, `build-n30` y `build-onesix`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. La ley sigue congelada.* Unidades y fallo, como en la sección 680.
+Informes `build-tristep`, `build-phi4`, `build-hold`, `build-n30` y `build-onesix`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. La ley sigue congelada.* Unidades y fallo, como en la sección 680.
 
 **1. El paso de orden tres ata carga y color** (R18410 a R18417, R18419). Regla u del punto, con (3u)² módulo 6. Sumar r ÷ 3 con r raíz del grupo que queda añade 2 (`symbolic`). N30 da 4; con T = u + 2T₃R ÷ 3 da 0, y T es el vector de un paso de la cuerda.
 
@@ -11789,6 +11789,8 @@ Informes `build-three`, `build-phi4`, `build-hold`, `build-n30` y `build-onesix`
 - Ningún producto de 3, 4 ni 5 campos los frena; ocho de 6, sí. Un lazo contra ese producto: φ = 0,55 M_s.
 - *Cuarto orden:* B = 5,47 − 4,78 + 2,64 = +3,3. Empuja hacia fuera. **El número que vale es φ = 0,58 a 0,74 M_s** (`heuristic`; coeficiente del producto igual a uno).
 - La parte de μ lineal en la carga sigue a la suma de cargas de los *escalares* ÷ 48π², con signo contrario a la de los fermiones. Coseno 0,95 y 0,93; tamaño, al 2 y al 10 por ciento, sin ajustar. Dos cuerdas: no es un teorema.
+
+- **Corrección de `build-own`** (por integrar en la 120): ese freno vale solo con los dobletes de la división congelados. Con ellos sueltos la energía ya baja a nivel árbol, hasta el tamaño de la cuerda, donde la fórmula acaba.
 
 **3. Antes del freno cae un doblete débil** (R18337 a R18339). Matriz 4 × 4 completa de los (1,2,1;8), a nivel árbol: k = −0,246, −0,087, +0,072 y +0,095. Con 0,088 g² M_s² de un lazo, t = 0,088 ÷ 0,246 = 0,36, o sea φ = 0,24 M_s.
 
@@ -11844,7 +11846,7 @@ El 99, curado. El 446 no, y en N30 el 617 tampoco. Las cargas de 99, 446 y 477 s
 
 ## Siguiente paso
 
-**Lo primero.** El vacío propio de 9:0 (sección 682, puntos 2 y 3). *Pregunta exacta:* con los seis campos y los cuatro dobletes (1,2,1;8) 264, 280, 296 y 312 encendidos a la vez, D y F incluidas, ¿dónde se para la energía, y qué queda de la fuerza débil y del color? En marcha y sin conclusiones aquí: `build-own` (eso mismo), `build-step4` (el segundo escalón de las masas) y `build-choose` (el signo del lazo en otras cuerdas); en espera, `build-onelaw`. *Base:* 9:0, sin ningún punto candidato. *Abiertos:* N30, P28, 11:0 y S0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* los 35 campos de 9:0 y las seis SU(5) cerradas. *Sin calcular:* el segundo lazo; la masa del 446 más allá del primer orden. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** El vacío propio de 9:0 (sección 682, puntos 2 y 3). *Pregunta exacta:* con los seis campos y los cuatro dobletes (1,2,1;8) 264, 280, 296 y 312 encendidos a la vez, D y F incluidas, ¿dónde se para la energía, y qué queda de la fuerza débil y del color? Lo responde `build-own`, cerrado al abrir esta entrega y por integrar en la 120. En marcha y sin conclusiones aquí: `build-step4` (el segundo escalón de las masas) y `build-choose` (el signo del lazo en otras cuerdas); en espera, `build-onelaw`. *Base:* 9:0, sin ningún punto candidato. *Abiertos:* N30, P28, 11:0 y S0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* los 35 campos de 9:0 y las seis SU(5) cerradas. *Sin calcular:* el segundo lazo; la masa del 446 más allá del primer orden. La ley no se toca salvo que un error cambie algo que usamos.
 
 Anteriores (1 de enero de 2027, segunda entrada): **Lo primero.** El campo 99 de N30. *Pregunta exacta:* ¿qué masa al cuadrado de un lazo tiene el (4,2,1) 99 de 9:0 con los 30 campos de N30 encendidos en su cero de D y F, con S y los que rompen? Con el cálculo de `build-phi4`. Si sale negativa, el color se rompe y N30 cae. *Segundo, si es positiva:* las nueve masas con los valores de verdad de los 30 campos en lugar de un x común. *Tercero:* la matriz 2 × 2 de masas de cada pareja de ochos, con el término cruzado. En marcha y sin conclusiones aquí: `build-phi4` y `build-onesix`. *Candidato y base:* N30 de 9:0. *Abiertos:* P28 y 11:0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* 10:0 con 42, 9:0 con 35, N46c, 19:5, 19:6, 10:19 y 9:18. *Sin mirar:* SU(5) y SO(10) volteadas. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 682: 99 queda curado, +0,006; las nueve masas con tamaños de verdad fallan; la matriz de los ochos es 4 × 4 y tiene un −0,25.)*
 

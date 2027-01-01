@@ -51,6 +51,8 @@ Al crecer, esos seis arrastran a una partícula con fuerza débil. Su masa al cu
 
 Eso ocurre antes del freno. Entonces la fuerza débil se rompe a unos 10¹⁷ GeV, y debería ser a 246. *El vacío que 9:0 elige sola no es nuestro mundo, hasta donde lo hemos seguido.* Falta mirar dónde acaba con ese doblete encendido.
 
+*Corrección de última hora, de `build-own`, que se integra en la próxima entrega:* el freno del punto 2 vale solo con esos dobletes congelados. Si se sueltan, la energía de 9:0 ya baja a primer orden, sin el freno, hasta donde la fórmula deja de valer.
+
 Hay puntos donde el doblete está a salvo. Todos los que hemos encontrado cuestan energía.
 
 **4. N30 con los tamaños de verdad** (R18370 a R18375, R18340).
@@ -92,7 +94,7 @@ La energía de la SU(8) oculta se queda **nueve órdenes de magnitud corta**, o 
 
 **Cómo quedan.** 9:0, *base, hoy sin ningún punto candidato*. N30, P28, 11:0 y S0, *abiertos*. D20 con 23 campos y N32, *en reserva*. Los 35 campos de 9:0 y seis cuerdas SU(5), *apartados*.
 
-**Qué viene.** Seguir a 9:0 hacia abajo con los seis campos y el doblete encendidos a la vez, y ver dónde para. En marcha, sin conclusiones: `build-own` (eso mismo), `build-step4` (el segundo escalón de las masas) y `build-choose` (otras cuerdas).
+**Qué viene.** Integrar `build-own`, que ya ha seguido a 9:0 hacia abajo. En marcha, sin conclusiones: `build-step4` (el segundo escalón de las masas) y `build-choose` (otras cuerdas).
 
 ## 1 de enero de 2027 (segunda entrada) · Un punto de la cuerda 9:0 junta las fuerzas y da neutrinos ligeros; fallan las masas de los quarks
 

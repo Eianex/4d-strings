@@ -39,3 +39,11 @@ El espejo existe si hay un giro de la red que lleve t a z · t. Ese giro fija t�
 - *Higgs, color o electricidad primero*: X < N − 0,003, con el nombre de lo que lleve X.
 
 Cuento también cuántas cuerdas he mirado y con qué herramienta.
+
+## A bis. Dos correcciones, escritas antes de las masas exactas
+
+**B1. Un espejo no mata por sí solo.** En build-exact73 dije que el empate entre el Higgs y su gemelo con color descarta el origen. Mal razonado. Si se rompe una de las dos SU(3) y queda la otra, *la que queda es la que llamamos color*: los dos vacíos del empate son el mismo con los nombres cambiados. Lo que descarta el origen de la 73 es otra cosa, que también estaba medida: el primer grupo rompe la SU(2) débil a la escala de la cuerda, y los neutros van detrás. El veredicto sigue; la razón cambia.
+
+**B2. Hay otro espejo: izquierda y derecha.** La tabla de A3 pone SO(10) → SU(4) × SU(2) × SU(2) sin espejo entre color y débil. Es cierto, pero ahí z cambia *las dos SU(2)*: la débil por la derecha. El recuento lo da en 68 sitios.
+
+**B3. Criterio corregido.** La imagen en el espejo del grupo neutro no es un rival: es el mismo vacío. En las cuerdas con espejo, X debe llevar al menos un quinto de su peso en campos cargados para *las dos* lecturas. Todo lo demás de A5 queda igual.

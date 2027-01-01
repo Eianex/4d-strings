@@ -3,8 +3,15 @@
 
 Needs the lists quiet_0..8.npy of build_freeweak.py and data/build_freeweak_strings.txt (as strings.txt) in the folder RA (default local/readall).
 clean SECONDS        : survivors without tachyon or gravitino, with the fingerprint of the spectrum
+rest SECONDS         : the same without hidden SU(2)s in Y, for what read has left; writes all.pkl
 read SECONDS         : one string of each spectrum: every SU(3) x SU(2) with net three doublets, every Y with three exact families, way out, lock
 who SECONDS MIXES    : for the readings that pass: the first group by the rule, by chance, and the twins without the trace
+verdict              : conditions on them
+final                : odd scalars and lone charged scalars of those with the neutral group first
+one LABEL WHICH      : everything about one reading
+exact LABEL IDS SECONDS [NX..] : exact masses of chosen scalars
+settle LABEL WHICH   : first group with all the exact masses
+join K PAIRS G       : do the forces meet
 tally FILE           : counts
 known                : the same for the eight strings of build-freeweak (control)
 """
@@ -230,7 +237,7 @@ def out_of(s, a, b, c, Y, F, hold, P, every):
     return len(odd), locks, best
 
 
-def reading(z, clock=5., quick=False):
+def reading(z, clock=5., quick=False, plain=False):
     """every reading of one string"""
     s = W.Gen(FW.vb(z), 12, W.engine("twelve")).spectrum()
     f, sc = s.out["f"], s.out["s"]
@@ -256,7 +263,7 @@ def reading(z, clock=5., quick=False):
             a, b, c = -a, -b, -c
             K = classes(P0, a, b, c)
         ans = []
-        for one in [None, *(i for i, x in enumerate(F) if i not in hold and len(x) == 2)]:   # Y with a part in at most one hidden SU(2)
+        for one in [None] if plain else [None, *(i for i, x in enumerate(F) if i not in hold and len(x) == 2)]:   # Y with a part in at most one hidden SU(2)
             fix = [a, b, c, *(r for i, x in enumerate(F) if i not in hold and i != one for r in x)]
             q = np.linalg.svd(np.array(fix), full_matrices=False)
             q = q[2][q[1] > 1e-6]
@@ -312,6 +319,24 @@ def labels80():
         if l[0] != "#":
             out[int(l.split(" |")[0])] = tuple(int(x) for x in re.findall(r"\d+", re.search(r"\| labels (\([^|]*\))", l)[1].replace("np.int64", "")))
     return out
+
+
+def rest(seconds="100", clock="20"):
+    """after read and read ... 1: the spectra that are left and have a way out, with Y outside the hidden SU(2)s only (fast); joined with read.pkl in all.pkl"""
+    t0 = time.time()
+    Q, D = (pickle.load(open(DIR + f, "rb")) for f in ("quick.pkl", "read.pkl"))
+    f = DIR + "plain.pkl"
+    P = pickle.load(open(f, "rb")) if os.path.exists(f) else {}
+    todo = [h for h, (_, (_, n, _, _)) in Q.items() if any(k[0] == "net three" and k[2] == "way out" for k in n) and h not in D]
+    for h in todo:
+        if h in P:
+            continue
+        if time.time() - t0 > float(seconds):
+            break
+        P[h] = Q[h][0], reading(Q[h][0], clock=float(clock), plain=True)
+    pickle.dump(P, open(f, "wb"))
+    pickle.dump({**Q, **P, **D}, open(DIR + "all.pkl", "wb"))
+    print("with a way out and not read", len(todo), "done", len(P), "cut", sum(bool(x[1][3]) for x in P.values()), round(time.time() - t0), "s", flush=True)
 
 
 def read(seconds="100", quick=""):
@@ -385,15 +410,15 @@ def twins(s, Q, a, b, c, Y):
     one = np.array([0] * 6 + [6] * 3)
     for kind, w, q in (("Q", (1, 0, 1), 1 / 6), ("u", (0, 1, 0), -2 / 3), ("d", (0, 1, 0), 1 / 3), ("L", (0, 0, 1), -1 / 2), ("e", (0, 0, 0), 1)):
         for j in np.flatnonzero((l == w).all(1) & (np.abs(y - q) < 1e-4)):
-            i = at.get((tuple(off(f[0][j])), tuple((f[1][j] + one).tolist())), [])
-            out[kind].append((int(f[2][j, 0]), sorted(rest(k) for k in i)))
+            i = at.get((tuple(off(-f[0][j])), tuple((one - f[1][j]).tolist())), [])
+            out[kind].append((int(f[2][j, 0]), [float(v) for v in sorted({rest(k) for k in i})]))
     return {k: sorted(v) for k, v in out.items()}
 
 
 def who(seconds="100", mixes="3"):
     """for every reading that passes: who goes first by the rule, the same with the masses dealt at random among the multiplets, and the twins without the trace"""
     t0, f = time.time(), DIR + "who.pkl"
-    D = pickle.load(open(DIR + "read.pkl", "rb"))
+    D = pickle.load(open(DIR + "all.pkl", "rb"))
     F = pickle.load(open(f, "rb")) if os.path.exists(f) else {}
     todo = [(h, z, x) for h, (z, (_, _, res, _)) in D.items() for x in res if x["out"] is not None and x["out"][0]]
     have = None
@@ -423,6 +448,156 @@ def who(seconds="100", mixes="3"):
         w = F[k]
         print(z, k[1:5], "| first", *(None if q is None else (round(q[0], 4), round(q[1], 4)) for q in r), "| neutral first", w["clean"], "| dealt", chance, "| odd", w["odd"], "|", round(time.time() - t0), "s", flush=True)
     print("readings", len(todo), "done", len(F))
+
+
+def third(tw):
+    """the greatest value that the worst twin of the worst of three light fields can have, by kind (d left out: its twins are Higgses)"""
+    out = {}
+    for k in "QuLe":
+        v = sorted((min(x) if x else 99. for _, x in tw.get(k, [])), reverse=True)
+        out[k] = v[2] if len(v) > 2 else None
+    return out
+
+
+def verdict():
+    """readings that pass, with the conditions 4 (first group) and 5 (twins without the trace)"""
+    F, n = pickle.load(open(DIR + "who.pkl", "rb")), C()
+    S = collections.defaultdict(list)
+    for k, w in F.items():
+        v = third(w["twins"])
+        low = min(x for x in v.values() if x is not None)
+        r = w["first"]
+        gap = None if r[1] is None or r[2] is None else round(r[2][0] - r[1][0], 4)
+        S[k[0]].append((low, gap))
+        n["readings"] += 1
+        n["neutral first by the rule", w["clean"]] += 1
+        n["twins without the trace", "positive" if low > 0 else "-4 to 0" if low >= -4 else "below -4"] += 1
+        n["both", bool(w["clean"] and low >= -4)] += 1
+        for c in w["chance"]:
+            n["dealt at random, neutral first", c] += 1
+        if w["clean"] or low >= -4:
+            print(w["z"], *k[1:5], "| fields of the way out", w["x"]["out"][3], "| first", *(None if q is None else round(q[0], 4) for q in r), "| charged minus neutral", gap, "| twins, third best", v, "| odd", w["odd"], "| Q born in", [b for b, _ in w["twins"]["Q"]])
+    print("spectra", len(S), "with one reading neutral first", sum(any(g is not None and g > 0 for _, g in v) for v in S.values()), "with twins >= 0", sum(any(x >= 0 for x, _ in v) for v in S.values()))
+    for a, b in sorted(n.items(), key=str):
+        print("   ", b, a)
+
+
+def final(every=""):
+    """readings with the neutral group first (EVERY = all): odd scalars by what they feel of ours, and the ordinary charged scalars without a partner of the opposite charges (no product can marry them): number, and the greatest value without the trace that the worst of those left can have"""
+    from build_coloursafe import Pairs, four
+    F, n = pickle.load(open(DIR + "who.pkl", "rb")), C()
+    for k, w in F.items():
+        if not (w["clean"] or every):
+            continue
+        x = w["x"]
+        s, Q, m, _ = rule(w["z"])
+        X, Pa = np.array([x["a"], x["b"], x["c"]]), Pairs(s.out["f"])
+        l = np.c_[np.round(Q.p @ X.T), np.round(Q.p @ x["Y"], 3)] + 0.
+        odd = sorted({(round(float(m[i]), 4), "neutral" if not l[i].any() else "ours") for i in np.flatnonzero(Q.hand == 0)})
+        at = collections.defaultdict(list)
+        for i in np.flatnonzero(Q.hand == 6):                               # one weight of each multiplet of ours
+            v = l[i]
+            if v.any() and tuple(v[:3]) in {(0, 0, 0), (0, 0, 1), (1, 0, 0), (0, 1, 0), (1, 0, 1), (0, 1, 1)}:
+                f = four(Q, None, int(i), Pa)
+                at[tuple(v.tolist())].append(round(float(f[0] + f[1] + f[3]), 1))
+        net = {}
+        for v, a in at.items():
+            b = at.get((v[1], v[0], v[2], -v[3] + 0.), [])
+            q = len(a) - len(b)
+            if q > 0:
+                net[v] = q, sorted(a, reverse=True)[q - 1]
+        low = min((y for v, (_, y) in net.items() if v[2] == 0 or v[:2] != (0., 0.)), default=99)   # lone weak doublets are Higgses
+        n["neutral first" if w["clean"] else "not", "odd scalar of ours negative" if any(y < 0 and q == "ours" for y, q in odd) else "no odd of ours negative", "net scalars", "positive" if low > 0 else "-4 to 0" if low >= -4 else "below -4"] += 1
+        print(w["z"], *k[1:5], "| odd, lowest", odd[:3], "lowest of ours", next((y for y in odd if y[1] == "ours"), None), "| scalars without partner (colour, colour, weak, Y): (number, value)", net, flush=True)
+    for a, b in sorted(n.items()):
+        print("   ", b, *a)
+
+
+def one(label, which="0"):
+    """everything about one reading: content, extra pairs, products of first order of Q u H and Q d H, the two groups field by field"""
+    z = tuple(int(x) for x in label.split(","))
+    F = [w for w in pickle.load(open(DIR + "who.pkl", "rb")).values() if w["z"] == z]
+    w = F[int(which)]
+    x = w["x"]
+    s, Q, m, comp = rule(z)
+    X = np.array([x["a"], x["b"], x["c"]])
+    f = s.out["f"]
+    lab = lambda p: np.c_[np.round(p @ X.T), np.round(p @ x["Y"], 3)] + 0.
+    lf, lb = lab(-f[0]), lab(Q.p)
+    print(z, "forces", [(a, b) for a, _, b in s.G], x["place"], "k_Y", x["kY"], "fractional", x["odd"], "lock", x["out"][1], "Y by parts of each force", [round(float(np.abs(r @ x["Y"]).max()), 2) for _, r, _ in s.G])
+    top = lambda l: (l[:3] >= 0).all()
+    c = C(tuple(v.tolist()) for v in lf if top(v))
+    print("  left-handed fermions (colour, colour, weak, Y): number", {k: v for k, v in sorted(c.items()) if any(k[:3]) or k[3]})
+    key = lambda a, b: tuple(np.round(72 * a).astype(int).tolist()) + tuple(b.tolist())
+    at = collections.defaultdict(list)
+    for i in np.flatnonzero(Q.hand == 6):
+        at[key(Q.p[i], Q.r[i])].append(int(i))
+    one_ = np.array([0] * 6 + [6] * 3)
+    fz = one_ - f[1]
+    good = f[1][:, 6:].sum(1) == 6
+    print("  fermions of ordinary fields", int(good.sum()), "of", len(f[0]))
+    pick = lambda w_, y: np.flatnonzero((lf == [*w_, y]).all(1))
+    for nm, q, u in (("Q u H", ((1, 0, 1), .167), ((-1, 0, 0), -.667)), ("Q d H", ((1, 0, 1), .167), ((-1, 0, 0), .333)), ("L e H", ((0, 0, 1), -.5), ((0, 0, 0), 1.))):
+        got = []
+        for i in pick(*q):
+            for j in pick(*u):
+                for h in at.get(key(f[0][i] + f[0][j], 12 * np.r_[np.zeros(6, int), 1, 1, 1] - fz[i] - fz[j]), []):
+                    got.append(((int(i), int(f[2][i, 0])), (int(j), int(f[2][j, 0])), (h, int(Q.sec[h][0]), round(float(m[h]), 4))))
+        print("  ", nm, "(number, box), (number, box), (scalar, box, mass^2 by the rule)", got)
+    for nm, g in zip(("first", "best neutral", "best charged"), w["first"], strict=True):
+        print("  ", nm, round(g[0], 4), [(int(i), int(min(comp[i], comp[Q.conj[i]])), "box", int(Q.sec[i][0]), lb[i].tolist(), round(float(v), 3), round(float(m[i]), 4)) for i, v in zip(g[2], g[3], strict=True)])
+
+
+def exact(label, ids, seconds="100", *grid):
+    """exact one-loop masses (program of build_exact24.py) of chosen scalars of one string; GRID = nx ny NX NY tail as there"""
+    import build_exact24 as X24
+    z = tuple(int(x) for x in label.split(","))
+
+    def get(_):
+        s = W.Gen(FW.vb(z), 12, W.engine("twelve")).spectrum()
+        s.raw = list(s.G)
+        return s
+    X24.get = get
+    kw = dict(zip(("nx", "ny", "NX", "NY", "tail"), grid, strict=False))
+    X24.exact("n" + label.replace(",", "_"), ids, seconds, **kw)
+
+
+def settle(label, which="0"):
+    """the first group again with the exact masses of every scalar (after exact LABEL all), for one reading; lone charged scalars and odd scalars exact"""
+    import re
+    z = tuple(int(x) for x in label.split(","))
+    w = [w for w in pickle.load(open(DIR + "who.pkl", "rb")).values() if w["z"] == z][int(which)]
+    x = w["x"]
+    s, Q, m, comp = rule(z)
+    e, got = m.copy(), np.zeros(len(m), bool)
+    for ln in open(DIR + "exact24_n" + label.replace(",", "_") + ".txt"):
+        i, v = re.match(r"\S+ (\d+) box \d+ \| exact (\S+)", ln).groups()
+        v_ = (comp == comp[int(i)]) | (comp == comp[Q.conj[int(i)]])
+        e[v_], got[v_] = float(v), True
+    print("exact", int(got.sum()), "of", len(m), "| exact - rule, root mean square", round(float(np.sqrt(((e - m)[got]**2).mean())), 4), "largest", round(float(np.abs(e - m)[got].max()), 4))
+    l = np.c_[np.round(Q.p @ np.array([x["a"], x["b"], x["c"]]).T), np.round(Q.p @ x["Y"], 3)] + 0.
+    feel = l.any(1)
+    for nm, far, need in (("anything", ~got, None), ("neutral", feel | ~got, None), ("charged", ~got, feel)):
+        g = group_of(Q, e, far, need, limit=25.)
+        print("  ", nm, "value", round(g[0], 5), "bound", round(g[1], 5), [(int(i), "box", int(Q.sec[i][0]), l[i].tolist(), round(float(v), 3), round(float(e[i]), 4)) for i, v in zip(g[2], g[3], strict=True)])
+    for nm, h in (("odd", 0), ("ordinary", 6)):
+        kinds = collections.defaultdict(set)
+        for i in np.flatnonzero((Q.hand == h) & got):
+            kinds["neutral" if not feel[i] else "colour" if l[i][:2].any() else "weak" if l[i][2] else "electric"].add(round(float(e[i]), 4))
+        print("  ", nm, {k: sorted(v)[:6] for k, v in kinds.items()})
+
+
+def join(k="3", pairs="1,1,11,8,9", g=".7"):
+    """one loop: do the forces meet at 5.27e17 g GeV with PAIRS of (Q, u, d, L, e) whose masses are free above 1 TeV, for k_Y = K; least mismatch of 1/alpha and the share of the range used"""
+    from scipy.optimize import linprog
+    k, n, top = float(k), [int(x) for x in pairs.split(",")], 5.27e17 * float(g)
+    up = np.array([127.95 * (1 - .2312), 127.95 * .2312, 1 / .118]) - np.array([41 / 6, -19 / 6, -7]) * np.log(top / 91.19) / 2 / np.pi
+    up[0] /= k
+    lg, r = np.log(top / 1e3) / 2 / np.pi, 4 / 3
+    b = np.array([[6 / 36 / k, 1.5, 1], [3 * 4 / 9 / k, 0, .5], [3 / 9 / k, 0, .5], [2 / 4 / k, .5, 0], [1 / k, 0, 0]]).T * r
+    m = len(n)
+    s = linprog(np.r_[np.zeros(m + 1), 1], A_ub=np.vstack([np.c_[-b, -np.ones(3), -np.ones(3)], np.c_[b, np.ones(3), -np.ones(3)]]), b_ub=np.r_[-up, up], bounds=[(0, x * lg) for x in n] + [(1, None), (0, None)], method="highs")
+    print("k_Y", k, "1/alpha of Y, 2, 3 with our particles only", np.round(up, 1).tolist(), "| pairs of Q, u, d, L, e", n, "| least mismatch +-", round(float(s.fun), 2), "at 1/alpha", round(float(s.x[m]), 1), "| pairs x share of the range", np.round(s.x[:m] / lg, 2).tolist())
 
 
 def tally(name="read.pkl", show="40"):

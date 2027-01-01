@@ -4,6 +4,64 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (novena entrada) · Por qué el top salía con el strange, y una cuerda que ordena bien las familias pesadas
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Teníamos ocho cuerdas nuevas con solo nuestras fuerzas a la vista. Faltaban dos respuestas: qué se enciende primero en cada una, y cómo salen sus familias.
+
+> **Lo mejor de hoy.** Ya sabemos por qué el top acababa emparejado con el strange, y qué hace falta para que vaya con el bottom. Una cuerda de las ocho, N34, lo cumple.
+
+*No es un universo:* la dirección la elegimos nosotros y no es estable. Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido, ningún vacío está resuelto y nada es candidato.**
+
+### Lo nuevo, por pasos
+
+**1. La regla de las familias cruzadas** (R18694, R18695; *deducida a mano*).
+
+1. En estas cuerdas, cada Higgs que da masa a los quarks de abajo tiene un *gemelo*: un quark d.
+2. Para que el quark doble del top tenga su bottom, una pareja «Higgs y gemelo» pone el quark, y *otra distinta* pone el Higgs.
+3. Las dos parejas tienen que quedar ligeras.
+
+Si una de las dos se vuelve pesada, el top pierde su bottom y se queda con el strange. Eso pasó en N24, la cuerda de trabajo de ayer. Y allí no se arregla: dejar ligeras las dos parejas quita la masa al charm (R18696; *comprobado por código*).
+
+**2. N34: cada quark con su pareja** (R18697, R18698; *comprobado por código*). Es la única de las ocho que puede. Con once campos neutros encendidos de un tamaño común e:
+
+| | tercera familia | segunda | primera |
+|---|---:|---:|---:|
+| arriba | top 1 | charm e | 0 |
+| abajo | bottom 1 | strange e | 0 |
+
+El top va con el bottom y el charm con el strange. La segunda familia queda un escalón por debajo. *Son potencias de e, no masas.* Con ese Higgs el tau sale a orden e y falta el muon.
+
+**3. Por qué N34 no es un vacío** (R18711 a R18714). La masa al cuadrado de un escalar suma cuatro piezas. Si el total es negativo, el campo se enciende solo.
+
+- *Una pieza se compensa.* La traza de las cargas la absorben los campos encendidos. Con eso mejora mucho el gemelo con color del top, que nos asustaba. Aún está sin decidir.
+- *Las otras tres no.* El gemelo eléctrico del quark doble del charm empieza en −0,048. Con el mejor reajuste posible de todas las cargas sube a −0,023, *y ahí se queda*. Encendido, daría masa al fotón.
+
+De aquí sale una condición para la próxima cuerda que se comprueba sin integrales: fuerzas + productos + cajones impares > 0 para el gemelo de cada fermión ligero (R18741; *argumento físico*).
+
+N34 queda **apartada como vacío y guardada como modelo** del orden de las familias.
+
+**4. Un Higgs ligero trae compañía** (R18666; *deducido a mano, contado en tres cuerdas*). Los campos neutros no distinguen al Higgs de su gemelo con color. En N24: 8 − 7 = 1 Higgs ligero, y 8 − 7 = 1 pareja ligera de quarks d nuevos. Es así al nivel más sencillo. Si su masa estuviera al alcance de un acelerador, sería una partícula que buscar. *No la hemos calculado:* las correcciones siguientes sí distinguen a los gemelos.
+
+**5. Quién se enciende primero, con masas exactas** (R18605 a R18609, R18680). *Ninguna de las ocho pasa* en la lectura que teníamos. N24 falla por poco: −0,0205 un grupo con color y fuerza débil, −0,0178 el mejor neutro. Queda **en reserva**.
+
+En N8 pasa algo distinto. El primer grupo rompe el color donde lo habíamos puesto, pero deja entera otra fuerza, una SU(6) que llamábamos oculta. *Dentro hay tres familias exactas*, con la hipercarga de siempre y ninguna carga fraccionaria en 456 fermiones y 676 escalares. **N8 queda abierta con esa lectura.** El precio: color y fuerza débil siguen juntos dentro de esa fuerza, y los campos que hemos encontrado para romperla la dejan en SU(5). N5 y N6 se comportan igual y quedan en reserva.
+
+**6. La lección de 15:2** (R18700 a R18706). Cae sin romper nuestras fuerzas, pero su Higgs no lo nota: −0,10 antes y −0,10 después. No comparte ningún producto con lo que cae. Se enciende a la escala de la cuerda, y el W pesaría casi como ella. Además, lo que debía dejar libre el color se aleja al caer. **Apartada.** También 19:5, donde cae el color, y 13:4, esta solo por la regla aproximada. Son tres de las 108 miradas.
+
+**7. La cuerda 70** (R18693). Su color está a salvo porque está encerrado en una fuerza mayor. Los tres campos que podrían romperla tiran hacia el mismo lado, y no pueden equilibrarse. **Apartada.**
+
+### Lo que corregimos
+
+- **Un programa puede perder soluciones sin avisar.** Es el que busca qué cargas quedan después de caer. Sus «no queda ninguna» están *en comprobación*: cuatro registros de la entrada anterior llevan el aviso.
+- **La regla de contar falla hacia los dos lados** en los campos neutros, no solo hacia uno.
+- **La dirección de N34 sí empieza sola** para algunos repartos, con masas exactas. Con la regla parecía que no.
+
+**Cuánto hemos elegido.** La red, el giro, las cuatro dimensiones y los filtros. En N34, además, los once campos y los dos Higgs. En N8, cuál de las fuerzas es la nuestra. Reproducido: ningún número medido.
+
+**Cómo quedan.** *Abiertas:* N8, 6:1 y 17:20. *En reserva:* N24, N5, N6 y 1:0. *Apartadas:* N34 (modelo), N0, N26, N30, 15:2, 19:5, 13:4 y 70.
+
+**Qué viene.** En marcha, sin conclusiones: `build-sixsplit`, una segunda operación que parta la SU(6) de N8; `build-stopfall`, si algo frena la caída; y `build-higgslift`, cuerdas cuyo Higgs sí note lo que cae.
+
 ## 1 de enero de 2027 (octava entrada) · Ocho cuerdas con tres planos distintos y solo nuestras fuerzas
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Nos faltaba juntar dos virtudes que hasta hoy vivían en cuerdas distintas: que los tres planos ocultos giren de manera diferente, para que el top no tenga un gemelo, y que a la vista queden solo nuestras tres fuerzas.

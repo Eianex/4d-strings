@@ -1,0 +1,450 @@
+=== content
+STRING 15:2 | forces [('4c', 12), ('A7', 56), ('A3', 12), ('L', 2), ('R', 2)] | first group -0.07467 [(49, -0.1206), (143, 0.0054), (180, -0.1206), (220, -0.0628)] | k_Y 1.667
+ordinary scalars
+    4 x singlet | mass^2 -0.1206 exact | states 1 neutral 1 | sector (0, 0, 0)  
+    4 x singlet | mass^2 -0.1206 exact | states 1 neutral 1 | sector (2, 0, 0)  
+    1 x L:2 R:2 | mass^2 -0.1018 exact | states 4 neutral 0 | sector (0, 0, 0)  
+    1 x L:2 R:2 | mass^2 -0.1018 exact | states 4 neutral 0 | sector (2, 0, 0)  
+    1 x A3:6 | mass^2 -0.0628 exact | states 6 neutral 6 | sector (2, 0, 0)  
+    4 x singlet | mass^2 -0.0237 exact | states 1 neutral 1 | sector (1, 0, 0)  
+    2 x L:2 R:2 | mass^2 -0.007 rule | states 4 neutral 0 | sector (2, 0, 0)  
+    1 x A3:6 | mass^2 0.0054 exact | states 6 neutral 6 | sector (2, 0, 0)  
+    2 x singlet | mass^2 0.0056 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    1 x A3:6 | mass^2 0.0084 rule | states 6 neutral 6 | sector (2, 0, 0)  
+    1 x A3:6 | mass^2 0.0084 rule | states 6 neutral 6 | sector (0, 0, 0)  
+    4 x singlet | mass^2 0.0099 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    2 x singlet | mass^2 0.0113 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    2 x A3:6 | mass^2 0.0127 rule | states 6 neutral 6 | sector (0, 0, 0)  
+    2 x A3:6 | mass^2 0.0127 rule | states 6 neutral 6 | sector (2, 0, 0)  
+    4 x singlet | mass^2 0.0155 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    2 x singlet | mass^2 0.0169 rule | states 1 neutral 1 | sector (1, 0, 0)  
+    2 x singlet | mass^2 0.0169 rule | states 1 neutral 1 | sector (3, 0, 0)  
+    2 x singlet | mass^2 0.0197 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    2 x singlet | mass^2 0.0253 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    2 x singlet | mass^2 0.0253 rule | states 1 neutral 1 | sector (0, 0, 0)  
+    2 x L:2 R:2 | mass^2 0.0324 rule | states 4 neutral 0 | sector (2, 0, 0)  
+    1 x L:2 R:2 | mass^2 0.0394 rule | states 4 neutral 0 | sector (2, 0, 0)  
+    1 x A7:8 R:2 | mass^2 0.0521 rule | states 16 neutral 0 | sector (1, 1, 0)  
+    1 x A7:8 L:2 | mass^2 0.0521 rule | states 16 neutral 0 | sector (1, 1, 0)  
+    2 x singlet | mass^2 0.0647 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    1 x L:2 R:2 | mass^2 0.0788 rule | states 4 neutral 0 | sector (2, 0, 0)  
+scalars of the division
+    1 x A3:8 | mass^2 0.0232 rule | states 8 neutral 8 | sector (1, 0, 1) | K along the group (-0.211,)
+    1 x A3:8 | mass^2 0.0232 rule | states 8 neutral 8 | sector (1, 0, 1) | K along the group (0.042,)
+    1 x A3:8 | mass^2 0.0232 rule | states 8 neutral 8 | sector (3, 0, 1) | K along the group (0.042,)
+    1 x A3:8 | mass^2 0.0232 rule | states 8 neutral 8 | sector (3, 0, 1) | K along the group (-0.211,)
+    1 x A3:8 | mass^2 0.0232 rule | states 8 neutral 8 | sector (3, 0, 1) | K along the group (-0.042,)
+    1 x A3:8 | mass^2 0.0232 rule | states 8 neutral 8 | sector (3, 0, 1) | K along the group (-0.289,)
+    1 x A3:8 | mass^2 0.0232 rule | states 8 neutral 8 | sector (1, 0, 1) | K along the group (-0.042,)
+    1 x A3:8 | mass^2 0.0232 rule | states 8 neutral 8 | sector (1, 0, 1) | K along the group (-0.289,)
+    1 x 4c:8 L:2 | mass^2 0.0387 rule | states 16 neutral 0 | sector (1, 0, 1) | K along the group (0.1,)
+    1 x 4c:8 R:2 | mass^2 0.0387 rule | states 16 neutral 2 | sector (1, 0, 1) | K along the group (0.1,)
+    1 x 4c:8 L:2 | mass^2 0.0387 rule | states 16 neutral 0 | sector (1, 0, 1) | K along the group (0.15,)
+    1 x 4c:8 R:2 | mass^2 0.0387 rule | states 16 neutral 2 | sector (1, 0, 1) | K along the group (0.15,)
+fermions of one hand
+    1 x 4c:4 L:2 | states 8 | sector (0, 0, 0) | Y [-0.17, 0.5]
+    2 x 4c:4 L:2 | states 8 | sector (0, 0, 0) | Y [-0.5, 0.17]
+    1 x 4c:4 L:2 | states 8 | sector (4, 0, 0) | Y [-0.17, 0.5]
+    2 x 4c:4 L:2 | states 8 | sector (4, 0, 0) | Y [-0.5, 0.17]
+    1 x 4c:4 L:2 | states 8 | sector (5, 0, 0) | Y [-0.5, 0.17]
+    2 x 4c:4 R:2 | states 8 | sector (0, 0, 0) | Y [-0.67, 0.0, 0.33, 1.0]
+    1 x 4c:4 R:2 | states 8 | sector (0, 0, 0) | Y [-1.0, -0.33, 0.0, 0.67]
+    2 x 4c:4 R:2 | states 8 | sector (4, 0, 0) | Y [-0.67, 0.0, 0.33, 1.0]
+    1 x 4c:4 R:2 | states 8 | sector (4, 0, 0) | Y [-1.0, -0.33, 0.0, 0.67]
+    1 x 4c:4 R:2 | states 8 | sector (5, 0, 0) | Y [-0.67, 0.0, 0.33, 1.0]
+    3 x 4c:6 A3:4 | states 24 | sector (4, 0, 0) | Y [-0.33, 0.33]
+    1 x 4c:6 A3:6 | states 36 | sector (0, 0, 1) | Y [-0.33, 0.33]
+    3 x 4c:6 | states 6 | sector (0, 0, 1) | Y [-0.33, 0.33]
+    5 x 4c:6 | states 6 | sector (2, 0, 1) | Y [-0.33, 0.33]
+    2 x A3:4 | states 4 | sector (3, 0, 0) | Y [0.0]
+    6 x A3:4 | states 4 | sector (4, 0, 0) | Y [0.0]
+    2 x A3:4 | states 4 | sector (5, 0, 0) | Y [0.0]
+    3 x A7:8 L:2 | states 16 | sector (0, 1, 1) | Y [0.0]
+    1 x A7:8 L:2 | states 16 | sector (1, 1, 1) | Y [0.0]
+    3 x A7:8 L:2 | states 16 | sector (2, 1, 1) | Y [0.0]
+    3 x A7:8 R:2 | states 16 | sector (0, 1, 1) | Y [-0.5, 0.5]
+    1 x A7:8 R:2 | states 16 | sector (1, 1, 1) | Y [-0.5, 0.5]
+    3 x A7:8 R:2 | states 16 | sector (2, 1, 1) | Y [-0.5, 0.5]
+    6 x singlet | states 1 | sector (0, 0, 1) | Y [0.0]
+    6 x singlet | states 1 | sector (1, 0, 1) | Y [0.0]
+    14 x singlet | states 1 | sector (2, 0, 1) | Y [0.0]
+    2 x singlet | states 1 | sector (3, 0, 1) | Y [0.0]
+=== hand
+STRING 15:2 | division scalars 128 neutral for SU(3) x SU(2) x Y 68 of them under SU(4) 4 | ordinary neutral 84 under SU(4) 0
+   scalars under SU(4) by length: Counter({('4c:8 L:2', 0): 2, ('4c:8 R:2', 0): 2})
+   breaker 104 4c:8 R:2 conjugate 391 mass^2 0.0387 | roots it breaks, by block {'4c': 6, 'A7': 0, 'A3': 0, 'L': 0, 'R': 2} | opposite charge to [407]
+   breaker 120 4c:8 R:2 conjugate 407 mass^2 0.0387 | roots it breaks, by block {'4c': 6, 'A7': 0, 'A3': 0, 'L': 0, 'R': 2} | opposite charge to [391]
+   breaker 391 4c:8 R:2 conjugate 104 mass^2 0.0387 | roots it breaks, by block {'4c': 6, 'A7': 0, 'A3': 0, 'L': 0, 'R': 2} | opposite charge to [120]
+   breaker 407 4c:8 R:2 conjugate 120 mass^2 0.0387 | roots it breaks, by block {'4c': 6, 'A7': 0, 'A3': 0, 'L': 0, 'R': 2} | opposite charge to [104]
+   columns of 104 (p.p, quartic with one column, with two equal columns): number {(-0.0, 0.5, 0.25): 3} -> the lower one wins
+   columns of 120 (p.p, quartic with one column, with two equal columns): number {(-0.0, 0.5, 0.25): 3} -> the lower one wins
+   pull on breaker 104 by ordinary neutral | single K least -0.417 most 0.25 | least with charge zero (-0.076, -0.076) [(47, 0.08), (49, 0.17), (57, 0.08), (59, 0.17), (60, 0.25), (161, 0.25)]
+   pull on breaker 120 by ordinary neutral | single K least -0.417 most 0.25 | least with charge zero (-0.076, -0.076) [(39, 0.25), (57, 0.25), (154, 0.25), (224, 0.25)]
+   pull on breaker 104 by neutral of the division, other table | single K least -0.333 most 0.167 | least with charge zero (-0.3333, -0.3333) [(138, 0.5), (408, 0.5)]
+   pull on breaker 120 by neutral of the division, other table | single K least -0.333 most 0.167 | least with charge zero (-0.3333, -0.3333) [(138, 0.5), (408, 0.5)]
+   pull on breaker 104 by both | single K least -0.417 most 0.25 | least with charge zero (-0.3333, -0.3333) [(126, 0.5), (412, 0.5)]
+   pull on breaker 120 by both | single K least -0.417 most 0.25 | least with charge zero (-0.3333, -0.3333) [(126, 0.5), (412, 0.5)]
+   Higgs 28 K with neutral of the division values {0.167: 32, 0.0: 32}
+   Higgs 28 K with breakers values {0.167: 4}
+   Higgs 192 K with neutral of the division values {0.0: 32, 0.167: 32}
+   Higgs 192 K with breakers values {-0.333: 4}
+   F_R . sextet . scalar {}
+   F_L . sextet . scalar {}
+   F_L . F_R . scalar {('L:2 R:2', 'ordinary', 'sectors', 0, 0): 32, ('L:2 R:2', 'ordinary', 'sectors', 4, 4): 32}
+   sextet . sextet . scalar {('singlet', 'ordinary', 'sectors', 0, 0): 24, ('A3:6', 'ordinary', 'sectors', 0, 0): 216, ('A3:6', 'ordinary', 'sectors', 0, 2): 180, ('A3:6', 'ordinary', 'sectors', 2, 0): 180, ('singlet', 'ordinary', 'sectors', 2, 2): 24, ('A3:6', 'ordinary', 'sectors', 4, 4): 144}
+   sextets 26 | mass from first group | sextets without mass 18.0
+   sextets 26 | mass from every ordinary neutral | sextets without mass 4.0
+=== higgs
+15:2 first group [49, 143, 180, 220] at 0.0 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.0521: 64}, 'breaker, other': {0.0387: 14}, 'breaker, right column': {0.0387: 2}, 'coloured': {0.0387: 16}, 'neutral X': {0.0232: 32}}
+15:2 first group [49, 143, 180, 220] at 0.05 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.0521: 64}, 'breaker, other': {0.0437: 7, 0.0462: 7}, 'breaker, right column': {0.0437: 1, 0.0462: 1}, 'coloured': {0.0437: 8, 0.0462: 8}, 'neutral X': {0.0087: 8, 0.0211: 8, 0.0127: 8, 0.0253: 8}}
+15:2 first group [49, 143, 180, 220] at 0.1 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.0521: 64}, 'breaker, other': {0.0487: 7, 0.0537: 7}, 'breaker, right column': {0.0487: 1, 0.0537: 1}, 'coloured': {0.0487: 8, 0.0537: 8}, 'neutral X': {-0.0057: 8, 0.019: 8, 0.0022: 8, 0.0274: 8}}
+15:2 first group [49, 143, 180, 220] at 0.2 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.0521: 64}, 'breaker, other': {0.0587: 7, 0.0687: 7}, 'breaker, right column': {0.0587: 1, 0.0687: 1}, 'coloured': {0.0587: 8, 0.0687: 8}, 'neutral X': {-0.0347: 8, 0.0148: 8, -0.0189: 8, 0.0316: 8}}
+15:2 first group [49, 143, 180, 220] at 0.4 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.0521: 64}, 'breaker, other': {0.0786: 7, 0.0987: 7}, 'breaker, right column': {0.0786: 1, 0.0987: 1}, 'coloured': {0.0786: 8, 0.0987: 8}, 'neutral X': {-0.0925: 8, 0.0064: 8, -0.061: 8, 0.0401: 8}}
+=== flow
+STRING 15:2 small 1e-4 held at zero: nothing
+  start 0 time 13 sum 0.051 V/g^2 -0.00437 | on {'Higgs': 0.0123, 'breaker, other': 0.0004, 'breaker, right column': 0.0, 'charged ordinary': 0.0008, 'coloured': 0.0001, 'neutral X': 0.0008, 'neutral ordinary': 0.0371} | fields on 16 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.036, 'breaker, other': 0.0422, 'breaker, right column': 0.0443, 'charged ordinary': 0.0538, 'coloured': 0.0413, 'neutral X': 0.0093, 'neutral ordinary': 0.0036}
+  start 0 time 17 sum 0.100 V/g^2 -0.00898 | on {'Higgs': 0.0226, 'breaker, other': 0.0002, 'breaker, right column': 0.0, 'charged ordinary': 0.0005, 'coloured': 0.0001, 'neutral X': 0.0007, 'neutral ordinary': 0.0761} | fields on 16 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0411, 'breaker, other': 0.0468, 'breaker, right column': 0.0509, 'charged ordinary': 0.056, 'coloured': 0.0454, 'neutral X': -0.0058, 'neutral ordinary': -0.0101}
+  start 0 time 23 sum 0.208 V/g^2 -0.01707 | on {'Higgs': 0.0416, 'breaker, other': 0.0001, 'charged ordinary': 0.0003, 'coloured': 0.0, 'neutral X': 0.0007, 'neutral ordinary': 0.1653} | fields on 17 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0252, 'breaker, other': 0.0581, 'breaker, right column': 0.0632, 'charged ordinary': 0.0604, 'coloured': 0.0557, 'neutral X': -0.0306, 'neutral ordinary': -0.0281}
+  start 0 time 30 sum 0.400 V/g^2 -0.02974 | on {'Higgs': 0.0609, 'breaker, other': 0.0, 'charged ordinary': 0.0001, 'neutral X': 0.001, 'neutral ordinary': 0.3385} | fields on 17 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0476, 'breaker, other': 0.083, 'breaker, right column': 0.0889, 'charged ordinary': 0.0616, 'coloured': 0.0799, 'neutral X': -0.0618, 'neutral ordinary': -0.05}
+  start 0 time 38 sum 0.802 V/g^2 -0.05554 | on {'Higgs': 0.0778, 'neutral X': 0.003, 'neutral ordinary': 0.7207} | fields on 17 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0302, 'breaker, other': 0.1398, 'breaker, right column': 0.145, 'charged ordinary': 0.05, 'coloured': 0.1369, 'neutral X': -0.126, 'neutral ordinary': -0.0949}
+  start 1 time 16 sum 0.051 V/g^2 -0.00451 | on {'Higgs': 0.0148, 'breaker, other': 0.0002, 'breaker, right column': 0.0, 'charged ordinary': 0.0006, 'coloured': 0.0001, 'neutral X': 0.0006, 'neutral ordinary': 0.0342} | fields on 13 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0005, 'breaker, other': 0.0417, 'charged ordinary': 0.0539, 'coloured': 0.0423, 'neutral X': 0.0092, 'neutral ordinary': -0.0075}
+  start 1 time 20 sum 0.103 V/g^2 -0.00949 | on {'Higgs': 0.0279, 'breaker, other': 0.0001, 'breaker, right column': 0.0, 'charged ordinary': 0.0003, 'coloured': 0.0001, 'neutral X': 0.0005, 'neutral ordinary': 0.0737} | fields on 13 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0053, 'breaker, other': 0.0461, 'breaker, right column': 0.0462, 'charged ordinary': 0.0565, 'coloured': 0.0476, 'neutral X': -0.0098, 'neutral ordinary': -0.0235}
+  start 1 time 25 sum 0.202 V/g^2 -0.01718 | on {'Higgs': 0.0472, 'breaker, other': 0.0001, 'charged ordinary': 0.0002, 'coloured': 0.0, 'neutral X': 0.0005, 'neutral ordinary': 0.1542} | fields on 14 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0187, 'breaker, other': 0.0562, 'breaker, right column': 0.0562, 'charged ordinary': 0.061, 'coloured': 0.059, 'neutral X': -0.0456, 'neutral ordinary': -0.0519}
+  start 1 time 31 sum 0.404 V/g^2 -0.03135 | on {'Higgs': 0.0663, 'charged ordinary': 0.0001, 'neutral X': 0.0007, 'neutral ordinary': 0.3365} | fields on 17 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0408, 'breaker, other': 0.083, 'breaker, right column': 0.083, 'charged ordinary': 0.0617, 'coloured': 0.0873, 'neutral X': -0.1153, 'neutral ordinary': -0.0884}
+  start 1 time 38 sum 0.805 V/g^2 -0.06267 | on {'Higgs': 0.0831, 'neutral X': 0.0029, 'neutral ordinary': 0.7191} | fields on 16 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0176, 'breaker, other': 0.1435, 'breaker, right column': 0.1435, 'charged ordinary': 0.0421, 'coloured': 0.1477, 'neutral X': -0.2202, 'neutral ordinary': -0.1147}
+  start 2 time 16 sum 0.051 V/g^2 -0.00415 | on {'Higgs': 0.0158, 'breaker, other': 0.0002, 'breaker, right column': 0.0, 'charged ordinary': 0.0006, 'coloured': 0.0003, 'neutral X': 0.0007, 'neutral ordinary': 0.033} | fields on 17 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0019, 'breaker, other': 0.0406, 'breaker, right column': 0.0439, 'charged ordinary': 0.0524, 'coloured': 0.04, 'neutral X': 0.0154, 'neutral ordinary': 0.0048}
+  start 2 time 20 sum 0.102 V/g^2 -0.00894 | on {'Higgs': 0.03, 'breaker, other': 0.0002, 'charged ordinary': 0.0004, 'coloured': 0.0002, 'neutral X': 0.0006, 'neutral ordinary': 0.0708} | fields on 16 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0053, 'breaker, other': 0.0443, 'breaker, right column': 0.0501, 'charged ordinary': 0.0535, 'coloured': 0.0425, 'neutral X': 0.0046, 'neutral ordinary': -0.0074}
+  start 2 time 25 sum 0.207 V/g^2 -0.01694 | on {'Higgs': 0.0504, 'breaker, other': 0.0001, 'charged ordinary': 0.0002, 'coloured': 0.0001, 'neutral X': 0.0006, 'neutral ordinary': 0.1558} | fields on 17 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.019, 'breaker, other': 0.0552, 'breaker, right column': 0.0634, 'charged ordinary': 0.0561, 'coloured': 0.0518, 'neutral X': -0.0139, 'neutral ordinary': -0.0499}
+  start 2 time 32 sum 0.407 V/g^2 -0.03107 | on {'Higgs': 0.0662, 'charged ordinary': 0.0001, 'coloured': 0.0, 'neutral X': 0.0006, 'neutral ordinary': 0.3397} | fields on 20 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0391, 'breaker, other': 0.0847, 'breaker, right column': 0.0922, 'charged ordinary': 0.0555, 'coloured': 0.0795, 'neutral X': -0.0385, 'neutral ordinary': -0.0845}
+  start 2 time 38 sum 0.810 V/g^2 -0.06090 | on {'Higgs': 0.0781, 'neutral X': 0.0012, 'neutral ordinary': 0.7305} | fields on 18 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0153, 'breaker, other': 0.1488, 'breaker, right column': 0.154, 'charged ordinary': 0.0402, 'coloured': 0.1422, 'neutral X': -0.093, 'neutral ordinary': -0.0978}
+  start 3 time 12 sum 0.051 V/g^2 -0.00431 | on {'Higgs': 0.0107, 'breaker, other': 0.0003, 'breaker, right column': 0.0, 'charged ordinary': 0.0009, 'coloured': 0.0002, 'neutral X': 0.0012, 'neutral ordinary': 0.0379} | fields on 14 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0365, 'breaker, other': 0.0429, 'charged ordinary': 0.053, 'coloured': 0.0414, 'neutral X': 0.015, 'neutral ordinary': -0.0073}
+  start 3 time 17 sum 0.103 V/g^2 -0.00936 | on {'Higgs': 0.0197, 'breaker, other': 0.0002, 'breaker, right column': 0.0, 'charged ordinary': 0.0006, 'coloured': 0.0002, 'neutral X': 0.0011, 'neutral ordinary': 0.081} | fields on 15 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0421, 'breaker, other': 0.0485, 'breaker, right column': 0.0509, 'charged ordinary': 0.0545, 'coloured': 0.046, 'neutral X': 0.0026, 'neutral ordinary': -0.0232}
+  start 3 time 21 sum 0.206 V/g^2 -0.01748 | on {'Higgs': 0.0326, 'breaker, other': 0.0001, 'charged ordinary': 0.0003, 'coloured': 0.0001, 'neutral X': 0.001, 'neutral ordinary': 0.1714} | fields on 15 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0311, 'breaker, other': 0.0611, 'breaker, right column': 0.0653, 'charged ordinary': 0.0578, 'coloured': 0.0571, 'neutral X': -0.0269, 'neutral ordinary': -0.0529}
+  start 3 time 28 sum 0.408 V/g^2 -0.03092 | on {'Higgs': 0.0429, 'charged ordinary': 0.0001, 'neutral X': 0.0016, 'neutral ordinary': 0.363} | fields on 14 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0414, 'breaker, other': 0.09, 'breaker, right column': 0.0963, 'charged ordinary': 0.0585, 'coloured': 0.0855, 'neutral X': -0.0893, 'neutral ordinary': -0.0955}
+  start 3 time 36 sum 0.816 V/g^2 -0.05951 | on {'Higgs': 0.0468, 'neutral X': 0.0078, 'neutral ordinary': 0.7609} | fields on 15 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0222, 'breaker, other': 0.1518, 'breaker, right column': 0.159, 'charged ordinary': 0.0447, 'coloured': 0.15, 'neutral X': -0.1811, 'neutral ordinary': -0.1355}
+=== freeze
+15:2 first group [49, 143, 180, 220] at 0.0 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.04: 64}, 'breaker, other': {0.0144: 14}, 'breaker, right column': {0.0144: 2}, 'coloured': {0.0144: 16}, 'neutral X': {0.0292: 32}}
+15:2 first group [49, 143, 180, 220] at 0.05 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.04: 64}, 'breaker, other': {0.0194: 7, 0.0219: 7}, 'breaker, right column': {0.0194: 1, 0.0219: 1}, 'coloured': {0.0194: 8, 0.0219: 8}, 'neutral X': {0.0147: 8, 0.0271: 8, 0.0186: 8, 0.0313: 8}}
+15:2 first group [49, 143, 180, 220] at 0.1 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.04: 64}, 'breaker, other': {0.0244: 7, 0.0294: 7}, 'breaker, right column': {0.0244: 1, 0.0294: 1}, 'coloured': {0.0244: 8, 0.0294: 8}, 'neutral X': {0.0002: 8, 0.025: 8, 0.0081: 8, 0.0334: 8}}
+15:2 first group [49, 143, 180, 220] at 0.2 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.04: 64}, 'breaker, other': {0.0344: 7, 0.0444: 7}, 'breaker, right column': {0.0344: 1, 0.0444: 1}, 'coloured': {0.0344: 8, 0.0444: 8}, 'neutral X': {-0.0287: 8, 0.0207: 8, -0.0129: 8, 0.0376: 8}}
+15:2 first group [49, 143, 180, 220] at 0.4 {'Higgs': {-0.1018: 16, -0.007: 16, 0.0324: 16, 0.0394: 8, 0.0788: 8}, 'charged ordinary': {0.04: 64}, 'breaker, other': {0.0544: 7, 0.0744: 7}, 'breaker, right column': {0.0544: 1, 0.0744: 1}, 'coloured': {0.0543: 8, 0.0744: 8}, 'neutral X': {-0.0866: 8, 0.0123: 8, -0.0551: 8, 0.046: 8}}
+STRING 15:2 small 1e-4 held at zero: Higgs
+  start 0 time 14 sum 0.050 V/g^2 -0.00453 | on {'breaker, other': 0.0006, 'breaker, right column': 0.0, 'charged ordinary': 0.001, 'coloured': 0.0002, 'neutral X': 0.0007, 'neutral ordinary': 0.0475} | fields on 11 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0942, 'breaker, other': 0.0215, 'breaker, right column': 0.0227, 'charged ordinary': 0.0427, 'coloured': 0.0215, 'neutral X': 0.0095, 'neutral ordinary': 0.0031}
+  start 0 time 19 sum 0.104 V/g^2 -0.00968 | on {'breaker, other': 0.0005, 'breaker, right column': 0.0, 'charged ordinary': 0.0007, 'coloured': 0.0002, 'neutral X': 0.0006, 'neutral ordinary': 0.1018} | fields on 10 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0828, 'breaker, other': 0.0301, 'breaker, right column': 0.0322, 'charged ordinary': 0.0465, 'coloured': 0.03, 'neutral X': -0.0109, 'neutral ordinary': -0.013}
+  start 0 time 24 sum 0.208 V/g^2 -0.01777 | on {'breaker, other': 0.0003, 'charged ordinary': 0.0004, 'coloured': 0.0001, 'neutral X': 0.0006, 'neutral ordinary': 0.206} | fields on 11 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0609, 'breaker, other': 0.0464, 'breaker, right column': 0.0465, 'charged ordinary': 0.0525, 'coloured': 0.0462, 'neutral X': -0.0375, 'neutral ordinary': -0.0497}
+  start 0 time 30 sum 0.401 V/g^2 -0.03085 | on {'breaker, other': 0.0001, 'charged ordinary': 0.0002, 'coloured': 0.0, 'neutral X': 0.0009, 'neutral ordinary': 0.4001} | fields on 12 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0335, 'breaker, other': 0.0763, 'breaker, right column': 0.0764, 'charged ordinary': 0.0555, 'coloured': 0.0762, 'neutral X': -0.0699, 'neutral ordinary': -0.0531}
+  start 0 time 38 sum 0.808 V/g^2 -0.05708 | on {'charged ordinary': 0.0001, 'neutral X': 0.0033, 'neutral ordinary': 0.8043} | fields on 13 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0203, 'breaker, other': 0.1375, 'breaker, right column': 0.1376, 'charged ordinary': 0.0443, 'coloured': 0.138, 'neutral X': -0.1358, 'neutral ordinary': -0.0987}
+  start 1 time 18 sum 0.051 V/g^2 -0.00489 | on {'breaker, other': 0.0003, 'breaker, right column': 0.0001, 'charged ordinary': 0.0007, 'coloured': 0.0002, 'neutral X': 0.0005, 'neutral ordinary': 0.0488} | fields on 10 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0898, 'breaker, other': 0.0222, 'charged ordinary': 0.0428, 'coloured': 0.0221, 'neutral X': 0.0066, 'neutral ordinary': -0.0073}
+  start 1 time 21 sum 0.102 V/g^2 -0.01005 | on {'breaker, other': 0.0003, 'breaker, right column': 0.0001, 'charged ordinary': 0.0005, 'coloured': 0.0002, 'neutral X': 0.0004, 'neutral ordinary': 0.1006} | fields on 10 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0752, 'breaker, other': 0.0308, 'charged ordinary': 0.0463, 'coloured': 0.0307, 'neutral X': -0.0192, 'neutral ordinary': -0.023}
+  start 1 time 26 sum 0.206 V/g^2 -0.01849 | on {'breaker, other': 0.0002, 'breaker, right column': 0.0, 'charged ordinary': 0.0003, 'coloured': 0.0001, 'neutral X': 0.0004, 'neutral ordinary': 0.2047} | fields on 10 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0491, 'breaker, other': 0.0477, 'breaker, right column': 0.0488, 'charged ordinary': 0.0525, 'coloured': 0.0476, 'neutral X': -0.0674, 'neutral ordinary': -0.0525}
+  start 1 time 32 sum 0.408 V/g^2 -0.03278 | on {'breaker, other': 0.0001, 'charged ordinary': 0.0002, 'coloured': 0.0001, 'neutral X': 0.0007, 'neutral ordinary': 0.4074} | fields on 13 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0226, 'breaker, other': 0.0806, 'breaker, right column': 0.0806, 'charged ordinary': 0.0552, 'coloured': 0.0803, 'neutral X': -0.1558, 'neutral ordinary': -0.091}
+  start 1 time 38 sum 0.812 V/g^2 -0.06508 | on {'charged ordinary': 0.0001, 'neutral X': 0.0053, 'neutral ordinary': 0.8066} | fields on 13 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0303, 'breaker, other': 0.1464, 'breaker, right column': 0.1464, 'charged ordinary': 0.0371, 'coloured': 0.1439, 'neutral X': -0.2517, 'neutral ordinary': -0.1188}
+  start 2 time 18 sum 0.051 V/g^2 -0.00457 | on {'breaker, other': 0.0005, 'breaker, right column': 0.0, 'charged ordinary': 0.0008, 'coloured': 0.0005, 'neutral X': 0.0006, 'neutral ordinary': 0.0485} | fields on 12 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0938, 'breaker, other': 0.022, 'breaker, right column': 0.0227, 'charged ordinary': 0.0424, 'coloured': 0.0221, 'neutral X': 0.0133, 'neutral ordinary': 0.005}
+  start 2 time 22 sum 0.103 V/g^2 -0.00971 | on {'breaker, other': 0.0004, 'charged ordinary': 0.0005, 'coloured': 0.0004, 'neutral X': 0.0005, 'neutral ordinary': 0.1013} | fields on 12 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.082, 'breaker, other': 0.0305, 'breaker, right column': 0.0306, 'charged ordinary': 0.0456, 'coloured': 0.0302, 'neutral X': -0.0037, 'neutral ordinary': -0.0064}
+  start 2 time 26 sum 0.204 V/g^2 -0.01802 | on {'breaker, other': 0.0003, 'charged ordinary': 0.0003, 'coloured': 0.0003, 'neutral X': 0.0005, 'neutral ordinary': 0.2029} | fields on 12 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0606, 'breaker, other': 0.0471, 'breaker, right column': 0.0472, 'charged ordinary': 0.0509, 'coloured': 0.0467, 'neutral X': -0.0277, 'neutral ordinary': -0.0488}
+  start 2 time 32 sum 0.407 V/g^2 -0.03236 | on {'breaker, other': 0.0001, 'charged ordinary': 0.0002, 'coloured': 0.0001, 'neutral X': 0.0006, 'neutral ordinary': 0.4056} | fields on 14 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0339, 'breaker, other': 0.0806, 'breaker, right column': 0.0806, 'charged ordinary': 0.0534, 'coloured': 0.0802, 'neutral X': -0.0573, 'neutral ordinary': -0.0873}
+  start 2 time 39 sum 0.810 V/g^2 -0.06212 | on {'charged ordinary': 0.0001, 'neutral X': 0.0014, 'neutral ordinary': 0.8086} | fields on 14 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0292, 'breaker, other': 0.1471, 'breaker, right column': 0.1471, 'charged ordinary': 0.0385, 'coloured': 0.1467, 'neutral X': -0.1096, 'neutral ordinary': -0.12}
+=== split15
+15:2 | allowed by charges alone {('F_R', 'ordinary'): 84, ('F_R', 'X'): 480} | by every label {('F_R', 'sectors', 0, 0, 'sextet half', 1, 'ordinary'): 24, ('F_R', 'sectors', 0, 2, 'sextet half', 1, 'ordinary'): 12, ('F_R', 'sectors', 0, 4, 'sextet half', 0, 'X'): 240, ('F_R', 'sectors', 4, 2, 'sextet half', 1, 'ordinary'): 36, ('F_R', 'sectors', 4, 4, 'sextet half', 0, 'X'): 240, ('F_R', 'sectors', 5, 2, 'sextet half', 1, 'ordinary'): 12} | pairs fermion-sextet joined 159
+=== brake
+15:2 pair 104 407 | quartic with one column 0.5 | with two equal columns {0.25: 3}
+15:2 pair 120 391 | quartic with one column 0.5 | with two equal columns {0.25: 3}
+   first group [49, 143, 180, 220] parts [0.25, 0.25, 0.25, 0.25] | product of 4 fields: charge 0.0 | allowed by the right labels True
+   first group [49, 143, 180, 220] parts [0.25, 0.25, 0.25, 0.25] | product of 8 fields: charge 0.0 | allowed by the right labels True
+   first group [49, 143, 180, 220] parts [0.25, 0.25, 0.25, 0.25] | product of 12 fields: charge 0.0 | allowed by the right labels True
+=== lowest
+15:2 | first group by the rule -0.0633 | exact (rule, exact) [('singlet', -0.0844, -0.1206), ('singlet', -0.0844, -0.1206), ('singlet', -0.0844, -0.1206), ('singlet', -0.0844, -0.1206), ('L:2 R:2', -0.076, -0.1018), ('singlet', 0.0056, -0.0237), ('singlet', 0.0056, -0.0237), ('singlet', 0.0056, -0.0237), ('singlet', 0.0056, -0.0237), ('A7:16 R:2', 0.0521, 0.04), ('A7:16 L:2', 0.0521, 0.04), ('4c:8 L:2', 0.0387, 0.0144), ('4c:8 R:2', 0.0387, 0.0144), ('4c:8 L:2', 0.0387, 0.0144), ('4c:8 R:2', 0.0387, 0.0144), ('A3:8', 0.0232, 0.0292), ('A3:8', 0.0232, 0.0292), ('A3:8', 0.0232, 0.0292), ('A3:8', 0.0232, 0.0292), ('A3:6', -0.0225, 0.0054), ('singlet', -0.0844, -0.1206), ('singlet', -0.0844, -0.1206), ('singlet', -0.0844, -0.1206), ('singlet', -0.0844, -0.1206), ('L:2 R:2', -0.076, -0.1018), ('A3:6', -0.0619, -0.0628), ('A3:8', 0.0232, 0.0292), ('A3:8', 0.0232, 0.0292), ('A3:8', 0.0232, 0.0292), ('A3:8', 0.0232, 0.0292)]
+   lowest [('singlet', -0.1206, 'exact'), ('singlet', -0.1206, 'exact'), ('singlet', -0.1206, 'exact'), ('singlet', -0.1206, 'exact'), ('singlet', -0.1206, 'exact'), ('singlet', -0.1206, 'exact'), ('singlet', -0.1206, 'exact')]
+   any -0.0747 [('singlet', 0.25), ('A3:6', 0.25), ('singlet', 0.25), ('A3:6', 0.25)] | roots broken {'4c': 0, 'A7': 0, 'A3': 8, 'L': 0, 'R': 0}
+   without colour -0.0747 [('singlet', 0.25), ('A3:6', 0.25), ('singlet', 0.25), ('A3:6', 0.25)] | roots broken {'4c': 0, 'A7': 0, 'A3': 8, 'L': 0, 'R': 0}
+   without colour or weak -0.0747 [('singlet', 0.25), ('A3:6', 0.25), ('singlet', 0.25), ('A3:6', 0.25)] | roots broken {'4c': 0, 'A7': 0, 'A3': 8, 'L': 0, 'R': 0}
+       L:2 R:2 -0.1018 K [0.0]
+       L:2 R:2 -0.1018 K [0.0]
+       L:2 R:2 -0.007 K [0.0]
+       L:2 R:2 -0.007 K [0.0]
+19:5 | first group by the rule -0.0443 | exact (rule, exact) [('4c:6', -0.0591, -0.0867), ('singlet', -0.0704, -0.0627), ('4c:6', -0.0591, -0.0867), ('singlet', -0.0774, -0.0632), ('singlet', -0.0774, -0.0632)]
+   lowest [('4c:6', -0.0867, 'exact'), ('4c:6', -0.0867, 'exact'), ('singlet', -0.0632, 'exact'), ('singlet', -0.0632, 'exact'), ('singlet', -0.0627, 'exact'), ('A3:6', -0.0605, 'rule'), ('singlet', -0.0577, 'rule')]
+   any -0.0414 [('4c:6', 0.25), ('4c:6', 0.25), ('singlet', 0.25), ('singlet', 0.25)] | roots broken {'A7': 0, 'A3': 0, '4c': 8, 'L': 0, 'R': 0}
+   without colour -0.0408 [('singlet', 0.25), ('singlet', 0.25), ('singlet', 0.25), ('singlet', 0.25)] | roots broken {'A7': 0, 'A3': 0, '4c': 0, 'L': 0, 'R': 0}
+   without colour or weak -0.0408 [('singlet', 0.25), ('singlet', 0.25), ('singlet', 0.25), ('singlet', 0.25)] | roots broken {'A7': 0, 'A3': 0, '4c': 0, 'L': 0, 'R': 0}
+       4c:6 -0.0867 K [0.0]
+       4c:6 -0.0867 K [0.0]
+       L:2 R:2 -0.0211 K [0.0]
+       L:2 R:2 -0.0211 K [0.0]
+       L:2 R:2 -0.0211 K [0.0]
+       L:2 R:2 -0.0211 K [0.0]
+       L:2 R:2 -0.0099 K [0.0]
+       4c:6 -0.0014 K [0.0]
+13:4 | first group by the rule -0.0169 | exact (rule, exact) [('singlet', -0.0858, -0.1212), ('singlet', -0.0732, -0.0447), ('4c:8 R:2', -0.0239, -0.0263)]
+   lowest [('singlet', -0.1212, 'exact'), ("A1:2 A1':2 R':2", -0.045, 'rule'), ('singlet', -0.0447, 'exact'), ("A1':2 R':2", -0.031, 'rule'), ("A1':2 R':2", -0.031, 'rule'), ('4c:8 R:2', -0.0263, 'exact'), ('4c:8 R:2', -0.0169, 'rule')]
+   any -0.0186 [('singlet', 0.17), ('singlet', 0.17), ("A1':2 R':2", 0.17), ("A1':2 R':2", 0.17), ("R':2 L:2", 0.17), ("R':2 L:2", 0.17)] | roots broken {'4c': 0, 'A7': 0, 'R': 0, 'A1': 0, "A1'": 2, "R'": 2, 'L': 2}
+   without colour -0.0186 [('singlet', 0.17), ('singlet', 0.17), ("A1':2 R':2", 0.17), ("A1':2 R':2", 0.17), ("R':2 L:2", 0.17), ("R':2 L:2", 0.17)] | roots broken {'4c': 0, 'A7': 0, 'R': 0, 'A1': 0, "A1'": 2, "R'": 2, 'L': 2}
+   without colour or weak -0.0169 [("A1:2 A1':2 R':2", 0.25), ("A1:2 A1':2 R':2", 0.25), ("R:2 A1:2 A1':2", 0.25), ("R:2 A1:2 A1':2", 0.25)] | roots broken {'4c': 0, 'A7': 0, 'R': 2, 'A1': 2, "A1'": 2, "R'": 2, 'L': 0}
+       4c:8 R:2 -0.0263 K [0.0]
+       4c:8 R:2 -0.0169 K [0.0]
+       4c:8 R:2 -0.0169 K [0.0]
+=== h19
+STRING 19:5 | forces [('A7', 56), ('A3', 12), ('4c', 12), ('L', 2), ('R', 2)] | first group -0.04433 [(34, -0.0211), (192, -0.0577), (221, -0.0211), (236, -0.0774)] | k_Y 1.667
+ordinary scalars
+    2 x singlet | mass^2 -0.0774 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    1 x singlet | mass^2 -0.0704 rule | states 1 neutral 1 | sector (1, 0, 0)  
+    1 x A3:6 | mass^2 -0.0605 rule | states 6 neutral 6 | sector (2, 0, 0)  
+    1 x 4c:6 | mass^2 -0.0591 rule | states 6 neutral 0 | sector (2, 0, 0)  
+    1 x 4c:6 | mass^2 -0.0591 rule | states 6 neutral 0 | sector (0, 0, 0)  
+    2 x singlet | mass^2 -0.0577 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    1 x A3:6 | mass^2 -0.0324 rule | states 6 neutral 6 | sector (2, 0, 0)  
+    1 x singlet | mass^2 -0.0211 rule | states 1 neutral 1 | sector (3, 0, 0)  
+    1 x singlet | mass^2 -0.0211 rule | states 1 neutral 1 | sector (1, 0, 0)  
+    2 x L:2 R:2 | mass^2 -0.0211 rule | states 4 neutral 0 | sector (2, 0, 0)  
+    2 x L:2 R:2 | mass^2 -0.0211 rule | states 4 neutral 0 | sector (0, 0, 0)  
+    1 x singlet | mass^2 -0.0211 rule | states 1 neutral 1 | sector (0, 0, 0)  
+    1 x singlet | mass^2 -0.0211 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    2 x singlet | mass^2 -0.0169 rule | states 1 neutral 1 | sector (3, 0, 0)  
+    1 x singlet | mass^2 -0.0141 rule | states 1 neutral 1 | sector (1, 0, 0)  
+    1 x L:2 R:2 | mass^2 -0.0099 rule | states 4 neutral 0 | sector (1, 0, 0)  
+    1 x 4c:6 | mass^2 -0.0014 rule | states 6 neutral 0 | sector (1, 0, 0)  
+    2 x singlet | mass^2 -0.0014 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    2 x singlet | mass^2 0.0014 rule | states 1 neutral 1 | sector (1, 0, 0)  
+    1 x L:2 R:2 | mass^2 0.0014 rule | states 4 neutral 0 | sector (2, 0, 0)  
+    2 x 4c:6 | mass^2 0.0056 rule | states 6 neutral 0 | sector (2, 0, 0)  
+    1 x L:2 R:2 | mass^2 0.007 rule | states 4 neutral 0 | sector (2, 0, 0)  
+    2 x A3:6 | mass^2 0.0169 rule | states 6 neutral 6 | sector (0, 0, 0)  
+    2 x A3:6 | mass^2 0.0169 rule | states 6 neutral 6 | sector (2, 0, 0)  
+    2 x singlet | mass^2 0.0183 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    2 x 4c:6 | mass^2 0.0197 rule | states 6 neutral 0 | sector (2, 0, 0)  
+    1 x A3:6 | mass^2 0.0436 rule | states 6 neutral 6 | sector (1, 0, 0)  
+    1 x singlet | mass^2 0.0464 rule | states 1 neutral 1 | sector (0, 0, 0)  
+    1 x singlet | mass^2 0.0464 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    1 x A7:8 L:2 | mass^2 0.0549 rule | states 16 neutral 0 | sector (3, 1, 0)  
+    1 x A7:8 L:2 | mass^2 0.0549 rule | states 16 neutral 0 | sector (1, 1, 0)  
+    1 x A7:28 | mass^2 0.0957 rule | states 28 neutral 28 | sector (1, 0, 0)  
+scalars of the division
+    1 x 4c:8 L:2 | mass^2 0.007 rule | states 16 neutral 0 | sector (1, 0, 1) | K along the group (0.083,)
+    1 x 4c:8 L:2 | mass^2 0.007 rule | states 16 neutral 0 | sector (1, 0, 1) | K along the group (0.167,)
+    1 x A3:8 | mass^2 0.0169 rule | states 8 neutral 8 | sector (3, 0, 1) | K along the group (-0.377,)
+    1 x A3:8 | mass^2 0.0169 rule | states 8 neutral 8 | sector (1, 0, 1) | K along the group (-0.373,)
+    1 x A3:8 | mass^2 0.0169 rule | states 8 neutral 8 | sector (3, 0, 1) | K along the group (-0.373,)
+    1 x A3:8 | mass^2 0.0169 rule | states 8 neutral 8 | sector (1, 0, 1) | K along the group (-0.377,)
+    1 x 4c:8 R:2 | mass^2 0.0239 rule | states 16 neutral 2 | sector (1, 0, 1) | K along the group (0.167,)
+    1 x 4c:8 R:2 | mass^2 0.0239 rule | states 16 neutral 2 | sector (1, 0, 1) | K along the group (0.083,)
+    1 x A3:8 | mass^2 0.0422 rule | states 8 neutral 8 | sector (3, 0, 1) | K along the group (-0.373,)
+    1 x A3:8 | mass^2 0.0422 rule | states 8 neutral 8 | sector (1, 0, 1) | K along the group (-0.373,)
+    1 x A3:8 | mass^2 0.0422 rule | states 8 neutral 8 | sector (1, 0, 1) | K along the group (-0.377,)
+    1 x A3:8 | mass^2 0.0422 rule | states 8 neutral 8 | sector (3, 0, 1) | K along the group (-0.377,)
+fermions of one hand
+    2 x 4c:4 L:2 | states 8 | sector (0, 0, 0) | Y [-0.5, 0.17]
+    2 x 4c:4 L:2 | states 8 | sector (4, 0, 0) | Y [-0.17, 0.5]
+    2 x 4c:4 L:2 | states 8 | sector (4, 0, 0) | Y [-0.5, 0.17]
+    1 x 4c:4 L:2 | states 8 | sector (5, 0, 0) | Y [-0.5, 0.17]
+    1 x 4c:4 R:2 | states 8 | sector (0, 0, 0) | Y [-0.67, 0.0, 0.33, 1.0]
+    2 x 4c:4 R:2 | states 8 | sector (0, 0, 0) | Y [-1.0, -0.33, 0.0, 0.67]
+    4 x 4c:4 R:2 | states 8 | sector (4, 0, 0) | Y [-0.67, 0.0, 0.33, 1.0]
+    1 x 4c:4 R:2 | states 8 | sector (4, 0, 0) | Y [-1.0, -0.33, 0.0, 0.67]
+    1 x 4c:4 R:2 | states 8 | sector (5, 0, 0) | Y [-0.67, 0.0, 0.33, 1.0]
+    2 x 4c:6 | states 6 | sector (0, 0, 1) | Y [-0.33, 0.33]
+    1 x 4c:6 | states 6 | sector (1, 0, 1) | Y [-0.33, 0.33]
+    4 x 4c:6 | states 6 | sector (2, 0, 1) | Y [-0.33, 0.33]
+    3 x A3:4 | states 4 | sector (0, 0, 0) | Y [0.0]
+    2 x A3:4 | states 4 | sector (3, 0, 0) | Y [0.0]
+    9 x A3:4 | states 4 | sector (4, 0, 0) | Y [0.0]
+    2 x A3:4 | states 4 | sector (5, 0, 0) | Y [0.0]
+    1 x A3:6 4c:6 | states 36 | sector (0, 0, 1) | Y [-0.33, 0.33]
+    1 x A3:6 | states 6 | sector (0, 0, 1) | Y [0.0]
+    1 x A3:6 | states 6 | sector (1, 0, 1) | Y [0.0]
+    5 x A3:6 | states 6 | sector (2, 0, 1) | Y [0.0]
+    1 x A7:28 | states 28 | sector (1, 0, 1) | Y [0.0]
+    1 x A7:8 R:2 | states 16 | sector (1, 1, 1) | Y [-0.5, 0.5]
+    1 x A7:8 R:2 | states 16 | sector (3, 1, 1) | Y [-0.5, 0.5]
+    2 x L:2 R:2 | states 4 | sector (0, 0, 1) | Y [-0.5, 0.5]
+    1 x L:2 R:2 | states 4 | sector (1, 0, 1) | Y [-0.5, 0.5]
+    6 x singlet | states 1 | sector (0, 0, 1) | Y [0.0]
+    5 x singlet | states 1 | sector (1, 0, 1) | Y [0.0]
+    14 x singlet | states 1 | sector (2, 0, 1) | Y [0.0]
+    3 x singlet | states 1 | sector (3, 0, 1) | Y [0.0]
+STRING 19:5 | division scalars 128 neutral for SU(3) x SU(2) x Y 68 of them under SU(4) 4 | ordinary neutral 90 under SU(4) 0
+   scalars under SU(4) by length: Counter({('4c:6', 6): 6, ('4c:8 L:2', 0): 2, ('4c:8 R:2', 0): 2, ('4c:6', -6): 1})
+   breaker 132 4c:8 R:2 conjugate 489 mass^2 0.0239 | roots it breaks, by block {'A7': 0, 'A3': 0, '4c': 6, 'L': 0, 'R': 2} | opposite charge to [505]
+   breaker 148 4c:8 R:2 conjugate 505 mass^2 0.0239 | roots it breaks, by block {'A7': 0, 'A3': 0, '4c': 6, 'L': 0, 'R': 2} | opposite charge to [489]
+   breaker 489 4c:8 R:2 conjugate 132 mass^2 0.0239 | roots it breaks, by block {'A7': 0, 'A3': 0, '4c': 6, 'L': 0, 'R': 2} | opposite charge to [148]
+   breaker 505 4c:8 R:2 conjugate 148 mass^2 0.0239 | roots it breaks, by block {'A7': 0, 'A3': 0, '4c': 6, 'L': 0, 'R': 2} | opposite charge to [132]
+   columns of 132 (p.p, quartic with one column, with two equal columns): number {(0.0, 0.5, 0.25): 3} -> the lower one wins
+   columns of 148 (p.p, quartic with one column, with two equal columns): number {(0.0, 0.5, 0.25): 3} -> the lower one wins
+   pull on breaker 132 by ordinary neutral | single K least -0.25 most 0.25 | least with charge zero (-0.0634, -0.0634) [(62, 0.04), (63, 0.04), (79, 0.04), (84, 0.04), (96, 0.12), (99, 0.12), (176, 0.04), (177, 0.04), (190, 0.31), (252, 0.23)]
+   pull on breaker 148 by ordinary neutral | single K least -0.25 most 0.25 | least with charge zero (-0.0634, -0.0634) [(62, 0.04), (63, 0.04), (79, 0.04), (84, 0.04), (96, 0.12), (99, 0.12), (176, 0.04), (177, 0.04), (182, 0.31), (252, 0.23)]
+   pull on breaker 132 by neutral of the division, other table | single K least -0.333 most 0.167 | least with charge zero (-0.3333, -0.3333) [(164, 0.5), (471, 0.5)]
+   pull on breaker 148 by neutral of the division, other table | single K least -0.333 most 0.167 | least with charge zero (-0.3333, -0.3333) [(164, 0.5), (471, 0.5)]
+   pull on breaker 132 by both | single K least -0.333 most 0.25 | least with charge zero (-0.3333, -0.3333) [(164, 0.5), (471, 0.5)]
+   pull on breaker 148 by both | single K least -0.333 most 0.25 | least with charge zero (-0.3333, -0.3333) [(164, 0.5), (471, 0.5)]
+   F_R . sextet . scalar {('4c:8 R:2', 'division', 'sectors', 4, 1): 48}
+   F_L . sextet . scalar {}
+   F_L . F_R . scalar {('L:2 R:2', 'ordinary', 'sectors', 0, 0): 32, ('L:2 R:2', 'ordinary', 'sectors', 4, 0): 64, ('L:2 R:2', 'ordinary', 'sectors', 5, 0): 16}
+   sextet . sextet . scalar {('A3:6', 'ordinary', 'sectors', 0, 0): 144, ('A3:6', 'ordinary', 'sectors', 0, 1): 36, ('A3:6', 'ordinary', 'sectors', 0, 2): 144, ('A3:6', 'ordinary', 'sectors', 1, 0): 36, ('singlet', 'ordinary', 'sectors', 1, 2): 6, ('A3:6', 'ordinary', 'sectors', 2, 0): 144, ('singlet', 'ordinary', 'sectors', 2, 1): 6}
+   sextets 13 | mass from first group | sextets without mass 13.0
+   sextets 13 | mass from every ordinary neutral | sextets without mass 0.0
+   sextets 13 | mass from the same and the neutral of the division | sextets without mass 0.0
+   sextets 13 | mass from the same and the breakers | sextets without mass 0.0
+=== hand19
+STRING 19:5 | division scalars 128 neutral for SU(3) x SU(2) x Y 68 of them under SU(4) 4 | ordinary neutral 90 under SU(4) 0
+   scalars under SU(4) by length: Counter({('4c:6', 6): 6, ('4c:8 L:2', 0): 2, ('4c:8 R:2', 0): 2, ('4c:6', -6): 1})
+   breaker 132 4c:8 R:2 conjugate 489 mass^2 0.0239 | roots it breaks, by block {'A7': 0, 'A3': 0, '4c': 6, 'L': 0, 'R': 2} | opposite charge to [505]
+   breaker 148 4c:8 R:2 conjugate 505 mass^2 0.0239 | roots it breaks, by block {'A7': 0, 'A3': 0, '4c': 6, 'L': 0, 'R': 2} | opposite charge to [489]
+   breaker 489 4c:8 R:2 conjugate 132 mass^2 0.0239 | roots it breaks, by block {'A7': 0, 'A3': 0, '4c': 6, 'L': 0, 'R': 2} | opposite charge to [148]
+   breaker 505 4c:8 R:2 conjugate 148 mass^2 0.0239 | roots it breaks, by block {'A7': 0, 'A3': 0, '4c': 6, 'L': 0, 'R': 2} | opposite charge to [132]
+   columns of 132 (p.p, quartic with one column, with two equal columns): number {(0.0, 0.5, 0.25): 3} -> the lower one wins
+   columns of 148 (p.p, quartic with one column, with two equal columns): number {(0.0, 0.5, 0.25): 3} -> the lower one wins
+   pull on breaker 132 by ordinary neutral | single K least -0.25 most 0.25 | least with charge zero (-0.0634, -0.0634) [(62, 0.04), (63, 0.04), (79, 0.04), (84, 0.04), (96, 0.12), (99, 0.12), (176, 0.04), (177, 0.04), (190, 0.31), (252, 0.23)]
+   pull on breaker 148 by ordinary neutral | single K least -0.25 most 0.25 | least with charge zero (-0.0634, -0.0634) [(62, 0.04), (63, 0.04), (79, 0.04), (84, 0.04), (96, 0.12), (99, 0.12), (176, 0.04), (177, 0.04), (182, 0.31), (252, 0.23)]
+   pull on breaker 132 by neutral of the division, other table | single K least -0.333 most 0.167 | least with charge zero (-0.3333, -0.3333) [(164, 0.5), (471, 0.5)]
+   pull on breaker 148 by neutral of the division, other table | single K least -0.333 most 0.167 | least with charge zero (-0.3333, -0.3333) [(164, 0.5), (471, 0.5)]
+   pull on breaker 132 by both | single K least -0.333 most 0.25 | least with charge zero (-0.3333, -0.3333) [(164, 0.5), (471, 0.5)]
+   pull on breaker 148 by both | single K least -0.333 most 0.25 | least with charge zero (-0.3333, -0.3333) [(164, 0.5), (471, 0.5)]
+   F_R . sextet . scalar {('4c:8 R:2', 'division', 'sectors', 4, 1): 48}
+   F_L . sextet . scalar {}
+   F_L . F_R . scalar {('L:2 R:2', 'ordinary', 'sectors', 0, 0): 32, ('L:2 R:2', 'ordinary', 'sectors', 4, 0): 64, ('L:2 R:2', 'ordinary', 'sectors', 5, 0): 16}
+   sextet . sextet . scalar {('A3:6', 'ordinary', 'sectors', 0, 0): 144, ('A3:6', 'ordinary', 'sectors', 0, 1): 36, ('A3:6', 'ordinary', 'sectors', 0, 2): 144, ('A3:6', 'ordinary', 'sectors', 1, 0): 36, ('singlet', 'ordinary', 'sectors', 1, 2): 6, ('A3:6', 'ordinary', 'sectors', 2, 0): 144, ('singlet', 'ordinary', 'sectors', 2, 1): 6}
+   sextets 13 | mass from first group | sextets without mass 13.0
+   sextets 13 | mass from every ordinary neutral | sextets without mass 0.0
+=== h13
+STRING 13:4 | forces [('4c', 12), ('A7', 56), ('R', 2), ('A1', 2), ("A1'", 2), ("R'", 2), ('L', 2)] | first group -0.01689 [(339, -0.0169), (346, -0.0169)] | k_Y 2.667
+ordinary scalars
+    1 x singlet | mass^2 -0.0858 rule | states 1 neutral 1 | sector (0, 0, 0)  
+    1 x singlet | mass^2 -0.0732 rule | states 1 neutral 1 | sector (2, 0, 0)  
+    1 x A1:2 A1':2 R':2 | mass^2 -0.045 rule | states 8 neutral 0 | sector (1, 0, 0)  
+    2 x A1':2 R':2 | mass^2 -0.031 rule | states 4 neutral 0 | sector (1, 0, 0)  
+    1 x 4c:4 R:2 | mass^2 -0.0239 rule | states 8 neutral 1 | sector (3, 0, 0)  
+    2 x 4c:4 R:2 | mass^2 -0.0169 rule | states 8 neutral 1 | sector (3, 0, 0)  
+    4 x R:2 | mass^2 -0.0113 rule | states 2 neutral 0 | sector (2, 0, 0)  
+    2 x A1:2 | mass^2 -0.0056 rule | states 2 neutral 2 | sector (0, 0, 0)  
+    1 x R:2 L:2 | mass^2 0.0014 rule | states 4 neutral 0 | sector (1, 0, 0)  
+    2 x R:2 A1:2 A1':2 | mass^2 0.0113 rule | states 8 neutral 0 | sector (2, 0, 0)  
+    2 x R':2 | mass^2 0.0113 rule | states 2 neutral 0 | sector (1, 0, 0)  
+    2 x A1':2 | mass^2 0.0141 rule | states 2 neutral 2 | sector (2, 0, 0)  
+    1 x singlet | mass^2 0.0155 rule | states 1 neutral 1 | sector (0, 0, 0)  
+    1 x 4c:4 L:2 | mass^2 0.0239 rule | states 8 neutral 0 | sector (2, 0, 0)  
+    2 x R':2 L:2 | mass^2 0.0281 rule | states 4 neutral 0 | sector (2, 0, 0)  
+    2 x 4c:4 R':2 | mass^2 0.0281 rule | states 8 neutral 1 | sector (0, 0, 0)  
+    1 x singlet | mass^2 0.0281 rule | states 1 neutral 1 | sector (0, 0, 0)  
+    4 x R:2 A1':2 | mass^2 0.031 rule | states 4 neutral 0 | sector (2, 0, 0)  
+    1 x A7:28 | mass^2 0.0619 rule | states 28 neutral 28 | sector (0, 0, 0)  
+    1 x 4c:6 | mass^2 0.0661 rule | states 6 neutral 0 | sector (0, 0, 0)  
+    2 x A7:8 L:2 | mass^2 0.0816 rule | states 16 neutral 0 | sector (2, 1, 0)  
+scalars of the division
+    4 x R:2 R':2 | mass^2 -0.0155 rule | states 8 neutral 4 | sector (1, 1, 1) | K along the group (0.0,)
+    2 x A7:16 A1':2 | mass^2 0.0113 rule | states 32 neutral 32 | sector (3, 0, 1) | K along the group (0.0,)
+    2 x A1:2 L:2 | mass^2 0.0155 rule | states 8 neutral 0 | sector (1, 1, 1) | K along the group (0.0,)
+    4 x 4c:8 | mass^2 0.0155 rule | states 8 neutral 0 | sector (3, 1, 1) | K along the group (0.0,)
+    4 x A1':2 L:2 | mass^2 0.0267 rule | states 8 neutral 0 | sector (1, 1, 1) | K along the group (0.0,)
+    4 x L:2 | mass^2 0.0436 rule | states 4 neutral 0 | sector (1, 1, 1) | K along the group (0.0,)
+    2 x 4c:8 A1:2 | mass^2 0.0493 rule | states 16 neutral 0 | sector (3, 1, 1) | K along the group (0.0,)
+    4 x A7:16 | mass^2 0.0563 rule | states 16 neutral 16 | sector (1, 0, 1) | K along the group (0.0,)
+fermions of one hand
+    1 x 4c:4 A1':2 L:2 | states 16 | sector (0, 0, 0) | Y [-0.5, 0.17]
+    2 x 4c:4 R':2 | states 8 | sector (0, 1, 1) | Y [-0.67, 0.0, 0.33, 1.0]
+    4 x 4c:4 R':2 | states 8 | sector (4, 0, 0) | Y [-0.67, 0.0, 0.33, 1.0]
+    2 x A1':2 R':2 L:2 | states 8 | sector (0, 0, 0) | Y [-0.5, 0.5]
+    2 x A1':2 | states 2 | sector (0, 1, 1) | Y [0.0]
+    2 x A1':2 | states 2 | sector (4, 0, 0) | Y [0.0]
+    2 x A1:2 A1':2 | states 4 | sector (0, 1, 1) | Y [0.0]
+    2 x A1:2 A1':2 | states 4 | sector (4, 0, 0) | Y [0.0]
+    2 x A1:2 R':2 | states 4 | sector (1, 1, 1) | Y [-0.5, 0.5]
+    3 x A1:2 R':2 | states 4 | sector (3, 0, 0) | Y [-0.5, 0.5]
+    1 x A7:8 R':2 L:2 | states 32 | sector (3, 0, 1) | Y [-0.5, 0.5]
+    2 x R':2 L:2 | states 4 | sector (2, 1, 1) | Y [-0.5, 0.5]
+    2 x R':2 | states 2 | sector (1, 1, 1) | Y [-0.5, 0.5]
+    2 x R':2 | states 2 | sector (3, 0, 0) | Y [-0.5, 0.5]
+    1 x R:2 A1':2 L:2 | states 8 | sector (3, 0, 0) | Y [-0.5, 0.5]
+    1 x 4c:4 L:2 | states 8 | sector (2, 1, 1) | Y [-0.5, 0.17]
+    1 x 4c:4 R:2 | states 8 | sector (3, 1, 1) | Y [-0.67, 0.0, 0.33, 1.0]
+    2 x 4c:4 R:2 | states 8 | sector (3, 1, 1) | Y [-1.0, -0.33, 0.0, 0.67]
+    2 x 4c:4 R:2 | states 8 | sector (5, 0, 0) | Y [-1.0, -0.33, 0.0, 0.67]
+    3 x 4c:6 | states 6 | sector (0, 1, 1) | Y [-0.33, 0.33]
+    2 x 4c:6 | states 6 | sector (4, 0, 0) | Y [-0.33, 0.33]
+    2 x A1:2 | states 2 | sector (2, 1, 1) | Y [0.0]
+    2 x A1:2 | states 2 | sector (4, 0, 0) | Y [0.0]
+    1 x A7:28 | states 28 | sector (2, 1, 1) | Y [0.0]
+    2 x A7:8 R:2 L:2 | states 32 | sector (0, 0, 1) | Y [-0.5, 0.5]
+    2 x R:2 A1:2 | states 4 | sector (0, 0, 0) | Y [-0.5, 0.5]
+    4 x R:2 A1:2 | states 4 | sector (2, 1, 1) | Y [-0.5, 0.5]
+    1 x R:2 L:2 | states 4 | sector (1, 1, 1) | Y [-0.5, 0.5]
+    4 x R:2 | states 2 | sector (0, 0, 0) | Y [-0.5, 0.5]
+    4 x R:2 | states 2 | sector (2, 1, 1) | Y [-0.5, 0.5]
+    5 x singlet | states 1 | sector (0, 1, 1) | Y [0.0]
+    1 x singlet | states 1 | sector (2, 1, 1) | Y [0.0]
+    4 x singlet | states 1 | sector (4, 0, 0) | Y [0.0]
+STRING 13:4 | division scalars 288 neutral for SU(3) x SU(2) x Y 144 of them under SU(4) 0 | ordinary neutral 45 under SU(4) 5
+   scalars under SU(4) by length: Counter({('4c:8', 0): 4, ('4c:8 R:2', -6): 3, ("4c:8 R':2", -6): 2, ('4c:8 A1:2', 0): 2, ('4c:6', -6): 1, ('4c:8 L:2', 6): 1})
+   F_R . sextet . scalar {('4c:8 R:2', 'ordinary', 'sectors', 3, 0): 120, ('4c:8 R:2', 'ordinary', 'sectors', 5, 4): 48}
+   F_L . sextet . scalar {('4c:8 L:2', 'ordinary', 'sectors', 2, 0): 24}
+   F_L . F_R . scalar {('R:2 L:2', 'ordinary', 'sectors', 2, 3): 16}
+   sextet . sextet . scalar {('singlet', 'ordinary', 'sectors', 0, 0): 24}
+   sextets 5 | mass from first group | sextets without mass 2.5
+   sextets 5 | mass from every ordinary neutral | sextets without mass 1.0
+   sextets 5 | mass from the same and the neutral of the division | sextets without mass 1.0
+=== exact1
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 5 scalars covered 424 points 5100
+124 (1, 0, 1) A1@1:2 D3@1:4 | p.t -20.0 helicity 0.0 | main -242.07 contact 62.55 | m^2 / g^2 M_s^2 0.0144 | 513 s
+108 (1, 0, 1) A1@1:2 D3@1:4 | p.t -20.0 helicity 0.0 | main -242.11 contact 62.55 | m^2 / g^2 M_s^2 0.0144 | 587 s
+136 (1, 0, 1) D3@3:4 | p.t 16.0 helicity 0.0 | main -314.18 contact -49.5 | m^2 / g^2 M_s^2 0.02917 | 630 s
+86 (1, 1, 0) A1@1:2 A7@2:8 | p.t -20.0 helicity 1.0 | main -427.31 contact -71.61 | m^2 / g^2 M_s^2 0.04001 | 694 s
+128 (1, 0, 1) D3@3:4 | p.t 16.0 helicity 0.0 | main -314.13 contact -49.5 | m^2 / g^2 M_s^2 0.02916 | 741 s
+749 s
+=== exact2
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 3 scalars covered 424 points 7500
+1 (0, 0, 0) 1 | p.t 88.0 helicity -1.0 | main 1171.51 contact 355.2 | m^2 / g^2 M_s^2 -0.12245 | 43 s
+19 (0, 0, 0) A1@1:2 A1@1:2 | p.t 88.0 helicity -1.0 | main 1055.2 contact 236.77 | m^2 / g^2 M_s^2 -0.10362 | 100 s
+108 (1, 0, 1) A1@1:2 D3@1:4 | p.t -20.0 helicity 0.0 | main -222.75 contact 62.55 | m^2 / g^2 M_s^2 0.01285 | 149 s
+156 s
+=== exact3
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 3 scalars covered 512 points 5100
+102 (1, 0, 0) 1 | p.t -32.0 helicity 1.0 | main -87.45 contact 869.42 | m^2 / g^2 M_s^2 -0.06272 | 22 s
+220 (2, 0, 0) D3@1:6 | p.t -32.0 helicity 1.0 | main 619.93 contact 461.4 | m^2 / g^2 M_s^2 -0.08673 | 43 s
+236 (2, 0, 0) 1 | p.t -28.0 helicity 1.0 | main 730.83 contact 57.78 | m^2 / g^2 M_s^2 -0.06325 | 73 s
+86 s
+=== exact4
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 3 scalars covered 684 points 5100
+270 (2, 0, 0) 1 | p.t 16.0 helicity 1.0 | main -230.48 contact 788.26 | m^2 / g^2 M_s^2 -0.04474 | 17 s
+56 (0, 0, 0) 1 | p.t -24.0 helicity -1.0 | main 1808.41 contact -296.81 | m^2 / g^2 M_s^2 -0.12124 | 33 s
+318 (3, 0, 0) A1@3:2 D3@1:4 | p.t 24.0 helicity -1.0 | main -60.79 contact 389.1 | m^2 / g^2 M_s^2 -0.02633 | 49 s
+54 s
+=== fall
+STRING 15:2 ordinary 148 division 64 | kinds {'neutral ordinary': 84, 'Higgs': 32, 'charged ordinary': 32, 'coloured': 16, 'breaker, other': 14, 'breaker, right column': 2, 'neutral X': 32}
+  cap 0.05 neutral ordinary start 0: V/g^2 -0.005881 steps 172 | sum 0.055 | on {'neutral ordinary': 0.0551} | fields on 4 | forces left A1+A1+A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0834, 'breaker, other': 0.0471, 'breaker, right column': 0.0471, 'charged ordinary': 0.0567, 'coloured': 0.0471, 'neutral X': -0.0036, 'neutral ordinary': -0.1023}
+  cap 0.05 neutral ordinary start 1: V/g^2 -0.005881 steps 207 | sum 0.055 | on {'neutral ordinary': 0.0551} | fields on 4 | forces left A1+A1+A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0834, 'breaker, other': 0.0462, 'breaker, right column': 0.0462, 'charged ordinary': 0.0567, 'coloured': 0.0462, 'neutral X': -0.0045, 'neutral ordinary': -0.1023}
+  cap 0.05 everything start 0: V/g^2 -0.005881 steps 248 | sum 0.055 | on {'neutral ordinary': 0.0551} | fields on 4 | forces left A1+A1+A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0834, 'breaker, other': 0.0472, 'breaker, right column': 0.0472, 'charged ordinary': 0.0567, 'coloured': 0.0472, 'neutral X': -0.004, 'neutral ordinary': -0.1023}
+  cap 0.05 everything start 1: V/g^2 -0.005881 steps 300 | sum 0.055 | on {'neutral ordinary': 0.0551} | fields on 4 | forces left A1+A1+A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0834, 'breaker, other': 0.0477, 'breaker, right column': 0.0477, 'charged ordinary': 0.0567, 'coloured': 0.0477, 'neutral X': -0.0066, 'neutral ordinary': -0.1023}
+  cap 0.1 neutral ordinary start 0: V/g^2 -0.010631 steps 249 | sum 0.105 | on {'neutral ordinary': 0.1046} | fields on 8 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0722, 'breaker, other': 0.0548, 'breaker, right column': 0.0548, 'charged ordinary': 0.0588, 'coloured': 0.0548, 'neutral X': -0.0245, 'neutral ordinary': -0.0911}
+  cap 0.1 neutral ordinary start 1: V/g^2 -0.010631 steps 300 | sum 0.105 | on {'neutral ordinary': 0.1046} | fields on 8 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0722, 'breaker, other': 0.0532, 'breaker, right column': 0.0532, 'charged ordinary': 0.0588, 'coloured': 0.0532, 'neutral X': -0.0261, 'neutral ordinary': -0.091}
+  cap 0.1 everything start 0: V/g^2 -0.010631 steps 300 | sum 0.105 | on {'neutral ordinary': 0.1046} | fields on 8 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0722, 'breaker, other': 0.0549, 'breaker, right column': 0.0549, 'charged ordinary': 0.0588, 'coloured': 0.0549, 'neutral X': -0.025, 'neutral ordinary': -0.0255}
+  cap 0.1 everything start 1: V/g^2 -0.010631 steps 300 | sum 0.105 | on {'neutral ordinary': 0.1046} | fields on 7 | forces left A1+A1+A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0722, 'breaker, other': 0.0559, 'breaker, right column': 0.0559, 'charged ordinary': 0.0588, 'coloured': 0.0559, 'neutral X': -0.0283, 'neutral ordinary': -0.0255}
+  cap 0.2 neutral ordinary start 0: V/g^2 -0.019554 steps 221 | sum 0.204 | on {'neutral ordinary': 0.2044} | fields on 10 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0685, 'breaker, other': 0.0707, 'breaker, right column': 0.0707, 'charged ordinary': 0.056, 'coloured': 0.0707, 'neutral X': -0.0552, 'neutral ordinary': -0.0874}
+  cap 0.2 neutral ordinary start 1: V/g^2 -0.019554 steps 300 | sum 0.204 | on {'neutral ordinary': 0.2044} | fields on 10 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0685, 'breaker, other': 0.0682, 'breaker, right column': 0.0682, 'charged ordinary': 0.056, 'coloured': 0.0682, 'neutral X': -0.0578, 'neutral ordinary': -0.0874}
+  cap 0.2 everything start 0: V/g^2 -0.019554 steps 300 | sum 0.204 | on {'neutral ordinary': 0.2044} | fields on 8 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0685, 'breaker, other': 0.0708, 'breaker, right column': 0.0708, 'charged ordinary': 0.056, 'coloured': 0.0708, 'neutral X': -0.0555, 'neutral ordinary': -0.0366}
+  cap 0.2 everything start 1: V/g^2 -0.019553 steps 300 | sum 0.204 | on {'neutral ordinary': 0.2044} | fields on 12 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0684, 'breaker, other': 0.0727, 'breaker, right column': 0.0727, 'charged ordinary': 0.056, 'coloured': 0.0727, 'neutral X': -0.0558, 'neutral ordinary': -0.0366}
+  cap 0.4 neutral ordinary start 0: V/g^2 -0.036289 steps 268 | sum 0.404 | on {'neutral ordinary': 0.404} | fields on 10 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0611, 'breaker, other': 0.1025, 'breaker, right column': 0.1025, 'charged ordinary': 0.0505, 'coloured': 0.1025, 'neutral X': -0.1167, 'neutral ordinary': -0.08}
+  cap 0.4 neutral ordinary start 1: V/g^2 -0.036289 steps 300 | sum 0.404 | on {'neutral ordinary': 0.404} | fields on 10 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0611, 'breaker, other': 0.0981, 'breaker, right column': 0.0981, 'charged ordinary': 0.0505, 'coloured': 0.0981, 'neutral X': -0.118, 'neutral ordinary': -0.08}
+  cap 0.4 everything start 0: V/g^2 -0.041361 steps 277 | sum 0.407 | on {'neutral X': 0.0975, 'neutral ordinary': 0.3092} | fields on 7 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0561, 'breaker, other': 0.0523, 'breaker, right column': 0.0523, 'charged ordinary': 0.0737, 'coloured': 0.1011, 'neutral X': -0.1199, 'neutral ordinary': -0.1095}
+  cap 0.4 everything start 1: V/g^2 -0.041285 steps 192 | sum 0.406 | on {'neutral X': 0.0957, 'neutral ordinary': 0.3107} | fields on 6 | forces left A1+A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0286, 'breaker, other': 0.1055, 'breaker, right column': 0.1055, 'charged ordinary': 0.0716, 'coloured': 0.0576, 'neutral X': -0.1028, 'neutral ordinary': -0.1267}
+=== small (flow with initial sizes^2 1e-8)
+STRING 15:2 small 1e-8 held at zero: nothing
+  start 0 time 54 sum 0.050 V/g^2 -0.00543 | on {'Higgs': 0.0039, 'neutral ordinary': 0.0464} | fields on 12 | forces left A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0006, 'breaker, other': 0.0211, 'breaker, right column': 0.0217, 'charged ordinary': 0.0437, 'coloured': 0.0209, 'neutral X': 0.0083, 'neutral ordinary': -0.0795}
+  start 0 time 58 sum 0.102 V/g^2 -0.01002 | on {'Higgs': 0.0073, 'neutral ordinary': 0.0947} | fields on 12 | forces left A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0085, 'breaker, other': 0.0282, 'breaker, right column': 0.0293, 'charged ordinary': 0.0476, 'coloured': 0.0278, 'neutral X': -0.0093, 'neutral ordinary': -0.0967}
+  start 0 time 64 sum 0.200 V/g^2 -0.01656 | on {'Higgs': 0.013, 'neutral ordinary': 0.1872} | fields on 12 | forces left A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0239, 'breaker, other': 0.0416, 'breaker, right column': 0.0435, 'charged ordinary': 0.0551, 'coloured': 0.0411, 'neutral X': -0.0331, 'neutral ordinary': -0.1293}
+  start 0 time 79 sum 0.403 V/g^2 -0.02772 | on {'Higgs': 0.016, 'neutral ordinary': 0.3867} | fields on 12 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0513, 'breaker, other': 0.0723, 'breaker, right column': 0.074, 'charged ordinary': 0.0625, 'coloured': 0.0716, 'neutral X': -0.0685, 'neutral ordinary': -0.1154}
+  start 0 time 90 sum 0.814 V/g^2 -0.05606 | on {'Higgs': 0.0165, 'neutral ordinary': 0.7976} | fields on 13 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.005, 'breaker, other': 0.1383, 'breaker, right column': 0.14, 'charged ordinary': 0.0402, 'coloured': 0.1377, 'neutral X': -0.163, 'neutral ordinary': -0.1597}
+  start 1 time 57 sum 0.050 V/g^2 -0.00551 | on {'Higgs': 0.0051, 'neutral ordinary': 0.045} | fields on 10 | forces left A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0008, 'breaker, other': 0.021, 'breaker, right column': 0.021, 'charged ordinary': 0.0438, 'coloured': 0.0213, 'neutral X': 0.0055, 'neutral ordinary': -0.0795}
+  start 1 time 61 sum 0.103 V/g^2 -0.01047 | on {'Higgs': 0.0092, 'neutral ordinary': 0.0942} | fields on 10 | forces left A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0093, 'breaker, other': 0.0284, 'breaker, right column': 0.0284, 'charged ordinary': 0.0479, 'coloured': 0.029, 'neutral X': -0.0196, 'neutral ordinary': -0.0972}
+  start 1 time 66 sum 0.200 V/g^2 -0.01711 | on {'Higgs': 0.015, 'neutral ordinary': 0.1851} | fields on 10 | forces left A3+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0337, 'breaker, other': 0.0422, 'breaker, right column': 0.0422, 'charged ordinary': 0.0554, 'coloured': 0.0432, 'neutral X': -0.064, 'neutral ordinary': -0.1293}
+  start 1 time 81 sum 0.406 V/g^2 -0.02808 | on {'Higgs': 0.0153, 'neutral ordinary': 0.3904} | fields on 13 | forces left A3+A7 | least diagonal mass^2 of what is off {'Higgs': 0.0109, 'breaker, other': 0.0753, 'breaker, right column': 0.0753, 'charged ordinary': 0.0629, 'coloured': 0.0765, 'neutral X': -0.1638, 'neutral ordinary': -0.1133}
+  start 1 time 89 sum 0.808 V/g^2 -0.06334 | on {'Higgs': 0.0162, 'neutral ordinary': 0.7914} | fields on 13 | forces left A1+A1+A3+A7 | least diagonal mass^2 of what is off {'Higgs': -0.0187, 'breaker, other': 0.1412, 'breaker, right column': 0.1412, 'charged ordinary': 0.035, 'coloured': 0.1424, 'neutral X': -0.2722, 'neutral ordinary': -0.1303}

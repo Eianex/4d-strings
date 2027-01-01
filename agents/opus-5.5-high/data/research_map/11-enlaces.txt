@@ -996,12 +996,20 @@
 ~trasseis1|trasprimero|sin decidir
 ~trasochotres|trassinder26|tampoco hay fuerza de la derecha
 ~trasochotres|trasgemtop|tres giros distintos, un solo top
-~trasn24|trasprimero|sin decidir
+~trasn24|trasprimero|falla por 0,0027
 ~trasencierra|trascuatro1|por qué se aparta
-~trasencierra|trassetenta|la misma trampa, por comprobar
+~trasencierra|trassetenta|la misma trampa, comprobada
 ~trasdespues|trastrece3|aquí falla
 ~trasdespues|tras73|aquí falla
 ~trasmitades|trasespejo73|por qué lo tiene
 ~trasmitades|trasochotres|no lo tienen
 ~trassitios35|tras73|una de las nueve
-~trasmalla|trasquince2|falta repetirla
+~trasmalla|trasquince2|repetida en tres campos
+~trascruzadas|trasn24|aquí salen cruzadas
+~trascruzadas|trasgemelos|sale de la ley de los gemelos
+~trasarrastre|trashermanos|la misma cuenta
+~trasarrastre|trasn24|una pareja d de más
+~trastraza|trasn34|es la que falla
+~trasn8|trasencierra|color y débil aún encerrados
+~trasnoescudo|trasquince2|por eso se aparta
+~trasnoescudo|trasmirar2|tampoco aquí

@@ -176,6 +176,27 @@ def lift(most="7"):
             print(f"W of {n} fields, coefficient 1, slope {mu}: a = g phi = {aa:.3f}, phi = {aa / .37**.5:.3f} M_s;  coefficient 0.1 to 10: a = {aa * 10 ** (1 / (n - 2)):.3f} to {aa * .1 ** (1 / (n - 2)):.3f}")
 
 
+def refine():
+    """the masses of the six fields on a finer grid of z and with a higher tail (the two errors that count, build_loop20.fine); table values 8 x 16, tail 3"""
+    from build_loop20 import PI, Blocks, Grid, Loop, classes, current, picture
+    S = Loop(9, 0)
+    S.s.spectrum()
+    p, R, _, _ = classes(S)
+    _, r6, cur = current()
+    fr = lambda P: np.r_[P[:6] @ S.FR, P[6:]]
+    for nm, n1, n2, tail, d in (("z 12 x 24", 12, 24, 3., 5e-3), ("tail 3.5", 8, 16, 3.5, 1.5e-2)):
+        G = Grid(n1, n2, tail, nx=5, ny=3, NX=8, NY=6)
+        G.z.reshape(-1, G.n)[:, 1:4] *= d / G.d
+        G.d = d
+        Bl = Blocks(S, G)
+        for i in SIX:
+            Bl.lt.memo.clear()
+            Bl.rt.memo.clear()
+            Ps, _ = picture(R[i, :6], R[i, 6:], r6, cur, S.x)
+            m, c, *_ = G.total(*Bl.join(p[i] @ S.FL, [Bl.right([(fr(P), w) for P, w in Ps]), Bl.right([(fr(R[i]), 1.)])]))
+            print(nm, i, "m^2 / g^2 M_s^2", round(-(m + c).real / (128 * PI**4), 5), flush=True)
+
+
 def after(phi="0.55"):
     """the six fields on, all equal: masses^2 (g^2 M_s^2; tree and one loop) of everything else, by kind; which fields of N30 come next"""
     from build_pot20 import Full
@@ -198,7 +219,27 @@ def after(phi="0.55"):
         neg = w < -1e-3
         on = part[:, neg].sum(1)
         print("   share of N30 fields in the negative masses:", {i: round(float(on[V.at[i]]) / 2, 2) for i in ON if on[V.at[i]] > .1})
-        print("   S: diagonal mass^2", round(float((X[V.at[67]]**2 @ w)), 4), " least one with S in it", round(float(w[part[V.at[67]] > .1].min()), 4))
+        print("   S: diagonal mass^2", round(float(X[V.at[67]]**2 @ w), 4), " least one with S in it", round(float(w[part[V.at[67]] > .1].min()), 4))
+
+
+def chain(wall="0.3", tries="6"):
+    """D, F and one loop on the 30 fields of N30, each phi^2 stopped at WALL (the size where the six-field product stops the direction): how many come on behind the six"""
+    from build_pot20 import Full, settle
+    V = Full(9)
+    a, rng = np.array([V.at[i] for i in ON]), np.random.default_rng(3)
+    base = np.vstack([V.p.S, V.g.H])
+    names = np.array([V.name(i) for i in range(len(V.F))])
+    for wl in map(float, wall.split(",")):
+        runs = sorted((settle(V, a, rng.normal(size=2 * len(a)) * .1, wall=wl) for _ in range(int(tries))), key=lambda z: z[1])
+        h, v = runs[0]
+        u = np.abs(h)**2
+        s = np.flatnonzero(u > 1e-4)
+        print("wall", wl, "V / g^2", [round(z[1], 5) for z in runs], "| fields on", len(s), {int(V.F[i]): round(float(u[i])**.5, 3) for i in s}, "| off", [i for i in ON if u[V.at[i]] <= 1e-4])
+        print("   charges broken", np.linalg.matrix_rank(V.P[s], tol=1e-6), "of 10 | with ours and SU(8)", np.linalg.matrix_rank(np.vstack([base, V.P[s]]), tol=1e-6), "of 22 | roots kept", int((np.abs(V.s.roots @ V.P[s].T).max(1) < 1e-6).sum()))
+        w, X = np.linalg.eigh(V.hessian(h))
+        part = X[:len(u)]**2 + X[len(u):]**2
+        own = np.array([names[part[:, q].argmax()] for q in range(len(w))])
+        print("   least mass^2 by kind", {str(m): (round(float(w[own == m].min()), 4), int((w[own == m] < -1e-3).sum())) for m in sorted(set(names))}, " S", round(float(X[V.at[67]]**2 @ w), 4))
 
 
 def numbers():

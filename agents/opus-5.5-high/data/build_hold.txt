@@ -1,0 +1,135 @@
+$ build_hold.py content 9
+fermions 444 real scalars 764 roots 78 [('A1', 1, 1), ('A1', 1, 1), ('A2', 2, 3), ('A7', 7, 2), ('D3', 3, 1)]
+fermions multiplets of SU(8), by highest weight: {'28': 1, '28b': 0, '8': 0, '8b': 4, '70': 1}  with no charge at all: 0  smallest |p|^2: 2.0
+scalars multiplets of SU(8), by highest weight: {'28': 1, '28b': 1, '8': 8, '8b': 8, '70': 0}  with no charge at all: 0  smallest |p|^2: 2.0
+indices: T(vectors) 8.0 T(fermions) 15.0 T(real scalars) 14.0
+b of SU(8) with all matter = 17.0
+rank of all charges 22 rank of the roots 14
+sum of the charges over the fermions: |t| = 51.8459  component along the roots 0.0
+  Tr q T(SU8) / Tr q x 24 = 1.0  Tr q^3 / Tr q = 0.25
+
+$ build_hold.py numbers
+needed: eps E (1 + A / 2u) = c0 = 0.02468
+u = 0.37: one loop -c0 u^2 = -0.00338
+   Sp(8) alone                b  18.33 A 17.23  Lambda/M_s 8.81e-06  E 6.0e-21  E (1 + A/2u) 1.5e-19  eps needed 1.7e+17
+   SU(8) with all its matter  b  17.00 A 18.58  Lambda/M_s 3.54e-06  E 1.6e-22  E (1 + A/2u) 4.1e-21  eps needed 6.1e+18
+   SU(8) alone                b  29.33 A 10.77  Lambda/M_s 6.93e-04  E 2.3e-13  E (1 + A/2u) 3.6e-12  eps needed 6.9e+09
+   E8 alone                   b 110.00 A  2.87  Lambda/M_s 1.44e-01  E 4.3e-04  E (1 + A/2u) 2.1e-03  eps needed 1.2e+01
+   SO(34) alone               b 117.33 A  2.69  Lambda/M_s 1.62e-01  E 6.9e-04  E (1 + A/2u) 3.2e-03  eps needed 7.7e+00
+   SO(44) alone               b 154.00 A  2.05  Lambda/M_s 2.50e-01  E 3.9e-03  E (1 + A/2u) 1.5e-02  eps needed 1.7e+00
+u = 0.41: one loop -c0 u^2 = -0.00415
+   Sp(8) alone                b  18.33 A 17.23  Lambda/M_s 2.74e-05  E 5.7e-19  E (1 + A/2u) 1.2e-17  eps needed 2.0e+15
+   SU(8) with all its matter  b  17.00 A 18.58  Lambda/M_s 1.20e-05  E 2.1e-20  E (1 + A/2u) 5.0e-19  eps needed 5.0e+16
+   SU(8) alone                b  29.33 A 10.77  Lambda/M_s 1.41e-03  E 3.9e-12  E (1 + A/2u) 5.6e-11  eps needed 4.4e+08
+   E8 alone                   b 110.00 A  2.87  Lambda/M_s 1.74e-01  E 9.1e-04  E (1 + A/2u) 4.1e-03  eps needed 6.0e+00
+   SO(34) alone               b 117.33 A  2.69  Lambda/M_s 1.94e-01  E 1.4e-03  E (1 + A/2u) 6.0e-03  eps needed 4.1e+00
+   SO(44) alone               b 154.00 A  2.05  Lambda/M_s 2.86e-01  E 6.7e-03  E (1 + A/2u) 2.4e-02  eps needed 1.0e+00
+u = 0.48: one loop -c0 u^2 = -0.00569
+   Sp(8) alone                b  18.33 A 17.23  Lambda/M_s 1.27e-04  E 2.6e-16  E (1 + A/2u) 4.9e-15  eps needed 5.0e+12
+   SU(8) with all its matter  b  17.00 A 18.58  Lambda/M_s 6.28e-05  E 1.6e-17  E (1 + A/2u) 3.2e-16  eps needed 7.8e+13
+   SU(8) alone                b  29.33 A 10.77  Lambda/M_s 3.67e-03  E 1.8e-10  E (1 + A/2u) 2.2e-09  eps needed 1.1e+07
+   E8 alone                   b 110.00 A  2.87  Lambda/M_s 2.24e-01  E 2.5e-03  E (1 + A/2u) 1.0e-02  eps needed 2.4e+00
+   SO(34) alone               b 117.33 A  2.69  Lambda/M_s 2.46e-01  E 3.7e-03  E (1 + A/2u) 1.4e-02  eps needed 1.8e+00
+   SO(44) alone               b 154.00 A  2.05  Lambda/M_s 3.44e-01  E 1.4e-02  E (1 + A/2u) 4.4e-02  eps needed 5.6e-01
+size of eps in colour alone: b/32 x 0.077 GeV^4 / (0.24 GeV)^4 = 8.0 ; times (8/3)^2 = 56.7  (0.24 GeV: taken from memory)
+second loop for a minimum at u = 0.37: c1 = 0.0445  V there in M_P^4: -7.0e-05  radius of AdS in M_P^-1: 206.0
+tree + one loop + second loop, V = 0 at u = 0.37: c1 = 0.0334  t = 0.00457  as missing central charge 3t/4 = 0.00342
+   V(u) 0.1 2.43e-04   V(u) 0.2 1.93e-04   V(u) 0.3 4.90e-05   V(u) 0.37 0.00e+00   V(u) 0.45 9.61e-05   V(u) 0.6 1.06e-03   V(u) 1.0 1.32e-02
+S from the tadpole y Lambda^3 / (2 mu g^2), SU(8) alone, y = 0.3: Lambda 6.9e-04  S = 4.0e-09
+S from the tadpole y Lambda^3 / (2 mu g^2), SU(8) alone, y = 1.0: Lambda 6.9e-04  S = 1.3e-08
+S from the tadpole y Lambda^3 / (2 mu g^2), SU(8) with matter, y = 0.3: Lambda 3.5e-06  S = 5.3e-16
+S from the tadpole y Lambda^3 / (2 mu g^2), SU(8) with matter, y = 1.0: Lambda 3.5e-06  S = 1.8e-15
+S = 0.03 needs Lambda = 0.091 M_s, that is b = 89 at u = 0.37
+S = 0.3 needs Lambda = 0.195 M_s, that is b = 131 at u = 0.37
+x from the hidden force: phi = sqrt(4 |eps| (Delta b / b) Lambda^4 / (2 mu g^2)), |eps| = 57, Delta b / b = 0.4, mu = 0.008: 6.0e-05 M_s
+
+$ build_hold.py lift 7
+names {46: '(1,1,1)', 52: '(1,1,1)', 595: '(1,1,1)', 610: '(1,1,1)', 673: '(1,1,1)', 679: '(1,1,1)'} mass^2 [0.05943, 0.0099, -0.01495, 0.04202, -0.02408, -0.0933] sum of the six charges 0
+picture changes of one hand 41 sums [1, 41, 536, 3812, 18545]
+n = 3 | zero total charge: 0 | allowed by the right labels too: 0 []
+n = 4 | zero total charge: 0 | allowed by the right labels too: 0 []
+n = 5 | zero total charge: 0 | allowed by the right labels too: 0 []
+n = 6 | zero total charge: 8 | allowed by the right labels too: 8 [((46, 52, 595, 610, 673), 679, '(1,1,1)'), ((46, 52, 595, 610, 679), 673, '(1,1,1)'), ((46, 52, 595, 673, 679), 610, '(1,1,1)'), ((46, 52, 610, 673, 679), 582, '(1,1,1)'), ((46, 52, 610, 673, 679), 595, '(1,1,1)'), ((46, 595, 610, 673, 679), 52, '(1,1,1)'), ((52, 595, 610, 673, 679), 20, '(1,1,1)'), ((52, 595, 610, 673, 679), 46, '(1,1,1)')]
+n = 7 | zero total charge: 0 | allowed by the right labels too: 0 []
+W of 4 fields, coefficient 1, slope 0.0035: a = g phi = 0.144, phi = 0.237 M_s;  coefficient 0.1 to 10: a = 0.456 to 0.046
+W of 4 fields, coefficient 1, slope 0.002: a = g phi = 0.125, phi = 0.206 M_s;  coefficient 0.1 to 10: a = 0.396 to 0.040
+W of 4 fields, coefficient 1, slope 0.001: a = g phi = 0.105, phi = 0.173 M_s;  coefficient 0.1 to 10: a = 0.333 to 0.033
+W of 5 fields, coefficient 1, slope 0.0035: a = g phi = 0.262, phi = 0.431 M_s;  coefficient 0.1 to 10: a = 0.565 to 0.122
+W of 5 fields, coefficient 1, slope 0.002: a = g phi = 0.239, phi = 0.392 M_s;  coefficient 0.1 to 10: a = 0.514 to 0.111
+W of 5 fields, coefficient 1, slope 0.001: a = g phi = 0.213, phi = 0.350 M_s;  coefficient 0.1 to 10: a = 0.458 to 0.099
+W of 6 fields, coefficient 1, slope 0.0035: a = g phi = 0.356, phi = 0.586 M_s;  coefficient 0.1 to 10: a = 0.633 to 0.200
+W of 6 fields, coefficient 1, slope 0.002: a = g phi = 0.332, phi = 0.546 M_s;  coefficient 0.1 to 10: a = 0.591 to 0.187
+W of 6 fields, coefficient 1, slope 0.001: a = g phi = 0.305, phi = 0.501 M_s;  coefficient 0.1 to 10: a = 0.542 to 0.171
+W of 7 fields, coefficient 1, slope 0.0035: a = g phi = 0.430, phi = 0.707 M_s;  coefficient 0.1 to 10: a = 0.681 to 0.271
+W of 7 fields, coefficient 1, slope 0.002: a = g phi = 0.407, phi = 0.668 M_s;  coefficient 0.1 to 10: a = 0.644 to 0.257
+W of 7 fields, coefficient 1, slope 0.001: a = g phi = 0.379, phi = 0.624 M_s;  coefficient 0.1 to 10: a = 0.601 to 0.239
+W of 8 fields, coefficient 1, slope 0.0035: a = g phi = 0.489, phi = 0.803 M_s;  coefficient 0.1 to 10: a = 0.717 to 0.333
+W of 8 fields, coefficient 1, slope 0.002: a = g phi = 0.466, phi = 0.767 M_s;  coefficient 0.1 to 10: a = 0.684 to 0.318
+W of 8 fields, coefficient 1, slope 0.001: a = g phi = 0.440, phi = 0.724 M_s;  coefficient 0.1 to 10: a = 0.646 to 0.300
+
+$ build_hold.py refine
+z 12 x 24 46 m^2 / g^2 M_s^2 0.05942
+z 12 x 24 52 m^2 / g^2 M_s^2 0.01062
+z 12 x 24 595 m^2 / g^2 M_s^2 -0.01466
+z 12 x 24 610 m^2 / g^2 M_s^2 0.04302
+z 12 x 24 673 m^2 / g^2 M_s^2 -0.02359
+z 12 x 24 679 m^2 / g^2 M_s^2 -0.09302
+tail 3.5 46 m^2 / g^2 M_s^2 0.05928
+tail 3.5 52 m^2 / g^2 M_s^2 0.00979
+tail 3.5 595 m^2 / g^2 M_s^2 -0.0146
+tail 3.5 610 m^2 / g^2 M_s^2 0.04245
+tail 3.5 673 m^2 / g^2 M_s^2 -0.02376
+tail 3.5 679 m^2 / g^2 M_s^2 -0.09195
+table (step 5e-3, 8 x 16, tail 3), build_loop20.py fine
+table with step 5e-3 | 46 main -605.25 contact -135.68 | m^2 / g^2 M_s^2 0.05942
+table with step 5e-3 | 52 main -286.65 contact 163.04 | m^2 / g^2 M_s^2 0.00991
+table with step 5e-3 | 595 main 405.29 contact -219.85 | m^2 / g^2 M_s^2 -0.01487
+table with step 5e-3 | 610 main 1.75 contact -526.51 | m^2 / g^2 M_s^2 0.04209
+table with step 5e-3 | 673 main -237.62 contact 536.84 | m^2 / g^2 M_s^2 -0.024
+table with step 5e-3 | 679 main 551.92 contact 610.76 | m^2 / g^2 M_s^2 -0.09325
+
+$ build_hold.py chain 0.1,0.3 6
+wall 0.1 V / g^2 [np.float64(-0.00825), np.float64(-0.00825), np.float64(-0.00825), np.float64(-0.00825), np.float64(-0.00825), np.float64(-0.00825)] | fields on 7 {51: 0.06, 52: 0.173, 568: 0.119, 595: 0.274, 656: 0.127, 673: 0.24, 679: 0.324} | off [12, 20, 21, 25, 38, 46, 47, 439, 539, 550, 551, 557, 562, 564, 579, 580, 582, 608, 609, 610, 649, 659, 696]
+   charges broken 7 of 10 | with ours and SU(8) 18 of 22 | roots kept 74
+   least mass^2 by kind {'(1,1,1)': (-0.0949, 34), '(1,1,1;8s)': (0.016, 0), '(1,2,2)': (-0.0831, 56), '(4,1,2)': (-0.0045, 16), '(4,2,1)': (-0.0168, 16), '(4b,1,2)': (0.0006, 0), '(4b,2,1)': (-0.0144, 16), '(6,1,1)': (-0.0101, 12)}  S 0.016
+wall 0.3 V / g^2 [np.float64(-0.01394), np.float64(-0.01394), np.float64(-0.01394), np.float64(-0.01394), np.float64(-0.01394), np.float64(-0.01394)] | fields on 10 {46: 0.298, 47: 0.053, 52: 0.337, 568: 0.314, 595: 0.477, 608: 0.053, 610: 0.3, 656: 0.084, 673: 0.448, 679: 0.55} | off [12, 20, 21, 25, 38, 51, 439, 539, 550, 551, 557, 562, 564, 579, 580, 582, 609, 649, 659, 696]
+   charges broken 8 of 10 | with ours and SU(8) 19 of 22 | roots kept 72
+   least mass^2 by kind {'(1,1,1)': (-0.107, 32), '(1,1,1;8s)': (0.0172, 0), '(1,2,2)': (-0.1, 56), '(4,1,2)': (0.0084, 0), '(4,2,1)': (-0.0118, 32), '(4b,1,2)': (-0.0027, 16), '(4b,2,1)': (-0.0073, 16), '(6,1,1)': (-0.0264, 12)}  S 0.0172
+
+$ build_hold.py push 9
+extra U(1): 8  Tr Q = 36.661  FI term of a string with superpartners: xi = 0.0774 M_s^2;  mass^2 = xi Q
+sum of Q along the anomaly: fermions 36.661  scalars of the good hand -29.678  of them ordinary -17.457
+scalars with the left charge of a left-handed fermion: 0  with the opposite one: 0  of 318
+products fermion fermion scalar that add to zero charge: good hand 1934  conjugates 1610 (444, 9)
+push along the 8 U(1) against the sum of the charges of the scalars: cosine +0.949  size 0.0783 against 0.0798
+push along the 8 U(1) against the sum of the charges of the fermions: cosine -0.653  size 0.0783 against 0.0774
+masses minus the push predicted by the scalars, nothing fitted: mean 0.0068 spread 0.0271 ; before: mean 0.0163 spread 0.0339
+cosine with the masses dealt at random: mean 0.002 spread 0.331 largest of 2000 0.863
+ordinary scalars  anomalous direction only  constant +0.0114  |xi| 0.0532  along the anomaly -0.0532  spread 0.0350 -> 0.0322  xi^2/2 = 0.00141
+ordinary scalars  all U(1)                  constant +0.0079  |xi| 0.0837  along the anomaly -0.0566  spread 0.0350 -> 0.0275  xi^2/2 = 0.00350
+all               anomalous direction only  constant +0.0114  |xi| 0.0527  along the anomaly -0.0527  spread 0.0339 -> 0.0308  xi^2/2 = 0.00139
+all               all U(1)                  constant +0.0075  |xi| 0.0783  along the anomaly -0.0511  spread 0.0339 -> 0.0265  xi^2/2 = 0.00306
+N30: charge Q along the anomaly [0.218, 0.218, 0.218, -0.109, 0.218, 0.218, 0.218, -0.109, -0.109, -0.218, -0.546, -0.218, -0.218, -0.218, -0.218, -0.218, -0.546, -0.218, -0.218, -0.218, -0.218, -0.546, -0.218, -0.546, -0.109, 0.218, -0.109, 0.218, 0.436, 0.218]  mean mass^2 0.0247
+S: push 0.0394 of a mass^2 0.0335
+
+$ build_hold.py push 10
+extra U(1): 7  Tr Q = 48.0  FI term of a string with superpartners: xi = 0.1013 M_s^2;  mass^2 = xi Q
+sum of Q along the anomaly: fermions 48.0  scalars of the good hand -32.0  of them ordinary -18.0
+scalars with the left charge of a left-handed fermion: 0  with the opposite one: 0  of 318
+products fermion fermion scalar that add to zero charge: good hand 1876  conjugates 1472 (444, 9)
+push along the 8 U(1) against the sum of the charges of the scalars: cosine +0.930  size 0.0608 against 0.0675
+push along the 8 U(1) against the sum of the charges of the fermions: cosine -0.930  size 0.0608 against 0.1013
+masses minus the push predicted by the scalars, nothing fitted: mean 0.0164 spread 0.033 ; before: mean 0.0232 spread 0.0369
+cosine with the masses dealt at random: mean 0.014 spread 0.333 largest of 2000 0.923
+ordinary scalars  anomalous direction only  constant +0.0181  |xi| 0.0652  along the anomaly -0.0652  spread 0.0385 -> 0.0341  xi^2/2 = 0.00212
+ordinary scalars  all U(1)                  constant +0.0182  |xi| 0.0670  along the anomaly -0.0634  spread 0.0385 -> 0.0336  xi^2/2 = 0.00224
+all               anomalous direction only  constant +0.0173  |xi| 0.0581  along the anomaly -0.0581  spread 0.0369 -> 0.0329  xi^2/2 = 0.00169
+all               all U(1)                  constant +0.0175  |xi| 0.0608  along the anomaly -0.0566  spread 0.0369 -> 0.0323  xi^2/2 = 0.00185
+
+$ build_hold.py slope 15
+least slope with the diagonal D only: 0 -0.0035 {46: 0.167, 52: 0.167, 595: 0.167, 610: 0.167, 673: 0.167, 679: 0.167}
+   tree energy of that direction at equal phases: 3.19e-30
+searches 14 seconds 15 slopes [(-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08'), (-0.0035, '1e-08')]
+    -0.00352 tree part / t^2 1.0e-08 8 {46: 0.165, 47: 0.001, 52: 0.167, 595: 0.167, 608: 0.001, 610: 0.165, 673: 0.167, 679: 0.167} rank 6
+    -0.00352 tree part / t^2 1.0e-08 6 {46: 0.166, 52: 0.167, 595: 0.167, 610: 0.166, 673: 0.167, 679: 0.167} rank 5
+

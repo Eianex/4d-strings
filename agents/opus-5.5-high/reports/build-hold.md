@@ -1,5 +1,5 @@
 **Qué se construye:** la energía de la cuerda 9:0 en función de la intensidad de las fuerzas, g, y del tamaño de los campos encendidos, x, con la fuerza oculta SU(8) incluida.
-**Qué cambia:** *x deja de ser del todo elegido.* En N30 hay seis campos que la propia cuerda enciende y frena, y su tamaño sale cerca de 0,55 veces la masa de la cuerda, del orden del que poníamos a mano. S y g siguen elegidos: la fuerza oculta es de 9 a 18 órdenes de magnitud demasiado débil para fijarlos.
+**Qué cambia:** *una parte de x sale de la cuerda.* En N30 hay seis campos que un lazo enciende y un producto de seis campos frena, cerca de 0,55 veces la masa de la cuerda. Detrás se encienden otros cuatro. Los otros 20 no: N30 entero no es un punto de reposo, y su x sigue elegido. S y g también: a la fuerza oculta le faltan nueve órdenes de magnitud o más para fijarlos.
 **Nuevo y comprobación, elegido:** nuevo, los seis campos con su freno, el no-go en g, y que el empuje de la fuerza anómala lo dan las cargas de los *escalares* y no las de los fermiones. Comprobación: rango 22, b de SU(8), anomalía universal. Elegido: la cuerda, qué campos forman N30, g² = 0,37 y el tamaño de orden uno de un producto de seis campos.
 
 # build-hold: qué puede sujetar los campos y la fuerza en 9:0
@@ -33,13 +33,13 @@ Un freno de seis campos crece muy deprisa: no se nota con valores pequeños y fr
 
 El número que no sé es el tamaño exacto del producto, pero casi no importa: *si fuera diez veces mayor, φ bajaría solo 1,8 veces.* Nosotros poníamos x entre 0,6 y 0,8. Sale del mismo orden sin elegirlo.
 
-**Paso 5. Cuidado con lo que esto no dice.** Son seis campos de treinta. No sé si los otros 24 se encienden detrás, ni si el color aguanta. Y a ese tamaño los siguientes términos ya no son despreciables.
+**Paso 5. Lo que falla.** He dejado libres los 30 campos, con un tope a ese tamaño. Se encienden 10 y 20 se quedan apagados. Sobran todavía fuerzas que no vemos, y *hay campos con color de masa al cuadrado negativa*. Así que la cuerda elige el tamaño de algunos campos, pero no elige N30, y el color sigue sin estar a salvo.
 
 **Paso 6. Una regla nueva.** En 9:0 hay una fuerza U(1) «anómala»: sus cargas no suman cero, y eso crea un empujón sobre los campos con carga. Con supercompañeras se calcula sumando las cargas de los fermiones. *Sin supercompañeras, los fermiones y los escalares ya no van juntos, y las dos sumas tienen signos contrarios.* He mirado las masas ya calculadas: siguen a la suma de los **escalares**, en dirección y en tamaño, sin ajustar nada. Hay artículos que usan la de los fermiones en cuerdas sin supercompañeras; en las nuestras esa cuenta daría el empujón al revés.
 
 **Paso 7. Qué pieza falta.** Para quedarse quieta con energía cero, la cuerda necesita una energía **positiva de nivel árbol** y un segundo lazo positivo. Flujos y devanados no sirven aquí: 9:0 no tiene ningún radio libre donde ponerlos. *La pieza que sí existe y nadie ha calculado es el segundo lazo.* Ahí está el siguiente número que decide.
 
-**Qué decisión permite tomar.** Dejar de buscar en la fuerza oculta. Trabajar x en los seis campos, donde hay algo que calcular, y tratar g como número elegido mientras no haya segundo lazo.
+**Qué decisión permite tomar.** Dejar de buscar en la fuerza oculta. Buscar el punto bueno entre los que contienen esos diez campos, que son los que la cuerda enciende, y tratar g como número elegido mientras no haya segundo lazo.
 
 ## 1. Correcciones a la sección A
 
@@ -95,28 +95,40 @@ Con u = 0,48 harían falta aún 10⁷. **SU(8) no fija g, con ningún signo.**
 Campos 46, 52, 595, 610, 673 y 679. Todos neutros para nuestras fuerzas y para SU(8). `build_hold.py slope` y `lift`.
 
 - **D = F = 0 exacto** con los seis iguales: 3 · 10⁻³⁰. 50 de 50 búsquedas, con todos los signos, acaban en la misma pendiente. `numerical`
-- **Pendiente: @SLOPE@** por unidad de suma de φ² (en g² M_s²). Las seis masas: +0,059, +0,010, −0,015, +0,042, −0,024 y −0,093. *Ninguna otra combinación de N30 baja más.* `numerical`
+- **Pendiente: −0,0023 ± 0,0006** (−0,0035 con la tabla de build-loop20) por unidad de suma de φ² (en g² M_s²). Las seis masas: +0,059, +0,010, −0,015, +0,042, −0,024 y −0,093. *Ninguna otra combinación de N30 con D = F = 0 baja más.* `numerical`; la corrección y el error, `heuristic`: malla de z más fina, −0,0030; cola más alta, −0,0031; extrapoladas las dos como en build-loop20.
 - El empujón anómalo se cancela aquí, porque las seis cargas suman cero. Lo que queda es la parte propia de cada campo.
 - Si 46 se mezcla con 20 y 595 con 582, que tienen las mismas cargas, la pendiente solo puede bajar más: una mezcla siempre baja la menor.
 - **El freno.** Productos permitidos por cargas y por las reglas de la derecha, con todos los campos o todos menos uno dentro de los seis: ninguno con 3, 4 o 5 campos; **ocho con 6** (el de los seis, y los cambiados por 20 o 582). `numerical`
 
 *La cuenta* (`heuristic`): con a = g φ y W = λ a⁶,
 
-    V = −6 · 0,0035 · a² + 6 · λ² a¹⁰ ÷ g²   →   a⁸ = 0,0035 · g² ÷ (5 λ²)
+    V = −6 · 0,0023 · a² + 6 · λ² a¹⁰ ÷ g²   →   a⁸ = 0,0023 · g² ÷ (5 λ²)
 
-@TABLE@
+| λ | a = g φ | φ ÷ M_s |
+|---:|---:|---:|
+| 10 | 0,19 | 0,31 |
+| **1** | **0,34** | **0,56** |
+| 0,1 | 0,60 | 0,99 |
 
-*φ ∝ λ^(−1/4) y a ∝ g^(1/4): casi no depende de g.* Con la relación de build-pot20 entre φ y nuestra x (0,2 ↔ 0,15), sale x entre 0,4 y 0,55. Habíamos puesto 0,6 a 0,8.
+*a ∝ λ^(−1/4) y a ∝ g^(1/4): casi no depende de g.* Los dos productos de más, con 20 y 582, bajan a un 4 %. Con la relación de build-pot20 entre φ y nuestra x (0,2 ↔ 0,15), sale x entre 0,4 y 0,55. Habíamos puesto 0,6 a 0,8.
 
-**Qué corrige.** build-nine y build-pot20 dicen que el lazo apaga los campos de 9:0. Es cierto para la media de los 30 (+0,015 a +0,025) y para el punto de 35 campos (+0,0012). *En N30 hay una dirección que se enciende.*
+**¿Qué se enciende detrás?** (`numerical`, `chain`; los 30 campos libres, seis de seis búsquedas iguales; el tope sustituye a los frenos)
 
-**Lo que no cubre:** el término de un lazo de cuarto orden (build-phi4, sin terminar), que a este tamaño puede ser comparable; si los otros 24 campos se encienden detrás; las masas del color en el mínimo. Los seis rompen 6 de las 8 U(1) de más o de las dos del SU(3) oculto: *todavía quedan fuerzas de más.*
+| Tope de φ² | Se encienden | Cargas rotas, de 10 | (4,2,1) menor | (6,1,1) menor | S |
+|---:|---:|---:|---:|---:|---:|
+| 0,1 | 7 | 7 | −0,017 | −0,010 | +0,016 |
+| 0,3 | **10**: los seis, 568 y 656, y 47 y 608 con poco | 8 | −0,012 | −0,026 | +0,017 |
+
+*Las masas son en g² M_s². Los Higgs (1,2,2) siguen todos negativos.* Quedan 3 fuerzas de más sobre las nuestras y SU(8), contando los que rompen como apagados. **El color no está a salvo**: a este orden, N30 no se sostiene por un lazo. No incluye las masas que dan productos de cuatro o más campos, que a este tamaño cuentan.
+
+**Qué corrige.** build-nine y build-pot20 dicen que el lazo apaga los campos de 9:0. Es cierto para la media de los 30 (+0,015 a +0,025) y para el punto de 35 campos (+0,0012). *En N30 hay una dirección que se enciende.* La media de un conjunto no basta: hay que mirar la peor dirección.
+
 
 ## 5. La fuerza oculta sobre S y x
 
 - S se enciende seguro, pero con 4 · 10⁻⁹ a 10⁻⁸ M_s (Λ de SU(8) sola, y de 0,3 a 1). Hacen falta 0,03 a 0,3. Al revés: S = 0,03 pide Λ = 0,09 M_s, es decir b = 89. *SU(8) no puede.* `heuristic`
 - x: φ cerca de 6 · 10⁻⁵ M_s. Contra +0,008 g² no cuenta. `heuristic`
-- **Lo que sujeta S apagado es el empujón anómalo.** Su masa al cuadrado es +0,0335, y el empujón solo ya da +0,039. Si otros campos lo cancelan, queda −0,006 ± 0,002, y S se encendería. `conjecture` *Es una pista mejor que la fuerza oculta.* En los fondos de build-pot20 con pared pequeña S seguía positivo.
+- **Lo que sujeta S apagado es el empujón anómalo.** Su masa al cuadrado es +0,0335, y el empujón solo ya da +0,039. Si otros campos lo cancelaran del todo, quedaría −0,006 y S se encendería. Con los diez campos encendidos baja a la mitad, +0,017: *va en esa dirección y no llega.* `numerical` las masas, `conjecture` que S llegue a encenderse.
 
 ## 6. La regla del empujón sin supercompañeras
 
@@ -150,16 +162,16 @@ Ajusto las 318 masas de build-loop20 con una constante y un vector ξ en las U(1
 | giro de la derecha | | | | ya usado: es el que quita los radios |
 | energía positiva de árbol | 1 | + | hace falta 0,0046 | **no: es la que falta** |
 
-**Sale:** x de los seis campos, en orden de tamaño. **No sale:** S, g, ni x de los otros 24.
+**Sale:** el tamaño de los seis campos, salvo un número de orden uno. **No sale:** S, g, ni x de los 20 que quedan apagados.
 
 ## 8. Límites
 
 - Las masas vienen de build-loop20, solo la parte diagonal. Ese cálculo no está contrastado por otro autor.
 - El tamaño λ del producto de seis campos no está calculado. Solo sé que está permitido.
-- El potencial de los seis campos mezcla un lazo de orden cuadrado con árbol de orden diez, y se salta el orden cuarto de un lazo.
+- El potencial de los seis campos mezcla un lazo de orden cuadrado con árbol de orden diez, y se salta el orden cuarto de un lazo (build-phi4, sin terminar), que a este tamaño puede ser comparable.
 - g² = 0,37 está tomado de D20, no de N30. Con 0,48 las conclusiones son las mismas.
 - V negativa: nada de esto da un universo casi plano. Ese problema sigue entero.
-- *Incidencia de máquina:* una búsqueda de mínimos con N30 dio una energía que baja sin fin; era el primer aviso de la dirección de los seis campos, porque esa cuenta no llevaba el freno.
+- *Incidencia de máquina:* una búsqueda de mínimos con N30 dio una energía que baja sin fin; era el primer aviso de la dirección de los seis campos, porque esa cuenta no llevaba el freno. Un cálculo de precisión lo paré yo mismo por su PID para rehacerlo solo con las dos mallas que importan.
 
 ## 9. Títulos propuestos
 
@@ -172,15 +184,16 @@ Ajusto las 318 masas de build-loop20 con una constante y un vector ξ en las U(1
 - **R18396** (`numerical`): In both strings the charge-linear part of the one-loop scalar masses follows the sum of the charges of the scalars over 48 pi^2 (cosine 0.95 and 0.93, size within 2 % and 10 %), opposite to the sum over the fermions.
 - **R18397** (`numerical`): N30 contains six fields with D = F = 0 exactly whose mean one-loop mass squared is negative.
 - **R18398** (`numerical`): The first superpotential product that lifts that direction has six fields.
-- **R18399** (`heuristic`): One loop against the six-field product gives phi = 0.55 M_s, as coefficient^(-1/4) and g^(-3/4).
+- **R18399** (`heuristic`): One loop against the six-field product gives phi = 0.55 M_s, as coefficient^(-1/4) and g^(-3/4); order-one coefficient not computed.
 - **R18400** (`heuristic`): A flat vacuum at g^2 = 0.37 asks for a tree energy +0.0046 and a second loop +0.033 in units M_P^4/16.
 - **R18401** (`conjecture`): With the anomalous push cancelled, S has mass squared -0.006 and turns on.
+- **R18402** (`numerical`): On the 30 fields of N30, one loop with D and F turns on ten and leaves twenty off; coloured scalars stay negative, so N30 is not a rest point at this order.
 
-R18402 a R18409 quedan libres.
+R18403 a R18409 quedan libres.
 
 ## 10. Siguiente paso exacto
 
-1. Encender los seis campos con a = 0,33 y calcular las masas al cuadrado de los otros 312 escalares, con D, F y un lazo: **¿se encienden otros de N30?, ¿sigue positivo el color?, ¿y S?** Basta build_pot20 con los seis fijos. Es lo primero.
+1. Entre los conjuntos de 9:0 ya guardados con nueve masas, **quedarse con los que contienen 52, 568, 595, 656, 673 y 679**, y mirar si alguno deja positivo el color con estos tamaños. Basta una lista y `chain`. Es lo primero.
 2. El número λ del producto 46 · 52 · 595 · 610 · 673 · 679: una amplitud de seis campos a nivel árbol.
 3. El segundo lazo, c₁: solo su signo ya decide si g puede pararse.
 
@@ -188,7 +201,7 @@ R18402 a R18409 quedan libres.
 
 - 9:0 no tiene radios libres; lo único libre es el dilatón y los campos con carga.
 - La fuerza oculta no fija g, S ni x: faltan nueve órdenes o más.
-- Seis campos de N30 se encienden solos y se frenan cerca de 0,55 M_s.
+- Seis campos de N30 se encienden solos y se frenan cerca de 0,55 M_s; otros cuatro detrás, 20 no, y el color no queda a salvo.
 - Sin supercompañeras, el empujón anómalo lo dan los escalares.
 
 ## A. A mano, antes del cálculo

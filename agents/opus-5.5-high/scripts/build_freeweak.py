@@ -8,7 +8,7 @@ exact            : full spectrum of what is left: tachyon, gravitino, families, 
 table, show      : the 80 strings: pairs, boxes, products, forces, half charges, groups
 strings          : data file of the 80 strings
 first, ours_first: who goes first at the origin by the rule of build-onetest12 (ours_first: neutral counted for our three forces only)
-old              : the same for the strings with lock of E8 + E8 + E6 (list of build-threeplanes)
+old, compare     : the same for the strings with lock of E8 + E8 + E6 (list of build-threeplanes)
 detail, last, wed: light Higgs, bottom and tau by charges, forces with the chosen masses, pairs married at first order
 env FW           : working folder with the intermediate files
 """
@@ -413,7 +413,7 @@ def old(path, seconds="100", most="15", only=""):
     assert T.TYPES[0] == "E8"
     from build_onebest import Our
     assert T.TYPES[0] == "E8"
-    t0, f = time.time(), DIR + ("old3.pkl" if not only else "old4.pkl")
+    t0, f = time.time(), DIR + ("old_short.pkl" if not only else "old_long.pkl")
     F = pickle.load(open(f, "rb")) if os.path.exists(f) else {}
     L = [l for l in open(path) if l[0] != "#" and "| lock []" not in l]
     for l in L:
@@ -433,6 +433,23 @@ def old(path, seconds="100", most="15", only=""):
         F[nm] = start(s, None, most=int(most), falls=False) | {"right": "no right-handed force yes" in l, "one": "one heavy up quark per Higgs yes" in l}
         pickle.dump(F, open(f, "wb"))
     print("places with lock", len(L), "done", len(F), round(time.time() - t0), "s")
+
+
+def compare():
+    """places of E8 + E8 + E6: neutral for our forces against what touches them; ahead and behind only beyond the error of the rule, 0.0085"""
+    F, G = (pickle.load(open(DIR + f, "rb")) for f in ("old_short.pkl", "old_long.pkl"))
+    sig = lambda d: str([d[k] for k in ("multiplets", "odd", "bound all", "one", "right")] + [(d["bound neutral for us"] or [0])[0]])
+    deep, N = collections.defaultdict(list), collections.defaultdict(list)
+    for n, d in G.items():
+        deep[sig(F[n])].append(d)
+    for n, d in F.items():
+        v = [[x[k][0] for x in [d, *deep.get(sig(d), [])] for k in ks if x.get(k)] for ks in (("neutral for us", "neutral"), ("touches our forces", "Higgs", "electric", "colour"))]
+        a, b = (min(x) if x else None for x in v)
+        low = (d["bound neutral for us"] or [9])[0]
+        w = "undecided" if b is None else "behind" if low - b > .0085 else "ahead" if a is not None and a - b < -.0085 else "undecided"
+        N["neutral " + w, "no right-handed force" if d["right"] else "right-handed force", "one heavy up quark per Higgs" if d["one"] else "-"].append((n, a, low, b, d["bound all"]))
+    for k, v in sorted(N.items()):
+        print(len(v), *k, "| place, neutral found, neutral bound, charged found, bound of everything", v)
 
 
 def ours_first(most="200", *num):

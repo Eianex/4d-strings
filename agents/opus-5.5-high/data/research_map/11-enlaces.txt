@@ -965,3 +965,11 @@
 ~trasordenseis|trasresto|la parte de tres no es una carga nueva
 ~trasveral|trashiggsmitad|por qué falla el tau
 ~trasparejan|trascolor46|los conjuntos que pasaban el filtro
+~traselemento|traspasouno|su cubo es ese paso
+~trascaida|d20|cuatro parejas que caen
+~trascaida|trasveintiuna|la primera prueba
+~trascontar|trasveintiuna|da los signos de la lista
+~trasoncerota|trascontar|una masa de cada signo
+~trasunchoque|trasn30|por qué no bajan bottom y tau
+~trasunchoque|trass4|S⁴ tampoco los separa
+~traselemento|trasxsin|la cuerda sin el tres

@@ -2,9 +2,9 @@
 
 1. **Qué se ha construido.** Dos cosas. (a) D20 dividida además por un paso de orden tres, o sea un paso total de orden seis: unas decenas de cuerdas nuevas. (b) La otra puerta: **trece cuerdas con SU(5) volteada**, hechas con *un solo* paso de orden dos sobre la madre de D20. Sin compañeras, sin taquión, tres familias y medias cargas encerradas.
 2. **Qué cambia.** En el camino de SU(5) volteada, los quarks nuevos que piden las fuerzas son *pares enteros 10 + 10b, dos como mínimo*. Las cuerdas que sirven tienen justo dos, y entonces pesan entre 10³ y 3 · 10⁵ GeV. En D20 eran tres parientes del down. La escala donde se rompe la fuerza unida sube a 10¹⁷ GeV.
-3. **Nuevo:** las trece cuerdas; que la regla de tres de un paso de orden seis no es una carga nueva; que **11:0, la que tiene las mejores fuerzas, es una cuerda de seis familias que un paso de orden tres deja en tres.** **Comprobación:** anomalías, taquiones y gravitinos de cada cuerda. **No hay D21:** ninguna regla de orden dos ni de orden tres protege los dos pares sin que la rompan los campos que rompen SU(5).
+3. **Nuevo:** las trece cuerdas; que la regla de tres de un paso de orden seis no es una carga nueva; que **11:0, la que tiene las mejores fuerzas, es una cuerda de seis familias que un paso de orden tres deja en tres.** **Comprobación:** anomalías, taquiones y gravitinos de cada cuerda. **No hay D21 todavía:** ninguna regla de orden dos ni tres protege los dos pares. Queda *una* cuerda abierta, S0; las otras doce fallan.
 
-Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18355 a R18365, solo propuestas. Un autor, sin lector. Código: `scripts/build_onesix.py`. Salidas: `data/build_onesix.txt`.
+Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18355 a R18366, solo propuestas. Un autor, sin lector. Código: `scripts/build_onesix.py`. Salidas: `data/build_onesix.txt`.
 
 ---
 
@@ -58,9 +58,16 @@ De las doce cuerdas que rompen bien, siete tienen dos pares de verdad y cinco ti
 
 El fallo casi cero no es un acierto: la masa de los pares la pongo yo, y con un número libre se arregla un fallo. Lo que sí dice es **cuántos hacen falta: dos o más.**
 
-**Paso 8. Dónde se para.** Las cuerdas tienen esos pares. Lo difícil es que pesen poco. Busqué una regla de tres, y también un signo, que los protegiera y dejara en paz a los dos campos que rompen SU(5). En las trece cuerdas, ninguno lo hace. Por eso no le pongo el nombre D21.
+**Paso 8. Dónde se para.** Las cuerdas tienen esos pares. Lo difícil es que pesen poco. Busqué una regla de tres, y también un signo, que los protegiera y dejara en paz a los dos campos que rompen SU(5). En las trece cuerdas, ninguno lo hace.
 
-**Paso 9. Qué viene.** Que los pares pesen poco por otra razón: porque su masa necesite muchos campos multiplicados, o un lazo.
+Sin regla, queda elegir bien qué campos se encienden. Lo he buscado en las siete cuerdas, con todas las elecciones posibles a la vez:
+
+- en seis, *todo* vacío que rompe SU(5) sin gastar energía da masa a algún par con tres campos o menos. Cerradas;
+- en una, **S0**, hay un vacío de 76 campos que no lo hace, y deja solo nuestras fuerzas y la oculta.
+
+S0 es la candidata. No le pongo el nombre D21 porque no sé aún cuánto pesan sus pares: solo que no reciben masa con uno, dos ni tres campos.
+
+**Paso 9. Qué viene.** Medir en S0 con cuántos campos multiplicados aparece por fin la masa de los pares, y si las tres familias conservan las suyas.
 
 ---
 
@@ -217,7 +224,26 @@ Con todos los campos neutros que pueden encenderse con D = 0 (de 82 a 148), prod
 - los pares de verdad se casan *a primer o segundo orden* en las siete cuerdas que sirven;
 - en S0 todas las entradas son de orden dos o tres; en las otras seis hay entradas de orden uno.
 
-Para bajarlos a 10³–10⁵ GeV hay que apagar campos. Un segundo orden no basta: haría falta x² = 10⁻¹². Queda apagar, sin una regla que lo mande. `numerical`
+Para bajarlos a 10³–10⁵ GeV hay que apagar campos. `numerical`
+
+### C7. Apagar campos: seis cerradas y una abierta
+
+Un programa entero busca entre *todos* los conjuntos de campos neutros a la vez. Pide: D = 0, al menos un 10 y el 10b encendidos, y ningún producto de hasta n campos con la carga de una masa 10 × 10b. Mira solo cargas, no tamaños.
+
+| cuerda | productos prohibidos | n | ¿hay vacío? |
+|---|---|---|---|
+| **S0** | campos y conjugados | 3 | **sí: 76 campos, quedan 8 raíces nuestras, ninguna U(1) de más** |
+| S0 | solo campos | 4 | sí: 97 campos, lo mismo |
+| S2 | solo campos | 3 | sí: 96 campos, lo mismo |
+| S2, S4, S5, S7, S11, S12 | campos y conjugados | 3 | **no hay ninguno** |
+
+`numerical`. El programa devuelve "imposible", no "no encontrado". Hipótesis: el menor φ² encendido es al menos 1/50 del mayor posible.
+
+**Qué decide.** En esas seis, algún par recibe una masa de 0,0023 · x² · 3 · 10¹⁷ GeV o mayor. Con x = 0,1 son 7 · 10¹² GeV. Las fuerzas piden que la media (en logaritmo) de los dos pares sea 3 · 10⁵ GeV como mucho: el otro tendría que pesar menos de 1 GeV. *Cerradas*, salvo que un coeficiente sea cero por algo que las cargas no ven. `heuristic` en el tamaño.
+
+**S0 sigue abierta.** Con n = 3 la masa empieza como pronto en x⁴. Falta mucho hasta 10⁻¹²: con un conjugado haría falta x⁹ a x = 0,1.
+
+*Error mío, corregido:* la primera vez puse al revés el signo de la carga del escalar. Lo vi porque en S2 no salía una masa de un campo que C6 sí tenía. Las cifras de la tabla son las buenas; las de "campos y conjugados" no dependían del signo.
 
 ## D. El teorema, con sus hipótesis
 
@@ -257,11 +283,15 @@ Una se quedó corta: A4 decía que los sectores "reponen" las familias que se va
 - **R18362** En las 42 cuerdas sin taquión, (Q + u) ÷ 2 = ±3. `numerical`
 - **R18363** SU(5) volteada con M5 cerca de 10¹⁷ GeV pide dos o más pares 10 + 10b; con dos, entre 10³ y 3 · 10⁵ GeV. `numerical` a un lazo
 - **R18364** Ninguna regla de orden dos ni tres de las trece protege esos pares con 10 y 10b neutros. `numerical`, completa
+- **R18366** En S2, S4, S5, S7, S11 y S12 no hay vacío con D = 0 que rompa SU(5) y evite los productos de hasta tres campos (conjugados incluidos) en la masa de los pares; en S0 sí, con 76 campos. `numerical`
 - **R18365** 11:0 con la regla de E11 o E46 es una cuerda de seis familias dividida por un paso de orden tres: 6 → 3. `numerical`
 
 ## H. Siguiente paso exacto
 
-En S0, que es la única de las siete donde los pares no reciben masa a primer orden: hacer la lista de los productos de dos campos que dan masa a las columnas 10b. Son pocos. Buscar un conjunto con D = F = 0 que contenga un 10 y el 10b, rompa todo lo demás y no tenga *ninguno* de esos productos. Después, mirar hasta qué orden siguen ligeros. Si bajan de 10⁶ GeV los dos, hay D21. Si cada conjunto que rompe todas las U(1) contiene uno de esos productos, la puerta de S0 se cierra con una cuenta corta.
+En S0, con el conjunto de 76 campos (está en los datos):
+
+1. Subir n a 4, 5… con conjugados hasta que el programa diga "imposible". Eso da el orden más alto al que se puede retrasar la masa de los pares. Si es menor de 9, S0 se cierra y con ella esta puerta en la madre V = (10,21,37).
+2. Si no se cierra, añadir F = 0, los tres Yukawas de las familias y que los pares (u, L) sí pesen. Luego, las fuerzas con el espectro de verdad. *Solo ahí se decide D21.*
 
 Lo otro que vale la pena: 11:0 leída como 6 → 3. Su defecto es la tercera familia, 10⁻⁸. La madre de seis familias es nueva y da otro punto de partida para corregirla.
 

@@ -615,6 +615,59 @@ def tens(k, first, last):
             print(np.array2string(t, prefix="      ", max_line_width=150), flush=True)
 
 
+def apart(k, which, most="3", clock="40", conj="0"):
+    """string S WHICH of door(): largest set of neutral scalars with D = 0, a 10 and a 10b in it, and no product of up to MOST singlets with the charge of a mass 10 x 10b of our kind (charges only; CONJ = 1: conjugates count as well); then, what forces are left"""
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    s, p = next((s, p) for n, (_a, s, p) in enumerate(strings5(k)) if n == int(which))
+    A4, A7 = next(x for m, x, w in s.G if m == "A4" and w == 1), next(x for m, x, w in s.G if m == "A7" and w == 2)
+    perp, f = np.eye(33) - np.linalg.pinv(A4) @ A4, five(s, p, p.f)
+    al, _ = p.neutral()
+    col = np.array([tenkind(p, A4, x) for x in p.b[al]])
+    key = lambda x: tuple(np.round(72 * x).astype(int).tolist())
+    one = [i for i in range(len(al)) if col[i] == 0]
+    own = lambda z: [i for i in f[z, "1"] if p.fr[i][6:].sum() == -3]
+    U = {key(-(p.f[i] + p.f[j]) @ perp) for i in own("10") for j in own("10b")}   # fermion + fermion + fields = 0, as in Place.terms
+    P = np.round(72 * p.b[al]).astype(int)
+    m = len(al)
+    if int(conj):                                                           # row i + m is the conjugate of row i
+        P, one = np.vstack([P, -P]), one + [i + m for i in one]
+    bad = [{(i,) for i in one if tuple(P[i].tolist()) in U}]
+    idx = {}
+    for i in one:
+        idx.setdefault(tuple(P[i].tolist()), []).append(i)
+    two = [(i, j) for a, i in enumerate(one) for j in one[a:]]
+    Q2 = P[[i for i, _ in two]] + P[[j for _, j in two]]
+    bad.append({tuple(sorted({*two[x]})) for x, v in enumerate(Q2.tolist()) if tuple(v) in U})
+    d2 = collections.defaultdict(list)
+    for x, v in enumerate(Q2.tolist()):
+        d2[tuple(v)].append(x)
+    if int(most) > 2:
+        bad.append({tuple(sorted({i, *two[x]})) for u in U for i in one for x in d2.get(tuple((np.array(u) - P[i]).tolist()), ())})
+    if int(most) > 3:
+        bad.append({tuple(sorted({*two[y], *two[x]})) for u in U for y in range(len(two)) for x in d2.get(tuple((np.array(u) - Q2[y]).tolist()), ())})
+    print("string S", which, "| neutral", len(al), "of them 10", int((col == 1).sum()), "10b", int((col == -1).sum()), "| different charges of a mass", len(U), "| products with 1, 2, 3, 4 fields", [len(x) for x in bad])
+    bad = [{tuple(sorted({i % m for i in c})) for c in b} for b in bad]
+    keep = set()
+    for b in sorted(set().union(*bad), key=len):                             # only the smallest ones matter
+        if not any(set(c) <= set(b) for r in range(1, len(b)) for c in itertools.combinations(b, r) if c in keep):
+            keep.add(b)
+    R_ = [LinearConstraint(np.hstack([p.b[al].T, np.zeros((33, m))]), 0, 0), LinearConstraint(np.hstack([np.eye(m), -np.eye(m)]), -np.inf, 0), LinearConstraint(np.hstack([np.eye(m), -.02 * np.eye(m)]), 0, np.inf)]
+    for c in (1, -1):
+        R_.append(LinearConstraint(np.r_[np.zeros(m), (col == c).astype(float)], 1, np.inf))
+    if keep:
+        X = np.zeros((len(keep), 2 * m))
+        for a, b in enumerate(keep):
+            X[a, [m + i for i in b]] = 1
+        R_.append(LinearConstraint(X, -np.inf, X.sum(1) - 1))
+    z = milp(np.r_[np.zeros(m), -np.ones(m)], constraints=R_, integrality=np.r_[np.zeros(m), np.ones(m)], bounds=Bounds(0, 1), options={"time_limit": float(clock)})
+    print("   conditions", len(keep), "| search:", z.message)
+    if z.x is None:
+        return
+    on = al[z.x[m:] > .5]
+    vis = s.roots[np.abs(s.roots @ A7.T).max(1) < 1e-6]
+    print("   fields on", len(on), "| 10, 10b", [int((col[z.x[m:] > .5] == c).sum()) for c in (1, -1)], "| roots left besides SU(8)", int((np.abs(vis @ p.b[on].T).max(1) < 1e-6).sum()), "(ours 8) | U(1) left", 22 - int(np.linalg.matrix_rank(np.vstack([p.b[on], p.S, A7]), tol=1e-6)), "| fields", on.tolist(), flush=True)
+
+
 def order6(k, which, seed, many):
     """flipped SU(5): the cube is the step of order two number WHICH of flipped() with three whole families and lock; the square is a random T of order three that keeps SU(5) x SU(8)"""
     from types import SimpleNamespace
@@ -675,4 +728,4 @@ def back(k, num, path):
 
 
 if __name__ == "__main__":
-    {"wanted": wanted, "divide": divide, "hunt": hunt, "flipped": flipped, "order6": order6, "door": door, "light5": light5, "tens": tens, "back": back, "both": both, "level": level, "known": known}[sys.argv[1]](*sys.argv[2:])
+    {"wanted": wanted, "divide": divide, "hunt": hunt, "flipped": flipped, "order6": order6, "door": door, "light5": light5, "tens": tens, "apart": apart, "back": back, "both": both, "level": level, "known": known}[sys.argv[1]](*sys.argv[2:])

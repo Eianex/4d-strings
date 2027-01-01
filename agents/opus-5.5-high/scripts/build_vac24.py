@@ -330,14 +330,21 @@ def pattern(st, on, top=6, seeds=2, E=(.1, .05), mass=None):
                         x, R = np.linalg.eigh((H * mass) @ H.T)
                         for q in range(len(x)):
                             u, sv, _ = np.linalg.svd(T @ R[:, q])
-                            val[w, q, round(float(x[q]), 4)].append(sv)
+                            part = (R[:, q] @ H)**2                       # named by its composition: one partner, or a mixture
+                            name = f"H_d {part.argmax()}" if part.max() > .97 else "H_d mixture"
+                            val[w, name].append(sv)
+                            if w == "down":
+                                val["mass", name].append(x[q:q + 1])
                             if w == "down" and sv[0] > 1e-9 and left.get("up") is not None:
-                                val["top-bottom", q].append(np.array([abs(left["up"] @ (u[:, 0] @ A))]))
+                                val["top-bottom", name].append(np.array([abs(left["up"] @ (u[:, 0] @ A))]))
             if left.get("up") is not None and left.get("down") is not None:
                 val["top-bottom"].append(np.array([abs(left["up"] @ left["down"])]))
             if e == E[0] and seed == 0:
                 made = {k: (v**2).sum(0).round(2).tolist() for k, v in (*K.items(), ("H_u", Hu))}
         for k, (x, y) in ((k, v) for k, v in val.items() if len(v) == 2):
+            if k[0] == "mass":
+                res[k].append((None, np.round(x, 4).tolist()))
+                continue
             res[k].append(([None if min(p, q) < 1e-9 else round(float(np.log(p / q) / np.log(E[0] / E[1])), 1) for p, q in zip(x, y, strict=True)], np.round(x, 5).tolist()))
     light = {k: (len(made[k]) and round(sum(made[k])), len(F["~" + k]) - len(F[k]) + round(sum(made[k]))) for k in KIND}
     return light, dict(res), made
@@ -357,7 +364,7 @@ def powers(n, on, top="7", seeds="3", mass=""):
         X = [st.born(st.box[i], st.z[i]) for i in st.pair[0]] if k == "H_u" else [born(st, i) for i in F[k]]
         print("     light", k, [(X[i], i, w) for i, w in enumerate(v) if w > .02])
     for k, v in res.items():
-        print("   ", k, "exponents", [a for a, _ in v], "| values at 0.1", [b for _, b in v] if "top-bottom" in k else v[0][1], flush=True)
+        print("   ", k, "exponents", [a for a, _ in v], "| values at 0.1", [b for _, b in v] if k[0] in ("mass", "top-bottom") or k == "top-bottom" else v[0][1], flush=True)
 
 
 def hunt(n, want="Q!,d-0,L", need="143;144;164;191", order="4", seconds="95", clock="10", seed="0", force="-"):

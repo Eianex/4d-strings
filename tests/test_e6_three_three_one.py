@@ -14128,3 +14128,86 @@ def test_r18605_r18741_integration_125() -> None:
     assert [float(x) for x, _ in rows] == [0.0, 0.05, 0.1, 0.2, 0.4]
     rise = [float(y) for _, y in rows]
     assert rise == sorted(rise) and rise[0] == 0.0144
+
+
+def test_r18683_r18772_integration_126() -> None:
+    """Integration 126: exact path of three fields, one-loop brake, E35, N8 and its breakers."""
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    text = {
+        name: (data / f"build_{name}.txt").read_text(encoding="utf-8")
+        for name in "stopfall higgslift sixsplit exactmin rest35".split()
+    }
+
+    # R18750: |a|^2 = 2 |b|^2 has no solution in the triangular lattice; |a1|^2 + |a2|^2 has
+    norms = {x * x - x * y + y * y for x in range(-60, 61) for y in range(-60, 61)}
+    small = {n for n in norms if 0 < n < 1000}
+    assert not any(2 * n in norms for n in small)
+    assert 1 in norms and 1 + 1 == 2 * 1
+
+    # R18753: strings with a triangle, and with one neutral for our forces and the lock
+    some, neutral, lone = set(), set(), set()
+    for name, total, free in re.findall(
+        r"^T(\d+):\d+ \| triangles (\d+) .*?lock too \d+ perpendicular (\d)",
+        text["exactmin"],
+        re.M,
+    ):
+        if int(total):
+            some.add(int(name))
+        if int(free):
+            neutral.add(int(name))
+        if int(free) == 1:
+            lone.add(int(name))
+    assert (len(some), len(neutral), len(lone)) == (97, 90, 27)
+    # R18755: nine functions, four with a tachyon; 17 strings with a single sound path
+    kinds = re.findall(
+        r"box 3: u\^2 - v\^2 of possible tachyons \{(.*?)\}", text["exactmin"].split("## map")[1]
+    )
+    sick = {i for i, k in enumerate(kinds) if k}
+    assert len(kinds) == 9 and sick == {1, 3, 5, 8}
+    form = {
+        int(name): int(f)
+        for name, f in re.findall(
+            r"^T(\d+):0 \(.*? function (\d) breaks .*?\| lock untouched", text["exactmin"], re.M
+        )
+    }
+    assert {n for n in lone if form[n] in sick} == {32, 33, 34, 35, 46, 59, 66, 74, 89, 111}
+    assert {n for n in lone if form[n] in (0, 4)} == {42, 48, 49, 61, 62, 65, 71, 72, 76, 79, 86}
+    assert {n for n in lone if form[n] == 6} == {36, 43, 45, 57, 60, 67}
+    # R18756, R18758: the energy of string 61 at both ends
+    origin = float(re.search(r"T61:0 energy at the origin \+([\d.]+)", text["exactmin"])[1])
+    drop, mass = re.search(
+        r"^T0:0 .*? t 4\.0 angle 0 .*? (-[\d.]+) slope .*?mass\^2 \[([\d.]+)",
+        text["exactmin"],
+        re.M,
+    ).groups()
+    assert abs(origin + float(drop) - 0.00805) < 1e-5 and float(mass) == 0.0462
+
+    # R18718: sums of kappa^2
+    kappa = [float(x) for x in re.findall(r"STr kappa\^2 (-?[\d.]+) \| bosons", text["stopfall"])]
+    assert min(kappa) == -7.581 and max(kappa) == 10.79
+
+    # R18732, R18733
+    counts = re.findall(r"\('string', 'all'\) (\d+)", text["higgslift"])
+    assert counts == ["49", "142"]
+    assert abs(-0.0237 - 2 * 0.0045 + 0.0327) < 1e-9
+    assert "sum of masses -0.0327" in text["higgslift"]
+    # R18771, R18772, R18769
+    assert "sum [-8.0, 0.0, 0.0, -0.0] rule -8.0" in text["rest35"]
+    assert len(re.findall(r"inside A5 .*? 6 greatest share -0\.0", text["rest35"])) == 6
+    odd = [float(x) for x in re.findall(r"odd lowest (-?[\d.]+)", text["rest35"])]
+    assert odd == [0.0294, 0.0018, -0.059]
+
+    # R18683: k_Y = 2 |Y|^2, traceless
+    y = [1 / 6, 1 / 6, 1 / 6, 0, 0, -1 / 2]
+    assert abs(sum(y)) < 1e-12
+    assert abs(2 * (sum(a * a for a in y) + 2 * (1 / 2) ** 2) - 5 / 3) < 1e-12
+    # R18688: the closed list
+    rows = re.findall(
+        r"^[568] [23] strings (\d+) tachyon (\d+) gravitino only (\d+) clean (\d+)",
+        text["sixsplit"],
+        re.M,
+    )
+    assert [sum(int(r[i]) for r in rows) for i in range(4)] == [1124, 889, 3, 232]

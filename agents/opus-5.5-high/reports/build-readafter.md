@@ -186,6 +186,16 @@ En el origen: SU(4) × SU(4) × SU(8) × SU(2) × SU(2). Una SU(4) lleva el colo
 
 *Un fallo mío corregido.* La primera búsqueda redondeaba los valores y perdía cargas buenas. Lo vi porque en 13:3 desaparecía la conocida. Todo lo que se cita de 13:3, 112, 10:4 y las 56 está repetido. De 73 y la cuerda 12 no hace falta: tras caer no tienen ningún sitio, ni con carga ni sin ella.
 
+**Comprobación del 1 de enero, por aviso de build-exact24.** Esa entrega vio que el programa no encontraba la Y conocida en el origen de N0 y N34.
+
+- *Causa.* Usó la versión anterior al arreglo del redondeo (b7e78272). Con ella reproduzco sus dos ceros, en 4 de 4 ordenaciones. Con la corregida, la Y conocida sale en las dos, en 6 de 6. `numerical`
+- *Los negativos de aquí siguen en pie.* Repetí cada caída con otras proyecciones y otro orden de los estados. En 13:3 y 73, y en las 34 de las 56 que no conservan carga, **no queda ningún sitio con tres familias**: eso es un recuento, no usa el problema lineal. `numerical`
+- Solo la 10:4 depende de la búsqueda: un sitio, sin Y′ hasta k_Y = 5. Sale igual en 4 de 4, con búsqueda completa. `numerical`
+- La 112 conserva una carga con parte en un SU(2), como ya decía la tabla. Sale en 4 de 4.
+- *Límite nuevo.* En cuerdas con muchas clases la búsqueda llega a su tope de 4000 ramas. Entonces avisa («search cut») y no cuenta como un cero. Pasa en el origen de algunas.
+- *Prueba amplia.* En cuerdas de las tres listas, en el origen y tras la caída neutra, la Y conocida sale en 275 de 306; en las otras 31 el programa avisa de que se cortó. **Ninguna se pierde en silencio.** `numerical`
+- La prueba queda en el programa: `control` exige la Y conocida en el origen y tras el grupo neutro; `sure` repite los negativos.
+
 ## 9. Títulos propuestos
 
 - **R18628** Las cargas con tres familias tras encender un grupo son las soluciones de un sistema lineal con las cargas netas del origen y Y′ · p = 0. `symbolic`

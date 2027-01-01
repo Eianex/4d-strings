@@ -12272,9 +12272,65 @@ En N24 solo hay un par, F₀ y F₁. Con los dos libres y las dos Q casadas, una
 
 **10. Estados.** *Abiertas:* N8 (en su SU(6)), 6:1 y 17:20. *En reserva:* N24, N5, N6 y 1:0. *Apartada como vacío y guardada como modelo:* N34. *Apartadas:* N0, N26, N30, 15:2, 19:5, 13:4 y 70. Los informes llaman «candidata» a N34 en algún punto: aquí no lo es. Buscar y no encontrar no prueba que sea imposible.
 
+## 689. Un camino exacto con mínimo; por qué un lazo no frena; la E35 y una suma que es una pendiente; las dos manos; un desplazamiento es otra red (R18683 a R18772)
+
+Informes `build-stopfall`, `build-exactmin`, `build-higgslift`, `build-rest35` y `build-sixsplit`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. Nada es candidato. La ley sigue congelada.* Masas² en g² M_s² y energías en M_s⁴, salvo donde se diga «unidades»: g² M_s² ÷ 48π².
+
+**Nombres.** E35, E61… son las cuerdas 35, 61… de las 115 de E8 × E8 × E6; los informes escriben el número solo. N8, N5, N6, N24 y N34 son de la red nueva. 16:18 es de la lista de 80.
+
+**1. El triángulo** (R18722, R18750, R18754; los dos primeros `symbolic`). Tres campos del cajón 0 y del plano 3 con raíces que suman cero son un módulo exacto:
+
+    t = g² φ² ÷ M_s² = 4 sh² η
+
+Solo lo sienten los sectores de t³. El infinito pediría |a|² = 2|b|² en la red triangular, y 2 no es norma en los enteros de Eisenstein: *el espacio es compacto*. Con dos o más triángulos se abre. Es un rombo doble con esquinas de 60 grados en t = 0, 4, 8 y 4 (`numerical`).
+
+**2. La energía en él** (R18723, R18724, R18753, R18755 a R18758; `numerical` salvo R18757, `symbolic`). De 115 cuerdas, 97 tienen triángulos, 90 alguno neutro y 27 uno solo neutro. Hay nueve funciones de energía, cinco sin taquión: una con el mínimo en el origen y cuatro en t = 4; las otras cuatro caen a un taquión.
+
+| forma | cuerdas | V(t = 4) − V(0) | masa² en el mínimo |
+|---|---|---:|---:|
+| a | E48, E49, E61, E62, E71, E72; E42, E65, E76, E79, E86 | −0,02545 | +0,0462 |
+| b | E36, E43, E45, E57, E60, E67 | −0,00778 | +0,0170 |
+| con taquión | E32, E33, E34, E35, E46, E59, E66, E74, E89, E111 | sin mínimo | |
+
+En la E61, +0,0335 en el origen y +0,0080 en el mínimo. El origen tiene masa² +0,0047: un hoyo pequeño, con el mínimo lejos. En t = 4 la red derecha es la de SO(8) × SU(3) y el rango baja a 20. φ² ≈ 10 M_s² allí, pero es una coordenada. El triángulo rompe una SU(2) oculta.
+
+**3. Módulos de los planos 1 y 2** (R18751 `symbolic`, R18752 `numerical`). No cuestan energía a un lazo. Siete campos de la E47 en proporción 1, 1, 1, 2, 2, 2, 3 dan media exacta −0,0006, cero dentro del error.
+
+**4. Lo que el mínimo no demuestra.** Otras direcciones: en la E61 el primer grupo pierde dos de sus seis campos en la esquina, pero con los que quedan hay otro de media −0,029, *por la regla y en el origen* (R18759). El acoplo corre: la energía es positiva. Dos lazos, sin calcular. El color está en una SU(6) que ningún grupo libre de neutros ordinarios rompe en el origen en E48, E49, E61, E62, E71 y E72 (R18772).
+
+**5. Un lazo no frena la caída corriente** (R18715 a R18721). Por debajo de M_s, un exceso de fermiones en STr M⁴ *sube* la energía a orden φ⁴: el freno pide STr κ² < 0, con M² = κ g² φ². Para parar en φ² = 0,13 M_s² desde una pendiente 0,03 hacen falta unos −50. En ocho grupos de siete cuerdas sale de −7,6 a +10,8. N8 no para hasta φ² ≈ 0,4; la 70 enciende dobletes débiles impares hacia 0,11; N34 tiene pendiente +0,0014 por la regla, signo sin decidir. *Apartado para pendientes de 0,03 o más.*
+
+**6. Levantar el Higgs con productos** (R18707 a R18709, R18725 a R18732). Un producto neutro · H · H′ solo sube masas². Al menos |n_u − n_d| Higgses no los puede pesar ningún neutro; en las 274 lecturas de 203 cuerdas queda alguno a tercer orden. Con D libre, la condición necesaria se cumple en 49 de 80, 89 de 115 y 0 de 8: *más o menos lo que da el azar*. Solo con productos y D = 0, únicamente la E74: quince neutros elegidos levantan el color en x = 0,39 y dejan un par de Higgses a −0,018, pero ella prefiere otro grupo, −0,0203 contra −0,0127. En 16:18 el (6,2) del Higgs y del color queda en cero dentro del error.
+
+**7. La suma que no se mueve** (R18731 `symbolic`, R18733, R18771 `numerical`). Si las cargas de varios campos suman cero, Σ m² no depende de D. En la E35:
+
+    H (−0,0237) + (4,2,1) (−0,0045) + (4,1,2) (−0,0045) = −0,0327
+
+Los tres son del cajón 0 y del plano 3: un triángulo exacto con carga. La suma es su pendiente y, por la regla, sale solo de las fuerzas. *Conjetura:* un Higgs ligero es un triángulo de pendiente cero. Pendientes conocidas: de −0,027 a +0,048.
+
+**8. La E35 se cierra** (R18734, R18765 a R18770). Un punto en reposo tiene que dar masa por productos a algún campo de cada grupo libre de media negativa; D no basta (`symbolic`). La E35 tiene 46 productos de tres y 536 de cuatro entre neutros ciegos a SU(8), y la caída los esquiva: un solo valle, F = 0 hasta cuatro campos, sin reposo para x ≤ 0,42. Un escalar impar con Y = ±½ y carga de SU(8) pasa de +0,063 a +0,002 en x = 0,20 y a −0,059 en 0,42. El triángulo neutro baja sin barrera a un taquión, pendiente −0,027 por dos programas. E46 y E59 tienen los mismos números. No encontrar reposo no demuestra que no exista.
+
+**9. Las dos manos** (R18683 a R18686, R18735). En SU(6) × SU(2) ⊂ E6:
+
+    Y = diag(1/6, 1/6, 1/6, 0, 0, −1/2) + T₃,    k_Y = 5/3
+
+Cada familia es un 27 entero y el 15 tiene una entrada neutra. Para llegar a SU(3) × SU(2) × Y con D = 0, un 15 tiene que compensarse con un 15 conjugado o un 20 (`symbolic`). N8, N5 y N6 tienen los 15 escalares de una sola mano y ningún 20: no bajan de SU(5). Sin la traza, los gemelos de Q y d en N8 son positivos y los de u, L y e, negativos, de −4,0 a −5,3 unidades.
+
+**10. Un desplazamiento es otra red** (R18687 a R18689). Añadir un desplazamiento que conmuta es la misma operación única sobre otra red izquierda con las mismas clases (`symbolic`). Lista cerrada de 1.124 cuerdas que no tocan el primer grupo de N8, N5 o N6: 889 con taquión, 3 solo con gravitino y 232 limpias, 175 con el espectro de la de partida. Ninguna da SU(3) × SU(2) × Y con tres familias.
+
+**11. Correcciones.**
+
+- *`build-rest35` corrige a `build-higgslift`:* en la E35 va primero el grupo neutro, no el débil.
+- *La duda sobre `build_readafter.py` se levanta:* la pérdida venía de la versión anterior al arreglo del redondeo. R18628, R18629, R18640 y R18646 se mantienen, con nota fechada.
+- N8, abierta en la sección 688, se aparta; también N5 y N6.
+
+**12. Estados.** *Abiertas:* E48, E49, E61, E62, E71 y E72, con menos fuerza; E42, E65, E76, E79, E86, E36, E43, E45, E57, E60 y E67; 16:18, sin decidir; 6:1 y 17:20. *En reserva:* E74, N24 y 1:0. *Apartadas:* E35, E46, E59, N8, N5 y N6; las ocho de la red nueva quedan cerradas en las lecturas probadas. *Elegido:* la red, el giro, cuatro dimensiones, los filtros y qué triángulo se enciende. *Sale:* el tamaño y la fase del campo en el mínimo.
+
 ## Siguiente paso
 
-**Lo primero.** Partir la SU(6) de N8 (sección 688, punto 2). *Pregunta exacta:* ¿hay una segunda operación, desplazamiento de orden dos o tres que conmuta con la primera, que deje SU(3) × SU(2) × U(1)², conserve las tres familias y los impares positivos, y no toque los campos encendidos? Lista cerrada; lo mira `build-sixsplit`. A cualquier cuerda nueva, tres cuentas de segundos antes de integrar: la regla de las familias cruzadas, la condición sin integrales de los gemelos ligeros, empezando por los eléctricos, y si el Higgs comparte producto con lo que cae. En marcha y sin conclusiones aquí: `build-sixsplit`, `build-stopfall` y `build-higgslift`. *En comprobación:* las soluciones que pierde `build_readafter.py`. *Sin calcular:* la masa de la pareja d que arrastra un Higgs ligero; el top de N8 en su SU(6); N34 con otra elección de las tres Q ligeras. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** La E61 en su mínimo (sección 689, puntos 2 y 4). *Pregunta exacta:* escrita directamente en t = 4, con la red derecha de SO(8) × SU(3) y t como giro de orden tres en un plano izquierdo, ¿qué masa² media a un lazo tienen los campos 253, 337, 387, 367, 210, 231 y 214? Si es negativa, el punto no es un vacío. A la vez, solo con cargas: ¿puede el color salir de su fuerza grande en E42, E65, E76, E79, E86, E36, E43, E45, E57, E60 y E67? Lo mira `build-corner`. Después, `build-nextlattice`: una sola operación en otras redes de rango 24, con dos filtros antes de integrar, tres familias y campos que rompan con las dos manos. En marcha y sin conclusiones aquí: `build-corner`, `build-readall` y `build-nextlattice`. *Sin calcular:* dos lazos; qué sujeta el acoplo; si hay una razón para un triángulo de pendiente cero con el Higgs; el signo de la pendiente de N34. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (1 de enero de 2027, novena entrada): **Lo primero.** Partir la SU(6) de N8 (sección 688, punto 2). *Pregunta exacta:* ¿hay una segunda operación, desplazamiento de orden dos o tres que conmuta con la primera, que deje SU(3) × SU(2) × U(1)², conserve las tres familias y los impares positivos, y no toque los campos encendidos? Lista cerrada; lo mira `build-sixsplit`. A cualquier cuerda nueva, tres cuentas de segundos antes de integrar: la regla de las familias cruzadas, la condición sin integrales de los gemelos ligeros, empezando por los eléctricos, y si el Higgs comparte producto con lo que cae. En marcha y sin conclusiones aquí: `build-sixsplit`, `build-stopfall` y `build-higgslift`. *En comprobación:* las soluciones que pierde `build_readafter.py`. *Sin calcular:* la masa de la pareja d que arrastra un Higgs ligero; el top de N8 en su SU(6); N34 con otra elección de las tres Q ligeras. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 689: no. De 1.124 cuerdas con un desplazamiento más, ninguna da nuestras tres fuerzas con tres familias, y los campos propios de N8 son de una sola mano. N8 se aparta. La duda sobre `build_readafter.py` se levanta.)*
 
 Anteriores (1 de enero de 2027, octava entrada):  **Lo primero.** ¿Quién se enciende primero en N24? (sección 687, punto 2). *Cálculo exacto:* las masas a un lazo de sus dos Higgs del cajón 6, del Higgs del top, del campo con color más bajo y de los neutros del grupo de −0,0106, con dos mallas y mirando el «pole». Si va primero un neutro, sigue el descenso; si no, lo mismo en las cuerdas 8 y 34 de su lista. En la 70, antes de bajar nada: *¿hay algún neutro que rompa su SU(6) con D = F = 0?* En la 15:2: la masa² del Higgs con los cuatro neutros encendidos, y la malla. En marcha y sin conclusiones aquí: `build-exact24`, `build-vac24` y `build-fallen`. *Sin calcular:* las masas de strange y muon en N24; el cuarto orden de 1:0. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 688: en N24 va primero un grupo con color y fuerza débil, por 0,0027; en la 70 no hay ningún neutro que rompa su SU(6) con D = 0; en la 15:2 el Higgs sigue en −0,10. Las tres dejan de estar abiertas.)*
 

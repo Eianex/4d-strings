@@ -4,6 +4,13 @@ Strings of build_freeweak.py with the exact masses of build_exact24.py (env FW =
 
 read NUM I,J,..   : Y' in each block SU(6) x SU(2): net families, charges, what carries half charges, what the group I,J,.. leaves
 fields NUM W      : scalars under SU(6) x SU(2) of block W: hand, box, exact mass^2; the entries that break it to our forces
+cancel NUM W      : which neutral entries of the block can be on with D = 0 of SU(6)
+list2 NUM N       : closed list of second shifts of order N that commute with t and leave the first group alone
+scan, clean       : spectrum of each one; the clean ones and every pair colour + weak force with net three
+position NUM N    : what the same fields leave in each clean string
+content, hyper    : multiplets of one string; every hypercharge with three families
+pieces NUM W      : mass^2 by pieces of the rule
+cubes             : SU(n) anomalies of the lists
 """
 import collections
 import itertools
@@ -200,7 +207,7 @@ def shifts(num, n, on):
     return s, Q, e_, K, Z[u, :22] @ K, Z[u, 22], cnt, c
 
 
-FIRST = {"8": [19, 55, 85, 113, 118, 186, 232, 233, 248, 249]}
+FIRST = {"8": [19, 55, 85, 113, 118, 186, 232, 233, 248, 249], "5": [19, 83, 84, 85, 86, 123, 192, 264, 295], "6": [23, 70, 120, 139, 191, 192, 199, 239, 249, 327, 328]}   # the first group to fall, exact masses (build-exact24)
 
 
 def list2(num="8", *orders):
@@ -296,7 +303,7 @@ class Two:
 
 def cubic(f, G):
     """anomaly of every SU(n) factor: the largest |sum (p.x)^3| for a generic direction x of its span (simple roots with different weights)"""
-    g = np.array([1., .7, .31, .13, .57, .23, .41, .83, .19])
+    g = np.cos(np.arange(1, 25) ** 2)
     return max((abs(float(((f @ (g[:len(simple(r))] @ simple(r)))**3).sum())) for n, r in G if n != "A1"), default=0.)
 
 
@@ -625,6 +632,56 @@ def antis(side, M, r, straight):
         if {h: v for h, v in n.items() if v} == {-.67: 3, .33: 3}:
             good.append(y)
     return good
+
+
+def pieces(num="8", w="2"):
+    """mass^2 at the origin of the scalars of one block SU(6) x SU(2), by pieces of the rule: forces, products, trace, odd boxes (unit g^2 M_s^2 / 48 pi^2), and exact"""
+    import build_coloursafe as K
+    s, Q, m, e_, _, _ = X.load(num)
+    e, r, R6, R2 = frame(s, int(w))
+    U, P, unit = np.vstack([R6, R2]), K.Pairs(s.out["f"]), 1 / (48 * np.pi**2)
+    _, comp = connected_components(Q.root)
+    for k in range(comp.max() + 1):
+        v = np.flatnonzero(comp == k)
+        if Q.hand[v[0]] < 0 or np.abs(Q.p[v] @ U.T).max() < 1e-6:
+            continue
+        d = len({tuple(x) for x in np.round(Q.p[v] @ e.T * 6).astype(int)}), len(set(np.round(Q.p[v] @ r).tolist()))
+        x = K.four(Q, None, int(v[0]), P)
+        print(d, "odd" if Q.hand[v[0]] == 0 else "field", int(v[0]), "box", int(Q.sec[v[0]][0]), "| forces, products, trace, odd", [round(y, 1) for y in x], "sum", round(sum(x), 1), "without trace", round(sum(x) - x[2], 1), "| rule", round(m[v[0]] / unit, 1), "exact", round(float(e_[v[0]]) / unit, 1), "| trace charge of the block", np.round(s.out["f"][0].sum(0) @ U.T, 3).any())
+
+
+def position(num="8", n="3", seconds="80"):
+    """every clean string with the second shift: the forces that the SAME fields leave in it, and the net (3, 2) of each pair colour + weak force among them"""
+    import os
+    import pickle
+    import time
+    D = pickle.load(open(os.environ["FW"] + f"/sixsplit_{num}_{n}.pkl", "rb"))
+    s, on, t0, by = X.get(num), X.load(num)[1].p[FIRST[num]], time.time(), collections.defaultdict(list)
+    for q, d in D.items():
+        if not d or d["tachyon"] is not None or d["gravitini"]:
+            continue
+        if time.time() - t0 > float(seconds):
+            print("CLOCK at", q)
+            break
+        z = Two(s, d["L"], d["k"], int(n))
+        z.states("fsv")
+        v, f = z.out["v"][0], z.out["f"][0]
+        k = v[np.abs(v @ on.T).max(1) < 1e-6]
+        H = T.algebra(k)
+        ip, P, hit = np.round(k @ k.T).astype(int), np.round(f @ k.T).astype(np.int8), C()
+        who = [next(i for i, (_, r) in enumerate(H) if np.abs(x - x @ np.linalg.pinv(np.array(r)) @ np.array(r)).max() < 1e-6) for x in k]
+        for i in range(len(k)):
+            for j in np.flatnonzero(ip[i] == -1):
+                for h in np.flatnonzero((ip[i] == 0) & (ip[j] == 0)):
+                    a, b, w = P[:, i], P[:, j], P[:, h]
+                    m = int(((a == 1) & (b == 0) & (w == 1)).sum()) - int(((a == 0) & (b == 1) & (w == 1)).sum())
+                    if abs(m) == 3:
+                        hit[H[who[i]][0], H[who[h]][0], who[i] == who[h]] += 1
+        there = all((np.abs(z.out["s"][0] - x).max(1) < 1e-6).any() for x in on)
+        by[d["force"], d["f"], "+".join(sorted(a for a, _ in H)), there, tuple(sorted(hit))].append(q)
+    print("STRING", num, "order", n, round(time.time() - t0), "s")
+    for a, b in sorted(by.items(), key=lambda y: -len(y[1])):
+        print("  ", a[0], a[1], "| the fields leave", a[2], "all still there", a[3], "| net three (3,2) in (colour in, weak in, same force)", a[4], "| strings", len(b), b[:8])
 
 
 if __name__ == "__main__":

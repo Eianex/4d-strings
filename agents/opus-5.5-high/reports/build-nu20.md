@@ -43,3 +43,7 @@ Rejilla: x = 0,17; 0,3; 0,45; 0,6; 0,8; 1. S = 0,001; 0,003; 0,01; 0,03; 0,1. So
 ### A4. ¿Es natural S = 0,01?
 
 El potencial de S es m²|S|² + (acoplamiento) |S|ᵏ/M^(k−4). La masa de build-loop20 es m² = +0,034 g² M_s², **positiva**. En el punto vacío, el lazo apaga S. Con D = 0 por J y k = 8 (S⁴ al cuadrado), un valor S = 0,01 M pediría m² ≈ −S⁶ = −10⁻¹² M². *Con masas de un lazo de 10⁻² M², la escala natural de S es otra: con k = 4 sale 0,1 a 1, y con k = 8, cerca de 0,5.* Un S pequeño pide que las masas de los campos vecinos cancelen esa de S con mucha precisión, o un término D. Hay que decirlo así: **0,01 no es natural.** `heuristic`
+
+### A5. La mano de S (añadido a petición de build-copy23; para build-pot20)
+
+**S nace en el sector sin girar ni dividir, (0, 0, 0). Su mano es visible y vale +1**, igual que la de los campos grandes y la de los que rompen: todos tienen suma de etiquetas derechas +6. No hay mano oculta que corregir, y D = 0 vale como está hecho. Los únicos 128 escalares sin mano de D20 son los (2_L; 8̄), del sector de la división, y aquí están apagados. `numerical`

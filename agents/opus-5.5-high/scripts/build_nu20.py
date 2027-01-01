@@ -8,6 +8,7 @@ a partner of a separated force with matter by ONE conjugate scalar.  One loop (e
 
 check FILE         : D = 0 in all directions, S, orders of what feels SU(8)
 survey FILES       : short lines for several points
+protected LISTS    : exact charges of the neutral fermions at every point of lists every_*.pkl
 run FILE X S SEEDS : forces, top, neutrinos on the grid of X and S (lists with commas)
 """
 import itertools
@@ -307,6 +308,74 @@ def survey(files, xs="0.3,0.6", eps="0.003,0.03,0.3", seeds="3"):
                 print(line, flush=True)
 
 
+def protected(lists, most="2", clock="55"):
+    """for every point of the lists with bound under MOST: with the exact charges, any order and loops, how many neutral fermions stay without mass (a) with the large scalars, (b) with S^4 too, (c) with one breaker; and whether each nu^c of the light families finds at one breaker a partner that has no mass without S or breakers"""
+    from collections import Counter
+    from time import time
+    t0, joint = time(), lambda q, r: np.c_[np.round(72 * np.atleast_2d(q)), np.atleast_2d(r)].astype(np.int64)
+    F, ch, c = joint(p.f[N0], p.fr[N0]), np.abs(p.f[N0] @ g.all.T).max(1) > 1e-6, B.changes()
+    pic, tot, memo = joint(np.zeros((len(c), 33)), c), Counter(), {}
+    out, reps = defaultdict(list), {}
+    for name in lists.split(","):
+        pts = pickle.load(open(name, "rb"))[1]
+        bound = pickle.load(open(name.replace("every", "bound"), "rb"))
+        by = defaultdict(list)
+        for z in pts:
+            if bound[z[2]][0] < float(most):
+                by[z[2]].append(z)
+        print(name, "points", len(pts), "kinds", len(by), "points in them", sum(map(len, by.values())), flush=True)
+        todo = [z for k in sorted(by, key=lambda k: bound[k][0]) for z in by[k]]
+        for z in todo:
+            if time() - t0 > float(clock):
+                tot["clock"] += 1; continue
+            on, br = np.array(z[0]), np.array(z[1])
+            b = Z.BE.basis(np.vstack([joint(p.b[on], p.br[on]), pic]))
+            key = b.tobytes(), tuple(br)
+            if key not in memo:
+                inv, bf = np.linalg.pinv(b.astype(float)), b.astype(float)
+                inside = lambda y: np.abs(np.round(y @ inv) @ bf - y).max(-1) < 1e-3
+                X = F[:, None] + F[None]
+                m0 = inside(X.astype(float))
+                S4 = joint(p.b[Js].sum(0), p.br[Js].sum(0))[0]
+                mS = m0 | inside((X + S4).astype(float)) | inside((X - S4).astype(float))
+                m1 = np.zeros_like(m0)
+                for i in br:
+                    for sg in (1, -1):
+                        m1 |= _full(inside, X, ch, sg * joint(p.b[i], p.br[i])[0])
+                import networkx as nx
+                size = lambda m: 2 * len(nx.max_weight_matching(nx.Graph([(i, j) for i, j in zip(*np.nonzero(np.triu(m, 1)), strict=True)]), maxcardinality=True))
+                memo[key] = tuple(len(N0) - size(m) for m in (m0, mS, m0 | m1))
+            out[z[2], memo[key]].append(len(on))
+            reps.setdefault((z[2], memo[key], len(on)), z)
+    for (k, r), n in sorted(out.items(), key=lambda y: (bound.get(y[0][0], (9,))[0], y[0][1])):
+        print("  kind", k, "bound", round(bound[k][0], 2), "| neutrals without mass: large", r[0], "with S^4", r[1], "with one breaker", r[2], "| points", len(n), "large scalars", min(n), "to", max(n))
+    pickle.dump(reps, open("local/nolock/nu20_reps.pkl", "wb"))
+    print("different lattices", len(memo), dict(tot), round(time() - t0), "s")
+
+
+def quick(first, last, xs="0.3,0.6", eps="0.003,0.01", worst="1", least="0"):
+    """forces only, for one point of each (kind, neutral class, number of large scalars) of protected() where every neutral fermion but the odd one has a mass with one breaker"""
+    reps = pickle.load(open("local/nolock/nu20_reps.pkl", "rb"))
+    todo = [(k, z) for k, z in reps.items() if int(least) <= k[1][2] <= int(worst)]
+    print("points to do", len(todo), "of", len(reps), flush=True)
+    for (kind, r, n), z in todo[int(first):int(last)]:
+        name = f"local/nolock/nu20_r{'_'.join(map(str, kind))}_{r[0]}_{r[1]}_{n}.pkl"
+        pickle.dump(z, open(name, "wb"))
+        P, line = Point(name), ""
+        for x in map(float, xs.split(",")):
+            for ep in map(float, eps.split(",")):
+                f = P.forces(x, ep)
+                line += f" | x {x} S {ep}: " + (f"{f[0]:.2f} {f[1]:.0e}" if len(f) > 1 else "light pair")
+        print(kind, r, n, line, flush=True)
+
+
+def _full(inside, X, ch, y):
+    """pairs with one nu^c: only they feel one breaker"""
+    m = np.zeros(X.shape[:2], bool)
+    m[ch] = inside((X[ch] + y).astype(float))
+    return m | m.T
+
+
 def check(name):
     z = pickle.load(open(name, "rb"))
     on, br = np.array(z[0]), np.array(z[1])
@@ -340,4 +409,4 @@ def run(name, xs, eps, seeds="5"):
 
 
 if __name__ == "__main__":
-    dict(check=check, run=run, survey=survey)[sys.argv[1]](*sys.argv[2:])
+    dict(check=check, run=run, survey=survey, protected=protected, quick=quick)[sys.argv[1]](*sys.argv[2:])

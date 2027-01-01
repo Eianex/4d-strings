@@ -9,6 +9,7 @@ odd NUMBER:PLACE     : table of the couplings of the odd scalars (first time, be
 survey NUMBER:PLACE FIRST STEP HOLD : one direction for each way of giving mass to the extra Q, u, e, with the odd scalars held (HOLD = 0) or not (no)
 grow NUMBER:PLACE CORE SECONDS HOLD SEED : from one of those ways, mass for as many extra pairs of d and L as possible
 signs NUMBER:PLACE SET SET ... : one-loop mass^2 of the scalars that stay light there
+eaten NUMBER:PLACE SET SET ... : the doublet pair that the breaking takes, and its partners d
 twin NUMBER:PLACE ... : every scalar that feels our forces against the fermion with the same hidden charges and labels
 third NUMBER:PLACE KIND : products of four and five fields that join the extra pairs of KIND, and the best rank they allow
 fields NUMBER:PLACE  : neutral scalars by box, plane and forces; mass products of the extra pairs with one of them
@@ -663,6 +664,48 @@ def signs(name, *sets):
         print(on, out, "| least with colour", min(min(out[q], default=0) for q in ("Q", "u", "d", "~d")), flush=True)
 
 
+def eaten(name, *sets):
+    """with each SET on: the doublets that the breaking of the weak SU(3) takes away, sum sqrt(u_a) (rotated breaker a), and their partners d, ~d that join the partner of the lost force; are they in the kernel of the masses?  and what is left afterwards"""
+    st = Str(name)
+    F = st.o.p.F
+    U, D, _ = doublets(st, [])
+    for one in sets:
+        on, rng = [int(x) for x in one.split(",")], np.random.default_rng(5)
+        M = table(st, U, D, on, 6, st.z, st.z, st.p, st.p, rng)
+        rows, hit = {}, {}
+        for side, X in (("u", U), ("d", D)):
+            pos = {(st.key(st.p[x]), tuple(st.z[x].tolist())): k for k, x in enumerate(X)}
+            rows[side] = {a: pos[q] for a in on for r in st.wr if (q := (st.key(st.p[a] + r), tuple(st.z[a].tolist()))) in pos}
+            T = M if side == "u" else M.T
+            hit[side] = {a: int((np.abs(T[k]) > 1e-9).sum()) for a, k in rows[side].items()}
+        r = np.linalg.matrix_rank(M)
+        # the Goldstone direction asks sum_b M_ab phi_b = 0: entries of its rows are then not independent; put it by hand
+        u2 = np.random.default_rng(1).uniform(.5, 1, 400)
+        G = {s: np.zeros(len(X)) for s, X in (("u", U), ("d", D))}
+        for side in "ud":
+            for a, k in rows[side].items():
+                G[side][k] = u2[a]
+        N = M.copy()
+        for side in "ud":                                       # entries kept to zero stay zero: least change in the allowed ones
+            T = N if side == "u" else N.T
+            for c in range(T.shape[1]):
+                w = np.where(np.abs(T[:, c]) > 1e-9, G[side], 0)
+                if w @ w > 0:
+                    T[:, c] -= w * (T[:, c] @ w) / (w @ w)
+        r2 = np.linalg.matrix_rank(N, tol=1e-7)
+        left = np.round(max(np.abs(G["u"] @ N).max(), np.abs(N @ G["d"]).max()), 6)
+        d9 = int(st.chir[F["~d"]].sum())
+        print(on, "| breakers that give H_u, H_d and the entries in their rows", hit, "| rank free", r, "with the eaten pair at zero", r2, "check", left, "| after the breaking: H_u", len(U) - r2 - 1, "H_d", len(D) - r2 - 1, "extra d pairs", d9 - r2 - 1, flush=True)
+        g = G["u"] / np.linalg.norm(G["u"])
+        V = kernel(N, 1e-9)
+        V = kernel((V @ g)[:, None]) @ V                          # light H_u without the eaten one
+        kQ, ku = (kernel(table(st, F[k], F["~" + k], on, 6, st.fz, st.fz, st.fp, st.fp, rng)) for k in "Qu")
+        for n, y in yukawa(st, F["Q"], F["u"], U, on, 1).items():
+            w = np.einsum("ia,jb,hc,abc->hij", kQ, ku, V, y)
+            print("     up matrix of each light H_u with", n, "fields more: singular values", [np.round(np.linalg.svd(x)[1], 3).tolist() for x in w])
+        print("     light H_u by field", [[(st.born(st.box[U[x]], st.z[U[x]]), round(float(v[x])**2, 2)) for x in np.flatnonzero(np.abs(v) > 1e-2)] for v in V], "light u", [[st.born((12 - st.o.s.out["f"][2][F["u"][x], 0]) % 12, st.fz[F["u"][x]]) for x in np.flatnonzero(np.abs(v) > .1)] for v in ku], "light Q", [[(st.born((12 - st.o.s.out["f"][2][F["Q"][x], 0]) % 12, st.fz[F["Q"][x]]), round(float(v[x])**2, 2)) for x in np.flatnonzero(np.abs(v) > .1)] for v in kQ], flush=True)
+
+
 def survey(name, first="0", step="1", hold="0", clock="10"):
     """every FIRST + n STEP of the ways that give mass to all the extra Q, u, e: one direction each (at most one field more per left U(1)), one line each"""
     st = Str(name)
@@ -792,4 +835,4 @@ def flat(name, many="3", seconds="50", want="A,D", most="6"):
 
 
 if __name__ == "__main__":
-    {"fields": fields, "flat": flat, "whole": whole, "choices": choices, "vacuum": vacuum, "third": third, "odd": odd, "survey": survey, "grow": grow, "twin": twin, "signs": signs}[sys.argv[1]](*sys.argv[2:])
+    {"fields": fields, "flat": flat, "whole": whole, "choices": choices, "vacuum": vacuum, "third": third, "odd": odd, "survey": survey, "grow": grow, "twin": twin, "signs": signs, "eaten": eaten}[sys.argv[1]](*sys.argv[2:])

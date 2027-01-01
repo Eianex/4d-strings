@@ -13224,3 +13224,105 @@ def test_r18192_r18279_integration_117() -> None:
         assert found and all("'charges u': 16693" in ln and "'judged'" not in ln for ln in found)
     assert "order 1 ((0, 0, 0, 0, 0), 0, 0, 0) 1/alpha [35.4 47.9 48.8] 6.73" in copy23
     assert 6.6 < (48.8 - 35.4) / 2 < 6.8
+
+
+def test_r18226_r18354_integration_118() -> None:
+    """Integration 118: F = 0 in D20 and 9:0, neutrinos, families by charge, the sister strings."""
+    import re
+    from itertools import product
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    nu, pot, sister, point = (
+        (data / f"build_{name}.txt").read_text(encoding="utf-8")
+        for name in ("nu20", "pot20", "sister", "point20")
+    )
+
+    def part(whole: str, first: str, last: str | None = None) -> str:
+        start = whole.index(first)
+        return whole[start : whole.index(last, start + 1) if last else None]
+
+    # hand of S: fields 67, 70, 78, 87 carry the same right charge, +6, as the other scalars
+    assert "hand of 67, 70, 78, 87: [6, 6, 6, 6]" in pot
+
+    # R18228: forces under 0.6 and heaviest neutrino at the 35-scalar point
+    assert "points 7483 kinds 53 points in them 2003" in nu
+    grid = part(nu, "## survey, grid of 30", "## survey, points of build-end8")
+    assert len(re.findall(r"^   x [\d.]+ S [\d.]+ miss", grid, re.M)) == 30
+    assert max(float(x) for x in re.findall(r" miss ([\d.]+)", grid)) < 0.5
+    assert min(float(x) for x in re.findall(r": (\d\.?\d*e[+-]\d+) ", grid)) > 1e5
+    # R18229: m_top^2 M / M_R^2 in eV, top at 120 GeV
+    floor = [120**2 * 5e17 / mr**2 * 1e9 for mr in (6e12, 1.7e14)]
+    assert 200 < floor[1] < 300 and 1.9e5 < floor[0] < 2.1e5
+    # R18280: 28 scalars protected, 35 scalars not; the 35 are the set of R18332
+    twin = part(nu, "## D20=9 survey", "## D20=9 run")
+
+    def heaviest(name: str) -> list[float]:
+        piece = part(twin, name)
+        piece = piece[: piece.find("\npoint ")] if "\npoint " in piece else piece
+        return [float(x) for x in re.findall(r": (\d\.?\d*e[+-]\d+) ", piece)]
+
+    assert 0.05 < min(heaviest("_28_0.17")) and max(heaviest("_28_0.17")) <= 30
+    assert min(heaviest("_35_0.10")) == 9e4 and max(heaviest("_35_0.10")) == 1e9
+    assert 120**2 / 5e17 * 1e9 / 0.0023**2 > 5 > 120**2 / 5e17 * 1e9 / 0.0023**2 - 1
+
+    # R18310, R18311, R18317: charges modulo three
+    assert point.count("equal: True") == 3
+    for hig, fam, anti in product(range(3), repeat=3):
+        if (fam + anti + hig) % 3 == 0 == (fam + anti - hig) % 3:
+            assert hig == 0 and (fam + anti) % 3 == 0
+    for six, free in product((1, 2), range(3)):
+        breaker = -six % 3  # (6,1,1) squared with two breakers
+        assert any((six + free + m * breaker) % 3 == 0 for m in (1, 3, 5))
+    # R18312: rules with the family condition
+    rules = re.findall(r"^content (\d+) part .*?'rules with \(a\)': (\d+)", point, re.M)
+    count = {k: sum(int(n) for c, n in rules if c == k) for k in ("10", "9", "11")}
+    assert count == {"10": 4279, "9": 4576, "11": 4333} and 3**10 // 2 == 29524
+    # R18314: 92 sets of 10:0 and 20 of 11:0
+    zeros = part(point, "== D = 0 and F = 0 inside each set", "== forces and couplings")
+    ten, eleven = zeros.split("string 11 ")[0], zeros.split("string 11 ")[1].split("== last")[0]
+    ten += part(zeros, "== last two sets")
+    found = re.findall(r"^(\d+) first.*?breaks (\d+) of 22", ten, re.M)
+    assert len({n for n, _ in found}) == 92 and sum(b == "22" for _, b in found) == 70
+    assert len(re.findall(r"breaks 22 of 22", eleven)) == 20
+    # R18315, R18316, R18318
+    p28 = part(point, "== P28 = Z23358 in detail")
+    assert "U(1) left 0 | roots left 64 (ours 8, SU(8) 56)" in p28
+    assert "Z23358 x 0.45: miss 0.50" in p28 and "Z23358 x 0.6: miss 0.60" in p28
+    assert "V_tb 1 (1 to 1)" in p28 and "median 2e+01 1e+00 8e-05" in p28
+    assert round((29.1 - 28.1) / 2, 2) == 0.5
+    alone = part(p28, "Z23358 x 0.6: miss", "Z23358 x 0.6 v 1.7e-5")
+    logs = re.findall(r"327 alone.*?data\) \[(.*?)\]", alone)[0].split(", ")
+    assert 240 < 10 ** -float(logs[4]) < 260 and 1500 < 10 ** -float(logs[3]) < 1600
+    assert "Z22231 scalar masses none x 0.6 miss 0.06" in point
+    assert "Z22231 scalar masses of 10:0 x 0.6 miss 0.72" in point
+
+    # R18330 to R18334
+    assert "products 416" in pot and "products 346" in pot
+    least = [float(x) for x in re.findall(r"^local.*?least of 12 searches \[([\d.]+)", pot, re.M)]
+    assert set(least) == {2.0625, 2.6218, 1.5134, 1.7739}
+    clean = part(pot, "zero (20, 21, 23) ... 35 fields")
+    assert "largest D or F 6.2e-16" in clean and "slope 0.0076" in clean.splitlines()[0]
+    assert "x 0.3 MISS 0.97" in pot and "x 0.6 MISS 0.86" in pot
+    six = part(pot, "######## six")
+    for mark in ("z grid 12 x 24", "tail 3.5"):  # mean with the weights 1/4, 1/4, 1/4, 1/4
+        mu = [float(x) for x in re.findall(rf"^{re.escape(mark)}.*?M_s\^2 (-?[\d.]+)$", six, re.M)]
+        assert len(mu) == 4 and 0 < sum(mu) / 4 < 5e-4
+    free = r"string (\d+) fields neutral 124 wall [\d.]+ .*?'\(4,2,1\)': (-?[\d.]+)"
+    bottoms = re.findall(free, pot, re.S)
+    signs = {k: [float(x) for c, x in bottoms if c == k] for k in ("10", "9")}
+    assert len(signs["10"]) == len(signs["9"]) == 3
+    assert max(signs["10"]) < -0.02 and min(signs["9"]) >= 0
+
+    # R18351 to R18354
+    for mark, rules_all, good in (("## below 19 5 2", 2048, 512), ("## below 19 5 3", 29525, 1499)):
+        piece = sister[sister.index(mark + "\n") :].split("\n## ")[0]
+        assert f"{rules_all} rules" in piece and f"{good} three families complete" in piece
+        assert piece.count("miss with free masses (3.28") == 1 == piece.count("only the breaker")
+    assert 2048 + 29525 == 31573
+    assert "I up to tau2 = 4: 40.400751" in sister
+    tail = -96 / (2 * 4**2)
+    assert abs((40.4008 + tail) / (2 * (2 * 3.141592653589793) ** 4) - 0.012) < 1.1e-3
+    assert "clean35.pkl fields 35 | charged ones 8 pairs not read 0 | every field on" in sister
+    assert sister.count(": 0.03521") == 2 and sister.count(": -0.07411") == 4
+    assert round(0.088 / 0.074, 1) == 1.2

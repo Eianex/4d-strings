@@ -7,6 +7,9 @@ quartic K PATH    : do products of four fields keep the zeros?
 real K PATH SCALES : forces, top, new quarks and M_R with the real values of the fields
 beta K DIRECTION  : masses g^2 k u of the light states along a direction and B = sum k^2 of bosons minus fermions; control with the string that has superpartners
 eights, cross K DIRECTION : tree masses of the scalars of the division (1,2,1;8), diagonal and whole matrix; control against V
+start K FIELDS BREAKERS OUT : zero of D and F on a list of fields
+coloured K POINT, colour K POINT OUT PAIRED : masses of our charged scalars with the fields on; can a D shift keep colour?
+shape, stop       : V along the directions with these numbers
 safe K PATH OUT   : zero of D and F whose lightest eight is heaviest
 """
 import collections
@@ -1008,5 +1011,23 @@ def colour(k, path, out, paired="", steps="80", starts="4"):
             pickle.dump(dict(z, phi=best[:n] + 1j * best[n:]), open(out, "wb"))
 
 
+def stop():
+    """the six fields 46, 52, 595, 610, 673, 679 with equal a = g phi: V = -6 m a^2 + (6 a^2)^2 / (64 pi^2) [B ln(6 a^2) + S + B c] + 6 lam^2 a^10 / g^2, last term from build-hold; does the fourth order move the stop?"""
+    k = (-.2462, -.0873, .0721, .0946)
+    B = .6914 + 32 * sum(x**2 for x in k)
+    S = .0284 + 32 * sum(x**2 * np.log(abs(x)) for x in k)
+    print("B", round(B, 2), "S / B", round(S / B, 2), "| eights negative from sum |phi|^2 =", round(.088 / .2462, 2), ", each phi =", round(float(np.sqrt(.088 / .2462 / 6)), 2))
+    a = np.geomspace(1e-3, 3, 300001)
+    for lam in (.1, 1, 10):
+        out = []
+        for c in (None, -1, 0, .22, 1):
+            V = -6 * .0023 * a**2 + 6 * lam**2 * a**10 / .37
+            if c is not None:
+                V = V + (6 * a**2)**2 / 64 / np.pi**2 * (B * np.log(6 * a**2) + S + B * c)
+            i = int(np.argmin(V))
+            out.append(("without" if c is None else c, round(float(a[i]), 3), round(float(a[i] / .61), 2), float(f"{V[i]:.1e}")))
+        print("lambda", lam, "| (c, a = g phi, phi / M_s, V / M_s^4)", out)
+
+
 if __name__ == "__main__":
-    dict(space=space, quartic=quartic, real=real, beta=beta, eights=eights, cross=cross, safe=safe, shape=shape, start=start, coloured=coloured, colour=colour)[sys.argv[1]](*sys.argv[2:])
+    dict(space=space, quartic=quartic, real=real, beta=beta, eights=eights, cross=cross, safe=safe, shape=shape, start=start, coloured=coloured, colour=colour, stop=stop)[sys.argv[1]](*sys.argv[2:])

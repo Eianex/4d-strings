@@ -1,0 +1,377 @@
+== chain
+0:1 | colour in 30 roots | neutral fields that feel it 4 ordinary, 0 division, least [34.7, None] | 70 of 74 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+16:18 | colour in 30 roots | neutral fields that feel it 8 ordinary, 0 division, least [28.7, None] | 50 of 58 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+0:2 | colour in 30 roots | neutral fields that feel it 8 ordinary, 0 division, least [29.3, None] | 52 of 60 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+0:3 | colour in 30 roots | neutral fields that feel it 8 ordinary, 0 division, least [26.0, None] | 52 of 60 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+6:19 | colour in 30 roots | neutral fields that feel it 4 ordinary, 8 division, least [26.0, 46.0] | 60 of 66 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+4:1 | colour in 30 roots | neutral fields that feel it 6 ordinary, 0 division, least [8.0, None] | 15 of 63 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+4:19 | colour in 12 roots | neutral fields that feel it 0 ordinary, 8 division, least [None, 22.0] | 33 of 40 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+0:4 | colour in 30 roots | neutral fields that feel it 4 ordinary, 0 division, least [40.0, None] | 54 of 58 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+7:16 | colour in 30 roots | neutral fields that feel it 0 ordinary, 8 division, least [None, 40.0] | 80 of 80 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+18:18 | colour in 30 roots | neutral fields that feel it 6 ordinary, 8 division, least [5.3, 32.7] | 71 of 71 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+6:18 | colour in 30 roots | neutral fields that feel it 4 ordinary, 8 division, least [34.7, 51.3] | 60 of 66 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+16:19 | colour in 30 roots | neutral fields that feel it 4 ordinary, 0 division, least [51.3, None] | 64 of 68 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+4:0 | colour in 30 roots | neutral fields that feel it 6 ordinary, 0 division, least [8.0, None] | 121 of 127 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+18:0 | colour in 30 roots | neutral fields that feel it 10 ordinary, 0 division, least [10.7, None] | 129 of 129 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+1:0 | colour in 30 roots | neutral fields that feel it 14 ordinary, 0 division, least [-0.7, None] | 143 of 143 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+15:13 | colour in 12 roots | neutral fields that feel it 5 ordinary, 0 division, least [-2.0, None] | 22 of 65 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+6:2 | colour in 30 roots | neutral fields that feel it 6 ordinary, 8 division, least [-2.7, 48.7] | 65 of 71 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+1:8 | colour in 12 roots | neutral fields that feel it 0 ordinary, 0 division, least [None, None] | 25 of 64 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+2:0 | colour in 30 roots | neutral fields that feel it 6 ordinary, 0 division, least [-5.3, None] | 121 of 127 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+3:1 | colour in 30 roots | neutral fields that feel it 6 ordinary, 8 division, least [2.7, 38.0] | 69 of 69 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+6:1 | colour in 30 roots | neutral fields that feel it 6 ordinary, 0 division, least [2.7, None] | 13 of 63 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+16:17 | colour in 30 roots | neutral fields that feel it 6 ordinary, 8 division, least [5.3, 22.0] | 71 of 71 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+17:20 | colour in 30 roots | neutral fields that feel it 6 ordinary, 8 division, least [22.7, 35.3] | 71 of 71 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+19:13 | colour in 30 roots | neutral fields that feel it 0 ordinary, 16 division, least [None, 30.0] | 96 of 96 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+4:2 | colour in 30 roots | neutral fields that feel it 6 ordinary, 8 division, least [24.0, 48.7] | 65 of 71 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+13:10 | colour in 12 roots | neutral fields that feel it 12 ordinary, 24 division, least [-0.7, -9.3] | 80 of 82 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+6:20 | colour in 30 roots | neutral fields that feel it 0 ordinary, 16 division, least [None, 42.0] | 88 of 88 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+11:0 | colour in 12 roots | neutral fields that feel it 5 ordinary, 0 division, least [-9.3, None] | 129 of 129 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+11:2 | colour in 12 roots | neutral fields that feel it 2 ordinary, 0 division, least [11.3, None] | 68 of 70 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+1:9 | colour in 12 roots | neutral fields that feel it 0 ordinary, 8 division, least [None, 18.7] | 56 of 56 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+3:0 | colour in 30 roots | neutral fields that feel it 10 ordinary, 0 division, least [13.3, None] | 135 of 135 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+6:0 | colour in 30 roots | neutral fields that feel it 6 ordinary, 0 division, least [13.3, None] | 121 of 127 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+16:0 | colour in 30 roots | neutral fields that feel it 10 ordinary, 0 division, least [10.7, None] | 129 of 129 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+17:0 | colour in 30 roots | neutral fields that feel it 10 ordinary, 0 division, least [25.3, None] | 129 of 129 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+13:4 | colour in 12 roots | neutral fields that feel it 6 ordinary, 16 division, least [-11.3, 7.3] | 76 of 77 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+13:2 | colour in 12 roots | neutral fields that feel it 18 ordinary, 16 division, least [8.0, 16.0] | 91 of 91 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+14:1 | colour in 12 roots | neutral fields that feel it 3 ordinary, 8 division, least [-4.0, 6.0] | 24 of 63 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+1:7 | colour in 12 roots | neutral fields that feel it 2 ordinary, 4 division, least [11.3, 14.7] | 79 of 82 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+10:8 | colour in 12 roots | neutral fields that feel it 4 ordinary, 0 division, least [11.3, None] | 56 of 60 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+16:14 | colour in 12 roots | neutral fields that feel it 6 ordinary, 0 division, least [6.7, None] | 72 of 78 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+7:0 | colour in 30 roots | neutral fields that feel it 14 ordinary, 0 division, least [-14.7, None] | 131 of 131 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+11:6 | colour in 12 roots | neutral fields that feel it 3 ordinary, 4 division, least [-14.7, 1.3] | 71 of 71 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+14:8 | colour in 12 roots | neutral fields that feel it 0 ordinary, 4 division, least [None, 17.7] | 68 of 68 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+19:12 | colour in 30 roots | neutral fields that feel it 6 ordinary, 16 division, least [-0.0, 16.0] | 65 of 65 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+0:14 | colour in 30 roots | neutral fields that feel it 6 ordinary, 8 division, least [17.3, 10.7] | 65 of 65 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+5:8 | colour in 12 roots | neutral fields that feel it 0 ordinary, 4 division, least [None, 11.3] | 43 of 44 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+10:1 | colour in 12 roots | neutral fields that feel it 2 ordinary, 0 division, least [11.3, None] | 68 of 70 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+5:0 | colour in 30 roots | neutral fields that feel it 6 ordinary, 0 division, least [8.0, None] | 109 of 115 can be on with D = 0 | colour force left 30 roots | our block A1+A5
+9:18 | colour in 12 roots | neutral fields that feel it 3 ordinary, 4 division, least [-2.7, 13.3] | 71 of 71 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+10:0 | colour in 12 roots | neutral fields that feel it 5 ordinary, 0 division, least [-9.3, None] | 129 of 129 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+10:19 | colour in 12 roots | neutral fields that feel it 3 ordinary, 4 division, least [-14.7, 1.3] | 71 of 71 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+12:0 | colour in 12 roots | neutral fields that feel it 18 ordinary, 0 division, least [8.0, None] | 115 of 115 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+12:1 | colour in 12 roots | neutral fields that feel it 6 ordinary, 24 division, least [8.0, 24.0] | 57 of 63 can be on with D = 0 | colour force left 12 roots | our block A1+D3
+13:1 | colour in 12 roots | neutral fields that feel it 18 ordinary, 16 division, least [13.3, -2.7] | 91 of 91 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+0:0 | colour in 30 roots | neutral fields that feel it 10 ordinary, 0 division, least [14.7, None] | 123 of 123 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+2:2 | colour in 12 roots | neutral fields that feel it 0 ordinary, 4 division, least [None, 11.3] | 59 of 60 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+7:2 | colour in 12 roots | neutral fields that feel it 0 ordinary, 4 division, least [None, 22.0] | 63 of 64 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+11:1 | colour in 12 roots | neutral fields that feel it 4 ordinary, 0 division, least [2.0, None] | 56 of 60 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+13:0 | colour in 12 roots | neutral fields that feel it 18 ordinary, 0 division, least [-4.0, None] | 139 of 139 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+13:11 | colour in 12 roots | neutral fields that feel it 12 ordinary, 24 division, least [13.3, 8.7] | 80 of 82 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+19:0 | colour in 30 roots | neutral fields that feel it 14 ordinary, 0 division, least [-8.0, None] | 133 of 133 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+16:13 | colour in 12 roots | neutral fields that feel it 6 ordinary, 8 division, least [-6.0, -3.3] | 64 of 70 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+6:10 | colour in 12 roots | neutral fields that feel it 2 ordinary, 0 division, least [26.7, None] | 37 of 46 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+14:0 | colour in 12 roots | neutral fields that feel it 7 ordinary, 0 division, least [-8.0, None] | 139 of 139 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+4:18 | colour in 12 roots | neutral fields that feel it 0 ordinary, 0 division, least [None, None] | 55 of 56 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+19:5 | colour in 12 roots | neutral fields that feel it 0 ordinary, 4 division, least [None, 11.3] | 62 of 62 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+9:0 | colour in 12 roots | neutral fields that feel it 5 ordinary, 0 division, least [2.7, None] | 129 of 129 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+15:3 | colour in 12 roots | neutral fields that feel it 0 ordinary, 4 division, least [None, 25.0] | 84 of 84 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+19:6 | colour in 12 roots | neutral fields that feel it 0 ordinary, 4 division, least [None, -0.7] | 62 of 62 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+14:9 | colour in 12 roots | neutral fields that feel it 0 ordinary, 4 division, least [None, 21.7] | 68 of 68 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+7:6 | colour in 12 roots | neutral fields that feel it 0 ordinary, 0 division, least [None, None] | 44 of 44 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+15:2 | colour in 12 roots | neutral fields that feel it 0 ordinary, 4 division, least [None, 18.3] | 84 of 84 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+13:12 | colour in 12 roots | neutral fields that feel it 0 ordinary, 32 division, least [None, 4.0] | 88 of 88 can be on with D = 0 | colour force left 12 roots | our block A1+D3
+15:0 | colour in 12 roots | neutral fields that feel it 7 ordinary, 0 division, least [-10.0, None] | 131 of 131 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+8:20 | colour in 12 roots | neutral fields that feel it 3 ordinary, 8 division, least [-1.3, 31.3] | 65 of 65 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+10:4 | colour in 6 roots | neutral fields that feel it 0 ordinary, 0 division, least [None, None] | 64 of 64 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+8:0 | colour in 12 roots | neutral fields that feel it 7 ordinary, 0 division, least [9.3, None] | 125 of 125 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+15:14 | colour in 12 roots | neutral fields that feel it 4 ordinary, 0 division, least [13.0, None] | 52 of 56 can be on with D = 0 | colour force left 12 roots | our block A1+A1+D3
+13:3 | colour in 12 roots | neutral fields that feel it 6 ordinary, 24 division, least [-4.0, 12.0] | 65 of 71 can be on with D = 0 | colour force left 12 roots | our block A1+D3
+15:1 | colour in 12 roots | neutral fields that feel it 3 ordinary, 8 division, least [-4.0, -2.0] | 31 of 63 can be on with D = 0 | colour force left 6 roots | our block A1+A2
+== close (rule), the 80
+0:1 | single least {'neutral': -19.3, 'hidden': 50.7, 'ours': 24.7} | neutral 3.44 [(-9.3, 0.11, 'neutral'), (-9.3, 0.11, 'neutral'), (-19.3, 0.11, 'neutral'), (26.3, 0.11, 'neutral'), (26.3, 0.11, 'neutral'), (26.3, 0.11, 'neutral'), (15.3, 0.11, 'neutral'), (-12.7, 0.11, 'neutral'), (-12.7, 0.11, 'neutral')] | ours 6.32 [(24.7, 0.0, 'ours'), (34.7, 0.06, 'ours'), (24.7, 0.0, 'ours'), (24.7, 0.0, 'ours'), (24.7, 0.0
+16:18 | single least {'neutral': -54.0, 'hidden': 59.3, 'ours': 11.3} | neutral -18.00 [(-54.0, 0.5, 'neutral'), (18.0, 0.5, 'neutral')] | ours -9.73 [(11.3, 0.02, 'ours'), (11.3, 0.02, 'ours'), (11.3, 0.02, 'ours'), (11.3, 0.02, 'ours'), (28.7, 0.02, 'ours'), (28.7, 0.02, 'ours'), (28.7, 0.02, 'ours'), (31.3, 0.02, 'ours'), (31.3, 0.02, 'ours'), (11.7, 0.02, 'neutral'), (10.7, 0.02, 'neutral'), (-43.3, 0.04, 'neutra
+0:2 | single least {'neutral': -60.7, 'hidden': 56.7, 'ours': 8.7} | neutral -8.00 [(6.7, 0.14, 'neutral'), (6.7, 0.14, 'neutral'), (8.7, 0.14, 'neutral'), (26.7, 0.14, 'neutral'), (8.7, 0.14, 'neutral'), (-60.7, 0.14, 'neutral'), (-52.7, 0.14, 'neutral')] | ours -9.67 [(8.7, 0.17, 'ours'), (8.7, 0.17, 'ours'), (8.7, 0.08, 'neutral'), (8.7, 0.08, 'neutral'), (-52.7, 0.17, 'neutral'), (-60.7, 0.08, 'neutral'), (29.3, 
+0:3 | single least {'neutral': -64.0, 'hidden': 58.0, 'ours': 8.0} | neutral -8.86 [(4.0, 0.14, 'neutral'), (4.0, 0.14, 'neutral'), (32.0, 0.14, 'neutral'), (6.0, 0.14, 'neutral'), (6.0, 0.14, 'neutral'), (-64.0, 0.14, 'neutral'), (-50.0, 0.14, 'neutral')] | ours -11.00 [(8.0, 0.17, 'ours'), (8.0, 0.17, 'ours'), (6.0, 0.08, 'neutral'), (6.0, 0.08, 'neutral'), (-50.0, 0.08, 'neutral'), (26.0, 0.17, 'ours'), (-50.0, 0.
+6:19 | single least {'neutral': -64.0, 'hidden': None, 'ours': 8.0} | neutral 14.50 [(4.0, 0.25, 'neutral'), (4.0, 0.25, 'neutral'), (25.0, 0.25, 'neutral'), (25.0, 0.25, 'neutral')] | ours -2.00 [(8.0, 0.25, 'ours'), (22.0, 0.25, 'ours'), (-64.0, 0.25, 'neutral'), (26.0, 0.25, 'ours')]
+4:1 | single least {'neutral': -13.3, 'hidden': -2.0, 'ours': 6.7} | neutral -6.86 [(-2.0, 0.14, 'SU(8)'), (-2.0, 0.14, 'SU(8)'), (-2.0, 0.14, 'SU(8)'), (-2.0, 0.14, 'SU(8)'), (-13.3, 0.14, 'neutral'), (-13.3, 0.14, 'neutral'), (-13.3, 0.14, 'neutral')] | ours -4.80 [(-2.0, 0.1, 'SU(8)'), (-2.0, 0.1, 'SU(8)'), (-2.0, 0.1, 'SU(8)'), (-2.0, 0.1, 'SU(8)'), (-13.3, 0.13, 'neutral'), (6.7, 0.03, 'ours'), (6.7, 0.03, 'ours
+4:19 | single least {'neutral': -53.3, 'hidden': 56.0, 'ours': 6.7} | neutral 4.00 [(-2.7, 0.25, 'neutral'), (-2.7, 0.25, 'neutral'), (10.7, 0.25, 'neutral'), (10.7, 0.25, 'neutral')] | ours -12.00 [(-24.0, 0.25, 'neutral'), (22.7, 0.25, 'ours'), (6.7, 0.25, 'ours'), (-53.3, 0.25, 'neutral')]
+0:4 | single least {'neutral': -22.0, 'hidden': 56.0, 'ours': 6.0} | neutral -0.00 [(6.0, 0.2, 'neutral'), (-4.0, 0.1, 'neutral'), (8.0, 0.2, 'neutral'), (-4.0, 0.1, 'neutral'), (8.0, 0.2, 'neutral'), (-18.0, 0.1, 'neutral'), (-18.0, 0.1, 'neutral')] | ours 2.43 (bound 1.27) [(6.0, 0.02, 'neutral'), (6.0, 0.14, 'neutral'), (30.0, 0.02, 'ours'), (30.0, 0.02, 'ours'), (30.0, 0.02, 'ours'), (30.0, 0.02, 'ours'), (40.0, 
+7:16 | single least {'neutral': -18.0, 'hidden': None, 'ours': 6.0} | neutral -12.50 [(-18.0, 0.25, 'neutral'), (-18.0, 0.25, 'neutral'), (-7.0, 0.25, 'neutral'), (-7.0, 0.25, 'neutral')] | ours none (status 2: 2 none exists, 1 clock)
+18:18 | single least {'neutral': -45.3, 'hidden': -15.3, 'ours': 5.3} | neutral -10.29 [(-24.0, 0.14, 'neutral'), (6.7, 0.14, 'neutral'), (-15.3, 0.14, 'SU(8)'), (-15.3, 0.14, 'SU(8)'), (-15.3, 0.14, 'SU(8)'), (-15.3, 0.14, 'SU(8)'), (6.7, 0.14, 'neutral')] | ours -7.89 [(-24.0, 0.11, 'neutral'), (5.3, 0.05, 'ours'), (5.3, 0.03, 'neutral'), (5.3, 0.03, 'neutral'), (5.3, 0.02, 'ours'), (9.3, 0.05, 'ours'), (9.3, 0.07,
+6:18 | single least {'neutral': -55.3, 'hidden': None, 'ours': 3.3} | neutral 12.50 [(1.3, 0.25, 'neutral'), (1.3, 0.25, 'neutral'), (23.7, 0.25, 'neutral'), (23.7, 0.25, 'neutral')] | ours 0.00 [(3.3, 0.25, 'ours'), (17.3, 0.25, 'ours'), (-55.3, 0.25, 'neutral'), (34.7, 0.25, 'ours')]
+16:19 | single least {'neutral': -44.3, 'hidden': 60.7, 'ours': 2.7} | neutral -5.00 [(-19.3, 0.25, 'neutral'), (8.7, 0.08, 'neutral'), (-6.7, 0.25, 'neutral'), (20.7, 0.17, 'neutral'), (21.3, 0.08, 'neutral'), (-26.7, 0.17, 'neutral')] | ours -2.77 (bound -3.10) [(-19.3, 0.16, 'neutral'), (14.7, 0.03, 'ours'), (14.7, 0.03, 'ours'), (4.7, 0.03, 'ours'), (4.7, 0.03, 'ours'), (8.7, 0.05, 'neutral'), (21.3, 0.03, 'neutr
+4:0 | single least {'neutral': -2.7, 'hidden': 22.0, 'ours': 1.3} | neutral -0.00 [(-0.0, 0.25, 'neutral'), (-0.0, 0.25, 'neutral'), (-0.0, 0.25, 'neutral'), (-0.0, 0.25, 'neutral')] | ours -0.00 [(-2.7, 0.11, 'neutral'), (1.3, 0.11, 'ours'), (1.3, 0.11, 'ours'), (1.3, 0.11, 'ours'), (-2.7, 0.11, 'neutral'), (1.3, 0.11, 'ours'), (1.3, 0.11, 'ours'), (1.3, 0.11, 'ours'), (-2.7, 0.11, 'neutral')]
+18:0 | single least {'neutral': -42.7, 'hidden': 11.3, 'ours': -0.0} | neutral -8.67 [(12.0, 0.08, 'neutral'), (12.0, 0.08, 'neutral'), (20.0, 0.08, 'SU(8)'), (20.0, 0.08, 'SU(8)'), (20.0, 0.08, 'SU(8)'), (20.0, 0.08, 'SU(8)'), (-42.7, 0.08, 'neutral'), (-18.7, 0.17, 'neutral'), (-42.7, 0.25, 'neutral')] | ours -11.50 [(-0.0, 0.12, 'ours'), (-0.0, 0.12, 'ours'), (-42.7, 0.25, 'neutral'), (15.3, 0.12, 'ours'), (15.3, 
+1:0 | single least {'neutral': -29.3, 'hidden': 11.3, 'ours': -0.7} | neutral -5.14 [(11.3, 0.14, 'SU(8)'), (11.3, 0.14, 'SU(8)'), (11.3, 0.14, 'SU(8)'), (11.3, 0.14, 'SU(8)'), (-26.0, 0.14, 'neutral'), (-26.0, 0.14, 'neutral'), (-29.3, 0.14, 'neutral')] | ours -4.61 [(11.3, 0.11, 'SU(8)'), (11.3, 0.11, 'SU(8)'), (11.3, 0.11, 'SU(8)'), (11.3, 0.11, 'SU(8)'), (-0.7, 0.07, 'ours'), (-0.7, 0.07, 'ours'), (-0.7, 0.07, 'o
+15:13 | single least {'neutral': -26.0, 'hidden': None, 'ours': -2.0} | neutral none (status 2: 2 none exists, 1 clock) | ours -1.50 [(-2.0, 0.12, 'ours'), (-2.0, 0.12, 'ours'), (-2.0, 0.12, 'ours'), (-2.0, 0.12, 'ours'), (18.0, 0.12, 'neutral'), (18.0, 0.12, 'neutral'), (-14.0, 0.13, 'neutral'), (-26.0, 0.13, 'neutral')]
+6:2 | single least {'neutral': -29.3, 'hidden': None, 'ours': -2.7} | neutral 0.00 [(14.7, 0.33, 'neutral'), (-29.3, 0.33, 'neutral'), (14.7, 0.33, 'neutral')] | ours -1.56 [(8.7, 0.11, 'neutral'), (-29.3, 0.22, 'neutral'), (16.3, 0.11, 'neutral'), (16.3, 0.11, 'neutral'), (-2.7, 0.11, 'ours'), (-2.7, 0.11, 'neutral'), (-2.7, 0.11, 'ours'), (11.3, 0.11, 'neutral')]
+1:8 | single least {'neutral': -23.3, 'hidden': 14.7, 'ours': -5.3} | neutral 1.00 [(14.7, 0.13, 'SU(8)'), (14.7, 0.13, 'SU(8)'), (14.7, 0.13, 'SU(8)'), (14.7, 0.13, 'SU(8)'), (-15.3, 0.06, 'neutral'), (-15.3, 0.06, 'neutral'), (-8.7, 0.13, 'neutral'), (-8.7, 0.13, 'neutral'), (-22.7, 0.06, 'neutral'), (-13.3, 0.06, 'neutral')] | ours -10.40 [(-21.3, 0.2, 'neutral'), (-15.3, 0.1, 'neutral'), (-15.3, 0.1, 'neutral'), 
+2:0 | single least {'neutral': -44.0, 'hidden': 24.7, 'ours': -5.3} | neutral -13.33 [(-29.3, 0.05, 'neutral'), (22.7, 0.1, 'neutral'), (22.7, 0.1, 'neutral'), (1.3, 0.05, 'neutral'), (-44.0, 0.29, 'neutral'), (1.3, 0.05, 'neutral'), (-10.0, 0.19, 'neutral'), (-10.0, 0.19, 'neutral')] | ours -15.00 [(-3.3, 0.25, 'ours'), (-44.0, 0.25, 'neutral'), (-10.0, 0.25, 'neutral'), (-2.7, 0.25, 'ours')]
+3:1 | single least {'neutral': -54.7, 'hidden': 15.3, 'ours': -5.3} | neutral -2.67 [(16.0, 0.17, 'neutral'), (-54.7, 0.17, 'neutral'), (53.3, 0.17, 'neutral'), (4.0, 0.33, 'neutral'), (-38.7, 0.17, 'neutral')] | ours -4.80 [(-5.3, 0.2, 'ours'), (16.0, 0.2, 'neutral'), (16.0, 0.2, 'ours'), (-54.7, 0.2, 'neutral'), (4.0, 0.2, 'neutral')]
+6:1 | single least {'neutral': -29.3, 'hidden': 16.7, 'ours': -5.3} | neutral -0.73 [(16.7, 0.09, 'SU(8)'), (16.7, 0.09, 'SU(8)'), (16.7, 0.09, 'SU(8)'), (16.7, 0.09, 'SU(8)'), (-9.3, 0.09, 'neutral'), (-9.3, 0.09, 'neutral'), (-29.3, 0.18, 'neutral'), (-1.3, 0.05, 'neutral'), (22.7, 0.09, 'neutral'), (-1.3, 0.05, 'neutral'), (-18.7, 0.05, 'neutral'), (-18.7, 0.05, 'neutral')] | ours -4.00 [(2.7, 0.17, 'ours'), (2.7,
+16:17 | single least {'neutral': -48.0, 'hidden': 6.0, 'ours': -5.3} | neutral -1.78 [(-13.3, 0.11, 'neutral'), (-2.7, 0.11, 'neutral'), (29.3, 0.22, 'neutral'), (-48.0, 0.11, 'neutral'), (-29.3, 0.22, 'neutral'), (24.0, 0.22, 'neutral')] | ours -3.33 [(12.0, 0.17, 'neutral'), (-5.3, 0.17, 'ours'), (-13.3, 0.17, 'neutral'), (4.0, 0.17, 'ours'), (12.0, 0.17, 'ours'), (-29.3, 0.17, 'neutral')]
+17:20 | single least {'neutral': -50.7, 'hidden': 3.3, 'ours': -5.3} | neutral -8.00 [(-44.0, 0.5, 'neutral'), (28.0, 0.5, 'neutral')] | ours -5.33 [(-5.3, 0.07, 'ours'), (-5.3, 0.07, 'ours'), (22.7, 0.07, 'ours'), (28.0, 0.37, 'neutral'), (-44.0, 0.37, 'neutral'), (-4.0, 0.07, 'neutral')]
+19:13 | single least {'neutral': -10.0, 'hidden': None, 'ours': -6.0} | neutral 5.00 [(18.0, 0.21, 'neutral'), (-10.0, 0.12, 'neutral'), (-10.0, 0.04, 'neutral'), (-4.0, 0.17, 'neutral'), (4.0, 0.21, 'neutral'), (4.0, 0.13, 'neutral'), (18.0, 0.13, 'neutral')] | ours -5.00 [(-6.0, 0.08, 'ours'), (-10.0, 0.08, 'neutral'), (-10.0, 0.08, 'neutral'), (-4.0, 0.17, 'neutral'), (-2.0, 0.33, 'ours'), (-6.0, 0.25, 'ours')]
+4:2 | single least {'neutral': -17.3, 'hidden': None, 'ours': -7.3} | neutral -3.50 [(3.0, 0.25, 'neutral'), (3.0, 0.25, 'neutral'), (-10.0, 0.25, 'neutral'), (-10.0, 0.25, 'neutral')] | ours -1.50 (bound -2.63) [(24.0, 0.07, 'ours'), (3.0, 0.18, 'neutral'), (3.0, 0.18, 'neutral'), (6.7, 0.07, 'neutral'), (-7.3, 0.07, 'ours'), (-7.3, 0.07, 'ours'), (-10.0, 0.18, 'neutral'), (-10.0, 0.18, 'neutral')]
+13:10 | single least {'neutral': -37.3, 'hidden': None, 'ours': -8.0} | neutral 4.00 [(1.3, 0.25, 'neutral'), (1.3, 0.25, 'neutral'), (6.7, 0.25, 'neutral'), (6.7, 0.25, 'neutral')] | ours -5.50 [(-8.0, 0.08, 'ours'), (-8.0, 0.08, 'ours'), (-4.0, 0.04, 'ours'), (-4.0, 0.08, 'ours'), (-4.0, 0.13, 'ours'), (-37.3, 0.08, 'neutral'), (6.7, 0.08, 'neutral'), (6.7, 0.04, 'neutral'), (6.7, 0.04, 'neutral'), (-37.3, 0.08, 'n
+6:20 | single least {'neutral': -21.3, 'hidden': None, 'ours': -8.7} | neutral 14.67 [(43.3, 0.17, 'neutral'), (43.3, 0.17, 'neutral'), (22.0, 0.17, 'neutral'), (22.0, 0.17, 'neutral'), (-21.3, 0.17, 'neutral'), (-21.3, 0.17, 'neutral')] | ours none (status 2: 2 none exists, 1 clock)
+11:0 | single least {'neutral': -17.3, 'hidden': 24.7, 'ours': -9.3} | neutral -4.80 [(-9.3, 0.2, 'neutral'), (-9.3, 0.2, 'neutral'), (-17.3, 0.2, 'neutral'), (8.0, 0.2, 'neutral'), (4.0, 0.2, 'neutral')] | ours -8.00 [(-5.3, 0.33, 'ours'), (-9.3, 0.33, 'ours'), (-9.3, 0.33, 'neutral')]
+11:2 | single least {'neutral': -46.7, 'hidden': 53.3, 'ours': -9.3} | neutral -9.00 [(-10.7, 0.25, 'neutral'), (-46.7, 0.25, 'neutral'), (10.7, 0.25, 'neutral'), (10.7, 0.25, 'neutral')] | ours -8.90 [(-10.7, 0.12, 'neutral'), (-46.7, 0.23, 'neutral'), (10.7, 0.16, 'neutral'), (10.7, 0.06, 'neutral'), (10.7, 0.16, 'neutral'), (10.7, 0.06, 'neutral'), (-9.3, 0.1, 'ours'), (-9.3, 0.1, 'ours')]
+1:9 | single least {'neutral': -44.0, 'hidden': 26.7, 'ours': -10.0} | neutral -8.00 [(16.0, 0.5, 'neutral'), (-32.0, 0.5, 'neutral')] | ours -18.67 [(-1.3, 0.17, 'neutral'), (-23.3, 0.17, 'neutral'), (-23.3, 0.17, 'neutral'), (-10.0, 0.17, 'ours'), (-44.0, 0.17, 'neutral'), (-10.0, 0.17, 'ours')]
+3:0 | single least {'neutral': -49.3, 'hidden': 12.7, 'ours': -10.7} | neutral -14.00 [(-38.7, 0.25, 'neutral'), (16.0, 0.25, 'neutral'), (8.0, 0.25, 'neutral'), (-41.3, 0.25, 'neutral')] | ours -13.40 [(-38.7, 0.25, 'neutral'), (16.0, 0.15, 'neutral'), (16.0, 0.1, 'ours'), (14.0, 0.1, 'ours'), (8.0, 0.15, 'neutral'), (-41.3, 0.25, 'neutral')]
+6:0 | single least {'neutral': -50.7, 'hidden': 19.3, 'ours': -10.7} | neutral -2.29 [(1.3, 0.29, 'neutral'), (-50.7, 0.14, 'neutral'), (-6.7, 0.29, 'neutral'), (22.7, 0.14, 'neutral'), (22.7, 0.14, 'neutral')] | ours -4.00 [(13.3, 0.17, 'neutral'), (13.3, 0.17, 'ours'), (13.3, 0.17, 'ours'), (-50.7, 0.17, 'neutral'), (-6.7, 0.17, 'neutral'), (-6.7, 0.17, 'neutral')]
+16:0 | single least {'neutral': -57.3, 'hidden': 6.0, 'ours': -10.7} | neutral -17.33 [(26.7, 0.17, 'neutral'), (-57.3, 0.33, 'neutral'), (-22.7, 0.33, 'neutral'), (29.3, 0.17, 'neutral')] | ours -18.50 [(-6.0, 0.25, 'ours'), (-57.3, 0.25, 'neutral'), (12.0, 0.25, 'ours'), (-22.7, 0.25, 'neutral')]
+17:0 | single least {'neutral': -45.3, 'hidden': 8.7, 'ours': -10.7} | neutral -12.00 [(-40.0, 0.25, 'neutral'), (10.7, 0.25, 'neutral'), (-29.3, 0.25, 'neutral'), (10.7, 0.25, 'neutral')] | ours -17.33 (bound -18.26) [(-40.0, 0.07, 'neutral'), (-0.0, 0.13, 'ours'), (-10.7, 0.07, 'ours'), (-10.7, 0.07, 'ours'), (-45.3, 0.07, 'neutral'), (-3.3, 0.07, 'ours'), (-3.3, 0.2, 'ours'), (-3.3, 0.07, 'ours'), (-3.3, 0.07, 'ou
+13:4 | single least {'neutral': -40.7, 'hidden': 29.3, 'ours': -11.3} | neutral -8.00 [(-21.3, 0.25, 'neutral'), (-21.3, 0.25, 'neutral'), (5.3, 0.13, 'neutral'), (5.3, 0.13, 'neutral'), (5.3, 0.12, 'neutral'), (5.3, 0.12, 'neutral')] | ours -8.00 [(-8.0, 0.5, 'ours'), (-8.0, 0.5, 'ours')]
+13:2 | single least {'neutral': -15.3, 'hidden': None, 'ours': -12.0} | neutral -7.50 [(-8.7, 0.25, 'neutral'), (-10.0, 0.25, 'neutral'), (4.0, 0.25, 'neutral'), (-15.3, 0.25, 'neutral')] | ours -7.20 [(-8.7, 0.2, 'neutral'), (-8.7, 0.14, 'neutral'), (-10.0, 0.1, 'neutral'), (6.0, 0.04, 'neutral'), (2.0, 0.04, 'neutral'), (-4.0, 0.03, 'ours'), (8.0, 0.07, 'ours'), (8.0, 0.0, 'ours'), (-5.3, 0.04, 'neutral'), (-1.3, 0
+14:1 | single least {'neutral': -8.0, 'hidden': None, 'ours': -12.0} | neutral 4.00 [(-4.0, 0.25, 'neutral'), (-0.0, 0.25, 'neutral'), (8.0, 0.25, 'neutral'), (12.0, 0.25, 'neutral')] | ours -10.67 [(-12.0, 0.33, 'ours'), (-8.0, 0.33, 'neutral'), (-12.0, 0.33, 'ours')]
+1:7 | single least {'neutral': -37.3, 'hidden': 34.7, 'ours': -13.3} | neutral -19.00 [(-23.3, 0.25, 'neutral'), (-23.3, 0.25, 'neutral'), (-14.7, 0.25, 'neutral'), (-14.7, 0.25, 'neutral')] | ours -16.20 [(-23.3, 0.25, 'neutral'), (-23.3, 0.15, 'neutral'), (-9.3, 0.1, 'ours'), (-0.7, 0.1, 'ours'), (-14.7, 0.15, 'neutral'), (-14.7, 0.25, 'neutral')]
+10:8 | single least {'neutral': -38.7, 'hidden': 34.7, 'ours': -13.3} | neutral -16.60 [(-29.3, 0.1, 'neutral'), (-37.3, 0.1, 'neutral'), (-7.3, 0.1, 'neutral'), (-8.7, 0.1, 'neutral'), (-38.7, 0.1, 'neutral'), (-8.7, 0.1, 'neutral'), (-8.7, 0.1, 'neutral'), (-2.0, 0.1, 'neutral'), (-12.7, 0.2, 'neutral')] | ours -20.73 [(-13.3, 0.09, 'ours'), (-29.3, 0.18, 'neutral'), (-13.3, 0.09, 'ours'), (-37.3, 0.09, 'neutral'),
+16:14 | single least {'neutral': -18.0, 'hidden': 31.3, 'ours': -13.3} | neutral -6.00 [(6.0, 0.5, 'neutral'), (-18.0, 0.5, 'neutral')] | ours -5.60 [(-0.7, 0.07, 'ours'), (19.3, 0.07, 'neutral'), (-12.0, 0.07, 'ours'), (-13.3, 0.07, 'ours'), (-10.7, 0.07, 'neutral'), (-12.7, 0.07, 'neutral'), (-18.0, 0.3, 'neutral'), (6.0, 0.3, 'neutral')]
+7:0 | single least {'neutral': -38.7, 'hidden': 14.0, 'ours': -14.7} | neutral -16.00 [(-38.7, 0.25, 'neutral'), (-38.7, 0.25, 'neutral'), (6.7, 0.25, 'neutral'), (6.7, 0.25, 'neutral')] | ours -14.40 [(-38.7, 0.22, 'neutral'), (-38.7, 0.18, 'neutral'), (6.7, 0.07, 'ours'), (6.7, 0.07, 'ours'), (6.7, 0.07, 'ours'), (6.7, 0.16, 'neutral'), (6.7, 0.18, 'neutral'), (-37.3, 0.07, 'neutral')]
+11:6 | single least {'neutral': -22.7, 'hidden': -4.7, 'ours': -14.7} | neutral -10.29 [(-4.7, 0.14, 'SU(8)'), (-4.7, 0.14, 'SU(8)'), (-4.7, 0.14, 'SU(8)'), (-4.7, 0.14, 'SU(8)'), (-21.3, 0.14, 'neutral'), (-16.0, 0.14, 'neutral'), (-16.0, 0.14, 'neutral')] | ours -10.67 [(-4.7, 0.11, 'SU(8)'), (-4.7, 0.11, 'SU(8)'), (-4.7, 0.11, 'SU(8)'), (-4.7, 0.11, 'SU(8)'), (-14.7, 0.11, 'ours'), (-14.7, 0.11, 'ours'), (-22.7, 0
+14:8 | single least {'neutral': -44.7, 'hidden': None, 'ours': -14.7} | neutral -14.40 [(6.0, 0.1, 'neutral'), (-5.3, 0.1, 'neutral'), (-5.3, 0.1, 'neutral'), (-3.3, 0.1, 'neutral'), (-3.3, 0.1, 'neutral'), (6.0, 0.1, 'neutral'), (-24.7, 0.2, 'neutral'), (-44.7, 0.2, 'neutral')] | ours -24.00 [(-14.0, 0.25, 'ours'), (-43.3, 0.25, 'neutral'), (-14.0, 0.25, 'ours'), (-24.7, 0.25, 'neutral')]
+19:12 | single least {'neutral': -16.0, 'hidden': 14.0, 'ours': -16.0} | neutral -1.33 [(-0.0, 0.17, 'neutral'), (-0.0, 0.33, 'neutral'), (-4.0, 0.17, 'neutral'), (-4.0, 0.17, 'neutral'), (-0.0, 0.17, 'neutral')] | ours -4.00 [(-0.0, 0.17, 'ours'), (-0.0, 0.17, 'ours'), (-0.0, 0.17, 'ours'), (-4.0, 0.17, 'neutral'), (-4.0, 0.17, 'neutral'), (-16.0, 0.17, 'neutral')]
+0:14 | single least {'neutral': -42.7, 'hidden': -8.7, 'ours': -17.3} | neutral -4.80 [(34.7, 0.2, 'neutral'), (13.3, 0.2, 'neutral'), (13.3, 0.2, 'neutral'), (-42.7, 0.2, 'neutral'), (-42.7, 0.2, 'neutral')] | ours -4.48 [(17.3, 0.07, 'ours'), (17.3, 0.07, 'ours'), (17.3, 0.07, 'ours'), (34.7, 0.12, 'neutral'), (13.3, 0.12, 'neutral'), (13.3, 0.12, 'neutral'), (-42.7, 0.19, 'neutral'), (-42.7, 0.19, 'neutral'), (9.3
+5:8 | single least {'neutral': -36.0, 'hidden': 40.0, 'ours': -19.3} | neutral -14.00 [(-13.3, 0.25, 'neutral'), (-13.3, 0.25, 'neutral'), (-14.7, 0.25, 'neutral'), (-14.7, 0.25, 'neutral')] | ours -18.00 [(-36.0, 0.25, 'neutral'), (-12.7, 0.25, 'ours'), (-12.7, 0.25, 'ours'), (-10.7, 0.25, 'neutral')]
+10:1 | single least {'neutral': -36.0, 'hidden': 40.0, 'ours': -19.3} | neutral -12.50 [(-36.0, 0.25, 'neutral'), (-10.7, 0.25, 'neutral'), (-1.7, 0.25, 'neutral'), (-1.7, 0.25, 'neutral')] | ours -11.70 [(-36.0, 0.15, 'neutral'), (-19.3, 0.05, 'ours'), (-19.3, 0.05, 'ours'), (-19.3, 0.05, 'ours'), (-19.3, 0.05, 'ours'), (-10.7, 0.15, 'neutral'), (-1.7, 0.25, 'neutral'), (-1.7, 0.25, 'neutral')]
+5:0 | single least {'neutral': -56.0, 'hidden': 22.0, 'ours': -20.0} | neutral -8.00 [(-56.0, 0.5, 'neutral'), (40.0, 0.5, 'neutral')] | ours -12.00 [(-20.0, 0.25, 'ours'), (-20.0, 0.25, 'ours'), (-4.0, 0.25, 'ours'), (-4.0, 0.25, 'ours')]
+9:18 | single least {'neutral': -28.0, 'hidden': 16.7, 'ours': -20.0} | neutral -1.78 [(2.7, 0.11, 'neutral'), (-1.3, 0.22, 'neutral'), (-20.0, 0.11, 'neutral'), (-28.0, 0.11, 'neutral'), (8.0, 0.22, 'neutral'), (8.0, 0.22, 'neutral')] | ours -4.00 [(-5.3, 0.25, 'ours'), (-20.0, 0.25, 'ours'), (12.0, 0.25, 'ours'), (-2.7, 0.25, 'ours')]
+10:0 | single least {'neutral': -42.7, 'hidden': 16.7, 'ours': -20.0} | neutral -10.40 [(-25.3, 0.3, 'neutral'), (-42.7, 0.1, 'neutral'), (4.0, 0.1, 'neutral'), (24.0, 0.1, 'neutral'), (-8.0, 0.2, 'neutral'), (13.3, 0.1, 'neutral'), (-10.7, 0.1, 'neutral')] | ours -16.00 [(-17.3, 0.09, 'ours'), (-17.3, 0.09, 'ours'), (-25.3, 0.18, 'neutral'), (-17.3, 0.09, 'ours'), (-17.3, 0.09, 'ours'), (-42.7, 0.09, 'neutral'), (4.
+10:19 | single least {'neutral': -21.3, 'hidden': 19.3, 'ours': -20.0} | neutral -8.00 [(-8.0, 0.5, 'neutral'), (-8.0, 0.5, 'neutral')] | ours -7.20 [(-14.7, 0.05, 'ours'), (-20.0, 0.05, 'ours'), (6.7, 0.05, 'ours'), (12.0, 0.05, 'ours'), (-8.0, 0.4, 'neutral'), (-8.0, 0.4, 'neutral')]
+12:0 | single least {'neutral': -40.0, 'hidden': 22.0, 'ours': -20.0} | neutral -2.00 [(22.0, 0.13, 'SU(8)'), (22.0, 0.13, 'SU(8)'), (22.0, 0.13, 'SU(8)'), (22.0, 0.13, 'SU(8)'), (-12.0, 0.12, 'neutral'), (-12.0, 0.12, 'neutral'), (-40.0, 0.13, 'neutral'), (-40.0, 0.12, 'neutral')] | ours -18.00 [(-20.0, 0.25, 'ours'), (-20.0, 0.25, 'ours'), (-16.0, 0.25, 'ours'), (-16.0, 0.25, 'ours')]
+12:1 | single least {'neutral': -72.0, 'hidden': 22.0, 'ours': -20.0} | neutral -10.00 [(-8.0, 0.25, 'neutral'), (20.0, 0.25, 'neutral'), (20.0, 0.25, 'neutral'), (-72.0, 0.25, 'neutral')] | ours -14.00 [(-8.0, 0.25, 'ours'), (12.0, 0.25, 'ours'), (12.0, 0.25, 'ours'), (-72.0, 0.25, 'neutral')]
+13:1 | single least {'neutral': -13.3, 'hidden': None, 'ours': -21.3} | neutral -0.36 [(0.7, 0.09, 'neutral'), (-0.7, 0.09, 'neutral'), (11.3, 0.09, 'neutral'), (-0.7, 0.18, 'neutral'), (2.7, 0.09, 'neutral'), (-13.3, 0.18, 'neutral'), (-4.7, 0.09, 'neutral'), (7.3, 0.18, 'neutral')] | ours -11.33 [(-11.3, 0.17, 'neutral'), (-13.3, 0.17, 'neutral'), (-21.3, 0.17, 'ours'), (-14.7, 0.17, 'ours'), (-14.7, 0.17, 'ours'),
+0:0 | single least {'neutral': -56.0, 'hidden': -11.3, 'ours': -22.7} | neutral -20.75 [(21.3, 0.13, 'neutral'), (-30.7, 0.38, 'neutral'), (40.7, 0.13, 'neutral'), (-45.3, 0.38, 'neutral')] | ours -25.00 [(-22.7, 0.25, 'ours'), (-1.3, 0.25, 'ours'), (-30.7, 0.25, 'neutral'), (-45.3, 0.25, 'neutral')]
+2:2 | single least {'neutral': -46.7, 'hidden': 53.3, 'ours': -22.7} | neutral -9.50 [(-2.7, 0.25, 'neutral'), (-2.7, 0.25, 'neutral'), (-16.3, 0.25, 'neutral'), (-16.3, 0.25, 'neutral')] | ours -16.00 [(-22.7, 0.25, 'ours'), (-22.7, 0.25, 'ours'), (-9.3, 0.25, 'ours'), (-9.3, 0.25, 'ours')]
+7:2 | single least {'neutral': -36.0, 'hidden': 40.0, 'ours': -22.7} | neutral -18.00 [(-26.7, 0.25, 'neutral'), (-26.7, 0.25, 'neutral'), (-9.3, 0.25, 'neutral'), (-9.3, 0.25, 'neutral')] | ours -20.00 [(-20.0, 0.17, 'neutral'), (-36.0, 0.17, 'neutral'), (-26.7, 0.17, 'neutral'), (-26.7, 0.17, 'neutral'), (-5.3, 0.17, 'ours'), (-5.3, 0.17, 'ours')]
+11:1 | single least {'neutral': -36.0, 'hidden': 40.0, 'ours': -22.7} | neutral -17.00 [(-20.0, 0.2, 'neutral'), (-26.7, 0.2, 'neutral'), (-26.7, 0.2, 'neutral'), (-7.3, 0.2, 'neutral'), (-4.3, 0.2, 'neutral')] | ours -20.00 [(-20.0, 0.17, 'neutral'), (-36.0, 0.17, 'neutral'), (-26.7, 0.17, 'neutral'), (-26.7, 0.17, 'neutral'), (-5.3, 0.17, 'ours'), (-5.3, 0.17, 'ours')]
+13:0 | single least {'neutral': -24.0, 'hidden': 22.0, 'ours': -24.0} | neutral -10.00 [(-20.0, 0.25, 'neutral'), (-20.0, 0.25, 'neutral'), (-0.0, 0.25, 'neutral'), (-0.0, 0.25, 'neutral')] | ours -9.60 [(-24.0, 0.07, 'ours'), (0.0, 0.07, 'ours'), (0.0, 0.07, 'ours'), (-20.0, 0.2, 'neutral'), (-20.0, 0.2, 'neutral'), (-0.0, 0.2, 'neutral'), (-0.0, 0.2, 'neutral')]
+13:11 | single least {'neutral': -39.3, 'hidden': None, 'ours': -24.0} | neutral 2.00 [(2.0, 0.5, 'neutral'), (2.0, 0.5, 'neutral')] | ours -13.50 [(-24.0, 0.25, 'ours'), (-39.3, 0.25, 'neutral'), (18.7, 0.25, 'ours'), (-9.3, 0.25, 'ours')]
+19:0 | single least {'neutral': -24.0, 'hidden': 14.0, 'ours': -24.0} | neutral -6.00 [(18.0, 0.03, 'neutral'), (18.0, 0.03, 'neutral'), (14.0, 0.02, 'SU(8)'), (14.0, 0.02, 'SU(8)'), (14.0, 0.02, 'SU(8)'), (14.0, 0.02, 'SU(8)'), (-12.0, 0.12, 'neutral'), (-12.0, 0.12, 'neutral'), (-4.0, 0.3, 'neutral'), (18.0, 0.03, 'neutral'), (18.0, 0.03, 'neutral'), (-20.0, 0.25, 'neutral')] | ours -15.00 [(-12.0, 0.25, 'ours'), (
+16:13 | single least {'neutral': -26.0, 'hidden': 24.7, 'ours': -24.7} | neutral -14.00 [(-26.0, 0.5, 'neutral'), (-2.0, 0.5, 'neutral')] | ours -12.40 [(-5.3, 0.1, 'ours'), (-24.7, 0.1, 'ours'), (4.7, 0.1, 'neutral'), (-26.0, 0.3, 'neutral'), (-2.0, 0.3, 'neutral'), (-14.7, 0.1, 'neutral')]
+6:10 | single least {'neutral': -105.3, 'hidden': 64.0, 'ours': -26.0} | neutral -0.00 [(52.7, 0.33, 'neutral'), (-105.3, 0.33, 'neutral'), (52.7, 0.33, 'neutral')] | ours -21.33 [(-12.0, 0.33, 'neutral'), (-26.0, 0.33, 'ours'), (-26.0, 0.33, 'ours')]
+14:0 | single least {'neutral': -40.0, 'hidden': None, 'ours': -26.0} | neutral -2.00 [(12.0, 0.25, 'neutral'), (-40.0, 0.25, 'neutral'), (12.0, 0.25, 'neutral'), (8.0, 0.25, 'neutral')] | ours -20.29 [(-4.0, 0.14, 'neutral'), (-4.0, 0.14, 'ours'), (-40.0, 0.21, 'neutral'), (-26.0, 0.14, 'ours'), (-26.0, 0.14, 'ours'), (-26.0, 0.14, 'ours'), (8.0, 0.07, 'neutral')]
+4:18 | single least {'neutral': -28.0, 'hidden': 36.0, 'ours': -28.0} | neutral 0.67 [(-4.0, 0.08, 'neutral'), (-4.0, 0.08, 'neutral'), (2.0, 0.08, 'neutral'), (-28.0, 0.17, 'neutral'), (2.0, 0.08, 'neutral'), (14.0, 0.17, 'neutral'), (14.0, 0.17, 'neutral'), (6.0, 0.08, 'neutral'), (6.0, 0.08, 'neutral')] | ours -18.67 [(-14.0, 0.33, 'ours'), (-14.0, 0.33, 'ours'), (-28.0, 0.33, 'ours')]
+19:5 | single least {'neutral': -36.7, 'hidden': 45.3, 'ours': -28.0} | neutral -21.00 [(-10.0, 0.25, 'neutral'), (-27.3, 0.25, 'neutral'), (-10.0, 0.25, 'neutral'), (-36.7, 0.25, 'neutral')] | ours -19.80 [(-10.0, 0.25, 'neutral'), (2.7, 0.1, 'ours'), (-27.3, 0.15, 'neutral'), (-10.0, 0.15, 'neutral'), (-28.0, 0.1, 'ours'), (-36.7, 0.25, 'neutral')]
+9:0 | single least {'neutral': -48.0, 'hidden': 19.3, 'ours': -28.7} | neutral -15.50 [(-20.0, 0.25, 'neutral'), (-20.0, 0.25, 'neutral'), (-10.0, 0.25, 'neutral'), (-12.0, 0.25, 'neutral')] | ours -18.50 [(-28.7, 0.25, 'ours'), (-20.0, 0.25, 'neutral'), (-12.0, 0.25, 'neutral'), (-13.3, 0.25, 'ours')]
+15:3 | single least {'neutral': -26.0, 'hidden': None, 'ours': -30.0} | neutral -10.00 [(-6.0, 0.25, 'neutral'), (-2.0, 0.25, 'neutral'), (-6.0, 0.25, 'neutral'), (-26.0, 0.25, 'neutral')] | ours -22.00 [(-30.0, 0.25, 'ours'), (-2.0, 0.25, 'neutral'), (-30.0, 0.25, 'ours'), (-26.0, 0.25, 'neutral')]
+19:6 | single least {'neutral': -40.0, 'hidden': 41.3, 'ours': -30.0} | neutral -16.00 [(-4.0, 0.25, 'neutral'), (-23.3, 0.25, 'neutral'), (-4.0, 0.25, 'neutral'), (-32.7, 0.25, 'neutral')] | ours -23.00 [(-30.0, 0.25, 'ours'), (-22.7, 0.12, 'ours'), (-17.3, 0.25, 'ours'), (-30.0, 0.12, 'ours'), (-32.7, 0.12, 'neutral'), (-4.0, 0.13, 'neutral')]
+14:9 | single least {'neutral': -58.7, 'hidden': None, 'ours': -32.7} | neutral -14.00 [(12.0, 0.25, 'neutral'), (-57.3, 0.25, 'neutral'), (12.0, 0.25, 'neutral'), (-22.7, 0.25, 'neutral')] | ours -21.33 [(-57.3, 0.17, 'neutral'), (8.7, 0.17, 'neutral'), (8.7, 0.17, 'neutral'), (-32.7, 0.17, 'ours'), (-32.7, 0.17, 'ours'), (-22.7, 0.17, 'neutral')]
+7:6 | single least {'neutral': -52.0, 'hidden': 56.0, 'ours': -36.0} | neutral -28.00 [(-30.0, 0.25, 'neutral'), (-30.0, 0.25, 'neutral'), (-26.0, 0.25, 'neutral'), (-26.0, 0.25, 'neutral')] | ours -27.60 [(-30.0, 0.25, 'neutral'), (-30.0, 0.15, 'neutral'), (-36.0, 0.1, 'ours'), (-26.0, 0.25, 'neutral'), (-16.0, 0.1, 'ours'), (-26.0, 0.15, 'neutral')]
+15:2 | single least {'neutral': -40.0, 'hidden': None, 'ours': -36.0} | neutral -30.00 [(-40.0, 0.25, 'neutral'), (-10.7, 0.25, 'neutral'), (-40.0, 0.25, 'neutral'), (-29.3, 0.25, 'neutral')] | ours -29.20 [(-36.0, 0.1, 'ours'), (-40.0, 0.15, 'neutral'), (-10.7, 0.25, 'neutral'), (-40.0, 0.15, 'neutral'), (-36.0, 0.1, 'ours'), (-29.3, 0.25, 'neutral')]
+13:12 | single least {'neutral': -18.0, 'hidden': None, 'ours': -42.0} | neutral -3.00 [(-2.0, 0.12, 'neutral'), (-2.0, 0.12, 'neutral'), (12.0, 0.03, 'neutral'), (-4.0, 0.12, 'neutral'), (12.0, 0.09, 'neutral'), (-18.0, 0.09, 'neutral'), (-18.0, 0.03, 'neutral'), (-10.0, 0.06, 'neutral'), (-2.0, 0.12, 'neutral'), (-2.0, 0.19, 'neutral')] | ours -18.00 [(-42.0, 0.5, 'ours'), (6.0, 0.5, 'ours')]
+15:0 | single least {'neutral': -16.0, 'hidden': None, 'ours': -42.0} | neutral -7.67 [(-16.0, 0.17, 'neutral'), (-12.0, 0.17, 'neutral'), (-10.0, 0.17, 'neutral'), (4.0, 0.33, 'neutral'), (-16.0, 0.17, 'neutral')] | ours -24.67 [(-16.0, 0.11, 'neutral'), (-16.0, 0.11, 'neutral'), (-12.0, 0.11, 'neutral'), (-42.0, 0.17, 'ours'), (-42.0, 0.17, 'ours'), (-20.0, 0.06, 'ours'), (-20.0, 0.06, 'ours'), (-16.0, 0.11, 'neutr
+8:20 | single least {'neutral': -54.7, 'hidden': 15.3, 'ours': -46.7} | neutral -2.67 [(5.3, 0.17, 'neutral'), (5.3, 0.17, 'neutral'), (-54.7, 0.17, 'neutral'), (-54.7, 0.17, 'neutral'), (41.3, 0.33, 'neutral')] | ours -6.00 [(-1.3, 0.12, 'ours'), (-5.3, 0.12, 'ours'), (-5.3, 0.12, 'ours'), (-1.3, 0.12, 'ours'), (5.3, 0.13, 'neutral'), (5.3, 0.13, 'neutral'), (-14.7, 0.13, 'neutral'), (-30.7, 0.12, 'ours')]
+10:4 | single least {'neutral': -38.0, 'hidden': 36.0, 'ours': -48.0} | neutral -20.00 [(-2.0, 0.5, 'neutral'), (-38.0, 0.5, 'neutral')] | ours -19.60 [(-36.0, 0.1, 'ours'), (0.0, 0.1, 'ours'), (-2.0, 0.4, 'neutral'), (-38.0, 0.4, 'neutral')]
+8:0 | single least {'neutral': -49.3, 'hidden': 12.7, 'ours': -49.3} | neutral -9.00 [(2.7, 0.25, 'neutral'), (1.3, 0.25, 'neutral'), (-33.3, 0.25, 'neutral'), (-6.7, 0.25, 'neutral')] | ours -25.00 [(-46.7, 0.25, 'ours'), (2.7, 0.25, 'neutral'), (-6.7, 0.25, 'neutral'), (-49.3, 0.25, 'ours')]
+15:14 | single least {'neutral': -2.0, 'hidden': None, 'ours': -54.0} | neutral 13.00 [(-2.0, 0.13, 'neutral'), (8.0, 0.13, 'neutral'), (8.0, 0.13, 'neutral'), (15.0, 0.25, 'neutral'), (15.0, 0.25, 'neutral'), (30.0, 0.12, 'neutral')] | ours -22.00 [(-2.0, 0.25, 'neutral'), (-30.0, 0.25, 'ours'), (-2.0, 0.25, 'neutral'), (-54.0, 0.25, 'ours')]
+13:3 | single least {'neutral': -40.0, 'hidden': 6.0, 'ours': -56.0} | neutral -14.40 [(0.0, 0.1, 'neutral'), (0.0, 0.1, 'neutral'), (-40.0, 0.2, 'neutral'), (12.0, 0.1, 'neutral'), (12.0, 0.1, 'neutral'), (-24.0, 0.2, 'neutral'), (-20.0, 0.2, 'neutral')] | ours -14.29 [(6.0, 0.03, 'SU(8)'), (6.0, 0.03, 'SU(8)'), (6.0, 0.03, 'SU(8)'), (6.0, 0.03, 'SU(8)'), (8.0, 0.07, 'ours'), (-56.0, 0.07, 'ours'), (0.0, 0.01, 'neut
+15:1 | single least {'neutral': -16.0, 'hidden': None, 'ours': -60.0} | neutral -6.00 [(-4.0, 0.25, 'neutral'), (-16.0, 0.25, 'neutral'), (-0.0, 0.25, 'neutral'), (-4.0, 0.25, 'neutral')] | ours -20.80 [(12.0, 0.1, 'neutral'), (-60.0, 0.2, 'ours'), (-60.0, 0.2, 'ours'), (12.0, 0.1, 'neutral'), (-4.0, 0.1, 'neutral'), (-4.0, 0.1, 'neutral'), (8.0, 0.1, 'neutral'), (8.0, 0.1, 'neutral')]
+== close (rule), whole and locked
+18:18 | single least {'neutral': -45.3, 'hidden': -15.3, 'ours': 5.3} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+18:0 | single least {'neutral': -42.7, 'hidden': 11.3, 'ours': -0.0} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+3:1 | single least {'neutral': -54.7, 'hidden': 15.3, 'ours': -5.3} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+16:17 | single least {'neutral': -48.0, 'hidden': 6.0, 'ours': -5.3} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+17:20 | single least {'neutral': -50.7, 'hidden': 3.3, 'ours': -5.3} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+13:10 | single least {'neutral': -37.3, 'hidden': None, 'ours': -8.0} | whole 4.10 [(1.3, 0.24, 'neutral'), (-0.7, 0.01, 'breaks'), (1.3, 0.25, 'neutral'), (18.7, 0.01, 'breaks'), (6.7, 0.24, 'neutral'), (6.7, 0.25, 'neutral')] leaves A1@1+A1@3+A2@1+A7@2 and 18 charges in all | locked 4.10 [(1.3, 0.24, 'neutral'), (-0.7, 0.01, 'breaks'), (1.3, 0.25, 'neutral'), (18.7, 0.01, 'breaks'), (6.7, 0.24, 'neutral'), (6.7, 0.
+11:0 | single least {'neutral': -17.3, 'hidden': 24.7, 'ours': -9.3} | whole -4.80 [(-9.3, 0.2, 'breaks'), (-9.3, 0.2, 'breaks'), (-17.3, 0.2, 'neutral'), (8.0, 0.2, 'neutral'), (4.0, 0.2, 'neutral')] leaves A1@1+A1@3+A2@1+A7@2 and 18 charges in all | locked -4.80 [(-9.3, 0.2, 'breaks'), (-9.3, 0.2, 'breaks'), (-17.3, 0.2, 'neutral'), (4.0, 0.2, 'neutral'), (8.0, 0.2, 'neutral')] leaves A1@1+A1@3+A2@1+A7@2 and 18 cha
+3:0 | single least {'neutral': -49.3, 'hidden': 12.7, 'ours': -10.7} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+16:0 | single least {'neutral': -57.3, 'hidden': 6.0, 'ours': -10.7} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+17:0 | single least {'neutral': -45.3, 'hidden': 8.7, 'ours': -10.7} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+13:4 | single least {'neutral': -40.7, 'hidden': 29.3, 'ours': -11.3} | whole -7.82 [(13.3, 0.01, 'breaks'), (-21.3, 0.25, 'neutral'), (-21.3, 0.24, 'neutral'), (5.3, 0.12, 'neutral'), (5.3, 0.13, 'neutral'), (5.3, 0.12, 'neutral'), (5.3, 0.12, 'neutral'), (-11.3, 0.01, 'breaks')] leaves A1@1+A2@1+A7@2 and 16 charges in all | locked -7.82 [(13.3, 0.01, 'breaks'), (-21.3, 0.24, 'neutral'), (-21.3, 0.25, 'neutral'), (5
+13:2 | single least {'neutral': -15.3, 'hidden': None, 'ours': -12.0} | whole -7.34 [(-8.7, 0.25, 'neutral'), (-8.7, 0.01, 'neutral'), (-10.0, 0.24, 'neutral'), (4.0, 0.23, 'neutral'), (8.0, 0.01, 'breaks'), (14.7, 0.01, 'breaks'), (-15.3, 0.25, 'neutral')] leaves A1@1+A1@1+A1@3+A2@1+A7@2 and 17 charges in all | locked -7.34 [(-8.7, 0.25, 'neutral'), (-8.7, 0.01, 'neutral'), (-10.0, 0.24, 'neutral'), (4.0, 0.23, 'neu
+14:1 | single least {'neutral': -8.0, 'hidden': None, 'ours': -12.0} | whole 4.00 [(-4.0, 0.25, 'breaks'), (-0.0, 0.25, 'neutral'), (8.0, 0.25, 'breaks'), (12.0, 0.25, 'neutral')] leaves A1@1+A1@3+A1@3+A2@1+A7@2 and 19 charges in all | locked 4.00 [(-4.0, 0.25, 'breaks'), (-0.0, 0.25, 'neutral'), (8.0, 0.25, 'breaks'), (12.0, 0.25, 'neutral')] leaves A1@1+A1@3+A1@3+A2@1+A7@2 and 19 charges in all
+7:0 | single least {'neutral': -38.7, 'hidden': 14.0, 'ours': -14.7} | whole -15.52 [(-14.7, 0.01, 'breaks'), (-38.7, 0.24, 'neutral'), (-38.7, 0.24, 'neutral'), (-14.7, 0.01, 'breaks'), (6.7, 0.01, 'breaks'), (6.7, 0.01, 'breaks'), (6.7, 0.24, 'neutral'), (6.7, 0.24, 'neutral')] leaves A1@1+A1@1+A2@1+A7@2+D3@3 and 17 charges in all | locked -15.52 [(-14.7, 0.01, 'breaks'), (-38.7, 0.23, 'neutral'), (-38.7, 0.25, 'ne
+11:6 | single least {'neutral': -22.7, 'hidden': -4.7, 'ours': -14.7} | whole -10.23 [(-4.7, 0.14, 'SU(8)'), (-4.7, 0.14, 'SU(8)'), (-4.7, 0.14, 'SU(8)'), (-4.7, 0.14, 'SU(8)'), (1.3, 0.01, 'breaks'), (-14.7, 0.01, 'breaks'), (-22.7, 0.0, 'neutral'), (-22.7, 0.01, 'neutral'), (-12.0, 0.0, 'neutral'), (-4.0, 0.0, 'neutral'), (-21.3, 0.14, 'neutral'), (-16.0, 0.13, 'neutral'), (-16.0, 0.13, 'neutral')] leaves A1@1+A1@2
+19:12 | single least {'neutral': -16.0, 'hidden': 14.0, 'ours': -16.0} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+0:14 | single least {'neutral': -42.7, 'hidden': -8.7, 'ours': -17.3} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+9:18 | single least {'neutral': -28.0, 'hidden': 16.7, 'ours': -20.0} | whole -1.68 [(16.7, 0.1, 'SU(8)'), (16.7, 0.1, 'SU(8)'), (16.7, 0.1, 'SU(8)'), (16.7, 0.1, 'SU(8)'), (-1.3, 0.1, 'neutral'), (-9.3, 0.04, 'neutral'), (-12.0, 0.07, 'neutral'), (-20.0, 0.17, 'neutral'), (-28.0, 0.06, 'neutral'), (8.0, 0.04, 'neutral'), (-24.0, 0.1, 'neutral'), (12.0, 0.01, 'breaks'), (-2.7, 0.01, 'breaks'), (5.3, 0.04, 'neutral')]
+10:0 | single least {'neutral': -42.7, 'hidden': 16.7, 'ours': -20.0} | whole -10.22 [(-25.3, 0.3, 'neutral'), (-9.3, 0.01, 'breaks'), (-42.7, 0.1, 'neutral'), (21.3, 0.01, 'breaks'), (24.0, 0.1, 'neutral'), (4.0, 0.1, 'neutral'), (-8.0, 0.19, 'neutral'), (13.3, 0.1, 'neutral'), (-10.7, 0.11, 'neutral')] leaves A1@1+A1@3+A2@1+A7@2 and 15 charges in all | locked -10.22 [(-25.3, 0.3, 'neutral'), (-9.3, 0.01, 'breaks'),
+10:19 | single least {'neutral': -21.3, 'hidden': 19.3, 'ours': -20.0} | whole -7.56 [(1.3, 0.01, 'neutral'), (-14.7, 0.01, 'breaks'), (-6.7, 0.01, 'neutral'), (12.0, 0.01, 'neutral'), (12.0, 0.01, 'breaks'), (-8.0, 0.47, 'neutral'), (-8.0, 0.47, 'neutral')] leaves A1@1+A1@1+A2@1+A7@2 and 17 charges in all | locked -7.56 [(1.3, 0.01, 'neutral'), (-14.7, 0.01, 'breaks'), (-6.7, 0.01, 'neutral'), (12.0, 0.01, 'breaks')
+12:0 | single least {'neutral': -40.0, 'hidden': 22.0, 'ours': -20.0} | whole -1.72 [(22.0, 0.12, 'SU(8)'), (22.0, 0.12, 'SU(8)'), (22.0, 0.12, 'SU(8)'), (22.0, 0.12, 'SU(8)'), (16.0, 0.0, 'breaks'), (16.0, 0.01, 'breaks'), (-12.0, 0.12, 'neutral'), (-12.0, 0.12, 'neutral'), (-40.0, 0.12, 'neutral'), (-40.0, 0.12, 'neutral'), (8.0, 0.0, 'breaks'), (8.0, 0.0, 'breaks')] leaves A1@1+A1@2+A1@2+A1@2+A1@2+A1@3+A1@3+A2@1 a
+13:1 | single least {'neutral': -13.3, 'hidden': None, 'ours': -21.3} | whole -0.08 [(-11.3, 0.08, 'neutral'), (13.3, 0.01, 'breaks'), (11.3, 0.17, 'neutral'), (-0.7, 0.17, 'neutral'), (-0.7, 0.01, 'neutral'), (14.7, 0.01, 'breaks'), (2.7, 0.09, 'neutral'), (-13.3, 0.18, 'neutral'), (-4.7, 0.09, 'neutral'), (7.3, 0.18, 'neutral')] leaves A1@1+A2@1+A7@2 and 14 charges in all | locked -0.08 [(-11.3, 0.08, 'neutral'), (
+0:0 | single least {'neutral': -56.0, 'hidden': -11.3, 'ours': -22.7} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+13:0 | single least {'neutral': -24.0, 'hidden': 22.0, 'ours': -24.0} | whole -9.56 [(16.0, 0.01, 'breaks'), (-20.0, 0.25, 'neutral'), (-20.0, 0.24, 'neutral'), (-0.0, 0.25, 'neutral'), (-0.0, 0.24, 'neutral'), (8.0, 0.01, 'breaks')] leaves A1@1+A1@1+A1@3+A2@1+A7@2 and 18 charges in all | locked -9.56 [(16.0, 0.01, 'breaks'), (-20.0, 0.24, 'neutral'), (-20.0, 0.25, 'neutral'), (-0.0, 0.24, 'neutral'), (-0.0, 0.25, 'n
+13:11 | single least {'neutral': -39.3, 'hidden': None, 'ours': -24.0} | whole 2.32 [(13.3, 0.0, 'breaks'), (13.3, 0.01, 'breaks'), (22.7, 0.0, 'breaks'), (22.7, 0.01, 'breaks'), (2.0, 0.49, 'neutral'), (2.0, 0.49, 'neutral')] leaves A1@1+A2@1+A7@2 and 18 charges in all | locked 2.32 [(13.3, 0.0, 'breaks'), (13.3, 0.01, 'breaks'), (22.7, 0.0, 'breaks'), (22.7, 0.01, 'breaks'), (2.0, 0.49, 'neutral'), (2.0, 0.49, 'neu
+19:0 | single least {'neutral': -24.0, 'hidden': 14.0, 'ours': -24.0} | whole -5.76 [(-8.0, 0.01, 'breaks'), (18.0, 0.02, 'neutral'), (18.0, 0.02, 'neutral'), (14.0, 0.02, 'SU(8)'), (14.0, 0.02, 'SU(8)'), (14.0, 0.02, 'SU(8)'), (14.0, 0.02, 'SU(8)'), (8.0, 0.01, 'breaks'), (-12.0, 0.12, 'neutral'), (-12.0, 0.12, 'neutral'), (32.0, 0.01, 'breaks'), (-4.0, 0.29, 'neutral'), (18.0, 0.02, 'neutral'), (18.0, 0.02, 'neutra
+14:0 | single least {'neutral': -40.0, 'hidden': None, 'ours': -26.0} | whole -1.98 [(12.0, 0.25, 'neutral'), (8.0, 0.01, 'neutral'), (-4.0, 0.01, 'breaks'), (-40.0, 0.24, 'neutral'), (12.0, 0.24, 'neutral'), (-8.0, 0.01, 'breaks'), (8.0, 0.24, 'neutral')] leaves A1@1+A1@1+A1@3+A2@1+A2@3+A7@2 and 17 charges in all | locked -1.98 [(12.0, 0.25, 'neutral'), (8.0, 0.01, 'neutral'), (-4.0, 0.01, 'breaks'), (-40.0, 0.24, '
+9:0 | single least {'neutral': -48.0, 'hidden': 19.3, 'ours': -28.7} | whole -15.06 [(9.3, 0.01, 'breaks'), (-20.0, 0.25, 'neutral'), (-20.0, 0.24, 'neutral'), (-10.0, 0.25, 'neutral'), (-12.0, 0.24, 'neutral'), (2.7, 0.01, 'breaks')] leaves A1@1+A2@1+A2@3+A7@2 and 18 charges in all | locked -15.06 [(9.3, 0.01, 'breaks'), (-20.0, 0.25, 'neutral'), (-20.0, 0.24, 'neutral'), (-10.0, 0.25, 'neutral'), (-12.0, 0.24, 'neu
+15:0 | single least {'neutral': -16.0, 'hidden': None, 'ours': -42.0} | whole -7.52 [(-4.0, 0.01, 'breaks'), (-16.0, 0.17, 'neutral'), (-12.0, 0.16, 'neutral'), (-10.0, 0.16, 'neutral'), (0.0, 0.01, 'breaks'), (4.0, 0.33, 'neutral'), (-16.0, 0.16, 'neutral')] leaves A1@1+A2@1+A7@2+D3@3 and 17 charges in all | locked -7.52 [(-4.0, 0.01, 'breaks'), (-16.0, 0.17, 'neutral'), (-12.0, 0.16, 'neutral'), (-10.0, 0.16, 'neut
+8:20 | single least {'neutral': -54.7, 'hidden': 15.3, 'ours': -46.7} | whole none (status 2: 2 none exists, 1 clock) | locked none (status 2: 2 none exists, 1 clock)
+10:4 | single least {'neutral': -38.0, 'hidden': 36.0, 'ours': -48.0} | whole -20.00 [(-2.0, 0.5, 'neutral'), (-38.0, 0.5, 'neutral')] leaves A1@1+A1@1+A1@3+A1@3+A2@1+A7@2 and 21 charges in all | locked -20.00 [(-2.0, 0.5, 'neutral'), (-38.0, 0.5, 'neutral')] leaves A1@1+A1@1+A1@3+A1@3+A2@1+A7@2 and 21 charges in all
+8:0 | single least {'neutral': -49.3, 'hidden': 12.7, 'ours': -49.3} | whole -8.40 [(2.7, 0.23, 'neutral'), (1.3, 0.25, 'neutral'), (-33.3, 0.01, 'neutral'), (-33.3, 0.25, 'neutral'), (-6.7, 0.24, 'neutral'), (39.3, 0.01, 'breaks'), (-6.7, 0.0, 'neutral'), (38.7, 0.01, 'breaks')] leaves A1@1+A2@1+A7@2+D3@3 and 16 charges in all | locked -8.40 [(2.7, 0.24, 'neutral'), (1.3, 0.25, 'neutral'), (-33.3, 0.0, 'neutral'), (
+15:1 | single least {'neutral': -16.0, 'hidden': None, 'ours': -60.0} | whole -6.00 [(-0.0, 0.25, 'breaks'), (-4.0, 0.25, 'breaks'), (-4.0, 0.25, 'neutral'), (-16.0, 0.25, 'neutral')] leaves A1@1+A2@1+A7@2+D3@3 and 19 charges in all | locked -6.00 [(-0.0, 0.25, 'breaks'), (-4.0, 0.25, 'breaks'), (-4.0, 0.25, 'neutral'), (-16.0, 0.25, 'neutral')] leaves A1@1+A2@1+A7@2+D3@3 and 19 charges in all
+== state
+1:0 | net by half {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} | extra pairs {'Q': '7-4, rank 4', 'u': '3-0, rank 0', 'd': '6-3, rank 0', 'L': '13-10, rank 9', 'e': '3-0, rank 0'} | right-handed force ['A5@1'] | Q u H 6, Higgs fields 9, heavy up quarks per Higgs [1, 1, 1, 1, 1, 1]
+4:1 | net by half {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} | extra pairs {'Q': '5-2, rank 2', 'u': '3-0, rank 0', 'd': '6-3, rank 0', 'L': '7-4, rank 1', 'e': '3-0, rank 0'} | right-handed force ['A5@1'] | Q u H 6, Higgs fields 9, heavy up quarks per Higgs [1, 1, 1, 1, 1, 1]
+18:18 | net by half {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} | extra pairs {'Q': '6-3, rank 3', 'u': '4-1, rank 0', 'd': '9-6, rank 0', 'L': '10-7, rank 2', 'e': '4-1, rank 0'} | right-handed force ['A5@1'] | Q u H 8, Higgs fields 15, heavy up quarks per Higgs [1, 1, 1, 1, 1, 1, 1, 1]
+18:0 | net by half {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} | extra pairs {'Q': '6-3, rank 3', 'u': '4-1, rank 0', 'd': '9-6, rank 0', 'L': '10-7, rank 2', 'e': '4-1, rank 0'} | right-handed force ['A5@1'] | Q u H 8, Higgs fields 15, heavy up quarks per Higgs [1, 1, 1, 1, 1, 1, 1, 1]
+16:18 | net by half {'Q': (-1, 4), 'u': (1, 2), 'd': (1, 2), 'L': (-1, 4), 'e': (1, 2)} | extra pairs {'Q': '5-2, rank 1', 'u': '3-0, rank 0', 'd': '6-3, rank 0', 'L': '12-9, rank 3', 'e': '3-0, rank 0'} | right-handed force ['A5@1'] | Q u H 2, Higgs fields 6, heavy up quarks per Higgs [1, 1]
+7:16 | net by half {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} | extra pairs {'Q': '3-0, rank 0', 'u': '5-2, rank 0', 'd': '12-9, rank 0', 'L': '6-3, rank 0', 'e': '5-2, rank 0'} | right-handed force ['A5@1'] | Q u H 0, Higgs fields 12, heavy up quarks per Higgs []
+0:1 | net by half {'Q': (1, 2), 'u': (-1, 4), 'd': (-1, 4), 'L': (1, 2), 'e': (-1, 4)} | extra pairs {'Q': '3-0, rank 0', 'u': '5-2, rank 0', 'd': '12-9, rank 0', 'L': '6-3, rank 0', 'e': '5-2, rank 0'} | right-handed force ['A5@1'] | Q u H 0, Higgs fields 12, heavy up quarks per Higgs []
+0:2 | net by half {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} | extra pairs {'Q': '4-1, rank 1', 'u': '3-0, rank 0', 'd': '6-3, rank 0', 'L': '9-6, rank 5', 'e': '3-0, rank 0'} | right-handed force ['A5@1'] | Q u H 2, Higgs fields 12, heavy up quarks per Higgs [1, 1]
+0:3 | net by half {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} | extra pairs {'Q': '3-0, rank 0', 'u': '4-1, rank 1', 'd': '9-6, rank 5', 'L': '6-3, rank 0', 'e': '4-1, rank 1'} | right-handed force ['A5@1'] | Q u H 2, Higgs fields 12, heavy up quarks per Higgs [1, 1]
+0:4 | net by half {'Q': (1, 2), 'u': (-1, 4), 'd': (-1, 4), 'L': (1, 2), 'e': (-1, 4)} | extra pairs {'Q': '3-0, rank 0', 'u': '5-2, rank 0', 'd': '12-9, rank 0', 'L': '6-3, rank 0', 'e': '5-2, rank 0'} | right-handed force ['A5@1'] | Q u H 0, Higgs fields 12, heavy up quarks per Higgs []
+6:18 | net by half {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} | extra pairs {'Q': '4-1, rank 1', 'u': '3-0, rank 0', 'd': '6-3, rank 0', 'L': '9-6, rank 5', 'e': '3-0, rank 0'} | right-handed force ['A5@1'] | Q u H 2, Higgs fields 12, heavy up quarks per Higgs [1, 1]
+6:19 | net by half {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} | extra pairs {'Q': '3-0, rank 0', 'u': '4-1, rank 1', 'd': '9-6, rank 5', 'L': '6-3, rank 0', 'e': '4-1, rank 1'} | right-handed force ['A5@1'] | Q u H 2, Higgs fields 12, heavy up quarks per Higgs [1, 1]
+16:19 | net by half {'Q': (1, 2), 'u': (-1, 4), 'd': (-1, 4), 'L': (1, 2), 'e': (-1, 4)} | extra pairs {'Q': '3-0, rank 0', 'u': '5-2, rank 0', 'd': '12-9, rank 0', 'L': '6-3, rank 0', 'e': '5-2, rank 0'} | right-handed force ['A5@1'] | Q u H 2, Higgs fields 12, heavy up quarks per Higgs [1, 1]
+4:19 | net by half {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} | extra pairs {'Q': '4-1, rank 1', 'u': '3-0, rank 0', 'd': '11-8, rank 4', 'L': '16-13, rank 9', 'e': '3-0, rank 0'} | right-handed force ['A1@1'] | Q u H 3, Higgs fields 16, heavy up quarks per Higgs [1, 1, 1]
+4:0 | net by half {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} | extra pairs {'Q': '5-2, rank 2', 'u': '3-0, rank 0', 'd': '6-3, rank 0', 'L': '7-4, rank 1', 'e': '3-0, rank 0'} | right-handed force ['A5@1'] | Q u H 6, Higgs fields 9, heavy up quarks per Higgs [1, 1, 1, 1, 1, 1]
+13:4 | net by half {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} | extra pairs {'Q': '3-0, rank 0', 'u': '4-1, rank 1', 'd': '15-12, rank 4', 'L': '12-9, rank 2', 'e': '4-1, rank 1'} | right-handed force none | Q u H 1, Higgs fields 23, heavy up quarks per Higgs [1]
+== exact 1:0, grid 8 x 16
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 45 scalars covered 852 points 5100
+265 (1, 0, 0) A1@3:2 A1@3:2 A1@3:2 | p.t -32.0 helicity 1.0 | main -466.71 contact 255.7 | m^2 / g^2 M_s^2 0.01692 | 19 s
+267 (1, 0, 0) A1@3:2 | p.t 64.0 helicity 1.0 | main -473.87 contact -613.35 | m^2 / g^2 M_s^2 0.0872 | 27 s
+443 (2, 0, 0) A1@1:2 A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -951.34 contact -442.64 | m^2 / g^2 M_s^2 0.1118 | 45 s
+445 (2, 0, 0) A1@1:2 | p.t -64.0 helicity 1.0 | main -299.3 contact 623.65 | m^2 / g^2 M_s^2 -0.02601 | 51 s
+362 (1, 1, 1) A5@1:6 A7@2:8 | p.t -8.0 helicity 0.0 | main -668.15 contact -485.15 | m^2 / g^2 M_s^2 0.0925 | 70 s
+393 (1, 1, 1) A1@1:2 A7@2:8 | p.t 40.0 helicity 0.0 | main -801.53 contact -51.37 | m^2 / g^2 M_s^2 0.06841 | 76 s
+488 (2, 0, 0) A1@1:2 A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -304.28 contact -380.22 | m^2 / g^2 M_s^2 0.0549 | 94 s
+492 (2, 0, 0) A1@1:2 A5@1:6 | p.t 32.0 helicity 1.0 | main -237.87 contact -231.98 | m^2 / g^2 M_s^2 0.03768 | 100 s
+500 (2, 0, 0) 1 | p.t -64.0 helicity 1.0 | main -81.92 contact 762.24 | m^2 / g^2 M_s^2 -0.05456 | 106 s
+402 (2, 0, 0) A1@1:2 A5@1:6 | p.t 32.0 helicity 1.0 | main 229.34 contact -389.76 | m^2 / g^2 M_s^2 0.01287 | 123 s
+410 (2, 0, 0) 1 | p.t -64.0 helicity 1.0 | main -1040.05 contact -88.67 | m^2 / g^2 M_s^2 0.09053 | 129 s
+413 (2, 0, 0) A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -462.85 contact -482.24 | m^2 / g^2 M_s^2 0.0758 | 136 s
+475 (2, 0, 0) A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -600.77 contact -280.72 | m^2 / g^2 M_s^2 0.0707 | 155 s
+476 (2, 0, 0) A1@1:2 | p.t -64.0 helicity 1.0 | main -279.84 contact 512.91 | m^2 / g^2 M_s^2 -0.01869 | 162 s
+547 (3, 0, 0) A1@3:2 | p.t -0.0 helicity -1.0 | main -704.06 contact 631.71 | m^2 / g^2 M_s^2 0.0058 | 182 s
+548 (3, 0, 0) A1@3:2 | p.t 0.0 helicity -1.0 | main -704.02 contact -631.71 | m^2 / g^2 M_s^2 0.10713 | 188 s
+453 (2, 0, 0) A1@1:2 A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -951.45 contact -442.42 | m^2 / g^2 M_s^2 0.11179 | 207 s
+455 (2, 0, 0) A1@1:2 | p.t -64.0 helicity 1.0 | main -299.27 contact 623.78 | m^2 / g^2 M_s^2 -0.02603 | 213 s
+16 (0, 0, 0) A1@1:2 A5@1:15 | p.t -0.0 helicity -1.0 | main -311.76 contact 51.38 | m^2 / g^2 M_s^2 0.02088 | 231 s
+33 (0, 0, 0) A1@3:2 A1@3:2 | p.t 0.0 helicity -1.0 | main -561.65 contact -149.93 | m^2 / g^2 M_s^2 0.05707 | 237 s
+36 (0, 0, 0) A1@3:2 A1@3:2 | p.t 0.0 helicity -1.0 | main -561.65 contact -149.93 | m^2 / g^2 M_s^2 0.05707 | 244 s
+54 (0, 0, 0) A1@1:2 A5@1:15 | p.t -0.0 helicity -1.0 | main -311.8 contact 51.61 | m^2 / g^2 M_s^2 0.02087 | 262 s
+71 (0, 0, 0) A1@3:2 A1@3:2 | p.t 0.0 helicity -1.0 | main -561.72 contact -149.81 | m^2 / g^2 M_s^2 0.05707 | 268 s
+74 (0, 0, 0) A1@3:2 A1@3:2 | p.t 0.0 helicity -1.0 | main -561.72 contact -149.81 | m^2 / g^2 M_s^2 0.05707 | 275 s
+83 (0, 0, 0) A7@2:28 | p.t -48.0 helicity -1.0 | main 288.47 contact -568.0 | m^2 / g^2 M_s^2 0.02242 | 293 s
+106 (0, 0, 0) A5@1:15 | p.t 0.0 helicity -1.0 | main -641.35 contact 206.66 | m^2 / g^2 M_s^2 0.03486 | 300 s
+121 (0, 0, 0) A1@3:2 A1@3:2 | p.t 0.0 helicity -1.0 | main 160.26 contact -598.61 | m^2 / g^2 M_s^2 0.03516 | 310 s
+417 (2, 0, 0) A1@1:2 | p.t -64.0 helicity 1.0 | main -299.24 contact 623.79 | m^2 / g^2 M_s^2 -0.02603 | 341 s
+419 (2, 0, 0) A1@1:2 A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -951.47 contact -442.46 | m^2 / g^2 M_s^2 0.1118 | 351 s
+526 (3, 0, 0) A1@3:2 A5@1:15 | p.t -0.0 helicity -1.0 | main -460.75 contact 107.19 | m^2 / g^2 M_s^2 0.02836 | 378 s
+537 (3, 0, 0) A1@1:2 A1@3:2 | p.t -0.0 helicity -1.0 | main -107.04 contact -121.85 | m^2 / g^2 M_s^2 0.01836 | 385 s
+543 (3, 0, 0) A1@1:2 A1@3:2 | p.t -0.0 helicity -1.0 | main -107.04 contact -121.86 | m^2 / g^2 M_s^2 0.01836 | 397 s
+251 (1, 0, 0) A1@3:2 | p.t 64.0 helicity 1.0 | main -473.92 contact -613.36 | m^2 / g^2 M_s^2 0.0872 | 427 s
+254 (1, 0, 0) A1@3:2 A1@3:2 A1@3:2 | p.t -32.0 helicity 1.0 | main -466.6 contact 255.66 | m^2 / g^2 M_s^2 0.01692 | 441 s
+298 (1, 1, 1) A5@1:6 A7@2:8 | p.t -8.0 helicity 0.0 | main -668.24 contact -485.23 | m^2 / g^2 M_s^2 0.09251 | 471 s
+329 (1, 1, 1) A1@1:2 A7@2:8 | p.t 40.0 helicity 0.0 | main -801.53 contact -51.32 | m^2 / g^2 M_s^2 0.0684 | 478 s
+427 (2, 0, 0) A1@1:2 | p.t -64.0 helicity 1.0 | main -299.3 contact 623.65 | m^2 / g^2 M_s^2 -0.02601 | 496 s
+429 (2, 0, 0) A1@1:2 A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -951.56 contact -442.65 | m^2 / g^2 M_s^2 0.11182 | 503 s
+257 (1, 0, 0) A1@3:2 | p.t 64.0 helicity 1.0 | main -129.42 contact -1234.31 | m^2 / g^2 M_s^2 0.10938 | 522 s
+260 (1, 0, 0) A1@1:2 A1@3:2 | p.t -32.0 helicity 1.0 | main -603.4 contact 985.21 | m^2 / g^2 M_s^2 -0.03062 | 529 s
+460 (2, 0, 0) A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -462.71 contact -482.25 | m^2 / g^2 M_s^2 0.07579 | 547 s
+463 (2, 0, 0) A1@1:2 A5@1:6 | p.t 32.0 helicity 1.0 | main 229.39 contact -389.68 | m^2 / g^2 M_s^2 0.01286 | 552 s
+471 (2, 0, 0) 1 | p.t -64.0 helicity 1.0 | main -1039.93 contact -88.58 | m^2 / g^2 M_s^2 0.09051 | 560 s
+481 (2, 0, 0) A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -600.73 contact -280.67 | m^2 / g^2 M_s^2 0.07069 | 582 s
+482 (2, 0, 0) A1@1:2 | p.t -64.0 helicity 1.0 | main -279.77 contact 512.86 | m^2 / g^2 M_s^2 -0.01869 | 589 s
+596 s
+== 1:0, grid 9 x 18, 16 points along tau1
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 11 scalars covered 852 points 10455
+445 (2, 0, 0) A1@1:2 | p.t -64.0 helicity 1.0 | main -300.41 contact 623.63 | m^2 / g^2 M_s^2 -0.02592 | 75 s
+492 (2, 0, 0) A1@1:2 A5@1:6 | p.t 32.0 helicity 1.0 | main -240.95 contact -231.97 | m^2 / g^2 M_s^2 0.03793 | 131 s
+500 (2, 0, 0) 1 | p.t -64.0 helicity 1.0 | main -84.43 contact 762.24 | m^2 / g^2 M_s^2 -0.05436 | 148 s
+402 (2, 0, 0) A1@1:2 A5@1:6 | p.t 32.0 helicity 1.0 | main 222.0 contact -389.76 | m^2 / g^2 M_s^2 0.01346 | 189 s
+16 (0, 0, 0) A1@1:2 A5@1:15 | p.t -0.0 helicity -1.0 | main -313.78 contact 51.36 | m^2 / g^2 M_s^2 0.02105 | 248 s
+83 (0, 0, 0) A7@2:28 | p.t -48.0 helicity -1.0 | main 280.41 contact -568.07 | m^2 / g^2 M_s^2 0.02307 | 297 s
+106 (0, 0, 0) A5@1:15 | p.t 0.0 helicity -1.0 | main -649.6 contact 206.6 | m^2 / g^2 M_s^2 0.03553 | 323 s
+417 (2, 0, 0) A1@1:2 | p.t -64.0 helicity 1.0 | main -300.36 contact 623.78 | m^2 / g^2 M_s^2 -0.02594 | 395 s
+526 (3, 0, 0) A1@3:2 A5@1:15 | p.t -0.0 helicity -1.0 | main -463.97 contact 107.19 | m^2 / g^2 M_s^2 0.02861 | 458 s
+260 (1, 0, 0) A1@1:2 A1@3:2 | p.t -32.0 helicity 1.0 | main -606.98 contact 985.21 | m^2 / g^2 M_s^2 -0.03034 | 524 s
+482 (2, 0, 0) A1@1:2 | p.t -64.0 helicity 1.0 | main -284.15 contact 512.85 | m^2 / g^2 M_s^2 -0.01834 | 601 s
+615 s
+== 4:1, grid 8 x 16 - NOT CONVERGED
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 22 scalars covered 460 points 5100
+168 (1, 0, 0) A1@3:2 A1@3:2 A2@1:3 | p.t 32.0 helicity 1.0 | main -802.88 contact 218.93 | m^2 / g^2 M_s^2 0.04683 | 16 s
+198 (1, 0, 1) A1@3:2 A1@3:2 A2@1:3 | p.t 32.0 helicity 0.0 | main -1780.9 contact -319.58 | m^2 / g^2 M_s^2 0.16846 | 32 s
+271 (2, 0, 0) A1@1:2 A5@1:6 | p.t -32.0 helicity 1.0 | main -4456.77 contact -161.1 | m^2 / g^2 M_s^2 0.37037 | 46 s
+277 (2, 0, 0) A2@1:3 | p.t 64.0 helicity 1.0 | main -4865.17 contact 406.26 | m^2 / g^2 M_s^2 0.35762 | 50 s
+232 (2, 0, 0) A1@1:2 A5@1:6 | p.t -32.0 helicity 1.0 | main 138.39 contact -188.51 | m^2 / g^2 M_s^2 0.00402 | 65 s
+238 (2, 0, 0) A2@1:3 | p.t 64.0 helicity 1.0 | main -378.28 contact 442.67 | m^2 / g^2 M_s^2 -0.00516 | 69 s
+245 (2, 0, 0) A1@3:2 A1@3:2 A2@1:3 | p.t -32.0 helicity 1.0 | main -405.36 contact -220.44 | m^2 / g^2 M_s^2 0.05019 | 73 s
+311 (3, 0, 1) A1@3:2 A1@3:2 | p.t 0.0 helicity 0.0 | main -3206.02 contact 7.89 | m^2 / g^2 M_s^2 0.2565 | 88 s
+312 (3, 0, 1) A1@3:2 A1@3:2 | p.t 0.0 helicity 0.0 | main -3206.02 contact 7.89 | m^2 / g^2 M_s^2 0.2565 | 91 s
+11 (0, 0, 0) A7@2:28 | p.t 48.0 helicity -1.0 | main 492.74 contact -380.05 | m^2 / g^2 M_s^2 -0.00904 | 106 s
+38 (0, 0, 0) A2@1:3 A5@1:15 | p.t 0.0 helicity -1.0 | main -499.47 contact 0.28 | m^2 / g^2 M_s^2 0.04004 | 109 s
+75 (0, 0, 0) A1@3:2 A1@3:2 | p.t 0.0 helicity -1.0 | main 44.28 contact 32.21 | m^2 / g^2 M_s^2 -0.00614 | 113 s
+283 (3, 0, 0) A1@3:2 A1@3:2 | p.t 0.0 helicity -1.0 | main -3233.5 contact -16.1 | m^2 / g^2 M_s^2 0.26063 | 126 s
+289 (3, 0, 0) A1@3:2 A1@3:2 | p.t 0.0 helicity -1.0 | main -3233.5 contact -16.1 | m^2 / g^2 M_s^2 0.26063 | 130 s
+301 (3, 0, 1) A1@3:2 A1@3:2 | p.t 0.0 helicity 0.0 | main -3206.02 contact 7.9 | m^2 / g^2 M_s^2 0.2565 | 148 s
+305 (3, 0, 1) A1@3:2 A1@3:2 | p.t 0.0 helicity 0.0 | main -3206.02 contact 7.9 | m^2 / g^2 M_s^2 0.2565 | 152 s
+222 (1, 0, 1) A1@3:2 A1@3:2 A2@1:3 | p.t 32.0 helicity 0.0 | main -1780.91 contact -319.59 | m^2 / g^2 M_s^2 0.16847 | 179 s
+186 (1, 0, 1) A1@3:2 A1@3:2 A2@1:3 | p.t 32.0 helicity 0.0 | main -1780.86 contact -319.58 | m^2 / g^2 M_s^2 0.16846 | 206 s
+156 (1, 0, 0) A1@3:2 A1@3:2 A2@1:3 | p.t 32.0 helicity 1.0 | main -802.88 contact 218.93 | m^2 / g^2 M_s^2 0.04683 | 228 s
+256 (2, 0, 0) A1@1:2 A5@1:6 | p.t -32.0 helicity 1.0 | main -4456.77 contact -161.1 | m^2 / g^2 M_s^2 0.37037 | 256 s
+262 (2, 0, 0) A2@1:3 | p.t 64.0 helicity 1.0 | main -4865.17 contact 406.26 | m^2 / g^2 M_s^2 0.35762 | 260 s
+210 (1, 0, 1) A1@3:2 A1@3:2 A2@1:3 | p.t 32.0 helicity 0.0 | main -1780.85 contact -319.58 | m^2 / g^2 M_s^2 0.16846 | 296 s
+301 s
+== 4:1, field 271, one setting at a time
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+table with step 5e-3 | 271 main -4453.23 contact -161.77 | m^2 / g^2 M_s^2 0.37014
+z grid 12 x 24 | 271 main -1937.7 contact -161.77 | m^2 / g^2 M_s^2 0.16838
+tau grid | 271 main -4454.37 contact -161.77 | m^2 / g^2 M_s^2 0.37023
+== 1:0, grid 12 x 24
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 6 scalars covered 852 points 11100
+500 (2, 0, 0) 1 | p.t -64.0 helicity 1.0 | main -88.57 contact 762.24 | m^2 / g^2 M_s^2 -0.05403 | 173 s
+402 (2, 0, 0) A1@1:2 A5@1:6 | p.t 32.0 helicity 1.0 | main 210.01 contact -389.76 | m^2 / g^2 M_s^2 0.01442 | 383 s
+== 1:0, masses in the limit, beside the rule
+1:0 multiplets 45 | exact - rule: mean 5.8 spread 7.89 largest 18.89
+    -25.4 -29.33 ordinary no charge of ours   1 limit
+    -13.86 -22.67 ordinary no charge of ours  A1@1[1] A1@3[1] 4 limit
+    -12.13 -26.0 ordinary no charge of ours  A1@1[1] 2 limit
+    -12.13 -26.0 ordinary no charge of ours  A1@1[1] 2 limit
+    -12.12 -26.0 ordinary no charge of ours  A1@1[1] 2 limit
+    -12.12 -26.0 ordinary no charge of ours  A1@1[1] 2 limit
+    -8.06 -15.33 ordinary no charge of ours  A1@1[1] 2 limit
+    -8.06 -15.33 ordinary no charge of ours  A1@1[1] 2 limit
+    2.75 -12.0 ordinary no charge of ours  A1@3[1] 2 
+    7.42 12.0 ordinary ours only  A1@1[1] A5@1[00100] 12 limit
+    7.43 12.0 ordinary ours only  A1@1[1] A5@1[00100] 12 limit
+    8.01 4.0 ordinary no charge of ours  A1@3[1] A1@3[1] A1@3[1] 8 
+    8.02 4.0 ordinary no charge of ours  A1@3[1] A1@3[1] A1@3[1] 8 
+    8.7 10.67 ordinary no charge of ours  A1@1[1] A1@3[1] 4 
+    8.7 10.67 ordinary no charge of ours  A1@1[1] A1@3[1] 4 
+    10.26 -0.67 ordinary holds a neutral one  A1@1[1] A5@1[00010] 30 limit
+    10.26 -0.67 ordinary holds a neutral one  A1@1[1] A5@1[00010] 30 limit
+    12.09 11.33 ordinary no charge of ours * A7@2[0100000] 28 limit
+    14.01 2.67 ordinary holds a neutral one  A1@3[1] A5@1[10000] 30 limit
+    16.66 29.33 ordinary no charge of ours  A1@3[1] A1@3[1] 4 
+    18.02 5.33 ordinary holds a neutral one  A5@1[00010] 15 limit
+    18.41 22.67 ordinary ours only  A1@1[1] A5@1[00100] 12 limit
+    26.01 18.67 ordinary no charge of ours  A1@1[1] A1@3[1] A1@3[1] 8 
+    27.03 29.33 ordinary no charge of ours  A1@3[1] A1@3[1] 4 
+    27.03 29.33 ordinary no charge of ours  A1@3[1] A1@3[1] 4 
+    27.04 29.33 ordinary no charge of ours  A1@3[1] A1@3[1] 4 
+    27.04 29.33 ordinary no charge of ours  A1@3[1] A1@3[1] 4 
+    32.4 40.67 division ours only * A1@1[1] A7@2[0000100] 16 
+    32.41 40.67 division ours only * A1@1[1] A7@2[0000100] 16 
+    33.49 22.67 ordinary no charge of ours  A1@3[1] A1@3[1] 4 
+    33.49 22.67 ordinary no charge of ours  A1@3[1] A1@3[1] 4 
+    35.9 28.0 ordinary no charge of ours  A1@3[1] A1@3[1] 4 
+    35.91 28.0 ordinary no charge of ours  A1@3[1] A1@3[1] 4 
+    41.31 24.0 ordinary no charge of ours  A1@3[1] 2 
+    41.31 24.0 ordinary no charge of ours  A1@3[1] 2 
+    42.88 24.0 ordinary no charge of ours   1 
+    42.89 24.0 ordinary no charge of ours   1 
+    43.82 44.67 division ours only * A5@1[00100] A7@2[1000000] 48 
+    43.83 44.67 division ours only * A5@1[00100] A7@2[1000000] 48 
+    50.75 36.0 ordinary no charge of ours  A1@3[1] 2 
+    51.82 45.33 ordinary no charge of ours  A1@3[1] 2 
+    52.96 46.0 ordinary no charge of ours  A1@1[1] A1@3[1] A1@3[1] 8 
+    52.96 46.0 ordinary no charge of ours  A1@1[1] A1@3[1] A1@3[1] 8 
+    52.96 46.0 ordinary no charge of ours  A1@1[1] A1@3[1] A1@3[1] 8 
+    52.97 46.0 ordinary no charge of ours  A1@1[1] A1@3[1] A1@3[1] 8 
+== 1:0, who goes first with them
+1:0e | single least {'neutral': -25.4, 'hidden': 12.1, 'ours': 7.4} | neutral -0.18 [(12.1, 0.14, 'SU(8)'), (12.1, 0.14, 'SU(8)'), (12.1, 0.14, 'SU(8)'), (12.1, 0.14, 'SU(8)'), (-12.1, 0.14, 'neutral'), (-12.1, 0.14, 'neutral'), (-25.4, 0.14, 'neutral')] leaves A1@1+A1@2+A1@2+A1@2+A1@2+A1@3+A1@3+A1@3+A1@3+A5@1 and 16 charges in all | ours -0.32 [(10.3, 0.11, 'ours'), (10.3, 0.11, 'breaks'), (-13.9, 0.11, 'neutral'), (-13.9, 0.11, 'neutral'), (7.4, 0.11, 'ours'), (7.4, 0.11, 'ours'), (7.4, 0.11, 'ours'), (7.4, 0.11, 'ours'), (-25.4, 0.11, 'neutral')] | whole 0.31 [(12.1, 0.14, 'SU(8)'), (12.1, 0.14, 'SU(8)'), (12.1, 0.14, 'SU(8)'), (12.1, 0.14, 'SU(8)'), (10.3, 0.01, 'breaks'), (10.3, 0.01, 'breaks'), (-12.1, 0.14, 'neutral'), (-12.1, 0.14, 'neutral'), (-25.4, 0.14, 'neutral'), (14.0, 0.01, 'breaks'), (14.0, 0.01, 'breaks')] leaves A1@1+A1@2+A1@2+A1@2+A1@2+A1@3+A1@3+A1@3+A2@1 and 13 charges in all | locked 7.34 [(10.3, 0.01, 'breaks'), (10.3, 0.01, 'breaks'), (41.3, 0.11, 'neutral'), (-13.9, 0.11, 'neutral'), (-13.9, 0.11, 'neutral'), (41.3, 0.11, 'neutral'), (-25.4, 0.11, 'neutral'), (14.0, 0.01, 'breaks'), (14.0, 0.01, 'breaks'), (8.7, 0.11, 'neutral'), (8.7, 0.11, 'neutral'), (8.7, 0.11, 'neutral'), (8.7, 0.11, 'neutral')] leaves A1@1+A2@1+A7@2 and 11 charges in all

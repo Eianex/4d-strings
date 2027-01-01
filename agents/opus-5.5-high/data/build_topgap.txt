@@ -1,0 +1,541 @@
+# build-topgap: output of scripts/build_topgap.py
+
+## groups 0 20
+content 0 V (4, 15, 31) {('A5', 'A1', ('A5',), ('A5',), True): 12, ('D3', 'A1', ('A1',), ('D3',), False): 4}
+content 1 V (4, 21, 92) {('A5', 'A1', ('A5',), ('A5',), True): 2, ('D3', 'A1', ('A1',), ('D3',), False): 16, ('D3', 'A1', ('A1',), ('D3',), True): 6}
+content 2 V (4, 21, 92) {('A5', 'A1', ('A5',), ('A5',), True): 2, ('D3', 'A1', ('A1',), ('D3',), False): 14, ('D3', 'A1', ('A1',), ('D3',), True): 2}
+content 3 V (6, 15, 37) {('A5', 'A1', ('A5',), ('A5',), True): 4, ('D3', 'A1', ('A1',), ('D3',), False): 12, ('A2', 'A2', (), (), False): 4}
+content 4 V (6, 21, 31) {('A5', 'A1', ('A5',), ('A5',), True): 8, ('D3', 'A1', ('A1',), ('D3',), False): 12, ('D3', 'A1', ('A1',), ('D3',), True): 4}
+content 5 V (6, 21, 46) {('A5', 'A1', ('A5',), ('A5',), True): 2, ('D3', 'A1', ('A1',), ('D3',), False): 8, ('D3', 'A1', ('A1',), ('D3',), True): 2}
+content 6 V (6, 21, 31) {('A5', 'A1', ('A5',), ('A5',), True): 14, ('D3', 'A1', ('A1',), ('D3',), False): 12, ('D3', 'A1', ('A1',), ('D3',), True): 2}
+content 7 V (6, 21, 46) {('A5', 'A1', ('A5',), ('A5',), True): 4, ('D3', 'A1', ('A1',), ('D3',), False): 10, ('D3', 'A1', ('A1',), ('D3',), True): 4}
+content 8 V (10, 15, 52) {('D3', 'A1', ('A1',), ('D3',), True): 4, ('D3', 'A1', ('A1',), ('D3',), False): 18}
+content 9 V (10, 21, 37) {('D3', 'A1', ('A1',), ('D3',), True): 4, ('A2', 'A1', (), (), False): 8, ('D3', 'A1', ('A1',), ('D3',), False): 12}
+content 10 V (10, 21, 37) {('D3', 'A1', ('A1',), ('D3',), True): 8, ('A2', 'A1', (), (), True): 2, ('A2', 'A1', (), (), False): 2, ('D3', 'A1', ('A1',), ('D3',), False): 14}
+content 11 V (10, 21, 37) {('D3', 'A1', ('A1',), ('D3',), True): 8, ('D3', 'A1', ('A1',), ('D3',), False): 12}
+content 12 V (14, 21, 92) {('D3', 'A1', (), (), True): 4}
+content 13 V (14, 21, 92) {('D3', 'A1', (), (), True): 16}
+content 14 V (17, 23, 10) {('D3', 'A1', ('A1',), ('D3',), True): 8, ('D3', 'A1', ('A1',), ('D3',), False): 20}
+content 15 V (17, 23, 10) {('D3', 'A1', ('A1',), ('D3',), True): 12, ('D3', 'A1', ('A1',), ('D3',), False): 18}
+content 16 V (18, 15, 26) {('A5', 'A1', ('A5',), ('A5',), True): 8, ('A2', 'A2', (), (), False): 12, ('D3', 'A1', ('A1',), ('D3',), False): 12, ('D3', 'A1', (), (), True): 4, ('A5', 'A1', ('A5',), ('A5',), False): 4}
+content 17 V (18, 15, 26) {('A5', 'A1', ('A5',), ('A5',), True): 4, ('D3', 'A1', ('A1',), ('D3',), False): 16, ('A5', 'A1', ('A5',), ('A5',), False): 4}
+content 18 V (18, 15, 26) {('A5', 'A1', ('A5',), ('A5',), True): 4, ('D3', 'A1', ('A1',), ('D3',), False): 14, ('A5', 'A1', ('A5',), ('A5',), False): 4}
+content 19 V (18, 23, 31) {('A5', 'A1', ('A5',), ('A5',), True): 6, ('D3', 'A1', ('A1',), ('D3',), False): 18, ('D3', 'A1', ('A1',), ('D3',), True): 4}
+best place 444 strings
+best place 10 ('A2', 'A1', (), (), False)
+best place 2 ('A2', 'A1', (), (), True)
+best place 16 ('A2', 'A2', (), (), False)
+best place 12 ('A5', 'A1', ('A5',), ('A5',), False)
+best place 70 ('A5', 'A1', ('A5',), ('A5',), True)
+best place 242 ('D3', 'A1', ('A1',), ('D3',), False)
+best place 68 ('D3', 'A1', ('A1',), ('D3',), True)
+best place 24 ('D3', 'A1', (), (), True)
+any place 10 ('A2', 'A1', (), (), False)
+any place 2 ('A2', 'A1', (), (), True)
+any place 16 ('A2', 'A2', (), (), False)
+any place 12 ('A5', 'A1', ('A5',), ('A5',), False)
+any place 70 ('A5', 'A1', ('A5',), ('A5',), True)
+any place 242 ('D3', 'A1', ('A1',), ('D3',), False)
+any place 68 ('D3', 'A1', ('A1',), ('D3',), True)
+any place 24 ('D3', 'A1', (), (), True)
+
+## sectors
+string S 0 | fermions in sectors 0, 1 {'10': (5, 0), '10b': (2, 0), '5b': (4, 0), '5': (1, 0), 'e': (4, 0), '~e': (1, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 328, 9: 96}), 1: Counter({3: 112})}
+string S 1 | fermions in sectors 0, 1 {'10': (4, 0), '10b': (1, 0), '5b': (5, 0), '5': (2, 0), 'e': (5, 0), '~e': (2, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 322, 9: 98}), 1: Counter({3: 96, -9: 16})}
+string S 2 | fermions in sectors 0, 1 {'10': (5, 0), '10b': (2, 0), '5b': (4, 0), '5': (1, 0), 'e': (4, 0), '~e': (1, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 322, 9: 98}), 1: Counter({3: 128})}
+string S 3 | fermions in sectors 0, 1 {'10': (4, 0), '10b': (1, 0), '5b': (5, 0), '5': (2, 0), 'e': (5, 0), '~e': (2, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 296, 9: 96}), 1: Counter({3: 64})}
+string S 4 | fermions in sectors 0, 1 {'10': (5, 0), '10b': (2, 0), '5b': (4, 0), '5': (1, 0), 'e': (4, 0), '~e': (1, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 330, 9: 90}), 1: Counter({3: 64})}
+string S 5 | fermions in sectors 0, 1 {'10': (5, 0), '10b': (2, 0), '5b': (4, 0), '5': (1, 0), 'e': (4, 0), '~e': (1, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 306, 9: 98}), 1: Counter({3: 64})}
+string S 6 | fermions in sectors 0, 1 {'10': (6, 0), '10b': (3, 0), '5b': (3, 0), '5': (0, 0), 'e': (3, 0), '~e': (0, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 316, 9: 100}), 1: Counter({3: 64})}
+string S 7 | fermions in sectors 0, 1 {'10': (5, 0), '10b': (2, 0), '5b': (4, 0), '5': (1, 0), 'e': (4, 0), '~e': (1, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 322, 9: 98}), 1: Counter({3: 128})}
+string S 8 | fermions in sectors 0, 1 {'10': (4, 0), '10b': (1, 0), '5b': (5, 0), '5': (2, 0), 'e': (5, 0), '~e': (2, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 322, 9: 98}), 1: Counter({3: 96, -9: 16})}
+string S 9 | fermions in sectors 0, 1 {'10': (3, 0), '10b': (0, 0), '5b': (6, 0), '5': (3, 0), 'e': (6, 0), '~e': (3, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 340, 9: 92}), 1: Counter({3: 176})}
+string S 10 | fermions in sectors 0, 1 {'10': (4, 0), '10b': (1, 0), '5b': (5, 0), '5': (2, 0), 'e': (5, 0), '~e': (2, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 282, 9: 90}), 1: Counter({3: 80})}
+string S 11 | fermions in sectors 0, 1 {'10': (5, 0), '10b': (2, 0), '5b': (4, 0), '5': (1, 0), 'e': (4, 0), '~e': (1, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 314, 9: 90}), 1: Counter({3: 96})}
+string S 12 | fermions in sectors 0, 1 {'10': (5, 0), '10b': (2, 0), '5b': (4, 0), '5': (1, 0), 'e': (4, 0), '~e': (1, 0)} | net {'10': (3, 0), '5b': (3, 0), 'e': (3, 0)} | hands {0: Counter({-3: 306, 9: 98}), 1: Counter({3: 64})}
+
+## steps all
+   H_u 15 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 16 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 40 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 41 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 707 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 0 | first-order collisions of families {'up': 5, 'nu': 5, 'down': 0, 'lepton': 6} | multiplets 10 and 5b with our charges (5, 4) | fields on 115
+   hand 1 | H_u (field, sectors of Q and u in the top) [(707, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 2, 2, 2, 2), (1, 0, 1, 2, 2, 2, 2), (1, 0, 1, 2, 2, 2, 2)) [443, 444, 697]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(15, [(0, 0)]), (16, [(0, 0)]), (40, [(0, 0)]), (41, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 2, 2, 2, 2),) [443]
+   COUNT S 0 {'H_u with a top': 5, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 5, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 0, 'tau only': 5, 'neither': 0, ('fields that join H_u and that H_d, any hand', 2): 7}
+   H_u 15 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 16 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 39 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 40 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 661 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 669 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 1 | first-order collisions of families {'up': 6, 'nu': 6, 'down': 0, 'lepton': 4} | multiplets 10 and 5b with our charges (4, 5) | fields on 115
+   hand 1 | H_u (field, sectors of Q and u in the top) [(661, [(0, 0)]), (669, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 2, 2, 2, 2), (1, 0, 1, 2, 2, 2, 2)) [367, 368]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(15, [(0, 0)]), (16, [(0, 0)]), (39, [(0, 0)]), (40, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 2, 2, 2, 2),) [367]
+   COUNT S 1 {'H_u with a top': 6, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 6, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 0, 'tau only': 6, 'neither': 0, ('fields that join H_u and that H_d, any hand', 2): 8}
+   H_u 15 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 16 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 39 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 40 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 366 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 367 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 2 | first-order collisions of families {'up': 6, 'nu': 6, 'down': 4, 'lepton': 0} | multiplets 10 and 5b with our charges (5, 4) | fields on 121
+   hand 1 | H_u (field, sectors of Q and u in the top) [(366, [(0, 0)]), (367, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2)) [657, 666]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(15, [(0, 0)]), (16, [(0, 0)]), (39, [(0, 0)]), (40, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) () []
+   COUNT S 2 {'H_u with a top': 6, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 6, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 2, 'tau only': 0, 'neither': 4, ('fields that join H_u and that H_d, any hand', 2): 4}
+   H_u 7 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 8 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 36 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 37 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 749 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 3 | first-order collisions of families {'up': 5, 'nu': 5, 'down': 6, 'lepton': 0} | multiplets 10 and 5b with our charges (4, 5) | fields on 141
+   hand 1 | H_u (field, sectors of Q and u in the top) [(749, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2)) [492, 493, 741]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(7, [(0, 0)]), (8, [(0, 0)]), (36, [(0, 0)]), (37, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2),) [492]
+   COUNT S 3 {'H_u with a top': 5, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 5, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 5, 'tau only': 0, 'neither': 0, ('fields that join H_u and that H_d, any hand', 2): 7}
+   H_u 7 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 8 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 39 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 40 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 638 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 647 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 4 | first-order collisions of families {'up': 6, 'nu': 6, 'down': 4, 'lepton': 0} | multiplets 10 and 5b with our charges (5, 4) | fields on 113
+   hand 1 | H_u (field, sectors of Q and u in the top) [(647, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2)) [432, 433]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(7, [(0, 0)]), (8, [(0, 0)]), (39, [(0, 0)]), (40, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2),) [432]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(638, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 4, 4, 2, 2), (1, 1, 0, 4, 4, 2, 2)) [432, 433]
+   COUNT S 4 {'H_u with a top': 6, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 6, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 6, 'tau only': 0, 'neither': 0, ('fields that join H_u and that H_d, any hand', 2): 8}
+   H_u 1 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 27 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 436 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 771 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 5 | first-order collisions of families {'up': 4, 'nu': 4, 'down': 8, 'lepton': 0} | multiplets 10 and 5b with our charges (5, 4) | fields on 137
+   hand 1 | H_u (field, sectors of Q and u in the top) [(771, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2)) [434, 781]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(436, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 3, 3, 1, 1), (1, 1, 0, 2, 2, 2, 2)) [434, 781]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(1, [(0, 0)]), (27, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 3, 3, 1, 1),) [16]
+   COUNT S 5 {'H_u with a top': 4, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 4, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 4, 'tau only': 0, 'neither': 0, ('fields that join H_u and that H_d, any hand', 1): 3, ('fields that join H_u and that H_d, any hand', 2): 3}
+   H_u 1 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 26 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 440 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 736 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 745 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 6 | first-order collisions of families {'up': 5, 'nu': 5, 'down': 6, 'lepton': 0} | multiplets 10 and 5b with our charges (6, 3) | fields on 130
+   hand 1 | H_u (field, sectors of Q and u in the top) [(736, [(0, 0)]), (745, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2),) [438]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(1, [(0, 0)]), (26, [(0, 0)]), (440, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 3, 3, 1, 1),) [16]
+   COUNT S 6 {'H_u with a top': 5, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 5, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 5, 'tau only': 0, 'neither': 0, ('fields that join H_u and that H_d, any hand', 1): 3, ('fields that join H_u and that H_d, any hand', 2): 2}
+   H_u 10 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 36 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 409 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 635 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 7 | first-order collisions of families {'up': 4, 'nu': 4, 'down': 4, 'lepton': 4} | multiplets 10 and 5b with our charges (5, 4) | fields on 121
+   hand 1 | H_u (field, sectors of Q and u in the top) [(409, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 2, 2, 2, 2), (1, 0, 1, 2, 2, 2, 2), (1, 1, 0, 3, 3, 1, 1), (1, 1, 0, 2, 2, 2, 2)) [14, 40, 400, 625]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(10, [(0, 0)]), (36, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 3, 3, 1, 1), (1, 1, 0, 2, 2, 2, 2)) [14, 400]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(635, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2)) [400, 625]
+   COUNT S 7 {'H_u with a top': 4, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 4, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 3, 'bottom only': 1, 'tau only': 0, 'neither': 0, ('fields that join H_u and that H_d, any hand', 1): 3, ('fields that join H_u and that H_d, any hand', 2): 7}
+   H_u 10 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 36 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 400 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 628 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 8 | first-order collisions of families {'up': 4, 'nu': 4, 'down': 0, 'lepton': 8} | multiplets 10 and 5b with our charges (4, 5) | fields on 115
+   hand 1 | H_u (field, sectors of Q and u in the top) [(628, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 2, 2, 2, 2), (1, 0, 1, 2, 2, 2, 2)) [391, 635]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(400, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 3, 3, 1, 1), (1, 0, 1, 2, 2, 2, 2)) [391, 635]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(10, [(0, 0)]), (36, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 3, 3, 1, 1),) [14]
+   COUNT S 8 {'H_u with a top': 4, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 4, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 0, 'tau only': 4, 'neither': 0, ('fields that join H_u and that H_d, any hand', 1): 3, ('fields that join H_u and that H_d, any hand', 2): 3}
+   H_u 10 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 31 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 404 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 833 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 839 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 9 | first-order collisions of families {'up': 5, 'nu': 5, 'down': 0, 'lepton': 6} | multiplets 10 and 5b with our charges (3, 6) | fields on 91
+   hand 1 | H_u (field, sectors of Q and u in the top) [(10, [(0, 0)]), (31, [(0, 0)]), (404, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 3, 3, 1, 1),) [14]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(833, [(0, 0)]), (839, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 4, 4, 2, 2),) [395]
+   COUNT S 9 {'H_u with a top': 5, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 5, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 0, 'tau only': 5, 'neither': 0, ('fields that join H_u and that H_d, any hand', 1): 3, ('fields that join H_u and that H_d, any hand', 2): 2}
+   H_u 414 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 415 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 10 | first-order collisions of families {'up': 2, 'nu': 2, 'down': 8, 'lepton': 4} | multiplets 10 and 5b with our charges (4, 5) | fields on 155
+   hand 1 | H_u (field, sectors of Q and u in the top) [(414, [(0, 0)]), (415, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2), (1, 0, 1, 2, 2, 2, 2), (1, 0, 1, 2, 2, 2, 2)) [8, 28, 699, 710]
+   COUNT S 10 {'H_u with a top': 2, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 2, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 2, 'bottom only': 0, 'tau only': 0, 'neither': 0, ('fields that join H_u and that H_d, any hand', 2): 8}
+   H_u 651 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 657 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 11 | first-order collisions of families {'up': 2, 'nu': 2, 'down': 12, 'lepton': 0} | multiplets 10 and 5b with our charges (5, 4) | fields on 129
+   hand 1 | H_u (field, sectors of Q and u in the top) [(657, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2)) [399, 400]
+   hand 1 | H_u (field, sectors of Q and u in the top) [(651, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 1, 0, 4, 4, 2, 2), (1, 1, 0, 4, 4, 2, 2)) [399, 400]
+   COUNT S 11 {'H_u with a top': 2, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 2, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 0, 'bottom only': 2, 'tau only': 0, 'neither': 0, ('fields that join H_u and that H_d, any hand', 2): 4}
+   H_u 475 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+   H_u 476 top sectors [(0, 0)] | H_u* gives downs [] leptons [] | sharing the 10 or 5b of the top: 0
+string S 12 | first-order collisions of families {'up': 2, 'nu': 2, 'down': 4, 'lepton': 8} | multiplets 10 and 5b with our charges (5, 4) | fields on 137
+   hand 1 | H_u (field, sectors of Q and u in the top) [(475, [(0, 0)]), (476, [(0, 0)])] 
+        H_d (hand, bottoms, taus, mass H_u H_d by one hand without, with the 10s; any hand without, with) ((1, 0, 1, 2, 2, 2, 2), (1, 0, 1, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2), (1, 1, 0, 2, 2, 2, 2)) [19, 47, 737, 747]
+   COUNT S 12 {'H_u with a top': 2, 'H_u* itself gives a down or lepton mass at first order': 0, ('H_u*: number of downs, leptons', 0, 0): 2, 'one H_d gives bottom and tau to the family of the top': 0, 'bottom by one H_d, tau by another': 2, 'bottom only': 0, 'tau only': 0, 'neither': 0, ('fields that join H_u and that H_d, any hand', 2): 8}
+ALL {'H_u with a top': 56, ('H_u*: number of downs, leptons', 0, 0): 56, 'tau only': 20, ('fields that join H_u and that H_d, any hand', 2): 71, 'bottom only': 25, 'neither': 4, ('fields that join H_u and that H_d, any hand', 1): 15, 'bottom by one H_d, tau by another': 7}
+
+## direct 10 12 13 16
+string 10 4 V (10, 21, 37) A1@1+A1@1+A1@3+A1@3+A2@1+A7@2 | tachyon None gravitini 0 | f, s (360, 612) | net by sector {'Q': (3, 0), 'u': (1, 2), 'd': (1, 2), 'L': (3, 0), 'e': (1, 2)} | Q and mirrors 4 1 | first order {'up': 4, 'down': 6, 'lepton': 5} | every H_u {('tops', np.int64(1), 'H_u*: downs', np.int64(0), 'leptons', np.int64(0)): 4} | D = 0: on 64 visible roots left 8 U(1) 0 | eights with weak force 16
+content 10 strings 2 different 1
+string 12 0 V (14, 21, 92) A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A2@1+A7@2+D3@1 | tachyon None gravitini 0 | f, s (444, 780) | net by sector {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} | Q and mirrors 5 2 | first order {'up': 6, 'down': 0, 'lepton': 3} | every H_u {('tops', np.int64(1), 'H_u*: downs', 0, 'leptons', np.int64(0)): 6} | D = 0: on 115 visible roots left 8 U(1) 0 | eights with weak force 32
+string 12 1 V (14, 21, 92) A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A2@1+A7@2+D3@1 | tachyon None gravitini 0 | f, s (524, 620) | net by sector {'Q': (0, 3), 'u': (0, 3), 'd': (12, -9), 'L': (12, -9), 'e': (0, 3)} | Q and mirrors 5 2 | first order {'up': 6, 'down': 24, 'lepton': 3} | every H_u {('tops', np.int64(1), 'H_u*: downs', np.int64(0), 'leptons', np.int64(0)): 6} | D = 0: on 57 visible roots left 14 U(1) 2 | eights with weak force 32
+content 12 strings 4 different 2
+string 13 0 V (14, 21, 92) A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | tachyon None gravitini 0 | f, s (428, 892) | net by sector {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} | Q and mirrors 5 2 | first order {'up': 6, 'down': 8, 'lepton': 11} | every H_u {('tops', np.int64(1), 'H_u*: downs', np.int64(0), 'leptons', np.int64(0)): 6} | D = 0: on 139 visible roots left 8 U(1) 0 | eights with weak force 32
+string 13 1 V (14, 21, 92) A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | tachyon None gravitini 0 | f, s (364, 756) | net by sector {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} | Q and mirrors 3 0 | first order {'up': 0, 'down': 4, 'lepton': 4} | every H_u {} | D = 0: on 91 visible roots left 8 U(1) 1 | eights with weak force 32
+string 13 2 V (14, 21, 92) A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | tachyon None gravitini 0 | f, s (388, 756) | net by sector {'Q': (0, 3), 'u': (0, 3), 'd': (0, 3), 'L': (0, 3), 'e': (0, 3)} | Q and mirrors 5 2 | first order {'up': 0, 'down': 4, 'lepton': 4} | every H_u {} | D = 0: on 91 visible roots left 8 U(1) 1 | eights with weak force 32
+string 13 3 V (14, 21, 92) A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | tachyon None gravitini 0 | f, s (572, 604) | net by sector {'Q': (0, 3), 'u': (0, 3), 'd': (12, -9), 'L': (12, -9), 'e': (0, 3)} | Q and mirrors 5 2 | first order {'up': 6, 'down': 0, 'lepton': 11} | every H_u {('tops', np.int64(1), 'H_u*: downs', 0, 'leptons', np.int64(0)): 6} | D = 0: on 65 visible roots left 14 U(1) 2 | eights with weak force 32
+string 13 4 V (14, 21, 92) A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | tachyon None gravitini 0 | f, s (412, 684) | net by sector {'Q': (2, 1), 'u': (2, 1), 'd': (2, 1), 'L': (2, 1), 'e': (2, 1)} | Q and mirrors 3 0 | first order {'up': 1, 'down': 2, 'lepton': 4} | every H_u {('tops', np.int64(1), 'H_u*: downs', np.int64(0), 'leptons', np.int64(0)): 1} | D = 0: on 76 visible roots left 8 U(1) 1 | eights with weak force 96
+string 13 10 V (14, 21, 92) A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | tachyon None gravitini 0 | f, s (394, 728) | net by sector {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} | Q and mirrors 3 0 | first order {'up': 2, 'down': 8, 'lepton': 12} | every H_u {('tops', np.int64(1), 'H_u*: downs', np.int64(0), 'leptons', np.int64(0)): 2} | D = 0: on 80 visible roots left 8 U(1) 2 | eights with weak force 32
+string 13 11 V (14, 21, 92) A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | tachyon None gravitini 0 | f, s (408, 664) | net by sector {'Q': (1, 2), 'u': (1, 2), 'd': (1, 2), 'L': (1, 2), 'e': (1, 2)} | Q and mirrors 4 1 | first order {'up': 2, 'down': 12, 'lepton': 8} | every H_u {('tops', np.int64(1), 'H_u*: downs', np.int64(0), 'leptons', np.int64(0)): 2} | D = 0: on 80 visible roots left 8 U(1) 2 | eights with weak force 32
+string 13 12 V (14, 21, 92) A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | tachyon None gravitini 0 | f, s (432, 688) | net by sector {'Q': (1, 2), 'u': (3, 0), 'd': (3, 0), 'L': (1, 2), 'e': (3, 0)} | Q and mirrors 3 0 | first order {'up': 0, 'down': 4, 'lepton': 4} | every H_u {} | D = 0: on 88 visible roots left 14 U(1) 2 | eights with weak force 32
+content 13 strings 16 different 8
+string 16 13 V (18, 15, 26) A1@1+A1@1+A2@3+A7@2+D3@1 | tachyon None gravitini 0 | f, s (440, 508) | net by sector {'Q': (3, 0), 'u': (3, 0), 'd': (-3, 6), 'L': (-3, 6), 'e': (3, 0)} | Q and mirrors 3 0 | first order {'up': 6, 'down': 0, 'lepton': 6} | every H_u {('tops', np.int64(1), 'H_u*: downs', 0, 'leptons', np.int64(0)): 6} | D = 0: on 64 visible roots left 16 U(1) 2 | eights with weak force 16
+content 16 strings 4 different 1
+
+## matrices 2
+   vacuum: neutral 121 products of three 84 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -107.0
+string S 2 | fields on 107 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [0, 8, 9, 19, 20, 22, 23, 24, 32, 33, 43, 44, 46, 47, 48, 82, 83, 102, 103, 104, 363, 381, 384, 385, 386, 387, 388, 389, 390, 532, 533, 534, 535, 536, 537, 538, 540, 541, 546, 547, 548, 549, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 575, 576, 577, 578, 579, 580, 586, 587, 588, 589, 598, 599, 600, 601, 607, 608, 609, 610, 611, 612, 618, 619, 620, 621, 622, 623, 624, 625, 634, 635, 638, 639, 641, 642, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 662, 663, 664, 665, 671, 672, 673, 674, 675]
+   pairs QQ (5, 2) orders (99: none up to 4) {4: 3, 2: 4, 1: 3}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 1: 5, 2: 4}
+   pairs dd (9, 12) orders (99: none up to 4) {4: 25, 1: 14, 2: 53, 3: 14, 99: 2}
+   pairs LL (11, 8) orders (99: none up to 4) {1: 4, 99: 5, 2: 42, 4: 7, 3: 30}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 5, 2: 4}
+   H_u 15 | mixes: H_u {0: 1, 2: 5, 1: 1, 3: 2} H_d {1: 3, 2: 7, 3: 2} | masses H_u H_d of one hand {4: 2, 1: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 3] | down [16, 2, 3, 3] | lepton [18, 2, 2, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '9.0e-02', '2.7e-02']
+   H_u 16 | mixes: H_u {2: 5, 0: 1, 1: 1, 3: 2} H_d {1: 3, 2: 7, 3: 2} | masses H_u H_d of one hand {4: 2, 1: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 3] | down [16, 2, 3, 3] | lepton [18, 2, 2, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '9.0e-02', '2.7e-02']
+   H_u 39 | mixes: H_u {1: 1, 2: 5, 0: 1, 3: 2} H_d {1: 3, 2: 7, 3: 2} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 3] | down [16, 2, 3, 3] | lepton [18, 2, 2, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '9.0e-02', '2.7e-02']
+   H_u 40 | mixes: H_u {2: 5, 1: 1, 0: 1, 3: 2} H_d {1: 3, 2: 7, 3: 2} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 3] | down [16, 2, 3, 3] | lepton [18, 2, 2, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '9.0e-02', '2.7e-02']
+   H_u 366 | mixes: H_u {2: 4, 3: 3, 0: 1, 1: 1} H_d {2: 11, 1: 1} | masses H_u H_d of one hand {2: 11, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 1, 1, 1] (only this H_u) [4, 1, 1, 1] | down [16, 1, 3, 3] | lepton [18, 2, 2, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '1.0e+00', '1.0e+00'] down ['1.0e+00', '9.0e-02', '9.0e-02'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 367 | mixes: H_u {3: 3, 2: 4, 0: 1, 1: 1} H_d {2: 11, 1: 1} | masses H_u H_d of one hand {2: 11, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 1, 1, 1] (only this H_u) [4, 1, 1, 1] | down [16, 1, 3, 3] | lepton [18, 2, 2, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '1.0e+00', '1.0e+00'] down ['1.0e+00', '9.0e-02', '9.0e-02'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+
+## matrices WHICH (0 1 3 4 5 6 7 8 9 10 11 12)
+   vacuum: neutral 115 products of three 63 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -98.0
+string S 0 | fields on 98 with colour of SU(5) 2 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [0, 8, 9, 19, 20, 21, 22, 23, 24, 25, 33, 34, 44, 45, 46, 47, 48, 49, 453, 454, 455, 456, 457, 458, 459, 467, 479, 480, 481, 482, 483, 484, 485, 569, 570, 574, 575, 579, 580, 581, 588, 589, 590, 591, 592, 593, 594, 595, 599, 600, 604, 605, 606, 608, 609, 616, 617, 623, 624, 625, 626, 627, 628, 629, 633, 634, 638, 639, 640, 641, 642, 644, 645, 650, 651, 652, 653, 654, 656, 657, 662, 663, 676, 677, 678, 681, 682, 684, 685, 689, 690, 691, 692, 693, 694, 695, 696, 703]
+   pairs QQ (5, 2) orders (99: none up to 4) {2: 8, 4: 1, 3: 1}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 4: 6, 1: 2, 3: 1}
+   pairs dd (9, 12) orders (99: none up to 4) {4: 36, 1: 7, 2: 51, 99: 13, 3: 1}
+   pairs LL (11, 8) orders (99: none up to 4) {1: 7, 2: 43, 4: 27, 99: 10, 3: 1}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 2, 4: 6, 3: 1}
+   H_u 15 | mixes: H_u {0: 1, 2: 6, 1: 1, 3: 1} H_d {1: 1, 2: 6, 3: 1} | masses H_u H_d of one hand {4: 5, 1: 1, 2: 6} 
+      orders: heavy, then light from the heaviest: up [6, 0, 1, 2] (only this H_u) [6, 0, 1, 3] | down [19, 2, 3, 3] | lepton [15, 3, 4, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['2.7e-02', '8.1e-03', '8.1e-03']
+   H_u 16 | mixes: H_u {2: 6, 0: 1, 1: 1, 3: 1} H_d {1: 1, 2: 6, 3: 1} | masses H_u H_d of one hand {4: 5, 1: 1, 2: 6} 
+      orders: heavy, then light from the heaviest: up [6, 0, 1, 2] (only this H_u) [6, 0, 1, 3] | down [19, 2, 3, 3] | lepton [15, 3, 4, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['2.7e-02', '8.1e-03', '8.1e-03']
+   H_u 40 | mixes: H_u {1: 1, 2: 6, 0: 1, 3: 1} H_d {1: 1, 2: 6, 3: 1} | masses H_u H_d of one hand {4: 5, 1: 1, 2: 6} 
+      orders: heavy, then light from the heaviest: up [6, 0, 1, 2] (only this H_u) [6, 0, 1, 3] | down [19, 2, 3, 3] | lepton [15, 3, 4, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['2.7e-02', '8.1e-03', '8.1e-03']
+   H_u 41 | mixes: H_u {2: 6, 1: 1, 0: 1, 3: 1} H_d {1: 1, 2: 6, 3: 1} | masses H_u H_d of one hand {4: 5, 1: 1, 2: 6} 
+      orders: heavy, then light from the heaviest: up [6, 0, 1, 2] (only this H_u) [6, 0, 1, 3] | down [19, 2, 3, 3] | lepton [15, 3, 4, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['2.7e-02', '8.1e-03', '8.1e-03']
+   H_u 707 | mixes: H_u {2: 6, 3: 2, 0: 1} H_d {3: 4, 2: 7, 1: 1} | masses H_u H_d of one hand {4: 4, 2: 7, 1: 1} 
+      orders: heavy, then light from the heaviest: up [6, 2, 2, 3] (only this H_u) [6, 3, 3, 3] | down [19, 3, 3, 3] | lepton [15, 2, 2, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '1.0e+00', '3.0e-01'] down ['3.0e-01', '3.0e-01', '3.0e-01'] lepton ['1.0e+00', '1.0e+00', '1.0e+00']
+   vacuum: neutral 115 products of three 67 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -106.0
+string S 1 | fields on 106 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [0, 8, 9, 19, 20, 22, 23, 24, 32, 33, 43, 44, 46, 47, 48, 82, 83, 102, 103, 104, 372, 373, 377, 378, 379, 380, 381, 382, 403, 404, 405, 406, 407, 408, 409, 410, 536, 537, 538, 539, 540, 541, 544, 545, 550, 551, 552, 553, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 579, 580, 581, 582, 583, 584, 590, 591, 592, 593, 602, 603, 604, 605, 611, 612, 613, 614, 615, 616, 622, 623, 624, 625, 626, 627, 628, 629, 638, 639, 647, 650, 651, 652, 653, 654, 655, 656, 657, 658, 664, 665, 666, 672, 673, 674, 675]
+   pairs QQ (4, 1) orders (99: none up to 4) {2: 4}
+   pairs uu (3, 6) orders (99: none up to 4) {99: 2, 1: 7, 2: 5, 3: 1, 4: 3}
+   pairs dd (8, 11) orders (99: none up to 4) {3: 26, 1: 8, 2: 42, 99: 3, 4: 9}
+   pairs LL (12, 9) orders (99: none up to 4) {1: 9, 2: 44, 4: 23, 3: 29, 99: 3}
+   pairs ee (6, 3) orders (99: none up to 4) {99: 2, 1: 7, 2: 5, 3: 1, 4: 3}
+   H_u 15 | mixes: H_u {0: 1, 2: 5, 1: 1, 3: 1} H_d {1: 3, 2: 6, 3: 2} | masses H_u H_d of one hand {3: 3, 1: 2, 2: 6} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 2] (only this H_u) [5, 0, 2, 3] | down [15, 2, 2, 3] | lepton [18, 1, 2, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['3.0e-01', '9.0e-02', '8.1e-03']
+   H_u 16 | mixes: H_u {2: 5, 0: 1, 1: 1, 3: 1} H_d {1: 3, 2: 6, 3: 2} | masses H_u H_d of one hand {3: 3, 1: 2, 2: 6} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 2] (only this H_u) [5, 0, 2, 3] | down [15, 2, 2, 3] | lepton [18, 1, 2, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['3.0e-01', '9.0e-02', '8.1e-03']
+   H_u 39 | mixes: H_u {1: 1, 2: 5, 0: 1, 3: 1} H_d {1: 3, 2: 6, 3: 2} | masses H_u H_d of one hand {1: 2, 3: 3, 2: 6} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 2] (only this H_u) [5, 0, 2, 3] | down [15, 2, 2, 3] | lepton [18, 1, 2, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['3.0e-01', '9.0e-02', '8.1e-03']
+   H_u 40 | mixes: H_u {2: 5, 1: 1, 0: 1, 3: 1} H_d {1: 3, 2: 6, 3: 2} | masses H_u H_d of one hand {1: 2, 3: 3, 2: 6} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 2] (only this H_u) [5, 0, 2, 3] | down [15, 2, 2, 3] | lepton [18, 1, 2, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['3.0e-01', '9.0e-02', '8.1e-03']
+   H_u 661 | mixes: H_u {2: 4, 3: 3, 0: 1} H_d {3: 5, 2: 6} | masses H_u H_d of one hand {3: 5, 2: 6} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 2] (only this H_u) [5, 0, 2, 2] | down [15, 3, 3, 3] | lepton [18, 2, 3, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['2.7e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '2.7e-02', '8.1e-03']
+   H_u 669 | mixes: H_u {2: 4, 3: 3, 0: 1} H_d {3: 5, 2: 6} | masses H_u H_d of one hand {3: 5, 2: 6} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 2] (only this H_u) [5, 0, 2, 2] | down [15, 3, 3, 3] | lepton [18, 2, 3, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['2.7e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '2.7e-02', '8.1e-03']
+   vacuum: neutral 141 products of three 100 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -132.0
+string S 3 | fields on 132 with colour of SU(5) 7 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [6, 11, 12, 22, 23, 24, 25, 26, 27, 28, 35, 40, 41, 51, 52, 53, 54, 55, 56, 57, 59, 105, 106, 107, 108, 109, 491, 502, 509, 510, 514, 515, 516, 517, 518, 519, 532, 533, 534, 535, 536, 537, 585, 586, 591, 594, 595, 599, 600, 601, 608, 609, 610, 611, 612, 613, 614, 615, 620, 623, 624, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 644, 645, 646, 647, 648, 649, 650, 651, 652, 658, 666, 674, 677, 682, 683, 684, 685, 686, 687, 688, 691, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 714, 715, 720, 721, 724, 725, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 745, 746, 747, 748, 754, 755, 756, 757, 758, 759]
+   pairs QQ (4, 1) orders (99: none up to 4) {1: 3, 3: 1}
+   pairs uu (3, 6) orders (99: none up to 4) {99: 1, 1: 7, 2: 9, 4: 1}
+   pairs dd (8, 11) orders (99: none up to 4) {1: 14, 4: 15, 2: 48, 3: 9, 99: 2}
+   pairs LL (12, 9) orders (99: none up to 4) {4: 14, 2: 64, 99: 13, 1: 4, 3: 13}
+   pairs ee (6, 3) orders (99: none up to 4) {99: 1, 1: 7, 2: 9, 4: 1}
+   H_u 7 | mixes: H_u {0: 1, 2: 6, 1: 1} H_d {1: 2, 3: 2, 2: 7} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 1} 
+      orders: heavy, then light from the heaviest: up [5, 0, 1, 3] (only this H_u) [5, 0, 1, 3] | down [12, 1, 2, 2] | lepton [21, 1, 1, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '2.7e-02'] down ['3.0e-01', '9.0e-02', '9.0e-02'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 8 | mixes: H_u {2: 6, 0: 1, 1: 1} H_d {1: 2, 3: 2, 2: 7} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 1} 
+      orders: heavy, then light from the heaviest: up [5, 0, 1, 3] (only this H_u) [5, 0, 1, 3] | down [12, 1, 2, 2] | lepton [21, 1, 1, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '2.7e-02'] down ['3.0e-01', '9.0e-02', '9.0e-02'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 36 | mixes: H_u {1: 1, 2: 6, 0: 1} H_d {1: 2, 3: 2, 2: 7} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 1} 
+      orders: heavy, then light from the heaviest: up [5, 0, 1, 3] (only this H_u) [5, 0, 1, 3] | down [12, 1, 2, 2] | lepton [21, 1, 1, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '2.7e-02'] down ['3.0e-01', '9.0e-02', '9.0e-02'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 37 | mixes: H_u {2: 6, 1: 1, 0: 1} H_d {1: 2, 3: 2, 2: 7} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 1} 
+      orders: heavy, then light from the heaviest: up [5, 0, 1, 3] (only this H_u) [5, 0, 1, 3] | down [12, 1, 2, 2] | lepton [21, 1, 1, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '2.7e-02'] down ['3.0e-01', '9.0e-02', '9.0e-02'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 749 | mixes: H_u {2: 6, 1: 1, 0: 1} H_d {2: 10, 1: 1} | masses H_u H_d of one hand {2: 10, 1: 1} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 2] (only this H_u) [5, 0, 2, 2] | down [12, 1, 1, 2] | lepton [21, 2, 2, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['3.0e-01', '3.0e-01', '9.0e-02'] lepton ['9.0e-02', '9.0e-02', '2.7e-02']
+   vacuum: neutral 113 products of three 40 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -111.0
+string S 4 | fields on 111 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [6, 11, 12, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 38, 43, 44, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 109, 110, 111, 112, 431, 442, 449, 450, 454, 455, 456, 457, 458, 459, 460, 461, 462, 525, 526, 528, 529, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 585, 590, 608, 609, 610, 611, 612, 613, 614, 615, 620, 623, 624, 628, 629, 630, 631, 643, 644, 645, 646, 652, 653, 654, 655, 656, 657, 658, 659]
+   pairs QQ (5, 2) orders (99: none up to 4) {1: 3, 2: 4, 3: 1, 4: 2}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 1: 5, 2: 3, 4: 1}
+   pairs dd (9, 12) orders (99: none up to 4) {1: 14, 4: 25, 2: 45, 3: 15, 99: 9}
+   pairs LL (11, 8) orders (99: none up to 4) {4: 11, 99: 18, 2: 43, 1: 4, 3: 12}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 5, 2: 3, 4: 1}
+   H_u 7 | mixes: H_u {0: 1, 2: 5, 1: 1, 3: 2} H_d {1: 2, 3: 3, 2: 7} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 1, 2] (only this H_u) [4, 0, 1, 2] | down [16, 2, 2, 3] | lepton [17, 1, 1, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['3.0e-01', '3.0e-01', '9.0e-02']
+   H_u 8 | mixes: H_u {2: 5, 0: 1, 1: 1, 3: 2} H_d {1: 2, 3: 3, 2: 7} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 1, 2] (only this H_u) [4, 0, 1, 2] | down [16, 2, 2, 3] | lepton [17, 1, 1, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['3.0e-01', '3.0e-01', '9.0e-02']
+   H_u 39 | mixes: H_u {1: 1, 2: 5, 0: 1, 3: 2} H_d {1: 2, 3: 3, 2: 7} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 1, 2] (only this H_u) [4, 0, 1, 2] | down [16, 2, 2, 3] | lepton [17, 1, 1, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['3.0e-01', '3.0e-01', '9.0e-02']
+   H_u 40 | mixes: H_u {2: 5, 1: 1, 0: 1, 3: 2} H_d {1: 2, 3: 3, 2: 7} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 1, 2] (only this H_u) [4, 0, 1, 2] | down [16, 2, 2, 3] | lepton [17, 1, 1, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['3.0e-01', '3.0e-01', '9.0e-02']
+   H_u 638 | mixes: H_u {3: 5, 1: 1, 2: 2, 0: 1} H_d {2: 5, 3: 6, 1: 1} | masses H_u H_d of one hand {2: 5, 4: 6, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 1, 3, 3] (only this H_u) [4, 1, 3, 3] | down [16, 1, 3, 4] | lepton [17, 1, 1, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['1.0e+00', '9.0e-02', '2.7e-02'] lepton ['1.0e+00', '1.0e+00', '3.0e-01']
+   H_u 647 | mixes: H_u {2: 7, 1: 1, 0: 1} H_d {2: 7, 1: 1, 3: 4} | masses H_u H_d of one hand {2: 7, 1: 1, 3: 4} 
+      orders: heavy, then light from the heaviest: up [4, 1, 2, 2] (only this H_u) [4, 1, 2, 2] | down [16, 1, 3, 4] | lepton [17, 1, 1, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '3.0e-01'] down ['1.0e+00', '9.0e-02', '2.7e-02'] lepton ['1.0e+00', '1.0e+00', '3.0e-01']
+   vacuum: neutral 137 products of three 113 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -125.0
+string S 5 | fields on 125 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [0, 10, 18, 19, 20, 21, 22, 23, 24, 25, 26, 36, 44, 45, 46, 47, 48, 49, 50, 51, 93, 103, 104, 105, 431, 445, 449, 450, 451, 452, 453, 454, 455, 456, 460, 467, 471, 472, 473, 474, 475, 476, 619, 620, 624, 632, 633, 634, 635, 642, 643, 644, 645, 646, 647, 648, 649, 653, 661, 662, 663, 664, 665, 666, 667, 668, 669, 671, 676, 677, 678, 679, 680, 681, 682, 684, 689, 690, 691, 692, 693, 694, 695, 703, 704, 705, 706, 713, 714, 715, 716, 717, 718, 719, 726, 727, 728, 729, 730, 732, 733, 737, 745, 752, 754, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 774, 775, 776, 777, 783, 784, 785, 786, 787]
+   pairs QQ (5, 2) orders (99: none up to 4) {2: 3, 3: 3, 1: 3, 4: 1}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 1: 5, 2: 3, 3: 1}
+   pairs dd (9, 12) orders (99: none up to 4) {3: 19, 4: 33, 1: 11, 2: 44, 99: 1}
+   pairs LL (11, 8) orders (99: none up to 4) {4: 17, 2: 37, 3: 28, 99: 3, 1: 3}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 5, 2: 3, 3: 1}
+   H_u 1 | mixes: H_u {0: 1, 1: 1, 2: 5, 3: 2} H_d {1: 2, 2: 6, 3: 4} | masses H_u H_d of one hand {3: 4, 4: 3, 1: 1, 2: 4} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 3] (only this H_u) [4, 0, 3, 4] | down [14, 2, 2, 3] | lepton [17, 2, 4, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '2.7e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['9.0e-02', '8.1e-03', '8.1e-03']
+   H_u 27 | mixes: H_u {1: 1, 0: 1, 2: 5, 3: 2} H_d {1: 2, 2: 6, 3: 4} | masses H_u H_d of one hand {1: 1, 4: 3, 3: 4, 2: 4} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 3] (only this H_u) [4, 0, 3, 4] | down [14, 2, 2, 3] | lepton [17, 2, 4, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '2.7e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['9.0e-02', '8.1e-03', '8.1e-03']
+   H_u 436 | mixes: H_u {2: 6, 1: 2, 0: 1} H_d {2: 11, 1: 1} | masses H_u H_d of one hand {4: 3, 2: 8, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 0, 4, 4] (only this H_u) [4, 0, 4, 4] | down [14, 2, 2, 2] | lepton [17, 2, 3, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '8.1e-03', '8.1e-03'] down ['9.0e-02', '9.0e-02', '9.0e-02'] lepton ['9.0e-02', '2.7e-02', '8.1e-03']
+   H_u 771 | mixes: H_u {2: 5, 3: 2, 1: 1, 0: 1} H_d {3: 2, 2: 9, 1: 1} | masses H_u H_d of one hand {3: 2, 2: 9, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 2] | down [14, 2, 2, 2] | lepton [17, 2, 3, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '9.0e-02', '9.0e-02'] lepton ['9.0e-02', '2.7e-02', '8.1e-03']
+   vacuum: neutral 133 products of three 129 | The problem is infeasible. (HiGHS Status 8: model_status is Infeasible | bound None
+   no set
+   vacuum: neutral 121 products of three 89 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -106.0
+string S 7 | fields on 106 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [13, 17, 21, 22, 23, 24, 39, 43, 47, 48, 49, 50, 52, 87, 105, 106, 399, 417, 418, 419, 420, 421, 422, 423, 424, 428, 435, 439, 440, 441, 442, 443, 444, 491, 492, 500, 501, 502, 503, 510, 511, 512, 513, 514, 515, 516, 517, 525, 526, 527, 528, 529, 530, 531, 532, 534, 539, 540, 541, 542, 543, 545, 551, 552, 553, 564, 565, 566, 573, 574, 575, 576, 577, 584, 585, 586, 587, 588, 589, 590, 591, 599, 600, 601, 610, 611, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 629, 630, 631, 632, 633, 634, 640, 641, 642, 643]
+   pairs QQ (5, 2) orders (99: none up to 4) {1: 2, 4: 4, 3: 1, 2: 3}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 1: 5, 2: 3, 4: 1}
+   pairs dd (9, 12) orders (99: none up to 4) {4: 36, 1: 10, 2: 37, 3: 17, 99: 8}
+   pairs LL (11, 8) orders (99: none up to 4) {4: 27, 2: 32, 3: 11, 1: 7, 99: 11}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 5, 2: 3, 4: 1}
+   H_u 10 | mixes: H_u {0: 1, 1: 1, 2: 5, 3: 2} H_d {2: 6, 1: 1, 3: 5} | masses H_u H_d of one hand {4: 4, 1: 1, 2: 4, 3: 3} 
+      orders: heavy, then light from the heaviest: up [4, 1, 2, 3] (only this H_u) [4, 1, 2, 3] | down [16, 1, 3, 4] | lepton [15, 1, 1, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['1.0e+00', '9.0e-02', '2.7e-02'] lepton ['1.0e+00', '1.0e+00', '2.7e-02']
+   H_u 36 | mixes: H_u {1: 1, 0: 1, 2: 5, 3: 2} H_d {2: 6, 1: 1, 3: 5} | masses H_u H_d of one hand {4: 4, 1: 1, 2: 4, 3: 3} 
+      orders: heavy, then light from the heaviest: up [4, 1, 2, 3] (only this H_u) [4, 1, 2, 3] | down [16, 1, 3, 4] | lepton [15, 1, 1, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['1.0e+00', '9.0e-02', '2.7e-02'] lepton ['1.0e+00', '1.0e+00', '2.7e-02']
+   H_u 409 | mixes: H_u {3: 3, 0: 1, 1: 1, 2: 3} H_d {2: 6, 3: 4, 1: 1} | masses H_u H_d of one hand {2: 6, 4: 2, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 0, 4, 4] (only this H_u) [4, 0, 4, 4] | down [16, 2, 2, 5] | lepton [15, 1, 2, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '8.1e-03', '8.1e-03'] down ['9.0e-02', '9.0e-02', '2.4e-03'] lepton ['3.0e-01', '9.0e-02', '8.1e-03']
+   H_u 635 | mixes: H_u {2: 3, 3: 4, 1: 1, 0: 1} H_d {2: 8, 3: 3, 1: 1} | masses H_u H_d of one hand {2: 8, 4: 1, 1: 1, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 2] | down [16, 2, 2, 4] | lepton [15, 1, 2, 4]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '9.0e-02', '8.1e-03'] lepton ['3.0e-01', '9.0e-02', '8.1e-03']
+   vacuum: neutral 115 products of three 77 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -95.0
+string S 8 | fields on 95 with colour of SU(5) 6 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [13, 17, 21, 22, 23, 24, 25, 39, 43, 47, 48, 49, 50, 51, 87, 89, 104, 408, 409, 412, 413, 414, 415, 416, 438, 440, 441, 444, 499, 500, 508, 509, 510, 518, 519, 520, 521, 522, 523, 524, 525, 533, 534, 535, 536, 537, 538, 539, 540, 542, 547, 548, 549, 550, 551, 553, 558, 559, 560, 561, 572, 573, 574, 581, 582, 583, 584, 585, 592, 593, 594, 595, 596, 597, 598, 599, 607, 608, 609, 614, 618, 619, 620, 621, 623, 624, 625, 626, 627, 633, 639, 640, 641, 642, 643]
+   pairs QQ (4, 1) orders (99: none up to 4) {2: 3, 4: 1}
+   pairs uu (3, 6) orders (99: none up to 4) {99: 2, 1: 8, 2: 4, 4: 4}
+   pairs dd (8, 11) orders (99: none up to 4) {4: 20, 1: 8, 2: 39, 99: 16, 3: 5}
+   pairs LL (12, 9) orders (99: none up to 4) {4: 27, 1: 15, 2: 39, 99: 20, 3: 7}
+   pairs ee (6, 3) orders (99: none up to 4) {99: 2, 1: 8, 2: 4, 4: 4}
+   H_u 10 | mixes: H_u {0: 1, 1: 1, 2: 5, 3: 1} H_d {1: 3, 2: 4, 3: 4} | masses H_u H_d of one hand {4: 3, 1: 2, 2: 4} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 4] (only this H_u) [5, 0, 3, 4] | down [14, 3, 3, 4] | lepton [17, 1, 1, 1]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '8.1e-03'] down ['2.7e-02', '2.7e-02', '8.1e-03'] lepton ['3.0e-01', '3.0e-01', '3.0e-01']
+   H_u 36 | mixes: H_u {1: 1, 0: 1, 2: 5, 3: 1} H_d {1: 3, 2: 4, 3: 4} | masses H_u H_d of one hand {1: 2, 4: 3, 2: 4} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 4] (only this H_u) [5, 0, 3, 4] | down [14, 3, 3, 4] | lepton [17, 1, 1, 1]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '8.1e-03'] down ['2.7e-02', '2.7e-02', '8.1e-03'] lepton ['3.0e-01', '3.0e-01', '3.0e-01']
+   H_u 400 | mixes: H_u {2: 6, 1: 1, 0: 1} H_d {2: 9, 1: 1, 3: 1} | masses H_u H_d of one hand {2: 5, 1: 1, 4: 2} 
+      orders: heavy, then light from the heaviest: up [5, 0, 3, 5] (only this H_u) [5, 0, 4, 8] | down [14, 3, 4, 4] | lepton [17, 1, 1, 1]
+      over the top with every field 0.3 : up ['1.0e+00', '2.7e-02', '2.4e-03'] down ['2.7e-02', '8.1e-03', '8.1e-03'] lepton ['3.0e-01', '3.0e-01', '3.0e-01']
+   H_u 628 | mixes: H_u {2: 5, 3: 2, 0: 1} H_d {2: 6, 3: 4, 1: 1} | masses H_u H_d of one hand {2: 6, 4: 3, 3: 1, 1: 1} 
+      orders: heavy, then light from the heaviest: up [5, 0, 2, 3] (only this H_u) [5, 0, 3, 3] | down [14, 3, 4, 5] | lepton [17, 1, 2, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '2.7e-02'] down ['2.7e-02', '8.1e-03', '2.4e-03'] lepton ['3.0e-01', '9.0e-02', '9.0e-02']
+   vacuum: neutral 91 products of three 37 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -80.0
+string S 9 | fields on 80 with colour of SU(5) 7 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [13, 17, 34, 38, 42, 43, 44, 80, 95, 96, 97, 98, 99, 100, 101, 413, 424, 705, 706, 717, 718, 719, 721, 726, 727, 728, 729, 730, 731, 732, 733, 744, 745, 746, 747, 748, 755, 756, 757, 758, 765, 766, 767, 768, 769, 770, 771, 775, 779, 786, 787, 788, 789, 796, 797, 798, 799, 800, 801, 802, 803, 807, 811, 812, 813, 814, 820, 823, 824, 827, 828, 829, 830, 831, 832, 838, 844, 845, 846, 847]
+   pairs QQ (3, 0) orders (99: none up to 4) {}
+   pairs uu (4, 7) orders (99: none up to 4) {99: 9, 1: 9, 4: 7, 2: 3}
+   pairs dd (7, 10) orders (99: none up to 4) {4: 15, 1: 6, 2: 26, 99: 11, 3: 12}
+   pairs LL (13, 10) orders (99: none up to 4) {4: 28, 1: 12, 2: 43, 99: 35, 3: 12}
+   pairs ee (7, 4) orders (99: none up to 4) {99: 9, 1: 9, 2: 3, 4: 7}
+   H_u 10 | mixes: H_u {0: 1, 1: 1, 2: 5} H_d {1: 3, 2: 7} | masses H_u H_d of one hand {4: 1, 1: 2, 2: 7} 
+      orders: heavy, then light from the heaviest: up [5, 0, 1, 1] (only this H_u) [5, 0, 1, 1] | down [12, 3, 3, 6] | lepton [21, 1, 2, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '3.0e-01'] down ['2.7e-02', '2.7e-02', '7.3e-04'] lepton ['3.0e-01', '9.0e-02', '2.7e-02']
+   H_u 31 | mixes: H_u {1: 1, 0: 1, 2: 5} H_d {1: 3, 2: 7} | masses H_u H_d of one hand {1: 2, 4: 1, 2: 7} 
+      orders: heavy, then light from the heaviest: up [5, 0, 1, 1] (only this H_u) [5, 0, 1, 1] | down [12, 3, 3, 6] | lepton [21, 1, 2, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '3.0e-01'] down ['2.7e-02', '2.7e-02', '7.3e-04'] lepton ['3.0e-01', '9.0e-02', '2.7e-02']
+   H_u 404 | mixes: H_u {2: 4, 3: 2, 0: 1} H_d {2: 2, 1: 2, 3: 6} | masses H_u H_d of one hand {2: 2, 4: 1, 3: 4} 
+      orders: heavy, then light from the heaviest: up [5, 2, 3, 3] (only this H_u) [5, 3, 4, 4] | down [12, 4, 4, 7] | lepton [21, 2, 2, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '3.0e-01'] down ['9.0e-02', '9.0e-02', '2.4e-03'] lepton ['1.0e+00', '1.0e+00', '1.0e+00']
+   H_u 833 | mixes: H_u {2: 6, 0: 1} H_d {3: 6, 2: 3, 1: 1} | masses H_u H_d of one hand {3: 4, 4: 2, 2: 2} 
+      orders: heavy, then light from the heaviest: up [5, 2, 3, 3] (only this H_u) [5, 3, 3, 3] | down [12, 4, 5, 7] | lepton [21, 3, 3, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '3.0e-01'] down ['9.0e-02', '2.7e-02', '2.4e-03'] lepton ['3.0e-01', '3.0e-01', '3.0e-01']
+   H_u 839 | mixes: H_u {2: 6, 0: 1} H_d {3: 6, 2: 3, 1: 1} | masses H_u H_d of one hand {3: 4, 4: 2, 2: 2} 
+      orders: heavy, then light from the heaviest: up [5, 2, 3, 3] (only this H_u) [5, 3, 3, 3] | down [12, 4, 5, 7] | lepton [21, 3, 3, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '3.0e-01'] down ['9.0e-02', '2.7e-02', '2.4e-03'] lepton ['3.0e-01', '3.0e-01', '3.0e-01']
+   vacuum: neutral 155 products of three 193 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -150.0
+string S 10 | fields on 150 with colour of SU(5) 6 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [16, 17, 18, 19, 36, 37, 38, 39, 40, 86, 87, 88, 411, 428, 429, 430, 438, 439, 450, 451, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 523, 524, 525, 526, 534, 535, 538, 539, 540, 541, 542, 543, 544, 549, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 577, 578, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 600, 601, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 619, 620, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 643, 644, 647, 648, 649, 651, 652, 658, 659, 671, 672, 675, 681, 682, 685, 686, 687, 690, 691, 692, 693, 694, 695, 696, 697, 704, 705, 706, 707, 708, 709, 715, 716, 717, 718, 719, 720, 721, 722, 723]
+   pairs QQ (4, 1) orders (99: none up to 4) {2: 2, 1: 2}
+   pairs uu (3, 6) orders (99: none up to 4) {99: 2, 1: 8, 3: 4, 4: 2, 2: 2}
+   pairs dd (8, 11) orders (99: none up to 4) {2: 78, 3: 2, 1: 6, 99: 2}
+   pairs LL (12, 9) orders (99: none up to 4) {2: 71, 1: 9, 4: 15, 99: 5, 3: 8}
+   pairs ee (6, 3) orders (99: none up to 4) {99: 2, 1: 8, 3: 4, 4: 2, 2: 2}
+   H_u 414 | mixes: H_u {0: 1, 2: 7} H_d {2: 8, 1: 2, 3: 1} | masses H_u H_d of one hand {2: 8, 1: 2, 3: 1} 
+      orders: heavy, then light from the heaviest: up [4, 0, 1, 1] (only this H_u) [4, 0, 1, 1] | down [14, 1, 1, 2] | lepton [17, 1, 2, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '3.0e-01'] down ['3.0e-01', '3.0e-01', '9.0e-02'] lepton ['3.0e-01', '9.0e-02', '9.0e-02']
+   H_u 415 | mixes: H_u {2: 7, 0: 1} H_d {2: 8, 1: 2, 3: 1} | masses H_u H_d of one hand {2: 8, 1: 2, 3: 1} 
+      orders: heavy, then light from the heaviest: up [4, 0, 1, 1] (only this H_u) [4, 0, 1, 1] | down [14, 1, 1, 2] | lepton [17, 1, 2, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '3.0e-01'] down ['3.0e-01', '3.0e-01', '9.0e-02'] lepton ['3.0e-01', '9.0e-02', '9.0e-02']
+   vacuum: neutral 129 products of three 68 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -129.0
+string S 11 | fields on 129 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [16, 17, 18, 19, 36, 37, 38, 39, 40, 86, 87, 88, 408, 409, 410, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 479, 480, 481, 482, 490, 491, 494, 495, 496, 497, 498, 499, 500, 501, 502, 504, 505, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 533, 534, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 556, 557, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 575, 576, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 599, 600, 603, 604, 605, 607, 608, 614, 615, 627, 628, 631, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 654]
+   pairs QQ (5, 2) orders (99: none up to 4) {4: 2, 2: 4, 1: 3, 3: 1}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 1: 5, 4: 2, 3: 1, 2: 1}
+   pairs dd (9, 12) orders (99: none up to 4) {4: 14, 1: 6, 99: 5, 3: 9, 2: 74}
+   pairs LL (11, 8) orders (99: none up to 4) {2: 62, 3: 19, 4: 5, 99: 2}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 5, 4: 2, 3: 1, 2: 1}
+   H_u 651 | mixes: H_u {1: 1, 2: 5, 3: 2, 0: 1} H_d {2: 9, 3: 2, 1: 1} | masses H_u H_d of one hand {2: 7, 3: 2, 4: 2, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 1, 2, 2] (only this H_u) [4, 1, 2, 2] | down [18, 1, 2, 2] | lepton [18, 1, 1, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '3.0e-01'] down ['1.0e+00', '3.0e-01', '3.0e-01'] lepton ['1.0e+00', '1.0e+00', '9.0e-02']
+   H_u 657 | mixes: H_u {1: 1, 2: 5, 3: 2, 0: 1} H_d {2: 9, 3: 2, 1: 1} | masses H_u H_d of one hand {2: 9, 4: 2, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 1, 3, 3] (only this H_u) [4, 1, 3, 3] | down [18, 1, 2, 2] | lepton [18, 1, 1, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['1.0e+00', '3.0e-01', '3.0e-01'] lepton ['1.0e+00', '1.0e+00', '9.0e-02']
+   vacuum: neutral 137 products of three 128 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -131.0
+string S 12 | fields on 131 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [0, 11, 21, 22, 23, 24, 25, 26, 27, 28, 39, 49, 50, 51, 52, 53, 54, 55, 101, 102, 109, 110, 111, 112, 477, 487, 488, 489, 490, 491, 492, 493, 494, 506, 507, 595, 596, 597, 598, 602, 603, 607, 608, 609, 610, 612, 613, 618, 619, 620, 621, 622, 623, 624, 625, 629, 630, 634, 635, 636, 637, 638, 639, 640, 641, 643, 644, 649, 650, 651, 652, 653, 654, 656, 657, 662, 663, 664, 665, 666, 667, 671, 672, 676, 677, 679, 680, 685, 686, 687, 688, 689, 690, 692, 693, 698, 699, 700, 701, 702, 703, 704, 705, 709, 710, 714, 715, 718, 719, 721, 722, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 741, 742, 743, 744, 745, 751, 752, 753, 754, 755]
+   pairs QQ (5, 2) orders (99: none up to 4) {3: 1, 1: 3, 4: 2, 2: 4}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 1: 5, 2: 4}
+   pairs dd (9, 12) orders (99: none up to 4) {2: 80, 1: 8, 4: 19, 3: 1}
+   pairs LL (11, 8) orders (99: none up to 4) {4: 22, 1: 10, 2: 51, 99: 1, 3: 4}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 5, 2: 4}
+   H_u 475 | mixes: H_u {0: 1, 2: 7, 1: 1} H_d {2: 10, 1: 2} | masses H_u H_d of one hand {2: 10, 1: 2} 
+      orders: heavy, then light from the heaviest: up [4, 1, 1, 1] (only this H_u) [4, 1, 1, 1] | down [17, 1, 2, 3] | lepton [14, 1, 2, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '1.0e+00', '1.0e+00'] down ['1.0e+00', '3.0e-01', '9.0e-02'] lepton ['1.0e+00', '3.0e-01', '9.0e-02']
+   H_u 476 | mixes: H_u {2: 7, 0: 1, 1: 1} H_d {2: 10, 1: 2} | masses H_u H_d of one hand {2: 10, 1: 2} 
+      orders: heavy, then light from the heaviest: up [4, 1, 1, 1] (only this H_u) [4, 1, 1, 1] | down [17, 1, 2, 3] | lepton [14, 1, 2, 3]
+      over the top with every field 0.3 : up ['1.0e+00', '1.0e+00', '1.0e+00'] down ['1.0e+00', '3.0e-01', '9.0e-02'] lepton ['1.0e+00', '3.0e-01', '9.0e-02']
+
+## matrices 2, with neutrinos
+string S 2 | fields on 107 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [0, 8, 9, 19, 20, 22, 23, 24, 32, 33, 43, 44, 46, 47, 48, 82, 83, 102, 103, 104, 363, 381, 384, 385, 386, 387, 388, 389, 390, 532, 533, 534, 535, 536, 537, 538, 540, 541, 546, 547, 548, 549, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 575, 576, 577, 578, 579, 580, 586, 587, 588, 589, 598, 599, 600, 601, 607, 608, 609, 610, 611, 612, 618, 619, 620, 621, 622, 623, 624, 625, 634, 635, 638, 639, 641, 642, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 662, 663, 664, 665, 671, 672, 673, 674, 675]
+   pairs QQ (5, 2) orders (99: none up to 4) {4: 3, 2: 4, 1: 3}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 1: 5, 2: 4}
+   pairs dd (9, 12) orders (99: none up to 4) {4: 25, 1: 14, 2: 53, 3: 14, 99: 2}
+   pairs LL (11, 8) orders (99: none up to 4) {1: 4, 99: 5, 2: 42, 4: 7, 3: 30}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 5, 2: 4}
+   H_u 15 | mixes: H_u {0: 1, 2: 5, 1: 1, 3: 2} H_d {1: 3, 2: 7, 3: 2} | masses H_u H_d of one hand {4: 2, 1: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 3] | down [16, 2, 3, 3] | lepton [18, 2, 2, 3]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-2, 0, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '9.0e-02', '2.7e-02']
+   H_u 16 | mixes: H_u {2: 5, 0: 1, 1: 1, 3: 2} H_d {1: 3, 2: 7, 3: 2} | masses H_u H_d of one hand {4: 2, 1: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 3] | down [16, 2, 3, 3] | lepton [18, 2, 2, 3]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-2, 0, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '9.0e-02', '2.7e-02']
+   H_u 39 | mixes: H_u {1: 1, 2: 5, 0: 1, 3: 2} H_d {1: 3, 2: 7, 3: 2} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 3] | down [16, 2, 3, 3] | lepton [18, 2, 2, 3]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-2, 0, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '9.0e-02', '2.7e-02']
+   H_u 40 | mixes: H_u {2: 5, 1: 1, 0: 1, 3: 2} H_d {1: 3, 2: 7, 3: 2} | masses H_u H_d of one hand {1: 2, 4: 2, 2: 6, 3: 2} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 3] | down [16, 2, 3, 3] | lepton [18, 2, 2, 3]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-2, 0, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '2.7e-02', '2.7e-02'] lepton ['9.0e-02', '9.0e-02', '2.7e-02']
+   H_u 366 | mixes: H_u {2: 4, 3: 3, 0: 1, 1: 1} H_d {2: 11, 1: 1} | masses H_u H_d of one hand {2: 11, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 1, 1, 1] (only this H_u) [4, 1, 1, 1] | down [16, 1, 3, 3] | lepton [18, 2, 2, 4]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-2, -2, -2]
+      over the top with every field 0.3 : up ['1.0e+00', '1.0e+00', '1.0e+00'] down ['1.0e+00', '9.0e-02', '9.0e-02'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 367 | mixes: H_u {3: 3, 2: 4, 0: 1, 1: 1} H_d {2: 11, 1: 1} | masses H_u H_d of one hand {2: 11, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 1, 1, 1] (only this H_u) [4, 1, 1, 1] | down [16, 1, 3, 3] | lepton [18, 2, 2, 4]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-2, -2, -2]
+      over the top with every field 0.3 : up ['1.0e+00', '1.0e+00', '1.0e+00'] down ['1.0e+00', '9.0e-02', '9.0e-02'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+
+## matrices 5, with neutrinos
+string S 5 | fields on 125 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [0, 10, 18, 19, 20, 21, 22, 23, 24, 25, 26, 36, 44, 45, 46, 47, 48, 49, 50, 51, 93, 103, 104, 105, 431, 445, 449, 450, 451, 452, 453, 454, 455, 456, 460, 467, 471, 472, 473, 474, 475, 476, 619, 620, 624, 632, 633, 634, 635, 642, 643, 644, 645, 646, 647, 648, 649, 653, 661, 662, 663, 664, 665, 666, 667, 668, 669, 671, 676, 677, 678, 679, 680, 681, 682, 684, 689, 690, 691, 692, 693, 694, 695, 703, 704, 705, 706, 713, 714, 715, 716, 717, 718, 719, 726, 727, 728, 729, 730, 732, 733, 737, 745, 752, 754, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 774, 775, 776, 777, 783, 784, 785, 786, 787]
+   pairs QQ (5, 2) orders (99: none up to 4) {2: 3, 3: 3, 1: 3, 4: 1}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 1: 5, 2: 3, 3: 1}
+   pairs dd (9, 12) orders (99: none up to 4) {3: 19, 4: 33, 1: 11, 2: 44, 99: 1}
+   pairs LL (11, 8) orders (99: none up to 4) {4: 17, 2: 37, 3: 28, 99: 3, 1: 3}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 5, 2: 3, 3: 1}
+   H_u 1 | mixes: H_u {0: 1, 1: 1, 2: 5, 3: 2} H_d {1: 2, 2: 6, 3: 4} | masses H_u H_d of one hand {3: 4, 4: 3, 1: 1, 2: 4} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 3] (only this H_u) [4, 0, 3, 4] | down [14, 2, 2, 3] | lepton [17, 2, 4, 4]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-2, 2, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '2.7e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['9.0e-02', '8.1e-03', '8.1e-03']
+   H_u 27 | mixes: H_u {1: 1, 0: 1, 2: 5, 3: 2} H_d {1: 2, 2: 6, 3: 4} | masses H_u H_d of one hand {1: 1, 4: 3, 3: 4, 2: 4} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 3] (only this H_u) [4, 0, 3, 4] | down [14, 2, 2, 3] | lepton [17, 2, 4, 4]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-2, 2, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '2.7e-02'] down ['9.0e-02', '9.0e-02', '2.7e-02'] lepton ['9.0e-02', '8.1e-03', '8.1e-03']
+   H_u 436 | mixes: H_u {2: 6, 1: 2, 0: 1} H_d {2: 11, 1: 1} | masses H_u H_d of one hand {4: 3, 2: 8, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 0, 4, 4] (only this H_u) [4, 0, 4, 4] | down [14, 2, 2, 2] | lepton [17, 2, 3, 4]
+      light neutrinos: orders in units of (top mass)^2 / M_s [0, 0, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '8.1e-03', '8.1e-03'] down ['9.0e-02', '9.0e-02', '9.0e-02'] lepton ['9.0e-02', '2.7e-02', '8.1e-03']
+   H_u 771 | mixes: H_u {2: 5, 3: 2, 1: 1, 0: 1} H_d {3: 2, 2: 9, 1: 1} | masses H_u H_d of one hand {3: 2, 2: 9, 1: 1} 
+      orders: heavy, then light from the heaviest: up [4, 0, 2, 2] (only this H_u) [4, 0, 2, 2] | down [14, 2, 2, 2] | lepton [17, 2, 3, 4]
+      light neutrinos: orders in units of (top mass)^2 / M_s [0, 0, 2]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['9.0e-02', '9.0e-02', '9.0e-02'] lepton ['9.0e-02', '2.7e-02', '8.1e-03']
+
+## matrices 0 with the 76 fields of build-onesix
+string S 0 | fields on 76 with colour of SU(5) 5 | roots left besides SU(8) 8 (ours 8) | U(1) left 0 | [0, 19, 20, 21, 22, 23, 24, 25, 44, 45, 46, 47, 48, 49, 50, 84, 85, 104, 105, 467, 479, 569, 570, 574, 575, 579, 580, 581, 582, 588, 589, 590, 591, 592, 593, 594, 595, 599, 600, 604, 605, 606, 608, 609, 616, 617, 623, 624, 625, 626, 627, 628, 629, 633, 634, 638, 639, 640, 641, 642, 644, 650, 651, 652, 653, 654, 656, 662, 663, 664, 665, 675, 676, 677, 678, 702]
+   pairs QQ (5, 2) orders (99: none up to 4) {99: 10}
+   pairs uu (2, 5) orders (99: none up to 4) {99: 1, 1: 6, 4: 2, 3: 1}
+   pairs dd (9, 12) orders (99: none up to 4) {3: 4, 1: 7, 99: 59, 2: 21, 4: 17}
+   pairs LL (11, 8) orders (99: none up to 4) {99: 46, 4: 20, 1: 7, 2: 14, 3: 1}
+   pairs ee (5, 2) orders (99: none up to 4) {99: 1, 1: 6, 4: 2, 3: 1}
+   H_u 15 | mixes: H_u {0: 1, 2: 5, 1: 1} H_d {1: 2, 2: 3} | masses H_u H_d of one hand {3: 1, 1: 1, 2: 3} 
+      orders: heavy, then light from the heaviest: up [200, 0, 1, 2] (only this H_u) [200, 0, 1, 2] | down [309, 2, 2, 5] | lepton [212, 1, 1, 3]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-99, -12, -10]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.4e-03'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 16 | mixes: H_u {2: 5, 0: 1, 1: 1} H_d {1: 2, 2: 3} | masses H_u H_d of one hand {3: 1, 1: 1, 2: 3} 
+      orders: heavy, then light from the heaviest: up [200, 0, 1, 2] (only this H_u) [200, 0, 1, 2] | down [309, 2, 2, 5] | lepton [212, 1, 1, 3]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-99, -12, -10]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.4e-03'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 40 | mixes: H_u {1: 1, 2: 5, 0: 1} H_d {1: 2, 2: 3} | masses H_u H_d of one hand {1: 1, 3: 1, 2: 3} 
+      orders: heavy, then light from the heaviest: up [200, 0, 1, 2] (only this H_u) [200, 0, 1, 2] | down [309, 2, 2, 5] | lepton [212, 1, 1, 3]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-99, -12, -10]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.4e-03'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 41 | mixes: H_u {2: 5, 1: 1, 0: 1} H_d {1: 2, 2: 3} | masses H_u H_d of one hand {1: 1, 3: 1, 2: 3} 
+      orders: heavy, then light from the heaviest: up [200, 0, 1, 2] (only this H_u) [200, 0, 1, 2] | down [309, 2, 2, 5] | lepton [212, 1, 1, 3]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-99, -12, -10]
+      over the top with every field 0.3 : up ['1.0e+00', '3.0e-01', '9.0e-02'] down ['9.0e-02', '9.0e-02', '2.4e-03'] lepton ['3.0e-01', '3.0e-01', '2.7e-02']
+   H_u 707 | mixes: H_u {2: 4, 3: 3, 0: 1} H_d {3: 4, 2: 3, 1: 1} | masses H_u H_d of one hand {4: 5, 2: 3, 1: 1} 
+      orders: heavy, then light from the heaviest: up [200, 0, 2, 2] (only this H_u) [200, 0, 3, 3] | down [309, 4, 4, 5] | lepton [212, 2, 2, 2]
+      light neutrinos: orders in units of (top mass)^2 / M_s [-95, -12, -6]
+      over the top with every field 0.3 : up ['1.0e+00', '9.0e-02', '9.0e-02'] down ['8.1e-03', '8.1e-03', '2.4e-03'] lepton ['9.0e-02', '9.0e-02', '9.0e-02']

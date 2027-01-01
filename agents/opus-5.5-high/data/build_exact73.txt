@@ -1,0 +1,168 @@
+# build-exact73, 1 January 2027: outputs of scripts/build_exact73.py, string 73:0
+## invariance
+73:0 string Z(t), Z(t + 1), Z(-1/t) ['75.271006-1000.999174j', '75.271006-1000.999174j', '75.271006-1000.999174j'] | tau2 x average at 2, 3 [-69.7408 -56.1962] | bosons - fermions of the string -48
+73:0 mother t^2 Z(t), Z(t + 1), Z(-1/t) ['-0.000000-0.000000j', '-0.000000+0.000000j', '-0.000000+0.000000j'] | tau2 x average at 2, 3 [0.     0.0001] | bosons - fermions of the string -48
+## swap
+73:0 t -> t^5 planes (1, 7, 4) -> (5, 11, 8) | V equivalent in each block [('E8', True), ('E8', True), ('E6', True)]
+      A1 holds - goes to ['A1'] the same one True
+      A2 holds weak goes to ['A2'] the same one False
+      A2 holds colour goes to ['A2'] the same one False
+73:0 t -> t^7 planes (1, 7, 4) -> (7, 1, 4) | V equivalent in each block [('E8', True), ('E8', True), ('E6', True)]
+      A1 holds - goes to ['A1'] the same one True
+      A2 holds weak goes to ['A2'] the same one False
+      A2 holds colour goes to ['A2'] the same one False
+73:0 t -> t^11 planes (1, 7, 4) -> (11, 5, 8) | V equivalent in each block [('E8', True), ('E8', True), ('E6', True)]
+      A1 holds - goes to ['A1'] the same one True
+      A2 holds weak goes to ['A2'] the same one True
+      A2 holds colour goes to ['A2'] the same one True
+112:0 t -> t^5 planes (1, 7, 4) -> (5, 11, 8) | V equivalent in each block [('E8', True), ('E8', True), ('E6', True)]
+      A1 holds - goes to ['A1'] the same one True
+      A2 holds colour goes to ['A2'] the same one False
+      A2 holds - goes to ['A2'] the same one True
+      A2 holds weak goes to ['A2'] the same one False
+112:0 t -> t^7 planes (1, 7, 4) -> (7, 1, 4) | V equivalent in each block [('E8', True), ('E8', True), ('E6', True)]
+      A1 holds - goes to ['A1'] the same one True
+      A2 holds colour goes to ['A2'] the same one False
+      A2 holds - goes to ['A2'] the same one True
+      A2 holds weak goes to ['A2'] the same one False
+112:0 t -> t^11 planes (1, 7, 4) -> (11, 5, 8) | V equivalent in each block [('E8', True), ('E8', True), ('E6', True)]
+      A1 holds - goes to ['A1'] the same one True
+      A2 holds colour goes to ['A2'] the same one True
+      A2 holds - goes to ['A2'] the same one True
+      A2 holds weak goes to ['A2'] the same one True
+## rule
+73:0 | scalars of box 0 that join Q, u, e: ordinary part, odd part, total (1 / 48 pi^2), mass^2
+    Q1 Q2 + e1 u2 + e2 u1                    id 119 size 9 plane 3 | 0.000 0.000 0.000 | 0.0000
+    Q1 u3                                    id 174 size 3 plane 2 | -14.000 -24.000 -38.000 | -0.0802
+    Q2 u3                                    id 199 size 3 plane 1 | 2.000 8.000 10.000 | 0.0211
+    e1 u3 + e3 u1                            id 179 size 9 plane 2 | 6.000 8.000 14.000 | 0.0296
+    e2 u3 + e3 u2                            id 204 size 9 plane 1 | 6.000 8.000 14.000 | 0.0296
+every multiplet: (total, ordinary part, odd part, size, id)
+    ('colour ', 0) [(-38.0, -14.0, -24.0, 3, 2), (-4.0, -4.0, 0.0, 6, 58), (10.0, 2.0, 8.0, 3, 24), (12.0, 4.0, 8.0, 6, 0)]
+    ('colour ', 2) [(-12.0, -14.67, 2.67, 3, 211), (-12.0, -14.67, 2.67, 3, 225), (-12.0, -14.67, 2.67, 3, 239)]
+    ('colour ', 4) [(4.0, 6.67, -2.67, 3, 280), (4.0, 6.67, -2.67, 3, 351), (4.0, 6.67, -2.67, 3, 392), (20.0, 14.67, 5.33, 6, 295), (20.0, 14.67, 5.33, 6, 340), (20.0, 14.67, 5.33, 6, 381)]
+    ('colour ', 6) [(-4.0, -4.0, 0.0, 6, 403), (-0.0, -0.0, -0.0, 3, 408)]
+    ('colour weak', 0) [(0.0, 0.0, 0.0, 9, 59), (14.0, 6.0, 8.0, 9, 1), (14.0, 6.0, 8.0, 9, 21)]
+    ('colour weak', 6) [(-8.0, -8.0, -0.0, 9, 421), (-8.0, -8.0, 0.0, 9, 422)]
+    ('neither', 0) [(0.0, 0.0, 0.0, 4, 46), (0.0, 0.0, 0.0, 4, 48), (0.0, 0.0, 0.0, 4, 50), (10.0, 6.0, 4.0, 28, 42)]
+    ('neither', 2) [(-8.0, -10.67, 2.67, 8, 207), (-8.0, -10.67, 2.67, 8, 221), (-8.0, -10.67, 2.67, 8, 235)]
+    ('neither', 4) [(-22.0, -19.33, -2.67, 1, 305), (-22.0, -19.33, -2.67, 1, 320), (-22.0, -19.33, -2.67, 1, 335), (-22.0, -19.33, -2.67, 1, 350), (-22.0, -19.33, -2.67, 1, 376), (-22.0, -19.33, -2.67, 1, 391), (-16.0, -21.33, 5.33, 1, 290), (-16.0, -21.33, 5.33, 1, 361), (-16.0, -21.33, 5.33, 1, 402), (2.0, 12.67, -10.67, 4, 291), (2.0, 12.67, -10.67, 4, 313), (2.0, 12.67, -10.67, 4, 328), (2.0, 12.67, -10.67, 4, 336), (2.0, 12.67, -10.67, 4, 369), (2.0, 12.67, -10.67, 4, 377), (4.0, 6.67, -2.67, 4, 283), (4.0, 6.67, -2.67, 4, 354), (4.0, 6.67, -2.67, 4, 395), (14.0, 8.67, 5.33, 4, 296), (14.0, 8.67, 5.33, 4, 306), (14.0, 8.67, 5.33, 4, 321), (14.0, 8.67, 5.33, 4, 341), (14.0, 8.67, 5.33, 4, 362), (14.0, 8.67, 5.33, 4, 382)]
+    ('neither', 6) [(8.0, 8.0, 0.0, 1, 435), (8.0, 8.0, -0.0, 1, 436)]
+    ('odd ', 3) [(38.0, 24.0, 14.0, 16, 248), (38.0, 24.0, 14.0, 16, 264)]
+    ('weak', 0) [(-38.0, -14.0, -24.0, 3, 32), (-4.0, -4.0, 0.0, 6, 44), (10.0, 2.0, 8.0, 3, 10), (12.0, 4.0, 8.0, 6, 23)]
+    ('weak', 2) [(-12.0, -14.67, 2.67, 3, 206), (-12.0, -14.67, 2.67, 3, 220), (-12.0, -14.67, 2.67, 3, 234)]
+    ('weak', 4) [(4.0, 6.67, -2.67, 3, 287), (4.0, 6.67, -2.67, 3, 358), (4.0, 6.67, -2.67, 3, 399), (20.0, 14.67, 5.33, 6, 310), (20.0, 14.67, 5.33, 6, 325), (20.0, 14.67, 5.33, 6, 366)]
+    ('weak', 6) [(-4.0, -4.0, -0.0, 6, 404), (0.0, 0.0, 0.0, 3, 406)]
+## mother t^2, grid 6 12
+73:0 MOTHER 305 box 4 | exact -0.101325 rule -0.04644 | p . sum p of fermions 64.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 7 s
+73:0 MOTHER 2 box 0 | exact 1e-06 rule -0.08021 | p . sum p of fermions 0.0 | pole 4e-08 grid 6 12 5 3 8 6 2.8 2e-3 | 11 s
+73:0 MOTHER 119 box 0 | exact -0.0 rule 0.0 | p . sum p of fermions -0.0 | pole 7e-08 grid 6 12 5 3 8 6 2.8 2e-3 | 16 s
+73:0 MOTHER 174 box 0 | exact -3e-06 rule -0.08021 | p . sum p of fermions -0.0 | pole 4e-08 grid 6 12 5 3 8 6 2.8 2e-3 | 21 s
+## exact, finer grids and cut-offs
+73:0  2 box 0 | exact -0.100242 rule -0.08021 | p . sum p of fermions 0.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 23 s
+73:0  119 box 0 | exact -0.001915 rule 0.0 | p . sum p of fermions -0.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 49 s
+73:0  174 box 0 | exact -0.100247 rule -0.08021 | p . sum p of fermions -0.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 75 s
+73:0  320 box 4 | exact -0.034662 rule -0.04644 | p . sum p of fermions 64.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 100 s
+73:0  2 box 0 | exact -0.100797 rule -0.08021 | p . sum p of fermions 0.0 | pole 3e-01 grid 12 24 5 3 8 6 2.8 2e-3 | 47 s
+73:0  119 box 0 | exact -0.001717 rule 0.0 | p . sum p of fermions -0.0 | pole 3e-01 grid 12 24 5 3 8 6 2.8 2e-3 | 102 s
+73:0  174 box 0 | exact -0.100802 rule -0.08021 | p . sum p of fermions -0.0 | pole 3e-01 grid 12 24 5 3 8 6 2.8 2e-3 | 157 s
+73:0  320 box 4 | exact -0.034177 rule -0.04644 | p . sum p of fermions 64.0 | pole 3e+00 grid 12 24 5 3 8 6 2.8 2e-3 | 210 s
+73:0  354 box 4 | exact -0.005479 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 26 s
+73:0  473 box 6 | exact -0.015371 rule -0.00844 | p . sum p of fermions 0.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 50 s
+73:0  110 box 0 | exact 0.005076 rule 0.0 | p . sum p of fermions -0.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 71 s
+73:0  164 box 0 | exact 0.02871 rule 0.02533 | p . sum p of fermions 0.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 97 s
+73:0  179 box 0 | exact 0.041336 rule 0.02955 | p . sum p of fermions 0.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 109 s
+73:0  199 box 0 | exact 0.016181 rule 0.02111 | p . sum p of fermions 0.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 133 s
+73:0  234 box 2 | exact -0.032265 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 161 s
+73:0  379 box 4 | exact 0.015909 rule 0.00422 | p . sum p of fermions -32.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 186 s
+73:0  453 box 6 | exact -0.016414 rule -0.01689 | p . sum p of fermions 0.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 216 s
+73:0  119 box 0 | exact -0.001708 rule 0.0 | p . sum p of fermions -0.0 | pole 3e-01 grid 8 16 5 3 8 6 2.3 2e-3 | 27 s
+73:0  174 box 0 | exact -0.10126 rule -0.08021 | p . sum p of fermions -0.0 | pole 3e-01 grid 8 16 5 3 8 6 2.3 2e-3 | 53 s
+73:0  320 box 4 | exact -0.033731 rule -0.04644 | p . sum p of fermions 64.0 | pole 3e-01 grid 8 16 5 3 8 6 2.3 2e-3 | 78 s
+73:0  320 box 4 | exact -0.035318 rule -0.04644 | p . sum p of fermions 64.0 | pole 1e+01 grid 6 12 5 3 8 6 2.8 1e-3 | 18 s
+73:0  119 box 0 | exact -0.002175 rule 0.0 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 8 5 12 10 2.8 2e-3 | 36 s
+73:0  174 box 0 | exact -0.099448 rule -0.08021 | p . sum p of fermions -0.0 | pole 4e-01 grid 6 12 8 5 12 10 2.8 2e-3 | 71 s
+## exact, every multiplet, grid 6 12
+73:0  206 box 2 | exact -0.032169 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 18 s
+73:0  207 box 2 | exact -0.011834 rule -0.01689 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 25 s
+73:0  211 box 2 | exact -0.032169 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 32 s
+73:0  264 box 3 | exact 0.087751 rule 0.08021 | p . sum p of fermions 24.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 48 s
+73:0  291 box 4 | exact 0.015188 rule 0.00422 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 64 s
+73:0  295 box 4 | exact 0.044183 rule 0.04222 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 72 s
+73:0  296 box 4 | exact 0.016492 rule 0.02955 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 78 s
+73:0  305 box 4 | exact -0.035308 rule -0.04644 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 84 s
+73:0  351 box 4 | exact 0.001606 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 101 s
+73:0  354 box 4 | exact -0.00562 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 107 s
+73:0  358 box 4 | exact 0.001606 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 115 s
+73:0  361 box 4 | exact -0.02872 rule -0.03377 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 121 s
+73:0  392 box 4 | exact 0.001606 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 137 s
+73:0  395 box 4 | exact -0.00562 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 143 s
+73:0  399 box 4 | exact 0.001606 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 151 s
+73:0  402 box 4 | exact -0.02872 rule -0.03377 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 157 s
+73:0  421 box 6 | exact -0.016413 rule -0.01689 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 176 s
+73:0  422 box 6 | exact -0.016413 rule -0.01689 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 186 s
+73:0  435 box 6 | exact -0.021758 rule 0.01689 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 192 s
+73:0  436 box 6 | exact -0.021758 rule 0.01689 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 199 s
+73:0  0 box 0 | exact 0.028141 rule 0.02533 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 214 s
+73:0  1 box 0 | exact 0.040718 rule 0.02955 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 223 s
+73:0  2 box 0 | exact -0.099438 rule -0.08021 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 229 s
+73:0  10 box 0 | exact 0.015729 rule 0.02111 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 236 s
+73:0  21 box 0 | exact 0.040713 rule 0.02955 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 255 s
+73:0  23 box 0 | exact 0.028136 rule 0.02533 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 263 s
+73:0  24 box 0 | exact 0.015724 rule 0.02111 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 269 s
+73:0  32 box 0 | exact -0.099443 rule -0.08021 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 276 s
+73:0  42 box 0 | exact 0.016603 rule 0.02111 | p . sum p of fermions 48.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 289 s
+73:0  44 box 0 | exact -0.015281 rule -0.00844 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 296 s
+73:0  46 box 0 | exact 0.005054 rule 0.0 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 302 s
+73:0  48 box 0 | exact 0.005054 rule 0.0 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 308 s
+73:0  50 box 0 | exact 0.005054 rule 0.0 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 313 s
+73:0  58 box 0 | exact -0.015281 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 321 s
+73:0  59 box 0 | exact -0.002173 rule 0.0 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 329 s
+73:0  220 box 2 | exact -0.032169 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 346 s
+73:0  221 box 2 | exact -0.011834 rule -0.01689 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 352 s
+73:0  225 box 2 | exact -0.032169 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 360 s
+73:0  234 box 2 | exact -0.032169 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 377 s
+73:0  235 box 2 | exact -0.011834 rule -0.01689 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 385 s
+73:0  239 box 2 | exact -0.032169 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 392 s
+73:0  248 box 3 | exact 0.087752 rule 0.08021 | p . sum p of fermions -24.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 411 s
+73:0  362 box 4 | exact 0.016492 rule 0.02955 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 426 s
+73:0  366 box 4 | exact 0.044183 rule 0.04222 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 434 s
+73:0  369 box 4 | exact 0.015188 rule 0.00422 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 440 s
+73:0  376 box 4 | exact -0.035308 rule -0.04644 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 446 s
+73:0  336 box 4 | exact 0.015188 rule 0.00422 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 462 s
+73:0  340 box 4 | exact 0.044183 rule 0.04222 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 470 s
+73:0  341 box 4 | exact 0.016492 rule 0.02955 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 476 s
+73:0  350 box 4 | exact -0.035308 rule -0.04644 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 482 s
+73:0  321 box 4 | exact 0.016492 rule 0.02955 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 499 s
+73:0  325 box 4 | exact 0.044183 rule 0.04222 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 507 s
+73:0  328 box 4 | exact 0.015188 rule 0.00422 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 512 s
+73:0  335 box 4 | exact -0.035308 rule -0.04644 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 518 s
+73:0  377 box 4 | exact 0.015188 rule 0.00422 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 534 s
+73:0  381 box 4 | exact 0.044183 rule 0.04222 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 542 s
+73:0  382 box 4 | exact 0.016492 rule 0.02955 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 548 s
+73:0  391 box 4 | exact -0.035308 rule -0.04644 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 554 s
+73:0  306 box 4 | exact 0.016492 rule 0.02955 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 570 s
+73:0  310 box 4 | exact 0.044183 rule 0.04222 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 577 s
+73:0  313 box 4 | exact 0.015188 rule 0.00422 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 583 s
+73:0  320 box 4 | exact -0.035308 rule -0.04644 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 589 s
+73:0  280 box 4 | exact 0.001605 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 606 s
+73:0  283 box 4 | exact -0.005621 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 612 s
+73:0  287 box 4 | exact 0.001605 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 619 s
+73:0  290 box 4 | exact -0.028721 rule -0.03377 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 625 s
+73:0  403 box 6 | exact -0.015274 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 641 s
+73:0  404 box 6 | exact -0.015274 rule -0.00844 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 649 s
+73:0  406 box 6 | exact -0.002165 rule 0.0 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 657 s
+73:0  408 box 6 | exact -0.002165 rule -0.0 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 664 s
+## groups, masses of grid 6 12
+73:0 scalars with exact mass 676 of 676 | exact - rule: root mean square 0.0085 largest 0.0386
+   RULE neutral components   found -0.0095 (search cut) | cannot be below -0.0113 | ['108:+0.000:0.04', '122:-0.008:0.09', '316:+0.004:0.04', '315:+0.004:0.17', '320:-0.046:0.04', '379:+0.004:0.04', '395:+0.008:0.09', '398:+0.008:0.09', '338:+0.004:0.09', '350:-0.046:0.13', '243:-0.025:0.09', '231:-0.017:0.09']
+   RULE no colour            found -0.0274  | cannot be below -0.0302 | ['weak 174:-0.080:0.25', '122:-0.008:0.08', '473:-0.008:0.08', 'weak 472:-0.008:0.17', '292:+0.004:0.08', '291:+0.004:0.08', '305:-0.046:0.08', '396:+0.008:0.04', '397:+0.008:0.04', 'weak 206:-0.025:0.04', 'weak 234:-0.025:0.04']
+   RULE no weak force        found -0.0253 (search cut) | cannot be below -0.0535 | ['183:-0.080:0.25', '473:-0.008:0.25', '293:+0.004:0.06', '380:+0.004:0.06', '339:+0.004:0.06', '338:+0.004:0.06', '219:-0.017:0.06', '246:-0.017:0.13', '233:-0.017:0.06']
+   RULE anything             found -0.0311 (search cut) | cannot be below -0.0535 | ['164:+0.025:0.04', 'weak 174:-0.080:0.29', '473:-0.008:0.03', 'weak 472:-0.008:0.07', 'colour weak 453:-0.017:0.09', 'colour weak 460:-0.017:0.10', 'colour weak 459:-0.017:0.18', '294:+0.004:0.02', '293:+0.004:0.02', 'colour 281:+0.008:0.05', 'colour 393:+0.008:0.03', '350:-0.046:0.05', 'weak 234:-0.025:0.02']
+   RULE with colour          found -0.0311 (search cut) | cannot be below -0.0535 | ['164:+0.025:0.04', 'weak 174:-0.080:0.29', '473:-0.008:0.03', 'weak 472:-0.008:0.07', 'colour weak 453:-0.017:0.09', 'colour weak 460:-0.017:0.10', 'colour weak 459:-0.017:0.18', 'colour 281:+0.008:0.03', '391:-0.046:0.05', '336:+0.004:0.02', '337:+0.004:0.02', 'colour 352:+0.008:0.05', 'weak 220:-0.025:0.02']
+   EXACT neutral components   found -0.0077 (search cut) | cannot be below -0.0108 | ['177:+0.028:0.07', '122:-0.015:0.07', '308:+0.016:0.17', '307:+0.016:0.03', '316:+0.015:0.03', '315:+0.015:0.03', '320:-0.035:0.20', '398:-0.006:0.13', '357:-0.006:0.13', '215:-0.032:0.13']
+   EXACT no colour            found -0.0351  | cannot be below -0.0377 | ['weak 176:-0.099:0.25', '122:-0.015:0.06', '473:-0.015:0.12', 'weak 478:-0.015:0.19', '286:-0.006:0.03', '285:-0.006:0.03', '378:+0.015:0.06', '379:+0.015:0.06', 'weak 206:-0.032:0.06', 'weak 240:-0.032:0.09', 'weak 226:-0.032:0.03']
+   EXACT no weak force        found -0.0284 (search cut) | cannot be below -0.067 | ['183:-0.099:0.23', '473:-0.015:0.15', '336:+0.015:0.12', '337:+0.015:0.12', 'colour 352:+0.002:0.08', '219:-0.012:0.04', '216:-0.012:0.04', 'colour 214:-0.032:0.08', '233:-0.012:0.04', '232:-0.012:0.04', '229:-0.032:0.08']
+   EXACT anything             found -0.0368 (search cut) | cannot be below -0.067 | ['164:+0.028:0.10', 'weak 174:-0.099:0.30', 'weak 472:-0.015:0.10', 'colour weak 448:-0.016:0.10', 'colour 442:-0.016:0.10', 'colour weak 460:-0.016:0.10', 'colour weak 459:-0.016:0.20']
+   EXACT with colour          found -0.0376 (search cut) | cannot be below -0.067 | ['164:+0.028:0.02', 'weak 176:-0.099:0.31', '473:-0.015:0.08', 'weak 478:-0.015:0.17', 'colour weak 451:-0.016:0.06', 'colour 442:-0.016:0.06', 'colour weak 458:-0.016:0.02', 'colour weak 457:-0.016:0.07', '294:+0.015:0.02', '293:+0.015:0.02', '373:+0.044:0.08', 'weak 240:-0.032:0.02', 'weak 226:-0.032:0.09']
+   least single masses, exact: [(-0.0994, 2), (-0.0994, 7), (-0.0994, 25), (-0.0994, 26), (-0.0353, 48), (-0.0353, 52), (-0.0353, 56), (-0.0353, 60), (-0.0353, 68), (-0.0353, 72), (-0.0353, 96), (-0.0353, 104)]

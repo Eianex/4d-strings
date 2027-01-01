@@ -13844,3 +13844,108 @@ def test_r18435_r18590_integration_122() -> None:
         if int(n) > 0
     }
     assert size.total() == 75 and sum(size[c] for c in good) == 47 and 12 not in good
+
+
+def test_r18526_r18631_integration_123() -> None:
+    """Integration 123: twins, planes that separate triplet and Higgs, mirror of string 73, 13:3."""
+    import ast
+    import math
+    import re
+    from fractions import Fraction
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    text = {
+        name: (data / f"build_{name}.txt").read_text(encoding="utf-8")
+        for name in "dtsplit exact73 lifetime thirteen twelve_strings twinlaw weakthree".split()
+    }
+
+    # R18526: needed action and steepest slope, S = 8 pi^2 / (3 lambda)
+    assert abs(8 * math.pi**2 / (3 * 550) - 0.048) < 2e-4
+    life = text["lifetime"]
+    steep = re.findall(r"^73:0 (neutral and odd|everything) \| largest f ([\d.]+)", life, re.M)
+    for kind, f in steep[-2:]:
+        action = 8 * math.pi**2 / (3 * 4 * math.pi / 32 * float(f))
+        assert abs(action - (545 if kind.startswith("neutral") else 479)) < 1
+    # R18620, R18621: pairs below the old limit, every brake
+    pairs = {}
+    for name, n, rows in re.findall(
+        r"^(\d+:\d+) pairs below the old limit (\d+) \| .*?: number (\[.*\])", life, re.M
+    ):
+        pairs[name] = (int(n), [x[0][0] for x in ast.literal_eval(rows)])
+    assert sum(pairs[x][0] for x in ("4:1", "6:1", "11:6", "14:1")) == 160
+    for name in ("4:1", "6:1", "11:6", "14:1", "13:3"):
+        assert all(f < 0 for f in pairs[name][1])
+    assert pairs["73:0"][0] == 24 and min(pairs["73:0"][1]) > 0
+
+    # R18561, by hand: half a turn from X and half a turn from boson to fermion, in every string
+    assert Fraction(1 + 7 + 4, 12) * Fraction(1, 2) + Fraction(1, 2) == 1
+    for row in text["twelve_strings"].splitlines():
+        if row and not row.startswith("#"):
+            x = ast.literal_eval(re.search(r"place36 (\[\[.*?\]\])", row).group(1))[2]
+            v = ast.literal_eval(re.search(r"V72 (\[.*?\])", row).group(1))
+            assert abs(sum(a * b for a, b in zip(x, v, strict=True)) / (36 * 72) % 1 - 0.5) < 0.03
+    # R18562
+    assert len(re.findall(r"^\d+:\d+ ALL EQUAL", text["weakthree"], re.M)) == 115
+
+    # R18571: forces, 2 r + 4 - 2 (R - r), with R = 4 for a five
+    assert [2 * r + 4 - 2 * (4 - r) for r in (1, 2)] == [0, 4]
+    # R18573, R18574, R18594, R18595: the 75 strings
+    rows = re.findall(r"^\d+ (\(\('Q'.*\))$", text["twinlaw"], re.M)
+    assert len(rows) == 75
+    classes: dict[tuple[float, float], int] = {}
+    for row in rows:
+        m = dict(ast.literal_eval(row))
+        (h,), (q, *_), (u, *_), (t, _) = m["H"], m["Q"], m["u"], m["T"]
+        assert (t, q, u, h + q + u) == (h + 12, 12 - h / 2, -12 - h / 2, 0)
+        assert min(t, u) < 0
+        classes[h, t] = classes.get((h, t), 0) + 1
+    assert classes == {(-12, 0): 12, (-20, -8): 27, (12, 24): 36}
+
+    # R18596: error of the grid falls as 1 / n^2, strings of 12 and 16 points
+    exact = {
+        (name, int(n)): float(m)
+        for name, m, n in re.findall(
+            r"^12 (H3|T1) \d+ box 0 \| exact (-?[\d.]+) rule .*? grid (\d+) \d+ 5 3 8 6 2.8 2e-3",
+            text["dtsplit"],
+            re.M,
+        )
+    }
+    for name, value in (("H3", -0.0253), ("T1", 0.0033)):
+        a, b = exact[name, 12], exact[name, 16]
+        assert abs(b + (b - a) * 144 / (256 - 144) - value) < 1e-4
+    # R18599: alpha^2 m^5 / M^4 with M = 2.1e16 GeV, in years
+    rate = 0.938**5 / 41**2 / 2.1e16**4
+    assert 0.5e37 < 6.582e-25 / rate / 3.156e7 < 2e37
+
+    # R18613: t^7 generates the same group and exchanges planes 1 and 2
+    assert math.gcd(7, 12) == 1 and [7 * x % 12 for x in (1, 7, 4)] == [7, 1, 4]
+    assert "73:0 t -> t^7 planes (1, 7, 4) -> (7, 1, 4) | V equivalent in each block" in (
+        text["exact73"]
+    )
+    fine = dict(
+        re.findall(
+            r"^73:0 +(2|174) box 0 \| exact (-[\d.]+) .*? grid 12 24", text["exact73"], re.M
+        )
+    )
+    assert abs(float(fine["2"]) - float(fine["174"])) < 1e-5
+    assert "root mean square 0.0085 largest 0.0386" in text["exact73"]
+
+    # R18623, R18624, R18627: 13:3, exact against rule
+    masses = [
+        ast.literal_eval(x) for x in re.findall(r"^   (\(-?[\d.]+, .*\))$", text["thirteen"], re.M)
+    ]
+    masses = [x for x in masses if len(x) == 8]
+    assert len(masses) == 65
+    division = [x[0] for x in masses if x[2] == "division"]
+    assert len(division) == 24 and min(division) > 0.006
+    lowest = min(masses)
+    assert lowest[3] == "charged" and lowest[0] < -0.168
+    assert min(x[0] for x in masses if x[3] == "neutral") > -0.087
+    assert max(abs(x[0] - x[1]) for x in masses) < 0.0502
+    # R18625: the closed program, and the old search cut above it
+    closed = re.findall(r"exact \| (\w+) value (-[\d.]+) bound (-[\d.]+)", text["thirteen"])
+    value = {k: float(v) for k, v, b in closed if v == b}
+    assert value["electric"] == value["anything"] < value["neutral"] - 0.01
+    old = float(re.search(r"ANYTHING +(-[\d.]+) \(search cut\)", text["thirteen"]).group(1))
+    assert value["anything"] < old

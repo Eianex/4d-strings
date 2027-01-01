@@ -40,3 +40,29 @@ Da bottom ~ y y V_cb ~ y. *Pero también strange ~ y*, del mismo orden que el bo
 **Reparto (4,−1).** La mitad − tiene un espejo de más, que solo puede unirse a la mitad + con masa y. Las tres familias ligeras quedan todas en +. *Para las masas es como tenerlas juntas.* Predicción: 8:20 y 15:1 no dan mezcla pequeña.
 
 **Azar.** Repartir tres familias al azar entre dos mitades da 2 + 1 seis veces de ocho. El reparto solo no dice nada. Que el top caiga en la familia sola, una de tres.
+
+## B. A mano, segunda parte: faltaba la mano del Higgs (también antes de mirar)
+
+La sección A cuenta mitades, pero no la *mano*. Cada escalar corriente lleva una mano, + o −, y su conjugado la contraria. Un producto de primer orden de dos fermiones de la mitad + pide un Higgs de una mano; dos de la mitad −, de la otra. A nivel árbol los escalares corrientes conservan las reglas de la cuerda madre, con supercompañeras, y con D = F = 0 un H_u y el conjugado de un H_d no se mezclan. `symbolic` la cuenta de manos; `heuristic` su uso con muchos campos encendidos
+
+Un Higgs ligero H_u que da masa al top en la mitad −:
+
+- **up:** da masa a la mitad −, y *no* a la mitad +;
+- **down y leptón,** con H_u*: al revés. Puede dar masa a la mitad +, y *no* a la −. **El bottom de la familia del top no recibe masa a y⁰.**
+
+Con familias (+,+,−), B = bloque que la regla permite, de tamaño por ver:
+
+    up  ~  | 0  0  y |        down, leptón  ~  | B  B  y |
+           | 0  0  y |                         | B  B  y |
+           | y  y  1 |                         | y  y  0 |
+
+- top 1; **charm ÷ top ~ y²**; up 0 a este orden.
+- **bottom ÷ top ~ y, tau ÷ top ~ y, V_cb ~ y.** La idea del coordinador vuelve, y con un dato más.
+- Medido, a la escala de la cuerda: bottom ÷ top 0,014; tau ÷ top 0,024; V_cb 0,04; raíz de charm ÷ top, cerca de 0,055. *Un y de 0,03 deja los cuatro dentro de un factor 2 o 3.* No es ajuste: los números de delante no los da la paridad.
+
+**Lo que lo mata:**
+
+1. que B sea grande: entonces el down más pesado es de las otras familias, y V_tb ~ 0. Hace falta B por debajo de strange ÷ top, unas 3 · 10⁻⁴;
+2. que estén a la vez Q₃·d₁₂ y Q₁₂·d₃ con el mismo tamaño: strange saldría igual que bottom. Hace falta que falte Q₁₂·d₃, o sea cincuenta veces menor;
+3. que no haya escalares neutros de la división, o que y venga solo por la mezcla del Higgs con uno de la división que pesa;
+4. V_ub ~ y otra vez, diez veces más de lo medido si no hay alineación.

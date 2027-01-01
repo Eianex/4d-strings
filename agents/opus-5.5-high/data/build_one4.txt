@@ -159,3 +159,6 @@ c 100 [(0, 0.49, '1e+07', '3e+13', [29.6, 29.6, 30.6]), (2, 2.13, '2e+07', '4e+1
 ## place 8,5,4,0,9 3 | neutral scalars 19 | lines 16 | dimension 7 {'charges u': 421, 'u without the axion: a new force': 16, 'D = 0: the 28 is off': 385, 'D = 0: another U(1) left': 20} 5 s
 ## place 8,5,4,0,9 4 | neutral scalars 19 | lines 16 | dimension 7 {'charges u': 429, 'u without the axion: a new force': 15, 'D = 0: the 28 is off': 396, 'D = 0: another U(1) left': 18} 5 s
 ## place 8,5,4,0,9 6 | neutral scalars 19 | lines 16 | dimension 7 {'charges u': 421, 'u without the axion: a new force': 16, 'D = 0: the 28 is off': 385, 'D = 0: another U(1) left': 20} 5 s
+## own, copy 23 (run again in integration 117; its output was missing above; first two lines)
+## place 8,5,4,0,9 23 | neutral scalars 24 | lines 21 | dimension 7 {'charges u': 887, 'u without the axion: a new force': 49, 'D = 0: the 28 is off': 792, 'D = 0, only ours, Sp(8), SO(8)': 46, 'miss above 2': 45, 'miss below 2': 1} 6 s
+   miss 1.28 | the condensate weighs all the pairs | (Q, u, d, L, e) (2, 0, 3, 1, 0) | half charges left 2 | light eights [[-1.0, -1.0, -1.0], [4.0], []] m 9.9e+05 L 6.3e+13 [26.3, 27.8, 28.8] c = 10, 40: [1.7, 1.96] on 13 u.t 24.0 tops [(-5.0, 1.0, 4.0), (-5.0, 1.0, 4.0), (-5.0, 1.0, 4.0)] Q [-5.0, -1.0, -1.0, 1.0, 5.0] [-3.0, 3.0] bilinears [-8.0, -2.0, 2.0, 8.0]

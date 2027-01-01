@@ -2,6 +2,8 @@
 **Qué predicción cambia:** los seis pares de partículas sobrantes ya no necesitan una regla añadida aparte. Los protege una carga exacta de la cuerda y los hace pesar su cuarta fuerza, SO(8), a unos 10⁶ GeV.
 **Qué es nuevo y qué es comprobación:** nuevo, la lista de 54 432 divisiones, el patrón y el papel de SO(8) y del axión. Comprobación: la anomalía cero, la cuenta de campos sin la división, y el final Sp(8) de build-end8 en otra cuerda.
 
+> **Nota del 1 de enero de 2027 (integración 117).** El 0,41 de D20 en la tabla C está retirado: con todos los productos es 0,21 (x = 0,3) o 0,10 (x = 0,6), R18239.
+
 # build-one4: un solo paso que hace cuatro trabajos, con tres planos distintos
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R18263 a R18269 y R18300 a R18309, solo propuestas. Un autor, sin lector. La sección A se subió antes de hacer ninguna lista (346bc391) y no se ha tocado.

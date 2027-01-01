@@ -13019,3 +13019,191 @@ def test_r18081_r18262_integration_116() -> None:
     least = [float(x) for x in re.findall(r"\(1, 2\): \(([\d.]+)", unit)]
     bridged = [float(x) for x in re.findall(r"\(1, 3\): \(([\d.]+)", unit)]
     assert (min(least), min(bridged)) == (1.86, 0.57)
+
+
+def test_r18192_r18279_integration_117() -> None:
+    """Integration 117: one step of order two without superpartners, its first correction, D20."""
+    import re
+    from itertools import combinations, product
+    from math import exp, pi
+    from pathlib import Path
+
+    import numpy as np
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    def after(whole: str, mark: str) -> str:
+        return whole[whole.index(mark) :]
+
+    # R18192, R18193: anomalies of colour, weak force, hypercharge (k = 5/3) under a charge
+    for q, lep, hu, hd in product(range(-2, 3), repeat=4):
+        mu, u, d, e = hu + hd, -hu - q, -hd - q, -hd - lep
+        trip, doub = 3 * mu, 2 * mu
+        colour = 3 * (2 * q + u + d) + trip
+        weak = 3 * (3 * q + lep) + mu + doub
+        if weak:
+            continue
+        family = Fr(1, 6) * q + Fr(4, 3) * u + Fr(1, 3) * d + Fr(1, 2) * lep + e
+        hyper = Fr(6, 5) * (3 * family + Fr(1, 3) * trip + Fr(1, 2) * (mu + doub))
+        assert colour == 0 == hyper
+    # R18194, R18195: no extra doublet means 2 mu = 0 modulo N, or 2 w3 >= 2 mu
+    for n in range(2, 13):
+        for mu in range(1, n):
+            if 2 * mu % n == 0:
+                assert n % 2 == 0 and mu == n // 2 and 3 * mu % n == mu
+    # R18196, R18197, R18199
+    odd3 = text("build_odd3.txt")
+    assert "W is a sum of changes of picture: True" in odd3
+    assert "a safe proton 718; no D = 0: 718" in odd3
+    near = odd3[odd3.index("nearest sets with true orders") : odd3.index("== W under exact")]
+    assert near.count("'d odd': [9, 9, 9]") == 2 and "miss (1.52" in near
+
+    # R18220: J breaks SU(8) to 36 vectors and keeps the number of indices odd or even
+    jay = np.kron(np.eye(4), np.array([[0, 1], [-1, 0]]))
+    assert np.allclose(jay @ jay.T, np.eye(8))
+    moved = []
+    for a, b in combinations(range(8), 2):
+        for x, y in ((1, 1), (1j, -1j)):
+            t = np.zeros((8, 8), complex)
+            t[a, b], t[b, a] = x, y
+            moved.append((t @ jay + jay @ t.T).ravel())
+    for a in range(7):
+        t = np.diag([float(i == a) - float(i == a + 1) for i in range(8)])
+        moved.append((t @ jay + jay @ t.T).ravel())
+    rows = np.array(moved)
+    assert np.linalg.matrix_rank(np.hstack([rows.real, rows.imag])) == 27 == 63 - 36
+    # R18221, R18222, R18223, R18224
+    end8 = text("build_end8.txt")
+    assert "moved by J 27 left 36" in end8 and "orders: eights [[9, 4, 9, 4]" in end8
+    assert "without S: eights [[9, 9, 9, 9]" in end8 and "large 31 of 48 breakers 5 of 5" in end8
+    assert "differ by a root (off-diagonal D) 0" in end8 and "different points 5" in end8
+    assert [float(x) for x in re.findall(r"^  kind .*? miss ([\d.]+)", end8, re.M)] == [
+        0.44,
+        0.55,
+        0.72,
+        0.87,
+        0.87,
+    ]
+    dial = after(end8, "## dial end8_clean.pkl")
+    sizes = re.findall(r"S ([\d.]+) miss ([\d.]+) MR", dial)[:5]
+    assert dict(sizes)["0.01"] == "0.54" and dict(sizes)["0.003"] == "0.10"
+    assert abs((0.015 / 0.005) ** 4 - 81) < 1e-9  # the window of S moves the mass by 81
+    # R18225: the composite end matches every anomaly of SU(4) x U(1) (A charge -4, F charge 6)
+    assert (8, 8 * 6 // 2, 28 * (-4) ** 3 + 32 * 6**3, 28 * (-4) + 32 * 6) == (
+        4 + 4,
+        3 * 8,
+        10 * 8**3,
+        10 * 8,
+    )
+
+    # R18230: half charge = odd number of eights, if the step splits x and y together
+    assert all(
+        (Fr(x) + Fr(y)).denominator == 1 for x, y in product((Fr(0), Fr(1, 2)), repeat=2) if x == y
+    )
+    # R18231, R18232, R18233
+    nolock = text("build_nolock.txt")
+    scan = nolock[nolock.index("######## scan") : nolock.index("######## exam")]
+
+    def total(pattern: str) -> int:
+        return sum(int(x) for x in re.findall(pattern, scan))
+
+    assert total(r"'strings': (\d+)") == 70648 and total(r"'no tachyon': (\d+)") == 8844
+    assert total(r"'three families': (\d+)") == 524 and 524 - 80 == 444
+    close = nolock[nolock.index("######## close10") : nolock.index("######## stage10b")]
+    assert min(float(x) for x in re.findall(r"MISS ([\d.]+)", close)) == 0.12
+    assert "'exactly our forces and SU(8)': 7483" in nolock
+
+    # R18235: 968 bosons, 888 fermions, tail of the integral and the vacuum energy
+    loop = text("build_loop20.txt")
+    assert 764 + 2 * (78 + 22) + 4 - 2 * 444 == 80
+    found = float(re.findall(r"points 440 I up to tau2 = 4: ([\d.]+)", loop)[0])
+    tail = 80 / (2 * 4**2)  # integral of 80 / tau2^3 from 4
+    assert abs((found + tail) / (2 * (2 * pi) ** 4) - 0.0247) < 1e-4
+    same = loop[loop.index("######## same") : loop.index("######## test")]
+    first = [ln.split("| Z")[1].split("]")[0] for ln in same.splitlines() if ":0 V" in ln][:4]
+    assert len(set(first)) == 1
+    # R18236: 4 pi^2 / 3 in the mother string
+    mother = loop[loop.index("######## test") : loop.index("######## m10")]
+    ratio = [
+        abs(float(x)) / (4 * pi**2 / 3) - 1 for x in re.findall(r"sum / p.t (-?[\d.]+)", mother)
+    ]
+    assert len(ratio) == 6 and abs(sum(ratio) / 6) < 1e-3 and max(map(abs, ratio)) < 2.1e-3
+    # R18237: signs of the scalars
+    signs = loop[loop.index("######## list9") : loop.index("######## color10")]
+    assert "(6,1,1;1)                          14 | negative 2" in signs  # 9:0, for contrast
+    ten = loop[loop.index("######## m10") : loop.index("######## m9")]
+    groups = {
+        int(a): (g, float(b))
+        for a, g, b in re.findall(
+            r"^(\d+) \(\d, \d, \d\) (.*?) \| p\.t.*?M_s\^2 (-?[\d.]+) \|", ten, re.M
+        )
+    }
+    higgs = [m for g, m in groups.values() if g == "A1@1:2 A1@1:2"]
+    sixes = [m for g, m in groups.values() if "D3@1:6" in g]
+    assert len(groups) == 85
+    assert len(higgs) == 7 and max(higgs) < 0 and len(sixes) == 4 and min(sixes) > 0.036
+    # R18223, R18239, R18276: forces with every product
+    long = loop[loop.index("######## long") : loop.index("######## clean")]
+
+    def misses(mark: str) -> list[float]:
+        part = after(long, mark)[len(mark) :]
+        part = part[: part.index("\n==")] if "\n==" in part else part
+        return [float(x) for x in re.findall(r"MISS ([\d.]+)", part)]
+
+    assert misses("_42_0.41.pkl") == [0.21, 0.10] and "on 42 breakers" in long
+    assert misses("part_10_42_0.41.pkl") == [0.21, 0.10] and "on 35 breakers" in long
+    assert misses("nolock/point_10_0_0_3_0_48_0.12.pkl") == [0.80, 0.79]
+    assert misses("p31.pkl") == [0.73, 0.76]
+    assert misses("part_9_45_0.45.pkl") == [0.18, 0.05]
+    fam = text("build_fam20.txt")
+    forces = {
+        name: [float(x) for x in re.findall(rf"^{name} x [\d.]+: miss ([\d.]+)", fam, re.M)]
+        for name in ("P42", "D20", "D9")
+    }
+    assert (min(forces["P42"]), max(forces["P42"])) == (0.10, 0.23)
+    assert (min(forces["D20"]), max(forces["D20"])) == (0.67, 0.81)
+    # R18272, R18273, R18274, R18275, R18277, R18278, R18279
+    loop_factor = 0.37 / (16 * pi**2)
+    assert abs(loop_factor - 0.0023) < 1e-4 and 390 < 1 / loop_factor < 440
+    assert "P42 u [[64, 403], [65], [98, 122]]" in fam and "P42 Q [[212], [289, 303" in fam
+    assert (6e-5) ** 2 < 4e-9 < 3e-3 * 1e-5
+    assert "+48 %" in fam and "y_b/y_t at MR needed 0.0136" in fam
+    assert "P42 x 0.3: miss 0.21" in fam and "'d': ['3e+07', '3e+07', '1e+09'" in fam
+    assert forces["D9"][1:3] == [3.08, 1.07]
+    assert re.search(r"^D9 x 0.3.*?'d': \['2e\+03', '2e\+03'", fam, re.M)
+
+    # R18253, R18254: the five unturned tens
+    for phases in product((0, 1), repeat=5):  # halves of a turn, whole sum
+        if sum(phases) % 2 == 0:
+            assert sum(phases) in (0, 2, 4) and 5 - sum(phases) in (5, 3, 1)
+    three = {
+        (x, y, 5 - x - y)
+        for x, y in product(range(6), repeat=2)
+        if x + y <= 5 and (x - y) % 3 == 0 and x % 2
+    }
+    assert three == {(1, 1, 3), (3, 0, 2), (1, 4, 0)}
+    # R18257, R18258, R18259, R18271
+    anti = text("build_anti.txt")
+    assert "places 3584 | with two Qbar 120" in anti
+    assert "fields of SU(8) 48 loose 48 the same fields True" in anti
+    assert "both products whole 480 of 480" in anti
+    assert "numbers with the light Qbar wanted and every ubar, ebar heavy: 78732" in anti
+    assert "[(0.66, (2, 0, 1, 0, 0)" in anti and "[(1.57, (2, 0, 2, 1, 1)" in anti
+
+    # R18263 to R18268
+    one4 = text("build_one4.txt")
+    lines = [ln for ln in one4.splitlines() if "closing d" in ln]
+    assert sum(int(re.findall(r"'strings': (\d+)", ln)[0]) for ln in lines) == 54432
+    main = next(ln for ln in lines if "place 8,5,4,0,9" in ln)
+    for piece in ("'no tachyon, no gravitino': 2262", "'three families': 50", "('A7@2',)): 34"):
+        assert piece in main
+    assert "'28 net in the fermions': 34, 'one heavy quark for each Higgs': 32" in one4
+    assert "nearest [(2.8, (2, 0, 2, 0, 0, 0, 0))" in one4
+    assert one4.count("   miss 1.28 | the condensate weighs all the pairs") == 8
+    big = 5e17
+    strong = big * exp(-2 * pi * 27.8 / (22 - 2 / 3 * 4))
+    assert 5.5e13 < strong < 7e13 and 8e5 < strong**3 / big**2 < 1.2e6
+    assert round((28.8 - 26.3) / 2, 2) == 1.25  # rounded values; the program prints 1.28

@@ -7,8 +7,13 @@ anomaly          : sum of charges for each force, all generators of the rules of
 rules K          : conditions (a), (b), (c) on all rules of order three of content K; the points left go to rules_K.pkl
 chance K         : condition (a) with random charges for the same fields
 cut              : the mass matrix of u at the 48-field point, with and without the products of three large scalars
-families K       : nine masses without breakers for every point of rules_K.pkl, all smaller sets of breakers
-judge K X        : (d), (e) for the points left
+points K a n     : (b), (c) and nine masses without breakers, part a of n of rules_K.pkl, all sets of two to four breakers
+sieve K          : (d), (e) to one loop at x = 1, without thresholds inside SU(4): only sorts the points
+judge K X ...    : exact spectrum and forces of the best points of the sieve
+second K a n     : the weaker condition on families, forces first, over all rules
+table2 K X a b s : forces and nine couplings of the types that are left
+best KEY X s n   : forces and nine couplings at one named point, s draws of the order-one numbers, n Higgs fields shown
+fam WHAT KEY ... : an order of build_fam20 (truth, who, light, decay, charge, real, level) at a named point
 """
 import collections
 import itertools
@@ -394,7 +399,65 @@ def second(k, part="0", parts="1", target="1.0"):
     print("content", k, "part", part, "of", parts, dict(n), "| sets", len(out), flush=True)
 
 
-F.KEYS |= {"E11": (11, 0, 0, "point_11_E11.pkl"), "E46": (11, 0, 0, "point_11_E46.pkl")}
+DATA = {"up": (3.5e-3, 6e-6), "down": (1.4e-2, 2.8e-4, 1.4e-5), "lepton": (2e-2, 1.2e-3, 5.6e-6)}   # over the top, carried to MR at one loop (section 3, one figure)
+
+
+def pattern(P, key, x, v, seeds=3):
+    """for each Higgs field: the light doublet is that field plus the conjugates of the same exact charge, mixed by x^n (n = least number of scalars, 3 = three or more); nine couplings over the top, median; worst logarithm against DATA"""
+    U, W, _mu, mix = F.doublets(P)
+    L, out = [F.Real(key, x, v, i) for i in range(seeds)], []
+    for a in U:
+        m = {b: mix[min(a, b), max(a, b)] for b in W}
+        for nm, use in (("alone", []), ("mixed", [b for b in W if m[b] and m[b][0] == 0])):
+            if nm == "mixed" and not use:
+                continue
+            r = []
+            for l in L:
+                w = {a: 1.} | {b: x**m[b][1] * l.R.uniform(.5, 1.5) * l.R.choice([-1, 1]) for b in use}
+                r.append([z for q in F.PAIR for z in l.values(q, w)])
+            r = np.exp(np.median(np.log(np.array(r) + 1e-30), 0))
+            top = r[0]
+            rel = r / top
+            d = np.log10(np.r_[rel[1:3] / DATA["up"], rel[3:6] / DATA["down"], rel[6:] / DATA["lepton"]])
+            out.append((float(np.abs(d).max()), int((np.abs(d) < 1).sum()), a, nm, float(top), rel, d))
+    return sorted([z for z in out if z[4] > .1], key=lambda z: (-z[1], z[0]))
+
+
+def table2(k, x="0.3,0.6", first="0", last="100", each="1", show="2"):
+    """one set (EACH) of each type of second(k): exact forces and nine couplings"""
+    k = int(k)
+    SC = F.scalars(k) if k != 11 else np.zeros(3)
+    d, g = {}, collections.defaultdict(list)
+    for i in (0, 1):
+        d |= pickle.load(open(f"local/loop20/second_{k}_{i}.pkl", "rb"))
+    for (on, sub), v in d.items():
+        g[v[0][3], round(v[0][2][0], 2), len(on), len(sub)].append((on, sub))
+    todo = [(t, z) for t, v in sorted(g.items()) for z in v[:int(each)]]
+    print("content", k, "sets", len(d), "types", len(g), "to do", len(todo), flush=True)
+    for t, (on, sub) in todo[int(first):int(last)]:
+        F.KEYS["now"] = k, 0, 0, None
+        P = F.NOW["now"] = F.Point("now", (list(on), list(sub), None))
+        print("(6,1,1) left", t[0], "first sieve", t[1], "| large", len(on), "sum", sum(on), "small", sub, flush=True)
+        for y in map(float, x.split(",")):
+            b = F.spread2(P, y, floor=2e3, SC=SC)
+            print(f"   x {y}: miss {b[0]:.2f} MR {b[1]:.1e} d", b[3].get("d", [])[:6], flush=True)
+            if b[0] < 1:
+                for z in pattern(P, "now", y, b[1] / F.MS)[:int(show)]:
+                    print(f"        Higgs {z[2]} {z[3]}: within a factor 10: {z[1]} of 8, worst 10^{z[0]:.1f} | top {z[4]:.1f} | over the top: up", " ".join(f"{q:.0e}" for q in z[5][1:3]), "| down", " ".join(f"{q:.0e}" for q in z[5][3:6]), "| lepton", " ".join(f"{q:.0e}" for q in z[5][6:]), flush=True)
+
+
+def best(key, x="0.4,0.5,0.6,0.8", seeds="6", show="4"):
+    """one point: forces and the nine couplings over the top for every Higgs field that gives a top"""
+    P = F.point(key)
+    SC = F.scalars(F.KEYS[key][0]) if F.KEYS[key][0] != 11 else np.zeros(3)
+    for y in map(float, x.split(",")):
+        b = F.spread2(P, y, floor=2e3, SC=SC)
+        print(f"{key} x {y}: miss {b[0]:.2f} MR {b[1]:.1e} 1/alpha {b[2]} masses {b[3]}", flush=True)
+        for z in pattern(P, key, y, b[1] / F.MS, int(seeds))[:int(show)]:
+            print(f"     Higgs {z[2]} {z[3]}: within a factor 10: {z[1]} of 8, worst 10^{z[0]:.1f} | top {z[4]:.1f} | over the top: up", " ".join(f"{q:.0e}" for q in z[5][1:3]), "| down", " ".join(f"{q:.0e}" for q in z[5][3:6]), "| lepton", " ".join(f"{q:.0e}" for q in z[5][6:]), "| log of (here / data)", z[6].round(1).tolist(), flush=True)
+
+
+F.KEYS |= {"N43": (10, 0, 0, "point_10_N43.pkl"), "N46": (10, 0, 0, "point_10_N46.pkl"), "N43c": (10, 0, 0, "point_10_N43c.pkl"), "N46c": (10, 0, 0, "point_10_N46c.pkl"), "E11": (11, 0, 0, "point_11_E11.pkl"), "E46": (11, 0, 0, "point_11_E46.pkl")}
 
 
 def fam(what, *a):
@@ -403,4 +466,4 @@ def fam(what, *a):
 
 
 if __name__ == "__main__":
-    dict(anomaly=anomaly, rules=rules, chance=chance, points=points, cut=cut, sieve=sieve, judge=judge, fam=fam, second=second)[sys.argv[1]](*sys.argv[2:])
+    dict(anomaly=anomaly, rules=rules, chance=chance, points=points, cut=cut, sieve=sieve, judge=judge, fam=fam, second=second, table2=table2, best=best)[sys.argv[1]](*sys.argv[2:])

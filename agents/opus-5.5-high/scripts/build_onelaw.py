@@ -4,7 +4,7 @@
 Sectors: p in I* + aV + bW + cd + tT.  Element g = exp 2 pi i (Q + C), C = colour / 3, both read as left vectors.
 gen K NAME  : Q + C and N/2 (half the number of eights) against every generator of the left lattice: the law at every mass
 four K NAME : the string with both steps, without the 2, without the 3, without either: content, families, free charges by sector
-next K NAME : left vectors of the first massive levels against the law
+more K NAME : left vectors of the first massive levels against the law; spin against the step of two; the doublets of the division
 """
 import copy
 import pickle
@@ -12,11 +12,9 @@ import sys
 
 import build_nolock as B
 import build_onesix as O
-import build_three as T3
+import build_tristep as T3
 import numpy as np
 from build_nolock import C, algebra, whole
-
-STAR = [w for w, _ in B.L.star]
 
 
 def vectors(P):
@@ -117,5 +115,38 @@ def four(k, name):
         sys.stdout.flush()
 
 
+def more(k, name):
+    P, on, br, T, X = point(k, name)
+    q, c, h = vectors(P)
+    x, W = q + c, P.s.M.W
+    for sec, y in (("unturned a = 0", 0), ("a = 1", 1), ("a = 2", 2), ("a = 3", 3)):
+        print(f"{k}:0 {name} |", sec, "| (kind, b, c, 2 p.W mod 2): number", {z: n for z, n in sorted(C((kd, int(s[1]), int(s[2]), round(float(2 * p @ W) % 2, 3) % 2) for kd in "fsv" for p, s in zip(P.s.out[kd][0], P.s.out[kd][2], strict=True) if s[0] == y).items())})
+    hid = np.abs(P.p.b @ P.g.H.T).max(1) > 1e-6
+    odd = np.round(2 * P.p.b @ h).astype(int) % 2 == 1
+    S = P.p.g * P.p.S
+    print("   scalars with an odd number of eights", int(odd.sum()), "of", int(hid.sum()), "| charge", dict(C(np.round(P.p.b[odd] @ q, 2).tolist())), "| weak", dict(C(np.round(np.abs(P.p.b[odd] @ S[3]), 2).tolist())), "| sectors (a, b, c)", dict(C(tuple(int(z) for z in s[:3]) for s in P.s.out["s"][2][odd])))
+    of = np.round(2 * P.p.f @ h).astype(int) % 2 == 1
+    print("   fermions with an odd number of eights", int(of.sum()), "| charge", dict(C(np.round(P.p.f[of] @ q, 2).tolist())), "| sectors", dict(C(tuple(int(z) for z in s[:3]) for s in P.s.out["f"][2][of])))
+    z = np.abs(P.p.b @ np.vstack([P.g.all]).T).max(1) < 1e-6
+    d = odd & (np.abs(P.p.b @ S[3]) > .5)
+    print("   neutral scalars x weak doublets of the division: products p.p", dict(sorted(C(np.round(P.p.b[z] @ P.p.b[d].T, 3).ravel().tolist()).items())))
+    n, bad = C(), 0
+    tops = {0: (4.,), 1: (2 + 1 / 3, 2 + 2 / 3, 3.), 2: (2 + 2 / 3,), 3: (3.,), 4: (2 + 2 / 3,), 5: (2 + 1 / 3, 2 + 2 / 3, 3.)}
+    for a in range(6):
+        aa = a if a < 4 else a - 6
+        for b in (0, 1):
+            for t in range(3):
+                for top in tops[a][:1]:
+                    for cl in range(3):
+                        V = X.join(aa, b, 0, t, cl, top)
+                        if not len(V):
+                            continue
+                        r = V @ x - b / 2 - t * float(T @ x)
+                        s = V @ (x + h) - t * float(T @ x)
+                        bad += int((~whole(r)).sum() + (~whole(s)).sum())
+                        n[b, t] += len(V)
+    print("   left vectors above the massless level by (b, t)", dict(n), "| against the law", bad, flush=True)
+
+
 if __name__ == "__main__":
-    {"gen": gen, "four": four}[sys.argv[1]](*sys.argv[2:])
+    {"gen": gen, "four": four, "more": more}[sys.argv[1]](*sys.argv[2:])

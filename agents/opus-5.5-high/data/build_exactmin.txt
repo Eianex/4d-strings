@@ -1,0 +1,619 @@
+# build_exactmin.py, outputs (report build-exactmin.md)
+## list: the 115 (186 places)
+T0:0 | triangles 8 perpendicular 2 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(62, False), (30, False)] 
+T1:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 24 perpendicular 2 | planes 1, 2: fields, sum zero [(50, False), (42, True)] 
+T2:0 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 122 perpendicular 4 | lock too 122 perpendicular 4 | planes 1, 2: fields, sum zero [(50, False), (42, False)] 
+T3:0 | triangles 50 perpendicular 3 | neutral for colour, weak, Y 50 perpendicular 3 | lock too 50 perpendicular 3 | planes 1, 2: fields, sum zero [(54, False), (38, True)] 
+T4:0 | triangles 26 perpendicular 4 | neutral for colour, weak, Y 26 perpendicular 4 | lock too 18 perpendicular 2 | planes 1, 2: fields, sum zero [(46, True), (46, True)] 
+T5:0 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 68 perpendicular 4 | planes 1, 2: fields, sum zero [(46, True), (46, True)] 
+T6:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 24 perpendicular 2 | planes 1, 2: fields, sum zero [(42, True), (50, False)] 
+T7:0 | triangles 8 perpendicular 2 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(30, False), (62, False)] 
+T8:0 | triangles 50 perpendicular 3 | neutral for colour, weak, Y 50 perpendicular 3 | lock too 50 perpendicular 3 | planes 1, 2: fields, sum zero [(38, True), (54, False)] 
+T9:0 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 122 perpendicular 4 | lock too 122 perpendicular 4 | planes 1, 2: fields, sum zero [(42, False), (50, False)] 
+T10:0 | triangles 36 perpendicular 3 | neutral for colour, weak, Y 36 perpendicular 3 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(66, False), (26, False)] 
+T11:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(50, False), (42, True)] 
+T12:0 | triangles 60 perpendicular 4 | neutral for colour, weak, Y 60 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(48, True), (44, False)] 
+T13:0 | triangles 16 perpendicular 3 | neutral for colour, weak, Y 16 perpendicular 3 | lock too 16 perpendicular 3 | planes 1, 2: fields, sum zero [(56, False), (36, False)] 
+T14:0 | triangles 116 perpendicular 4 | neutral for colour, weak, Y 116 perpendicular 4 | lock too 116 perpendicular 4 | planes 1, 2: fields, sum zero [(50, False), (42, False)] 
+T15:0 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 68 perpendicular 4 | planes 1, 2: fields, sum zero [(46, True), (46, True)] 
+T16:0 | triangles 24 perpendicular 4 | neutral for colour, weak, Y 24 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(46, True), (46, True)] 
+T17:0 | triangles 60 perpendicular 4 | neutral for colour, weak, Y 60 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(44, False), (48, True)] 
+T18:0 | triangles 16 perpendicular 3 | neutral for colour, weak, Y 16 perpendicular 3 | lock too 16 perpendicular 3 | planes 1, 2: fields, sum zero [(36, False), (56, False)] 
+T19:0 | triangles 116 perpendicular 4 | neutral for colour, weak, Y 116 perpendicular 4 | lock too 116 perpendicular 4 | planes 1, 2: fields, sum zero [(42, False), (50, False)] 
+T20:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(42, True), (50, False)] 
+T21:0 | triangles 36 perpendicular 3 | neutral for colour, weak, Y 36 perpendicular 3 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(26, False), (66, False)] 
+T22:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(66, False), (60, False)] 
+T23:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(60, False), (66, False)] 
+T24:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(24, False), (21, False)] 
+T25:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(21, False), (24, False)] 
+T26:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T26:1 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T27:0 | triangles 54 perpendicular 4 | neutral for colour, weak, Y 42 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T27:1 | triangles 54 perpendicular 4 | neutral for colour, weak, Y 42 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T28:0 | triangles 54 perpendicular 4 | neutral for colour, weak, Y 48 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T28:1 | triangles 54 perpendicular 4 | neutral for colour, weak, Y 48 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T29:0 | triangles 20 perpendicular 4 | neutral for colour, weak, Y 14 perpendicular 3 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T29:1 | triangles 20 perpendicular 4 | neutral for colour, weak, Y 14 perpendicular 3 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T30:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(66, False), (60, False)] 
+T31:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(60, False), (66, False)] 
+T32:0 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 12 perpendicular 1 | planes 1, 2: fields, sum zero [(44, False), (36, True)] 
+T32:1 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 12 perpendicular 1 | planes 1, 2: fields, sum zero [(44, False), (36, True)] 
+T33:0 | triangles 42 perpendicular 4 | neutral for colour, weak, Y 26 perpendicular 3 | lock too 18 perpendicular 1 | planes 1, 2: fields, sum zero [(40, True), (40, True)] 
+T33:1 | triangles 42 perpendicular 4 | neutral for colour, weak, Y 26 perpendicular 3 | lock too 18 perpendicular 1 | planes 1, 2: fields, sum zero [(40, True), (40, True)] 
+T34:0 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 12 perpendicular 1 | planes 1, 2: fields, sum zero [(36, True), (44, False)] 
+T34:1 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 12 perpendicular 1 | planes 1, 2: fields, sum zero [(36, True), (44, False)] 
+T35:0 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T35:1 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T36:0 | triangles 22 perpendicular 3 | neutral for colour, weak, Y 6 perpendicular 1 | lock too 6 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T36:1 | triangles 22 perpendicular 3 | neutral for colour, weak, Y 6 perpendicular 1 | lock too 6 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T37:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(40, True), (40, True)] 
+T37:1 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(40, True), (40, True)] 
+T38:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T38:1 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T39:0 | triangles 54 perpendicular 4 | neutral for colour, weak, Y 48 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T39:1 | triangles 54 perpendicular 4 | neutral for colour, weak, Y 48 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T40:0 | triangles 54 perpendicular 4 | neutral for colour, weak, Y 42 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T40:1 | triangles 54 perpendicular 4 | neutral for colour, weak, Y 42 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T41:0 | triangles 20 perpendicular 4 | neutral for colour, weak, Y 14 perpendicular 3 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T41:1 | triangles 20 perpendicular 4 | neutral for colour, weak, Y 14 perpendicular 3 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (48, False)] 
+T42:0 | triangles 64 perpendicular 3 | neutral for colour, weak, Y 4 perpendicular 1 | lock too 4 perpendicular 1 | planes 1, 2: fields, sum zero [(5, False), (5, False)] 
+T43:0 | triangles 20 perpendicular 3 | neutral for colour, weak, Y 4 perpendicular 1 | lock too 4 perpendicular 1 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T43:1 | triangles 20 perpendicular 3 | neutral for colour, weak, Y 4 perpendicular 1 | lock too 4 perpendicular 1 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T44:0 | triangles 16 perpendicular 2 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T44:1 | triangles 16 perpendicular 2 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T45:0 | triangles 22 perpendicular 3 | neutral for colour, weak, Y 6 perpendicular 1 | lock too 6 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T45:1 | triangles 22 perpendicular 3 | neutral for colour, weak, Y 6 perpendicular 1 | lock too 6 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T46:0 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T46:1 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T47:0 | triangles 26 perpendicular 4 | neutral for colour, weak, Y 2 perpendicular 2 | lock too 2 perpendicular 2 | planes 1, 2: fields, sum zero [(25, True), (25, True)] 
+T47:1 | triangles 26 perpendicular 4 | neutral for colour, weak, Y 2 perpendicular 2 | lock too 2 perpendicular 2 | planes 1, 2: fields, sum zero [(25, True), (25, True)] 
+T48:0 | triangles 2 perpendicular 1 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(22, False), (19, False)] 
+T49:0 | triangles 2 perpendicular 1 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(19, False), (22, False)] 
+T50:0 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(52, False), (48, True)] 
+T50:1 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(52, False), (48, True)] 
+T51:0 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, True), (52, False)] 
+T51:1 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, True), (52, False)] 
+T52:0 | triangles 38 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(50, False), (50, True)] 
+T52:1 | triangles 38 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(50, False), (50, True)] 
+T53:0 | triangles 24 perpendicular 4 | neutral for colour, weak, Y 18 perpendicular 4 | lock too 2 perpendicular 2 | planes 1, 2: fields, sum zero [(50, True), (50, True)] 
+T53:1 | triangles 24 perpendicular 4 | neutral for colour, weak, Y 18 perpendicular 4 | lock too 2 perpendicular 2 | planes 1, 2: fields, sum zero [(50, True), (50, True)] 
+T54:0 | triangles 38 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(50, True), (50, False)] 
+T54:1 | triangles 38 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(50, True), (50, False)] 
+T55:0 | triangles 50 perpendicular 3 | neutral for colour, weak, Y 32 perpendicular 2 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(14, True), (24, False)] 
+T56:0 | triangles 50 perpendicular 3 | neutral for colour, weak, Y 32 perpendicular 2 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(24, False), (14, True)] 
+T57:0 | triangles 20 perpendicular 3 | neutral for colour, weak, Y 4 perpendicular 1 | lock too 4 perpendicular 1 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T57:1 | triangles 20 perpendicular 3 | neutral for colour, weak, Y 4 perpendicular 1 | lock too 4 perpendicular 1 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T58:0 | triangles 16 perpendicular 2 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T58:1 | triangles 16 perpendicular 2 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T59:0 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T59:1 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T60:0 | triangles 22 perpendicular 3 | neutral for colour, weak, Y 6 perpendicular 1 | lock too 6 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T60:1 | triangles 22 perpendicular 3 | neutral for colour, weak, Y 6 perpendicular 1 | lock too 6 perpendicular 1 | planes 1, 2: fields, sum zero [(52, False), (52, False)] 
+T61:0 | triangles 2 perpendicular 1 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(22, False), (19, False)] 
+T62:0 | triangles 2 perpendicular 1 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(19, False), (22, False)] 
+T63:0 | triangles 116 perpendicular 4 | neutral for colour, weak, Y 116 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T63:1 | triangles 116 perpendicular 4 | neutral for colour, weak, Y 116 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T63:2 | triangles 116 perpendicular 4 | neutral for colour, weak, Y 116 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T63:3 | triangles 116 perpendicular 4 | neutral for colour, weak, Y 116 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T63:4 | triangles 116 perpendicular 4 | neutral for colour, weak, Y 116 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T63:5 | triangles 116 perpendicular 4 | neutral for colour, weak, Y 116 perpendicular 4 | lock too 36 perpendicular 3 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T64:0 | triangles 56 perpendicular 4 | neutral for colour, weak, Y 56 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T64:1 | triangles 56 perpendicular 4 | neutral for colour, weak, Y 56 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T64:2 | triangles 56 perpendicular 4 | neutral for colour, weak, Y 56 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T64:3 | triangles 56 perpendicular 4 | neutral for colour, weak, Y 56 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T64:4 | triangles 56 perpendicular 4 | neutral for colour, weak, Y 56 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T64:5 | triangles 56 perpendicular 4 | neutral for colour, weak, Y 56 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T65:0 | triangles 64 perpendicular 3 | neutral for colour, weak, Y 4 perpendicular 1 | lock too 4 perpendicular 1 | planes 1, 2: fields, sum zero [(5, False), (5, False)] 
+T66:0 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, True), (52, True)] 
+T66:1 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, True), (52, True)] 
+T67:0 | triangles 20 perpendicular 3 | neutral for colour, weak, Y 4 perpendicular 1 | lock too 4 perpendicular 1 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T67:1 | triangles 20 perpendicular 3 | neutral for colour, weak, Y 4 perpendicular 1 | lock too 4 perpendicular 1 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T68:0 | triangles 16 perpendicular 2 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T68:1 | triangles 16 perpendicular 2 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(45, True), (45, True)] 
+T69:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(48, False), (45, False)] 
+T70:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(45, False), (48, False)] 
+T71:0 | triangles 2 perpendicular 1 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(22, False), (19, False)] 
+T72:0 | triangles 2 perpendicular 1 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(19, False), (22, False)] 
+T73:0 | triangles 26 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(21, True), (21, True)] 
+T73:1 | triangles 26 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(21, True), (21, True)] 
+T73:2 | triangles 26 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(21, True), (21, True)] 
+T73:3 | triangles 26 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(21, True), (21, True)] 
+T74:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 12 perpendicular 1 | planes 1, 2: fields, sum zero [(46, False), (46, False)] 
+T74:1 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 20 perpendicular 3 | lock too 12 perpendicular 1 | planes 1, 2: fields, sum zero [(46, False), (46, False)] 
+T75:0 | triangles 28 perpendicular 4 | neutral for colour, weak, Y 22 perpendicular 4 | lock too 14 perpendicular 2 | planes 1, 2: fields, sum zero [(46, True), (46, True)] 
+T75:1 | triangles 28 perpendicular 4 | neutral for colour, weak, Y 22 perpendicular 4 | lock too 14 perpendicular 2 | planes 1, 2: fields, sum zero [(46, True), (46, True)] 
+T76:0 | triangles 64 perpendicular 3 | neutral for colour, weak, Y 4 perpendicular 1 | lock too 4 perpendicular 1 | planes 1, 2: fields, sum zero [(5, False), (5, False)] 
+T77:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (46, True)] 
+T77:1 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(48, False), (46, True)] 
+T78:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(46, True), (48, False)] 
+T78:1 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(46, True), (48, False)] 
+T79:0 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(27, True), (25, True)] 
+T79:1 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(27, True), (25, True)] 
+T80:0 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 2 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(30, False), (30, False)] 
+T80:1 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 2 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(30, False), (30, False)] 
+T80:2 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 2 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(30, False), (30, False)] 
+T80:3 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 2 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(30, False), (30, False)] 
+T81:0 | triangles 50 perpendicular 3 | neutral for colour, weak, Y 32 perpendicular 2 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(30, False), (30, False)] 
+T82:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(48, False), (45, False)] 
+T83:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(45, False), (48, False)] 
+T84:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(24, False), (21, False)] 
+T85:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(21, False), (24, False)] 
+T86:0 | triangles 62 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(36, False), (34, False)] 
+T87:0 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 2 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(12, False), (20, False)] 
+T88:0 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 32 perpendicular 2 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(20, False), (12, False)] 
+T89:0 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, True), (52, True)] 
+T89:1 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, True), (52, True)] 
+T90:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(48, False), (45, False)] 
+T91:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(45, False), (48, False)] 
+T92:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(24, False), (21, False)] 
+T93:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(21, False), (24, False)] 
+T94:0 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T94:1 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T94:2 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T94:3 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T94:4 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T94:5 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T95:0 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 122 perpendicular 4 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T95:1 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 122 perpendicular 4 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T95:2 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 122 perpendicular 4 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T95:3 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 122 perpendicular 4 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T95:4 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 122 perpendicular 4 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T95:5 | triangles 122 perpendicular 4 | neutral for colour, weak, Y 122 perpendicular 4 | lock too 32 perpendicular 2 | planes 1, 2: fields, sum zero [(28, False), (28, False)] 
+T96:0 | triangles 20 perpendicular 3 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(51, False), (51, False)] 
+T96:1 | triangles 20 perpendicular 3 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(51, False), (51, False)] 
+T97:0 | triangles 60 perpendicular 2 | neutral for colour, weak, Y 60 perpendicular 2 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(42, False), (26, False)] 
+T98:0 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(38, False), (30, False)] 
+T99:0 | triangles 98 perpendicular 4 | neutral for colour, weak, Y 98 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(36, False), (32, False)] 
+T100:0 | triangles 62 perpendicular 4 | neutral for colour, weak, Y 62 perpendicular 4 | lock too 2 perpendicular 2 | planes 1, 2: fields, sum zero [(34, True), (34, True)] 
+T101:0 | triangles 68 perpendicular 4 | neutral for colour, weak, Y 68 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(30, False), (38, False)] 
+T102:0 | triangles 60 perpendicular 2 | neutral for colour, weak, Y 60 perpendicular 2 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(26, False), (42, False)] 
+T103:0 | triangles 98 perpendicular 4 | neutral for colour, weak, Y 98 perpendicular 4 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(32, False), (36, False)] 
+T104:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(50, False), (42, True)] 
+T104:1 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(50, False), (42, True)] 
+T105:0 | triangles 24 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(46, True), (46, True)] 
+T105:1 | triangles 24 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(46, True), (46, True)] 
+T106:0 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(42, True), (50, False)] 
+T106:1 | triangles 32 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(42, True), (50, False)] 
+T107:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(66, False), (60, False)] 
+T108:0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(60, False), (66, False)] 
+T109:0 | triangles 8 perpendicular 2 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(39, False), (39, False)] 
+T110:0 | triangles 98 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(18, False), (18, False)] 
+T111:0 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, True), (52, True)] 
+T111:1 | triangles 18 perpendicular 3 | neutral for colour, weak, Y 2 perpendicular 1 | lock too 2 perpendicular 1 | planes 1, 2: fields, sum zero [(52, True), (52, True)] 
+T112:0 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(24, False), (24, False)] 
+T112:1 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(24, False), (24, False)] 
+T112:2 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(24, False), (24, False)] 
+T112:3 | triangles 44 perpendicular 4 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(24, False), (24, False)] 
+T113:0 | triangles 8 perpendicular 2 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(15, False), (14, True)] 
+T114:0 | triangles 8 perpendicular 2 | neutral for colour, weak, Y 8 perpendicular 2 | lock too 8 perpendicular 2 | planes 1, 2: fields, sum zero [(14, True), (15, False)] 
+## list: N strings
+N8 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(4, False), (11, False)] | 
+N34 | triangles 6 perpendicular 1 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(9, False), (10, False)] | 
+N24 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(13, False), (10, False)] | 
+N5 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(8, False), (7, False)] | 
+N6 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(6, False), (9, False)] | 
+N26 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(4, False), (7, False)] | 
+N30 | triangles 6 perpendicular 1 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(6, False), (5, False)] | 
+N0 | triangles 0 perpendicular 0 | neutral for colour, weak, Y 0 perpendicular 0 | lock too 0 perpendicular 0 | planes 1, 2: fields, sum zero [(12, False), (15, False)] | 
+## every: kinds of neutral triangles and their energy function (fnN)
+T0:0 (132, 137, 143) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule -0.0
+T1:0 (140, 145, 151) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T1:0 (152, 156, 166) function 1 breaks ('A1@2', 'A1@2', 'D3@2') | lock untouched | rule -0.0056
+T2:0 (174, 178, 179) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T2:0 (198, 204, 222) function 3 breaks ('A2@2', 'A5@2') | lock untouched | rule 0.0169
+T3:0 (150, 154, 155) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T3:0 (174, 178, 184) function 3 breaks ('A2@2', 'D3@2') | lock untouched | rule 0.0169
+T4:0 (144, 149, 155) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T4:0 (156, 163, 166) function 1 breaks ('A1@2', 'A2@2', 'A2@2') | lock untouched | rule -0.0056
+T5:0 (162, 166, 167) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T5:0 (186, 190, 200) function 3 breaks ('A2@2', 'A2@2', 'A2@2') | lock untouched | rule 0.0169
+T6:0 (140, 145, 151) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T6:0 (153, 164, 174) function 1 breaks ('A1@2', 'A1@2', 'D3@2') | lock untouched | rule -0.0056
+T7:0 (132, 137, 143) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule -0.0
+T8:0 (150, 154, 155) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T8:0 (174, 184, 186) function 3 breaks ('A2@2', 'D3@2') | lock untouched | rule 0.0169
+T9:0 (174, 178, 179) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T9:0 (198, 204, 222) function 3 breaks ('A2@2', 'A5@2') | lock untouched | rule 0.0169
+T10:0 (142, 153, 168) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T11:0 (140, 143, 152) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T11:0 (153, 155, 158) function 1 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule -0.0056
+T12:0 (154, 165, 180) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T12:0 (181, 183, 190) function 3 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0169
+T13:0 (136, 139, 148) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule -0.0
+T13:0 (149, 159, 166) function 1 breaks ('A1@2', 'D4@2') | lock untouched | rule -0.0056
+T14:0 (174, 185, 200) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T14:0 (201, 203, 214) function 3 breaks ('A1@2', 'D5@2') | lock untouched | rule 0.0169
+T15:0 (161, 172, 187) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T15:0 (188, 196, 212) function 3 breaks ('D4@2',) | lock untouched | rule 0.0169
+T16:0 (143, 146, 155) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T16:0 (156, 164, 176) function 1 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule -0.0056
+T17:0 (154, 165, 180) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T17:0 (181, 183, 186) function 3 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0169
+T18:0 (136, 139, 148) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule -0.0
+T18:0 (149, 161, 164) function 1 breaks ('A1@2', 'D4@2') | lock untouched | rule -0.0056
+T19:0 (174, 185, 200) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T19:0 (201, 203, 214) function 3 breaks ('A1@2', 'D5@2') | lock untouched | rule 0.0169
+T20:0 (140, 143, 152) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T20:0 (153, 155, 162) function 1 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule -0.0056
+T21:0 (142, 153, 168) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T26:0 (140, 156, 163) function 1 breaks ('A1@2', 'A1@2', 'A2@2') | touches the lock | rule -0.0056
+T26:0 (141, 144, 153) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T26:1 (140, 156, 163) function 1 breaks ('A1@2', 'A1@2', 'A2@2') | touches the lock | rule -0.0056
+T26:1 (141, 144, 153) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T27:0 (156, 186, 193) function 3 breaks ('A1@2', 'D3@2') | touches the lock | rule 0.0169
+T27:0 (157, 168, 183) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T27:1 (156, 186, 193) function 3 breaks ('A1@2', 'D3@2') | touches the lock | rule 0.0169
+T27:1 (157, 168, 183) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T28:0 (156, 186, 193) function 3 breaks ('A1@2', 'A1@2', 'A2@2') | touches the lock | rule 0.0169
+T28:0 (157, 168, 183) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T28:1 (156, 186, 193) function 3 breaks ('A1@2', 'A1@2', 'A2@2') | touches the lock | rule 0.0169
+T28:1 (157, 168, 183) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T29:0 (144, 160, 167) function 1 breaks ('A1@2', 'D3@2') | touches the lock | rule -0.0056
+T29:0 (145, 148, 157) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T29:1 (144, 160, 167) function 1 breaks ('A1@2', 'D3@2') | touches the lock | rule -0.0056
+T29:1 (145, 148, 157) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T32:0 (133, 150, 161) function 1 breaks ('A2@2', 'D3@2') | lock untouched | rule -0.0056
+T32:0 (134, 139, 145) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T32:1 (133, 150, 161) function 1 breaks ('A2@2', 'D3@2') | lock untouched | rule -0.0056
+T32:1 (134, 139, 145) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T33:0 (135, 155, 161) function 1 breaks ('A2@2', 'D3@2') | lock untouched | rule -0.0056
+T33:0 (136, 141, 147) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T33:1 (135, 155, 161) function 1 breaks ('A2@2', 'D3@2') | lock untouched | rule -0.0056
+T33:1 (136, 141, 147) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T34:0 (133, 150, 161) function 1 breaks ('A2@2', 'D3@2') | lock untouched | rule -0.0056
+T34:0 (134, 139, 145) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T34:1 (133, 150, 161) function 1 breaks ('A2@2', 'D3@2') | lock untouched | rule -0.0056
+T34:1 (134, 139, 145) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T35:0 (132, 133, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T35:1 (132, 133, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T36:0 (134, 138, 142) function 6 breaks ('A2@3',) | lock untouched | rule 0.0
+T36:1 (134, 138, 142) function 6 breaks ('A2@3',) | lock untouched | rule 0.0
+T37:0 (132, 137, 143) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T37:1 (132, 137, 143) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T38:0 (139, 170, 177) function 1 breaks ('A1@1', 'A1@1', 'A2@1') | touches the lock | rule -0.0056
+T38:0 (141, 144, 153) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T38:1 (139, 170, 177) function 1 breaks ('A1@1', 'A1@1', 'A2@1') | touches the lock | rule -0.0056
+T38:1 (141, 144, 153) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T39:0 (155, 202, 209) function 3 breaks ('A1@1', 'A1@1', 'A2@1') | touches the lock | rule 0.0169
+T39:0 (157, 168, 183) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T39:1 (155, 202, 209) function 3 breaks ('A1@1', 'A1@1', 'A2@1') | touches the lock | rule 0.0169
+T39:1 (157, 168, 183) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T40:0 (155, 200, 207) function 3 breaks ('A1@1', 'D3@1') | touches the lock | rule 0.0169
+T40:0 (157, 168, 183) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T40:1 (155, 200, 207) function 3 breaks ('A1@1', 'D3@1') | touches the lock | rule 0.0169
+T40:1 (157, 168, 183) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T41:0 (143, 176, 183) function 1 breaks ('A1@1', 'D3@1') | touches the lock | rule -0.0056
+T41:0 (145, 148, 157) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T41:1 (143, 176, 183) function 1 breaks ('A1@1', 'D3@1') | touches the lock | rule -0.0056
+T41:1 (145, 148, 157) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T42:0 (86, 87, 92) function 0 breaks ('A1@3', 'A1@3') | lock untouched | rule -0.0
+T43:0 (138, 139, 146) function 6 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T43:1 (138, 139, 146) function 6 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T45:0 (134, 136, 141) function 6 breaks ('A2@3',) | lock untouched | rule 0.0
+T45:1 (134, 136, 141) function 6 breaks ('A2@3',) | lock untouched | rule 0.0
+T46:0 (132, 133, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T46:1 (132, 133, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T47:0 (108, 109, 111) function 4 breaks only U(1) | lock untouched | rule 0.0
+T47:1 (108, 109, 111) function 4 breaks only U(1) | lock untouched | rule 0.0
+T48:0 (88, 89, 90) function 4 breaks ('A1@3',) | lock untouched | rule -0.0
+T49:0 (88, 89, 90) function 4 breaks ('A1@3',) | lock untouched | rule -0.0
+T50:0 (150, 155, 161) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T50:0 (162, 164, 167) function 8 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0056
+T50:1 (150, 155, 161) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T50:1 (162, 164, 167) function 8 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0056
+T51:0 (150, 155, 161) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T51:0 (162, 164, 171) function 8 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0056
+T51:1 (150, 155, 161) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T51:1 (162, 164, 171) function 8 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0056
+T52:0 (152, 157, 163) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T52:0 (164, 166, 169) function 8 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0056
+T52:1 (152, 157, 163) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T52:1 (164, 166, 169) function 8 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0056
+T53:0 (146, 147, 149) function 4 breaks only U(1) | lock untouched | rule 0.0
+T53:0 (153, 161, 173) function 1 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule -0.0056
+T53:1 (146, 147, 149) function 4 breaks only U(1) | lock untouched | rule 0.0
+T53:1 (153, 161, 173) function 1 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule -0.0056
+T54:0 (152, 157, 163) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T54:0 (164, 166, 173) function 8 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0056
+T54:1 (152, 157, 163) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T54:1 (164, 166, 173) function 8 breaks ('A1@2', 'A1@2', 'D3@2') | touches the lock | rule 0.0056
+T55:0 (83, 87, 88) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T56:0 (83, 87, 88) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T57:0 (138, 139, 146) function 6 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T57:1 (138, 139, 146) function 6 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T59:0 (132, 133, 138) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T59:1 (132, 133, 138) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T60:0 (134, 136, 142) function 6 breaks ('A2@3',) | lock untouched | rule 0.0
+T60:1 (134, 136, 142) function 6 breaks ('A2@3',) | lock untouched | rule 0.0
+T61:0 (88, 89, 90) function 0 breaks ('A1@3',) | lock untouched | rule -0.0
+T62:0 (88, 89, 90) function 0 breaks ('A1@3',) | lock untouched | rule -0.0
+T63:0 (142, 173, 174) function 3 breaks ('A1@2', 'D5@2') | touches the lock | rule 0.0169
+T63:0 (145, 156, 171) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T63:1 (142, 173, 174) function 3 breaks ('A1@2', 'D5@2') | touches the lock | rule 0.0169
+T63:1 (145, 156, 171) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T63:2 (142, 173, 174) function 3 breaks ('A1@2', 'D5@2') | touches the lock | rule 0.0169
+T63:2 (145, 156, 171) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T63:3 (142, 173, 174) function 3 breaks ('A1@2', 'D5@2') | touches the lock | rule 0.0169
+T63:3 (145, 156, 171) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T63:4 (142, 173, 174) function 3 breaks ('A1@2', 'D5@2') | touches the lock | rule 0.0169
+T63:4 (145, 156, 171) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T63:5 (142, 173, 174) function 3 breaks ('A1@2', 'D5@2') | touches the lock | rule 0.0169
+T63:5 (145, 156, 171) function 2 breaks ('A2@3', 'A2@3', 'A2@3') | lock untouched | rule 0.0338
+T64:0 (124, 148, 171) function 1 breaks ('D3@2', 'D4@2') | touches the lock | rule -0.0056
+T64:0 (126, 129, 138) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T64:1 (124, 148, 171) function 1 breaks ('D3@2', 'D4@2') | touches the lock | rule -0.0056
+T64:1 (126, 129, 138) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T64:2 (124, 148, 171) function 1 breaks ('D3@2', 'D4@2') | touches the lock | rule -0.0056
+T64:2 (126, 129, 138) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T64:3 (124, 148, 171) function 1 breaks ('D3@2', 'D4@2') | touches the lock | rule -0.0056
+T64:3 (126, 129, 138) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T64:4 (124, 148, 171) function 1 breaks ('D3@2', 'D4@2') | touches the lock | rule -0.0056
+T64:4 (126, 129, 138) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T64:5 (124, 148, 171) function 1 breaks ('D3@2', 'D4@2') | touches the lock | rule -0.0056
+T64:5 (126, 129, 138) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T65:0 (86, 90, 93) function 4 breaks ('A1@3', 'A1@3') | lock untouched | rule -0.0
+T66:0 (133, 134, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T66:1 (133, 134, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T67:0 (138, 143, 146) function 6 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T67:1 (138, 143, 146) function 6 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T71:0 (88, 89, 90) function 0 breaks ('A1@3',) | lock untouched | rule -0.0
+T72:0 (88, 89, 90) function 0 breaks ('A1@3',) | lock untouched | rule -0.0
+T73:0 (104, 109, 115) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T73:1 (104, 109, 115) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T73:2 (104, 109, 115) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T73:3 (104, 109, 115) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T74:0 (138, 154, 160) function 1 breaks ('D3@2',) | lock untouched | rule -0.0056
+T74:0 (139, 144, 150) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T74:1 (138, 154, 160) function 1 breaks ('D3@2',) | lock untouched | rule -0.0056
+T74:1 (139, 144, 150) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T75:0 (142, 164, 170) function 1 breaks ('A1@2',) | lock untouched | rule -0.0056
+T75:0 (143, 148, 154) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T75:0 (155, 166, 173) function 1 breaks ('A1@2', 'A1@2', 'A2@2') | lock untouched | rule -0.0056
+T75:1 (142, 164, 170) function 1 breaks ('A1@2',) | lock untouched | rule -0.0056
+T75:1 (143, 148, 154) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | touches the lock | rule 0.0
+T75:1 (155, 166, 173) function 1 breaks ('A1@2', 'A1@2', 'A2@2') | lock untouched | rule -0.0056
+T76:0 (86, 90, 93) function 4 breaks ('A1@3', 'A1@3') | lock untouched | rule -0.0
+T77:0 (129, 134, 140) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T77:1 (129, 134, 140) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T78:0 (129, 134, 140) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T78:1 (129, 134, 140) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T79:0 (107, 108, 109) function 4 breaks ('A1@3',) | lock untouched | rule -0.0
+T79:1 (107, 108, 109) function 4 breaks ('A1@3',) | lock untouched | rule -0.0
+T80:0 (128, 132, 133) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T80:1 (128, 132, 133) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T80:2 (128, 132, 133) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T80:3 (128, 132, 133) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T81:0 (123, 127, 128) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T86:0 (115, 116, 117) function 4 breaks ('A1@3',) | lock untouched | rule -0.0
+T87:0 (113, 117, 118) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T88:0 (113, 117, 118) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T89:0 (132, 135, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T89:1 (132, 135, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T94:0 (124, 129, 135) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T94:0 (136, 144, 147) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T94:1 (124, 129, 135) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T94:1 (136, 144, 147) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T94:2 (124, 129, 135) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T94:2 (136, 144, 147) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T94:3 (124, 129, 135) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T94:3 (136, 144, 147) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T94:4 (124, 129, 135) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T94:4 (136, 144, 147) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T94:5 (124, 129, 135) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T94:5 (136, 144, 147) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T95:0 (142, 146, 147) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T95:0 (166, 171, 181) function 3 breaks ('A2@2', 'A5@2') | touches the lock | rule 0.0169
+T95:1 (142, 146, 147) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T95:1 (166, 171, 181) function 3 breaks ('A2@2', 'A5@2') | touches the lock | rule 0.0169
+T95:2 (142, 146, 147) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T95:2 (166, 171, 181) function 3 breaks ('A2@2', 'A5@2') | touches the lock | rule 0.0169
+T95:3 (142, 146, 147) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T95:3 (166, 171, 181) function 3 breaks ('A2@2', 'A5@2') | touches the lock | rule 0.0169
+T95:4 (142, 146, 147) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T95:4 (166, 171, 181) function 3 breaks ('A2@2', 'A5@2') | touches the lock | rule 0.0169
+T95:5 (142, 146, 147) function 2 breaks ('D4@3',) | lock untouched | rule 0.0338
+T95:5 (166, 171, 181) function 3 breaks ('A2@2', 'A5@2') | touches the lock | rule 0.0169
+T96:0 (147, 153, 158) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T96:1 (147, 153, 158) function 7 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0169
+T97:0 (128, 136, 139) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T98:0 (132, 137, 143) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T98:0 (144, 152, 155) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T99:0 (138, 143, 149) function 2 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0338
+T99:0 (150, 155, 165) function 3 breaks ('A2@2', 'A5@2') | touches the lock | rule 0.0169
+T100:0 (131, 132, 134) function 4 breaks only U(1) | lock untouched | rule 0.0
+T100:0 (138, 146, 149) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T101:0 (132, 137, 143) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T101:0 (144, 152, 155) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T102:0 (128, 136, 139) function 1 breaks ('A1@2', 'A1@2', 'A5@2') | touches the lock | rule -0.0056
+T103:0 (138, 143, 149) function 2 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0338
+T103:0 (150, 155, 165) function 3 breaks ('A2@2', 'A5@2') | touches the lock | rule 0.0169
+T104:0 (140, 143, 152) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T104:1 (140, 143, 152) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T105:0 (143, 146, 155) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T105:1 (143, 146, 155) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T106:0 (140, 143, 152) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T106:1 (140, 143, 152) function 4 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T109:0 (125, 130, 136) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T110:0 (111, 117, 122) function 2 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0338
+T111:0 (132, 134, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T111:1 (132, 134, 137) function 5 breaks ('A1@3',) | lock untouched | rule -0.0113
+T112:0 (116, 122, 127) function 2 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0338
+T112:1 (116, 122, 127) function 2 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0338
+T112:2 (116, 122, 127) function 2 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0338
+T112:3 (116, 122, 127) function 2 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0338
+T113:0 (56, 61, 67) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+T114:0 (56, 61, 67) function 0 breaks ('A1@3', 'A1@3', 'A1@3') | lock untouched | rule 0.0
+## map (files fn0 ... fn8 in order)
+T0:0 [132, 137, 143] box 3: u^2 - v^2 of possible tachyons {} | smallest v^2 at the origin 9.0
+T1:0 [152, 156, 166] box 3: u^2 - v^2 of possible tachyons {-0.3333: 648} | smallest v^2 at the origin 1.0
+T2:0 [174, 178, 179] box 3: u^2 - v^2 of possible tachyons {} | smallest v^2 at the origin 9.0
+T2:0 [198, 204, 222] box 3: u^2 - v^2 of possible tachyons {-0.3333: 648} | smallest v^2 at the origin 1.0
+T11:0 [140, 143, 152] box 3: u^2 - v^2 of possible tachyons {} | smallest v^2 at the origin 9.0
+T35:0 [132, 133, 137] box 3: u^2 - v^2 of possible tachyons {-0.3333: 324} | smallest v^2 at the origin 1.0
+T36:0 [134, 138, 142] box 3: u^2 - v^2 of possible tachyons {} | smallest v^2 at the origin 9.0
+T50:0 [150, 155, 161] box 3: u^2 - v^2 of possible tachyons {} | smallest v^2 at the origin 9.0
+T50:0 [162, 164, 167] box 3: u^2 - v^2 of possible tachyons {-0.3333: 648} | smallest v^2 at the origin 1.0
+T0:0 [132, 137, 143] | 1000 (V - V at the origin) / M_s^4 | * = tachyon; columns: angle (0, 10, 20, 30, 40, 50, 60)
+    eta 0.00 t  0.000 |   +0.000    +0.000    +0.000    +0.000    +0.000    +0.000    +0.000 
+    eta 0.15 t  0.091 |   +0.011    +0.046    +0.141    +0.271    +0.399    +0.492    +0.526 
+    eta 0.30 t  0.371 |   -1.799    -1.511    -0.753    +0.224    +1.141    +1.778    +2.006 
+    eta 0.45 t  0.866 |   -6.841    -5.775    -3.189    -0.257    +2.194    +3.794    +4.355 
+    eta 0.60 t  1.621 |  -14.698   -11.852    -5.917    -0.499    +3.394    +5.962    +6.943 
+    eta 0.75 t  2.705 |  -22.470   -16.535    -6.679    -0.040    +4.125    +7.467    +9.112 
+    eta 0.90 t  4.215 |  -25.382   -16.482    -4.696    +0.326    +3.479    +7.445    +9.885 
+    eta 1.05 t  6.289 |  -20.784   -11.759    -1.126    +0.146    +1.031    +5.958    +8.660 
+    eta 1.20 t  9.114 |  -12.606    -5.746    +2.506    +0.055    -3.547    +3.885    +6.307 
+T1:0 [152, 156, 166] | 1000 (V - V at the origin) / M_s^4 | * = tachyon; columns: angle (0, 10, 20, 30, 40, 50, 60)
+    eta 0.00 t  0.000 |   +0.000    +0.000    +0.000    +0.000    +0.000    +0.000    +0.000 
+    eta 0.15 t  0.091 |   -1.090    -1.091    -1.093    -1.094    -1.093    -1.091    -1.090 
+    eta 0.30 t  0.371 |   -4.646    -4.705    -4.823    -4.881    -4.823    -4.705    -4.646 
+    eta 0.45 t  0.866 |   -9.895   -10.430   -11.626   -12.302   -11.626   -10.430    -9.895 
+    eta 0.60 t  1.621 |  -14.514   -16.747   -24.464*  -29.856*  -24.464*  -16.747   -14.514 
+    eta 0.75 t  2.705 |  -16.513   -21.057*  -46.501*  -73.500*  -46.501*  -21.057*  -16.513 
+    eta 0.90 t  4.215 |  -16.619   -20.290*  -71.212* -155.718*  -71.212*  -20.290*  -16.619 
+    eta 1.05 t  6.289 |  -18.311   -15.383   -76.728* -239.672*  -76.728*  -15.383   -18.311 
+    eta 1.20 t  9.114 |  -29.841*   -9.428   -57.110* -253.108*  -57.110*   -9.428   -29.841*
+T2:0 [174, 178, 179] | 1000 (V - V at the origin) / M_s^4 | * = tachyon; columns: angle (0, 10, 20, 30, 40, 50, 60)
+    eta 0.00 t  0.000 |   +0.000    +0.000    +0.000    +0.000    +0.000    +0.000    +0.000 
+    eta 0.15 t  0.091 |   +3.541    +3.541    +3.542    +3.542    +3.542    +3.541    +3.541 
+    eta 0.30 t  0.371 |  +10.234   +10.241   +10.254   +10.260   +10.254   +10.241   +10.234 
+    eta 0.45 t  0.866 |  +15.143   +15.203   +15.285   +15.307   +15.285   +15.203   +15.143 
+    eta 0.60 t  1.621 |  +16.408   +16.744   +16.847   +16.621   +16.847   +16.744   +16.408 
+    eta 0.75 t  2.705 |  +15.066   +16.300   +15.722   +13.871   +15.722   +16.300   +15.066 
+    eta 0.90 t  4.215 |  +14.117   +16.329   +13.979    +7.854   +13.979   +16.329   +14.118 
+    eta 1.05 t  6.289 |  +15.503   +16.651   +13.632    +1.584   +13.632   +16.651   +15.503 
+    eta 1.20 t  9.114 |  +16.420   +14.775   +15.040    +0.527   +15.040   +14.775   +16.420 
+T2:0 [198, 204, 222] | 1000 (V - V at the origin) / M_s^4 | * = tachyon; columns: angle (0, 10, 20, 30, 40, 50, 60)
+    eta 0.00 t  0.000 |   +0.000    +0.000    +0.000    +0.000    +0.000    +0.000    +0.000 
+    eta 0.15 t  0.091 |   -0.454    -0.459    -0.468    -0.472    -0.468    -0.459    -0.454 
+    eta 0.30 t  0.371 |   -3.942    -4.200    -4.721    -4.984    -4.721    -4.200    -3.942 
+    eta 0.45 t  0.866 |  -10.625   -13.003   -18.056   -20.800   -18.056   -13.003   -10.625 
+    eta 0.60 t  1.621 |  -15.350   -24.622   -52.235*  -70.908*  -52.235*  -24.622   -15.350 
+    eta 0.75 t  2.705 |  -14.257   -33.179* -119.402* -205.918* -119.402*  -33.179*  -14.257 
+    eta 0.90 t  4.215 |  -12.269   -30.894* -197.259* -460.030* -197.259*  -30.894*  -12.269 
+    eta 1.05 t  6.289 |  -21.138   -20.749  -215.818* -717.854* -215.818*  -20.749   -21.138 
+    eta 1.20 t  9.114 |  -63.114*  -10.545  -154.162* -758.962* -154.162*  -10.545   -63.114*
+T11:0 [140, 143, 152] | 1000 (V - V at the origin) / M_s^4 | * = tachyon; columns: angle (0, 10, 20, 30, 40, 50, 60)
+    eta 0.00 t  0.000 |   +0.000    +0.000    +0.000    +0.000    +0.000    +0.000    +0.000 
+    eta 0.15 t  0.091 |   +0.527    +0.493    +0.400    +0.271    +0.142    +0.047    +0.011 
+    eta 0.30 t  0.371 |   +2.006    +1.778    +1.141    +0.224    -0.753    -1.511    -1.799 
+    eta 0.45 t  0.866 |   +4.356    +3.796    +2.195    -0.256    -3.187    -5.774    -6.840 
+    eta 0.60 t  1.621 |   +6.944    +5.963    +3.395    -0.498    -5.916   -11.852   -14.697 
+    eta 0.75 t  2.705 |   +9.113    +7.468    +4.126    -0.038    -6.678   -16.534   -22.470 
+    eta 0.90 t  4.215 |   +9.886    +7.446    +3.482    +0.326    -4.695   -16.482   -25.381 
+    eta 1.05 t  6.289 |   +8.661    +5.959    +1.033    +0.150    -1.124   -11.759   -20.784 
+    eta 1.20 t  9.114 |   +6.308    +3.886    -3.546    +0.055    +2.507    -5.745   -12.606 
+T35:0 [132, 133, 137] | 1000 (V - V at the origin) / M_s^4 | * = tachyon; columns: angle (0, 10, 20, 30, 40, 50, 60)
+    eta 0.00 t  0.000 |   +0.000    +0.000    +0.000    +0.000    +0.000    +0.000    +0.000 
+    eta 0.15 t  0.091 |   -2.450    -2.452    -2.458    -2.460    -2.458    -2.452    -2.450 
+    eta 0.30 t  0.371 |   -9.442    -9.588    -9.879   -10.025    -9.879    -9.588    -9.442 
+    eta 0.45 t  0.866 |  -18.536   -19.861   -22.749   -24.343   -22.749   -19.861   -18.536 
+    eta 0.60 t  1.621 |  -25.143   -30.539   -47.604*  -59.145*  -47.604*  -30.539   -25.143 
+    eta 0.75 t  2.705 |  -26.342   -37.557*  -91.659* -146.880*  -91.659*  -37.557*  -26.342 
+    eta 0.90 t  4.215 |  -25.487   -36.038* -141.743* -311.761* -141.743*  -36.038*  -25.487 
+    eta 1.05 t  6.289 |  -30.545   -27.859  -153.329* -479.496* -153.329*  -27.859   -30.545 
+    eta 1.20 t  9.114 |  -56.471*  -17.915  -113.628* -506.271* -113.628*  -17.915   -56.471*
+T36:0 [134, 138, 142] | 1000 (V - V at the origin) / M_s^4 | * = tachyon; columns: angle (0, 10, 20, 30, 40, 50, 60)
+    eta 0.00 t  0.000 |   +0.000    +0.000    +0.000    +0.000    +0.000    +0.000    +0.000 
+    eta 0.15 t  0.091 |   +0.269    +0.269    +0.271    +0.271    +0.271    +0.269    +0.269 
+    eta 0.30 t  0.371 |   +0.103    +0.134    +0.194    +0.224    +0.194    +0.134    +0.103 
+    eta 0.45 t  0.866 |   -1.244    -0.991    -0.497    -0.256    -0.497    -0.991    -1.244 
+    eta 0.60 t  1.621 |   -3.885    -2.950    -1.261    -0.499    -1.261    -2.950    -3.885 
+    eta 0.75 t  2.705 |   -6.684    -4.542    -1.278    -0.039    -1.278    -4.542    -6.684 
+    eta 0.90 t  4.215 |   -7.751    -4.527    -0.608    +0.326    -0.608    -4.527    -7.751 
+    eta 1.05 t  6.289 |   -6.069    -2.906    -0.046    +0.149    -0.046    -2.906    -6.069 
+    eta 1.20 t  9.114 |   -3.155    -0.931    -0.520    +0.055    -0.520    -0.931    -3.155 
+T50:0 [150, 155, 161] | 1000 (V - V at the origin) / M_s^4 | * = tachyon; columns: angle (0, 10, 20, 30, 40, 50, 60)
+    eta 0.00 t  0.000 |   +0.000    +0.000    +0.000    +0.000    +0.000    +0.000    +0.000 
+    eta 0.15 t  0.091 |   +1.780    +1.797    +1.845    +1.910    +1.974    +2.021    +2.038 
+    eta 0.30 t  0.371 |   +4.249    +4.397    +4.783    +5.274    +5.730    +6.042    +6.153 
+    eta 0.45 t  0.866 |   +4.148    +4.713    +6.048    +7.525    +8.739    +9.498    +9.748 
+    eta 0.60 t  1.621 |   +0.596    +2.405    +5.463    +8.061   +10.120   +11.353   +11.675 
+    eta 0.75 t  2.705 |   -3.604    +0.030    +4.519    +6.913    +9.923   +11.883   +12.086 
+    eta 0.90 t  4.215 |   -5.546    +0.071    +4.641    +4.112    +8.727   +11.887   +11.994 
+    eta 1.05 t  6.289 |   -2.524    +2.406    +6.250    +0.864    +7.328   +11.304   +12.080 
+    eta 1.20 t  9.114 |   +1.845    +4.514    +8.772    +0.291    +5.746    +9.329   +11.363 
+T50:0 [162, 164, 167] | 1000 (V - V at the origin) / M_s^4 | * = tachyon; columns: angle (0, 10, 20, 30, 40, 50, 60)
+    eta 0.00 t  0.000 |   +0.000    +0.000    +0.000    +0.000    +0.000    +0.000    +0.000 
+    eta 0.15 t  0.091 |   -0.772    -0.775    -0.780    -0.783    -0.780    -0.775    -0.772 
+    eta 0.30 t  0.371 |   -4.334    -4.490    -4.804    -4.961    -4.804    -4.490    -4.334 
+    eta 0.45 t  0.866 |  -10.286   -11.728   -14.844   -16.552   -14.844   -11.728   -10.286 
+    eta 0.60 t  1.621 |  -14.943   -20.684   -38.350*  -50.382*  -38.350*  -20.684   -14.943 
+    eta 0.75 t  2.705 |  -15.399   -27.118*  -82.952* -139.709*  -82.952*  -27.118*  -15.399 
+    eta 0.90 t  4.215 |  -14.474   -25.592* -134.236* -307.874* -134.236*  -25.592*  -14.474 
+    eta 1.05 t  6.289 |  -19.724   -18.067  -146.273* -478.763* -146.273*  -18.067   -19.724 
+    eta 1.20 t  9.114 |  -46.478*  -10.008  -105.636* -506.036* -105.636*  -10.008   -46.478*
+## corners
+T0:0 [132 137 143] | energy minus the origin {'o': '-0.000000', 'p': '-0.025447', "O'": '-0.000000', "p'": '+0.009902', 'centre': '-0.000513', 'near o': '-0.000748', 'turned': '-0.000748', 'mirror': '-0.000748', 'near p': '-0.013615', 'turned at p': '-0.013615', 'mirror at p': '-0.013615'}
+T1:0 [152 156 166] | energy minus the origin {'o': '-0.000000', 'p': '-0.016611', "O'": '-0.259482', "p'": '-0.016611', 'centre': '-0.025462', 'near o': '-0.004823', 'turned': '-0.004823', 'mirror': '-0.004823', 'near p': '-0.022970', 'turned at p': '-0.022970', 'mirror at p': '-0.022970'}
+T2:0 [174 178 179] | energy minus the origin {'o': '-0.000000', 'p': '+0.014093', "O'": '-0.000000', "p'": '+0.014093', 'centre': '+0.016688', 'near o': '+0.010254', 'turned': '+0.010254', 'mirror': '+0.010254', 'near p': '+0.016633', 'turned at p': '+0.016633', 'mirror at p': '+0.016633'}
+T2:0 [198 204 222] | energy minus the origin {'o': '-0.000000', 'p': '-0.012194', "O'": '-0.778444', "p'": '-0.012194', 'centre': '-0.057619', 'near o': '-0.004724', 'turned': '-0.004724', 'mirror': '-0.004724', 'near p': '-0.041606', 'turned at p': '-0.041606', 'mirror at p': '-0.041606'}
+T11:0 [140 143 152] | energy minus the origin {'o': '-0.000000', 'p': '+0.009904', "O'": '+0.000000', "p'": '-0.025447', 'centre': '-0.000512', 'near o': '+0.001136', 'turned': '+0.001136', 'mirror': '+0.001136', 'near p': '+0.006560', 'turned at p': '+0.006560', 'mirror at p': '+0.006560'}
+T35:0 [132 133 137] | energy minus the origin {'o': '-0.000000', 'p': '-0.025447', "O'": '-0.518963', "p'": '-0.025447', 'centre': '-0.050344', 'near o': '-0.009880', 'turned': '-0.009880', 'mirror': '-0.009880', 'near p': '-0.042405', 'turned at p': '-0.042405', 'mirror at p': '-0.042405'}
+T36:0 [134 138 142] | energy minus the origin {'o': '-0.000000', 'p': '-0.007775', "O'": '+0.000000', "p'": '-0.007775', 'centre': '-0.000512', 'near o': '+0.000194', 'turned': '+0.000194', 'mirror': '+0.000194', 'near p': '-0.003535', 'turned at p': '-0.003535', 'mirror at p': '-0.003535'}
+T50:0 [150 155 161] | energy minus the origin {'o': '-0.000000', 'p': '-0.005590', "O'": '-0.000000', "p'": '+0.011991', 'centre': '+0.008087', 'near o': '+0.004785', 'turned': '+0.004785', 'mirror': '+0.004785', 'near p': '+0.001403', 'turned at p': '+0.001403', 'mirror at p': '+0.001403'}
+T50:0 [162 164 167] | energy minus the origin {'o': '-0.000000', 'p': '-0.014434', "O'": '-0.518963', "p'": '-0.014434', 'centre': '-0.041541', 'near o': '-0.004805', 'turned': '-0.004805', 'mirror': '-0.004805', 'near p': '-0.032291', 'turned at p': '-0.032291', 'mirror at p': '-0.032291'}
+## points
+T0:0 [132, 137, 143] eta 0.8813736 t 4.0 angle 0 grid standard cut 13 | V - V(origin) -0.025447 slope [0. 0.] | mass^2 [0.0462 0.0462]
+T36:0 [134, 138, 142] eta 0.8813736 t 4.0 angle 0 grid standard cut 13 | V - V(origin) -0.007775 slope [0. 0.] | mass^2 [0.01696 0.01696]
+T50:0 [150, 155, 161] eta 0.8813736 t 4.0 angle 0 grid standard cut 13 | V - V(origin) -0.005590 slope [0. 0.] | mass^2 [0.03139 0.03139]
+T2:0 [174, 178, 179] eta 0.0 t 0.0 angle 0 grid standard cut 13 | V - V(origin) -0.000000 slope [-0.  0.] | mass^2 [0.04474 0.04474]
+T0:0 [132, 137, 143] eta 0.0 t 0.0 angle 0 grid standard cut 13 | V - V(origin) -0.000000 slope [-0.000281  0.      ] | mass^2 [0.0047 0.0047]
+T36:0 [134, 138, 142] eta 0.0 t 0.0 angle 0 grid standard cut 13 | V - V(origin) -0.000000 slope [0. 0.] | mass^2 [0.00456 0.00456]
+T50:0 [150, 155, 161] eta 0.0 t 0.0 angle 0 grid standard cut 13 | V - V(origin) -0.000000 slope [-0.000141  0.      ] | mass^2 [0.02458 0.02458]
+T0:0 [132, 137, 143] eta 0.8813736 t 4.0 angle 0 grid 14,16,20,20,5 cut 15 | V - V(origin) -0.025447 slope [0. 0.] | mass^2 [0.04621 0.04621]
+## whole energy at the origin, T61 and T36
+T61:0 energy at the origin +0.033496 | bosons - fermions from the rows [-69.7408 -61.5446 -56.1964] counted -48
+T36:0 energy at the origin +0.033496 | bosons - fermions from the rows [-69.7408 -61.5446 -56.1964] counted -48
+## massless states
+T0:0 eta 0.8813736 angle 0.0 change of (bosons - fermions) from tau2 = 4, 4.5, 5: [47.7607 44.5988 42.7263]
+T0:0 eta 0.5 angle 20.0 change of (bosons - fermions) from tau2 = 4, 4.5, 5: [15.8562 15.8952 15.9337]
+T2:0 eta 0.8813736 angle 0.0 change of (bosons - fermions) from tau2 = 4, 4.5, 5: [-53.0999 -54.2778 -54.9775]
+T2:0 eta 0.5 angle 20.0 change of (bosons - fermions) from tau2 = 4, 4.5, 5: [-79.1886 -79.5507 -79.7483]
+T36:0 eta 0.8813736 angle 0.0 change of (bosons - fermions) from tau2 = 4, 4.5, 5: [27.875  26.2981 25.3603]
+T36:0 eta 0.5 angle 20.0 change of (bosons - fermions) from tau2 = 4, 4.5, 5: [15.7968 15.8744 15.923 ]
+T50:0 eta 0.8813736 angle 0.0 change of (bosons - fermions) from tau2 = 4, 4.5, 5: [-2.6696 -4.8394 -6.1252]
+T50:0 eta 0.5 angle 20.0 change of (bosons - fermions) from tau2 = 4, 4.5, 5: [-31.6662 -31.8276 -31.9069]
+## T61: what stays
+    gets mass or moves 0  neutral | scalars 17 | lowest (mass^2 by the rule, number) [(-0.0844, 1), (-0.007, 1), (-0.007, 1), (0.0408, 1)]
+    gets mass or moves 6  neutral | scalars 8 | lowest (mass^2 by the rule, number) [(-0.076, 1), (-0.076, 1), (0.0084, 1), (0.0084, 1)]
+    stays 0  colour Y | scalars 15 | lowest (mass^2 by the rule, number) [(0.0647, 15)]
+    stays 0  colour weak Y | scalars 24 | lowest (mass^2 by the rule, number) [(0.0338, 12), (0.045, 12)]
+    stays 0  lock | scalars 28 | lowest (mass^2 by the rule, number) [(0.0127, 28)]
+    stays 0  neutral | scalars 3 | lowest (mass^2 by the rule, number) [(-0.0915, 1), (0.0675, 1), (0.0704, 1)]
+    stays 1 odd weak lock | scalars 32 | lowest (mass^2 by the rule, number) [(0.0503, 16), (0.0503, 16)]
+    stays 2  colour weak Y | scalars 24 | lowest (mass^2 by the rule, number) [(-0.0169, 12), (-0.0169, 12)]
+    stays 2  neutral | scalars 17 | lowest (mass^2 by the rule, number) [(-0.0929, 1), (-0.0169, 1), (-0.0169, 2), (-0.0169, 2)]
+    stays 4  colour Y | scalars 15 | lowest (mass^2 by the rule, number) [(0.0394, 15)]
+    stays 4  colour weak Y | scalars 24 | lowest (mass^2 by the rule, number) [(0.0084, 12), (0.0197, 12)]
+    stays 4  lock | scalars 56 | lowest (mass^2 by the rule, number) [(0.0436, 28), (0.0661, 28)]
+    stays 4  neutral | scalars 58 | lowest (mass^2 by the rule, number) [(-0.1098, 1), (-0.0675, 2), (-0.0675, 2), (-0.0661, 1)]
+    stays 6  colour Y | scalars 15 | lowest (mass^2 by the rule, number) [(0.0338, 15)]
+    stays 6  colour weak Y | scalars 12 | lowest (mass^2 by the rule, number) [(-0.0, 12)]
+    stays 6  neutral | scalars 4 | lowest (mass^2 by the rule, number) [(-0.1098, 1), (0.0338, 1), (0.0338, 1), (0.0929, 1)]
+T61:0 | moduli of planes 1, 2, 3: all (np.int64(0), np.int64(0), np.int64(1)) neutral for colour, weak, Y (np.int64(0), np.int64(0), np.int64(1)) and the lock (np.int64(0), np.int64(0), np.int64(1))
+T48:0 | moduli of planes 1, 2, 3: all (np.int64(0), np.int64(0), np.int64(1)) neutral for colour, weak, Y (np.int64(0), np.int64(0), np.int64(1)) and the lock (np.int64(0), np.int64(0), np.int64(1))
+## rank
+T1:0 | moduli of planes 1, 2, 3: all (0, 0, 4) neutral for colour, weak, Y (0, 0, 4) and the lock (0, 0, 2)
+T4:0 | moduli of planes 1, 2, 3: all (1, 1, 4) neutral for colour, weak, Y (1, 1, 4) and the lock (1, 1, 2)
+T5:0 | moduli of planes 1, 2, 3: all (1, 1, 5) neutral for colour, weak, Y (1, 1, 5) and the lock (1, 1, 5)
+T12:0 | moduli of planes 1, 2, 3: all (0, 0, 5) neutral for colour, weak, Y (0, 0, 5) and the lock (0, 0, 3)
+T33:0 | moduli of planes 1, 2, 3: all (1, 1, 5) neutral for colour, weak, Y (0, 0, 3) and the lock (0, 0, 1)
+T43:0 | moduli of planes 1, 2, 3: all (1, 1, 3) neutral for colour, weak, Y (0, 0, 1) and the lock (0, 0, 1)
+T47:0 | moduli of planes 1, 2, 3: all (1, 1, 4) neutral for colour, weak, Y (1, 1, 2) and the lock (1, 1, 2)
+T53:0 | moduli of planes 1, 2, 3: all (2, 2, 5) neutral for colour, weak, Y (2, 2, 4) and the lock (1, 1, 2)
+T55:0 | moduli of planes 1, 2, 3: all (0, 0, 3) neutral for colour, weak, Y (0, 0, 2) and the lock (0, 0, 2)
+T42:0 | moduli of planes 1, 2, 3: all (0, 0, 3) neutral for colour, weak, Y (0, 0, 1) and the lock (0, 0, 1)
+T36:0 | moduli of planes 1, 2, 3: all (0, 0, 3) neutral for colour, weak, Y (0, 0, 1) and the lock (0, 0, 1)
+T73:0 | moduli of planes 1, 2, 3: all (1, 1, 4) neutral for colour, weak, Y (0, 0, 2) and the lock (0, 0, 2)
+## flat: exact moduli of planes 1, 2
+T47:0 plane 1 (fields, sizes, mean mass^2 by the rule, exact) [(7, (1.0, 1.0, 1.0, 2.0, 2.0, 2.0, 3.0), -0.0, -0.0006)]
+T47:0 plane 2 (fields, sizes, mean mass^2 by the rule, exact) [(7, (1.0, 1.0, 1.0, 2.0, 2.0, 2.0, 3.0), -0.0, -0.0006)]
+## falls
+T61:0 all -0.0357 closed [(158, 'box', 0, 'gets mass', -0.007, 0.167), (444, 'box', 6, 'stays', -0.1098, 0.167), (440, 'box', 6, 'gets mass', -0.076, 0.167), (337, 'box', 4, 'stays', -0.0408, 0.167), (387, 'box', 4, 'stays', 0.0099, 0.167), (367, 'box', 4, 'stays', 0.0099, 0.167)]
+T61:0 only those that stay -0.0292 closed [(253, 'box', 4, 'stays', -0.1098, 0.091), (337, 'box', 4, 'stays', -0.0408, 0.091), (387, 'box', 4, 'stays', 0.0099, 0.227), (367, 'box', 4, 'stays', 0.0099, 0.227), (210, 'box', 2, 'stays', -0.0929, 0.182), (231, 'box', 2, 'stays', -0.0169, 0.091), (214, 'box', 2, 'stays', -0.0169, 0.091)]
+## tachyon test
+T81:0 [161, 170, 177] tachyon norms [-0.3333] v^2 at O' 0.3333
+T42:0 [121, 129, 132] tachyon norms [-0.3333] v^2 at O' 0.3333
+T42:0 [86, 87, 92] tachyon norms [] v^2 at O' 9.0
+T61:0 [88, 89, 90] tachyon norms [] v^2 at O' 9.0

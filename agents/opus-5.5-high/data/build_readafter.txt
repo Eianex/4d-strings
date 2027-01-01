@@ -664,3 +664,87 @@ for what,hd in(("Y apart from other forces",hid),("Y free",[])):
     LL=B.less(L0,np.vstack([np.array([a,b,hh]),*hd]))
     PP=B.Places(f,a,b,hh,LL)
     print(what,"total (3,2)",PP.total,"dims",len(LL),getattr(PP,"full",None),[(round(2*float(y@y),4),len(z)) for y,z in getattr(PP,"sol",[])])
+
+=== 1 Jan, after the notice of build-exact24: known charge (control), negatives again (sure)
+    16:14 origin k_Y 1.667 total 3.0 complete False
+    16:14 after the neutral group k_Y 1.667 total 3.0 complete False
+    7:2 origin k_Y 1.667 total 3.0 complete False
+    0:0 origin k_Y 1.667 total 3.0 complete False
+    1:0 after the neutral group k_Y 1.667 total 3.0 complete False
+    100:0 after the neutral group k_Y 1.667 total -3.0 complete False
+    102:0 origin k_Y 1.667 total 3.0 complete False
+    104:1 origin k_Y 1.667 total -3.0 complete False
+    105:0 origin k_Y 1.667 total -3.0 complete False
+    105:1 origin k_Y 1.667 total 3.0 complete False
+    106:0 origin k_Y 1.667 total 3.0 complete False
+    11:0 origin k_Y 1.667 total 3.0 complete False
+    11:0 after the neutral group k_Y 1.667 total 3.0 complete False
+    13:0 origin k_Y 1.667 total 3.0 complete False
+    16:0 origin k_Y 1.667 total -3.0 complete False
+    18:0 origin k_Y 1.667 total 3.0 complete False
+    20:0 origin k_Y 1.667 total 3.0 complete False
+    20:0 after the neutral group k_Y 1.667 total 3.0 complete False
+    26:0 origin k_Y 1.667 total -3.0 complete False
+    26:1 origin k_Y 1.667 total 3.0 complete False
+    27:1 after the neutral group k_Y 1.667 total 3.0 complete False
+    29:0 origin k_Y 1.667 total -3.0 complete False
+    29:1 after the neutral group k_Y 1.667 total 3.0 complete False
+    32:0 origin k_Y 1.667 total 3.0 complete False
+    32:1 origin k_Y 1.667 total -3.0 complete False
+    33:0 origin k_Y 1.667 total -3.0 complete False
+    33:1 origin k_Y 1.667 total 3.0 complete False
+    34:0 origin k_Y 1.667 total 3.0 complete False
+    34:1 origin k_Y 1.667 total -3.0 complete False
+    37:0 origin k_Y 1.667 total -3.0 complete False
+    38:0 origin k_Y 1.667 total -3.0 complete False
+copies or clock 151
+('new', 'after the neutral group', 'found') 8
+('new', 'origin', 'found') 8
+('twelve', 'after the neutral group', 'found') 60
+('twelve', 'after the neutral group', 'lost, search cut') 6
+('twelve', 'origin', 'found') 44
+('twelve', 'origin', 'lost, search cut') 22
+('two', 'after the neutral group', 'found') 77
+('two', 'after the neutral group', 'lost, search cut') 1
+('two', 'origin', 'found') 78
+('two', 'origin', 'lost, search cut') 2
+13:3 exact | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0)]
+10:4 exact | (sites with total three, with a charge, searches cut) by draw [(1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0)]
+12:112 rule | (sites with total three, with a charge, searches cut) by draw [(2, 2, 0), (2, 2, 0), (2, 2, 0), (2, 2, 0)]
+12:73 exact | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0)]
+{('no site with total three', 'none', 'complete'): 2, ('sites with total three', 'none', 'complete'): 1, ('sites with total three', 'a charge', 'complete'): 1}
+9:0 exact | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+13:1 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+0:2 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+0:3 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+5:0 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+6:0 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+8:0 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+11:0 exact | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+12:0 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+14:0 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+15:0 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+18:0 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+19:0 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+6:1 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+11:1 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+12:1 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+14:1 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+15:1 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+2:2 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+6:2 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+7:2 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+15:3 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+11:6 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+19:6 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+1:8 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+5:8 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+10:8 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+14:8 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+1:9 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+14:9 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+6:10 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+13:10 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+19:12 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+15:13 rule | (sites with total three, with a charge, searches cut) by draw [(0, 0, 0), (0, 0, 0), (0, 0, 0)]
+{('no site with total three', 'none', 'complete'): 34}

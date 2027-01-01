@@ -1,9 +1,9 @@
 {
  "date": "2027-01-01",
  "counts": {
-  "abierto": 305,
-  "resultado": 346,
-  "apartado": 577,
+  "abierto": 308,
+  "resultado": 351,
+  "apartado": 581,
   "descartado": 255,
   "en reserva": 218,
   "candidato": 3,
@@ -33,7 +33,7 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Después de la supercuerda: ¿qué física nueva trae el 3?",
-   "cases": "274 piezas; ningún número medido todavía",
+   "cases": "286 piezas; ningún número medido todavía",
    "dates": "31 dic–1 ene",
    "sources": [
     "agents/opus-5.5-high/reports/build-three.md",
@@ -124,6 +124,11 @@
     "agents/opus-5.5-high/reports/build-free70.md",
     "agents/opus-5.5-high/reports/build-vac34.md",
     "agents/opus-5.5-high/reports/build-fallen.md",
+    "agents/opus-5.5-high/reports/build-stopfall.md",
+    "agents/opus-5.5-high/reports/build-higgslift.md",
+    "agents/opus-5.5-high/reports/build-sixsplit.md",
+    "agents/opus-5.5-high/reports/build-exactmin.md",
+    "agents/opus-5.5-high/reports/build-rest35.md",
     "notes/e6-transposition-331.md",
     "agents/opus-5.5-high/reports/build-odd3.md",
     "agents/opus-5.5-high/reports/build-nolock.md",
@@ -161,7 +166,7 @@
     "agents/opus-5.5-high/reports/build-whofirst.md"
    ],
    "reason": "Abierta: el frente de trabajo desde el 31 de diciembre. La ley 26 → 10 → 4 queda congelada como estaba, y ahora se construye.",
-   "text": "Paso 1: la primera cuerda no tiene operación extra. Paso 2: la segunda añade una de orden dos, y trae los fermiones. Paso 3: la siguiente añade una de orden tres. Aquí se mira qué trae, qué huella deja, y qué masas obliga. Todo está en la primera aproximación y con supersimetría, con un autor por resultado y sin lector. Lo mejor hasta hoy: con una familia por plano, separar el color y la fuerza débil deja un solo quark up pesado, también con la proporción de fuerzas 5/3 y también sin supercompañeras. Condición nueva para cualquier cuerda: algo tiene que dar masa al dilatón, el compañero de la gravedad, y sujetarlo. La regla del quark único se ha probado con dos masas medidas; sigue viva si el bottom nace más tarde. La regla vale ya para toda la familia pesada, con el Higgs del bottom en otro plano, y hay una regla que impide el taquión sin supercompañeras. Novedades: sin supercompañeras ya hay cuerdas sin taquión y con tres familias exactas, D17 y D18, pero sus fuerzas no se juntan, con un margen fijado antes de calcular; el freno del dilatón, una fuerza oculta y una constante, aguanta la subida a energía cero, y falta la cuerda que lo tenga; y una regla de tríos explica por qué dos partículas ocultas llegan tarde. M70 separa el tres de las familias del tres de los planos y protege al protón, pero queda descartada por una fuerza derecha que nada puede romper. Una sola división abre igual todas las piezas de diez, en D19, y sus fuerzas tampoco se juntan. La constante del freno necesita dos productos de peso distinto, y ninguna cuerda mirada la conserva. Lo último: por primera vez los choques de tres y de seis partículas de una cuerda, M65, están calculados y no sorteados, y más de la mitad de los de seis valen cero. El universo joven pide algo a la cuerda, según una estimación: un neutrino derecho ligero que rompa un poco la paridad de materia. La fase que distingue materia y antimateria no sale del primer choque de tres ni de un tercio de vuelta exacto. Y hay dos puntos de cuerdas con solo nuestras fuerzas; en uno el protón no está a salvo y en el otro sobran leptones ligeros. Y ahora hay una regla corta para esos choques: un número de la izquierda por un número de la derecha, con un triángulo por plano. Con los números verdaderos caen M65, en el grupo de campos mirado, M56 y el punto de M61. Un neutrino ligero cuesta una familia de quarks que no se mezcla, así que el universo joven queda como pregunta abierta. Una cuerda se puede cribar con cuentas que se hacen antes de buscar un equilibrio. Hay cuerdas con tres familias y una fuerza oculta sin ninguna materia: en ellas la escala de las supercompañeras no se elige, sale. Una sola línea de orden tres separa el color de la fuerza débil y deja nueve familias en tres, pero con dos quarks top iguales en este giro. La constante pequeña del freno sigue sin fuente. Las tres-branas en puntos de orden tres y 27 se apartan. Lo último: M1 pasa a la reserva con este freno. Que haya un top o dos lo decide qué partícula está sola en su clase: M71 tiene uno y M73 dos iguales, y M73 se aparta. M72 parecía cumplir las cotas del Higgs, y ya no cuenta: sus piezas de carga 1/2 y sus tripletes piden tamaños distintos a los mismos valores. Y ha aparecido una cuerda, la (29, 90, 254, 0, 445), con una fuerza que cuenta leptones y tres neutrinos derechos. Hoy ya se sabe por qué caen muchas cuerdas: lo que debe pesar mucho y lo que debe quedar ligero dependen del mismo tamaño. Por eso esa cuerda queda aparcada, con su fuerza de leptones guardada. Han salido dos maneras de evitarlo. Una ata las medias cargas a una fuerza oculta que no las dejaría salir solas; en la cuerda (10, 21, 37) tres de las cuatro fuerzas van casi juntas y el color no. La otra hace llegar las cargas sueltas en juegos de tres que mueven las tres fuerzas por igual; le falta un freno mucho mayor. Y con el giro (1, 2, 3)/6 una sola operación separa las fuerzas, deja nueve familias en tres y da un solo top. Después, seis entre dos. Con el mismo giro, una media vuelta deja seis familias en tres, un solo top y toda media carga encerrada; fallan las fuerzas. El giro deja además una regla de orden tres que guarda ligeros el Higgs y unos quarks nuevos. Con la paridad del protón hace una de orden seis, y los números cierran a mano. Falta una cuerda con cinco familias y dos contrarias. Esa cuerda ha aparecido, y la paran las fuerzas. Lo último: una sola media vuelta, con cambio de signo a los fermiones, hace cuatro trabajos. Separa las fuerzas, deja tres familias, ata la media carga y quita las supercompañeras. La cuerda es D20. Su primera corrección cuántica da a los Higgs el signo que rompe la fuerza débil, sin elegirlo. Sus fuerzas casi se juntan, pero ahí falla el quark charm, y el dilatón no está quieto. El mismo paso en (8, 5, 4) se aparta: el fallo es 5,1, no 1,28. De ahí queda una regla: los escalares nuevos llevan un signo oculto. El campo S de D20 no es de esos. Después: encender un campo no puede costar energía, y son dos condiciones, no una. Con la segunda cae el mejor punto de D20. Su gemela 9:0 pasa a ser la base, con el punto N30: las fuerzas se juntan y los dos neutrinos mayores salen del tamaño debido. Fallan el charm, el bottom y el tau, y un campo con color podía romperlo todo. Después: se ve para qué sirve el tres. La misma cuerda sin él deja 136 estados sueltos con carga en tercios; con él, ninguno: ata la carga eléctrica al color. Además 9:0 enciende sola seis campos, y por primera vez un tamaño sale sin elegirlo; pero antes del freno cae un doblete débil, y eso no es nuestro mundo. N30 deja de ser candidato: con los tamaños de verdad fallan las familias. La fuerza oculta no sujeta g. Lo último: el 2 y el 3 de 9:0 son el cubo y el cuadrado de una sola operación de orden seis, que explica las cargas enteras. Pero 9:0, dejada a su aire, se cae: un campo neutro y un doblete débil bajan sin freno, ya a nivel clásico. Por eso 9:0, D20 y sus puntos se apartan como mundos y quedan como talleres de cargas. Una regla que cuenta partículas sin masa acierta el signo de la primera corrección en 310 de 353 grupos. De 21 cuerdas, tres pasan la prueba de parejas y ninguna la prueba entera. La siguiente, 11:0, queda cerrada como vacío propio: enciende primero un trío con color. Lo último: hay cuerdas que no se caen, cuatro de 34, porque los campos que hunden la energía nacen solo en los sectores impares y no siempre atraen demasiado. Pero no caer no basta: lo primero que se enciende no puede llevar color, y en 10:19 el campo que rompe la fuerza de la derecha rompe también el color. Por otro camino, esa misma fuerza iguala el top y el bottom. Las dos razones piden una cuerda sin ella, y hay 26 guardadas. En una, 12:0, el top queda solo y el bottom y el tau bajan tres peldaños, pero se cae. Miradas esas 26, que son 13 distintas, ninguna sirve entera: 12:1 se cierra por el color, y 13:3 y 9:20 se apartan. Después, una sola operación gira los planos ocultos y fija las cargas. En 75 cuerdas cada familia es un plano. El precio son dos planos gemelos, que dan un charm tan pesado como el top, y dos partículas con color que podrían romper el protón si no pesan bastante. Con doceavos de vuelta los tres planos giran distinto y desaparecen los gemelos: 115 cuerdas. Pero las 149 probadas tienen lejos una región de menos energía donde la electricidad se rompe; que eso importe depende de cuánto viva el vacío, y en la 73 está sin decidir. Lo último: en estas cuerdas cada escalar con color o fuerza débil tiene un fermión gemelo con los papeles cambiados. Gracias a eso el empuje del top sobre el Higgs se cancela, pero el resto no: el Higgs no está protegido. Los planos separan el Higgs de la partícula que rompería el protón. Y fallan otras cosas: en las 75 un campo con color se enciende siempre, en la 73 color y fuerza débil son intercambiables al principio, y 13:3 enciende carga eléctrica. Por eso ahora se pide al empezar que nada con color ni carga se encienda primero. Nuestra prueba de caída era demasiado dura: 4:1 y 6:1 vuelven a estar abiertas. Hoy no hay ningún candidato en esta línea. Lo último: hay ocho cuerdas de orden doce con tres planos que giran distinto y solo nuestras fuerzas a la vista, y una de ellas, N24, es la cuerda de trabajo. Lo que protegía el color en 4:1 también lo encierra, así que 4:1 se aparta. Dejar caer la cuerda y mirar después falla en cuatro y funciona en 15:2, pero no porque la caída prefiera nuestras fuerzas. La cuerda 70 enciende primero campos neutros, con masas exactas, y su color está dentro de una fuerza mayor. Después, las masas exactas dijeron que ninguna de las ocho cuerdas nuevas enciende primero campos neutros, y 15:2 y 70 se apartan. Lo último: se sabe por qué el top salía emparejado con el strange, y una de las ocho, N34, ordena bien las dos familias pesadas, en una dirección elegida por nosotros. No es un vacío, porque un escalar eléctrico queda negativo, y se guarda como modelo. En otra, N8, la primera caída deja tres familias exactas dentro de una fuerza mayor: está abierta, con el color y la fuerza débil aún juntos. Ninguna tiene el vacío resuelto. En marcha, sin conclusiones: build-sixsplit, build-stopfall y build-higgslift."
+   "text": "Paso 1: la primera cuerda no tiene operación extra. Paso 2: la segunda añade una de orden dos, y trae los fermiones. Paso 3: la siguiente añade una de orden tres. Aquí se mira qué trae, qué huella deja, y qué masas obliga. Todo está en la primera aproximación y con supersimetría, con un autor por resultado y sin lector. Lo mejor hasta hoy: con una familia por plano, separar el color y la fuerza débil deja un solo quark up pesado, también con la proporción de fuerzas 5/3 y también sin supercompañeras. Condición nueva para cualquier cuerda: algo tiene que dar masa al dilatón, el compañero de la gravedad, y sujetarlo. La regla del quark único se ha probado con dos masas medidas; sigue viva si el bottom nace más tarde. La regla vale ya para toda la familia pesada, con el Higgs del bottom en otro plano, y hay una regla que impide el taquión sin supercompañeras. Novedades: sin supercompañeras ya hay cuerdas sin taquión y con tres familias exactas, D17 y D18, pero sus fuerzas no se juntan, con un margen fijado antes de calcular; el freno del dilatón, una fuerza oculta y una constante, aguanta la subida a energía cero, y falta la cuerda que lo tenga; y una regla de tríos explica por qué dos partículas ocultas llegan tarde. M70 separa el tres de las familias del tres de los planos y protege al protón, pero queda descartada por una fuerza derecha que nada puede romper. Una sola división abre igual todas las piezas de diez, en D19, y sus fuerzas tampoco se juntan. La constante del freno necesita dos productos de peso distinto, y ninguna cuerda mirada la conserva. Lo último: por primera vez los choques de tres y de seis partículas de una cuerda, M65, están calculados y no sorteados, y más de la mitad de los de seis valen cero. El universo joven pide algo a la cuerda, según una estimación: un neutrino derecho ligero que rompa un poco la paridad de materia. La fase que distingue materia y antimateria no sale del primer choque de tres ni de un tercio de vuelta exacto. Y hay dos puntos de cuerdas con solo nuestras fuerzas; en uno el protón no está a salvo y en el otro sobran leptones ligeros. Y ahora hay una regla corta para esos choques: un número de la izquierda por un número de la derecha, con un triángulo por plano. Con los números verdaderos caen M65, en el grupo de campos mirado, M56 y el punto de M61. Un neutrino ligero cuesta una familia de quarks que no se mezcla, así que el universo joven queda como pregunta abierta. Una cuerda se puede cribar con cuentas que se hacen antes de buscar un equilibrio. Hay cuerdas con tres familias y una fuerza oculta sin ninguna materia: en ellas la escala de las supercompañeras no se elige, sale. Una sola línea de orden tres separa el color de la fuerza débil y deja nueve familias en tres, pero con dos quarks top iguales en este giro. La constante pequeña del freno sigue sin fuente. Las tres-branas en puntos de orden tres y 27 se apartan. Lo último: M1 pasa a la reserva con este freno. Que haya un top o dos lo decide qué partícula está sola en su clase: M71 tiene uno y M73 dos iguales, y M73 se aparta. M72 parecía cumplir las cotas del Higgs, y ya no cuenta: sus piezas de carga 1/2 y sus tripletes piden tamaños distintos a los mismos valores. Y ha aparecido una cuerda, la (29, 90, 254, 0, 445), con una fuerza que cuenta leptones y tres neutrinos derechos. Hoy ya se sabe por qué caen muchas cuerdas: lo que debe pesar mucho y lo que debe quedar ligero dependen del mismo tamaño. Por eso esa cuerda queda aparcada, con su fuerza de leptones guardada. Han salido dos maneras de evitarlo. Una ata las medias cargas a una fuerza oculta que no las dejaría salir solas; en la cuerda (10, 21, 37) tres de las cuatro fuerzas van casi juntas y el color no. La otra hace llegar las cargas sueltas en juegos de tres que mueven las tres fuerzas por igual; le falta un freno mucho mayor. Y con el giro (1, 2, 3)/6 una sola operación separa las fuerzas, deja nueve familias en tres y da un solo top. Después, seis entre dos. Con el mismo giro, una media vuelta deja seis familias en tres, un solo top y toda media carga encerrada; fallan las fuerzas. El giro deja además una regla de orden tres que guarda ligeros el Higgs y unos quarks nuevos. Con la paridad del protón hace una de orden seis, y los números cierran a mano. Falta una cuerda con cinco familias y dos contrarias. Esa cuerda ha aparecido, y la paran las fuerzas. Lo último: una sola media vuelta, con cambio de signo a los fermiones, hace cuatro trabajos. Separa las fuerzas, deja tres familias, ata la media carga y quita las supercompañeras. La cuerda es D20. Su primera corrección cuántica da a los Higgs el signo que rompe la fuerza débil, sin elegirlo. Sus fuerzas casi se juntan, pero ahí falla el quark charm, y el dilatón no está quieto. El mismo paso en (8, 5, 4) se aparta: el fallo es 5,1, no 1,28. De ahí queda una regla: los escalares nuevos llevan un signo oculto. El campo S de D20 no es de esos. Después: encender un campo no puede costar energía, y son dos condiciones, no una. Con la segunda cae el mejor punto de D20. Su gemela 9:0 pasa a ser la base, con el punto N30: las fuerzas se juntan y los dos neutrinos mayores salen del tamaño debido. Fallan el charm, el bottom y el tau, y un campo con color podía romperlo todo. Después: se ve para qué sirve el tres. La misma cuerda sin él deja 136 estados sueltos con carga en tercios; con él, ninguno: ata la carga eléctrica al color. Además 9:0 enciende sola seis campos, y por primera vez un tamaño sale sin elegirlo; pero antes del freno cae un doblete débil, y eso no es nuestro mundo. N30 deja de ser candidato: con los tamaños de verdad fallan las familias. La fuerza oculta no sujeta g. Lo último: el 2 y el 3 de 9:0 son el cubo y el cuadrado de una sola operación de orden seis, que explica las cargas enteras. Pero 9:0, dejada a su aire, se cae: un campo neutro y un doblete débil bajan sin freno, ya a nivel clásico. Por eso 9:0, D20 y sus puntos se apartan como mundos y quedan como talleres de cargas. Una regla que cuenta partículas sin masa acierta el signo de la primera corrección en 310 de 353 grupos. De 21 cuerdas, tres pasan la prueba de parejas y ninguna la prueba entera. La siguiente, 11:0, queda cerrada como vacío propio: enciende primero un trío con color. Lo último: hay cuerdas que no se caen, cuatro de 34, porque los campos que hunden la energía nacen solo en los sectores impares y no siempre atraen demasiado. Pero no caer no basta: lo primero que se enciende no puede llevar color, y en 10:19 el campo que rompe la fuerza de la derecha rompe también el color. Por otro camino, esa misma fuerza iguala el top y el bottom. Las dos razones piden una cuerda sin ella, y hay 26 guardadas. En una, 12:0, el top queda solo y el bottom y el tau bajan tres peldaños, pero se cae. Miradas esas 26, que son 13 distintas, ninguna sirve entera: 12:1 se cierra por el color, y 13:3 y 9:20 se apartan. Después, una sola operación gira los planos ocultos y fija las cargas. En 75 cuerdas cada familia es un plano. El precio son dos planos gemelos, que dan un charm tan pesado como el top, y dos partículas con color que podrían romper el protón si no pesan bastante. Con doceavos de vuelta los tres planos giran distinto y desaparecen los gemelos: 115 cuerdas. Pero las 149 probadas tienen lejos una región de menos energía donde la electricidad se rompe; que eso importe depende de cuánto viva el vacío, y en la 73 está sin decidir. Lo último: en estas cuerdas cada escalar con color o fuerza débil tiene un fermión gemelo con los papeles cambiados. Gracias a eso el empuje del top sobre el Higgs se cancela, pero el resto no: el Higgs no está protegido. Los planos separan el Higgs de la partícula que rompería el protón. Y fallan otras cosas: en las 75 un campo con color se enciende siempre, en la 73 color y fuerza débil son intercambiables al principio, y 13:3 enciende carga eléctrica. Por eso ahora se pide al empezar que nada con color ni carga se encienda primero. Nuestra prueba de caída era demasiado dura: 4:1 y 6:1 vuelven a estar abiertas. Hoy no hay ningún candidato en esta línea. Lo último: hay ocho cuerdas de orden doce con tres planos que giran distinto y solo nuestras fuerzas a la vista, y una de ellas, N24, es la cuerda de trabajo. Lo que protegía el color en 4:1 también lo encierra, así que 4:1 se aparta. Dejar caer la cuerda y mirar después falla en cuatro y funciona en 15:2, pero no porque la caída prefiera nuestras fuerzas. La cuerda 70 enciende primero campos neutros, con masas exactas, y su color está dentro de una fuerza mayor. Después, las masas exactas dijeron que ninguna de las ocho cuerdas nuevas enciende primero campos neutros, y 15:2 y 70 se apartan. Lo último: se sabe por qué el top salía emparejado con el strange, y una de las ocho, N34, ordena bien las dos familias pesadas, en una dirección elegida por nosotros. No es un vacío, porque un escalar eléctrico queda negativo, y se guarda como modelo. En otra, N8, la primera caída deja tres familias exactas dentro de una fuerza mayor; nada la parte, y las ocho se cierran en las lecturas probadas. Lo último: tres campos neutros cuyas cargas suman cero abren un camino que se calcula entero y que se cierra sobre sí mismo, así que la energía tiene allí un punto más bajo. En la cuerda E61 está sano, y ese punto es otra cuerda conocida. Falta todo lo demás: las otras direcciones, el acoplo y sacar el color de una fuerza mayor. En diez cuerdas el camino acaba en un taquión. De otra, E35, que se aparta, queda una idea: un Higgs ligero sería un camino de esos con pendiente cero. Ninguna tiene el vacío resuelto. En marcha, sin conclusiones: build-corner, build-readall y build-nextlattice."
   },
   {
    "id": "trasmano",
@@ -14414,10 +14419,13 @@
     "R18639",
     "agents/opus-5.5-high/reports/build-free70.md",
     "R18693",
+    "agents/opus-5.5-high/reports/build-exactmin.md",
+    "R18753",
+    "R18755",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta: quedan por calcular con masas exactas. Las miradas van perdiendo.",
-   "text": "Por la regla de contar, doce cuerdas encienden primero campos neutros, y todas tienen fuerza de la derecha. De seis con masas exactas pasa una, la 70, y se aparta porque su color está encerrado. La 42 y la 100 están sin decidir, y en la 47 va primero la fuerza débil entre lo mirado. La lista de sitios para nuestras fuerzas no era completa. Un solo autor, sin lector."
+   "text": "Por la regla de contar, doce cuerdas encienden primero campos neutros, y todas tienen fuerza de la derecha. De seis con masas exactas pasa una, la 70, y se aparta porque su color está encerrado. La 42 y la 100 están sin decidir, y en la 47 va primero la fuerza débil entre lo mirado. De las 115, en 17 hay un camino exacto con un punto más bajo sano. La lista de sitios para nuestras fuerzas no era completa. Un solo autor, sin lector."
   },
   {
    "id": "trasjuntas",
@@ -14720,10 +14728,12 @@
     "R18606",
     "agents/opus-5.5-high/reports/build-vac24.md",
     "R18692",
+    "agents/opus-5.5-high/reports/build-sixsplit.md",
+    "R18689",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: una sola operación da las dos cosas, y la lista está completa en esa red y con ese giro.",
-   "text": "Paso 1: se cambia la red por otra con bloques más pequeños. Paso 2: se recorren todas las maneras que cierran. Paso 3: quedan ocho cuerdas distintas, todas con color, fuerza débil e hipercarga, sin fuerza de la derecha y sin espejo. Con masas exactas, en ninguna van primero los campos neutros: N24 y N30 fallan por 0,0027 y N5, la peor, por 0,018. Un solo autor, sin lector."
+   "text": "Paso 1: se cambia la red por otra con bloques más pequeños. Paso 2: se recorren todas las maneras que cierran. Paso 3: quedan ocho cuerdas distintas, todas con color, fuerza débil e hipercarga, sin fuerza de la derecha y sin espejo. Con masas exactas, en ninguna van primero los campos neutros: N24 y N30 fallan por 0,0027 y N5, la peor, por 0,018. Las ocho se cierran en las lecturas probadas: N8, N5 y N6 no pueden sacar el color de su SU(6). Un solo autor, sin lector."
   },
   {
    "id": "trasn24",
@@ -14817,7 +14827,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: la caída no busca nuestras fuerzas.",
-   "text": "La idea era soltar la cuerda y buscar en lo que queda. Las cargas que sobreviven se hallan con un sistema de ecuaciones lineales. Falla en 13:3, 73, 112 y 10:4, y en 15:2 conserva una carga, aunque 15:2 se aparta después por su Higgs. Aviso: el programa que busca esas cargas puede perder soluciones sin decirlo, así que sus «no queda ninguna» se están comprobando. Que 22 y 19 sean casi iguales dice que es cuestión de suerte. Un solo autor, sin lector."
+   "text": "La idea era soltar la cuerda y buscar en lo que queda. Las cargas que sobreviven se hallan con un sistema de ecuaciones lineales. Falla en 13:3, 73, 112 y 10:4, y en 15:2 conserva una carga, aunque 15:2 se aparta después por su Higgs. Una duda que teníamos está resuelta: el programa perdía soluciones en una versión anterior al arreglo del redondeo. Con la actual se han repetido los «no queda ninguna» y siguen en pie. Que 22 y 19 sean casi iguales dice que es cuestión de suerte. Un solo autor, sin lector."
   },
   {
    "id": "trasquince2",
@@ -14898,10 +14908,12 @@
     "agents/opus-5.5-high/reports/build-free70.md",
     "R18693",
     "R18710",
+    "agents/opus-5.5-high/reports/build-stopfall.md",
+    "R18721",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Apartada: el color está a salvo porque está encerrado.",
-   "text": "Solo tres campos podrían romper la SU(6), y los tres tiran hacia el mismo lado. Para no gastar energía tendrían que equilibrarse, y no pueden. Es la misma trampa que en 4:1. De los 63 sitios de su lista con el color en una SU(6), 55 no lo dejan salir. No se ha mirado una fuerza que confine. Un solo autor, sin lector."
+   "text": "Solo tres campos podrían romper la SU(6), y los tres tiran hacia el mismo lado. Para no gastar energía tendrían que equilibrarse, y no pueden. Es la misma trampa que en 4:1. De los 63 sitios de su lista con el color en una SU(6), 55 no lo dejan salir. Además, al caer encendería campos con fuerza débil. No se ha mirado una fuerza que confine. Un solo autor, sin lector."
   },
   {
    "id": "trassitios35",
@@ -14981,6 +14993,8 @@
     "R18740",
     "agents/opus-5.5-high/reports/build-exact24.md",
     "R18606",
+    "agents/opus-5.5-high/reports/build-stopfall.md",
+    "R18720",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Apartada como vacío; se guarda como modelo del orden de las familias.",
@@ -15016,16 +15030,18 @@
     "agents/opus-5.5-high/reports/build-vac34.md",
     "R18711",
     "R18741",
+    "agents/opus-5.5-high/reports/build-higgslift.md",
+    "R18727",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: una parte de la masa se compensa sola y la otra no.",
-   "text": "Paso 1: la masa al cuadrado de un escalar suma cuatro piezas. Paso 2: una, la traza de las cargas, la absorben los campos que se encienden. Paso 3: las otras tres no, así que su suma debe ser positiva para el gemelo de cada fermión ligero. Supone un punto en reposo y esas cargas rotas; es un argumento, no una prueba. Un solo autor, sin lector."
+   "text": "Paso 1: la masa al cuadrado de un escalar suma cuatro piezas. Paso 2: una, la traza de las cargas, la absorben los campos que se encienden. Paso 3: las otras tres no, así que su suma debe ser positiva para el gemelo de cada fermión ligero. Supone un punto en reposo y esas cargas rotas; es un argumento, no una prueba. De 203 cuerdas la cumplen 17, lo que daría el azar o menos. Un solo autor, sin lector."
   },
   {
    "id": "trasn8",
    "parent": "trasochotres",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "La cuerda N8",
    "cases": "tres familias exactas dentro de una SU(6); 456 fermiones y 676 escalares sin ninguna carga fraccionaria",
@@ -15036,16 +15052,24 @@
     "R18608",
     "R18609",
     "R18680",
+    "agents/opus-5.5-high/reports/build-sixsplit.md",
+    "R18683",
+    "R18684",
+    "R18686",
+    "R18689",
+    "R18735",
+    "agents/opus-5.5-high/reports/build-stopfall.md",
+    "R18719",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta, con otra lectura: nuestras fuerzas dentro de una SU(6) que llamábamos oculta.",
-   "text": "Paso 1: el primer grupo que se enciende rompe el color donde lo habíamos puesto. Paso 2: deja entera otra fuerza, SU(6), y dentro hay tres familias netas con la hipercarga de siempre. Paso 3: el precio es que color y fuerza débil siguen juntos, y los campos que la rompen la dejan en SU(5). Cuál de las fuerzas es la nuestra lo elegimos nosotros. El top en esta lectura no está mirado. Lo sigue build-sixsplit, sin conclusiones. Un solo autor, sin lector."
+   "reason": "Apartada: nada separa su color de la fuerza débil.",
+   "text": "Paso 1: el primer grupo que se enciende rompe el color donde lo habíamos puesto. Paso 2: deja entera otra fuerza, SU(6), y dentro hay tres familias netas con la hipercarga de siempre. Paso 3: el precio es que color y fuerza débil siguen juntos, y los campos que la rompen la dejan en SU(5). Paso 4: hay una hipercarga con la que un campo de tipo quince la partiría bien, pero los tres que hay son de la misma mano y no se equilibran. Paso 5: de 1124 cuerdas hechas añadiendo un desplazamiento, ninguna sirve. Cuál de las fuerzas es la nuestra lo elegimos nosotros. Un solo autor, sin lector."
   },
   {
    "id": "trasn56",
    "parent": "trasn8",
    "type": "class",
-   "state": "en reserva",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Las cuerdas N5 y N6",
    "cases": "la misma SU(6) con tres familias exactas; 464 y 496 fermiones, todos con carga entera",
@@ -15055,9 +15079,12 @@
     "R18606",
     "R18608",
     "R18609",
+    "agents/opus-5.5-high/reports/build-sixsplit.md",
+    "R18686",
+    "R18689",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "En reserva: iguales a N8 en lo bueno y en el precio.",
+   "reason": "Apartadas: les pasa lo mismo que a N8.",
    "text": "En N5 el escalar impar más bajo está a −0,0013, sin decidir. En N6 es positivo. Un solo autor, sin lector."
   },
   {
@@ -15094,10 +15121,263 @@
     "agents/opus-5.5-high/reports/build-fallen.md",
     "R18705",
     "R18706",
+    "agents/opus-5.5-high/reports/build-higgslift.md",
+    "R18709",
+    "R18726",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: hay una pregunta que se contesta a mano antes de calcular ninguna masa.",
-   "text": "Cuando un campo se enciende, cambia la masa de los que comparten un producto con él. En las tres cuerdas los campos neutros que caen no comparten ninguno con nuestros escalares inestables. No lo afirmamos para otras. Busca una que lo tenga build-higgslift, sin conclusiones. Un solo autor, sin lector."
+   "text": "Cuando un campo se enciende, cambia la masa de los que comparten un producto con él. En las tres cuerdas los campos neutros que caen no comparten ninguno con nuestros escalares inestables. No lo afirmamos para otras. Después se han mirado 203 cuerdas: en ninguna el mejor grupo neutro levanta todos los Higgs. Un solo autor, sin lector."
+  },
+  {
+   "id": "trascaminoexacto",
+   "parent": "trasplanodoce",
+   "type": "construction",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "Un camino calculado entero: tres campos que se compensan",
+   "cases": "nueve formas de energía; cinco sin taquión; 17 cuerdas con un solo camino neutro y sano",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-stopfall.md",
+    "R18722",
+    "R18723",
+    "R18724",
+    "agents/opus-5.5-high/reports/build-exactmin.md",
+    "R18750",
+    "R18751",
+    "R18752",
+    "R18753",
+    "R18754",
+    "R18755",
+    "R18756",
+    "R18757",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: la energía a un lazo, con todos los estados de la cuerda, tiene un punto más bajo en ese camino.",
+   "text": "Paso 1: se encienden a la vez tres campos neutros cuyas cargas suman cero. Paso 2: en cada punto hay una cuerda conocida, y su energía se puede sumar entera. Paso 3: el camino no llega al infinito, porque el doble de una longitud de la red triangular nunca es otra longitud suya; se cierra, y una energía finita en un espacio cerrado tiene un mínimo. Paso 4: en cuatro formas está en otra cuerda, con otra red derecha. Es el mínimo en ese camino, no en todas las direcciones, y el acoplo sigue suelto. De paso: los caminos exactos de los otros dos planos no cuestan energía. Un solo autor, sin lector."
+  },
+  {
+   "id": "trase61",
+   "parent": "trascaminoexacto",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Las cuerdas E61, E48, E49, E62, E71 y E72",
+   "cases": "energía de +0,0335 a +0,0080 en la E61; el camino es uno solo",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-exactmin.md",
+    "R18756",
+    "R18758",
+    "R18759",
+    "agents/opus-5.5-high/reports/build-rest35.md",
+    "R18772",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abiertas, con menos fuerza que antes: un punto en reposo en una dirección, y el color encerrado.",
+   "text": "Los números son de la lista de 115. Paso 1: al final del camino siguen enteras nuestras fuerzas, el candado y las tres familias, y se rompe una SU(2) oculta. Paso 2: no se sabe qué hacen allí los demás campos; en el origen, un grupo que sobrevive tiene −0,029 según la regla. Paso 3: el color está dentro de una SU(6) y, mirado en el origen, ningún grupo libre de campos neutros ordinarios la rompe. Lo sigue build-corner, sin conclusiones. Un solo autor, sin lector."
+  },
+  {
+   "id": "trasonce",
+   "parent": "trascaminoexacto",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Otras once cuerdas con el camino sano",
+   "cases": "E42, E65, E76, E79, E86; E36, E43, E45, E57, E60, E67",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-exactmin.md",
+    "R18755",
+    "R18756",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abiertas: falta mirar si su color puede salir de la fuerza mayor.",
+   "text": "Tienen un solo camino neutro y ningún taquión en él. En las cinco primeras la energía baja 0,0254 y en las otras seis 0,0078. Lo demás no está mirado aquí. Un solo autor, sin lector."
+  },
+  {
+   "id": "trasdiezmal",
+   "parent": "trascaminoexacto",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "Diez cuerdas en las que ese camino acaba en un taquión",
+   "cases": "E32, E33, E34, E35, E46, E59, E66, E74, E89 y E111, de 27",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-exactmin.md",
+    "R18755",
+    "agents/opus-5.5-high/reports/build-rest35.md",
+    "R18770",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: se ve con una lista de longitudes, antes de calcular la energía.",
+   "text": "Un taquión es la señal de que la cuerda entera es inestable. Desde ahora se mira esto antes que las masas. Un solo autor, sin lector."
+  },
+  {
+   "id": "trase35",
+   "parent": "trasdiezmal",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Las cuerdas E35, E46 y E59",
+   "cases": "ocho estados neutros encendidos y ningún reposo; un escalar eléctrico se enciende en 0,21",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-higgslift.md",
+    "R18733",
+    "R18734",
+    "agents/opus-5.5-high/reports/build-rest35.md",
+    "R18765",
+    "R18766",
+    "R18767",
+    "R18768",
+    "R18769",
+    "R18770",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartadas: caen por un valle neutro sin freno, y en él se enciende un campo con carga eléctrica.",
+   "text": "Paso 1: en el origen solo había una pareja de Higgs negativa y todo lo malo se reducía a una suma de tres masas, −0,0327. Paso 2: la caída va siempre al mismo valle, donde los productos que la frenarían valen cero. Paso 3: antes del borde de lo calculable se enciende un escalar de carga un medio. Corregido: lo primero que cae es neutro, no la fuerza débil. Buscar un reposo y no hallarlo no prueba que no exista. Un solo autor, sin lector."
+  },
+  {
+   "id": "trase74",
+   "parent": "trasdiezmal",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "La cuerda E74",
+   "cases": "quince campos elegidos levantan todo el color; queda un Higgs a −0,018",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-higgslift.md",
+    "R18725",
+    "R18728",
+    "R18729",
+    "agents/opus-5.5-high/reports/build-exactmin.md",
+    "R18755",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "En reserva: la única de 203 en la que los productos bastan, pero la cuerda prefiere otro camino.",
+   "text": "El grupo que levanta tiene −0,0127 y el que la cuerda prefiere −0,0203. Su color sigue en una SU(4). Un solo autor, sin lector."
+  },
+  {
+   "id": "tras1618",
+   "parent": "trasnoescudo",
+   "type": "model",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "La cuerda 16:18",
+   "cases": "el primer grupo es neutro, −0,060; Higgs y color juntos en +0,0012 o −0,0005",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-higgslift.md",
+    "R18730",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta, sin decidir: la masa que importa es cero dentro del error.",
+   "text": "Cae por dos campos neutros. El Higgs y un campo con color van en la misma tabla. Un solo autor, sin lector."
+  },
+  {
+   "id": "trasunlazo",
+   "parent": "trasprimero",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Que un lazo frene la caída",
+   "cases": "ocho grupos de siete cuerdas dan entre −8 y +11; harían falta unos −50",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-stopfall.md",
+    "R18715",
+    "R18716",
+    "R18717",
+    "R18718",
+    "R18719",
+    "R18720",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartado para caídas de 0,03 o más, donde se ha calculado.",
+   "text": "Paso 1: al encenderse, un campo da masa a otros; los fermiones lo empujan hacia fuera y los bosones hacia dentro. Paso 2: el empujón se cansa cuando esa masa se acerca a la de la cuerda. Paso 3: la caída viene de muchos estados ligeros, que tardan en cansarse. Falta un factor de seis o más. Un solo autor, sin lector."
+  },
+  {
+   "id": "trasterna",
+   "parent": "trastraza",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Una suma de masas que ningún reajuste cambia",
+   "cases": "cabe levantar todo lo nuestro en 49 de 80, 89 de 115 y 0 de 8 cuerdas; el azar da algo parecido",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-higgslift.md",
+    "R18707",
+    "R18708",
+    "R18731",
+    "R18732",
+    "agents/opus-5.5-high/reports/build-rest35.md",
+    "R18765",
+    "R18771",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: si las cargas de varios campos suman cero, la suma de sus masas al cuadrado solo la cambian los productos.",
+   "text": "Reajustar las cargas sube a uno y baja a otro lo mismo. La regla está deducida; los recuentos usan la regla aproximada de masas, y son una condición necesaria. En la E35 esa suma resultó ser la pendiente de otro camino exacto, uno que contiene el Higgs. Un solo autor, sin lector."
+  },
+  {
+   "id": "trashiggscero",
+   "parent": "trasterna",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "no comprobado",
+   "name": "Idea: un Higgs ligero sería un camino de pendiente cero",
+   "cases": "pendientes conocidas: de −0,027 a +0,048",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-rest35.md",
+    "R18771",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Idea sin comprobar: no hay todavía ninguna razón para que la pendiente sea cero.",
+   "text": "La pendiente toma unos pocos valores, según la forma del camino. Si uno de ellos fuera cero en el que contiene el Higgs, su ligereza no sería un ajuste. Nadie ha encontrado esa cuerda. Un solo autor, sin lector."
+  },
+  {
+   "id": "trasdosmanos",
+   "parent": "trasencierra",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Para sacar el color hacen falta campos de las dos manos",
+   "cases": "un quince y su contrario; en N8, N5 y N6 solo hay de una mano",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-sixsplit.md",
+    "R18685",
+    "R18686",
+    "agents/opus-5.5-high/reports/build-rest35.md",
+    "R18772",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: una condición que se lee en la lista de partículas, sin calcular masas.",
+   "text": "Un campo encendido empuja la fuerza grande hacia un lado. Para que haya equilibrio, otro tiene que empujar hacia el contrario. Es la razón de que fallen 4:1, 70 y N8, y la primera pregunta para la cuerda siguiente. Un solo autor, sin lector."
+  },
+  {
+   "id": "trasotrared",
+   "parent": "trasochotres",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Añadir un desplazamiento es cambiar de red",
+   "cases": "1124 cuerdas; 232 limpias; 175 con el mismo espectro que la de partida",
+   "dates": "1 ene",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-sixsplit.md",
+    "R18687",
+    "R18688",
+    "R18689",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: una segunda operación de ese tipo es la misma operación única en otra red izquierda.",
+   "text": "Vale para un desplazamiento del lado izquierdo que conmuta con la operación. Por eso muchas veces se vuelve a la misma cuerda. Ninguna de las 1124 da nuestras tres fuerzas con tres familias. En vez de añadir operaciones, se cambia de red: lo mira build-nextlattice, sin conclusiones. Un solo autor, sin lector."
   },
   {
    "id": "hetero",
@@ -38708,8 +38988,8 @@
   },
   {
    "a": "trasn8",
-   "b": "trasencierra",
-   "label": "color y débil aún encerrados"
+   "b": "trasdosmanos",
+   "label": "es lo que falla"
   },
   {
    "a": "trasnoescudo",
@@ -38720,6 +39000,41 @@
    "a": "trasnoescudo",
    "b": "trasmirar2",
    "label": "tampoco aquí"
+  },
+  {
+   "a": "trase61",
+   "b": "trassetenta",
+   "label": "las mismas fuerzas grandes"
+  },
+  {
+   "a": "trase61",
+   "b": "trasdosmanos",
+   "label": "es lo que falla en el origen"
+  },
+  {
+   "a": "trasterna",
+   "b": "trase35",
+   "label": "aquí se vio"
+  },
+  {
+   "a": "trascaminoexacto",
+   "b": "trashiggscero",
+   "label": "de aquí sale la idea"
+  },
+  {
+   "a": "trasdosmanos",
+   "b": "trassetenta",
+   "label": "la misma razón"
+  },
+  {
+   "a": "trasunlazo",
+   "b": "trasn8",
+   "label": "cae sin freno"
+  },
+  {
+   "a": "trasterna",
+   "b": "trascaminoexacto",
+   "label": "es una pendiente"
   }
  ]
 }

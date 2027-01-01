@@ -13949,3 +13949,103 @@ def test_r18526_r18631_integration_123() -> None:
     assert value["electric"] == value["anything"] < value["neutral"] - 0.01
     old = float(re.search(r"ANYTHING +(-[\d.]+) \(search cut\)", text["thirteen"]).group(1))
     assert value["anything"] < old
+
+
+def test_r18554_r18671_integration_124() -> None:
+    """Integration 124: eight strings with three planes and our forces, mirror law, first groups."""
+    import ast
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    text = {
+        name: (data / f"build_{name}.txt").read_text(encoding="utf-8")
+        for name in "coloursafe freeweak freeweak_strings noswap readafter".split()
+    }
+
+    # R18555: the filter, word by word, and the clean strings by number of families
+    free = text["freeweak"]
+    words = [ast.literal_eval(x) for x in re.findall(r"^word .*?(\{.*?\})", free, re.M)]
+    assert sum(w["level"] for w in words) == 338_656_374
+    assert sum(w["nor in 5, 7"] for w in words) == 98_186
+    clean = {
+        (int(n), lock): int(c)
+        for c, n, lock in re.findall(
+            r"^ +(\d+) \('clean: equal families', (\d+), 'lock', (\w+)\)", free, re.M
+        )
+    }
+    assert clean[3, "True"] == 80 and (3, "False") not in clean
+    # R18556, R18557, R18559: the 80 strings and their eight sets
+    rows = [x for x in text["freeweak_strings"].splitlines() if x and x[0] != "#"]
+    assert len(rows) == 80
+    head = text["freeweak_strings"].split("\n0 |")[0]
+    for column in ("no right-handed force yes", "k_Y 5/3 yes", "three right planes different yes"):
+        assert column in head
+    assert "swap of colour and weak by t^7 no" in head and "fingerprints 16 up to t^7 8" in free
+    # R18558, R18603: N24
+    n24 = free.split("## light Higgs")[1].split("\nSTRING 24 ")[1].split("\nSTRING ")[0]
+    assert n24.count("\n   up   Q") == 1 and "up   Q (0, 3) u (0, 1)" in n24
+    light = dict(re.findall(r"^   24 ([QudLe]) .*?(?:light )(\d+) \|", free, re.M))
+    assert light == {"Q": "3", "d": "7", "L": "8"}
+    assert all(
+        sum(ast.literal_eval(x).values()) == 3
+        for x in re.findall(r"^   24 [ue] no pairs: light Counter\((\{.*?\})\)", free, re.M)
+    )
+    # R18601: places with lock of E8 x E8 x E6
+    who = re.findall(r"^(\d+) neutral (ahead|behind|undecided) (no )?right-handed", free, re.M)
+    count = {}
+    for n, kind, no in who:
+        count[kind, bool(no)] = count.get((kind, bool(no)), 0) + int(n)
+    assert count["behind", True] == 34 and count["undecided", True] == 1
+    assert ("ahead", True) not in count and sum(count.values()) == 166
+
+    # R18632, R18633: mirror only for equal halves
+    places = re.findall(
+        r"^    (\d+) \('(\w+)', '(\w+)', '(\w+)', '.*?', '(SWAP|no swap)'\)", text["noswap"], re.M
+    )
+    halves = {("A5", "A2", "A2"), ("A7", "D3", "D3")}
+    assert all((tuple(p[1:4]) in halves) == (p[4] == "SWAP") for p in places)
+    assert sum(int(p[0]) for p in places) == 186
+    assert sum(int(p[0]) for p in places if p[4] == "SWAP") == 36
+    # R18634, R18637: string 70 passes, 81 does not
+    for name, sign in (("70:0", 1), ("81:0", -1)):
+        part = text["noswap"].split(f"\n{name} VERDICT")[1]
+        n, other = (float(re.search(rf"\n    {k} \((-[\d.]+)", part)[1]) for k in ("N", "X"))
+        assert sign * (other - n) > 0.014
+    # R18670: the high pole is the sign of a wrong mass
+    wrong = re.findall(
+        r"^42:0 +\d+ box 4 \| exact (-?[\d.]+) rule (-?[\d.]+) .*? pole 3e\+01 grid 6 12",
+        text["noswap"],
+        re.M,
+    )
+    assert len(wrong) == 8 and min(abs(float(a) - float(b)) for a, b in wrong) > 0.05
+
+    # R18663, R18665: string 1:0, units of 1 / 48 pi^2
+    table = text["coloursafe"].split("== 1:0, masses in the limit, beside the rule")[1]
+    masses = re.findall(r"^    (-?[\d.]+) (-?[\d.]+) (?:ordinary|division) (.*)$", table, re.M)
+    ours = [float(m) for m, _, what in masses if not what.startswith("no charge")]
+    miss = [float(m) - float(r) for m, r, _ in masses]
+    assert len(masses) == 45 and min(ours) > 7.4
+    assert abs(sum(miss) / 45 - 5.8) < 0.05 and abs(max(map(abs, miss)) - 18.89) < 0.01
+    # the error of the grid falls as 1 / n^2: n = 8 and 12 predict n = 9
+    limit = 0.01442 + (0.01442 - 0.01287) * 64 / (144 - 64)
+    assert abs(limit - 0.0157) < 1e-4
+    assert abs(limit - (limit - 0.01287) * 64 / 81 - 0.01346) < 2e-5
+    # R18661, R18662: 4:1 keeps its thirty roots, 1:0 goes down to the six of colour
+    chain = dict(
+        re.findall(
+            r"^(\d+:\d+) \| colour in .*? colour force left (\d+) roots", text["coloursafe"], re.M
+        )
+    )
+    assert chain["4:1"] == "30" and chain["1:0"] == "6"
+
+    # R18646: as many as with the masses dealt at random
+    fall = re.search(
+        r"looked (\d+) \| a charge after own group (\d+) .*? falls (\d+) of 56", text["readafter"]
+    )
+    assert fall is not None and fall.groups() == ("56", "22", "19")
+    # R18644, R18640: mean of the first groups from the exact masses
+    assert abs((2 * -0.1206 - 0.0628 + 0.0054) / 4 + 0.0746) < 1e-4
+    assert abs((-0.1366 - 0.0100) / 2 + 0.0733) < 1e-4
+    # R18628: each SU(2) added to the charge raises k_Y by one
+    assert [round(1 / (1 + 5 / 3 + n), 3) for n in range(4)] == [0.375, 0.273, 0.214, 0.176]

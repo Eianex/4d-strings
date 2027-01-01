@@ -1,0 +1,1174 @@
+build-point20 | outputs of scripts/build_point20.py (31 Dec 2026 - 1 Jan 2027). Indices are the fields of build_nolock for each content.
+
+== anomaly and the 48-field matrix
+content 10 {'F': 4, '~F': 1, 'Fc': 5, '~Fc': 2, '6': 7, 'H': 7, '8': 2, '28': 1, '70': 1, '622': 1} | rules 29524 | SU(4), SU(2)L, SU(2)R, SU(8) for each generator [[1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0, 0, 0, 0, 0]] equal: True
+content 9 {'F': 4, '~F': 1, 'Fc': 5, '~Fc': 2, '6': 7, 'H': 7, '8': 2, '28': 1, '70': 1, '622': 1} | rules 29524 | SU(4), SU(2)L, SU(2)R, SU(8) for each generator [[2, 0, 0, 2, 1, 2, 2, 0, 0, 2], [2, 0, 0, 2, 1, 2, 2, 0, 0, 2], [2, 0, 0, 2, 1, 2, 2, 0, 0, 2], [2, 0, 0, 2, 1, 2, 2, 0, 0, 2]] equal: True
+content 11 {'F': 4, '~F': 1, 'Fc': 5, '~Fc': 2, '6': 7, 'H': 7, '8': 2, '28': 1, '70': 1, '622': 1} | rules 29524 | SU(4), SU(2)L, SU(2)R, SU(8) for each generator [[2, 1, 2, 0, 2, 0, 0, 0, 2, 0], [2, 1, 2, 0, 2, 0, 0, 0, 2, 0], [2, 1, 2, 0, 2, 0, 0, 0, 2, 0], [2, 1, 2, 0, 2, 0, 0, 0, 2, 0]] equal: True
+  u 64 with 410 | all products (breakers, large): tree [(0, 1)] loop (0, 1) | list of build_loop20: tree [(0, 1)] loop [(0, 1)]
+  u 64 with 427 | all products (breakers, large): tree [] loop (2, 2) | list of build_loop20: tree [] loop [(2, 2)]
+  u 65 with 410 | all products (breakers, large): tree [(2, 3)] loop (2, 1) | list of build_loop20: tree [] loop [(2, 1)]
+  u 65 with 427 | all products (breakers, large): tree [(2, 3)] loop (2, 2) | list of build_loop20: tree [] loop [(2, 2)]
+  u 98 with 410 | all products (breakers, large): tree [(2, 2)] loop (2, 1) | list of build_loop20: tree [(2, 2)] loop [(2, 1)]
+  u 98 with 427 | all products (breakers, large): tree [(2, 3)] loop (2, 2) | list of build_loop20: tree [] loop [(2, 2)]
+  u 122 with 410 | all products (breakers, large): tree [(2, 2)] loop (2, 1) | list of build_loop20: tree [(2, 2)] loop [(2, 1)]
+  u 122 with 427 | all products (breakers, large): tree [(2, 3)] loop (2, 2) | list of build_loop20: tree [] loop [(2, 2)]
+  u 403 with 410 | all products (breakers, large): tree [(0, 3)] loop (0, 2) | list of build_loop20: tree [(0, 3)] loop [(0, 2)]
+  u 403 with 427 | all products (breakers, large): tree [] loop (2, 2) | list of build_loop20: tree [] loop [(2, 2)]
+   all products one-loop masses x 0.6: miss 0.73 MR 6.3e+11 {'Q': ['9e+08', '4e+14'], 'u': ['2e+05', '3e+17'], 'd': ['2e+05', '8e+05', '5e+08'], 'L': ['5e+08', '1e+11', '1e+11'], 'e': ['2e+05', '3e+17']}
+   all products tree only x 0.6: miss 0.64 MR 2.5e+11 {'Q': ['3e+11', '3e+11'], 'u': ['3e+04', '3e+17'], 'd': ['2e+04', '3e+04', '5e+04'], 'L': ['3e+04', '5e+10', '5e+10'], 'e': ['3e+04', '3e+17']}
+   list of build_loop20 one-loop masses x 0.6: miss 2.05 MR 1.0e+12 {'Q': ['2e+09', '4e+14'], 'u': ['2e+03', '3e+17'], 'd': ['4e+05', '2e+06', '8e+08'], 'L': ['8e+08', '8e+08', '8e+08'], 'e': ['2e+03', '3e+17']}
+   list of build_loop20 tree only x 0.6: miss 99.00 MR 0.0e+00 {}
+
+== points, strict chain, parts of 10 or so
+content 9 part 0 of 10 {'rules with (a)': 458, '(b) first-order top': 418, '(c1) D = 0 with something on': 409, '(c2) breakers with mirror, only our forces': 191, '(a) again with the breakers: nine masses without v': 58, 'different sets of scalars': 58} | (6,1,1) left in the last ones [(0, 38), (1, 1), (2, 2), (3, 10), (4, 5), (5, 2)] | sets of breakers 282 of sizes Counter({2: 130, 3: 114, 4: 38})
+content 9 part 1 of 10 {'rules with (a)': 458, '(b) first-order top': 417, '(c1) D = 0 with something on': 410, '(c2) breakers with mirror, only our forces': 180, '(a) again with the breakers: nine masses without v': 48, 'different sets of scalars': 48} | (6,1,1) left in the last ones [(0, 35), (2, 1), (3, 5), (4, 5), (5, 2)] | sets of breakers 239 of sizes Counter({2: 108, 3: 97, 4: 34})
+content 9 part 2 of 10 {'rules with (a)': 458, '(b) first-order top': 419, '(c1) D = 0 with something on': 414, '(c2) breakers with mirror, only our forces': 210, '(a) again with the breakers: nine masses without v': 64, 'different sets of scalars': 64} | (6,1,1) left in the last ones [(0, 41), (1, 1), (2, 3), (3, 14), (4, 5)] | sets of breakers 296 of sizes Counter({2: 138, 3: 118, 4: 40})
+content 9 part 3 of 10 {'rules with (a)': 458, '(b) first-order top': 418, '(c1) D = 0 with something on': 410, '(c2) breakers with mirror, only our forces': 206, '(a) again with the breakers: nine masses without v': 52, 'different sets of scalars': 52} | (6,1,1) left in the last ones [(0, 39), (1, 1), (2, 1), (3, 6), (4, 4), (5, 1)] | sets of breakers 265 of sizes Counter({2: 120, 3: 108, 4: 37})
+content 9 part 4 of 10 {'rules with (a)': 458, '(b) first-order top': 418, '(c1) D = 0 with something on': 413, '(c2) breakers with mirror, only our forces': 191, '(a) again with the breakers: nine masses without v': 54, 'different sets of scalars': 54} | (6,1,1) left in the last ones [(0, 39), (1, 2), (2, 2), (3, 9), (4, 1), (5, 1)] | sets of breakers 266 of sizes Counter({2: 120, 3: 108, 4: 38})
+content 9 part 5 of 10 {'rules with (a)': 458, '(b) first-order top': 416, '(c1) D = 0 with something on': 409, '(c2) breakers with mirror, only our forces': 203, '(a) again with the breakers: nine masses without v': 57, 'different sets of scalars': 57} | (6,1,1) left in the last ones [(0, 41), (2, 3), (3, 7), (4, 5), (5, 1)] | sets of breakers 294 of sizes Counter({2: 136, 3: 119, 4: 39})
+content 9 part 6 of 10 {'rules with (a)': 457, '(b) first-order top': 416, '(c1) D = 0 with something on': 409, '(c2) breakers with mirror, only our forces': 199, '(a) again with the breakers: nine masses without v': 60, 'different sets of scalars': 60} | (6,1,1) left in the last ones [(0, 40), (1, 2), (2, 4), (3, 9), (4, 5)] | sets of breakers 279 of sizes Counter({2: 126, 3: 113, 4: 40})
+content 9 part 7 of 10 {'rules with (a)': 457, '(b) first-order top': 417, '(c1) D = 0 with something on': 410, '(c2) breakers with mirror, only our forces': 183, '(a) again with the breakers: nine masses without v': 45, 'different sets of scalars': 45} | (6,1,1) left in the last ones [(0, 35), (2, 2), (3, 5), (4, 3)] | sets of breakers 238 of sizes Counter({2: 106, 3: 98, 4: 34})
+content 9 part 8 of 10 {'rules with (a)': 457, '(b) first-order top': 417, '(c1) D = 0 with something on': 409, '(c2) breakers with mirror, only our forces': 207, '(a) again with the breakers: nine masses without v': 57, 'different sets of scalars': 57} | (6,1,1) left in the last ones [(0, 38), (1, 2), (2, 4), (3, 9), (4, 3), (5, 1)] | sets of breakers 272 of sizes Counter({2: 125, 3: 110, 4: 37})
+content 9 part 9 of 10 {'rules with (a)': 457, '(b) first-order top': 415, '(c1) D = 0 with something on': 407, '(c2) breakers with mirror, only our forces': 192, '(a) again with the breakers: nine masses without v': 52, 'different sets of scalars': 52} | (6,1,1) left in the last ones [(0, 36), (1, 1), (2, 3), (3, 7), (4, 4), (5, 1)] | sets of breakers 253 of sizes Counter({2: 115, 3: 102, 4: 36})
+content 10 part 0 of 10 {'rules with (a)': 428, '(b) first-order top': 337, '(c1) D = 0 with something on': 336, '(c2) breakers with mirror, only our forces': 146, '(a) again with the breakers: nine masses without v': 55, 'different sets of scalars': 55} | (6,1,1) left in the last ones [(0, 36), (1, 4), (2, 6), (3, 5), (4, 3), (5, 1)] | sets of breakers 259 of sizes Counter({2: 121, 3: 103, 4: 35})
+content 10 part 1 of 10 {'rules with (a)': 428, '(b) first-order top': 334, '(c1) D = 0 with something on': 333, '(c2) breakers with mirror, only our forces': 154, '(a) again with the breakers: nine masses without v': 60, 'different sets of scalars': 60} | (6,1,1) left in the last ones [(0, 39), (1, 3), (2, 9), (3, 4), (4, 1), (5, 4)] | sets of breakers 267 of sizes Counter({2: 119, 3: 107, 4: 41})
+content 10 part 2 of 10 {'rules with (a)': 428, '(b) first-order top': 332, '(c1) D = 0 with something on': 332, '(c2) breakers with mirror, only our forces': 152, '(a) again with the breakers: nine masses without v': 62, 'different sets of scalars': 62} | (6,1,1) left in the last ones [(0, 37), (1, 8), (2, 4), (3, 10), (4, 2), (5, 1)] | sets of breakers 253 of sizes Counter({2: 116, 3: 99, 4: 38})
+content 10 part 3 of 10 {'rules with (a)': 428, '(b) first-order top': 328, '(c1) D = 0 with something on': 326, '(c2) breakers with mirror, only our forces': 143, '(a) again with the breakers: nine masses without v': 63, 'different sets of scalars': 63} | (6,1,1) left in the last ones [(0, 39), (1, 5), (2, 6), (3, 5), (4, 4), (5, 4)] | sets of breakers 280 of sizes Counter({2: 131, 3: 110, 4: 39})
+content 10 part 4 of 10 {'rules with (a)': 428, '(b) first-order top': 329, '(c1) D = 0 with something on': 325, '(c2) breakers with mirror, only our forces': 146, '(a) again with the breakers: nine masses without v': 66, 'different sets of scalars': 66} | (6,1,1) left in the last ones [(0, 43), (1, 7), (2, 5), (3, 4), (4, 6), (5, 1)] | sets of breakers 299 of sizes Counter({2: 140, 3: 118, 4: 41})
+content 10 part 5 of 10 {'rules with (a)': 428, '(b) first-order top': 324, '(c1) D = 0 with something on': 320, '(c2) breakers with mirror, only our forces': 141, '(a) again with the breakers: nine masses without v': 66, 'different sets of scalars': 66} | (6,1,1) left in the last ones [(0, 44), (1, 8), (2, 5), (3, 3), (4, 4), (5, 2)] | sets of breakers 298 of sizes Counter({2: 139, 3: 118, 4: 41})
+content 10 part 6 of 10 {'rules with (a)': 428, '(b) first-order top': 320, '(c1) D = 0 with something on': 316, '(c2) breakers with mirror, only our forces': 134, '(a) again with the breakers: nine masses without v': 66, 'different sets of scalars': 66} | (6,1,1) left in the last ones [(0, 42), (1, 9), (2, 5), (3, 4), (4, 6)] | sets of breakers 295 of sizes Counter({2: 139, 3: 116, 4: 40})
+content 10 part 7 of 10 {'rules with (a)': 428, '(b) first-order top': 318, '(c1) D = 0 with something on': 316, '(c2) breakers with mirror, only our forces': 135, '(a) again with the breakers: nine masses without v': 67, 'different sets of scalars': 67} | (6,1,1) left in the last ones [(0, 40), (1, 9), (2, 4), (3, 8), (4, 6)] | sets of breakers 277 of sizes Counter({2: 130, 3: 108, 4: 39})
+content 10 part 8 of 10 {'rules with (a)': 428, '(b) first-order top': 326, '(c1) D = 0 with something on': 322, '(c2) breakers with mirror, only our forces': 140, '(a) again with the breakers: nine masses without v': 67, 'different sets of scalars': 67} | (6,1,1) left in the last ones [(0, 44), (1, 6), (2, 2), (3, 7), (4, 7), (5, 1)] | sets of breakers 294 of sizes Counter({2: 134, 3: 117, 4: 43})
+content 10 part 9 of 10 {'rules with (a)': 427, '(b) first-order top': 332, '(c1) D = 0 with something on': 332, '(c2) breakers with mirror, only our forces': 141, '(a) again with the breakers: nine masses without v': 66, 'different sets of scalars': 66} | (6,1,1) left in the last ones [(0, 46), (1, 5), (2, 4), (3, 4), (4, 5), (5, 2)] | sets of breakers 310 of sizes Counter({2: 143, 3: 124, 4: 43})
+content 11 part 0 of 10 {'rules with (a)': 434, '(b) first-order top': 428, '(c1) D = 0 with something on': 424, '(c2) breakers with mirror, only our forces': 228, '(a) again with the breakers: nine masses without v': 67, 'different sets of scalars': 67} | (6,1,1) left in the last ones [(0, 51), (1, 3), (2, 9), (4, 4)] | sets of breakers 328 of sizes Counter({2: 142, 3: 135, 4: 51})
+content 11 part 1 of 10 {'rules with (a)': 434, '(b) first-order top': 428, '(c1) D = 0 with something on': 422, '(c2) breakers with mirror, only our forces': 200, '(a) again with the breakers: nine masses without v': 59, 'different sets of scalars': 59} | (6,1,1) left in the last ones [(0, 45), (2, 7), (4, 7)] | sets of breakers 309 of sizes Counter({2: 137, 3: 127, 4: 45})
+content 11 part 2 of 10 {'rules with (a)': 434, '(b) first-order top': 430, '(c1) D = 0 with something on': 428, '(c2) breakers with mirror, only our forces': 230, '(a) again with the breakers: nine masses without v': 57, 'different sets of scalars': 57} | (6,1,1) left in the last ones [(0, 39), (1, 2), (2, 11), (4, 5)] | sets of breakers 286 of sizes Counter({2: 131, 3: 116, 4: 39})
+content 11 part 3 of 10 {'rules with (a)': 433, '(b) first-order top': 427, '(c1) D = 0 with something on': 423, '(c2) breakers with mirror, only our forces': 225, '(a) again with the breakers: nine masses without v': 46, 'different sets of scalars': 46} | (6,1,1) left in the last ones [(0, 34), (1, 3), (2, 4), (4, 5)] | sets of breakers 235 of sizes Counter({2: 104, 3: 97, 4: 34})
+content 11 part 4 of 10 {'rules with (a)': 433, '(b) first-order top': 428, '(c1) D = 0 with something on': 424, '(c2) breakers with mirror, only our forces': 206, '(a) again with the breakers: nine masses without v': 51, 'different sets of scalars': 51} | (6,1,1) left in the last ones [(0, 41), (2, 4), (4, 6)] | sets of breakers 272 of sizes Counter({2: 118, 3: 113, 4: 41})
+content 11 part 5 of 10 {'rules with (a)': 433, '(b) first-order top': 428, '(c1) D = 0 with something on': 425, '(c2) breakers with mirror, only our forces': 204, '(a) again with the breakers: nine masses without v': 57, 'different sets of scalars': 57} | (6,1,1) left in the last ones [(0, 45), (2, 4), (4, 8)] | sets of breakers 292 of sizes Counter({2: 126, 3: 121, 4: 45})
+content 11 part 6 of 10 {'rules with (a)': 433, '(b) first-order top': 430, '(c1) D = 0 with something on': 428, '(c2) breakers with mirror, only our forces': 202, '(a) again with the breakers: nine masses without v': 51, 'different sets of scalars': 51} | (6,1,1) left in the last ones [(0, 45), (2, 4), (4, 2)] | sets of breakers 291 of sizes Counter({3: 124, 2: 122, 4: 45})
+content 11 part 7 of 10 {'rules with (a)': 433, '(b) first-order top': 428, '(c1) D = 0 with something on': 425, '(c2) breakers with mirror, only our forces': 213, '(a) again with the breakers: nine masses without v': 53, 'different sets of scalars': 53} | (6,1,1) left in the last ones [(0, 34), (1, 4), (2, 10), (4, 5)] | sets of breakers 227 of sizes Counter({2: 103, 3: 90, 4: 34})
+content 11 part 8 of 10 {'rules with (a)': 433, '(b) first-order top': 427, '(c1) D = 0 with something on': 423, '(c2) breakers with mirror, only our forces': 223, '(a) again with the breakers: nine masses without v': 45, 'different sets of scalars': 45} | (6,1,1) left in the last ones [(0, 29), (1, 3), (2, 11), (4, 2)] | sets of breakers 199 of sizes Counter({2: 91, 3: 79, 4: 29})
+content 11 part 9 of 10 {'rules with (a)': 433, '(b) first-order top': 425, '(c1) D = 0 with something on': 422, '(c2) breakers with mirror, only our forces': 208, '(a) again with the breakers: nine masses without v': 64, 'different sets of scalars': 64} | (6,1,1) left in the last ones [(0, 45), (1, 3), (2, 8), (4, 8)] | sets of breakers 309 of sizes Counter({2: 138, 3: 126, 4: 45})
+done
+
+== sieve at x = 1 by number of (6,1,1) left
+content 9
+  (6,1,1) left 0 sets 2483 sets of large 1 | best (4.84, '8e+11', 0.0023, 20, (11, 101, 451, 655)) | misses [(4.84, 2483)] none allowed: 0
+  (6,1,1) left 1 sets 10 sets of large 1 | best (99.0, '0e+00', 0, 35, (11, 451)) | misses [(99.0, 10)] none allowed: 10
+  (6,1,1) left 2 sets 25 sets of large 1 | best (3.3, '2e+14', 0.0023, 43, (11, 451)) | misses [(3.3, 3), (4.92, 9), (99.0, 13)] none allowed: 13
+  (6,1,1) left 3 sets 117 sets of large 1 | best (0.35, '2e+12', 0.0023, 37, (11, 451)) | misses [(0.35, 18), (4.58, 12), (6.5, 6), (99.0, 81)] none allowed: 81
+  (6,1,1) left 4 sets 40 sets of large 1 | best (4.26, '6e+12', 0.0023, 38, (11, 451)) | misses [(4.26, 9), (4.46, 6), (99.0, 25)] none allowed: 25
+  (6,1,1) left 5 sets 9 sets of large 1 | best (0.92, '5e+12', 0.0023, 39, (11, 451)) | misses [(0.92, 3), (4.46, 6)] none allowed: 0
+content 10
+  (6,1,1) left 0 sets 2588 sets of large 1 | best (5.02, '8e+11', 0.0023, 30, (548, 615, 653, 667)) | misses [(5.02, 2534), (11.37, 16), (15.17, 20), (99.0, 18)] none allowed: 18
+  (6,1,1) left 1 sets 64 sets of large 1 | best (99.0, '0e+00', 0, 37, (548, 667)) | misses [(99.0, 64)] none allowed: 64
+  (6,1,1) left 2 sets 50 sets of large 1 | best (5.03, '6e+12', 1.0, 33, (548, 615, 653, 667)) | misses [(5.03, 6), (99.0, 44)] none allowed: 44
+  (6,1,1) left 3 sets 70 sets of large 1 | best (6.61, '6e+12', 1.0, 37, (548, 615, 653, 667)) | misses [(6.61, 20), (99.0, 50)] none allowed: 50
+  (6,1,1) left 4 sets 44 sets of large 1 | best (4.44, '6e+12', 0.0023, 40, (548, 667)) | misses [(4.44, 16), (99.0, 28)] none allowed: 28
+  (6,1,1) left 5 sets 16 sets of large 1 | best (4.57, '6e+12', 1.0, 33, (548, 667)) | misses [(4.57, 16)] none allowed: 0
+content 11
+  (6,1,1) left 0 sets 2606 sets of large 1 | best (4.47, '3e+11', 0.0023, 30, (88, 89, 604, 727)) | misses [(4.47, 2606)] none allowed: 0
+  (6,1,1) left 1 sets 18 sets of large 1 | best (99.0, '0e+00', 0, 35, (604, 727)) | misses [(99.0, 18)] none allowed: 18
+  (6,1,1) left 2 sets 72 sets of large 1 | best (2.86, '1e+14', 0.0023, 34, (88, 727)) | misses [(2.86, 20), (5.33, 8), (99.0, 44)] none allowed: 44
+  (6,1,1) left 4 sets 52 sets of large 1 | best (0.41, '1e+14', 0.0023, 32, (88, 727)) | misses [(0.41, 20), (3.88, 16), (4.87, 16)] none allowed: 0
+
+== best without new light quarks, exact
+content 10 sets 2570 of large 410
+large 56 sum 22735 small (548, 667) | first sieve 5.02
+    x 1.0: miss 5.53 MR 1.3e+12 1/alpha [51.1, 40.0, 40.1] d ['5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17']
+    x 0.6: miss 5.49 MR 1.3e+12 1/alpha [49.1, 38.2, 38.2] d ['6e+16', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '3e+17']
+large 56 sum 22735 small (615, 667) | first sieve 5.02
+    x 1.0: miss 5.53 MR 1.3e+12 1/alpha [51.1, 40.0, 40.1] d ['5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17']
+    x 0.6: miss 5.49 MR 1.3e+12 1/alpha [49.1, 38.2, 38.2] d ['6e+16', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '3e+17']
+large 56 sum 22735 small (653, 667) | first sieve 5.02
+    x 1.0: miss 5.53 MR 1.3e+12 1/alpha [51.1, 40.0, 40.1] d ['5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17']
+    x 0.6: miss 5.49 MR 1.3e+12 1/alpha [49.1, 38.2, 38.2] d ['6e+16', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '3e+17']
+content 9 sets 2483 of large 382
+large 46 sum 23085 small (11, 451) | first sieve 4.84
+    x 1.0: miss 5.40 MR 1.3e+12 1/alpha [50.8, 40.1, 40.0] d ['5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17']
+    x 0.6: miss 5.46 MR 1.3e+12 1/alpha [48.7, 37.8, 37.9] d ['6e+16', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '3e+17']
+large 46 sum 23085 small (101, 451) | first sieve 4.84
+    x 1.0: miss 5.40 MR 1.3e+12 1/alpha [50.8, 40.1, 40.0] d ['5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17']
+    x 0.6: miss 5.46 MR 1.3e+12 1/alpha [48.7, 37.8, 37.9] d ['6e+16', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17', '3e+17']
+
+== second, weaker condition on families
+content 11 part 0 of 2 {'rules': 14762, 'two families matched': 14517, 'top': 14517, 'forces, first sieve': 1072, 'D = 0': 1042, 'breakers, only our forces': 311, "(a') with the breakers": 24} | sets 24
+content 11 part 1 of 2 {'rules': 14762, 'two families matched': 14521, 'top': 14521, 'forces, first sieve': 1088, 'D = 0': 1048, 'breakers, only our forces': 290, "(a') with the breakers": 36} | sets 36
+content 10 part 0 of 2 {'rules': 14762, 'two families matched': 14516, 'top': 14516, 'forces, first sieve': 966, 'D = 0': 960, 'breakers, only our forces': 324, "(a') with the breakers": 48} | sets 78
+content 10 part 1 of 2 {'rules': 14762, 'two families matched': 14522, 'top': 14522, 'forces, first sieve': 951, 'D = 0': 941, 'breakers, only our forces': 326, "(a') with the breakers": 44} | sets 78
+content 9 part 0 of 2 {'rules': 14762, 'two families matched': 14522, 'top': 14522, 'forces, first sieve': 940, 'D = 0': 907, 'breakers, only our forces': 291, "(a') with the breakers": 26} | sets 38
+content 9 part 1 of 2 {'rules': 14762, 'two families matched': 14516, 'top': 14516, 'forces, first sieve': 923, 'D = 0': 894, 'breakers, only our forces': 294, "(a') with the breakers": 32} | sets 51
+done
+
+== types left
+content 10 sets 156 types 16 to do 16
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19387 small (548, 667)
+   x 0.3: miss 2.51 MR 1.6e+13 d ['3e+03', '6e+05', '6e+05', '4e+15', '4e+15', '1e+16']
+   x 0.6: miss 0.63 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 6 of 8, worst 10^4.5 | top 0.3 | over the top: up 6e-01 2e-01 | down 5e-03 9e-04 5e-05 | lepton 5e-03 1e-03 5e-05
+        Higgs 327 alone: within a factor 10: 3 of 8, worst 10^4.1 | top 1.0 | over the top: up 2e-01 8e-02 | down 2e-03 1e-03 2e-04 | lepton 2e-03 1e-03 2e-04
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19387 small (548, 615, 667)
+   x 0.3: miss 1.75 MR 7.9e+12 d ['2e+03', '7e+04', '7e+04', '4e+15', '4e+15', '1e+16']
+   x 0.6: miss 0.65 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 373 alone: within a factor 10: 5 of 8, worst 10^3.3 | top 1.0 | over the top: up 5e-01 1e-02 | down 1e-03 1e-03 3e-05 | lepton 1e-03 1e-03 3e-05
+        Higgs 327 alone: within a factor 10: 4 of 8, worst 10^4.1 | top 0.9 | over the top: up 2e-01 7e-02 | down 2e-03 3e-04 2e-04 | lepton 2e-03 3e-04 3e-04
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18651 small (548, 667)
+   x 0.3: miss 2.41 MR 1.6e+13 d ['3e+03', '6e+05', '6e+05', '4e+15', '4e+15', '1e+16']
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 254 alone: within a factor 10: 4 of 8, worst 10^3.7 | top 0.8 | over the top: up 7e-01 3e-02 | down 1e-03 2e-04 5e-05 | lepton 1e-03 4e-04 7e-05
+        Higgs 408 alone: within a factor 10: 3 of 8, worst 10^3.5 | top 1.4 | over the top: up 3e-01 2e-02 | down 1e-03 6e-04 5e-05 | lepton 1e-03 6e-04 2e-04
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18651 small (548, 653, 667)
+   x 0.3: miss 2.41 MR 1.6e+13 d ['3e+03', '6e+05', '6e+05', '4e+15', '4e+15', '1e+16']
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 408 alone: within a factor 10: 3 of 8, worst 10^3.6 | top 1.4 | over the top: up 5e-01 2e-02 | down 9e-04 5e-04 5e-05 | lepton 1e-03 6e-04 1e-04
+        Higgs 254 alone: within a factor 10: 3 of 8, worst 10^3.9 | top 0.8 | over the top: up 5e-01 4e-02 | down 1e-03 3e-04 1e-04 | lepton 2e-03 4e-04 1e-04
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 20879 small (548, 667)
+   x 0.3: miss 1.91 MR 1.6e+13 d ['3e+03', '2e+06', '2e+06', '1e+15', '1e+15', '1e+16']
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 4 of 8, worst 10^2.4 | top 0.2 | over the top: up 8e-01 1e-03 | down 2e-03 1e-03 5e-04 | lepton 2e-03 2e-03 7e-04
+        Higgs 373 alone: within a factor 10: 3 of 8, worst 10^2.2 | top 1.4 | over the top: up 5e-01 2e-04 | down 8e-04 2e-04 6e-06 | lepton 9e-04 3e-04 6e-05
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 20879 small (548, 615, 667)
+   x 0.3: miss 1.91 MR 1.6e+13 d ['3e+03', '2e+06', '2e+06', '1e+15', '1e+15', '1e+16']
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 4 of 8, worst 10^2.1 | top 0.3 | over the top: up 4e-01 7e-04 | down 1e-03 1e-03 3e-05 | lepton 2e-03 1e-03 2e-04
+        Higgs 373 alone: within a factor 10: 4 of 8, worst 10^2.2 | top 1.6 | over the top: up 6e-01 1e-04 | down 7e-04 2e-04 3e-05 | lepton 8e-04 3e-04 3e-05
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21691 small (548, 667)
+   x 0.3: miss 2.10 MR 1.6e+13 d ['3e+03', '2e+06', '2e+06', '1e+15', '1e+15', '1e+16']
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 5 of 8, worst 10^2.1 | top 0.3 | over the top: up 5e-01 5e-04 | down 2e-03 3e-04 1e-04 | lepton 2e-03 4e-04 1e-04
+        Higgs 373 alone: within a factor 10: 4 of 8, worst 10^4.0 | top 1.2 | over the top: up 6e-01 6e-02 | down 1e-03 3e-04 4e-05 | lepton 1e-03 3e-04 4e-05
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21691 small (548, 615, 667)
+   x 0.3: miss 1.34 MR 7.9e+12 d ['2e+03', '2e+05', '2e+05', '1e+15', '1e+15', '1e+16']
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 4 of 8, worst 10^2.4 | top 0.3 | over the top: up 8e-01 4e-04 | down 2e-03 7e-04 9e-05 | lepton 2e-03 7e-04 9e-05
+        Higgs 327 alone: within a factor 10: 3 of 8, worst 10^3.8 | top 1.0 | over the top: up 2e-01 3e-02 | down 1e-03 1e-03 2e-04 | lepton 2e-03 1e-03 2e-04
+(6,1,1) left 4 first sieve 0.17 | large 38 sum 18634 small (548, 667)
+   x 0.3: miss 0.80 MR 1.6e+13 d ['3e+03', '3e+03', '2e+04', '4e+11', '4e+16', '4e+16']
+        Higgs 246 mixed: within a factor 10: 5 of 8, worst 10^5.9 | top 1.0 | over the top: up 1e-01 9e-02 | down 6e-03 8e-04 2e-11 | lepton 7e-03 2e-03 3e-06
+        Higgs 254 mixed: within a factor 10: 5 of 8, worst 10^5.9 | top 0.8 | over the top: up 2e-01 3e-02 | down 8e-03 2e-03 2e-11 | lepton 1e-02 4e-03 5e-06
+   x 0.6: miss 0.89 MR 5.0e+12 d ['9e+03', '9e+03', '9e+03', '1e+12', '2e+17', '2e+17']
+        Higgs 327 alone: within a factor 10: 4 of 8, worst 10^7.3 | top 0.1 | over the top: up 6e-01 2e-01 | down 2e-03 4e-04 7e-13 | lepton 2e-03 4e-04 1e-08
+        Higgs 246 alone: within a factor 10: 2 of 8, worst 10^7.6 | top 0.7 | over the top: up 6e-01 5e-01 | down 5e-04 3e-04 3e-13 | lepton 5e-04 3e-04 7e-09
+(6,1,1) left 4 first sieve 0.17 | large 38 sum 18634 small (548, 615, 667)
+   x 0.3: miss 1.00 MR 1.6e+13 d ['3e+03', '2e+04', '1e+05', '4e+11', '4e+16', '4e+16']
+        Higgs 254 mixed: within a factor 10: 5 of 8, worst 10^4.3 | top 0.7 | over the top: up 2e-01 1e-01 | down 5e-03 4e-04 1e-09 | lepton 1e-02 5e-03 7e-06
+        Higgs 246 mixed: within a factor 10: 4 of 8, worst 10^4.0 | top 0.5 | over the top: up 4e-01 6e-02 | down 7e-03 1e-04 7e-09 | lepton 4e-02 4e-03 3e-07
+   x 0.6: miss 0.96 MR 4.0e+12 d ['6e+03', '6e+03', '3e+04', '9e+11', '2e+17', '2e+17']
+        Higgs 327 alone: within a factor 10: 3 of 8, worst 10^6.6 | top 0.2 | over the top: up 6e-01 5e-02 | down 2e-03 1e-03 3e-12 | lepton 2e-03 1e-03 4e-08
+        Higgs 246 alone: within a factor 10: 2 of 8, worst 10^7.0 | top 0.9 | over the top: up 7e-01 1e-01 | down 4e-04 2e-04 1e-12 | lepton 4e-04 2e-04 3e-09
+(6,1,1) left 4 first sieve 0.17 | large 40 sum 19428 small (548, 667)
+   x 0.3: miss 0.70 MR 1.6e+13 d ['3e+03', '3e+03', '3e+03', '4e+11', '4e+16', '4e+16']
+        Higgs 254 mixed: within a factor 10: 2 of 8, worst 10^5.3 | top 1.0 | over the top: up 4e-04 2e-04 | down 1e-05 2e-06 8e-11 | lepton 1e-04 1e-05 1e-06
+        Higgs 246 mixed: within a factor 10: 1 of 8, worst 10^5.3 | top 0.3 | over the top: up 4e-05 7e-06 | down 5e-05 7e-06 7e-11 | lepton 3e-04 5e-05 4e-07
+   x 0.6: miss 0.89 MR 5.0e+12 d ['9e+03', '9e+03', '9e+03', '1e+12', '2e+17', '2e+17']
+        Higgs 327 mixed: within a factor 10: 5 of 8, worst 10^3.7 | top 0.4 | over the top: up 8e-04 2e-04 | down 1e-03 4e-04 3e-09 | lepton 3e-03 1e-03 4e-06
+        Higgs 254 mixed: within a factor 10: 4 of 8, worst 10^3.9 | top 0.7 | over the top: up 2e-03 1e-03 | down 7e-04 9e-05 2e-09 | lepton 2e-03 2e-04 2e-06
+(6,1,1) left 4 first sieve 0.17 | large 40 sum 19428 small (548, 615, 667)
+   x 0.3: miss 0.90 MR 1.6e+13 d ['3e+03', '3e+03', '1e+05', '4e+11', '4e+16', '4e+16']
+        Higgs 254 mixed: within a factor 10: 3 of 8, worst 10^4.8 | top 1.2 | over the top: up 4e-04 5e-05 | down 8e-06 1e-06 2e-10 | lepton 1e-02 8e-06 2e-09
+        Higgs 246 mixed: within a factor 10: 2 of 8, worst 10^3.7 | top 0.3 | over the top: up 3e-05 1e-05 | down 5e-05 2e-06 3e-09 | lepton 7e-02 3e-05 2e-08
+   x 0.6: miss 0.96 MR 4.0e+12 d ['6e+03', '6e+03', '3e+04', '9e+11', '2e+17', '2e+17']
+        Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^4.0 | top 0.3 | over the top: up 1e-03 3e-04 | down 2e-03 1e-03 1e-09 | lepton 7e-01 1e-03 8e-08
+        Higgs 246 mixed: within a factor 10: 4 of 8, worst 10^4.2 | top 0.4 | over the top: up 8e-04 3e-04 | down 2e-03 1e-04 9e-10 | lepton 6e-01 3e-04 3e-08
+(6,1,1) left 4 first sieve 0.17 | large 43 sum 21971 small (548, 667)
+   x 0.3: miss 1.54 MR 1.6e+13 d ['3e+03', '3e+03', '3e+03', '4e+11', '4e+16', '4e+16']
+   x 0.6: miss 0.22 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '5e+11', '2e+17', '2e+17']
+        Higgs 254 mixed: within a factor 10: 3 of 8, worst 10^4.6 | top 0.6 | over the top: up 4e-01 3e-01 | down 1e-01 4e-02 6e-10 | lepton 1e-01 4e-02 1e-05
+        Higgs 246 mixed: within a factor 10: 2 of 8, worst 10^4.1 | top 0.8 | over the top: up 3e-01 4e-02 | down 1e-01 6e-02 1e-09 | lepton 1e-01 6e-02 1e-05
+(6,1,1) left 4 first sieve 0.17 | large 43 sum 21971 small (548, 615, 667)
+   x 0.3: miss 1.67 MR 1.6e+13 d ['3e+03', '3e+03', '1e+05', '4e+11', '4e+16', '4e+16']
+   x 0.6: miss 0.30 MR 2.5e+12 d ['2e+03', '2e+03', '1e+04', '5e+11', '2e+17', '2e+17']
+        Higgs 327 alone: within a factor 10: 4 of 8, worst 10^7.3 | top 0.1 | over the top: up 2e-03 1e-03 | down 1e-02 4e-03 7e-13 | lepton 1e-02 3e-03 2e-08
+        Higgs 419 alone: within a factor 10: 3 of 8, worst 10^10.4 | top 0.4 | over the top: up 2e-13 2e-14 | down 7e-03 2e-03 4e-12 | lepton 2e-03 3e-08 5e-14
+(6,1,1) left 6 first sieve 0.37 | large 42 sum 21159 small (615, 667)
+   x 0.3: miss 1.85 MR 7.9e+13 d ['7e+04', '7e+04', '7e+04', '7e+04', '8e+08', '2e+10']
+   x 0.6: miss 1.71 MR 1.0e+14 d ['4e+06', '4e+06', '4e+06', '4e+06', '5e+07', '8e+10']
+(6,1,1) left 6 first sieve 0.37 | large 44 sum 23358 small (615, 667)
+   x 0.3: miss 1.85 MR 7.9e+13 d ['7e+04', '7e+04', '7e+04', '7e+04', '8e+08', '2e+10']
+   x 0.6: miss 1.71 MR 1.0e+14 d ['4e+06', '4e+06', '4e+06', '4e+06', '5e+07', '8e+10']
+content 11 sets 60 types 6 to do 6
+(6,1,1) left 4 first sieve 0.12 | large 39 sum 20582 small (88, 727)
+   x 0.3: miss 4.63 MR 1.3e+13 d ['2e+03', '8e+03', '9e+04', '7e+07', '4e+12', '4e+15']
+   x 0.6: miss 2.17 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '5e+08', '2e+12', '6e+16']
+(6,1,1) left 4 first sieve 0.12 | large 41 sum 23503 small (88, 727)
+   x 0.3: miss 5.93 MR 1.6e+13 d ['3e+03', '5e+03', '2e+04', '9e+07', '5e+12', '4e+14']
+   x 0.6: miss 3.24 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '5e+08', '2e+12', '2e+16']
+(6,1,1) left 4 first sieve 0.12 | large 45 sum 22578 small (88, 727)
+   x 0.3: miss 4.88 MR 1.3e+13 d ['2e+03', '8e+03', '9e+04', '7e+07', '4e+12', '4e+15']
+   x 0.6: miss 2.28 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '5e+08', '2e+12', '6e+16']
+(6,1,1) left 4 first sieve 0.41 | large 32 sum 18977 small (89, 727)
+   x 0.3: miss 1.06 MR 1.6e+13 d ['3e+03', '5e+03', '5e+04', '2e+05', '4e+15', '4e+16']
+   x 0.6: miss 0.06 MR 1.3e+13 d ['6e+04', '6e+04', '6e+04', '6e+04', '6e+16', '2e+17']
+        Higgs 457 alone: within a factor 10: 3 of 8, worst 10^3.7 | top 1.2 | over the top: up 3e-01 4e-08 | down 5e-04 2e-04 3e-09 | lepton 5e-04 3e-04 8e-06
+        Higgs 164 alone: within a factor 10: 2 of 8, worst 10^2.8 | top 0.5 | over the top: up 4e-01 2e-08 | down 9e-04 4e-04 2e-08 | lepton 1e-03 6e-04 3e-04
+(6,1,1) left 4 first sieve 0.41 | large 37 sum 18792 small (88, 727)
+   x 0.3: miss 1.20 MR 1.6e+13 d ['3e+03', '2e+04', '2e+05', '2e+05', '4e+15', '4e+15']
+   x 0.6: miss 0.18 MR 1.3e+13 d ['6e+04', '6e+04', '6e+04', '6e+04', '6e+16', '6e+16']
+        Higgs 456 alone: within a factor 10: 4 of 8, worst 10^2.9 | top 1.0 | over the top: up 7e-01 4e-05 | down 3e-04 7e-05 2e-08 | lepton 4e-04 3e-04 4e-05
+        Higgs 456 mixed: within a factor 10: 3 of 8, worst 10^4.3 | top 1.0 | over the top: up 7e-01 4e-05 | down 1e-01 6e-02 6e-06 | lepton 4e-01 2e-01 1e-01
+(6,1,1) left 4 first sieve 0.41 | large 46 sum 22238 small (89, 727)
+   x 0.3: miss 0.75 MR 1.6e+13 d ['3e+03', '2e+04', '2e+05', '2e+05', '4e+15', '4e+16']
+        Higgs 457 mixed: within a factor 10: 3 of 8, worst 10^3.4 | top 0.4 | over the top: up 6e-01 2e-09 | down 5e-03 4e-04 8e-09 | lepton 1e-01 3e-02 4e-03
+        Higgs 188 mixed: within a factor 10: 2 of 8, worst 10^3.6 | top 0.1 | over the top: up 2e-01 2e-09 | down 2e-02 6e-04 4e-08 | lepton 4e-01 9e-02 2e-02
+   x 0.6: miss 0.24 MR 1.6e+13 d ['9e+04', '9e+04', '9e+04', '9e+04', '6e+16', '2e+17']
+        Higgs 457 alone: within a factor 10: 3 of 8, worst 10^3.0 | top 0.9 | over the top: up 6e-01 1e-07 | down 6e-04 3e-04 1e-08 | lepton 1e-03 5e-04 3e-05
+        Higgs 188 alone: within a factor 10: 2 of 8, worst 10^2.8 | top 0.8 | over the top: up 2e-01 2e-08 | down 5e-04 2e-04 2e-08 | lepton 6e-04 4e-04 7e-05
+content 9 sets 89 types 20 to do 20
+(6,1,1) left 3 first sieve 0.35 | large 37 sum 17204 small (11, 451)
+   x 0.3: miss 3.34 MR 1.6e+13 d ['3e+03', '3e+03', '2e+05', '4e+15', '1e+16', '4e+16']
+   x 0.6: miss 1.07 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '1e+17', '2e+17']
+(6,1,1) left 3 first sieve 0.35 | large 37 sum 17204 small (11, 451, 655)
+   x 0.3: miss 3.55 MR 1.6e+13 d ['3e+03', '1e+05', '2e+05', '4e+15', '1e+16', '4e+16']
+   x 0.6: miss 1.16 MR 2.5e+12 d ['2e+03', '2e+03', '1e+04', '6e+16', '1e+17', '2e+17']
+(6,1,1) left 4 first sieve 0.35 | large 35 sum 17298 small (11, 451)
+   x 0.3: miss 3.10 MR 1.6e+13 d ['3e+03', '2e+04', '5e+04', '1e+12', '1e+15', '4e+15']
+   x 0.6: miss 1.00 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '9e+11', '4e+16', '6e+16']
+        Higgs 150 alone: within a factor 10: 3 of 8, worst 10^7.1 | top 0.2 | over the top: up 7e-01 1e-01 | down 8e-03 5e-03 1e-12 | lepton 8e-03 5e-03 3e-08
+        Higgs 246 alone: within a factor 10: 2 of 8, worst 10^7.7 | top 0.7 | over the top: up 4e-01 4e-02 | down 5e-04 3e-04 3e-13 | lepton 5e-04 3e-04 1e-09
+(6,1,1) left 4 first sieve 0.35 | large 35 sum 17298 small (11, 101, 451)
+   x 0.3: miss 2.53 MR 7.9e+12 d ['2e+03', '7e+03', '1e+06', '7e+11', '1e+15', '4e+15']
+   x 0.6: miss 1.12 MR 2.5e+12 d ['2e+03', '2e+03', '5e+04', '9e+11', '4e+16', '6e+16']
+(6,1,1) left 4 first sieve 0.35 | large 38 sum 18805 small (11, 451)
+   x 0.3: miss 2.80 MR 1.6e+13 d ['3e+03', '3e+03', '5e+04', '1e+12', '4e+15', '1e+16']
+   x 0.6: miss 0.61 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '9e+11', '6e+16', '1e+17']
+        Higgs 150 alone: within a factor 10: 4 of 8, worst 10^6.2 | top 0.1 | over the top: up 1e-02 7e-03 | down 1e-02 8e-03 8e-12 | lepton 1e-02 8e-03 5e-08
+        Higgs 150 mixed: within a factor 10: 2 of 8, worst 10^3.4 | top 0.1 | over the top: up 1e-02 8e-03 | down 5e+00 8e-01 7e-09 | lepton 5e+00 8e-01 2e-05
+(6,1,1) left 4 first sieve 0.35 | large 38 sum 18805 small (11, 101, 451)
+   x 0.3: miss 3.12 MR 1.6e+13 d ['3e+03', '5e+04', '4e+06', '1e+12', '4e+15', '1e+16']
+   x 0.6: miss 0.76 MR 2.5e+12 d ['2e+03', '2e+03', '5e+04', '9e+11', '6e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 2 of 8, worst 10^7.4 | top 0.7 | over the top: up 8e-01 2e-01 | down 4e-04 2e-04 6e-13 | lepton 4e-04 1e-04 4e-09
+        Higgs 367 alone: within a factor 10: 2 of 8, worst 10^8.1 | top 0.1 | over the top: up 3e-11 3e-13 | down 3e-02 7e-03 3e-09 | lepton 1e-02 3e-08 5e-13
+(6,1,1) left 4 first sieve 0.35 | large 39 sum 19123 small (11, 451)
+   x 0.3: miss 3.31 MR 1.6e+13 d ['3e+03', '2e+04', '2e+05', '1e+12', '4e+15', '4e+15']
+   x 0.6: miss 0.94 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '9e+11', '6e+16', '6e+16']
+        Higgs 150 alone: within a factor 10: 5 of 8, worst 10^7.2 | top 0.3 | over the top: up 4e-01 2e-01 | down 5e-03 2e-03 9e-13 | lepton 5e-03 2e-03 4e-05
+        Higgs 246 alone: within a factor 10: 2 of 8, worst 10^7.8 | top 0.7 | over the top: up 8e-01 5e-01 | down 6e-04 8e-05 2e-13 | lepton 6e-04 8e-05 1e-06
+(6,1,1) left 4 first sieve 0.35 | large 39 sum 19123 small (11, 101, 451)
+   x 0.3: miss 2.55 MR 7.9e+12 d ['2e+03', '2e+04', '1e+06', '7e+11', '4e+15', '4e+15']
+   x 0.6: miss 0.81 MR 2.5e+12 d ['2e+03', '2e+03', '5e+04', '9e+11', '6e+16', '6e+16']
+        Higgs 150 alone: within a factor 10: 4 of 8, worst 10^6.7 | top 0.3 | over the top: up 6e-01 3e-01 | down 6e-03 8e-04 3e-12 | lepton 6e-03 9e-04 2e-09
+        Higgs 246 alone: within a factor 10: 2 of 8, worst 10^7.0 | top 0.8 | over the top: up 1e+00 2e-01 | down 5e-04 3e-04 1e-12 | lepton 5e-04 3e-04 4e-10
+(6,1,1) left 4 first sieve 0.35 | large 42 sum 20944 small (11, 451)
+   x 0.3: miss 3.70 MR 1.6e+13 d ['3e+03', '9e+03', '7e+06', '1e+12', '3e+12', '1e+15']
+   x 0.6: miss 1.56 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '9e+11', '3e+15', '4e+16']
+(6,1,1) left 4 first sieve 0.35 | large 42 sum 20944 small (11, 101, 451)
+   x 0.3: miss 3.73 MR 1.6e+13 d ['3e+03', '7e+06', '1e+07', '1e+12', '3e+12', '1e+15']
+   x 0.6: miss 1.58 MR 2.5e+12 d ['2e+03', '2e+03', '8e+04', '9e+11', '3e+15', '4e+16']
+(6,1,1) left 4 first sieve 0.35 | large 45 sum 22448 small (11, 451)
+   x 0.3: miss 3.67 MR 1.6e+13 d ['3e+03', '3e+03', '5e+04', '1e+12', '1e+16', '1e+16']
+   x 0.6: miss 1.48 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '9e+11', '1e+17', '1e+17']
+(6,1,1) left 4 first sieve 0.35 | large 45 sum 22448 small (11, 101, 451)
+   x 0.3: miss 3.68 MR 1.6e+13 d ['3e+03', '5e+04', '1e+06', '1e+12', '1e+16', '1e+16']
+   x 0.6: miss 1.32 MR 2.5e+12 d ['2e+03', '2e+03', '3e+04', '9e+11', '1e+17', '1e+17']
+(6,1,1) left 4 first sieve 0.35 | large 46 sum 22972 small (11, 451)
+   x 0.3: miss 2.84 MR 1.6e+13 d ['3e+03', '3e+03', '5e+03', '1e+12', '1e+16', '1e+16']
+   x 0.6: miss 1.06 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '9e+11', '1e+17', '1e+17']
+(6,1,1) left 4 first sieve 0.35 | large 46 sum 22972 small (11, 101, 451)
+   x 0.3: miss 3.01 MR 1.6e+13 d ['3e+03', '5e+03', '1e+06', '1e+12', '1e+16', '1e+16']
+   x 0.6: miss 1.14 MR 2.5e+12 d ['2e+03', '2e+03', '3e+04', '9e+11', '1e+17', '1e+17']
+(6,1,1) left 4 first sieve 0.63 | large 35 sum 17461 small (11, 451)
+   x 0.3: miss 4.05 MR 1.6e+13 d ['3e+03', '5e+03', '2e+04', '3e+09', '5e+12', '1e+15']
+   x 0.6: miss 1.33 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '2e+09', '2e+12', '4e+16']
+(6,1,1) left 4 first sieve 0.63 | large 39 sum 16632 small (11, 451)
+   x 0.3: miss 5.14 MR 1.6e+13 d ['3e+03', '3e+03', '5e+04', '3e+09', '5e+12', '4e+15']
+   x 0.6: miss 2.50 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '2e+09', '2e+12', '6e+16']
+(6,1,1) left 4 first sieve 0.63 | large 41 sum 18089 small (11, 451)
+   x 0.3: miss 5.31 MR 1.6e+13 d ['3e+03', '3e+03', '6e+05', '3e+09', '2e+13', '4e+15']
+   x 0.6: miss 2.51 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '2e+09', '3e+12', '6e+16']
+(6,1,1) left 4 first sieve 0.63 | large 45 sum 23341 small (11, 451)
+   x 0.3: miss 4.35 MR 1.6e+13 d ['3e+03', '3e+03', '2e+06', '3e+09', '2e+13', '1e+15']
+   x 0.6: miss 1.36 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '2e+09', '3e+12', '4e+16']
+(6,1,1) left 5 first sieve 0.05 | large 35 sum 18032 small (11, 451)
+   x 0.3: miss 3.96 MR 1.6e+13 d ['3e+03', '3e+03', '3e+03', '5e+04', '3e+09', '2e+13']
+   x 0.6: miss 1.12 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '2e+03', '2e+09', '3e+12']
+(6,1,1) left 5 first sieve 0.92 | large 39 sum 20624 small (11, 451)
+   x 0.3: miss 4.04 MR 1.6e+13 d ['3e+03', '3e+03', '3e+03', '5e+04', '3e+09', '2e+13']
+   x 0.6: miss 1.53 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '2e+03', '2e+09', '3e+12']
+done
+
+== copies of the good types of 10(0)
+content 10 sets 156 types 16 to do 64
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19387 small (548, 667)
+   x 0.6: miss 0.63 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 6 of 8, worst 10^4.5 | top 0.3 | over the top: up 6e-01 2e-01 | down 5e-03 9e-04 5e-05 | lepton 5e-03 1e-03 5e-05
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19394 small (548, 667)
+   x 0.6: miss 0.63 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 5 of 8, worst 10^4.5 | top 0.2 | over the top: up 7e-01 2e-01 | down 6e-03 1e-03 8e-05 | lepton 6e-03 1e-03 8e-05
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19341 small (548, 667)
+   x 0.6: miss 0.63 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 6 of 8, worst 10^4.5 | top 0.3 | over the top: up 6e-01 2e-01 | down 5e-03 9e-04 5e-05 | lepton 5e-03 1e-03 5e-05
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19349 small (548, 667)
+   x 0.6: miss 0.63 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 5 of 8, worst 10^4.5 | top 0.2 | over the top: up 7e-01 2e-01 | down 6e-03 1e-03 8e-05 | lepton 6e-03 1e-03 8e-05
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19387 small (548, 615, 667)
+   x 0.6: miss 0.65 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 373 alone: within a factor 10: 5 of 8, worst 10^3.3 | top 1.0 | over the top: up 5e-01 1e-02 | down 1e-03 1e-03 3e-05 | lepton 1e-03 1e-03 3e-05
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19394 small (548, 615, 667)
+   x 0.6: miss 0.65 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 5 of 8, worst 10^4.6 | top 0.3 | over the top: up 8e-01 3e-01 | down 4e-03 1e-03 1e-04 | lepton 6e-03 2e-03 2e-04
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19341 small (548, 615, 667)
+   x 0.6: miss 0.65 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 373 alone: within a factor 10: 5 of 8, worst 10^3.3 | top 1.0 | over the top: up 5e-01 1e-02 | down 1e-03 1e-03 3e-05 | lepton 1e-03 1e-03 3e-05
+(6,1,1) left 3 first sieve 0.19 | large 40 sum 19349 small (548, 615, 667)
+   x 0.6: miss 0.65 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 5 of 8, worst 10^4.6 | top 0.3 | over the top: up 8e-01 3e-01 | down 4e-03 1e-03 1e-04 | lepton 6e-03 2e-03 2e-04
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18651 small (548, 667)
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 254 alone: within a factor 10: 4 of 8, worst 10^3.7 | top 0.8 | over the top: up 7e-01 3e-02 | down 1e-03 2e-04 5e-05 | lepton 1e-03 4e-04 7e-05
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18675 small (548, 667)
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 254 alone: within a factor 10: 4 of 8, worst 10^3.1 | top 0.8 | over the top: up 5e-01 8e-03 | down 2e-03 2e-04 6e-05 | lepton 2e-03 3e-04 2e-04
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18695 small (548, 667)
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 373 alone: within a factor 10: 4 of 8, worst 10^3.4 | top 1.3 | over the top: up 7e-01 2e-02 | down 1e-03 8e-04 3e-05 | lepton 1e-03 8e-04 3e-05
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18670 small (548, 667)
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 373 alone: within a factor 10: 4 of 8, worst 10^3.4 | top 1.3 | over the top: up 7e-01 2e-02 | down 1e-03 8e-04 3e-05 | lepton 1e-03 8e-04 3e-05
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18651 small (548, 653, 667)
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 408 alone: within a factor 10: 3 of 8, worst 10^3.6 | top 1.4 | over the top: up 5e-01 2e-02 | down 9e-04 5e-04 5e-05 | lepton 1e-03 6e-04 1e-04
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18675 small (548, 653, 667)
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 254 alone: within a factor 10: 4 of 8, worst 10^4.4 | top 0.8 | over the top: up 4e-01 2e-01 | down 2e-03 4e-04 1e-04 | lepton 2e-03 4e-04 1e-04
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18695 small (548, 615, 667)
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 384 alone: within a factor 10: 4 of 8, worst 10^4.2 | top 1.3 | over the top: up 5e-01 9e-02 | down 1e-03 6e-04 5e-05 | lepton 1e-03 7e-04 5e-05
+(6,1,1) left 3 first sieve 0.19 | large 41 sum 18670 small (548, 615, 667)
+   x 0.6: miss 0.59 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '6e+16', '6e+16', '1e+17']
+        Higgs 384 alone: within a factor 10: 4 of 8, worst 10^4.2 | top 1.3 | over the top: up 5e-01 9e-02 | down 1e-03 6e-04 5e-05 | lepton 1e-03 7e-04 5e-05
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 20879 small (548, 667)
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 4 of 8, worst 10^2.4 | top 0.2 | over the top: up 8e-01 1e-03 | down 2e-03 1e-03 5e-04 | lepton 2e-03 2e-03 7e-04
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 20870 small (548, 667)
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 373 alone: within a factor 10: 4 of 8, worst 10^2.3 | top 1.2 | over the top: up 7e-01 4e-05 | down 9e-04 2e-04 7e-05 | lepton 1e-03 3e-04 7e-05
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 20881 small (548, 667)
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 373 alone: within a factor 10: 4 of 8, worst 10^2.3 | top 1.2 | over the top: up 7e-01 4e-05 | down 9e-04 2e-04 7e-05 | lepton 1e-03 3e-04 7e-05
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 21204 small (548, 667)
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 408 alone: within a factor 10: 4 of 8, worst 10^2.2 | top 1.3 | over the top: up 6e-01 6e-05 | down 5e-04 1e-04 3e-06 | lepton 8e-04 2e-04 7e-05
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 20879 small (548, 615, 667)
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 4 of 8, worst 10^2.1 | top 0.3 | over the top: up 4e-01 7e-04 | down 1e-03 1e-03 3e-05 | lepton 2e-03 1e-03 2e-04
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 20870 small (548, 615, 667)
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 384 alone: within a factor 10: 5 of 8, worst 10^2.4 | top 1.0 | over the top: up 9e-01 8e-05 | down 1e-03 3e-04 3e-05 | lepton 2e-03 3e-04 5e-05
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 20881 small (548, 615, 667)
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 384 alone: within a factor 10: 5 of 8, worst 10^2.4 | top 1.0 | over the top: up 9e-01 8e-05 | down 1e-03 3e-04 3e-05 | lepton 2e-03 3e-04 5e-05
+(6,1,1) left 3 first sieve 0.19 | large 43 sum 21204 small (548, 653, 667)
+   x 0.6: miss 0.18 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 419 alone: within a factor 10: 5 of 8, worst 10^2.3 | top 1.2 | over the top: up 7e-01 3e-05 | down 9e-04 1e-04 1e-05 | lepton 1e-03 3e-04 4e-05
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21691 small (548, 667)
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 5 of 8, worst 10^2.1 | top 0.3 | over the top: up 5e-01 5e-04 | down 2e-03 3e-04 1e-04 | lepton 2e-03 4e-04 1e-04
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21699 small (548, 667)
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 4 of 8, worst 10^2.3 | top 0.3 | over the top: up 8e-01 9e-04 | down 2e-03 7e-04 1e-04 | lepton 2e-03 9e-04 1e-04
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21986 small (548, 667)
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 419 alone: within a factor 10: 4 of 8, worst 10^4.1 | top 1.3 | over the top: up 7e-01 7e-02 | down 9e-04 3e-04 3e-05 | lepton 9e-04 3e-04 3e-05
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21994 small (548, 667)
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 254 alone: within a factor 10: 4 of 8, worst 10^2.3 | top 0.3 | over the top: up 7e-01 1e-03 | down 2e-03 3e-04 1e-04 | lepton 2e-03 3e-04 1e-04
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21691 small (548, 615, 667)
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 4 of 8, worst 10^2.4 | top 0.3 | over the top: up 8e-01 4e-04 | down 2e-03 7e-04 9e-05 | lepton 2e-03 7e-04 9e-05
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21699 small (548, 615, 667)
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 246 alone: within a factor 10: 5 of 8, worst 10^2.2 | top 0.3 | over the top: up 5e-01 4e-04 | down 2e-03 4e-04 1e-04 | lepton 2e-03 1e-03 2e-04
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21986 small (548, 653, 667)
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 254 alone: within a factor 10: 4 of 8, worst 10^1.9 | top 0.3 | over the top: up 3e-01 9e-05 | down 2e-03 1e-03 1e-04 | lepton 2e-03 1e-03 1e-04
+(6,1,1) left 3 first sieve 0.19 | large 46 sum 21994 small (548, 653, 667)
+   x 0.6: miss 0.21 MR 2.5e+12 d ['2e+03', '2e+03', '4e+03', '4e+16', '4e+16', '1e+17']
+        Higgs 419 alone: within a factor 10: 4 of 8, worst 10^3.6 | top 1.6 | over the top: up 2e-01 2e-02 | down 7e-04 2e-04 3e-05 | lepton 9e-04 3e-04 3e-05
+done
+
+== named points
+10_N43 large 43 [12, 23, 25, 40, 51, 53, 96, 110, 465, 468, 470, 475, 486, 491, 494, 558, 560, 569, 573, 585, 587, 588, 589, 591, 593, 598, 599, 600, 602, 604, 609, 611, 621, 625, 626, 627, 637, 638, 649, 651, 670, 679, 681] small [548, 667]
+10_N46 large 46 [12, 25, 26, 27, 40, 53, 54, 55, 96, 111, 112, 468, 475, 486, 491, 494, 566, 568, 570, 572, 588, 589, 591, 593, 598, 599, 600, 602, 604, 609, 611, 621, 625, 626, 627, 637, 638, 649, 651, 670, 674, 675, 676, 677, 679, 681] small [548, 667]
+10_N43c large 31 [12, 23, 25, 40, 51, 53, 96, 110, 465, 468, 470, 475, 486, 491, 494, 558, 573, 585, 588, 589, 593, 602, 604, 609, 611, 621, 626, 638, 651, 670, 679] small [548, 667]
+10_N46c large 30 [12, 25, 27, 40, 53, 54, 96, 111, 468, 475, 486, 491, 494, 566, 572, 588, 591, 593, 599, 600, 604, 611, 621, 626, 637, 651, 670, 674, 677, 681] small [548, 667]
+11_E11 large 32 [48, 101, 102, 103, 104, 600, 618, 620, 622, 624, 627, 640, 641, 653, 654, 667, 681, 686, 691, 693, 699, 704, 706, 716, 729, 738, 739, 740, 742, 759, 761, 763] small [88, 727]
+11_E46 large 46 [17, 18, 19, 21, 41, 42, 43, 45, 48, 102, 103, 392, 393, 394, 396, 415, 418, 419, 422, 600, 611, 619, 623, 627, 638, 641, 644, 654, 657, 666, 680, 686, 693, 699, 706, 708, 710, 716, 729, 736, 739, 740, 743, 759, 760, 763] small [88, 727]
+
+== best N43c
+N43c x 0.5: miss 0.50 MR 4.0e+12 1/alpha [36.2, 36.7, 35.7] masses {'Q': ['3e+14', '3e+16'], 'u': ['6e+16', '2e+17'], 'd': ['2e+03', '4e+03', '4e+03', '2e+16', '2e+16', '6e+16', '1e+17', '1e+17', '2e+17'], 'L': ['1e+14', '3e+16', '2e+17', '2e+17', '2e+17', '2e+17', '3e+17', '3e+17'], 'e': ['6e+16', '2e+17']}
+     Higgs 373 alone: within a factor 10: 4 of 8, worst 10^2.1 | top 1.1 | over the top: up 4e-01 9e-05 | down 5e-04 5e-05 2e-06 | lepton 7e-04 1e-04 2e-05 | log of (here / data) [2.1, 1.2, -1.4, -0.8, -0.9, -1.5, -1.0, 0.6]
+     Higgs 384 alone: within a factor 10: 4 of 8, worst 10^2.3 | top 1.1 | over the top: up 7e-01 9e-05 | down 5e-04 6e-05 1e-05 | lepton 8e-04 1e-04 5e-05 | log of (here / data) [2.3, 1.2, -1.5, -0.7, -0.1, -1.4, -0.9, 0.9]
+     Higgs 246 alone: within a factor 10: 3 of 8, worst 10^2.3 | top 0.1 | over the top: up 7e-01 7e-04 | down 1e-03 5e-04 5e-05 | lepton 1e-03 9e-04 1e-04 | log of (here / data) [2.3, 2.1, -1.1, 0.2, 0.5, -1.2, -0.1, 1.4]
+     Higgs 327 alone: within a factor 10: 3 of 8, worst 10^2.9 | top 1.0 | over the top: up 5e-02 4e-03 | down 7e-04 1e-04 9e-06 | lepton 9e-04 5e-04 7e-05 | log of (here / data) [1.1, 2.9, -1.3, -0.3, -0.2, -1.3, -0.4, 1.1]
+
+== best N46c x 0.5
+N46c x 0.5: miss 0.66 MR 4.0e+12 1/alpha [36.5, 37.0, 35.7] masses {'Q': ['3e+14', '6e+16'], 'u': ['6e+16', '2e+17'], 'd': ['2e+03', '4e+03', '4e+03', '2e+16', '2e+16', '6e+16', '1e+17', '1e+17', '2e+17'], 'L': ['2e+16', '6e+16', '2e+17', '2e+17', '2e+17', '2e+17', '3e+17', '3e+17'], 'e': ['6e+16', '2e+17']}
+     Higgs 327 alone: within a factor 10: 4 of 8, worst 10^1.4 | top 0.9 | over the top: up 1e-04 4e-05 | down 9e-04 2e-04 2e-05 | lepton 1e-03 5e-04 7e-05 | log of (here / data) [-1.4, 0.8, -1.2, -0.1, 0.1, -1.2, -0.4, 1.1]
+     Higgs 246 alone: within a factor 10: 3 of 8, worst 10^1.9 | top 0.2 | over the top: up 3e-01 3e-04 | down 9e-04 3e-04 8e-05 | lepton 1e-03 8e-04 2e-04 | log of (here / data) [1.9, 1.6, -1.2, 0.1, 0.8, -1.2, -0.2, 1.6]
+     Higgs 373 alone: within a factor 10: 3 of 8, worst 10^3.3 | top 1.1 | over the top: up 6e-01 1e-02 | down 6e-04 7e-05 1e-05 | lepton 7e-04 1e-04 5e-05 | log of (here / data) [2.2, 3.3, -1.4, -0.6, -0.0, -1.4, -1.0, 1.0]
+     Higgs 384 alone: within a factor 10: 3 of 8, worst 10^3.4 | top 1.2 | over the top: up 5e-01 2e-02 | down 5e-04 6e-05 9e-06 | lepton 8e-04 1e-04 3e-05 | log of (here / data) [2.1, 3.4, -1.4, -0.6, -0.2, -1.4, -1.0, 0.7]
+
+== best N46c x 0.6
+N46c x 0.6: miss 0.21 MR 2.5e+12 1/alpha [37.2, 37.6, 37.2] masses {'Q': ['4e+14', '1e+17'], 'u': ['1e+17', '3e+17'], 'd': ['2e+03', '2e+03', '2e+03', '4e+16', '4e+16', '1e+17', '2e+17', '2e+17', '3e+17'], 'L': ['4e+16', '1e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'e': ['1e+17', '3e+17']}
+     Higgs 384 alone: within a factor 10: 4 of 8, worst 10^3.8 | top 1.4 | over the top: up 5e-01 3e-02 | down 9e-04 2e-04 5e-05 | lepton 1e-03 2e-04 5e-05 | log of (here / data) [2.1, 3.8, -1.2, -0.1, 0.6, -1.3, -0.7, 1.0]
+     Higgs 327 alone: within a factor 10: 3 of 8, worst 10^1.3 | top 1.1 | over the top: up 3e-04 8e-05 | down 1e-03 6e-04 1e-04 | lepton 2e-03 6e-04 1e-04 | log of (here / data) [-1.1, 1.1, -1.0, 0.3, 0.8, -1.1, -0.3, 1.3]
+     Higgs 373 alone: within a factor 10: 3 of 8, worst 10^3.7 | top 1.3 | over the top: up 6e-01 3e-02 | down 9e-04 2e-04 8e-05 | lepton 9e-04 2e-04 1e-04 | log of (here / data) [2.2, 3.7, -1.2, -0.1, 0.7, -1.3, -0.7, 1.3]
+     Higgs 246 alone: within a factor 10: 2 of 8, worst 10^1.9 | top 0.3 | over the top: up 3e-01 3e-04 | down 1e-03 1e-03 2e-04 | lepton 1e-03 1e-03 2e-04 | log of (here / data) [1.9, 1.7, -1.1, 0.5, 1.1, -1.2, -0.1, 1.6]
+
+== gauge group left and decays, N46c Higgs 327
+N46c | large 30 smallest square over largest 0.2 | (4,1,2) scalars [548, 667] their sum outside the span of the large ones 0.006460555749012331 | neutral small ones [] each outside the span []
+   U(1) left 0 | roots left 64 (ours 8, SU(8) 56) | forces of the hidden side that the large scalars break 3
+   masses with the conjugates, least number of small scalars / large scalars
+      Q [('1/0', 2), ('2/2', 2), ('1/2', 2), ('0/2', 1), ('1/5', 1), ('2/5', 1), ('0/3', 1)]
+      u [('2/1', 3), ('2/2', 3), ('2/5', 2), ('0/1', 1), ('0/2', 1)]
+      d [('3/5', 20), ('1/5', 17), ('2/5', 17), ('2/2', 13), ('2/0', 8), ('0/2', 7), ('1/1', 6), ('1/2', 5)]
+      L [('3/5', 15), ('2/2', 14), ('1/5', 14), ('2/5', 11), ('0/1', 10), ('0/3', 10), ('2/0', 8), ('1/2', 3)]
+      e [('2/1', 3), ('2/2', 3), ('2/5', 2), ('0/1', 1), ('0/2', 1)]
+N46c x 0.6 MR 2e+12 Higgs 327 seed 0: light down masses ['0.21', '0.12', '0.027'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.18, 0.02] | amplitude of (6,1,1) in the left-handed ones ['4e-06', '2e-05', '1e-06']
+      extra quark 2e+03 GeV: coupling to (light quark)(Higgs) 2e-04, life 2e-19 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 7e-05, life 2e-18 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 2e-04, life 1e-19 s
+      proton to K neutrino through SU(4): about 3e+31 years
+N46c x 0.6 MR 2e+12 Higgs 327 seed 1: light down masses ['0.23', '0.22', '0.014'] GeV | share of (6,1,1) in the right-handed ones [0.01, 0.01, 0.03] | amplitude of (6,1,1) in the left-handed ones ['6e-06', '7e-06', '7e-07']
+      extra quark 2e+03 GeV: coupling to (light quark)(Higgs) 9e-05, life 2e-18 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 1e-04, life 4e-19 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 1e-04, life 6e-19 s
+      proton to K neutrino through SU(4): about 1e+33 years
+N46c x 0.6 MR 2e+12 Higgs 327 seed 2: light down masses ['0.23', '0.17', '0.0075'] GeV | share of (6,1,1) in the right-handed ones [0.02, 0.19, 0.34] | amplitude of (6,1,1) in the left-handed ones ['4e-05', '7e-05', '4e-06']
+      extra quark 1e+03 GeV: coupling to (light quark)(Higgs) 5e-04, life 1e-19 s
+      extra quark 3e+03 GeV: coupling to (light quark)(Higgs) 3e-04, life 1e-19 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 3e-04, life 9e-20 s
+      proton to K neutrino through SU(4): about 1e+30 years
+N46c x 0.6 MR 2e+12 Higgs 327 seed 3: light down masses ['0.25', '0.16', '0.042'] GeV | share of (6,1,1) in the right-handed ones [0.04, 0.01, 0.14] | amplitude of (6,1,1) in the left-handed ones ['3e-05', '8e-06', '9e-06']
+      extra quark 1e+03 GeV: coupling to (light quark)(Higgs) 2e-04, life 6e-19 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 2e-04, life 1e-19 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 4e-05, life 3e-18 s
+      proton to K neutrino through SU(4): about 2e+32 years
+N46c x 0.6 MR 2e+12 Higgs 327 seed 4: light down masses ['0.24', '0.17', '0.006'] GeV | share of (6,1,1) in the right-handed ones [0.03, 0.02, 0.79] | amplitude of (6,1,1) in the left-handed ones ['2e-04', '4e-05', '2e-05']
+      extra quark 6e+02 GeV: coupling to (light quark)(Higgs) 5e-04, life 2e-19 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 1e-04, life 5e-19 s
+      extra quark 7e+03 GeV: coupling to (light quark)(Higgs) 1e-04, life 5e-19 s
+      proton to K neutrino through SU(4): about 2e+30 years
+N46c x 0.6 MR 2e+12 Higgs 327 seed 5: light down masses ['0.23', '0.16', '0.013'] GeV | share of (6,1,1) in the right-handed ones [0.04, 0.05, 0.92] | amplitude of (6,1,1) in the left-handed ones ['1e-04', '3e-04', '1e-04']
+      extra quark 4e+02 GeV: coupling to (light quark)(Higgs) 7e-04, life 1e-19 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 6e-04, life 2e-20 s
+      extra quark 5e+03 GeV: coupling to (light quark)(Higgs) 9e-05, life 8e-19 s
+      proton to K neutrino through SU(4): about 2e+28 years
+N46c x 0.6 MR 2e+12 Higgs 327 seed 6: light down masses ['0.29', '0.21', '0.034'] GeV | share of (6,1,1) in the right-handed ones [0.03, 0.0, 0.06] | amplitude of (6,1,1) in the left-handed ones ['2e-05', '3e-06', '3e-06']
+      extra quark 2e+03 GeV: coupling to (light quark)(Higgs) 3e-04, life 2e-19 s
+      extra quark 5e+03 GeV: coupling to (light quark)(Higgs) 7e-05, life 1e-18 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 1e-04, life 2e-19 s
+      proton to K neutrino through SU(4): about 3e+33 years
+N46c x 0.6 MR 2e+12 Higgs 327 seed 7: light down masses ['0.3', '0.072', '0.0089'] GeV | share of (6,1,1) in the right-handed ones [0.01, 0.05, 0.07] | amplitude of (6,1,1) in the left-handed ones ['5e-06', '3e-06', '5e-07']
+      extra quark 3e+03 GeV: coupling to (light quark)(Higgs) 4e-05, life 9e-18 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 3e-05, life 8e-18 s
+      extra quark 5e+03 GeV: coupling to (light quark)(Higgs) 1e-04, life 3e-19 s
+      proton to K neutrino through SU(4): about 3e+33 years
+
+== range of the nine couplings, N46c Higgs 327, 8 draws
+median [1.0e+00 3.5e-04 6.5e-05 1.5e-03 3.3e-04 1.1e-04 1.5e-03 3.3e-04 1.4e-04]
+least [1.0e+00 6.8e-05 1.1e-05 1.1e-03 1.5e-04 5.0e-06 1.3e-03 1.9e-04 1.8e-05]
+most [1.0e+00 3.9e-04 2.5e-04 2.2e-03 1.3e-03 2.0e-04 2.2e-03 1.3e-03 2.0e-04]
+up
+   212 [([], '3/5'), ([], '1/5'), ([], '1/5'), ([], '1/5'), ([], '1/5')]
+   289 [([], '2/5'), ([], '0/5'), ([], '0/5'), ([], '0/5'), ([], '2/5')]
+   303 [([], '2/5'), ([], '0/5'), ([], '0/5'), ([], '0/5'), ([], '2/5')]
+   349 [([(2, 2)], '2/5'), ([(0, 1)], '0/1'), ([(0, 1)], '0/1'), ([(0, 1)], '0/1'), ([], '2/5')]
+   387 [([], '2/5'), ([], '2/5'), ([], '2/5'), ([], '2/5'), ([], '0/5')]
+down
+   212 
+   289 
+   303 
+   349 
+   387 
+lepton
+   79 
+   95 
+   96 
+   119 
+   120 
+   291 
+   305 
+   351 
+   389 
+   435 
+   436 
+mix of 327 with conjugates {18: (1, 3), 46: (1, 3), 92: (1, 3), 93: (3, 3), 489: (1, 3), 562: (0, 3), 594: (2, 3), 605: (2, 3), 629: (0, 3), 640: (0, 3), 684: (2, 3), 692: (0, 3)}
+with fields {246: (0, 3), 254: (2, 3), 373: (0, 3), 384: (0, 3), 408: (2, 3), 419: (2, 3), 513: (1, 3), 527: (3, 3)}
+tree masses of 327 {18: [], 46: [], 92: [], 93: [], 489: [], 562: [], 594: [], 605: [], 629: [(0, 2)], 640: [(0, 2)], 684: [], 692: [(0, 2)]}
+
+== Higgs 327 with a part of the other fields
+weight 0.001 [1.0e+00 1.9e-03 8.4e-04 1.6e-03 6.2e-04 7.2e-05 1.6e-03 6.5e-04 1.1e-04]
+weight 0.01 [1.0e+00 1.8e-02 8.3e-03 1.6e-03 6.2e-04 7.3e-05 1.6e-03 6.5e-04 1.1e-04]
+weight 0.05 [1.0e+00 8.8e-02 4.1e-02 1.5e-03 6.1e-04 7.9e-05 1.6e-03 6.4e-04 1.2e-04]
+weight 0.2 [1.0e+00 3.5e-01 1.6e-01 1.5e-03 6.8e-04 7.6e-05 1.6e-03 7.4e-04 1.0e-04]
+conjugates, weight 0.001 [1.0e+00 2.8e-04 4.0e-05 2.2e-03 1.0e-03 3.2e-04 2.2e-03 1.1e-03 4.4e-04]
+conjugates, weight 0.01 [1.0e+00 2.8e-04 4.6e-05 1.7e-02 7.9e-03 1.1e-03 1.8e-02 8.7e-03 2.4e-03]
+conjugates, weight 0.03 [1.0e+00 2.8e-04 5.7e-05 5.3e-02 2.3e-02 2.7e-03 5.3e-02 2.5e-02 7.0e-03]
+
+== neutrinos, N46c and others
+N46c neutral fermions 131 paired by (breakers, loops): {np.float64(0.0): 108, np.float64(1.0): 4, np.float64(1.1): 6, np.float64(2.0): 13}
+   those that feel the right-handed force 7 | all that stay without mass before the breakers, loops included: 21
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 327: three neutrinos in eV, median 5e+00 5e-06 1e-07 | heaviest from 4e-01 to 2e+02
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 246: three neutrinos in eV, median 5e-01 3e-02 6e-08 | heaviest from 9e-02 to 1e+01
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 373: three neutrinos in eV, median 8e+00 2e+00 1e-02 | heaviest from 2e+00 to 3e+02
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 384: three neutrinos in eV, median 8e+00 2e+00 2e-02 | heaviest from 2e+00 to 4e+02
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 327+0.01*246: three neutrinos in eV, median 5e+00 3e-05 3e-06 | heaviest from 4e-01 to 2e+02
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 327+0.05*246: three neutrinos in eV, median 5e+00 5e-04 6e-05 | heaviest from 4e-01 to 2e+02
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 327+0.3*246: three neutrinos in eV, median 5e+00 2e-02 1e-03 | heaviest from 5e-01 to 2e+02
+
+== neutrinos N43c
+N43c neutral fermions 131 paired by (breakers, loops): {np.float64(0.0): 107, np.float64(1.0): 6, np.float64(2.1): 18}
+   those that feel the right-handed force 7 | all that stay without mass before the breakers, loops included: 21
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 327: three neutrinos in eV, median 2e+06 1e+04 1e+03 | heaviest from 9e+05 to 8e+06
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 246: three neutrinos in eV, median 7e+04 3e+04 7e-02 | heaviest from 1e+04 to 2e+05
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 373: three neutrinos in eV, median 4e+06 3e+05 2e-02 | heaviest from 1e+06 to 7e+06
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 384: three neutrinos in eV, median 3e+06 3e+05 5e-01 | heaviest from 2e+06 to 6e+06
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 327+0.01*246: three neutrinos in eV, median 2e+06 1e+04 9e+02 | heaviest from 9e+05 to 8e+06
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 327+0.05*246: three neutrinos in eV, median 2e+06 1e+04 6e+02 | heaviest from 9e+05 to 8e+06
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 327+0.3*246: three neutrinos in eV, median 2e+06 1e+04 2e+03 | heaviest from 1e+06 to 8e+06
+   x 0.6 MR 4.0e+12 S 1e-12 Higgs 327: three neutrinos in eV, median 8e+05 4e+03 4e+02 | heaviest from 4e+05 to 3e+06
+   x 0.6 MR 4.0e+12 S 1e-12 Higgs 246: three neutrinos in eV, median 3e+04 1e+04 9e-02 | heaviest from 6e+03 to 9e+04
+   x 0.6 MR 4.0e+12 S 1e-12 Higgs 373: three neutrinos in eV, median 2e+06 1e+05 2e-02 | heaviest from 5e+05 to 3e+06
+   x 0.6 MR 4.0e+12 S 1e-12 Higgs 384: three neutrinos in eV, median 1e+06 1e+05 4e-01 | heaviest from 8e+05 to 2e+06
+   x 0.6 MR 4.0e+12 S 1e-12 Higgs 327+0.01*246: three neutrinos in eV, median 8e+05 4e+03 3e+02 | heaviest from 4e+05 to 3e+06
+   x 0.6 MR 4.0e+12 S 1e-12 Higgs 327+0.05*246: three neutrinos in eV, median 8e+05 4e+03 2e+02 | heaviest from 4e+05 to 3e+06
+   x 0.6 MR 4.0e+12 S 1e-12 Higgs 327+0.3*246: three neutrinos in eV, median 8e+05 5e+03 8e+02 | heaviest from 4e+05 to 3e+06
+   x 0.5 MR 2.5e+12 S 1e-12 Higgs 327: three neutrinos in eV, median 2e+06 4e+03 1e+02 | heaviest from 3e+05 to 3e+07
+   x 0.5 MR 2.5e+12 S 1e-12 Higgs 246: three neutrinos in eV, median 2e+04 3e+03 4e-02 | heaviest from 4e+03 to 1e+05
+   x 0.5 MR 2.5e+12 S 1e-12 Higgs 373: three neutrinos in eV, median 1e+06 2e+05 1e-02 | heaviest from 5e+05 to 2e+07
+   x 0.5 MR 2.5e+12 S 1e-12 Higgs 384: three neutrinos in eV, median 9e+05 2e+05 4e-01 | heaviest from 6e+05 to 1e+07
+   x 0.5 MR 2.5e+12 S 1e-12 Higgs 327+0.01*246: three neutrinos in eV, median 2e+06 4e+03 1e+02 | heaviest from 3e+05 to 3e+07
+   x 0.5 MR 2.5e+12 S 1e-12 Higgs 327+0.05*246: three neutrinos in eV, median 2e+06 3e+03 6e+01 | heaviest from 3e+05 to 3e+07
+   x 0.5 MR 2.5e+12 S 1e-12 Higgs 327+0.3*246: three neutrinos in eV, median 2e+06 2e+03 1e+02 | heaviest from 3e+05 to 3e+07
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 327: three neutrinos in eV, median 6e+05 1e+03 4e+01 | heaviest from 1e+05 to 1e+07
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 246: three neutrinos in eV, median 7e+03 1e+03 4e-02 | heaviest from 2e+03 to 5e+04
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 373: three neutrinos in eV, median 5e+05 7e+04 1e-02 | heaviest from 2e+05 to 8e+06
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 384: three neutrinos in eV, median 4e+05 8e+04 2e-01 | heaviest from 2e+05 to 4e+06
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 327+0.01*246: three neutrinos in eV, median 6e+05 1e+03 4e+01 | heaviest from 1e+05 to 1e+07
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 327+0.05*246: three neutrinos in eV, median 6e+05 1e+03 2e+01 | heaviest from 1e+05 to 1e+07
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 327+0.3*246: three neutrinos in eV, median 6e+05 9e+02 6e+01 | heaviest from 1e+05 to 1e+07
+
+== neutrinos N46c x 0.5
+N46c neutral fermions 131 paired by (breakers, loops): {np.float64(0.0): 108, np.float64(1.0): 4, np.float64(1.1): 6, np.float64(2.0): 13}
+   those that feel the right-handed force 7 | all that stay without mass before the breakers, loops included: 21
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 327: three neutrinos in eV, median 2e+00 2e-06 4e-09 | heaviest from 3e-02 to 6e+01
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 246: three neutrinos in eV, median 5e-02 1e-02 1e-09 | heaviest from 7e-03 to 1e+00
+   x 0.5 MR 4.0e+12 S 1e-12 Higgs 327+0.05*246: three neutrinos in eV, median 2e+00 1e-04 5e-06 | heaviest from 4e-02 to 6e+01
+
+== neutrinos N46 (46 fields)
+N46 neutral fermions 131 paired by (breakers, loops): {np.float64(0.0): 108, np.float64(1.0): 4, np.float64(1.1): 6, np.float64(2.0): 13}
+   those that feel the right-handed force 7 | all that stay without mass before the breakers, loops included: 21
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 327: three neutrinos in eV, median 2e+00 9e-02 5e-03 | heaviest from 9e-01 to 2e+01
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 246: three neutrinos in eV, median 3e-01 2e-02 4e-09 | heaviest from 1e-01 to 2e+00
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 373: three neutrinos in eV, median 9e+00 8e-01 4e-04 | heaviest from 5e+00 to 5e+01
+   x 0.6 MR 2.5e+12 S 1e-12 Higgs 384: three neutrinos in eV, median 5e+00 1e+00 1e-02 | heaviest from 4e+00 to 5e+01
+
+== forces of N46c with the code of build-nu20
+their forces, S off 0.5 0.43 3.0e+12 [37.4, 37.5, 36.6] ['1e+03', '2e+03', '2e+03', '2e+16']
+their forces, S off 0.6 0.11 1.7e+12 [38.2, 38.1, 38.4] ['1e+03', '1e+03', '1e+03', '4e+16']
+
+== D = 0 and F = 0 inside each set
+string 10 second sets 156 different large sets 92
+0 first sieve 0.17 large 38 sum 18628 | zeros 5 | best: breaks 22 of 22, roots 64, fields 30, small (548, 667) | products inside 10
+1 first sieve 0.17 large 38 sum 18637 | zeros 5 | best: breaks 22 of 22, roots 64, fields 30, small (548, 667) | products inside 10
+2 first sieve 0.17 large 40 sum 19894 | zeros 3 | best: breaks 22 of 22, roots 64, fields 38, small (548, 667) | products inside 8
+3 first sieve 0.17 large 38 sum 18630 | zeros 5 | best: breaks 22 of 22, roots 64, fields 30, small (548, 667) | products inside 10
+4 first sieve 0.17 large 38 sum 18639 | zeros 5 | best: breaks 22 of 22, roots 64, fields 30, small (548, 667) | products inside 10
+5 first sieve 0.17 large 40 sum 19890 | zeros 3 | best: breaks 22 of 22, roots 64, fields 38, small (548, 667) | products inside 8
+6 first sieve 0.17 large 40 sum 19454 | zeros 3 | best: breaks 21 of 22, roots 66, fields 20, small (548, 615, 667) | products inside 10
+7 first sieve 0.17 large 40 sum 19456 | zeros 3 | best: breaks 21 of 22, roots 66, fields 20, small (548, 615, 667) | products inside 10
+8 first sieve 0.17 large 43 sum 21966 | zeros 8 | best: breaks 22 of 22, roots 64, fields 26, small (548, 667) | products inside 14
+9 first sieve 0.17 large 43 sum 21968 | zeros 8 | best: breaks 22 of 22, roots 64, fields 26, small (548, 667) | products inside 14
+10 first sieve 0.17 large 43 sum 21965 | zeros 8 | best: breaks 22 of 22, roots 64, fields 26, small (548, 667) | products inside 14
+11 first sieve 0.17 large 43 sum 21967 | zeros 8 | best: breaks 22 of 22, roots 64, fields 26, small (548, 667) | products inside 14
+12 first sieve 0.17 large 40 sum 19456 | zeros 2 | best: breaks 22 of 22, roots 64, fields 22, small (548, 615, 667) | products inside 10
+13 first sieve 0.17 large 40 sum 19458 | zeros 2 | best: breaks 22 of 22, roots 64, fields 22, small (548, 615, 667) | products inside 10
+14 first sieve 0.17 large 43 sum 21970 | zeros 8 | best: breaks 22 of 22, roots 64, fields 26, small (548, 667) | products inside 14
+15 first sieve 0.17 large 43 sum 21972 | zeros 7 | best: breaks 22 of 22, roots 64, fields 26, small (548, 667) | products inside 14
+16 first sieve 0.17 large 43 sum 21969 | zeros 8 | best: breaks 22 of 22, roots 64, fields 26, small (548, 667) | products inside 14
+17 first sieve 0.17 large 43 sum 21971 | zeros 7 | best: breaks 22 of 22, roots 64, fields 25, small (548, 667) | products inside 14
+18 first sieve 0.17 large 38 sum 18632 | zeros 7 | best: breaks 22 of 22, roots 64, fields 30, small (548, 667) | products inside 10
+19 first sieve 0.17 large 38 sum 18625 | zeros 4 | best: breaks 22 of 22, roots 64, fields 30, small (548, 667) | products inside 10
+20 first sieve 0.17 large 40 sum 19944 | zeros 3 | best: breaks 22 of 22, roots 64, fields 38, small (548, 667) | products inside 8
+21 first sieve 0.17 large 38 sum 18634 | zeros 7 | best: breaks 22 of 22, roots 64, fields 30, small (548, 667) | products inside 10
+22 first sieve 0.17 large 38 sum 18627 | zeros 4 | best: breaks 22 of 22, roots 64, fields 30, small (548, 667) | products inside 10
+23 first sieve 0.17 large 40 sum 19940 | zeros 3 | best: breaks 22 of 22, roots 64, fields 38, small (548, 667) | products inside 8
+24 first sieve 0.17 large 40 sum 19428 | zeros 2 | best: breaks 22 of 22, roots 64, fields 22, small (548, 615, 667) | products inside 10
+25 first sieve 0.17 large 40 sum 19430 | zeros 2 | best: breaks 22 of 22, roots 64, fields 22, small (548, 615, 667) | products inside 10
+26 first sieve 0.17 large 40 sum 19430 | zeros 2 | best: breaks 22 of 22, roots 64, fields 22, small (548, 615, 667) | products inside 10
+27 first sieve 0.17 large 40 sum 19432 | zeros 2 | best: breaks 22 of 22, roots 64, fields 22, small (548, 615, 667) | products inside 10
+28 first sieve 0.19 large 43 sum 20868 | zeros 2 | best: breaks 16 of 22, roots 68, fields 4, small (548, 615, 667) | products inside 12
+29 first sieve 0.19 large 43 sum 20879 | zeros 2 | best: breaks 16 of 22, roots 68, fields 4, small (548, 615, 667) | products inside 12
+string 10 second sets 156 different large sets 92
+30 first sieve 0.19 large 40 sum 19341 | zeros 4 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+31 first sieve 0.19 large 40 sum 19387 | zeros 4 | best: breaks 22 of 22, roots 64, fields 26, small (548, 667) | products inside 10
+32 first sieve 0.19 large 40 sum 19340 | zeros 4 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+33 first sieve 0.19 large 40 sum 19386 | zeros 3 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+34 first sieve 0.19 large 41 sum 18671 | zeros 6 | best: breaks 22 of 22, roots 64, fields 25, small (548, 667) | products inside 13
+35 first sieve 0.19 large 41 sum 18696 | zeros 3 | best: breaks 22 of 22, roots 64, fields 22, small (548, 615, 667) | products inside 13
+36 first sieve 0.19 large 46 sum 21691 | zeros 4 | best: breaks 21 of 22, roots 64, fields 30, small (548, 667) | products inside 19
+37 first sieve 0.19 large 43 sum 20870 | zeros 2 | best: breaks 16 of 22, roots 68, fields 4, small (548, 615, 667) | products inside 12
+38 first sieve 0.19 large 43 sum 20881 | zeros 2 | best: breaks 16 of 22, roots 68, fields 4, small (548, 615, 667) | products inside 12
+39 first sieve 0.19 large 40 sum 19349 | zeros 4 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+40 first sieve 0.19 large 40 sum 19395 | zeros 4 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+41 first sieve 0.19 large 40 sum 19348 | zeros 5 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+42 first sieve 0.19 large 40 sum 19394 | zeros 3 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+43 first sieve 0.19 large 41 sum 18670 | zeros 5 | best: breaks 22 of 22, roots 64, fields 25, small (548, 667) | products inside 13
+44 first sieve 0.19 large 41 sum 18695 | zeros 4 | best: breaks 22 of 22, roots 64, fields 22, small (548, 615, 667) | products inside 13
+45 first sieve 0.19 large 46 sum 21699 | zeros 3 | best: breaks 21 of 22, roots 64, fields 30, small (548, 667) | products inside 19
+46 first sieve 0.19 large 41 sum 18651 | zeros 4 | best: breaks 22 of 22, roots 64, fields 25, small (548, 667) | products inside 13
+47 first sieve 0.19 large 41 sum 18676 | zeros 5 | best: breaks 22 of 22, roots 64, fields 25, small (548, 667) | products inside 13
+48 first sieve 0.19 large 46 sum 21986 | zeros 4 | best: breaks 21 of 22, roots 64, fields 30, small (548, 667) | products inside 19
+49 first sieve 0.19 large 40 sum 19441 | zeros 4 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+50 first sieve 0.19 large 40 sum 19438 | zeros 4 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+51 first sieve 0.19 large 40 sum 19440 | zeros 4 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+52 first sieve 0.19 large 40 sum 19437 | zeros 5 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+53 first sieve 0.19 large 43 sum 21193 | zeros 2 | best: breaks 16 of 22, roots 68, fields 4, small (548, 653, 667) | products inside 12
+54 first sieve 0.19 large 43 sum 21204 | zeros 2 | best: breaks 16 of 22, roots 68, fields 4, small (548, 653, 667) | products inside 12
+55 first sieve 0.19 large 41 sum 18650 | zeros 4 | best: breaks 22 of 22, roots 64, fields 25, small (548, 667) | products inside 13
+56 first sieve 0.19 large 41 sum 18675 | zeros 5 | best: breaks 22 of 22, roots 64, fields 25, small (548, 667) | products inside 13
+57 first sieve 0.19 large 46 sum 21994 | zeros 4 | best: breaks 21 of 22, roots 64, fields 30, small (548, 667) | products inside 19
+58 first sieve 0.19 large 40 sum 19449 | zeros 4 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+59 first sieve 0.19 large 40 sum 19446 | zeros 5 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+string 10 second sets 156 different large sets 92
+60 first sieve 0.19 large 40 sum 19448 | zeros 4 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+61 first sieve 0.19 large 40 sum 19445 | zeros 5 | best: breaks 22 of 22, roots 64, fields 27, small (548, 667) | products inside 10
+62 first sieve 0.19 large 43 sum 21195 | zeros 2 | best: breaks 16 of 22, roots 68, fields 4, small (548, 653, 667) | products inside 12
+63 first sieve 0.19 large 43 sum 21206 | zeros 2 | best: breaks 16 of 22, roots 68, fields 4, small (548, 653, 667) | products inside 12
+64 first sieve 0.37 large 44 sum 20714 | zeros 6 | best: breaks 22 of 22, roots 64, fields 37, small (615, 667) | products inside 17
+65 first sieve 0.37 large 44 sum 20742 | zeros 7 | best: breaks 22 of 22, roots 64, fields 36, small (615, 667) | products inside 17
+66 first sieve 0.37 large 44 sum 20714 | zeros 5 | best: breaks 22 of 22, roots 64, fields 36, small (615, 667) | products inside 17
+67 first sieve 0.37 large 44 sum 20742 | zeros 6 | best: breaks 22 of 22, roots 64, fields 37, small (615, 667) | products inside 17
+68 first sieve 0.37 large 42 sum 21162 | zeros 4 | best: breaks 21 of 22, roots 64, fields 17, small (615, 667) | products inside 13
+69 first sieve 0.37 large 42 sum 21151 | zeros 4 | best: breaks 21 of 22, roots 64, fields 23, small (615, 667) | products inside 13
+70 first sieve 0.37 large 44 sum 22685 | zeros 2 | best: breaks 22 of 22, roots 64, fields 40, small (615, 667) | products inside 13
+71 first sieve 0.37 large 42 sum 21147 | zeros 4 | best: breaks 21 of 22, roots 64, fields 20, small (615, 667) | products inside 13
+72 first sieve 0.37 large 42 sum 21153 | zeros 4 | best: breaks 21 of 22, roots 64, fields 20, small (615, 667) | products inside 13
+73 first sieve 0.37 large 44 sum 22719 | zeros 3 | best: breaks 22 of 22, roots 64, fields 40, small (615, 667) | products inside 13
+74 first sieve 0.37 large 44 sum 23355 | zeros 7 | best: breaks 22 of 22, roots 64, fields 28, small (615, 667) | products inside 19
+75 first sieve 0.37 large 44 sum 23350 | zeros 8 | best: breaks 22 of 22, roots 64, fields 28, small (615, 667) | products inside 19
+76 first sieve 0.37 large 44 sum 23355 | zeros 5 | best: breaks 22 of 22, roots 64, fields 28, small (615, 667) | products inside 19
+77 first sieve 0.37 large 44 sum 23350 | zeros 7 | best: breaks 22 of 22, roots 64, fields 28, small (615, 667) | products inside 19
+78 first sieve 0.37 large 44 sum 20714 | zeros 5 | best: breaks 22 of 22, roots 64, fields 36, small (615, 667) | products inside 17
+79 first sieve 0.37 large 44 sum 20742 | zeros 6 | best: breaks 22 of 22, roots 64, fields 36, small (615, 667) | products inside 17
+80 first sieve 0.37 large 44 sum 20714 | zeros 6 | best: breaks 22 of 22, roots 64, fields 36, small (615, 667) | products inside 17
+81 first sieve 0.37 large 44 sum 20742 | zeros 8 | best: breaks 22 of 22, roots 64, fields 37, small (615, 667) | products inside 17
+82 first sieve 0.37 large 42 sum 21168 | zeros 4 | best: breaks 21 of 22, roots 64, fields 17, small (615, 667) | products inside 13
+83 first sieve 0.37 large 42 sum 21157 | zeros 4 | best: breaks 21 of 22, roots 64, fields 23, small (615, 667) | products inside 13
+84 first sieve 0.37 large 44 sum 22691 | zeros 2 | best: breaks 22 of 22, roots 64, fields 40, small (615, 667) | products inside 13
+85 first sieve 0.37 large 42 sum 21153 | zeros 4 | best: breaks 21 of 22, roots 64, fields 20, small (615, 667) | products inside 13
+86 first sieve 0.37 large 42 sum 21159 | zeros 4 | best: breaks 21 of 22, roots 64, fields 20, small (615, 667) | products inside 13
+87 first sieve 0.37 large 44 sum 22725 | zeros 3 | best: breaks 22 of 22, roots 64, fields 40, small (615, 667) | products inside 13
+88 first sieve 0.37 large 44 sum 23358 | zeros 7 | best: breaks 22 of 22, roots 64, fields 28, small (615, 667) | products inside 19
+89 first sieve 0.37 large 44 sum 23353 | zeros 7 | best: breaks 22 of 22, roots 64, fields 28, small (615, 667) | products inside 19
+string 11 sieve sets 20 different large sets 20
+0 first sieve 0.41 large 46 sum 22232 | zeros 3 | best: breaks 22 of 22, roots 64, fields 41, small (88, 727) | products inside 14
+1 first sieve 0.41 large 46 sum 22231 | zeros 4 | best: breaks 22 of 22, roots 64, fields 41, small (88, 727) | products inside 14
+2 first sieve 0.41 large 37 sum 18869 | zeros 7 | best: breaks 22 of 22, roots 64, fields 32, small (88, 727) | products inside 8
+3 first sieve 0.41 large 46 sum 22295 | zeros 3 | best: breaks 22 of 22, roots 64, fields 41, small (88, 727) | products inside 14
+4 first sieve 0.41 large 46 sum 22294 | zeros 4 | best: breaks 22 of 22, roots 64, fields 41, small (88, 727) | products inside 14
+5 first sieve 0.41 large 37 sum 18792 | zeros 8 | best: breaks 22 of 22, roots 64, fields 30, small (88, 727) | products inside 8
+6 first sieve 0.41 large 37 sum 18813 | zeros 8 | best: breaks 22 of 22, roots 64, fields 32, small (88, 727) | products inside 8
+7 first sieve 0.41 large 37 sum 18904 | zeros 8 | best: breaks 22 of 22, roots 64, fields 32, small (88, 727) | products inside 8
+8 first sieve 0.41 large 32 sum 18971 | zeros 1 | best: breaks 22 of 22, roots 64, fields 28, small (88, 727) | products inside 0
+9 first sieve 0.41 large 32 sum 18914 | zeros 1 | best: breaks 22 of 22, roots 64, fields 28, small (88, 727) | products inside 0
+10 first sieve 0.41 large 46 sum 22238 | zeros 5 | best: breaks 22 of 22, roots 64, fields 41, small (89, 727) | products inside 14
+11 first sieve 0.41 large 46 sum 22237 | zeros 4 | best: breaks 22 of 22, roots 64, fields 41, small (89, 727) | products inside 14
+12 first sieve 0.41 large 37 sum 18872 | zeros 7 | best: breaks 22 of 22, roots 64, fields 32, small (89, 727) | products inside 8
+13 first sieve 0.41 large 46 sum 22301 | zeros 5 | best: breaks 22 of 22, roots 64, fields 41, small (89, 727) | products inside 14
+14 first sieve 0.41 large 46 sum 22300 | zeros 3 | best: breaks 22 of 22, roots 64, fields 41, small (89, 727) | products inside 14
+15 first sieve 0.41 large 37 sum 18795 | zeros 8 | best: breaks 22 of 22, roots 64, fields 32, small (89, 727) | products inside 8
+16 first sieve 0.41 large 37 sum 18816 | zeros 8 | best: breaks 22 of 22, roots 64, fields 32, small (89, 727) | products inside 8
+17 first sieve 0.41 large 37 sum 18907 | zeros 5 | best: breaks 22 of 22, roots 64, fields 32, small (89, 727) | products inside 8
+18 first sieve 0.41 large 32 sum 18977 | zeros 1 | best: breaks 22 of 22, roots 64, fields 28, small (89, 727) | products inside 0
+19 first sieve 0.41 large 32 sum 18920 | zeros 1 | best: breaks 22 of 22, roots 64, fields 28, small (89, 727) | products inside 0
+
+== last two sets
+string 10 second sets 156 different large sets 92
+90 first sieve 0.37 large 44 sum 23358 | zeros 7 | best: breaks 22 of 22, roots 64, fields 28, small (615, 667) | products inside 19
+91 first sieve 0.37 large 44 sum 23353 | zeros 7 | best: breaks 22 of 22, roots 64, fields 28, small (615, 667) | products inside 19
+
+== forces and couplings at the clean points
+Z18625 fields 30 x 0.6 miss 0.48 MR 5.0e+12 light d ['9e+03', '9e+03', '1e+05']
+     Higgs 246 mixed: within a factor 10: 2 of 8, worst 10^5.0 | top 0.7 | up 7e-02 2e-03 | down 2e-01 1e-03 1e-10 | lepton 2e-01 2e-01 8e-07
+     Higgs 327 mixed: within a factor 10: 2 of 8, worst 10^5.3 | top 0.5 | up 3e-01 2e-01 | down 2e-01 2e-03 7e-11 | lepton 2e-01 1e-01 2e-06
+     Higgs 384 alone: within a factor 10: 2 of 8, worst 10^10.1 | top 0.5 | up 3e-13 4e-14 | down 6e-02 2e-04 3e-09 | lepton 4e-06 9e-09 9e-15
+Z18625 fields 30 x 0.45 miss 0.58 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+06']
+     Higgs 246 mixed: within a factor 10: 4 of 8, worst 10^4.9 | top 0.4 | up 7e-02 4e-03 | down 1e-01 3e-05 2e-10 | lepton 1e-01 8e-02 2e-06
+     Higgs 254 mixed: within a factor 10: 4 of 8, worst 10^6.1 | top 0.4 | up 5e-01 8e-02 | down 1e-01 7e-05 1e-11 | lepton 1e-01 3e-02 2e-06
+     Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^6.2 | top 0.4 | up 9e-02 5e-02 | down 6e-02 8e-05 9e-12 | lepton 7e-02 3e-02 2e-06
+Z18627 fields 30 x 0.6 miss 0.48 MR 5.0e+12 light d ['9e+03', '9e+03', '1e+05']
+     Higgs 246 mixed: within a factor 10: 2 of 8, worst 10^4.8 | top 0.7 | up 7e-02 4e-03 | down 2e-01 9e-04 2e-10 | lepton 2e-01 2e-01 1e-05
+     Higgs 327 mixed: within a factor 10: 2 of 8, worst 10^4.9 | top 0.5 | up 3e-01 2e-01 | down 2e-01 2e-03 2e-10 | lepton 2e-01 1e-01 1e-05
+     Higgs 254 mixed: within a factor 10: 2 of 8, worst 10^5.0 | top 0.7 | up 5e-01 2e-01 | down 3e-01 8e-04 1e-10 | lepton 3e-01 7e-02 8e-06
+Z18627 fields 30 x 0.45 miss 0.58 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+06']
+     Higgs 246 mixed: within a factor 10: 3 of 8, worst 10^4.9 | top 0.4 | up 7e-02 7e-03 | down 1e-01 2e-05 2e-10 | lepton 1e-01 8e-02 7e-06
+     Higgs 254 mixed: within a factor 10: 3 of 8, worst 10^5.4 | top 0.4 | up 5e-01 9e-02 | down 1e-01 2e-05 5e-11 | lepton 1e-01 3e-02 7e-06
+     Higgs 327 mixed: within a factor 10: 3 of 8, worst 10^5.6 | top 0.4 | up 9e-02 5e-02 | down 6e-02 2e-05 3e-11 | lepton 7e-02 3e-02 8e-06
+Z18628 fields 30 x 0.6 miss 0.48 MR 5.0e+12 light d ['9e+03', '9e+03', '1e+05']
+     Higgs 254 mixed: within a factor 10: 2 of 8, worst 10^4.8 | top 0.6 | up 7e-01 1e-03 | down 1e-01 2e-02 2e-10 | lepton 3e-01 2e-02 5e-06
+     Higgs 254 alone: within a factor 10: 2 of 8, worst 10^7.1 | top 0.6 | up 7e-01 1e-03 | down 5e-04 7e-05 1e-12 | lepton 6e-04 4e-04 1e-08
+     Higgs 327 alone: within a factor 10: 2 of 8, worst 10^7.3 | top 0.4 | up 4e-01 2e-01 | down 5e-04 8e-05 7e-13 | lepton 7e-04 4e-04 8e-09
+Z18628 fields 30 x 0.45 miss 0.58 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+06']
+     Higgs 254 mixed: within a factor 10: 4 of 8, worst 10^5.2 | top 0.3 | up 7e-01 3e-03 | down 2e-02 9e-05 1e-10 | lepton 1e-01 1e-02 6e-06
+     Higgs 246 mixed: within a factor 10: 4 of 8, worst 10^5.6 | top 0.4 | up 1e-01 4e-02 | down 9e-02 3e-05 3e-11 | lepton 1e-01 2e-02 3e-06
+     Higgs 327 mixed: within a factor 10: 3 of 8, worst 10^5.5 | top 0.3 | up 1e-01 7e-02 | down 6e-02 1e-04 5e-11 | lepton 2e-01 4e-02 5e-06
+Z18630 fields 30 x 0.6 miss 0.48 MR 5.0e+12 light d ['9e+03', '9e+03', '1e+05']
+     Higgs 254 mixed: within a factor 10: 2 of 8, worst 10^5.2 | top 0.6 | up 7e-01 3e-03 | down 1e-01 2e-02 1e-10 | lepton 3e-01 2e-02 2e-06
+     Higgs 254 alone: within a factor 10: 2 of 8, worst 10^7.6 | top 0.6 | up 7e-01 3e-03 | down 5e-04 1e-04 3e-13 | lepton 6e-04 4e-04 8e-09
+     Higgs 327 alone: within a factor 10: 2 of 8, worst 10^7.8 | top 0.5 | up 3e-01 2e-01 | down 4e-04 8e-05 2e-13 | lepton 5e-04 3e-04 9e-09
+Z18630 fields 30 x 0.45 miss 0.58 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+06']
+     Higgs 254 mixed: within a factor 10: 4 of 8, worst 10^5.0 | top 0.3 | up 7e-01 4e-03 | down 2e-02 1e-04 1e-10 | lepton 1e-01 1e-02 1e-06
+     Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^6.1 | top 0.4 | up 1e-01 5e-02 | down 5e-02 1e-04 1e-11 | lepton 2e-01 3e-02 2e-06
+     Higgs 246 mixed: within a factor 10: 4 of 8, worst 10^6.2 | top 0.4 | up 1e-01 6e-02 | down 9e-02 8e-05 9e-12 | lepton 1e-01 2e-02 1e-06
+Z18632 fields 30 x 0.6 miss 0.48 MR 5.0e+12 light d ['9e+03', '9e+03', '1e+05']
+     Higgs 246 mixed: within a factor 10: 2 of 8, worst 10^5.0 | top 0.7 | up 7e-02 2e-03 | down 2e-01 1e-03 1e-10 | lepton 2e-01 2e-01 8e-07
+     Higgs 327 mixed: within a factor 10: 2 of 8, worst 10^5.3 | top 0.5 | up 3e-01 2e-01 | down 2e-01 2e-03 7e-11 | lepton 2e-01 1e-01 2e-06
+     Higgs 384 alone: within a factor 10: 2 of 8, worst 10^10.1 | top 0.5 | up 3e-13 4e-14 | down 6e-02 2e-04 3e-09 | lepton 4e-06 9e-09 9e-15
+Z18632 fields 30 x 0.45 miss 0.58 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+06']
+     Higgs 246 mixed: within a factor 10: 4 of 8, worst 10^4.9 | top 0.4 | up 7e-02 4e-03 | down 1e-01 3e-05 2e-10 | lepton 1e-01 8e-02 2e-06
+     Higgs 254 mixed: within a factor 10: 4 of 8, worst 10^6.1 | top 0.4 | up 5e-01 8e-02 | down 1e-01 7e-05 1e-11 | lepton 1e-01 3e-02 2e-06
+     Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^6.2 | top 0.4 | up 9e-02 5e-02 | down 6e-02 8e-05 9e-12 | lepton 7e-02 3e-02 2e-06
+Z18634 fields 30 x 0.6 miss 0.48 MR 5.0e+12 light d ['9e+03', '9e+03', '1e+05']
+     Higgs 246 mixed: within a factor 10: 2 of 8, worst 10^4.8 | top 0.7 | up 7e-02 4e-03 | down 2e-01 9e-04 2e-10 | lepton 2e-01 2e-01 1e-05
+     Higgs 327 mixed: within a factor 10: 2 of 8, worst 10^4.9 | top 0.5 | up 3e-01 2e-01 | down 2e-01 2e-03 2e-10 | lepton 2e-01 1e-01 1e-05
+     Higgs 254 mixed: within a factor 10: 2 of 8, worst 10^5.0 | top 0.7 | up 5e-01 2e-01 | down 3e-01 8e-04 1e-10 | lepton 3e-01 7e-02 8e-06
+Z18634 fields 30 x 0.45 miss 0.58 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+06']
+     Higgs 246 mixed: within a factor 10: 3 of 8, worst 10^4.9 | top 0.4 | up 7e-02 7e-03 | down 1e-01 2e-05 2e-10 | lepton 1e-01 8e-02 7e-06
+     Higgs 254 mixed: within a factor 10: 3 of 8, worst 10^5.4 | top 0.4 | up 5e-01 9e-02 | down 1e-01 2e-05 5e-11 | lepton 1e-01 3e-02 7e-06
+     Higgs 327 mixed: within a factor 10: 3 of 8, worst 10^5.6 | top 0.4 | up 9e-02 5e-02 | down 6e-02 2e-05 3e-11 | lepton 7e-02 3e-02 8e-06
+Z18637 fields 30 x 0.6 miss 0.48 MR 5.0e+12 light d ['9e+03', '9e+03', '1e+05']
+     Higgs 254 mixed: within a factor 10: 2 of 8, worst 10^4.8 | top 0.6 | up 7e-01 1e-03 | down 1e-01 2e-02 2e-10 | lepton 3e-01 2e-02 5e-06
+     Higgs 254 alone: within a factor 10: 2 of 8, worst 10^7.1 | top 0.6 | up 7e-01 1e-03 | down 5e-04 7e-05 1e-12 | lepton 6e-04 4e-04 1e-08
+     Higgs 327 alone: within a factor 10: 2 of 8, worst 10^7.3 | top 0.4 | up 4e-01 2e-01 | down 5e-04 8e-05 7e-13 | lepton 7e-04 4e-04 8e-09
+Z18637 fields 30 x 0.45 miss 0.58 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+06']
+     Higgs 254 mixed: within a factor 10: 4 of 8, worst 10^5.2 | top 0.3 | up 7e-01 3e-03 | down 2e-02 9e-05 1e-10 | lepton 1e-01 1e-02 6e-06
+     Higgs 246 mixed: within a factor 10: 4 of 8, worst 10^5.6 | top 0.4 | up 1e-01 4e-02 | down 9e-02 3e-05 3e-11 | lepton 1e-01 2e-02 3e-06
+     Higgs 327 mixed: within a factor 10: 3 of 8, worst 10^5.5 | top 0.3 | up 1e-01 7e-02 | down 6e-02 1e-04 5e-11 | lepton 2e-01 4e-02 5e-06
+Z18639 fields 30 x 0.6 miss 0.48 MR 5.0e+12 light d ['9e+03', '9e+03', '1e+05']
+     Higgs 254 mixed: within a factor 10: 2 of 8, worst 10^5.2 | top 0.6 | up 7e-01 3e-03 | down 1e-01 2e-02 1e-10 | lepton 3e-01 2e-02 2e-06
+     Higgs 254 alone: within a factor 10: 2 of 8, worst 10^7.6 | top 0.6 | up 7e-01 3e-03 | down 5e-04 1e-04 3e-13 | lepton 6e-04 4e-04 8e-09
+     Higgs 327 alone: within a factor 10: 2 of 8, worst 10^7.8 | top 0.5 | up 3e-01 2e-01 | down 4e-04 8e-05 2e-13 | lepton 5e-04 3e-04 9e-09
+Z18639 fields 30 x 0.45 miss 0.58 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+06']
+     Higgs 254 mixed: within a factor 10: 4 of 8, worst 10^5.0 | top 0.3 | up 7e-01 4e-03 | down 2e-02 1e-04 1e-10 | lepton 1e-01 1e-02 1e-06
+     Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^6.1 | top 0.4 | up 1e-01 5e-02 | down 5e-02 1e-04 1e-11 | lepton 2e-01 3e-02 2e-06
+     Higgs 246 mixed: within a factor 10: 4 of 8, worst 10^6.2 | top 0.4 | up 1e-01 6e-02 | down 9e-02 8e-05 9e-12 | lepton 1e-01 2e-02 1e-06
+Z18650 fields 25 x 0.6 miss 5.86 MR 1.6e+14 light d ['3e+03', '6e+04', '1e+08']
+Z18650 fields 25 x 0.45 miss 6.56 MR 2.5e+14 light d ['3e+03', '2e+06']
+Z18651 fields 25 x 0.6 miss 5.86 MR 1.6e+14 light d ['3e+03', '6e+04', '1e+08']
+Z18651 fields 25 x 0.45 miss 6.56 MR 2.5e+14 light d ['3e+03', '2e+06']
+Z18670 fields 25 x 0.6 miss 5.86 MR 1.6e+14 light d ['3e+03', '6e+04', '1e+08']
+Z18670 fields 25 x 0.45 miss 6.56 MR 2.5e+14 light d ['3e+03', '2e+06']
+Z18671 fields 25 x 0.6 miss 5.86 MR 1.6e+14 light d ['3e+03', '6e+04', '1e+08']
+Z18671 fields 25 x 0.45 miss 6.56 MR 2.5e+14 light d ['3e+03', '2e+06']
+Z18675 fields 25 x 0.6 miss 6.10 MR 1.6e+14 light d ['3e+03', '6e+04', '1e+08']
+Z18675 fields 25 x 0.45 miss 6.73 MR 2.5e+14 light d ['3e+03', '2e+06']
+Z18676 fields 25 x 0.6 miss 6.10 MR 1.6e+14 light d ['3e+03', '6e+04', '1e+08']
+Z18676 fields 25 x 0.45 miss 6.73 MR 2.5e+14 light d ['3e+03', '2e+06']
+Z18695 fields 22 x 0.6 miss 3.38 MR 2.5e+13 light d ['2e+05']
+Z18695 fields 22 x 0.45 miss 3.45 MR 1.6e+13 light d ['2e+04', '5e+08', '5e+08', '5e+08']
+Z18696 fields 22 x 0.6 miss 3.38 MR 2.5e+13 light d ['2e+05']
+Z18696 fields 22 x 0.45 miss 3.45 MR 1.6e+13 light d ['2e+04', '5e+08', '5e+08', '5e+08']
+Z19340 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19340 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19341 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19341 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19348 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19348 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19349 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19349 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19386 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19386 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19387 fields 26 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19387 fields 26 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19394 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19394 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19395 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19395 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19428 fields 22 x 0.6 miss 3.10 MR 1.6e+14 light d ['3e+03', '1e+04']
+Z19428 fields 22 x 0.45 miss 4.17 MR 2.5e+14 light d ['3e+03', '3e+04']
+Z19430 fields 22 x 0.6 miss 3.10 MR 1.6e+14 light d ['3e+03', '1e+04']
+Z19430 fields 22 x 0.45 miss 4.17 MR 2.5e+14 light d ['3e+03', '3e+04']
+Z19432 fields 22 x 0.6 miss 3.10 MR 1.6e+14 light d ['3e+03', '1e+04']
+Z19432 fields 22 x 0.45 miss 4.17 MR 2.5e+14 light d ['3e+03', '3e+04']
+Z19437 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19437 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19438 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19438 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19440 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19440 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19441 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19441 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19445 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19445 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19446 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19446 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19448 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19448 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19449 fields 27 x 0.6 miss 9.95 MR 7.9e+13 light d []
+Z19449 fields 27 x 0.45 miss 9.63 MR 5.0e+13 light d []
+Z19456 fields 22 x 0.6 miss 3.92 MR 1.6e+14 light d ['3e+03', '3e+03']
+Z19456 fields 22 x 0.45 miss 4.98 MR 2.5e+14 light d ['3e+03', '3e+03']
+Z19458 fields 22 x 0.6 miss 3.92 MR 1.6e+14 light d ['3e+03', '3e+03']
+Z19458 fields 22 x 0.45 miss 4.98 MR 2.5e+14 light d ['3e+03', '3e+03']
+Z19890 fields 38 x 0.6 miss 0.97 MR 2.5e+12 light d ['2e+03', '2e+03', '2e+03']
+Z19890 fields 38 x 0.45 miss 1.30 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+03']
+Z19894 fields 38 x 0.6 miss 0.97 MR 2.5e+12 light d ['2e+03', '2e+03', '2e+03']
+Z19894 fields 38 x 0.45 miss 1.30 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+03']
+Z19940 fields 38 x 0.6 miss 0.97 MR 2.5e+12 light d ['2e+03', '2e+03', '2e+03']
+Z19940 fields 38 x 0.45 miss 1.30 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+03']
+Z19944 fields 38 x 0.6 miss 0.97 MR 2.5e+12 light d ['2e+03', '2e+03', '2e+03']
+Z19944 fields 38 x 0.45 miss 1.30 MR 5.0e+12 light d ['2e+03', '2e+03', '2e+03']
+Z20714 fields 36 x 0.6 miss 0.87 MR 2.0e+13 light d ['1e+05', '1e+05', '1e+05', '1e+05', '2e+05']
+Z20714 fields 36 x 0.45 miss 0.93 MR 2.0e+13 light d ['3e+04', '3e+04', '3e+04', '3e+04', '8e+05']
+Z20742 fields 37 x 0.6 miss 0.69 MR 2.0e+13 light d ['1e+05', '1e+05', '1e+05', '1e+05', '1e+07']
+     Higgs 327 mixed: within a factor 10: 3 of 8, worst 10^2.3 | top 1.1 | up 2e-01 2e-06 | down 1e-01 2e-06 7e-08 | lepton 2e-01 5e-02 5e-04
+     Higgs 327 alone: within a factor 10: 3 of 8, worst 10^3.7 | top 1.1 | up 2e-01 2e-06 | down 3e-04 6e-08 2e-08 | lepton 3e-04 2e-04 1e-06
+     Higgs 254 alone: within a factor 10: 0 of 8, worst 10^6.4 | top 0.6 | up 7e-01 1e-09 | down 2e-05 1e-08 7e-12 | lepton 3e-04 7e-10 2e-12
+Z20742 fields 37 x 0.45 miss 0.81 MR 2.0e+13 light d ['3e+04', '3e+04', '3e+04', '3e+04', '1e+07']
+Z21965 fields 26 x 0.6 miss 8.18 MR 1.0e+14 light d ['2e+03', '2e+06']
+Z21965 fields 26 x 0.45 miss 8.41 MR 1.6e+14 light d ['3e+03', '7e+06']
+Z21966 fields 26 x 0.6 miss 8.18 MR 1.0e+14 light d ['2e+03', '2e+06']
+Z21966 fields 26 x 0.45 miss 8.41 MR 1.6e+14 light d ['3e+03', '7e+06']
+Z21967 fields 26 x 0.6 miss 8.18 MR 1.0e+14 light d ['2e+03', '2e+06']
+Z21967 fields 26 x 0.45 miss 8.41 MR 1.6e+14 light d ['3e+03', '7e+06']
+Z21968 fields 26 x 0.6 miss 8.18 MR 1.0e+14 light d ['2e+03', '2e+06']
+Z21968 fields 26 x 0.45 miss 8.41 MR 1.6e+14 light d ['3e+03', '7e+06']
+Z21969 fields 26 x 0.6 miss 8.54 MR 1.0e+14 light d ['2e+03', '2e+06']
+Z21969 fields 26 x 0.45 miss 8.90 MR 1.6e+14 light d ['3e+03', '7e+06']
+Z21970 fields 26 x 0.6 miss 8.18 MR 1.0e+14 light d ['2e+03', '2e+06']
+Z21970 fields 26 x 0.45 miss 8.41 MR 1.6e+14 light d ['3e+03', '7e+06']
+Z21971 fields 25 x 0.6 miss 8.19 MR 1.0e+14 light d ['2e+03', '2e+06']
+Z21971 fields 25 x 0.45 miss 8.42 MR 1.6e+14 light d ['3e+03', '7e+06']
+Z21972 fields 26 x 0.6 miss 8.18 MR 1.0e+14 light d ['2e+03', '2e+06']
+Z21972 fields 26 x 0.45 miss 8.41 MR 1.6e+14 light d ['3e+03', '7e+06']
+Z22685 fields 40 x 0.6 miss 0.79 MR 5.0e+13 light d ['9e+05', '9e+05', '9e+05', '9e+05', '2e+06']
+Z22685 fields 40 x 0.45 miss 0.89 MR 4.0e+13 light d ['1e+05', '1e+05', '1e+05', '1e+05', '3e+06']
+Z22691 fields 40 x 0.6 miss 0.79 MR 5.0e+13 light d ['9e+05', '9e+05', '9e+05', '9e+05', '2e+06']
+Z22691 fields 40 x 0.45 miss 0.89 MR 4.0e+13 light d ['1e+05', '1e+05', '1e+05', '1e+05', '3e+06']
+Z22719 fields 40 x 0.6 miss 0.84 MR 5.0e+13 light d ['9e+05', '9e+05', '9e+05', '9e+05', '9e+05']
+Z22719 fields 40 x 0.45 miss 0.99 MR 5.0e+13 light d ['2e+05', '2e+05', '2e+05', '2e+05', '5e+05']
+Z22725 fields 40 x 0.6 miss 0.84 MR 5.0e+13 light d ['9e+05', '9e+05', '9e+05', '9e+05', '9e+05']
+Z22725 fields 40 x 0.45 miss 0.99 MR 5.0e+13 light d ['2e+05', '2e+05', '2e+05', '2e+05', '5e+05']
+Z23350 fields 28 x 0.6 miss 0.60 MR 4.0e+13 light d ['6e+05', '6e+05', '6e+05', '6e+05', '8e+08']
+     Higgs 327 mixed: within a factor 10: 3 of 8, worst 10^3.2 | top 0.9 | up 3e-04 2e-05 | down 4e-02 2e-07 4e-08 | lepton 2e-01 2e-03 9e-05
+     Higgs 327 alone: within a factor 10: 2 of 8, worst 10^3.2 | top 0.9 | up 3e-04 2e-05 | down 2e-05 2e-07 3e-08 | lepton 3e-04 2e-04 3e-07
+     Higgs 254 alone: within a factor 10: 0 of 8, worst 10^6.5 | top 0.1 | up 6e-01 9e-11 | down 8e-05 6e-08 9e-12 | lepton 1e-03 4e-10 5e-11
+Z23350 fields 28 x 0.45 miss 0.50 MR 3.2e+13 light d ['9e+04', '9e+04', '9e+04', '9e+04']
+     Higgs 327 mixed: within a factor 10: 5 of 8, worst 10^3.4 | top 0.7 | up 9e-05 2e-06 | down 2e-02 1e-07 2e-08 | lepton 1e-01 9e-04 1e-05
+     Higgs 327 alone: within a factor 10: 1 of 8, worst 10^3.4 | top 0.7 | up 9e-05 2e-06 | down 6e-06 1e-07 2e-08 | lepton 9e-05 7e-05 8e-08
+     Higgs 408 alone: within a factor 10: 0 of 8, worst 10^7.6 | top 0.9 | up 3e-01 2e-13 | down 1e-06 1e-08 4e-13 | lepton 3e-05 8e-11 4e-12
+Z23353 fields 28 x 0.6 miss 0.63 MR 4.0e+13 light d ['6e+05', '6e+05', '6e+05', '6e+05', '8e+08']
+     Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^3.3 | top 0.9 | up 3e-04 3e-06 | down 4e-02 2e-07 4e-08 | lepton 2e-01 5e-04 2e-04
+     Higgs 327 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.9 | up 3e-04 5e-06 | down 2e-05 2e-07 4e-08 | lepton 3e-04 3e-04 3e-07
+     Higgs 246 alone: within a factor 10: 0 of 8, worst 10^6.0 | top 0.2 | up 7e-02 5e-12 | down 9e-05 1e-07 2e-11 | lepton 4e-04 7e-09 7e-11
+Z23353 fields 28 x 0.45 miss 0.54 MR 3.2e+13 light d ['9e+04', '9e+04', '9e+04', '9e+04']
+     Higgs 327 mixed: within a factor 10: 3 of 8, worst 10^3.5 | top 0.7 | up 1e-04 4e-07 | down 2e-02 9e-08 2e-08 | lepton 8e-02 2e-04 7e-05
+     Higgs 327 alone: within a factor 10: 0 of 8, worst 10^3.5 | top 0.7 | up 1e-04 5e-07 | down 6e-06 9e-08 2e-08 | lepton 1e-04 8e-05 4e-08
+     Higgs 408 alone: within a factor 10: 0 of 8, worst 10^7.6 | top 0.9 | up 3e-01 2e-13 | down 7e-07 9e-09 4e-13 | lepton 2e-05 1e-09 4e-12
+Z23355 fields 28 x 0.6 miss 0.60 MR 4.0e+13 light d ['6e+05', '6e+05', '6e+05', '6e+05', '8e+08']
+     Higgs 327 alone: within a factor 10: 3 of 8, worst 10^3.2 | top 0.9 | up 3e-04 1e-05 | down 1e-04 2e-07 4e-08 | lepton 3e-04 3e-04 8e-07
+     Higgs 327 mixed: within a factor 10: 3 of 8, worst 10^3.2 | top 0.9 | up 3e-04 2e-05 | down 7e-02 2e-07 4e-08 | lepton 3e-01 7e-04 2e-04
+     Higgs 246 alone: within a factor 10: 0 of 8, worst 10^6.7 | top 0.2 | up 7e-02 5e-12 | down 1e-04 3e-07 3e-12 | lepton 7e-04 3e-10 2e-11
+Z23355 fields 28 x 0.45 miss 0.50 MR 3.2e+13 light d ['9e+04', '9e+04', '9e+04', '9e+04']
+     Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^3.5 | top 0.7 | up 9e-05 1e-06 | down 3e-02 9e-08 3e-08 | lepton 1e-01 4e-04 8e-05
+     Higgs 327 alone: within a factor 10: 1 of 8, worst 10^3.5 | top 0.7 | up 8e-05 1e-06 | down 3e-05 9e-08 3e-08 | lepton 9e-05 9e-05 3e-07
+     Higgs 373 alone: within a factor 10: 0 of 8, worst 10^7.7 | top 0.7 | up 7e-01 4e-13 | down 3e-06 6e-08 3e-13 | lepton 5e-05 6e-11 4e-12
+Z23358 fields 28 x 0.6 miss 0.60 MR 4.0e+13 light d ['6e+05', '6e+05', '6e+05', '6e+05', '8e+08']
+     Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^3.3 | top 0.9 | up 3e-04 2e-05 | down 7e-02 2e-07 2e-08 | lepton 3e-01 4e-04 5e-05
+     Higgs 327 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.9 | up 3e-04 2e-05 | down 1e-04 2e-07 2e-08 | lepton 3e-04 3e-04 1e-07
+     Higgs 254 alone: within a factor 10: 0 of 8, worst 10^6.3 | top 0.1 | up 1e-01 6e-11 | down 2e-05 6e-08 8e-12 | lepton 1e-03 8e-09 9e-11
+Z23358 fields 28 x 0.45 miss 0.50 MR 3.2e+13 light d ['9e+04', '9e+04', '9e+04', '9e+04']
+     Higgs 327 mixed: within a factor 10: 5 of 8, worst 10^3.5 | top 0.7 | up 9e-05 2e-06 | down 3e-02 9e-08 8e-09 | lepton 1e-01 1e-04 2e-05
+     Higgs 327 alone: within a factor 10: 1 of 8, worst 10^3.5 | top 0.7 | up 9e-05 2e-06 | down 3e-05 9e-08 9e-09 | lepton 1e-04 8e-05 5e-08
+     Higgs 384 alone: within a factor 10: 0 of 8, worst 10^7.7 | top 0.8 | up 6e-01 2e-13 | down 5e-06 8e-09 3e-13 | lepton 4e-05 7e-10 2e-12
+Z18792 fields 30 x 0.6 miss 0.19 MR 1.0e+13 light d ['4e+04', '4e+04', '4e+04', '4e+04']
+     Higgs 163 alone: within a factor 10: 3 of 8, worst 10^3.5 | top 0.3 | up 4e-01 2e-08 | down 2e-03 3e-04 5e-09 | lepton 2e-03 1e-03 2e-04
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.4 | top 0.4 | up 5e-01 9e-08 | down 8e-04 4e-04 6e-09 | lepton 1e-03 5e-04 8e-05
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^4.4 | top 1.3 | up 2e-01 4e-08 | down 3e-04 1e-04 6e-10 | lepton 3e-04 2e-04 7e-05
+Z18792 fields 30 x 0.45 miss 0.27 MR 7.9e+12 light d ['5e+03', '5e+03', '5e+03', '1e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.0 | top 0.1 | up 5e-01 1e-08 | down 6e-04 3e-04 1e-08 | lepton 9e-04 4e-04 2e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.8 | top 1.0 | up 7e-02 4e-09 | down 9e-05 4e-05 2e-09 | lepton 1e-04 6e-05 2e-05
+     Higgs 456 mixed: within a factor 10: 2 of 8, worst 10^3.9 | top 1.0 | up 7e-02 4e-09 | down 5e-02 3e-03 2e-09 | lepton 1e-01 4e-02 3e-03
+Z18795 fields 32 x 0.6 miss 0.19 MR 1.0e+13 light d ['4e+04', '4e+04', '4e+04', '4e+04']
+     Higgs 188 alone: within a factor 10: 3 of 8, worst 10^3.5 | top 0.3 | up 3e-01 8e-08 | down 1e-03 4e-04 5e-09 | lepton 2e-03 5e-04 2e-05
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^3.1 | top 0.3 | up 6e-01 2e-07 | down 1e-03 9e-04 1e-08 | lepton 2e-03 1e-03 4e-04
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^4.1 | top 1.1 | up 4e-01 5e-08 | down 4e-04 2e-04 1e-09 | lepton 4e-04 3e-04 1e-04
+Z18795 fields 32 x 0.45 miss 0.27 MR 7.9e+12 light d ['5e+03', '5e+03', '5e+03', '1e+04']
+     Higgs 188 alone: within a factor 10: 3 of 8, worst 10^2.9 | top 0.1 | up 3e-01 2e-08 | down 7e-04 4e-04 2e-08 | lepton 1e-03 5e-04 2e-05
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^4.0 | top 0.8 | up 4e-01 5e-09 | down 9e-05 4e-05 2e-09 | lepton 1e-04 1e-04 4e-05
+     Higgs 457 mixed: within a factor 10: 1 of 8, worst 10^3.6 | top 0.8 | up 4e-01 5e-09 | down 6e-02 1e-02 4e-09 | lepton 3e-01 5e-02 2e-02
+Z18813 fields 32 x 0.6 miss 0.19 MR 1.0e+13 light d ['4e+04', '4e+04', '4e+04', '4e+04']
+     Higgs 163 alone: within a factor 10: 3 of 8, worst 10^3.7 | top 0.3 | up 4e-01 2e-08 | down 2e-03 3e-04 3e-09 | lepton 2e-03 1e-03 2e-04
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.2 | top 0.4 | up 5e-01 9e-08 | down 8e-04 4e-04 8e-09 | lepton 1e-03 5e-04 8e-05
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^4.1 | top 1.3 | up 2e-01 4e-08 | down 3e-04 1e-04 1e-09 | lepton 3e-04 2e-04 7e-05
+Z18813 fields 32 x 0.45 miss 0.27 MR 7.9e+12 light d ['5e+03', '5e+03', '5e+03', '1e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.4 | top 0.1 | up 5e-01 1e-08 | down 6e-04 3e-04 6e-09 | lepton 9e-04 4e-04 2e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.7 | top 1.0 | up 7e-02 4e-09 | down 8e-05 3e-05 3e-09 | lepton 1e-04 6e-05 2e-05
+     Higgs 456 mixed: within a factor 10: 2 of 8, worst 10^3.8 | top 1.0 | up 7e-02 4e-09 | down 5e-02 3e-03 2e-09 | lepton 1e-01 4e-02 3e-03
+Z18816 fields 32 x 0.6 miss 0.19 MR 1.0e+13 light d ['4e+04', '4e+04', '4e+04', '4e+04']
+     Higgs 188 alone: within a factor 10: 3 of 8, worst 10^3.5 | top 0.3 | up 3e-01 8e-08 | down 1e-03 4e-04 5e-09 | lepton 2e-03 5e-04 2e-05
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^3.1 | top 0.3 | up 6e-01 2e-07 | down 1e-03 9e-04 1e-08 | lepton 2e-03 1e-03 4e-04
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^4.1 | top 1.1 | up 4e-01 5e-08 | down 4e-04 2e-04 1e-09 | lepton 4e-04 3e-04 1e-04
+Z18816 fields 32 x 0.45 miss 0.27 MR 7.9e+12 light d ['5e+03', '5e+03', '5e+03', '1e+04']
+     Higgs 188 alone: within a factor 10: 3 of 8, worst 10^2.9 | top 0.1 | up 3e-01 2e-08 | down 7e-04 4e-04 2e-08 | lepton 1e-03 5e-04 2e-05
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^4.0 | top 0.8 | up 4e-01 5e-09 | down 9e-05 4e-05 2e-09 | lepton 1e-04 1e-04 4e-05
+     Higgs 457 mixed: within a factor 10: 1 of 8, worst 10^3.6 | top 0.8 | up 4e-01 5e-09 | down 6e-02 1e-02 4e-09 | lepton 3e-01 5e-02 2e-02
+Z18869 fields 32 x 0.6 miss 0.19 MR 1.0e+13 light d ['4e+04', '4e+04', '4e+04', '4e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.4 | up 3e-01 4e-08 | down 9e-04 5e-04 8e-09 | lepton 1e-03 6e-04 2e-04
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^3.4 | top 0.3 | up 4e-01 3e-08 | down 1e-03 3e-04 5e-09 | lepton 2e-03 1e-03 1e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^4.1 | top 1.3 | up 2e-01 4e-08 | down 3e-04 1e-04 1e-09 | lepton 3e-04 2e-04 6e-05
+Z18869 fields 32 x 0.45 miss 0.27 MR 7.9e+12 light d ['5e+03', '5e+03', '5e+03', '1e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.1 | up 3e-01 2e-08 | down 6e-04 3e-04 7e-09 | lepton 1e-03 5e-04 2e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.7 | top 1.0 | up 7e-02 4e-09 | down 8e-05 4e-05 3e-09 | lepton 1e-04 6e-05 2e-05
+     Higgs 456 mixed: within a factor 10: 2 of 8, worst 10^4.2 | top 1.0 | up 7e-02 4e-09 | down 5e-02 4e-03 8e-10 | lepton 1e-01 4e-02 8e-03
+Z18872 fields 32 x 0.6 miss 0.19 MR 1.0e+13 light d ['4e+04', '4e+04', '4e+04', '4e+04']
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.3 | up 6e-01 5e-08 | down 1e-03 7e-04 7e-09 | lepton 2e-03 7e-04 2e-04
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.5 | top 0.3 | up 4e-01 1e-07 | down 1e-03 6e-04 5e-09 | lepton 2e-03 7e-04 6e-05
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^4.3 | top 1.1 | up 3e-01 5e-08 | down 3e-04 3e-04 8e-10 | lepton 4e-04 3e-04 1e-04
+Z18872 fields 32 x 0.45 miss 0.27 MR 7.9e+12 light d ['5e+03', '5e+03', '5e+03', '1e+04']
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^3.6 | top 0.8 | up 4e-01 5e-09 | down 1e-04 5e-05 3e-09 | lepton 1e-04 1e-04 4e-05
+     Higgs 457 mixed: within a factor 10: 1 of 8, worst 10^3.6 | top 0.8 | up 4e-01 5e-09 | down 6e-02 2e-02 3e-09 | lepton 3e-01 5e-02 2e-02
+     Higgs 163 alone: within a factor 10: 0 of 8, worst 10^11.8 | top 0.8 | up 3e-14 5e-15 | down 1e-08 2e-09 2e-11 | lepton 3e-14 3e-14 6e-15
+Z18904 fields 32 x 0.6 miss 0.19 MR 1.0e+13 light d ['4e+04', '4e+04', '4e+04', '4e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.4 | up 3e-01 4e-08 | down 9e-04 5e-04 8e-09 | lepton 1e-03 6e-04 2e-04
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^3.4 | top 0.3 | up 4e-01 3e-08 | down 1e-03 3e-04 5e-09 | lepton 2e-03 1e-03 1e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^4.1 | top 1.3 | up 2e-01 4e-08 | down 3e-04 1e-04 1e-09 | lepton 3e-04 2e-04 6e-05
+Z18904 fields 32 x 0.45 miss 0.27 MR 7.9e+12 light d ['5e+03', '5e+03', '5e+03', '1e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.1 | up 3e-01 2e-08 | down 6e-04 3e-04 7e-09 | lepton 1e-03 5e-04 2e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.7 | top 1.0 | up 7e-02 4e-09 | down 8e-05 4e-05 3e-09 | lepton 1e-04 6e-05 2e-05
+     Higgs 456 mixed: within a factor 10: 2 of 8, worst 10^4.2 | top 1.0 | up 7e-02 4e-09 | down 5e-02 4e-03 8e-10 | lepton 1e-01 4e-02 8e-03
+Z18907 fields 32 x 0.6 miss 0.19 MR 1.0e+13 light d ['4e+04', '4e+04', '4e+04', '4e+04']
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.3 | up 6e-01 5e-08 | down 1e-03 7e-04 7e-09 | lepton 2e-03 7e-04 2e-04
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.5 | top 0.3 | up 4e-01 1e-07 | down 1e-03 6e-04 5e-09 | lepton 2e-03 7e-04 6e-05
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^4.3 | top 1.1 | up 3e-01 5e-08 | down 3e-04 3e-04 8e-10 | lepton 4e-04 3e-04 1e-04
+Z18907 fields 32 x 0.45 miss 0.27 MR 7.9e+12 light d ['5e+03', '5e+03', '5e+03', '1e+04']
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^3.6 | top 0.8 | up 4e-01 5e-09 | down 1e-04 5e-05 3e-09 | lepton 1e-04 1e-04 4e-05
+     Higgs 457 mixed: within a factor 10: 1 of 8, worst 10^3.6 | top 0.8 | up 4e-01 5e-09 | down 6e-02 2e-02 3e-09 | lepton 3e-01 5e-02 2e-02
+     Higgs 163 alone: within a factor 10: 0 of 8, worst 10^11.8 | top 0.8 | up 3e-14 5e-15 | down 1e-08 2e-09 2e-11 | lepton 3e-14 3e-14 6e-15
+Z18914 fields 28 x 0.6 miss 0.33 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '3e+07']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^2.4 | top 0.3 | up 5e-01 1e-07 | down 1e-03 5e-04 6e-08 | lepton 2e-03 1e-03 4e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.0 | top 1.1 | up 3e-01 3e-08 | down 3e-04 1e-04 1e-08 | lepton 4e-04 3e-04 1e-04
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^3.1 | top 0.4 | up 3e-01 5e-08 | down 1e-03 2e-04 1e-08 | lepton 1e-03 9e-04 1e-04
+Z18914 fields 28 x 0.45 miss 0.22 MR 1.0e+13 light d ['9e+03', '9e+03', '9e+03', '4e+07']
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^2.7 | top 0.1 | up 3e-01 1e-08 | down 6e-04 1e-04 3e-08 | lepton 1e-03 7e-04 7e-05
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.8 | up 3e-01 4e-09 | down 7e-05 5e-05 7e-09 | lepton 1e-04 9e-05 3e-05
+     Higgs 456 mixed: within a factor 10: 1 of 8, worst 10^3.7 | top 0.8 | up 3e-01 4e-09 | down 7e-02 1e-02 7e-09 | lepton 2e-01 8e-02 3e-02
+Z18920 fields 28 x 0.6 miss 0.33 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '3e+07']
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^2.4 | top 0.4 | up 3e-01 1e-07 | down 1e-03 7e-04 6e-08 | lepton 1e-03 8e-04 4e-04
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.0 | top 0.3 | up 3e-01 4e-08 | down 1e-03 1e-04 1e-08 | lepton 2e-03 1e-03 2e-04
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^3.2 | top 1.2 | up 7e-01 3e-08 | down 3e-04 1e-04 9e-09 | lepton 4e-04 1e-04 2e-05
+Z18920 fields 28 x 0.45 miss 0.22 MR 1.0e+13 light d ['9e+03', '9e+03', '9e+03', '4e+07']
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^2.4 | top 0.1 | up 3e-01 2e-08 | down 6e-04 3e-04 5e-08 | lepton 1e-03 6e-04 3e-04
+     Higgs 457 alone: within a factor 10: 1 of 8, worst 10^3.4 | top 0.9 | up 7e-01 4e-09 | down 8e-05 2e-05 6e-09 | lepton 1e-04 3e-05 1e-05
+     Higgs 457 mixed: within a factor 10: 1 of 8, worst 10^3.4 | top 0.9 | up 7e-01 4e-09 | down 1e-01 2e-02 6e-09 | lepton 2e-01 1e-01 1e-02
+Z18971 fields 28 x 0.6 miss 0.33 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '3e+07']
+     Higgs 163 alone: within a factor 10: 4 of 8, worst 10^2.8 | top 0.2 | up 2e-01 1e-07 | down 2e-03 2e-04 2e-08 | lepton 3e-03 2e-03 2e-04
+     Higgs 456 alone: within a factor 10: 3 of 8, worst 10^2.9 | top 1.0 | up 3e-01 3e-08 | down 2e-04 2e-04 2e-08 | lepton 5e-04 3e-04 5e-05
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^2.6 | top 0.4 | up 3e-01 1e-07 | down 8e-04 4e-04 4e-08 | lepton 1e-03 7e-04 2e-04
+Z18971 fields 28 x 0.45 miss 0.22 MR 1.0e+13 light d ['9e+03', '9e+03', '9e+03', '4e+07']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^2.5 | top 0.1 | up 3e-01 2e-08 | down 5e-04 2e-04 4e-08 | lepton 7e-04 5e-04 9e-05
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.3 | top 0.8 | up 3e-01 4e-09 | down 6e-05 5e-05 7e-09 | lepton 1e-04 1e-04 3e-05
+     Higgs 456 mixed: within a factor 10: 1 of 8, worst 10^3.7 | top 0.8 | up 3e-01 4e-09 | down 5e-02 1e-02 7e-09 | lepton 2e-01 6e-02 3e-02
+Z18977 fields 28 x 0.6 miss 0.33 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '3e+07']
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^2.5 | top 0.4 | up 3e-01 4e-08 | down 7e-04 5e-04 5e-08 | lepton 1e-03 8e-04 4e-04
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.1 | top 0.4 | up 2e-01 5e-08 | down 8e-04 1e-04 1e-08 | lepton 1e-03 7e-04 8e-05
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^3.2 | top 1.1 | up 7e-01 4e-08 | down 3e-04 7e-05 9e-09 | lepton 4e-04 1e-04 2e-05
+Z18977 fields 28 x 0.45 miss 0.22 MR 1.0e+13 light d ['9e+03', '9e+03', '9e+03', '4e+07']
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^2.8 | top 0.1 | up 2e-01 1e-08 | down 4e-04 3e-04 5e-08 | lepton 8e-04 5e-04 3e-04
+     Higgs 188 alone: within a factor 10: 1 of 8, worst 10^3.0 | top 0.1 | up 2e-01 1e-08 | down 4e-04 2e-05 1e-08 | lepton 9e-04 7e-04 6e-05
+     Higgs 457 alone: within a factor 10: 1 of 8, worst 10^3.4 | top 0.9 | up 7e-01 4e-09 | down 8e-05 1e-05 6e-09 | lepton 1e-04 3e-05 1e-05
+Z22231 fields 41 x 0.6 miss 0.06 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '6e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^2.5 | top 0.3 | up 7e-01 5e-08 | down 1e-03 6e-04 4e-08 | lepton 2e-03 1e-03 3e-04
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^3.1 | top 0.5 | up 4e-01 6e-08 | down 7e-04 2e-04 1e-08 | lepton 9e-04 7e-04 1e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.6 | top 1.1 | up 7e-01 4e-08 | down 4e-04 2e-04 4e-09 | lepton 4e-04 3e-04 1e-04
+Z22231 fields 41 x 0.45 miss 0.14 MR 1.0e+13 light d ['9e+03', '9e+03', '9e+03', '2e+04']
+     Higgs 163 alone: within a factor 10: 3 of 8, worst 10^2.8 | top 0.2 | up 4e-01 9e-09 | down 4e-04 9e-05 6e-08 | lepton 5e-04 4e-04 5e-05
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^2.9 | top 0.1 | up 5e-01 8e-09 | down 6e-04 2e-04 4e-08 | lepton 7e-04 5e-04 1e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.4 | top 0.9 | up 6e-01 4e-09 | down 8e-05 5e-05 6e-09 | lepton 1e-04 9e-05 4e-05
+Z22232 fields 41 x 0.6 miss 0.06 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '6e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^2.5 | top 0.3 | up 7e-01 5e-08 | down 1e-03 6e-04 4e-08 | lepton 2e-03 1e-03 3e-04
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^3.1 | top 0.5 | up 4e-01 6e-08 | down 7e-04 2e-04 1e-08 | lepton 9e-04 7e-04 1e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.6 | top 1.1 | up 7e-01 4e-08 | down 4e-04 2e-04 4e-09 | lepton 4e-04 3e-04 1e-04
+Z22232 fields 41 x 0.45 miss 0.14 MR 1.0e+13 light d ['9e+03', '9e+03', '9e+03', '2e+04']
+     Higgs 163 alone: within a factor 10: 3 of 8, worst 10^2.8 | top 0.2 | up 4e-01 9e-09 | down 4e-04 9e-05 6e-08 | lepton 5e-04 4e-04 5e-05
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^2.9 | top 0.1 | up 5e-01 8e-09 | down 6e-04 2e-04 4e-08 | lepton 7e-04 5e-04 1e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^3.4 | top 0.9 | up 6e-01 4e-09 | down 8e-05 5e-05 6e-09 | lepton 1e-04 9e-05 4e-05
+Z22237 fields 41 x 0.6 miss 0.10 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '6e+04']
+     Higgs 457 alone: within a factor 10: 3 of 8, worst 10^2.7 | top 0.4 | up 3e-02 1e-08 | down 1e-03 5e-04 3e-08 | lepton 1e-03 7e-04 2e-04
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^2.9 | top 0.4 | up 6e-01 7e-08 | down 9e-04 2e-04 2e-08 | lepton 1e-03 7e-04 1e-04
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.2 | top 0.5 | up 6e-01 7e-08 | down 8e-04 3e-04 9e-09 | lepton 1e-03 7e-04 2e-04
+Z22237 fields 41 x 0.45 miss 0.23 MR 1.3e+13 light d ['1e+04', '1e+04', '4e+04', '4e+04']
+     Higgs 164 alone: within a factor 10: 3 of 8, worst 10^2.4 | top 0.1 | up 6e-01 2e-08 | down 4e-04 1e-04 1e-07 | lepton 9e-04 5e-04 5e-05
+     Higgs 457 alone: within a factor 10: 3 of 8, worst 10^3.7 | top 0.2 | up 1e-02 1e-09 | down 5e-04 2e-04 6e-08 | lepton 7e-04 4e-04 1e-04
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^2.6 | top 0.2 | up 7e-01 2e-08 | down 5e-04 9e-05 3e-08 | lepton 6e-04 4e-04 2e-04
+Z22238 fields 41 x 0.6 miss 0.06 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '6e+04']
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^3.0 | top 0.4 | up 6e-01 5e-08 | down 9e-04 3e-04 1e-08 | lepton 1e-03 7e-04 1e-04
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.0 | top 0.5 | up 3e-01 2e-08 | down 9e-04 5e-04 1e-08 | lepton 1e-03 6e-04 3e-04
+     Higgs 457 alone: within a factor 10: 2 of 8, worst 10^3.8 | top 1.1 | up 3e-01 3e-08 | down 4e-04 2e-04 2e-09 | lepton 5e-04 3e-04 2e-04
+Z22238 fields 41 x 0.45 miss 0.14 MR 1.0e+13 light d ['9e+03', '9e+03', '9e+03', '2e+04']
+     Higgs 164 alone: within a factor 10: 3 of 8, worst 10^3.7 | top 0.1 | up 6e-01 1e-09 | down 5e-04 1e-04 3e-08 | lepton 9e-04 5e-04 5e-05
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.4 | top 0.2 | up 2e-01 2e-09 | down 4e-04 2e-04 2e-08 | lepton 7e-04 4e-04 1e-04
+     Higgs 457 mixed: within a factor 10: 2 of 8, worst 10^3.5 | top 0.8 | up 3e-01 3e-09 | down 9e-02 2e-02 5e-09 | lepton 2e-01 1e-01 2e-02
+Z22294 fields 41 x 0.6 miss 0.10 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '6e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^2.5 | top 0.5 | up 3e-01 4e-08 | down 8e-04 3e-04 4e-08 | lepton 9e-04 7e-04 3e-04
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^2.6 | top 0.5 | up 3e-01 2e-07 | down 6e-04 1e-04 3e-08 | lepton 9e-04 7e-04 4e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^2.9 | top 0.3 | up 1e-01 8e-09 | down 1e-03 8e-04 6e-08 | lepton 2e-03 1e-03 3e-04
+Z22294 fields 41 x 0.45 miss 0.23 MR 1.3e+13 light d ['1e+04', '1e+04', '4e+04', '4e+04']
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^2.7 | top 0.2 | up 3e-01 4e-08 | down 4e-04 9e-05 3e-08 | lepton 6e-04 5e-04 2e-04
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.0 | top 0.2 | up 4e-01 6e-09 | down 4e-04 2e-04 4e-08 | lepton 6e-04 5e-04 2e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^4.3 | top 0.1 | up 5e-02 3e-10 | down 5e-04 3e-04 7e-08 | lepton 9e-04 6e-04 2e-04
+Z22295 fields 41 x 0.6 miss 0.10 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '6e+04']
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^2.5 | top 0.5 | up 3e-01 4e-08 | down 8e-04 3e-04 4e-08 | lepton 9e-04 7e-04 3e-04
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^2.6 | top 0.5 | up 3e-01 2e-07 | down 6e-04 1e-04 3e-08 | lepton 9e-04 7e-04 4e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^2.9 | top 0.3 | up 1e-01 8e-09 | down 1e-03 8e-04 6e-08 | lepton 2e-03 1e-03 3e-04
+Z22295 fields 41 x 0.45 miss 0.23 MR 1.3e+13 light d ['1e+04', '1e+04', '4e+04', '4e+04']
+     Higgs 163 alone: within a factor 10: 2 of 8, worst 10^2.7 | top 0.2 | up 3e-01 4e-08 | down 4e-04 9e-05 3e-08 | lepton 6e-04 5e-04 2e-04
+     Higgs 187 alone: within a factor 10: 2 of 8, worst 10^3.0 | top 0.2 | up 4e-01 6e-09 | down 4e-04 2e-04 4e-08 | lepton 6e-04 5e-04 2e-04
+     Higgs 456 alone: within a factor 10: 2 of 8, worst 10^4.3 | top 0.1 | up 5e-02 3e-10 | down 5e-04 3e-04 7e-08 | lepton 9e-04 6e-04 2e-04
+Z22300 fields 41 x 0.6 miss 0.10 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '6e+04']
+     Higgs 457 alone: within a factor 10: 4 of 8, worst 10^2.5 | top 0.3 | up 2e-02 2e-08 | down 2e-03 7e-04 5e-08 | lepton 2e-03 8e-04 2e-04
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^2.9 | top 0.5 | up 3e-01 7e-08 | down 7e-04 1e-04 2e-08 | lepton 1e-03 5e-04 6e-05
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.1 | top 0.5 | up 5e-01 4e-08 | down 7e-04 3e-04 1e-08 | lepton 9e-04 7e-04 3e-04
+Z22300 fields 41 x 0.45 miss 0.23 MR 1.3e+13 light d ['1e+04', '1e+04', '4e+04', '4e+04']
+     Higgs 164 alone: within a factor 10: 3 of 8, worst 10^2.5 | top 0.2 | up 4e-01 2e-08 | down 3e-04 7e-05 8e-08 | lepton 6e-04 3e-04 2e-05
+     Higgs 457 alone: within a factor 10: 3 of 8, worst 10^3.6 | top 0.2 | up 7e-03 1e-09 | down 8e-04 3e-04 8e-08 | lepton 9e-04 4e-04 1e-04
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.0 | top 0.2 | up 5e-01 6e-09 | down 4e-04 1e-04 3e-08 | lepton 5e-04 4e-04 2e-04
+Z22301 fields 41 x 0.6 miss 0.10 MR 1.3e+13 light d ['6e+04', '6e+04', '6e+04', '6e+04']
+     Higgs 457 alone: within a factor 10: 4 of 8, worst 10^2.5 | top 0.3 | up 2e-02 2e-08 | down 2e-03 7e-04 5e-08 | lepton 2e-03 8e-04 2e-04
+     Higgs 164 alone: within a factor 10: 2 of 8, worst 10^2.9 | top 0.5 | up 3e-01 7e-08 | down 7e-04 1e-04 2e-08 | lepton 1e-03 5e-04 6e-05
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.1 | top 0.5 | up 5e-01 4e-08 | down 7e-04 3e-04 1e-08 | lepton 9e-04 7e-04 3e-04
+Z22301 fields 41 x 0.45 miss 0.23 MR 1.3e+13 light d ['1e+04', '1e+04', '4e+04', '4e+04']
+     Higgs 164 alone: within a factor 10: 3 of 8, worst 10^2.5 | top 0.2 | up 4e-01 2e-08 | down 3e-04 7e-05 8e-08 | lepton 6e-04 3e-04 2e-05
+     Higgs 457 alone: within a factor 10: 3 of 8, worst 10^3.6 | top 0.2 | up 7e-03 1e-09 | down 8e-04 3e-04 8e-08 | lepton 9e-04 4e-04 1e-04
+     Higgs 188 alone: within a factor 10: 2 of 8, worst 10^3.0 | top 0.2 | up 5e-01 6e-09 | down 4e-04 1e-04 3e-08 | lepton 5e-04 4e-04 2e-04
+
+== clean points, neutrinos and proton
+ZF46 x 0.6: miss 99.00 MR 0.0e+00 1/alpha None masses {}
+     Higgs 327 mixed: within a factor 10: 0 of 8, worst 10^28.3 | top 1.0 | over the top: up 1e-30 1e-30 | down 1e-30 1e-30 1e-30 | lepton 1e-30 1e-30 1e-30 | log of (here / data) [-27.5, -24.8, -28.2, -26.5, -25.2, -28.3, -27.1, -24.8]
+     Higgs 327 alone: within a factor 10: 0 of 8, worst 10^28.3 | top 1.0 | over the top: up 1e-30 1e-30 | down 1e-30 1e-30 1e-30 | lepton 1e-30 1e-30 1e-30 | log of (here / data) [-27.5, -24.8, -28.2, -26.5, -25.2, -28.3, -27.1, -24.8]
+     Higgs 384 alone: within a factor 10: 0 of 8, worst 10^28.4 | top 1.3 | over the top: up 6e-01 8e-31 | down 8e-31 8e-31 8e-31 | lepton 8e-31 8e-31 8e-31 | log of (here / data) [2.2, -24.9, -28.3, -26.6, -25.3, -28.4, -27.2, -24.9]
+     Higgs 373 alone: within a factor 10: 0 of 8, worst 10^28.4 | top 1.4 | over the top: up 6e-01 7e-31 | down 7e-31 7e-31 7e-31 | lepton 7e-31 7e-31 7e-31 | log of (here / data) [2.2, -24.9, -28.3, -26.6, -25.3, -28.4, -27.2, -24.9]
+ZF46 neutral fermions 131 paired by (breakers, loops): {0.0: 90, 1.0: 10, 2.0: 14, 2.1: 16, 100.0: 1} | without mass before the breakers, loops included: 35
+Traceback (most recent call last):
+    dict(anomaly=anomaly, rules=rules, chance=chance, points=points, cut=cut, sieve=sieve, judge=judge, fam=fam, second=second, table2=table2, best=best, nu=nu, nuall=nuall, ff=ff, clean=clean)[sys.argv[1]](*sys.argv[2:])
+    for h, e in zip(higgs.split(","), seesaw(P, y, M, max(ep, 1e-12), W, int(seeds)), strict=True):
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    w = d * k.matsolve(d.mattranspose())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cypari2/auto_gen.pxi", line 20472, in cypari2.gen.Gen_base.matsolve
+  File "cypari2/handle_error.pyx", line 211, in cypari2.handle_error._pari_err_handle
+cypari2.handle_error.PariError: impossible inverse in gauss: 
+  ***  (...) Huge t_MAT omitted; you can access it via dbg_err()
+Z23358 neutral fermions 131 paired by (breakers, loops): {0.0: 123, 1.0: 2, 1.1: 4, 2.0: 2} | without mass before the breakers, loops included: 8
+   x 0.6 MR 4.0e+13 S 0e+00 Higgs 327: three neutrinos in eV, median 3e+01 1e+00 2e-04 | heaviest from 2e+00 to 2e+03
+   x 0.6 MR 4.0e+13 S 0e+00 Higgs 246: three neutrinos in eV, median 3e-01 4e-02 8e-09 | heaviest from 2e-01 to 5e-01
+Z18914 neutral fermions 131 paired by (breakers, loops): {0.0: 125, 1.1: 2, 2.0: 2, 2.1: 2} | without mass before the breakers, loops included: 5
+   x 0.6 MR 1.3e+13 S 0e+00 Higgs 164: three neutrinos in eV, median 4e+04 3e+01 3e-06 | heaviest from 4e+02 to 1e+05
+   x 0.6 MR 1.3e+13 S 0e+00 Higgs 187: three neutrinos in eV, median 1e+08 2e+07 3e+06 | heaviest from 2e+07 to 5e+08
+   x 0.6 MR 1.3e+13 S 0e+00 Higgs 457: three neutrinos in eV, median 2e+03 3e+00 7e-07 | heaviest from 2e+01 to 2e+05
+Z18792 neutral fermions 131 paired by (breakers, loops): {0.0: 123, 2.0: 5, 2.1: 3} | without mass before the breakers, loops included: 8
+   x 0.6 MR 1.0e+13 S 0e+00 Higgs 164: three neutrinos in eV, median 2e+05 2e-05 4e-06 | heaviest from 5e+04 to 2e+06
+   x 0.6 MR 1.0e+13 S 0e+00 Higgs 187: three neutrinos in eV, median 3e+08 1e+08 8e+06 | heaviest from 2e+08 to 3e+08
+   x 0.6 MR 1.0e+13 S 0e+00 Higgs 457: three neutrinos in eV, median 2e+05 7e-05 2e-06 | heaviest from 5e+04 to 1e+06
+Z22300 x 0.6 MR 1e+13 Higgs 457 seed 0: light down masses ['0.098', '0.024', '7.6e-7'] GeV | share of (6,1,1) in the right-handed ones [0.12, 0.35, 0.01] | amplitude of (6,1,1) in the left-handed ones ['7e-07', '4e-07', '2e-10']
+      extra quark 4e+04 GeV: coupling to (light quark)(Higgs) 2e-04, life 2e-20 s
+      extra quark 1e+05 GeV: coupling to (light quark)(Higgs) 2e-04, life 8e-21 s
+      extra quark 2e+05 GeV: coupling to (light quark)(Higgs) 2e-05, life 6e-19 s
+      extra quark 2e+05 GeV: coupling to (light quark)(Higgs) 2e-06, life 4e-17 s
+      proton to K neutrino through SU(4): about 3e+37 years
+Z22300 x 0.6 MR 1e+13 Higgs 457 seed 1: light down masses ['0.093', '0.025', '3.8e-6'] GeV | share of (6,1,1) in the right-handed ones [0.12, 0.29, 0.33] | amplitude of (6,1,1) in the left-handed ones ['3e-06', '1e-06', '4e-10']
+      extra quark 2e+04 GeV: coupling to (light quark)(Higgs) 3e-04, life 2e-20 s
+      extra quark 1e+05 GeV: coupling to (light quark)(Higgs) 5e-05, life 1e-19 s
+      extra quark 1e+05 GeV: coupling to (light quark)(Higgs) 6e-05, life 5e-20 s
+      extra quark 2e+05 GeV: coupling to (light quark)(Higgs) 1e-04, life 1e-20 s
+      proton to K neutrino through SU(4): about 5e+36 years
+Z22300 x 0.6 MR 1e+13 Higgs 457 seed 2: light down masses ['0.071', '0.034', '1.4e-6'] GeV | share of (6,1,1) in the right-handed ones [0.42, 0.21, 0.11] | amplitude of (6,1,1) in the left-handed ones ['3e-06', '9e-07', '1e-10']
+      extra quark 3e+04 GeV: coupling to (light quark)(Higgs) 5e-04, life 4e-21 s
+      extra quark 1e+05 GeV: coupling to (light quark)(Higgs) 4e-05, life 2e-19 s
+      extra quark 1e+05 GeV: coupling to (light quark)(Higgs) 3e-05, life 2e-19 s
+      extra quark 2e+05 GeV: coupling to (light quark)(Higgs) 3e-05, life 2e-19 s
+      proton to K neutrino through SU(4): about 1e+37 years
+Z22300 x 0.6 MR 1e+13 Higgs 457 seed 3: light down masses ['0.053', '0.0051', '4.0e-6'] GeV | share of (6,1,1) in the right-handed ones [0.03, 0.04, 0.97] | amplitude of (6,1,1) in the left-handed ones ['2e-07', '9e-08', '1e-10']
+      extra quark 7e+04 GeV: coupling to (light quark)(Higgs) 3e-05, life 7e-19 s
+      extra quark 1e+05 GeV: coupling to (light quark)(Higgs) 1e-04, life 2e-20 s
+      extra quark 2e+05 GeV: coupling to (light quark)(Higgs) 5e-05, life 6e-20 s
+      extra quark 3e+05 GeV: coupling to (light quark)(Higgs) 1e-04, life 6e-21 s
+      proton to K neutrino through SU(4): about 2e+38 years
+Z23358 x 0.6 MR 4e+13 Higgs 327 seed 0: light down masses ['0.0041', '1.3e-5', '4.2e-6'] GeV | share of (6,1,1) in the right-handed ones [0.0, 1.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['4e-11', '2e-11', '1e-11']
+      extra quark 1e+06 GeV: coupling to (light quark)(Higgs) 2e-07, life 2e-15 s
+      extra quark 1e+06 GeV: coupling to (light quark)(Higgs) 1e-07, life 1e-15 s
+      extra quark 2e+06 GeV: coupling to (light quark)(Higgs) 1e-07, life 9e-16 s
+      extra quark 2e+06 GeV: coupling to (light quark)(Higgs) 7e-08, life 3e-15 s
+      proton to K neutrino through SU(4): about 6e+47 years
+Z23358 x 0.6 MR 4e+13 Higgs 327 seed 1: light down masses ['0.052', '1.9e-5', '6.0e-6'] GeV | share of (6,1,1) in the right-handed ones [0.0, 1.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['2e-09', '1e-11', '4e-11']
+      extra quark 5e+05 GeV: coupling to (light quark)(Higgs) 5e-06, life 3e-18 s
+      extra quark 6e+05 GeV: coupling to (light quark)(Higgs) 3e-07, life 7e-16 s
+      extra quark 2e+06 GeV: coupling to (light quark)(Higgs) 3e-07, life 2e-16 s
+      extra quark 2e+06 GeV: coupling to (light quark)(Higgs) 4e-07, life 9e-17 s
+      extra quark 3e+08 GeV: coupling to (light quark)(Higgs) 8e-05, life 2e-23 s
+      proton to K neutrino through SU(4): about 8e+46 years
+Z23358 x 0.6 MR 4e+13 Higgs 327 seed 2: light down masses ['0.051', '2.1e-5', '2.5e-6'] GeV | share of (6,1,1) in the right-handed ones [0.0, 1.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['4e-10', '1e-11', '2e-11']
+      extra quark 9e+05 GeV: coupling to (light quark)(Higgs) 2e-06, life 1e-17 s
+      extra quark 1e+06 GeV: coupling to (light quark)(Higgs) 4e-07, life 2e-16 s
+      extra quark 2e+06 GeV: coupling to (light quark)(Higgs) 6e-07, life 5e-17 s
+      extra quark 2e+06 GeV: coupling to (light quark)(Higgs) 5e-08, life 5e-15 s
+      extra quark 1e+09 GeV: coupling to (light quark)(Higgs) 4e-05, life 2e-23 s
+      proton to K neutrino through SU(4): about 4e+47 years
+Z23358 x 0.6 MR 4e+13 Higgs 327 seed 3: light down masses ['0.042', '1.3e-5', '2.6e-6'] GeV | share of (6,1,1) in the right-handed ones [0.0, 1.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['2e-09', '2e-11', '2e-11']
+      extra quark 7e+05 GeV: coupling to (light quark)(Higgs) 7e-06, life 9e-19 s
+      extra quark 1e+06 GeV: coupling to (light quark)(Higgs) 3e-07, life 3e-16 s
+      extra quark 2e+06 GeV: coupling to (light quark)(Higgs) 4e-06, life 1e-18 s
+      extra quark 2e+06 GeV: coupling to (light quark)(Higgs) 1e-06, life 1e-17 s
+      extra quark 4e+08 GeV: coupling to (light quark)(Higgs) 7e-05, life 2e-23 s
+      proton to K neutrino through SU(4): about 2e+47 years
+
+== 11(0) with borrowed scalar masses
+Z22231 scalar masses none x 0.6 miss 0.06 MR 1.3e+13 ['6e+04', '6e+04', '6e+04', '6e+04']
+Z22231 scalar masses none x 0.45 miss 0.14 MR 1.0e+13 ['9e+03', '9e+03', '9e+03', '2e+04']
+Z22231 scalar masses of 10:0 x 0.6 miss 0.72 MR 2.5e+13 ['2e+05', '2e+05', '2e+05', '2e+05']
+Z22231 scalar masses of 10:0 x 0.45 miss 0.69 MR 1.6e+13 ['2e+04', '2e+04', '4e+04', '8e+04']
+Z22231 scalar masses of 9:0 x 0.6 miss 0.56 MR 2.0e+13 ['1e+05', '1e+05', '1e+05', '1e+05']
+Z22231 scalar masses of 9:0 x 0.45 miss 0.51 MR 1.6e+13 ['2e+04', '2e+04', '4e+04', '8e+04']
+Z18792 scalar masses none x 0.6 miss 0.19 MR 1.0e+13 ['4e+04', '4e+04', '4e+04', '4e+04']
+Z18792 scalar masses none x 0.45 miss 0.27 MR 7.9e+12 ['5e+03', '5e+03', '5e+03', '1e+04']
+Z18792 scalar masses of 10:0 x 0.6 miss 0.68 MR 2.0e+13 ['1e+05', '1e+05', '1e+05', '1e+05']
+Z18792 scalar masses of 10:0 x 0.45 miss 0.58 MR 1.6e+13 ['2e+04', '2e+04', '2e+04', '8e+04']
+Z18792 scalar masses of 9:0 x 0.6 miss 0.50 MR 2.0e+13 ['1e+05', '1e+05', '1e+05', '1e+05']
+Z18792 scalar masses of 9:0 x 0.45 miss 0.40 MR 1.6e+13 ['2e+04', '2e+04', '2e+04', '8e+04']
+Z18914 scalar masses none x 0.6 miss 0.33 MR 1.3e+13 ['6e+04', '6e+04', '6e+04', '3e+07']
+Z18914 scalar masses none x 0.45 miss 0.22 MR 1.0e+13 ['9e+03', '9e+03', '9e+03', '4e+07']
+Z18914 scalar masses of 10:0 x 0.6 miss 1.10 MR 2.5e+13 ['2e+05', '2e+05', '2e+05', '2e+08']
+Z18914 scalar masses of 10:0 x 0.45 miss 1.05 MR 1.3e+13 ['1e+04', '2e+04', '2e+04', '8e+07']
+Z18914 scalar masses of 9:0 x 0.6 miss 0.92 MR 2.5e+13 ['2e+05', '2e+05', '2e+05', '2e+08']
+Z18914 scalar masses of 9:0 x 0.45 miss 0.87 MR 1.3e+13 ['1e+04', '2e+04', '2e+04', '8e+07']
+
+== P28 = Z23358 in detail
+Z23358 | large 28 smallest square over largest 0.2 | (4,1,2) scalars [615, 667] their sum outside the span of the large ones 0.0019882810713230947 | neutral small ones [] each outside the span []
+   U(1) left 0 | roots left 64 (ours 8, SU(8) 56) | forces of the hidden side that the large scalars break 3
+   masses with the conjugates, least number of small scalars / large scalars
+      Q [('1/0', 2), ('3/5', 2), ('2/5', 2), ('2/2', 2), ('0/4', 1), ('1/2', 1)]
+      u [('2/5', 5), ('0/1', 2), ('0/2', 2), ('2/2', 1)]
+      d [('2/5', 45), ('3/5', 25), ('1/2', 9), ('1/5', 9), ('2/2', 7), ('1/1', 4), ('0/1', 2), ('0/2', 2)]
+      L [('2/5', 35), ('1/5', 17), ('3/5', 10), ('0/4', 10), ('1/2', 6), ('0/1', 4), ('0/2', 2), ('1/1', 2)]
+      e [('2/5', 5), ('0/1', 2), ('0/2', 2), ('2/2', 1)]
+Z23358 x 0.6 Higgs 327: V_tb 1 (1 to 1) | V_cs 0.66 (0.1 to 0.9) | V_us 0.75 (0.4 to 1) | b/tau 0.58 (0.05 to 1) | s/mu 0.0001 (2e-05 to 0.0002) | d/e 0.01 (0.001 to 2) | c/t 0.00025 (0.0002 to 0.0004) | b/t 0.00018 (2e-05 to 0.0004)
+Z23358 x 0.45: miss 0.50 MR 3.2e+13 1/alpha [28.1, 29.1, 28.6] masses {'Q': ['2e+13', '5e+13'], 'u': ['2e+17', '2e+17'], 'd': ['9e+04', '9e+04', '9e+04', '9e+04', '1e+09', '2e+10', '2e+13', '2e+17', '2e+17'], 'L': ['3e+11', '6e+11', '4e+15', '4e+15', '2e+16', '2e+16', '2e+17', '2e+17'], 'e': ['2e+17', '2e+17']}
+     Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^3.4 | top 0.6 | over the top: up 1e-04 3e-07 | down 2e-02 1e-07 3e-08 | lepton 9e-02 4e-04 4e-05 | log of (here / data) [-1.5, -1.3, 0.2, -3.4, -2.6, 0.7, -0.4, 0.9]
+     Higgs 327 alone: within a factor 10: 0 of 8, worst 10^3.4 | top 0.6 | over the top: up 1e-04 4e-07 | down 2e-05 1e-07 3e-08 | lepton 1e-04 9e-05 1e-07 | log of (here / data) [-1.5, -1.2, -2.9, -3.4, -2.6, -2.2, -1.1, -1.6]
+Z23358 x 0.6: miss 0.60 MR 4.0e+13 1/alpha [29.3, 30.5, 29.8] masses {'Q': ['1e+13', '2e+14'], 'u': ['3e+17', '3e+17'], 'd': ['6e+05', '6e+05', '6e+05', '6e+05', '8e+08', '3e+10', '9e+13', '3e+17', '3e+17'], 'L': ['2e+12', '3e+12', '2e+16', '2e+16', '6e+16', '6e+16', '3e+17', '3e+17'], 'e': ['3e+17', '3e+17']}
+     Higgs 327 mixed: within a factor 10: 4 of 8, worst 10^3.2 | top 0.8 | over the top: up 4e-04 3e-06 | down 5e-02 2e-07 6e-08 | lepton 2e-01 8e-04 1e-04 | log of (here / data) [-1.0, -0.3, 0.5, -3.2, -2.4, 1.0, -0.2, 1.3]
+     Higgs 327 alone: within a factor 10: 3 of 8, worst 10^3.2 | top 0.8 | over the top: up 4e-04 4e-06 | down 6e-05 2e-07 5e-08 | lepton 4e-04 3e-04 4e-07 | log of (here / data) [-1.0, -0.2, -2.4, -3.2, -2.4, -1.7, -0.6, -1.1]
+Z23358 x 0.6 v 1.7e-5 Higgs 327 (1,2,2) (field): up 1e+00 2e-04 3e-05 | down 2e-05 7e-09 6e-09 | lepton 4e-04 3e-04 4e-09
+Z23358 neutral fermions 131 paired by (breakers, loops): {0.0: 123, 1.0: 2, 1.1: 4, 2.0: 2} | without mass before the breakers, loops included: 8
+   x 0.6 MR 3.2e+13 S 0e+00 Higgs 327: three neutrinos in eV, median 2e+01 1e+00 8e-05 | heaviest from 1e-01 to 7e+01
+   x 0.6 MR 3.2e+13 S 0e+00 Higgs 327+0.05*246: three neutrinos in eV, median 2e+01 1e+00 5e-04 | heaviest from 1e-01 to 7e+01
+   x 0.6 MR 3.2e+13 S 0e+00 Higgs 327+0.3*246: three neutrinos in eV, median 2e+01 1e+00 6e-03 | heaviest from 9e-02 to 7e+01
+   x 0.45 MR 3.2e+13 S 0e+00 Higgs 327: three neutrinos in eV, median 1e+01 8e-01 3e-04 | heaviest from 8e-02 to 3e+02
+   x 0.45 MR 3.2e+13 S 0e+00 Higgs 327+0.05*246: three neutrinos in eV, median 1e+01 8e-01 3e-04 | heaviest from 7e-02 to 3e+02
+   x 0.45 MR 3.2e+13 S 0e+00 Higgs 327+0.3*246: three neutrinos in eV, median 1e+01 8e-01 1e-03 | heaviest from 6e-02 to 3e+02
+fields [13, 41, 57, 110, 460, 493, 569, 571, 572, 589, 593, 598, 600, 604, 609, 613, 626, 628, 633, 637, 639, 644, 663, 671, 675, 676, 679, 696] small [615, 667] kernel 1
+charges {'F': [0, 0, 2, 2], '~F': [2], 'Fc': [0, 2, 1, 1, 2], '~Fc': [1, 1], '6': [2, 2, 0, 2, 2, 2, 2], '8': [0, 2]} H [(246, 2), (254, 2), (327, 0), (373, 2), (384, 2), (408, 2), (419, 2), (562, 0), (594, 1), (605, 1), (629, 1), (640, 1), (684, 1), (692, 1)] small [1, 1]
+D+F left 9.244398829883083e-18 values^2 over the sum {13: 0.0353, 41: 0.0612, 57: 0.0138, 110: 0.0112, 460: 0.1018, 493: 0.0077, 569: 0.006, 571: 0.03, 572: 0.088, 589: 0.0105, 593: 0.0224, 598: 0.0175, 600: 0.0467, 604: 0.0299, 609: 0.0312, 613: 0.0298, 626: 0.0107, 628: 0.0316, 633: 0.0345, 637: 0.0286, 639: 0.0076, 644: 0.0083, 663: 0.0457, 671: 0.0285, 675: 0.0557, 676: 0.131, 679: 0.0295, 696: 0.0452} slope 0.03

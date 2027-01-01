@@ -7,6 +7,7 @@ light NAME PICK         : what stays light after the first group
 drag NAME...             : scalars of the division pulled down by the first group
 mixed SECONDS            : forces mixed of several blocks in the strings that keep no charge
 loose NAME...            : the same search with a charge that may enter an SU(2) still whole
+grid NAME                : loose fractional charges when T3 of other SU(2)s is added
 down NAME...              : from its first group to SU(3) x SU(2) x U(1) alone
 twin K:NUM               : a string with a mirror: which of the two SU(3) survives
 many K,K.. SECONDS        : the same for every stored string of two operations, one line each, to local/readafter/many.pkl
@@ -124,7 +125,7 @@ class Places:
             if me:
                 vals |= {-v for v in vals}
             vals |= {v for v, t in fix.items() if t * x < 0} | ({-v for v, t in fix.items() if t * x > 0} if me else set())
-            eq = [(np.array(k[1:]), v - k[0]) for v in {round(v, 6) for v in vals}]
+            eq = [(np.array(k[1:]), v - k[0]) for v in {round(v, 5): v for v in sorted(vals, key=lambda v: v in want)}.values()]
             for k2, x2 in op:
                 if k2 != k:
                     if x2 * x < 0:
@@ -319,7 +320,7 @@ def brief(s, on=None, loose=None):
 def many(ks, secs, draws=2):
     """strings of two operations on disk, one of each mirror pair, those with SU(8) closed in triplets of charge first"""
     from build_choose import Rule, string
-    t0, out = time.time(), DIR + "many.pkl"
+    t0, out = time.time(), DIR + ("many_su2.pkl" if LOOSE else "many.pkl")
     R = pickle.load(open(out, "rb")) if glob.glob(out) else {}
     import build_onetest as O
     todo = []
@@ -575,7 +576,7 @@ def drag(*names):
 
 def mixed(secs):
     """among the strings of many that fall and keep no charge: does the first group leave a force mixed of several blocks, which places() does not see?"""
-    R, out, t0 = pickle.load(open(DIR + "many.pkl", "rb")), DIR + "mixed.pkl", time.time()
+    R, out, t0 = pickle.load(open(DIR + ("many_su2.pkl" if LOOSE else "many.pkl"), "rb")), DIR + "mixed.pkl", time.time()
     M = pickle.load(open(out, "rb")) if glob.glob(out) else {}
     for nm, r in R.items():
         if nm in M or "origin" not in r or not r["first"][0] or r["first"][0][0] > -1e-6 or any(x[3] for x in r["first"][2][3]):
@@ -603,6 +604,29 @@ def loose(*names):
         for what, w in (("origin", None), ("after", P[on]), ("lone", P[[int(np.argmin(m[N]))]])):
             g = brief(s, w, loose=True)
             print("  ", what, g[0], "| sites with total three", g[2], "|", [(x[:2], "complete" if x[2] else "cut", sorted({(z[0], z[1], z[2]) for z in x[3]})[:8]) for x in g[3]], flush=True)
+
+
+def grid(nm):
+    """a charge with free directions inside SU(2)s still whole: adding their T3 (weight 0 or 1) moves the fractional charges; which sum has fewest loose ones?"""
+    import itertools
+    s, Q, m, N, src = load(nm)
+    P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+    on = np.flatnonzero(first(P, m[N], bad)[2] > 1e-6)
+    H = np.array([h for h in s.roots if np.abs(P[on] @ h).max() < 1e-6])
+    big = next((X for X in simple(H) if name(X) == "A7"), None)
+    for x in places(s, P[on], True)[0]:
+        if x[4] is None:
+            continue
+        a, b, c, pl = x[4]
+        for y, B in pl.sol:
+            own = [X[0] for X in simple(H) if len(X) == 2 and len(B) and np.abs(X[0] - X[0] @ B.T @ B).max() < 1e-6]
+            fix = [(round(float(y @ X[0]), 3)) for X in simple(H) if len(X) == 2]
+            print("STRING", nm, src, "place", x[:2], "k_Y", round(2 * float(y @ y), 4), "| Y . root of every SU(2):", fix, "| free SU(2)", len(own), "of", len(B), "directions")
+            for z in itertools.product((0, 1), repeat=len(own)):
+                w = y + sum((q * r / 2 for q, r in zip(z, own, strict=True)), 0 * y)
+                v = off(s, pl, a, b, c, w)
+                lo = [p[np.abs(p @ big.T).max(1) < 1e-6] for p in v] if big is not None else v
+                print("     T3 added", z, "k_Y", round(2 * float(w @ w), 4), "sin^2", round(1 / (1 + 2 * float(w @ w)), 4), "| off the grid (fermions, scalars)", [len(p) for p in v], "not under SU(8)", [len(p) for p in lo], flush=True)
 
 
 def twin(nm):

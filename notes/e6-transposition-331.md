@@ -11750,7 +11750,7 @@ Informes `build-nu20`, `build-pot20`, `build-nine`, `build-point20` y `build-sis
 
 - *Falla:* charm ÷ top, 0,2 a 0,6 frente a 0,0035; bottom ÷ top, 0,0004 a 0,002 frente a 0,014; tau igual que el bottom; V_tb y V_us, 0,7. El charm baja como x⁴ y el bottom como x⁵.
 - *Color:* el (4,2,1) 99 está en −0,019 en el punto vacío, sin pareja por carga; el (4̄,2,1) 669, en −0,020, con pareja pero no a nivel árbol. Media de μ, +0,015.
-- *Protón* por SU(4), 2 · 10³⁷ a 6 · 10⁴¹ años (`heuristic`). Elegidos: cuerda, campos, x, S y Higgs.
+- *Protón* por SU(4), 2 · 10³⁷ a 6 · 10⁴¹ años (`heuristic`). *(Corregido en la sección 682, punto 8: pierde su apoyo.)* Elegidos: cuerda, campos, x, S y Higgs.
 - N32, 32 campos: neutrinos 0,04 y 0,002 eV con x = 0,6, fallo 1,2 porque S no da masa a los ochos. En reserva.
 
 **6. Las hermanas** (R18350 a R18354). 444 → 164 con candado → 68 con fuerza de la derecha → 16, en 8 contenidos, con medias cargas ciegas. En 8:0, 9:0, 10:0 y 11:0 sobran tres (4,2,1) escalares; en 1:9, 7:6, 19:5 y 19:6, ninguno.
@@ -11760,13 +11760,95 @@ Informes `build-nu20`, `build-pot20`, `build-nine`, `build-point20` y `build-sis
 
 **7. Dos informes, dos números.**
 
-- *Los 35 campos de 10:0 sin S:* 0,21 / 0,10 en `build-loop20` y 0,02 / 0,15 en `build-nu20`. Sin comparar término a término; no decide nada, porque el punto no es un vacío.
+- *Los 35 campos de 10:0 sin S:* 0,21 / 0,10 en `build-loop20` y 0,02 / 0,15 en `build-nu20`. Sin comparar término a término; no decide nada, porque el punto no es un vacío. *(Resuelto el 1 de enero, tercera entrada: sección 682, punto 8.)*
 - *N46c:* 0,21 aquí y 0,11 con el código de `build-nu20`. Los dos valen: el suelo de los quarks nuevos es 2 TeV en uno y 1 TeV en el otro.
 - *R18228 y P28:* no se contradicen. P28 no estaba en aquella lista, que venía de productos cortados. Vale P28 para D20 entera.
 
+## 682. Para qué sirve el tres; los seis campos que 9:0 enciende sola; N30 con tamaños de verdad; quién sujeta g (R18335 a R18419)
+
+Informes `build-tristep`, `build-phi4`, `build-hold`, `build-n30` y `build-onesix`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. La ley sigue congelada.* Unidades y fallo, como en la sección 680.
+
+**1. El paso de orden tres ata carga y color** (R18410 a R18417, R18419). Regla u del punto, con (3u)² módulo 6. Sumar r ÷ 3 con r raíz del grupo que queda añade 2 (`symbolic`). N30 da 4; con T = u + 2T₃R ÷ 3 da 0, y T es el vector de un paso de la cuerda.
+
+| | 9:0, con el paso | X, sin el paso |
+|---|---:|---:|
+| Q, u, d, L, e netos | 3, 3, 3, 3, 3 | 0, 0, 3, 0, 3 |
+| fermiones, escalares, vectores | 444, 764, 78 | 580, 752, 96 |
+| taquión, gravitino | no | no |
+| los 30 campos, D = F = 0 | sí | sí |
+| estados sin color con carga en tercios | 0 | 136 |
+
+- *Ley* (`symbolic`): Q + color ÷ 3 = −k ÷ 3 módulo 1, con k el sector del paso. Comprobada en los 338 fermiones de X que no sienten SU(8), sin excepción, y en 322 de la pareja de P28.
+- *Sin señal:* con la ayuda de T₃R pasan dos reglas de cada tres. De 89 conjuntos de 9:0, 26, 33 y 30 dan resto 0, 2 y 4.
+- El paso explica la regla, no qué campos están encendidos. Uno de los dos que rompen la fuerza derecha lleva carga 1: la regla es exacta hasta M_R.
+- Resto 4: el paso mueve la carga eléctrica. Resto 0 (11:0): no la mueve, y cambia las familias de 6 a 3. En las 84 reglas de resto 4 del tipo de N30, X no tiene dobletes de quarks netos. En la pareja de P28 quedan dos.
+
+**2. Seis campos se encienden solos** (R18396 a R18399, R18336). Son 46, 52, 595, 610, 673 y 679, iguales, con D = F = 0 exactos.
+
+- μ media = −0,0023 ± 0,0006 (`build-hold`) y −0,0025 ± 0,001 (`build-phi4`), en g² M_s². Concuerdan.
+- Ningún producto de 3, 4 ni 5 campos los frena; ocho de 6, sí. Un lazo contra ese producto: φ = 0,55 M_s.
+- *Cuarto orden:* B = 5,47 − 4,78 + 2,64 = +3,3. Empuja hacia fuera. **El número que vale es φ = 0,58 a 0,74 M_s** (`heuristic`; coeficiente del producto igual a uno).
+- La parte de μ lineal en la carga sigue a la suma de cargas de los *escalares* ÷ 48π², con signo contrario a la de los fermiones. Coseno 0,95 y 0,93; tamaño, al 2 y al 10 por ciento, sin ajustar. Dos cuerdas: no es un teorema.
+
+- **Corrección de `build-own`** (por integrar en la 120): ese freno vale solo con los dobletes de la división congelados. Con ellos sueltos la energía ya baja a nivel árbol, hasta el tamaño de la cuerda, donde la fórmula acaba.
+
+**3. Antes del freno cae un doblete débil** (R18337 a R18339). Matriz 4 × 4 completa de los (1,2,1;8), a nivel árbol: k = −0,246, −0,087, +0,072 y +0,095. Con 0,088 g² M_s² de un lazo, t = 0,088 ÷ 0,246 = 0,36, o sea φ = 0,24 M_s.
+
+- *El vacío que 9:0 elige sola rompe la fuerza débil a la escala de la cuerda, hasta donde se ha seguido.* No se ha bajado con el doblete encendido.
+- N30 y el punto de 35 tienen ceros de D y F con los cuatro positivos, +0,011 y +0,017. Todos los hallados cuestan energía: +0,022 el más barato. Cuatro búsquedas cortas: no es una imposibilidad.
+- Con 30 campos libres se encienden diez y se apagan veinte (R18402).
+
+**4. Color** (R18340, R18341). Un lazo más el desplazamiento D:
+
+| Campo | Vacío | Con los 30 | Con los seis |
+|---|---:|---:|---:|
+| 99, (4,2,1) | −0,019 | **+0,006** | +0,037 |
+| 446, (6,1,1) | +0,003 | **−0,027** | −0,028 |
+
+El 99, curado. El 446 no, y en N30 el 617 tampoco. Las cargas de 99, 446 y 477 suman cero y sus masas suman −0,018: ningún término D los hace positivos a los tres.
+
+**5. N30 con tamaños de verdad** (R18370 a R18375). Los ceros tienen 46 direcciones reales; 19 son tamaños. Hay unos 15 datos: *ajustar tamaños no predice nada.* Mirados 36 casos; para el cambio del d, 24.
+
+| | N30 | Hace falta |
+|---|---:|---:|
+| fuerzas, tamaño 0,45 / 0,6 | bien en 15 de 24 / 12 de 12 | menos de 0,5 |
+| charm ÷ top | 0,12 a 0,28; nunca bajo 0,03 | 0,0035 |
+| bottom ÷ top, Higgs H_u / mitad y mitad | 0,0002 a 0,0003 / 0,1 a 0,3 | 0,014 |
+| tau ÷ top, los mismos | 0,001 / 0,8 a 1 | 0,02 |
+| V_tb | 0,2 a 0,3 | 1 |
+| neutrino mayor, eV | 0,001 a 0,04 | 0,05 |
+
+- El d de la familia del top se une a un quark nuevo a 10⁴ a 6 · 10⁵ GeV, y uno de los tres d ligeros viene de un (6,1,1).
+- Si se permiten las nueve masas sin los campos que rompen la fuerza derecha, H_u y el conjugado de H_d se mezclan a partes iguales (`heuristic`).
+- Bajar el charm a mano sube el fallo de las fuerzas de 0,4 a 1,3. Fuerzas, charm y neutrinos a la vez: 0 de 42.
+- **N30 pasa de candidato a abierto.** 9:0 sigue de base, sin ningún punto candidato.
+- Los 35 campos de 9:0 con tamaños de verdad: 0,11 (R18335). Sigue apartado por su neutrino.
+
+**6. Quién sujeta g** (R18390 a R18395, R18400, R18401). V = u² (−c₀ + c₁ u + ε E), con u = g².
+
+- SU(8) oculta: b = 17 con materia y 88/3 sin ella. Λ ≤ 7 · 10⁻⁴ M_s, Λ⁴ ≈ 2 · 10⁻¹³ M_s⁴; frente al lazo, **nueve órdenes corta o más**. No fija g, S ni x.
+- Con un lazo, dos y fuerzas que confinan con energía negativa, todo mínimo por debajo de A ÷ 2 tiene V < 0 (`symbolic`, con ese signo supuesto).
+- No hay radios libres: 0 de 764 escalares sin carga. Falta una energía positiva de nivel árbol, +0,0046, y un segundo lazo de +0,033, en M_P⁴ ÷ 16 (`heuristic`). *Nombra la pieza, no la da.*
+- S: sin el empujón anómalo, −0,006 (`conjecture`). Leído al integrar en la salida de `build-phi4`, sin comprobar aparte: con los 30 encendidos, −0,0037.
+
+**7. Un paso de orden seis, y SU(5) volteada** (R18355 a R18366, R18418).
+
+- La etiqueta de un desplazamiento de orden tres es una combinación de las U(1) que ya están: exacta, pero ninguna carga nueva. De 140 pasos al azar, 38 dan tres familias: sin señal.
+- 11:0 es una cuerda de seis familias dividida por tres. Las tres que quedan llevan carga 0.
+- Un paso de orden dos da 13 cuerdas SU(5) × SU(8) sin taquión ni compañeras y con tres familias. Las fuerzas piden dos pares 10 + 10b o más, con masa puesta a mano.
+- S2, S4, S5, S7, S11 y S12, *cerradas por cargas*. **S0, abierta:** un vacío de 53 campos con D = F = 0 y sin masa para el par hasta orden tres; orden cuatro, sin decidir.
+
+**8. Correcciones y dos informes, dos números.**
+
+- R18288: la vida del protón pierde su apoyo, porque suponía que los tres d ligeros eran los de SU(4). Pasa a `conjecture`. *No usar 10³⁷ años.*
+- «Los tres d ligeros son los buenos» vale solo con un tamaño común (R18283).
+- Los 35 campos de 10:0, 0,21 / 0,10 y 0,02 / 0,15: **resuelto.** La lista de parejas es la misma; ninguna 1/α difiere en más de 0,3. Los dos valen dentro de lo que afina el método, 0,2 a 0,3. Leído en las dos salidas, sin repetir el cálculo.
+
 ## Siguiente paso
 
-**Lo primero.** El campo 99 de N30. *Pregunta exacta:* ¿qué masa al cuadrado de un lazo tiene el (4,2,1) 99 de 9:0 con los 30 campos de N30 encendidos en su cero de D y F, con S y los que rompen? Con el cálculo de `build-phi4`. Si sale negativa, el color se rompe y N30 cae. *Segundo, si es positiva:* las nueve masas con los valores de verdad de los 30 campos en lugar de un x común. *Tercero:* la matriz 2 × 2 de masas de cada pareja de ochos, con el término cruzado. En marcha y sin conclusiones aquí: `build-phi4` y `build-onesix`. *Candidato y base:* N30 de 9:0. *Abiertos:* P28 y 11:0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* 10:0 con 42, 9:0 con 35, N46c, 19:5, 19:6, 10:19 y 9:18. *Sin mirar:* SU(5) y SO(10) volteadas. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** El vacío propio de 9:0 (sección 682, puntos 2 y 3). *Pregunta exacta:* con los seis campos y los cuatro dobletes (1,2,1;8) 264, 280, 296 y 312 encendidos a la vez, D y F incluidas, ¿dónde se para la energía, y qué queda de la fuerza débil y del color? Lo responde `build-own`, cerrado al abrir esta entrega y por integrar en la 120. En marcha y sin conclusiones aquí: `build-step4` (el segundo escalón de las masas) y `build-choose` (el signo del lazo en otras cuerdas); en espera, `build-onelaw`. *Base:* 9:0, sin ningún punto candidato. *Abiertos:* N30, P28, 11:0 y S0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* los 35 campos de 9:0 y las seis SU(5) cerradas. *Sin calcular:* el segundo lazo; la masa del 446 más allá del primer orden. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (1 de enero de 2027, segunda entrada): **Lo primero.** El campo 99 de N30. *Pregunta exacta:* ¿qué masa al cuadrado de un lazo tiene el (4,2,1) 99 de 9:0 con los 30 campos de N30 encendidos en su cero de D y F, con S y los que rompen? Con el cálculo de `build-phi4`. Si sale negativa, el color se rompe y N30 cae. *Segundo, si es positiva:* las nueve masas con los valores de verdad de los 30 campos en lugar de un x común. *Tercero:* la matriz 2 × 2 de masas de cada pareja de ochos, con el término cruzado. En marcha y sin conclusiones aquí: `build-phi4` y `build-onesix`. *Candidato y base:* N30 de 9:0. *Abiertos:* P28 y 11:0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* 10:0 con 42, 9:0 con 35, N46c, 19:5, 19:6, 10:19 y 9:18. *Sin mirar:* SU(5) y SO(10) volteadas. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 682: 99 queda curado, +0,006; las nueve masas con tamaños de verdad fallan; la matriz de los ochos es 4 × 4 y tiene un −0,25.)*
 
 Anteriores (1 de enero de 2027, primera entrada): **Lo primero.** El potencial de D20 en el punto de 35 campos (sección 680, puntos 2 y 3). *Pregunta exacta:* con los choques heredados de la cuerda con supercompañeras y las masas de un lazo ya calculadas, ¿dónde queda el mínimo en las direcciones de D = 0, y qué desplazamiento D da a las U(1)? Decide dos cosas: si algo enciende esos campos y si los tres (4,2,1) sin pareja salen positivos. *Segundo (corregido: partía de una frase falsa, la S tiene mano visible +1):* la mano oculta de D20. En marcha y sin conclusiones aquí: `build-pot20` (el potencial, R18330 a R18349), `build-nu20` y `build-point20`. *Abiertas:* D20 (10:0), 9:0 y 11:0; las fuerzas de 11:0, sin rehacer. *Apartada:* (8, 5, 4). *En reserva:* la regla de orden seis y (13, 26, 31). *Apartadas:* las 94 con supercompañeras. *Por mirar otra vez:* (46, 56, 5); los tipos de puntos descartados con productos cortados; las parejas de M74 que se comen sus bosones. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 681: esos 35 campos no son un vacío, F no es cero, y nada los enciende; con los neutros sueltos, los tres (4,2,1) salen negativos.)*
 

@@ -32,6 +32,7 @@ OFF = 1e9
 class Values(U.Rules):
     """Rules of build_nu20 with a size for each large field"""
     size = None                                                             # {field: size}
+    most_S = int(os.environ.get("S8", "1"))                                 # S8=2: products with S^8 too (build_step4)
 
     def __init__(self, on, br):
         super().__init__(on, br)
@@ -77,7 +78,7 @@ class Values(U.Rules):
         out = [[] for _ in q]
         mm = np.flatnonzero(h == 6 - 6 * higgs)
         for nb in range(3):
-            for k in (0, 1):
+            for k in range(self.most_S + 1):
                 best = np.full(len(mm), OFF)
                 for x, y in self.B[nb]:
                     best = np.minimum(best, self.tree(a[mm], r[mm], (x + k * self.S[0], y + k * self.S[1]), nb + 4 * k + higgs))
@@ -90,8 +91,9 @@ class Values(U.Rules):
                 if z:
                     j = next((j for j in self.on if int(U.HL(p.b[j])[0]) == int(-a[i]) and int(U.HR(p.br[j])[0]) == int(-b[i])), None)
                     out[i].append((-float(np.log(self.size[int(j)])) if z[0] and j is not None else 0., z[1], 0, 0))
-        num = {k: self.number(q + k * self.S[0], r + k * self.S[1]) for k in (0, 1, -1)}
-        for k in (0, 1, -1):
+        ks = [0, *(s_ * k for k in range(1, self.most_S + 1) for s_ in (1, -1))]
+        num = {k: self.number(q + k * self.S[0], r + k * self.S[1]) for k in ks}
+        for k in ks:
             for nb in range(3):
                 idx = np.flatnonzero(num[k] <= nb)
                 if k:
@@ -212,7 +214,7 @@ def run(first, last, t, seeds="4", clock="100", eps="0,1"):
         if len(f) > 1:
             h = [int(x) for x in os.environ.get("HIGGS", "196,170").split(",")]   # other Higgses: equal parts
             n = np.hypot(size.get(12, 1), size.get(38, 1))
-            w = {196: size[12] / n, 170: -size[38] / n} if h == [196, 170] else {x: 1 / np.sqrt(len(h)) for x in h}
+            w = {196: size[12] / n, 170: -size[38] / n} if h == [196, 170] and 12 in size and 38 in size else {x: 1 / np.sqrt(len(h)) for x in h}
             P.neutral()
             Y = yukawas(P, w)
             rec.update(MR=float(f[1]), new=f[3]["d"][:4], w=w, sets=sets_of(P, Y, w, t, float(f[1]), S, int(seeds), [float(e) for e in eps.split(",")]))

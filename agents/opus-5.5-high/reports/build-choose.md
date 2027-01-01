@@ -1,5 +1,7 @@
 # build-choose: una cuerda cuyo vacío propio guarde el color y la fuerza débil
 
+> **Corrección del 1 de enero de 2027 (build-eleven).** La dirección de 11:0 que rompe sola la fuerza de la derecha es la más empinada *entre los campos neutros*. Contando también los que llevan color hay otra más empinada, −0,040 contra −0,028, y rompe el color. El apartado E, punto 4, tampoco vio el veto, porque dejaba fuera a los (4,1,2): *sí lo hay*. En S2 pasa lo ya dicho, con carga eléctrica.
+
 1. **Qué se ha construido.** Dos pruebas rápidas para cuerdas sin supercompañeras. Una cuenta choques y da el signo de la masa de un lazo de cada escalar (88 % de aciertos). La otra mira si la energía clásica cae con los escalares de la división. Con ellas he ordenado las 21 cuerdas que ya teníamos.
 2. **Qué cambia.** El taller pasa de 9:0 a **11:0**. Es la única que no cae por parejas y no rompe la carga eléctrica. Además, *su dirección más empinada rompe sola la fuerza de la derecha* y deja SU(3) × SU(2) × U(1). Pero no es aún nuestro mundo: dos grupos de tripletes de color y los Higgs siguen negativos.
 3. **Nuevo:** la regla de contar, la prueba de direcciones planas, que S1 y S2 rompen la carga eléctrica, y la rotura propia de 11:0. **Comprobación:** las masas de 9:0 y 10:0, la energía de 11:0, y la regla de parejas de build-own.

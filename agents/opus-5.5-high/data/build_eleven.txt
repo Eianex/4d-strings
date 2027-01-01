@@ -1,0 +1,183 @@
+# build-eleven: outputs of build_eleven.py
+## partner
+the five: [(88, '(4b,1,2)', -0.0441, [0, 0, 0, 0, 0, 0, 0, 0, 6]), (727, '(4,1,2)', -0.0339, [-5, 1, 1, 1, 1, 1, 1, 1, 4]), (737, '(1,1,1)', -0.0749, [-5, 1, 1, 1, 1, 1, 1, 1, 4]), (723, '(1,1,1)', 0.0009, [-4, 2, 2, 2, -4, 2, 2, 2, 2]), (681, '(1,1,1)', 0.013, [-4, 2, 2, 2, 2, -4, 2, 2, 2])] | sum of charges 0
+product of the five, each once, allowed in W: False | squared: True | picture changes 41
+colour | fields 114 | with a partner by charges 30 | and by the right labels 30
+     6 (4b,1,2) -0.0441 order 10 powers (1, 1, 2, 2, 2)
+     3 (4b,1,2) -0.0441 order None powers None
+     3 (4b,1,2) -0.0441 order 8 powers (2, 1, 1, 1, 1)
+     6 (4,1,2) -0.0339 order 10 powers (1, 1, 2, 2, 2)
+     3 (6,1,1) -0.032 order 8 powers (2, 1, 1, 1, 1)
+     3 (6,1,1) -0.032 order None powers None
+     12 (4,2,1) -0.0078 order None powers None
+     6 (4b,2,1) -0.0074 order None powers None
+     12 (6,1,1) -0.0057 order None powers None
+     6 (4b,2,1) -0.0025 order 7 powers (1, 1, 1, 1, 1)
+     6 (4,2,1) -0.0025 order 7 powers (1, 1, 1, 1, 1)
+     12 (4,2,1) 0.0335 order None powers None
+     12 (4b,1,2) 0.0345 order None powers None
+     24 (6,1,1) 0.0623 order None powers None
+weak | fields 42 | with a partner by charges 24 | and by the right labels 24
+     2 (1,2,2) -0.0193 order 6 powers (0, 1, 1, 1, 1)
+     2 (1,2,2) -0.0193 order 4 powers (1, 1, 0, 0, 0)
+     2 (1,2,2) -0.0193 order None powers None
+     2 (1,2,2) -0.0193 order 3 powers (1, 0, 0, 0, 0)
+     12 (1,2,2) -0.017 order None powers None
+     4 (1,2,2) -0.017 order 3 powers (1, 0, 0, 0, 0)
+     4 (4,2,1) -0.0078 order 3 powers (1, 0, 0, 0, 0)
+     2 (4b,2,1) -0.0074 order 6 powers (0, 1, 1, 1, 1)
+     2 (1,2,2) -0.0058 order 3 powers (0, 1, 0, 0, 0)
+     2 (1,2,2) -0.0058 order 4 powers (1, 1, 0, 0, 0)
+     2 (4b,2,1) -0.0025 order 3 powers (0, 1, 0, 0, 0)
+     2 (4,2,1) -0.0025 order 3 powers (1, 0, 0, 0, 0)
+     4 (4,2,1) 0.0335 order None powers None
+electric or SU(8) | fields 33 | with a partner by charges 2 | and by the right labels 2
+     1 (4b,1,2) -0.0441 order 10 powers (1, 1, 2, 2, 2)
+     1 (4b,1,2) -0.0441 order None powers None
+     1 (4,1,2) -0.0339 order 10 powers (1, 1, 2, 2, 2)
+     2 (4b,1,2) 0.0345 order None powers None
+     28 (1,1,1;8s) 0.0459 order None powers None
+## rest
+the five | rank 4 of 22 | discrete orders []
+all neutral fields | rank 10 of 22 | discrete orders [2]
+forces left: [('A1', 1), ('A1', 1), ('A2', 2), ('A7', 7)] | of the string: [('A1', 1, 1), ('A1', 1, 1), ('A1', 1, 1), ('A1', 1, 3), ('A1', 1, 3), ('A7', 7, 2), ('D3', 3, 1)]
+    (4,2,1) -0.0078 [-2, 0, 2, -2] | partners by the charges of all the neutral fields: [(('(4b,2,1)', -0.0074), 1), (('(4b,2,1)', -0.0025), 1)]
+    (4,2,1) -0.0078 [0, 2, -2, 2] | partners by the charges of all the neutral fields: [(('(4b,2,1)', -0.0074), 1), (('(4b,2,1)', -0.0025), 1)]
+    (4,2,1) -0.0078 [-2, 0, 2, -2] | partners by the charges of all the neutral fields: [(('(4b,2,1)', -0.0074), 1), (('(4b,2,1)', -0.0025), 1)]
+    (4,2,1) -0.0078 [0, 2, -2, 2] | partners by the charges of all the neutral fields: [(('(4b,2,1)', -0.0074), 1), (('(4b,2,1)', -0.0025), 1)]
+    (6,1,1) -0.032 [-2, 2, 0, 0] | partners by the charges of all the neutral fields: [(('(6,1,1)', 0.0623), 4), (('(6,1,1)', -0.0057), 2), (('(6,1,1)', -0.032), 1)]
+    (6,1,1) -0.032 [0, -2, 2, 0] | partners by the charges of all the neutral fields: [(('(6,1,1)', 0.0623), 4), (('(6,1,1)', -0.0057), 2), (('(6,1,1)', -0.032), 1)]
+    (4b,2,1) -0.0074 [0, -2, 2, -2] | partners by the charges of all the neutral fields: [(('(4,2,1)', -0.0078), 2), (('(4,2,1)', 0.0335), 2), (('(4,2,1)', -0.0025), 1)]
+    (4b,2,1) -0.0074 [2, 0, -2, 2] | partners by the charges of all the neutral fields: [(('(4,2,1)', -0.0078), 2), (('(4,2,1)', 0.0335), 2), (('(4,2,1)', -0.0025), 1)]
+    (6,1,1) -0.0057 [2, -2, 0, 0] | partners by the charges of all the neutral fields: [(('(6,1,1)', 0.0623), 4), (('(6,1,1)', -0.0057), 2), (('(6,1,1)', -0.032), 1)]
+    (6,1,1) -0.0057 [0, -2, 2, 0] | partners by the charges of all the neutral fields: [(('(6,1,1)', 0.0623), 4), (('(6,1,1)', -0.0057), 2), (('(6,1,1)', -0.032), 1)]
+    (6,1,1) -0.0057 [2, -2, 0, 0] | partners by the charges of all the neutral fields: [(('(6,1,1)', 0.0623), 4), (('(6,1,1)', -0.0057), 2), (('(6,1,1)', -0.032), 1)]
+    (6,1,1) -0.0057 [0, -2, 2, 0] | partners by the charges of all the neutral fields: [(('(6,1,1)', 0.0623), 4), (('(6,1,1)', -0.0057), 2), (('(6,1,1)', -0.032), 1)]
+## rest2
+charges of the five under sum of scalar charges [ -2.67 -21.33 -21.33  18.67  26.67] under the anomalous U(1) (fermions) [ -8.  32.  32. -40. -16.] norm 51.85
+Q 5 ~ 2 least number of the five (powers) that can pair each, by charges: Counter({None: 3, 1: 1, 0: 1})
+u 5 ~ 2 least number of the five (powers) that can pair each, by charges: Counter({None: 4, 0: 1})
+d 12 ~ 9 least number of the five (powers) that can pair each, by charges: Counter({None: 6, 4: 2, 3: 2, 0: 1, 1: 1})
+L 11 ~ 8 least number of the five (powers) that can pair each, by charges: Counter({None: 9, 4: 1, 2: 1})
+e 5 ~ 2 least number of the five (powers) that can pair each, by charges: Counter({None: 4, 0: 1})
+## brake
+order 10 88 (4b,1,2) -0.0441 (1, 2, 2, 2, 2)
+order 10 681 (1,1,1) 0.013 (2, 2, 2, 2, 1)
+order 10 723 (1,1,1) 0.0009 (2, 2, 2, 1, 2)
+order 10 727 (4,1,2) -0.0339 (2, 1, 2, 2, 2)
+order 10 737 (1,1,1) -0.0749 (2, 2, 1, 2, 2)
+coefficient 0.1 | stop at sum phi^2 = 5.279 M_s^2, energy won / g^2 0.13045
+coefficient 1 | stop at sum phi^2 = 2.969 M_s^2, energy won / g^2 0.07336
+coefficient 10 | stop at sum phi^2 = 1.669 M_s^2, energy won / g^2 0.04125
+## steep
+neutral | least mean mass^2 -0.0268 | tree energy of that direction 0.0 | colour on 0
+       2 weights (1,1,1) -0.0749 share 0.2
+       2 weights (1,1,1) 0.0009 share 0.2
+       1 weights (1,1,1) 0.0142 share 0.2
+neutral, colour and electric charge | least mean mass^2 -0.0401 | tree energy of that direction 0.0 | colour on 3
+       2 weights (4b,1,2) -0.0441 share 0.333
+       1 weights (6,1,1) -0.032 share 0.333
+every field | least mean mass^2 -0.0401 | tree energy of that direction 0.0 | colour on 3
+       2 weights (4b,1,2) -0.0441 share 0.333
+       1 weights (6,1,1) -0.032 share 0.333
+## b6
+[(83, '(4b,1,2)', [0, -2, 2, 0], [0, 0, 0, 0, 0, 0, 0, 0, 6], -0.0441), (90, '(4b,1,2)', [-2, 2, -2, 0], [0, 0, 0, 0, 0, 0, 0, 0, 6], -0.0441), (93, '(6,1,1)', [2, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 6], -0.032)] sum 0
+power 1 order 3 allowed in W False
+power 2 order 6 allowed in W False
+power 3 order 9 allowed in W False
+power 4 order 12 allowed in W False
+## down_a
+size 0.05 draw 0 the five: V/g^2 -0.00274 sum 0.054 steps 16 | on 3 {'(1,1,1)': 0.038, '(4,1,2)': 0.003, '(4b,1,2)': 0.013} | roots left 68 ours: colour 6 weak 2 | least mass^2 of the division scalars, diagonal 0.124
+size 0.05 draw 0 neutral: V/g^2 -0.00324 sum 0.055 steps 17 | on 2 {'(1,1,1)': 0.055} | roots left 78 ours: colour 12 weak 2 | least mass^2 of the division scalars, diagonal 0.1252
+size 0.05 draw 0 neutral and colour: V/g^2 -0.00326 sum 0.055 steps 41 | on 12 {'(1,1,1)': 0.049, '(4b,1,2)': 0.006} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.1247
+size 0.05 draw 0 every ordinary field: V/g^2 -0.00326 sum 0.055 steps 12 | on 14 {'(1,1,1)': 0.049, '(4b,1,2)': 0.006} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.1247
+## down_b
+size 0.15 draw 0 the five: V/g^2 -0.00612 sum 0.153 steps 19 | on 4 {'(1,1,1)': 0.066, '(4,1,2)': 0.038, '(4b,1,2)': 0.049} | roots left 66 ours: colour 6 weak 2 | least mass^2 of the division scalars, diagonal 0.1263
+size 0.15 draw 0 neutral: V/g^2 -0.00665 sum 0.153 steps 42 | on 4 {'(1,1,1)': 0.153} | roots left 76 ours: colour 12 weak 2 | least mass^2 of the division scalars, diagonal 0.1277
+size 0.15 draw 0 neutral and colour: V/g^2 -0.00811 sum 0.155 steps 44 | on 14 {'(1,1,1)': 0.082, '(4b,1,2)': 0.072} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.1275
+size 0.15 draw 0 every ordinary field: V/g^2 -0.00823 sum 0.155 steps 59 | on 17 {'(1,1,1)': 0.079, '(4b,1,2)': 0.075} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.1272
+size 0.15 draw 1 the five: V/g^2 -0.00612 sum 0.153 steps 19 | on 4 {'(1,1,1)': 0.066, '(4,1,2)': 0.038, '(4b,1,2)': 0.049} | roots left 66 ours: colour 6 weak 2 | least mass^2 of the division scalars, diagonal 0.1263
+size 0.15 draw 1 neutral: V/g^2 -0.00665 sum 0.153 steps 46 | on 4 {'(1,1,1)': 0.153} | roots left 76 ours: colour 12 weak 2 | least mass^2 of the division scalars, diagonal 0.1277
+size 0.15 draw 1 neutral and colour: V/g^2 -0.00811 sum 0.155 steps 47 | on 14 {'(1,1,1)': 0.082, '(4b,1,2)': 0.072} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.1275
+size 0.15 draw 1 every ordinary field: V/g^2 -0.00823 sum 0.155 steps 37 | on 18 {'(1,1,1)': 0.079, '(4b,1,2)': 0.075} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.1272
+size 0.43 draw 0 the five: V/g^2 -0.01393 sum 0.433 steps 11 | on 5 {'(1,1,1)': 0.231, '(4,1,2)': 0.096, '(4b,1,2)': 0.106} | roots left 66 ours: colour 6 weak 2 | least mass^2 of the division scalars, diagonal 0.1254
+size 0.43 draw 0 neutral: V/g^2 -0.01421 sum 0.433 steps 90 | on 5 {'(1,1,1)': 0.433} | roots left 76 ours: colour 12 weak 2 | least mass^2 of the division scalars, diagonal 0.1279
+size 0.43 draw 0 neutral and colour: V/g^2 -0.01967 sum 0.434 steps 116 | on 20 {'(1,1,1)': 0.121, '(4,1,2)': 0.016, '(4b,1,2)': 0.249, '(6,1,1)': 0.048} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.132
+size 0.43 draw 0 every ordinary field: V/g^2 -0.02030 sum 0.434 steps 77 | on 25 {'(1,1,1)': 0.147, '(4,1,2)': 0.009, '(4b,1,2)': 0.262, '(6,1,1)': 0.016} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.1336
+size 0.43 draw 1 the five: V/g^2 -0.01393 sum 0.433 steps 11 | on 5 {'(1,1,1)': 0.231, '(4,1,2)': 0.096, '(4b,1,2)': 0.106} | roots left 66 ours: colour 6 weak 2 | least mass^2 of the division scalars, diagonal 0.1254
+size 0.43 draw 1 neutral: V/g^2 -0.01421 sum 0.433 steps 70 | on 5 {'(1,1,1)': 0.433} | roots left 76 ours: colour 12 weak 2 | least mass^2 of the division scalars, diagonal 0.1279
+size 0.43 draw 1 neutral and colour: V/g^2 -0.01967 sum 0.434 steps 129 | on 23 {'(1,1,1)': 0.121, '(4,1,2)': 0.016, '(4b,1,2)': 0.249, '(6,1,1)': 0.048} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.132
+size 0.43 draw 1 every ordinary field: V/g^2 -0.02030 sum 0.434 steps 85 | on 27 {'(1,1,1)': 0.147, '(4,1,2)': 0.009, '(4b,1,2)': 0.262, '(6,1,1)': 0.016} | roots left 62 ours: colour 0 weak 2 | least mass^2 of the division scalars, diagonal 0.1336
+## forces
+down_0.05_0_neutral_and_colour | generators untouched, of {'weak0': (3, 3), 'A1@10': (0, 3), 'A1@30': (3, 3), 'A1@31': (3, 3), 'right0': (0, 3), 'colour SU(4)0': (0, 15)} | all together 77 of 100
+down_0.15_0_every_ordinary_field | generators untouched, of {'weak0': (3, 3), 'A1@10': (0, 3), 'A1@30': (3, 3), 'A1@31': (3, 3), 'right0': (0, 3), 'colour SU(4)0': (0, 15)} | all together 82 of 100
+down_0.15_0_neutral | generators untouched, of {'weak0': (3, 3), 'A1@10': (3, 3), 'A1@30': (3, 3), 'A1@31': (0, 3), 'right0': (3, 3), 'colour SU(4)0': (15, 15)} | all together 94 of 100
+down_0.15_0_neutral_and_colour | generators untouched, of {'weak0': (3, 3), 'A1@10': (0, 3), 'A1@30': (3, 3), 'A1@31': (3, 3), 'right0': (0, 3), 'colour SU(4)0': (0, 15)} | all together 80 of 100
+down_0.15_0_the_five | generators untouched, of {'weak0': (3, 3), 'A1@10': (0, 3), 'A1@30': (3, 3), 'A1@31': (0, 3), 'right0': (0, 3), 'colour SU(4)0': (8, 15)} | all together 84 of 100
+down_0.43_0_every_ordinary_field | generators untouched, of {'weak0': (3, 3), 'A1@10': (0, 3), 'A1@30': (3, 3), 'A1@31': (3, 3), 'right0': (0, 3), 'colour SU(4)0': (0, 15)} | all together 75 of 100
+down_0.43_0_neutral | generators untouched, of {'weak0': (3, 3), 'A1@10': (3, 3), 'A1@30': (3, 3), 'A1@31': (0, 3), 'right0': (3, 3), 'colour SU(4)0': (15, 15)} | all together 94 of 100
+down_0.43_0_neutral_and_colour | generators untouched, of {'weak0': (3, 3), 'A1@10': (0, 3), 'A1@30': (3, 3), 'A1@31': (3, 3), 'right0': (0, 3), 'colour SU(4)0': (0, 15)} | all together 76 of 100
+down_0.43_0_the_five | generators untouched, of {'weak0': (3, 3), 'A1@10': (0, 3), 'A1@30': (3, 3), 'A1@31': (0, 3), 'right0': (0, 3), 'colour SU(4)0': (8, 15)} | all together 84 of 100
+steep_neutral1 | generators untouched, of {'weak0': (3, 3), 'A1@10': (0, 3), 'A1@30': (3, 3), 'A1@31': (3, 3), 'right0': (0, 3), 'colour SU(4)0': (3, 15)} | all together 84 of 100
+## matter
+fermions 444 by kind {'Q': 5, 'u': 5, 'd': 12, 'L': 11, 'e': 5, '~Q': 2, '~u': 2, '~d': 9, '~L': 8, '~e': 2}
+field 148 gives mass to pairs: [(('-', '-'), 5), (('Q', '~Q'), 1)]
+field 220 gives mass to pairs: [(('-', '-'), 5), (('Q', '~Q'), 1)]
+field 222 gives mass to pairs: [(('-', '-'), 4)]
+field 319 gives mass to pairs: [(('-', '-'), 2)]
+field 361 gives mass to pairs: [(('-', '-'), 2)]
+   kind Q 5 with mass 2 light 3
+   kind u 5 with mass 0 light 5
+   kind d 12 with mass 0 light 12
+   kind L 11 with mass 0 light 11
+   kind e 5 with mass 0 light 5
+   kind ~Q 2 with mass 2 light 0
+   kind ~u 2 with mass 0 light 2
+   kind ~d 9 with mass 0 light 9
+   kind ~L 8 with mass 0 light 8
+   kind ~e 2 with mass 0 light 2
+top couplings at first order 11 ranks by Higgs weight [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  Higgs 188 ? mass^2 None | [(48, 67, 'u light', 'Q light')]
+  Higgs 164 ? mass^2 None | [(48, 95, 'u light', 'Q light')]
+  Higgs 457 ? mass^2 None | [(48, 369, 'u light', 'Q light')]
+  Higgs 187 ? mass^2 None | [(49, 67, 'u light', 'Q heavy')]
+  Higgs 163 ? mass^2 None | [(49, 95, 'u light', 'Q heavy')]
+  Higgs 456 ? mass^2 None | [(49, 369, 'u light', 'Q heavy')]
+  Higgs 35 (4,2,1) mass^2 -0.0078 | [(188, 67, 'u light', 'Q heavy')]
+  Higgs 11 (4,2,1) mass^2 -0.0078 | [(188, 95, 'u light', 'Q heavy')]
+  Higgs 720 (4,2,1) mass^2 0.0335 | [(188, 320, 'u light', 'Q heavy')]
+  Higgs 678 (4,2,1) mass^2 0.0335 | [(188, 354, 'u light', 'Q heavy')]
+  Higgs 413 (4,2,1) mass^2 -0.0025 | [(188, 369, 'u light', 'Q heavy')]
+   u 67 its d [(56, 'd', 'light')]
+   u 95 its d [(84, 'd', 'light')]
+   u 320 its d [(317, 'd', 'light')]
+   u 354 its d [(351, 'd', 'light')]
+   u 369 its d [(364, 'd', 'light')]
+## count_a
+9:0= | neutral only: -0.0397 | every ordinary field: -0.0488 weak electric or right  4 by the rule -0.0327 2 x (C + products - pairs) + division -0.0327 per field C, products, pairs [(4, 5, 12), (2, 0, 8), (2, 0, 6), (4, 5, 11)] 
+10:0= | neutral only: -0.0435 | every ordinary field: -0.0435 neutral only 2 by the rule -0.0169 2 x (C + products - pairs) + division -0.0169 per field C, products, pairs [(2, 7, 13), (2, 3, 9)] 
+11:0= | neutral only: -0.0278 | every ordinary field: -0.0401 colour electric or right  3 by the rule -0.0169 2 x (C + products - pairs) + division -0.0169 per field C, products, pairs [(7, 6, 17), (7, 6, 17), (6, 4, 14)] 
+flip:2= | neutral only: -0.041 | every ordinary field: -0.113 electric or right  2 by the rule -0.0675 2 x (C + products - pairs) + division -0.0675 per field C, products, pairs [(2, 11, 29), (2, 7, 25)] 
+8:0 | neutral only: -0.0215 | every ordinary field: -0.0528 weak  4 by the rule -0.0528 2 x (C + products - pairs) + division -0.0528 per field C, products, pairs [(4, 5, 12), (2, 0, 8), (2, 0, 9), (4, 5, 11)] 
+1:9 | neutral only: -0.0169 | every ordinary field: -0.0394 weak  6 by the rule -0.0394 2 x (C + products - pairs) + division -0.0394 per field C, products, pairs [(2, 14, 18), (4, 0, 17), (4, 0, 17), (4, 0, 15), (2, 2, 10)] 
+7:6 | neutral only: -0.0591 | every ordinary field: -0.0591 neutral only 4 by the rule -0.0591 2 x (C + products - pairs) + division -0.0591 per field C, products, pairs [(2, 0, 9), (2, 0, 9), (2, 0, 9), (2, 0, 9)] 
+19:5 | neutral only: -0.0443 | every ordinary field: -0.0443 neutral only 4 by the rule -0.0443 2 x (C + products - pairs) + division -0.0443 per field C, products, pairs [(2, 0, 9), (2, 0, 8), (2, 0, 9), (2, 0, 8)] 
+19:6 | neutral only: -0.0338 | every ordinary field: -0.0485 weak electric or right  7 by the rule -0.0485 2 x (C + products - pairs) + division -0.0485 per field C, products, pairs [(4, 0, 12), (4, 1, 11), (2, 1, 1), (4, 1, 11), (4, 1, 11)] 
+Higgs negative 18 | mean C, products, fermion pairs, anomalous part, division part, mass x 48 pi^2: [4.17, 3.11, 9.28, 2.74, -8.3, -12.51]
+colour negative 21 | mean C, products, fermion pairs, anomalous part, division part, mass x 48 pi^2: [6.05, 5.67, 12.1, -3.17, -1.02, -6.26]
+colour positive 31 | mean C, products, fermion pairs, anomalous part, division part, mass x 48 pi^2: [6.13, 3.13, 7.84, 7.53, 5.51, 16.16]
+## count_b
+     (search cut)
+flip:0 | neutral only: -0.0169 | every ordinary field: -0.0592 colour weak electric or right  14 by the rule -0.0592 2 x (C + products - pairs) + division -0.0592 per field C, products, pairs [(2, 3, 9), (3, 3, 4), (3, 3, 4), (2, 0, 24), (4, 1, 5)] two joined by a force
+flip:1 | neutral only: -0.045 | every ordinary field: -0.0971 electric or right  4 by the rule -0.0971 2 x (C + products - pairs) + division -0.0971 per field C, products, pairs [(2, 0, 36), (2, 0, 24), (2, 0, 26), (2, 0, 14)] 
+flip:3 | neutral only: -0.0063 | every ordinary field: -0.0675 electric or right  2 by the rule -0.0675 2 x (C + products - pairs) + division -0.0675 per field C, products, pairs [(2, 15, 17), (2, 3, 37)] 
+flip:4 | neutral only: -0.0185 | every ordinary field: -0.0675 electric or right  2 by the rule -0.0675 2 x (C + products - pairs) + division -0.0675 per field C, products, pairs [(2, 11, 29), (2, 7, 25)] 
+     (search cut)
+flip:5 | neutral only: -0.0132 | every ordinary field: -0.0675 electric or right  2 by the rule -0.0675 2 x (C + products - pairs) + division -0.0675 per field C, products, pairs [(2, 11, 29), (2, 7, 25)] 
+flip:6 | neutral only: -0.0179 | every ordinary field: -0.0728 electric or right  4 by the rule -0.0728 2 x (C + products - pairs) + division -0.0728 per field C, products, pairs [(2, 5, 15), (2, 5, 3), (2, 1, 2), (2, 7, 11)] 
+flip:7 | neutral only: -0.0367 | every ordinary field: -0.0675 electric or right  2 by the rule -0.0675 2 x (C + products - pairs) + division -0.0675 per field C, products, pairs [(2, 11, 29), (2, 7, 25)] 
+flip:8 | neutral only: -0.0489 | every ordinary field: -0.0745 colour weak electric or right  13 by the rule -0.0745 2 x (C + products - pairs) + division -0.0745 per field C, products, pairs [(2, 0, 36), (2, 0, 20), (6, 5, 10), (6, 5, 10), (6, 5, 10)] two joined by a force
+flip:9 | neutral only: -0.0325 | every ordinary field: -0.0433 colour electric or right  6 by the rule -0.0433 2 x (C + products - pairs) + division -0.0433 per field C, products, pairs [(2, 0, 52), (2, 2, 7), (6, 0, 4), (6, 4, 8), (6, 0, 4)] 
+flip:10 | neutral only: -0.0094 | every ordinary field: -0.0279 colour weak electric or right  14 by the rule -0.0279 2 x (C + products - pairs) + division -0.0279 per field C, products, pairs [(5, 3, 6), (5, 3, 6), (5, 3, 6), (5, 3, 6), (2, 10, 10)] two joined by a force
+flip:11 | neutral only: -0.0306 | every ordinary field: -0.0675 electric or right  2 by the rule -0.0675 2 x (C + products - pairs) + division -0.0675 per field C, products, pairs [(2, 11, 29), (2, 7, 25)] 
+flip:12 | neutral only: -0.0366 | every ordinary field: -0.0675 electric or right  2 by the rule -0.0675 2 x (C + products - pairs) + division -0.0675 per field C, products, pairs [(2, 11, 29), (2, 7, 25)] 

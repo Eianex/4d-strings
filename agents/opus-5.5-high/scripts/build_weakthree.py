@@ -5,6 +5,9 @@ flat NUMBER:PLACE N SECONDS : least sets with D = 0, F = 0 up to six fields, the
 whole NUMBER:PLACE KINDS SECONDS OFF CHARGES : one set that gives mass to every extra pair of KINDS (products up to four or five), breaks the weak SU(3) and CHARGES of the left U(1); OFF = fields kept off
 choices NUMBER:PLACE KINDS SECONDS CHARGES ORDERS SHOW : every way of giving mass to all the extra pairs of KINDS, one product per pair: can it have D = F = 0?
 vacuum NUMBER:PLACE FIELDS CHARGES : one direction with those fields on (completed to D = F = 0): light content, up, bottom and tau matrices, sizes, alignment of the breakers
+odd NUMBER:PLACE     : table of the couplings of the odd scalars (first time, before vacuum; build_onetest12.py and what it reads in local/onetest)
+survey NUMBER:PLACE FIRST STEP HOLD : one direction for each way of giving mass to the extra Q, u, e, with the odd scalars held (HOLD = 0) or not (no)
+grow NUMBER:PLACE CORE SECONDS HOLD SEED : from one of those ways, mass for as many extra pairs of d and L as possible
 third NUMBER:PLACE KIND : products of four and five fields that join the extra pairs of KIND, and the best rank they allow
 fields NUMBER:PLACE  : neutral scalars by box, plane and forces; mass products of the extra pairs with one of them
 """
@@ -279,11 +282,9 @@ def options(st, kind, most, bad):
 
 def doublets(st, on, most=6):
     """scalar weak doublets H_u, H_d: numbers and rank of their mass matrix"""
-    c = st.S[3] / 2
-    l = np.round(2 * st.p @ st.S.T).astype(int)
+    l = st.o.p.g * np.round(2 * st.p @ st.S.T).astype(int)
     U = np.flatnonzero((l == [0, 0, 0, -2]).all(1))
     D = np.flatnonzero((l == [0, 0, 0, 2]).all(1))
-    assert c is not None
     wp, by, m = np.round(72 * st.p).astype(int), collections.defaultdict(list), {}
     for n in range(1, most - 1):
         for s in itertools.combinations_with_replacement([int(a) for a in on], n):
@@ -358,6 +359,10 @@ def dive(st, want, core, cuts, nodes=400, seed=0):
     P = P[np.abs(P).max(1) > 1e-9]
     cost = 1 + rng.random(len(N))
     Aw = -np.array([[1. if a in set(w) else 0. for a in N] for w in want]) if want else None
+    bw = -np.ones(len(want)) if want else None
+    if hasattr(st, "hold"):
+        h = np.unique(np.round(st.hold, 9), axis=0)
+        Aw, bw = np.vstack([-h] + ([Aw] if want else [])), np.r_[np.zeros(len(h)), -np.ones(len(want))]
     has = [[] for _ in N]
     for q, c in enumerate(cuts):
         for a in c:
@@ -366,7 +371,7 @@ def dive(st, want, core, cuts, nodes=400, seed=0):
     while todo and n < nodes:
         off = todo.pop()
         n += 1
-        r = linprog(cost, A_eq=P, b_eq=np.zeros(len(P)), A_ub=Aw, b_ub=-np.ones(len(want)) if want else None, bounds=[(1. if a in core else 0., 0. if a in off else None) for a in N], method="highs")
+        r = linprog(cost, A_eq=P, b_eq=np.zeros(len(P)), A_ub=Aw, b_ub=bw, bounds=[(1. if a in core else 0., 0. if a in off else None) for a in N], method="highs")
         if r.x is None:
             continue
         on = {N[k] for k in np.flatnonzero(r.x > 1e-7)}
@@ -377,6 +382,44 @@ def dive(st, want, core, cuts, nodes=400, seed=0):
         for a in sorted(hit - core, key=lambda a: r.x[at[a]], reverse=True):  # last one pushed is tried first: the least used field goes off
             todo.append(off | {a})
     return None, not todo
+
+
+def odd(name):
+    """K of every odd scalar with every neutral field, with build_onetest12.py of the branch build-nosusytop; to local/odd_*.pkl"""
+    import pickle
+    sys.path.append("local/onetest/other")
+    import build_choose as H
+    import build_onetest12 as T
+    from scipy.sparse.csgraph import connected_components
+    s = T.string(name)
+    Q = T.Rule12(s)
+    comp = connected_components(Q.root)[1]
+    N = np.flatnonzero((np.round(2 * Q.p @ s.sel.T) == 0).all(1) & (np.abs(Q.p @ H.strong(s).T).max(1) < 1e-6) & (Q.hand == 6))
+    z = np.flatnonzero(Q.hand == 0)
+    with open(f"local/odd_{name.replace(':', '_')}.pkl", "wb") as f:
+        pickle.dump((Q.p[N], Q.r[N], comp[z], Q.sec[z][:, 0], np.array([Q.contact(i, N) for i in z])), f)
+    print(name, "neutral", len(N), "odd", len(z))
+
+
+def push(st, name):
+    """matrix K[odd scalar, field of st.neutral] (mass^2 of the odd scalar = start + sum K phi^2), and the multiplet of each row"""
+    import pickle
+    with open(f"local/odd_{name.replace(':', '_')}.pkl", "rb") as f:
+        p, r, comp, _, K = pickle.load(f)
+    at = collections.defaultdict(list)
+    for k in range(len(p)):
+        for g in (1, -1):
+            at[st.key(g * p[k]), tuple((g * r[k]).tolist())].append(k)
+    col = [at[st.key(st.p[a]), tuple(st.z[a].tolist())] for a in st.neutral]
+    if any(len(c) != 1 for c in col):
+        print("fields matched by weights only; copies", dict(C(len(c) for c in col)))
+        q = collections.defaultdict(list)
+        for k in range(len(p)):
+            for g in (1, -1):
+                q[st.key(g * p[k])].append(k)
+        col = [q[st.key(st.p[a])] for a in st.neutral]
+        assert all(len({tuple(np.round(K[:, k], 6)) for k in c}) == 1 for c in col)
+    return K[:, [c[0] for c in col]], comp
 
 
 def complete(st, core, cuts, charges=0, most=6, clock=8., nodes=400):
@@ -440,7 +483,7 @@ def choices(name, kinds="Que", seconds="50", charges="0", orders="4", show="2", 
     rm = [room(st, c, fc) for c in ok]
     print("with D = 0 possible among the fields that do not collide with them", sum(x is not None for _, x in rm), "| fields that stay free", sorted(C(len(k) for k, _ in rm).items()), round(time.time() - t0), "s", flush=True)
     why = C()
-    for c, (K, x) in zip(ok, rm, strict=True):
+    for c, (_K, x) in zip(ok, rm, strict=True):
         if x is None:
             why[tuple(sorted(a for a in c if np.abs(st.wr @ st.p[a]).max() > 1e-6))] += 1
     print("no D = 0: fields of the weak SU(3) in the core", dict(why.most_common(12)))
@@ -511,7 +554,7 @@ def light(st, on, u, most=6, verbose=True):
         M = table(st, F[k], F["~" + k], on, most, st.fz, st.fz, st.fp, st.fp, rng)
         K[k] = kernel(M)
         n[k], n["~" + k] = len(K[k]), len(kernel(M.T))
-    c = st.S[3]
+    c = st.o.p.g * st.S[3]
     U, D, _ = doublets(st, [])
     M = table(st, U, D, on, most, st.z, st.z, st.p, st.p, rng)
     KU, KD = kernel(M), kernel(M.T)
@@ -534,8 +577,12 @@ def light(st, on, u, most=6, verbose=True):
     return out
 
 
-def vacuum(name, core, charges="4", seed="0", most="6"):
+def vacuum(name, core, charges="4", seed="0", most="6", hold=""):
+    """HOLD = number: K summed over the direction not below -HOLD times sum phi^2 for every odd scalar"""
     st = Str(name)
+    K, comp = push(st, name)
+    if hold:
+        st.hold = K + float(hold)
     fc = [frozenset(x) for x in twins(st, st.neutral) + small(st, st.neutral)]
     why, b = complete(st, [int(x) for x in core.split(",")], fc, int(charges), clock=45.)
     print(name, "core", core, why)
@@ -544,6 +591,9 @@ def vacuum(name, core, charges="4", seed="0", most="6"):
     on, u = b
     s = np.array(u) / sum(u)
     report(st, on, u)
+    at = {int(a): k for k, a in enumerate(st.neutral)}
+    k = K[:, [at[a] for a in on]]
+    print("     pull of the odd scalars: K per field, least", {a: round(float(x), 3) for a, x in zip(on, k.min(0), strict=True)}, "| sum K phi^2 / sum phi^2 by multiplet", {int(c): round(float((k[comp == c] @ s).min()), 3) for c in sorted(set(comp.tolist()))}, "| the strong six on", [a for a, x in zip(on, k.min(0), strict=True) if x < -.707])
     print("     shares of sum phi^2:", {a: round(float(x), 3) for a, x in zip(on, s, strict=True)}, "| largest", round(float(s.max()), 3), "| box 4 together", round(float(sum(x for a, x in zip(on, s, strict=True) if st.box[a] == 4)), 3))
     W = [a for a in on if np.abs(st.wr @ st.p[a]).max() > 1e-6]
     print("     breakers of the weak SU(3)", W, "share", round(float(sum(x for a, x in zip(on, s, strict=True) if a in W)), 3))
@@ -555,7 +605,73 @@ def vacuum(name, core, charges="4", seed="0", most="6"):
                 if (st.z[q] == st.z[c]).all():
                     o += [int(z) for z in st.at.get(st.key(-st.p[a] - st.p[q]), ()) if st.ok(np.vstack([st.z[a], st.z[q], st.z[z]]))]
         print("       breakers", a, c, "turned apart by the weak SU(3): products of three that cost energy", len(o))
+    F = st.o.p.F
+    U, D, _ = doublets(st, [])
+    print("     hand of the place", st.o.p.g, "| first-order up products before anything is on", int((yukawa(st, F["Q"], F["u"], U, on, 0)[0] != 0).sum()), "of", len(st.o.p.tops()[2]))
     light(st, on, u)
+
+
+def survey(name, first="0", step="1", hold="0", clock="10"):
+    """every FIRST + n STEP of the ways that give mass to all the extra Q, u, e: one direction each (at most one field more per left U(1)), one line each"""
+    st = Str(name)
+    K, _ = push(st, name)
+    if hold != "no":
+        st.hold = K + float(hold)
+    cuts = [tuple(c) for c in twins(st, st.neutral) + small(st, st.neutral)]
+    bad, fc = {frozenset(c) for c in cuts}, [frozenset(x) for x in cuts]
+    cores = {frozenset().union(*z) for z in itertools.product(*[matchings(options(st, k, 4, bad)) for k in "Que"])}
+    ok = sorted((c for c in cores if not any(b <= c for b in bad)), key=lambda c: (len(c), sorted(c)))
+    F, at = st.o.p.F, {int(a): k for k, a in enumerate(st.neutral)}
+    lock = np.linalg.matrix_rank(st.o.H, tol=1e-6)
+    for k in range(int(first), len(ok), int(step)):
+        why, b = complete(st, ok[k], fc, 5, clock=float(clock))
+        if not b:
+            print(k, sorted(ok[k]), why, flush=True)
+            continue
+        on, u = b
+        r = {q: len(F["~" + q]) - rank(F[q], F["~" + q], insert(st, F[q], F["~" + q], on))[0] for q in KIND}
+        U, D, m = doublets(st, on)
+        h = rank(U, D, m)[0]
+        x = np.array(u) / sum(u)
+        left = 22 - int(np.linalg.matrix_rank(np.vstack([st.p[on], st.S]), tol=1e-6)) - lock
+        print(k, sorted(ok[k]), "fields", len(on), "| U(1) left", left, "| extra pairs left", r, "| H_u, H_d left", len(U) - h, len(D) - h, "| least pull", round(float((K[:, [at[a] for a in on]] @ x).min()), 3), "| on", on, flush=True)
+
+
+def grow(name, core, seconds="95", hold="0", seed="0"):
+    """from the ways CORE upwards: add the fields of one product at a time that gives mass to one more extra pair of d or L, and complete again; random order, kept when the number of pairs left goes down"""
+    import time
+    t0, st = time.time(), Str(name)
+    K, _ = push(st, name)
+    if hold != "no":
+        st.hold = K + float(hold)
+    cuts = [tuple(c) for c in twins(st, st.neutral) + small(st, st.neutral)]
+    bad, fc = {frozenset(c) for c in cuts}, [frozenset(x) for x in cuts]
+    F, rng = st.o.p.F, np.random.default_rng(int(seed))
+    pool = {frozenset(s) for k in "dL" for v in options(st, k, 4, bad).values() for s in v}
+
+    def score(on):
+        return {q: len(F["~" + q]) - rank(F[q], F["~" + q], insert(st, F[q], F["~" + q], on))[0] for q in KIND}
+    core = {int(x) for x in core.split(",")}
+    _, b = complete(st, core, fc, 5, clock=10.)
+    if not b:
+        return
+    best, n = (score(b[0]), b), 0
+    print("start", sorted(core), best[0], "products", len(pool), round(time.time() - t0), "s", flush=True)
+    todo = [s for s in pool if not s <= core]
+    for k in rng.permutation(len(todo)):
+        if time.time() - t0 > float(seconds):
+            break
+        c = core | todo[k]
+        if any(x <= c for x in fc):
+            continue
+        n += 1
+        why, b = complete(st, c, fc, 5, clock=5., nodes=60)
+        if b and (r := score(b[0]))["d"] + r["L"] < best[0]["d"] + best[0]["L"] and r["Q"] + r["u"] + r["e"] == 0:
+            best, core = (r, b), c
+            print("  +", sorted(todo[k]), r, "fields", len(b[0]), round(time.time() - t0), "s", flush=True)
+    on, u = best[1]
+    at = {int(a): k for k, a in enumerate(st.neutral)}
+    print("additions tried", n, "| BEST", best[0], "core", sorted(core), "on", on, "least pull", round(float((K[:, [at[a] for a in on]] @ np.array(u) / sum(u)).min()), 3), flush=True)
 
 
 def third(name, kind="Q", most="5"):
@@ -624,4 +740,4 @@ def flat(name, many="3", seconds="50", want="A,D", most="6"):
 
 
 if __name__ == "__main__":
-    {"fields": fields, "flat": flat, "whole": whole, "choices": choices, "vacuum": vacuum, "third": third}[sys.argv[1]](*sys.argv[2:])
+    {"fields": fields, "flat": flat, "whole": whole, "choices": choices, "vacuum": vacuum, "third": third, "odd": odd, "survey": survey, "grow": grow}[sys.argv[1]](*sys.argv[2:])

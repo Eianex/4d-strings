@@ -215,6 +215,16 @@ def cut(x="0.6"):
                     P.tt[n][a][b] = t, min(l, key=lambda z: z[0] * 13 + z[1] * .5) if l else None
 
 
+def strong(r, push, MR, MS, b8=26.):
+    """K.strong with the iteration done on one number (same result, faster)"""
+    m, q, top = float(r.mean()), float(push.mean()) / (2 * np.pi), float(np.log(MS / MR))
+    u = m
+    for _ in range(60):
+        t = min(2 * np.pi * max(u, 0) / b8, top)
+        u = (u + m - q * t) / 2
+    return r - push / (2 * np.pi) * t
+
+
 def quick(R, s, c, sub, A0):
     """first sieve of the forces: pairs with b breakers at M v^b (tree) or 0.0023 M v^b, the rest at M; least miss over MR"""
     from build_nolock_hand import SM
@@ -255,7 +265,7 @@ def quick(R, s, c, sub, A0):
             if low < 1e3:
                 continue
             r = np.array([a[2], a[1], a[0] - 2 / 3 * a[2]]) - ab / (2 * np.pi) * lg - push / (2 * np.pi) * lg - SC
-            r = K.strong(r, E8, MR, F.MS)
+            r = strong(r, E8, MR, F.MS)
             best = min(best, (float(r.max() - r.min()) / 2, MR, e))
     return best
 
@@ -284,5 +294,113 @@ def sieve(k, target="1.0"):
         print("   miss", round(z[0][0], 2), f"MR {z[0][1]:.0e} factor {z[0][2]:.4f}", "| large", len(z[1]), "small", z[2], "| (6,1,1) left", z[4], flush=True)
 
 
+def judge(k, x="0.17,0.3,0.6,1.0", six="3", first="0", last="6", target="2.0"):
+    """exact forces (every allowed product, tree and one loop) for different sets of sieve(k): SIX = number of (6,1,1) left; one of each (number of large scalars, breakers); no new quark under 2 TeV"""
+    k = int(k)
+    SC = F.scalars(k) if k != 11 else np.zeros(3)
+    rep = {}
+    for z, on, sub, _c, n6, _h in pickle.load(open(f"local/loop20/sieve_{k}.pkl", "rb")):
+        if n6 == int(six) and z[0] < float(target):
+            rep.setdefault((on, sub), z)
+    print("content", k, "sets", len(rep), "of large", len({a for a, _ in rep}), flush=True)
+    for (on, sub), z in list(rep.items())[int(first):int(last)]:
+        F.KEYS["now"] = k, 0, 0, None
+        P = F.Point("now", (list(on), list(sub), None))
+        print("large", len(on), "sum", sum(on), "small", sub, "| first sieve", round(z[0], 2))
+        for y in map(float, x.split(",")):
+            b = F.spread2(P, y, floor=2e3, SC=SC)
+            print(f"    x {y}: miss {b[0]:.2f} MR {b[1]:.1e} 1/alpha {b[2]} d {b[3].get('d')}", flush=True)
+
+
+MEMO = {}
+
+
+def fast(R, s, c, sub, A0):
+    """quick() remembered by what it reads: charges of our fields, of the multiplets left, and of the breakers"""
+    qf, qb = R.Qf @ c % 3, R.Qb @ c % 3
+    k = tuple(tuple(sorted(zip(s.rf[I].tolist(), qf[I].tolist(), strict=True))) for pair in s.I.values() for I in pair), tuple(len(real(qf, R.kind[n])) for n in ("6", "H", "8", "28", "70", "622")), tuple(tuple(left(qf, R.kind[a], R.kind[b])[0]) for a, b in (("F", "~F"), ("Fc", "~Fc"))), tuple(sorted({(int(s.rb[j]), int(qb[j])) for j in sub}))
+    if k not in MEMO:
+        MEMO[k] = quick(R, s, c, sub, A0)
+    return MEMO[k]
+
+
+def second(k, part="0", parts="1", target="1.0"):
+    """condition (a'): two families without breakers and the third with one at most, for every kind; any Higgs class.  All the rules of order three with at least two families matched; order: top, first sieve of the forces under TARGET, D = 0, breakers with mirror, only our forces, powers of v"""
+    from build_nolock_hand import A, above
+    from scipy.optimize import linprog
+    k = int(k)
+    R, s = Rules(k), F.Sift(k)
+    p, g = R.p, R.g
+    A0 = np.array(A), F.scalars(k) if k != 11 else np.zeros(3), np.array(above())
+    tp = K.Top(p, g)
+    chi = p.fr[:, 6:].sum(1) == 3
+    tp.ok = [o & (chi[A_][:, None] & chi[J][None]) for (A_, J), o in zip(tp.I, tp.ok, strict=True)]
+    al, _ = p.neutral()
+    no = np.abs(p.b[al] @ g.all.T).max(1) < 1e-6
+    on0, ch = al[no], al[~no]
+    base = np.vstack([p.S, g.H])
+    n, out = C(), {}
+    for c in R.co[int(part)::int(parts)]:
+        n["rules"] += 1
+        qf, qb = R.Qf @ c % 3, R.Qb @ c % 3
+        f, _ = left(qf, R.kind["F"], R.kind["~F"])
+        fc, _ = left(qf, R.kind["Fc"], R.kind["~Fc"])
+        if max(sum((C(f) & C((-h - z) % 3 for z in fc)).values()) for h in range(3)) < 2:
+            continue
+        n["two families matched"] += 1
+        if tp.size([((qf[A_][:, None] + qf[J][None]) % 3 == 0) * 1. for A_, J in tp.I]) < .2:
+            continue
+        n["top"] += 1
+        sets, sig = [], set()
+        for m in range(2, 5):
+            for sub in itertools.combinations(ch.tolist(), m):
+                t = tuple(sorted({(int(s.rb[j]), int(qb[j])) for j in sub}))
+                if len({r for r, _ in t}) == 2 and len(t) == m and t not in sig:
+                    if fast(R, s, c, sub, A0)[0] < float(target):
+                        sets.append(sub)
+                    sig.add(t)
+        if not sets:
+            continue
+        n["forces, first sieve"] += 1
+        on = g.zero(on0[qb[on0] == 0])
+        if not len(on):
+            continue
+        _U, S_, Vt = np.linalg.svd(p.b[on])
+        perp = Vt[(S_ > 1e-6).sum():]
+        n["D = 0"] += 1
+        ok = last = False
+        want = {tuple(sorted({(int(s.rb[j]), int(qb[j])) for j in sub})) for sub in sets}
+        done = set()
+        for m in range(2, 5):
+            for sub in itertools.combinations(ch.tolist(), m):
+                t = tuple(sorted({(int(s.rb[j]), int(qb[j])) for j in sub}))
+                if t not in want or t in done or len(t) != m:
+                    continue
+                r = linprog(np.zeros(m), A_eq=perp @ p.b[list(sub)].T, b_eq=np.zeros(len(perp)), bounds=[(1, 9)] * m, method="highs")
+                every = np.r_[on, sub].astype(int)
+                if r.x is None or np.linalg.matrix_rank(np.vstack([base, p.b[every]]), tol=1e-6) < 22 or int((np.abs(p.s.roots @ p.b[every].T).max(1) < 1e-6).sum()) != 64:
+                    continue
+                ok = True
+                done.add(t)
+                s.cf, s.cb = qf, qb
+                table(s, sub)
+                for h, (o, _many) in s.orders().items():
+                    if all(y[1] == 0 and y[2] <= 1 for y in map(sorted, o)):
+                        last = True
+                        out.setdefault((tuple(on.tolist()), sub), []).append((h, o, fast(R, s, c, sub, A0), len(real(qf, R.kind["6"]))))
+        n["breakers, only our forces"] += ok
+        n["(a') with the breakers"] += last
+    pickle.dump(out, open(f"local/loop20/second_{k}_{part}.pkl", "wb"))
+    print("content", k, "part", part, "of", parts, dict(n), "| sets", len(out), flush=True)
+
+
+F.KEYS |= {"E11": (11, 0, 0, "point_11_E11.pkl"), "E46": (11, 0, 0, "point_11_E46.pkl")}
+
+
+def fam(what, *a):
+    """an order of build_fam20 (truth, who, light, decay, charge, real, level) at one of the points found here"""
+    dict(truth=F.truth, who=F.who, light=F.light, decay=F.decay, charge=F.charge, real=F.real, level=F.level, rule=F.rule)[what](*a)
+
+
 if __name__ == "__main__":
-    dict(anomaly=anomaly, rules=rules, chance=chance, points=points, cut=cut, sieve=sieve)[sys.argv[1]](*sys.argv[2:])
+    dict(anomaly=anomaly, rules=rules, chance=chance, points=points, cut=cut, sieve=sieve, judge=judge, fam=fam, second=second)[sys.argv[1]](*sys.argv[2:])

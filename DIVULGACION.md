@@ -1,6 +1,125 @@
 # Divulgación: Opus
 
-## Lo último (1 de enero, octava entrada): ocho cuerdas con tres planos distintos y solo nuestras fuerzas
+## Lo último (1 de enero, novena entrada): por qué el top salía con la pareja equivocada
+
+**En una frase.** Hemos entendido qué hace falta para que cada quark salga con su compañero, y hemos encontrado una cuerda que lo cumple con las familias pesadas, aunque no se sostiene sola. *Ningún número medido sale todavía.*
+
+### 1. Las parejas de quarks
+
+Hay seis quarks, y van de dos en dos. Cada pareja es una **familia**:
+
+> primera: up y down
+> segunda: charm y strange
+> tercera: top y bottom
+
+¿Qué quiere decir que vayan juntos? La fuerza débil convierte un quark de arriba en uno de abajo. Un top se convierte casi siempre en un bottom, y muy pocas veces en un strange. Por eso decimos que el top va con el bottom.
+
+En nuestra cuerda de trabajo, N24, salía otra cosa: el top iba con el *strange*, y el charm con el bottom. Las parejas estaban cruzadas.
+
+### 2. Por qué se cruzaban
+
+Un quark pesa porque choca con un campo llamado **Higgs**. En nuestras cuerdas, cada Higgs que da masa a los quarks de abajo tiene un **gemelo**: un quark de tipo down. Son las dos caras de una misma pieza.
+
+Llamemos A, B, C… a esas piezas. Para que el top tenga su bottom hacen falta dos:
+
+> la pieza A pone el quark bottom
+> la pieza B pone el Higgs que le da masa
+
+Y no vale usar A para las dos cosas: la cuenta da cero. *Tienen que ser dos piezas distintas, y las dos ligeras.*
+
+En N24 solo había dos piezas que encajaran con el top. Al hacer pesado lo que sobraba, una de ellas se fue también. Sin ella, el top perdió su bottom. ¿Y si la dejamos ligera? Entonces el charm se queda sin masa. En N24 no se pueden tener las dos cosas.
+
+### 3. La cuerda N34
+
+De ocho cuerdas, solo una cumple la regla y da masa al charm: N34. Tiene tres parejas de piezas que encajan, no una.
+
+Encendemos once campos neutros, todos de un tamaño parecido. Lo llamamos *e*, un número menor que 1. La regla de los choques es:
+
+> choque directo → masa 1
+> choque que necesita un campo encendido → masa e
+
+Con e = 0,1, por ejemplo, el segundo sería diez veces más ligero. En N34 sale:
+
+> top 1, bottom 1
+> charm e, strange e
+> up y down: nada todavía
+
+Cada uno con su compañero, y la segunda familia un escalón por debajo de la tercera. *Es el orden de la naturaleza.* Pero son escalones, no masas. Y los once campos los hemos elegido nosotros.
+
+### 4. Por qué no se sostiene
+
+Una bola en el fondo de un valle se queda quieta. En la punta de un lápiz, cae. Para un campo, lo que decide es su masa al cuadrado:
+
+> positiva → valle, se queda apagado
+> negativa → punta, se enciende solo
+
+Si se enciende un campo con carga eléctrica, la luz tendría masa. Eso no ocurre en nuestro mundo, así que ninguno puede ser negativo.
+
+En nuestras cuentas, esa masa al cuadrado es una suma de cuatro piezas. Una de ellas se puede compensar: los campos encendidos se reajustan, como los pesos de una balanza, y la borran. Las otras tres, no.
+
+Hay un campo eléctrico de N34, gemelo de un quark de la segunda familia, al que le pasa esto:
+
+> al principio: −0,048
+> con el mejor reajuste posible: −0,023
+
+*Sigue siendo negativo, hagamos lo que hagamos con esas cargas.* Así que N34 no es un universo. La guardamos como modelo de cómo se ordenan las familias.
+
+Sale algo útil de ahí. Para la próxima cuerda basta sumar las tres piezas que no se compensan y ver si dan más que cero. Se hace en segundos. Es un argumento, no una prueba.
+
+### 5. Un Higgs que no viene solo
+
+El Higgs del top también tiene un gemelo con color: un quark de tipo down *nuevo*, con su contrario. Encendemos campos neutros para hacer pesado lo que sobra, pero esos campos tratan igual a los dos gemelos:
+
+> Higgs: 8 − 7 pesados = 1 ligero
+> quarks nuevos: 8 − 7 pesados = 1 pareja ligera
+
+Si queremos un Higgs, nos llevamos también la pareja. Al menos en la primera aproximación.
+
+¿Qué significaría? Un quark nuevo que no pertenece a ninguna de las tres familias. Si no pesara demasiado, un acelerador podría crearlo junto con su contrario. *No sabemos cuánto pesa.* La siguiente corrección sí distingue a los gemelos, y está por hacer.
+
+### 6. Habíamos puesto el nombre en el sitio equivocado
+
+Con masas exactas, ninguna de las ocho cuerdas enciende primero un campo neutro. N24 falla por poco:
+
+> lo primero que se enciende: −0,0205, y lleva color
+> el mejor campo neutro: −0,0178
+> diferencia: 0,0027
+
+Pero en otra, N8, hay una sorpresa. Una cuerda trae muchas fuerzas, y somos nosotros quienes decimos «esta es el color». En N8, lo que se enciende rompe la que habíamos llamado color. Y deja entera otra, que llamábamos oculta. Miramos dentro y están las tres familias, completas, sin ninguna partícula con una carga eléctrica rara.
+
+Hay un precio. Esa fuerza mezcla 6 cosas:
+
+> 6 = 3 + 2 + 1
+> 3 para el color, 2 para la fuerza débil, 1 suelta
+
+En nuestro mundo el color y la débil van separados. Aquí están juntos, y los campos que hemos encontrado solo quitan una cosa:
+
+> 6 − 1 = 5, que es 3 + 2, todavía juntos
+
+*N8 está abierta.* Buscamos algo que separe el 3 del 2.
+
+### 7. El Higgs que no se enteró
+
+La cuerda 15:2 nos gustaba porque al caer no rompía nuestras fuerzas. Esperábamos que la caída arreglara de paso su Higgs, que es inestable. No lo hizo:
+
+> antes de caer: −0,10
+> después de caer: −0,10
+
+El motivo es sencillo. Un campo encendido solo cambia la masa de los que *chocan* con él. En 15:2, el Higgs no choca con ninguno de los que caen. El resultado sería una fuerza débil rota a energías enormes, con partículas unas 10¹⁴ veces más pesadas de lo que medimos.
+
+Queda apartada, y queda la lección: antes de calcular nada, mirar si el Higgs choca con lo que cae.
+
+### 8. La caja que no se abre
+
+La cuerda 70 encendía primero campos neutros, y su color estaba dentro de una fuerza mayor. Nos preguntábamos si se podía abrir esa caja. No se puede con campos corrientes. Solo tres tiran de la tapa, y los tres tiran hacia el mismo lado. Para abrirla sin gastar energía harían falta dos equipos, uno a cada lado. Apartada.
+
+### 9. Lo que corregimos
+
+Uno de nuestros programas busca qué cargas quedan después de caer. Hemos visto que a veces no encuentra una que sí existe. Lo que encuentra vale, pero sus «no hay ninguna» están en comprobación, y los hemos marcado.
+
+Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
+
+## 1 de enero (octava entrada): ocho cuerdas con tres planos distintos y solo nuestras fuerzas
 
 **En una frase.** Hemos juntado en una misma cuerda dos cosas que antes salían por separado, y hemos aprendido que una protección demasiado buena también es una cárcel. *Ningún número medido sale todavía.*
 

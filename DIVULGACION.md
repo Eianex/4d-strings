@@ -2,7 +2,7 @@
 
 ## Lo último (1 de enero, tercera entrada): el tres ata la carga eléctrica al color
 
-**En una frase.** Hemos quitado a una cuerda su paso de orden tres para ver qué hacía: sin él desaparecen el top y las familias, y aparecen partículas sueltas con un tercio de carga. *La cuerda es la 9:0, la de ayer. Ningún número medido sale todavía de ella.*
+**En una frase.** Hemos quitado a una cuerda su paso de orden tres para ver qué hacía: sin él desaparecen el top y las parejas de quarks, y aparecen partículas sueltas con un tercio de carga. *La cuerda es la 9:0, la de ayer. Ningún número medido sale todavía de ella.*
 
 ### 1. Una regla que nadie ha visto fallar
 
@@ -41,7 +41,7 @@ Sin el paso, la suma del apartado 1 da
 
 > carga + color ÷ 3 = entero − k ÷ 3, con k = 0, 1 o 2
 
-Con k = 1 y sin color, la carga es un entero menos 1/3: una partícula suelta con carga en tercios. El paso deja solo k = 0. **El mismo tres que deja las tres familias ata los tercios al color.** *Está deducido, y comprobado por código en 338 partículas.*
+Con k = 1 y sin color, la carga es un entero menos 1/3: una partícula suelta con carga en tercios. El paso deja solo k = 0. **El mismo paso que trae el top y las tres familias completas ata los tercios al color.** *Está deducido, y comprobado por código en 338 partículas.*
 
 ¿Cómo se vería en un detector? Una partícula suelta con carga 1/3 no podría desaparecer del todo: la más ligera duraría para siempre. En esta cuerda no las hay.
 
@@ -71,7 +71,7 @@ Aquí t es la suma de los seis cuadrados. ¿Cuándo llega a cero?
 > t = 0,088 ÷ 0,246 = 0,36
 > cada campo: 0,36 ÷ 6 = 0,06, y la raíz de 0,06 es 0,24
 
-Como 0,24 es menor que 0,58, *esto pasa antes de que llegue el freno*. La partícula se enciende y rompe la fuerza débil a unos 10¹⁷ GeV. En nuestro mundo se rompe a 246 GeV, casi mil billones de veces menos. **El vacío que la cuerda elige sola no es nuestro mundo**, hasta donde lo hemos seguido. Falta ver dónde acaba.
+Como 0,24 es menor que 0,58, *esto pasa antes de que llegue el freno*. La partícula se enciende y rompe la fuerza débil a unos 10¹⁷ GeV. En nuestro mundo se rompe a 246 GeV, cientos de billones de veces menos. **El vacío que la cuerda elige sola no es nuestro mundo**, hasta donde lo hemos seguido. Falta ver dónde acaba.
 
 ### 5. N30, con los tamaños de verdad
 

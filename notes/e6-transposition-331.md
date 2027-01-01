@@ -11805,7 +11805,7 @@ Informes `build-three`, `build-phi4`, `build-hold`, `build-n30` y `build-onesix`
 
 El 99, curado. El 446 no, y en N30 el 617 tampoco. Las cargas de 99, 446 y 477 suman cero y sus masas suman −0,018: ningún término D los hace positivos a los tres.
 
-**5. N30 con tamaños de verdad** (R18370 a R18375). Los ceros tienen 46 direcciones reales; 19 son tamaños. Hay unos 15 datos: *ajustar tamaños no predice nada.* Veinticuatro ceros mirados.
+**5. N30 con tamaños de verdad** (R18370 a R18375). Los ceros tienen 46 direcciones reales; 19 son tamaños. Hay unos 15 datos: *ajustar tamaños no predice nada.* Mirados 36 casos; para el cambio del d, 24.
 
 | | N30 | Hace falta |
 |---|---:|---:|

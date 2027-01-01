@@ -14,7 +14,7 @@ import time
 import build_oneturn as T
 import build_ten as T10
 import numpy as np
-from build_nolock import whole
+from build_nolock import KIND, whole
 
 C = collections.Counter
 _mem = {}
@@ -279,5 +279,183 @@ def twelve(seconds="55", first="0", step="1"):
     pickle.dump(good, open(f"local/twelve_{first}_{step}.pkl", "wb"))
 
 
+def born(o, j):
+    """(box, plane) of a fermion; plane 0 = not in box 0; plane "lost" = partner of a lost force"""
+    a, r = int(o.s.out["f"][2][j, 0]), o.p.fr[j][6:]
+    if a == 0 and len(set(np.sign(r).tolist())) == 1:
+        return 0, "lost"
+    return a, int(np.argmax(r * np.sign(r.prod()))) + 1 if a == 0 else 0
+
+
+def products(o):
+    """first-order Q u H_u and Q d H_d, L e H_d by scalar: {scalar: [(born Q, born u)]}, rank"""
+    p = o.p
+    at = collections.defaultdict(list)
+    for a, b, h in p.tops()[2]:
+        at[h].append((a, b))
+    down = (p.lf == 2 * np.array([0, 1, -1, 1])).all(1)
+    return at, down
+
+
+def look(z):
+    """everything asked about one string"""
+    from build_onebest import Our
+    vb, w, three, lk, gr, q = z
+    s = Gen(vb, 12, engine("twelve")).spectrum()
+    lk = [(i, x) for i, v in lk for x in v]
+    lk = sorted(lk, key=lambda y: ("+" in y[1], y[1].count("+")))[:1]
+    out = []
+    for _n1, _n2, S in three:
+        o = Our((vb, (w - 1,), lk, 0, S), s)
+        d = o.summary()
+        a, b, x, c = np.array(S)
+        col = (2 * a + b) / 3, (a + 2 * b) / 3
+        y = x - (x @ a) * col[0] - (x @ b) * col[1] - (x @ c) * c / 2
+        v = o.vis
+        free = np.abs(v @ np.array([a, b, c]).T).max(1) < 1e-6
+        d["right"] = int((free & (np.abs(6 * v @ y) > .5)).sum())            # kept roots without colour or weak force and with charge: right-handed force
+        d["lepto"] = int(((np.abs(v @ np.array([a, b]).T).max(1) > 1e-6) & (np.abs(6 * v @ y) > .5)).sum())
+        d["boxes"] = {a: n for a, n in boxes12(o).items() if any(n)}
+        for k in "Que":
+            d["born " + k] = sorted((born(o, j) for j in o.p.F[k]), key=str)
+            d["born ~" + k] = sorted((born(o, j) for j in o.p.F["~" + k]), key=str)
+        at, _ = products(o)
+        d["products"] = sorted([sorted(((born(o, a), born(o, b)) for a, b in v), key=str) + [("H", int(s.out["s"][2][h, 0]))] for h, v in at.items()], key=str)
+        d["extra vectors"] = s.extra
+        out.append((d, o))
+    return out
+
+
+def boxes12(o):
+    a = o.s.out["f"][2][:, 0]
+    return {q: [int((a[o.p.F[k]] == q).sum() - (a[o.p.F["~" + k]] == q).sum()) for k in KIND] for q in range(0, 12, 2)}
+
+
+def load():
+    L = []
+    for i in range(8):
+        L += pickle.load(open(f"local/twelve_{i}_8.pkl", "rb"))
+    return L
+
+
+def exam(seconds="55"):
+    L, t0 = load(), time.time()
+    try:
+        D = pickle.load(open("local/twelve_exam.pkl", "rb"))
+    except FileNotFoundError:
+        D = {}
+    for i, z in enumerate(L):
+        if i not in D and time.time() - t0 < float(seconds):
+            D[i] = [d for d, _ in look(z)]
+    pickle.dump(D, open("local/twelve_exam.pkl", "wb"))
+    print("strings", len(L), "done", len(D), round(time.time() - t0), "s")
+    c, by = C(), collections.defaultdict(list)
+    for i, v in sorted(D.items()):
+        for j, d in enumerate(v):
+            pl = str({k: sorted([p if b == 0 else f"box {b}" for b, p in d["born " + k] if p != "lost"], key=str) for k in "Que"}) if d["right"] == 0 and d["lock"] else "-"
+            c[("lock", bool(d["lock"])), ("right-handed force", d["right"] > 0), ("SU(4)", d["lepto"] > 0), ("families", pl), ("ranks of the up products", str(sorted(set(d["tops"][1]))))] += 1
+            by[str(d)].append((i, j))
+    print("places", sum(c.values()), "different", len(by))
+    for a, b in sorted(c.items(), key=str):
+        print("   ", b, a)
+    for a, b in by.items():
+        print(b[:3], len(b), a)
+
+
+def one(*num):
+    """NUMBER:PLACE ... : where the weak force sits, forces, products with their Higgs and couplings of d and e, scalars by box, D = 0"""
+    from build_onebest import forces
+    L = load()
+    for nm in num:
+        i, j = map(int, nm.split(":"))
+        d, o = look(L[i])[j]
+        s, p = o.s, o.p
+        S = np.array(p.S)
+        fac = [(n, w, bool((np.abs(S[3] @ r.T) > 1e-6).any()), bool((np.abs(S[:2] @ r.T) > 1e-6).any())) for n, r, w in s.G]
+        print(nm, d["group"], "| factors (name, block, holds the weak force, holds colour)", [z for z in fac if z[2] or z[3]], "| 36 V", np.round(36 * s.v, 2).tolist())
+        print("    lock", d["lock"], "gravitini", s.gravitini(), "tachyon", s.tachyon(), "anomaly", T.B.anomaly(T.Box(p.f)))
+        forces(o)
+        sec = s.out["f"][2][:, 0]
+        for k in KIND:
+            for g in ("", "~"):
+                v = p.F[g + k]
+                if len(v):
+                    print("    ", g + k, [(born(o, q), dims(o, p.f[q])) for q in v])
+        for a, b, h in p.tops()[2]:
+            print("     product", "Q", born(o, a), dims(o, p.f[a]), "u", born(o, b), dims(o, p.f[b]), "H", int(h), "box", int(s.out["s"][2][h, 0]), dims(o, p.b[h]))
+        half = sec % 2 == 1
+        print("     half charges: hidden factors felt", C(dims(o, q) for q in p.f[half]))
+        odd = s.out["s"][2][:, 0] % 2 == 1
+        print("     odd scalars", C((int(a), dims(o, q)) for a, q in zip(s.out["s"][2][odd, 0], p.b[odd], strict=True)))
+
+
+def weakest(n, loose=.05):
+    """largest common 1 / alpha at 3e17 GeV with the three forces joined (difference below LOOSE), pairs n with free masses above 1 TeV, one loop, k_Y = 5/3; None if they do not join"""
+    from scipy.optimize import linprog
+    A3 = {1: 0, 3: .5, 6: 2.5, 8: 3}
+    sp = [(k, v) for k, v in sorted(n.items()) if v and k != (1, 1, 0)]
+    b = np.array([[4 / 3 * (y / 6)**2 * c * w * .6, 4 / 3 * c * {1: 0, 2: .5, 3: 2}[w], 4 / 3 * A3[c] * w] for (c, w, y), _ in sp]).T
+    top = 5.27e17 * .6
+    up = np.array([.6 * 127.95 * (1 - .2312), 127.95 * .2312, 1 / .118]) - np.array([41 / 10, -19 / 6, -7]) * np.log(top / 91.19) / 2 / np.pi
+    lg, k = np.log(top / 1e3) / 2 / np.pi, len(sp)
+    A = np.vstack([np.c_[-b, -np.ones(3)], np.c_[b, np.ones(3)]])
+    r = linprog(np.r_[np.zeros(k), -1.], A_ub=A, b_ub=np.r_[loose - up, up + loose], bounds=[(0, v * lg) for _, v in sp] + [(0, None)], method="highs")
+    return None if r.x is None else (round(float(r.x[k]), 1), {q: round(float(x / lg), 2) for (q, _), x in zip(sp, r.x, strict=False) if x > 1e-6})
+
+
+def downs(o):
+    """first-order products of b and tau: [(born Q, born d, box of H_d)], [(born L, born e, box)]"""
+    from build_nolock import FIVE
+    p = o.p
+    at = lambda l, w: np.flatnonzero((l == 2 * np.array(w)).all(1))
+    Q, H3, H4 = at(p.lf, FIVE[0] + FIVE[4]), at(p.lb, -FIVE[3]), at(p.lb, -FIVE[4])
+    box = lambda h: int(o.s.out["s"][2][h, 0])
+    return (sorted({(born(o, a), born(o, b), box(h)) for a, b, h in p.terms(Q, p.F["d"], H4)}, key=str) if len(H4) else [], len(p.terms(Q, p.F["d"], H4)),
+            sorted({(born(o, a), born(o, b), box(h)) for a, b, h in p.terms(p.F["L"], p.F["e"], H3)}, key=str) if len(H3) else [], len(p.terms(p.F["L"], p.F["e"], H3)))
+
+
+def best(out=""):
+    """locked strings without right-handed force: forces, bottom, tau; all clean strings to the file OUT"""
+    import contextlib
+    import io
+
+    from build_nofall import miss
+    from build_onebest import forces
+    rows, seen, tot = [], {}, C()
+    for i, z in enumerate(load()):
+        for j, (d, o) in enumerate(look(z)):
+            with contextlib.redirect_stdout(io.StringIO()):
+                forces(o)
+            free = o.pairs[False]
+            weak = next(n for n, r, w in o.s.G if (np.abs(np.array(o.p.S)[3] @ r.T) > 1e-6).any())
+            col = next(n for n, r, w in o.s.G if (np.abs(np.array(o.p.S)[:2] @ r.T) > 1e-6).any())
+            v = dict(colour_in=col, weak_in=weak, right=d["right"], pairs=d["pairs"], miss=miss(free)[0], weakest=weakest(free), odd=(d["odd_scalars"], d["odd_coloured"], d["odd_weak"]), half=(d["half"], d["half_coloured"], d["half_weak"]), left_by_D=d["breaker"][1:], ups=[len(d["products"]), sorted(set(d["tops"][1]))], downs=downs(o))
+            yes = lambda q: "yes" if q else "no"
+            pl = {k: sorted((C(p for b, p in d["born " + k] if b == 0 and p != "lost") - C(p for b, p in d["born ~" + k] if b == 0 and p != "lost")).elements()) for k in "Que"}
+            x = np.array(o.p.S)[2]
+            bad = sum(int(((np.round(2 * o.s.out[q][0] @ x).astype(int) - o.s.out[q][2][:, 0]) % 2).any()) for q in "fsv")
+            tot["states"] += sum(len(o.s.out[q][0]) for q in "fsv") * (j == 0)
+            tot["strings with a state against the law"] += bad > 0
+            col5 = f"lock {yes(d['lock'])} | lock in one force {yes(d['lock'] and '+' not in d['lock'][0][1])} | no right-handed force {yes(not d['right'])} | only SU(3)xSU(2) of our side as it stands {yes(len(o.vis) == 8)} | D = 0 leaves only SU(3)xSU(2) {yes(d['breaker'][1] == 8)} | planes of net Q {pl['Q']} u {pl['u']} e {pl['e']} all three {yes(all(v == [1, 2, 3] for v in pl.values()))} | one heavy up quark per Higgs {yes(set(d['tops'][1]) == {1})} | twins (two equal) {yes(2 in d['tops'][1])} | charge + colour/3 = box/2 {yes(not bad)}"
+            tot[col5.split(" | planes")[0], "u, e planes 1 2 3:", pl["u"] == pl["e"] == [1, 2, 3], "one per Higgs", set(d["tops"][1]) == {1}] += 1
+            rows.append(f"{i}:{j} | {col5} | k 6 | net {d['net']} pairs {d['pairs']} | lock {d['lock']} | group {d['group']} | {v} | boxes {d['boxes']} | up products {d['products']} | place36 {np.round(36 * np.array(o.p.S)).astype(int).tolist()} | V72 {np.round(72 * o.s.v).astype(int).tolist()}")
+            assert np.abs(np.round(72 * o.s.v) / 72 - o.s.v).max() < 1e-5
+            if d["lock"] and not d["right"]:
+                seen.setdefault((d["group"], str(d["lock"]), str(v)), []).append(f"{i}:{j}")
+    for (g, lk, v), n in sorted(seen.items(), key=lambda x: x[0][2]):
+        print(n[:3], len(n), g, lk, v)
+    print("lack of string 12 (8 d, 7 L): with Q pairs added", {q: (miss({(3, 1, 2): 8, (1, 2, 3): 7, (3, 2, 1): q, (3, 2, 5): 1}), weakest({(3, 1, 2): 8, (1, 2, 3): 7, (3, 2, 1): q, (3, 2, 5): 1})) for q in (0, .5, 1, 2)})
+    for a, b in sorted(tot.items(), key=str):
+        print("   ", b, a)
+    if out:
+        with open(out, "w") as f:
+            f.write("# clean three-family strings of ONE generator of order twelve: right turn (1,7,4)/12 with a whole turn more, left shift V = V72/72 (33 coordinates, blocks E8 (12) E8 (12) E6 (9) of build_noexo.E, lattice E8+E8+E6), 6 V.x = 3, no tachyon, no gravitino\n# read: build_twelve.Gen([V[0:12], V[12:24], V[24:33]], 12, engine('twelve')).spectrum(); place36/36 = a, b (colour), x (lost), c (weak); NUMBER:PLACE\n" + "\n".join(rows) + "\n")
+
+
+def dims(o, q):
+    """simple factors felt by a vector, apart from ours"""
+    return "+".join(sorted(f"{n}@{w}" for n, r, w in o.s.G if np.abs(r @ q).max() > 1e-6)) or "none"
+
+
 if __name__ == "__main__":
-    {"test": test, "squares": squares, "twelve": twelve}[sys.argv[1]](*sys.argv[2:])
+    {"test": test, "squares": squares, "twelve": twelve, "exam": exam, "one": one, "best": best}[sys.argv[1]](*sys.argv[2:])

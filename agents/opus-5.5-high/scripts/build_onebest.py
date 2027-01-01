@@ -20,7 +20,6 @@ from scipy.optimize import linprog
 from scipy.sparse.csgraph import connected_components
 
 C = collections.Counter
-T.other("E6E6E6A2A2")
 
 
 class One(T.Turn):
@@ -41,6 +40,7 @@ class One(T.Turn):
 
 def load():
     """strings without tachyon or gravitino; one of each set of fermion and scalar norms under every force"""
+    T.other("E6E6E6A2A2")
     L = []
     for f in sorted(glob.glob("local/six_E6E6E6A2A2_*_12.pkl"), key=lambda x: int(x.split("_")[-2])):
         L += pickle.load(open(f, "rb"))
@@ -69,9 +69,9 @@ def dims(s, P):
 
 
 class Our:
-    def __init__(self, z):
+    def __init__(self, z, s=None):
         vb, _pl, self.lk, _g, S = z
-        self.s = s = One(vb=vb).spectrum()
+        self.s = s = s or One(vb=vb).spectrum()
         self.p = Place(s, S)
         self.i = _pl[0]
         a, b, x, c = np.array(S)
@@ -192,9 +192,32 @@ def law(*num):
             print("   ", n, q)
 
 
+def forces(o):
+    """contents under the three forces, half charges included; pairs; miss with free masses"""
+    from build_nofall import miss
+    p = o.p
+    # contents under the three forces, half charges included
+    a, b, x, c = p.S
+    col = (2 * a + b) / 3, (a + 2 * b) / 3
+    y = x - (x @ a) * col[0] - (x @ b) * col[1] - (x @ c) * c / 2
+    l = np.round(p.f @ np.array([a, b, c]).T).astype(int)
+    d = {(0, 0): 1, (1, 0): 3, (0, 1): -3, (1, 1): 8, (2, 0): 6, (0, 2): -6}
+    n = C((d[tuple(v[:2].tolist())], int(v[2]) + 1, round(6 * float(q @ y)) + 0, bool(np.abs(o.H @ q).max() > 1e-6)) for v, q in zip(l, p.f, strict=True) if (v >= 0).all())
+    pairs = {True: C(), False: C()}
+    left = C()
+    for (e, w, q, h), v in n.items():
+        k = (-e if abs(e) in (3, 6) else e, w, -q, h)
+        left[e, w, q, h] = v - n[k] if k != (e, w, q, h) else 0
+        if k >= (e, w, q, h):
+            pairs[h][abs(e), w, abs(q)] += min(v, n.get(k, 0)) / (1 if k != (e, w, q, h) else 2)
+    o.pairs = pairs
+    print("    k_Y", round(2 * float(y @ y), 4), "net (colour, weak, 6Y, feels the lock)", {k: v for k, v in left.items() if v > 0})
+    print("    pairs without the lock", dict(pairs[False]), "with it", dict(pairs[True]))
+    print("    forces, miss, 1 / alpha, pairs at work: without the lock", miss(pairs[False]), "| all", miss(pairs[False] + pairs[True]))
+
+
 def planes(*num):
     """where every Q, u, d, L, e is born: box, plane (box 0: the plane whose label differs; box 2, 4: labels of E6), net contents for the forces, first-order tops"""
-    from build_nofall import miss
     L = load()
     for i in map(int, num):
         o = Our(L[i])
@@ -208,23 +231,7 @@ def planes(*num):
         print("   ", "H_u", dict(C((int(o.s.out["s"][2][j, 0]), tuple(int(z) for z in p.br[j][6:])) for j in p.B["H_u"])))
         for a, b, h in p.tops()[2]:
             print("    product", "Q", p.fr[a][6:].tolist(), "u", p.fr[b][6:].tolist(), "H_u", h, p.br[h][6:].tolist(), "boxes", int(sec[a]), int(sec[b]), "| overlap Q.Q'", [round(float(p.f[a] @ p.f[z]), 2) for z in p.F["Q"]])
-        # contents under the three forces, half charges included
-        a, b, x, c = p.S
-        col = (2 * a + b) / 3, (a + 2 * b) / 3
-        y = x - (x @ a) * col[0] - (x @ b) * col[1] - (x @ c) * c / 2
-        l = np.round(p.f @ np.array([a, b, c]).T).astype(int)
-        d = {(0, 0): 1, (1, 0): 3, (0, 1): -3, (1, 1): 8, (2, 0): 6, (0, 2): -6}
-        n = C((d[tuple(v[:2].tolist())], int(v[2]) + 1, round(6 * float(q @ y)) + 0, bool(np.abs(o.H @ q).max() > 1e-6)) for v, q in zip(l, p.f, strict=True) if (v >= 0).all())
-        pairs = {True: C(), False: C()}
-        left = C()
-        for (e, w, q, h), v in n.items():
-            k = (-e if abs(e) in (3, 6) else e, w, -q, h)
-            left[e, w, q, h] = v - n[k] if k != (e, w, q, h) else 0
-            if k >= (e, w, q, h):
-                pairs[h][abs(e), w, abs(q)] += min(v, n.get(k, 0)) / (1 if k != (e, w, q, h) else 2)
-        print("    k_Y", round(2 * float(y @ y), 4), "net (colour, weak, 6Y, feels the lock)", {k: v for k, v in left.items() if v > 0})
-        print("    pairs without the lock", dict(pairs[False]), "with it", dict(pairs[True]))
-        print("    forces, miss, 1 / alpha, pairs at work: without the lock", miss(pairs[False]), "| all", miss(pairs[False] + pairs[True]))
+        forces(o)
 
 
 def every():
@@ -253,6 +260,7 @@ def every():
 
 def chance(seconds="45"):
     """tachyon and lock on random strings with a place k = 3, whatever their families"""
+    T.other("E6E6E6A2A2")
     tl, hit = pickle.load(open("local/squares_E6E6E6A2A2_0.pkl", "rb"))
     rng, n, t0 = np.random.default_rng(7), C(), time.time()
     while time.time() - t0 < float(seconds):

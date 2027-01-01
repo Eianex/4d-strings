@@ -1,0 +1,392 @@
+# build-nofall, data. 1 January 2027
+## right, count
+turned sector 0 ordinary {'s': 6, 'v': 1, 'f': 4} classes {('s', 0): 6, ('v', 0): 1, ('f', 0): 4}
+turned sector 0 division {'f': 4} classes {('f', 0): 4}
+turned sector 1 ordinary {'s': 3} classes {('s', 0): 1, ('s', 1): 1, ('s', 2): 1}
+turned sector 1 division {'s': 6, 'f': 3} classes {('s', 0): 2, ('s', 1): 2, ('s', 2): 2, ('f', 0): 1, ('f', 1): 1, ('f', 2): 1}
+turned sector 2 ordinary {'s': 9} classes {('s', 0): 3, ('s', 1): 3, ('s', 2): 3}
+turned sector 2 division {'f': 9} classes {('f', 0): 3, ('f', 1): 3, ('f', 2): 3}
+turned sector 3 ordinary {'s': 4, 'f': 2} classes {('s', 0): 4, ('f', 0): 2}
+turned sector 3 division {'s': 4, 'f': 2} classes {('s', 0): 4, ('f', 0): 2}
+turned sector 4 ordinary {'s': 9, 'f': 9} classes {('s', 0): 3, ('s', 1): 3, ('s', 2): 3, ('f', 0): 3, ('f', 1): 3, ('f', 2): 3}
+turned sector 4 division {} classes {}
+turned sector 5 ordinary {'s': 3, 'f': 3} classes {('s', 0): 1, ('s', 1): 1, ('s', 2): 1, ('f', 0): 1, ('f', 1): 1, ('f', 2): 1}
+turned sector 5 division {'s': 6} classes {('s', 0): 2, ('s', 1): 2, ('s', 2): 2}
+strings 444 done 444 0 s
+scalars of the division, all: [(16, 6), (24, 24), (32, 12), (48, 2), (64, 36), (72, 4), (80, 8), (88, 20), (96, 8), (112, 8), (120, 8), (128, 106), (144, 16), (160, 14), (176, 10), (192, 28), (200, 8), (208, 18), (216, 10), (224, 6), (240, 14), (248, 2), (256, 28), (264, 2), (288, 8), (304, 2), (312, 6), (320, 6), (328, 2), (336, 6), (344, 2), (368, 4), (392, 4), (400, 4), (448, 2)]
+with the lock: [(16, 2), (64, 8), (80, 4), (88, 4), (112, 2), (128, 46), (144, 4), (160, 2), (176, 2), (192, 6), (216, 8), (224, 4), (240, 6), (248, 2), (256, 24), (264, 2), (288, 8), (312, 6), (320, 4), (328, 2), (336, 2), (344, 2), (368, 4), (392, 4), (400, 4), (448, 2)]
+none: []
+turned sectors that bring them Counter({1: 436, 5: 436, 3: 360})
+## who
+done 164 left 0 0 s
+    164 lock
+    68 right-handed force
+    16 blind
+    12 no weak scalar of the division
+    22 no coloured scalar of the division
+    8 neither
+    0 blind and no weak
+    0 blind and neither
+1 [7, 12] 2 (blind, no weak, no colour) (False, False, False) scalars 128 [('(1,1,1;1)', 32), ('(1,2,2;1)', 8), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2)]
+1 [8, 13] 2 (blind, no weak, no colour) (False, False, True) scalars 64 [('(1,1,1;1)', 32), ('(1,2,2;1)', 8)]
+1 [9, 14] 2 (blind, no weak, no colour) (True, False, False) scalars 288 [('(1,1,1;1)', 32), ('(1,2,2;1)', 16), ('(4,1,1;8)', 2), ('(4,2,1;1)', 4), ('(4b,1,1;8b)', 2), ('(4b,2,1;1)', 4)]
+2 [2, 14] 2 (blind, no weak, no colour) (False, False, False) scalars 176 [('(1,1,1;1)', 64), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2), ('(6,1,1;1)', 8)]
+4 [18, 22] 2 (blind, no weak, no colour) (False, False, False) scalars 240 [('(1,1,1;1)', 32), ('(1,1,2;8)', 2), ('(1,1,2;8b)', 2), ('(1,2,1;8)', 2), ('(1,2,1;8b)', 2), ('(1,2,2;1)', 8), ('(6,1,1;1)', 8)]
+4 [19, 23] 2 (blind, no weak, no colour) (False, False, False) scalars 448 [('(1,1,1;1)', 96), ('(1,2,1;8)', 4), ('(1,2,1;8b)', 4), ('(1,2,2;1)', 8), ('(4,1,1;8)', 2), ('(4,1,2;1)', 4), ('(4b,1,1;8b)', 2), ('(4b,1,2;1)', 4)]
+5 [8, 11] 2 (blind, no weak, no colour) (False, False, False) scalars 192 [('(1,1,1;1)', 80), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2), ('(6,1,1;1)', 8)]
+6 [10, 15] 2 (blind, no weak, no colour) (False, False, False) scalars 400 [('(1,1,1;1)', 80), ('(1,1,2;8)', 4), ('(1,1,2;8b)', 4), ('(4,1,1;8)', 2), ('(4,2,1;1)', 4), ('(4b,1,1;8b)', 2), ('(4b,2,1;1)', 4)]
+7 [2, 3] 2 (blind, no weak, no colour) (False, False, False) scalars 144 [('(1,1,1;1)', 48), ('(1,2,2;1)', 8), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2)]
+7 [6, 13] 2 (blind, no weak, no colour) (True, False, False) scalars 320 [('(1,1,1;1)', 64), ('(1,2,2;1)', 16), ('(4,1,1;8)', 2), ('(4,2,1;1)', 4), ('(4b,1,1;8b)', 2), ('(4b,2,1;1)', 4)]
+8 [20, 21] 2 (blind, no weak, no colour) (False, False, False) scalars 392 [('(1,1,1;1)', 112), ('(1,1,1;28)', 2), ('(1,1,1;28b)', 2), ('(1,2,2;1)', 4), ('(4,1,2;1)', 4), ('(4,2,1;1)', 4), ('(4b,1,2;1)', 4), ('(4b,2,1;1)', 4), ('(6,1,1;1)', 4)]
+8 [0, 3] 2 (blind, no weak, no colour) (True, False, True) scalars 128 [('(1,2,1;8)', 4), ('(1,2,1;8b)', 4)]
+9 [18, 19] 2 (blind, no weak, no colour) (False, False, False) scalars 256 [('(1,1,1;1)', 112), ('(1,2,2;1)', 8), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2), ('(6,1,1;1)', 8)]
+9 [0, 1] 2 (blind, no weak, no colour) (True, False, True) scalars 128 [('(1,2,1;8)', 4), ('(1,2,1;8b)', 4)]
+10 [19, 22] 2 (blind, no weak, no colour) (False, False, False) scalars 256 [('(1,1,1;1)', 112), ('(1,2,2;1)', 8), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2), ('(6,1,1;1)', 8)]
+10 [1, 3] 2 (blind, no weak, no colour) (False, False, True) scalars 64 [('(1,1,1;1)', 32), ('(1,2,2;1)', 8)]
+10 [8, 9] 2 (blind, no weak, no colour) (False, True, False) scalars 128 [('(1,1,1;1)', 80), ('(6,1,1;1)', 8)]
+10 [0, 2] 2 (blind, no weak, no colour) (True, False, True) scalars 128 [('(1,2,1;8)', 4), ('(1,2,1;8b)', 4)]
+11 [6, 17] 2 (blind, no weak, no colour) (False, False, False) scalars 256 [('(1,1,1;1)', 112), ('(1,2,2;1)', 8), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2), ('(6,1,1;1)', 8)]
+11 [2, 3] 2 (blind, no weak, no colour) (False, False, True) scalars 80 [('(1,1,1;1)', 48), ('(1,2,2;1)', 8)]
+11 [1, 5] 2 (blind, no weak, no colour) (False, True, False) scalars 112 [('(1,1,1;1)', 64), ('(6,1,1;1)', 8)]
+11 [0, 4] 2 (blind, no weak, no colour) (True, False, True) scalars 128 [('(1,2,1;8)', 4), ('(1,2,1;8b)', 4)]
+14 [8, 18] 2 (blind, no weak, no colour) (False, False, False) scalars 128 [('(1,1,1;1)', 64), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2)]
+14 [9, 19] 2 (blind, no weak, no colour) (False, False, False) scalars 256 [('(1,1,1;1)', 64), ('(1,1,2;8)', 2), ('(1,1,2;8b)', 2), ('(1,2,1;8)', 2), ('(1,2,1;8b)', 2), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2)]
+14 [1, 2] 2 (blind, no weak, no colour) (False, False, False) scalars 368 [('(1,1,1;1)', 112), ('(1,2,2;1)', 8), ('(4,1,2;1)', 4), ('(4,2,1;1)', 4), ('(4b,1,2;1)', 4), ('(4b,2,1;1)', 4), ('(6,1,1;1)', 16)]
+14 [0, 3] 2 (blind, no weak, no colour) (False, False, True) scalars 128 [('(1,1,2;8)', 2), ('(1,1,2;8b)', 2), ('(1,2,1;8)', 2), ('(1,2,1;8b)', 2)]
+15 [2, 19] 2 (blind, no weak, no colour) (False, False, False) scalars 128 [('(1,1,1;1)', 64), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2)]
+15 [3, 18] 2 (blind, no weak, no colour) (False, False, False) scalars 256 [('(1,1,1;1)', 64), ('(1,1,2;8)', 2), ('(1,1,2;8b)', 2), ('(1,2,1;8)', 2), ('(1,2,1;8b)', 2), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2)]
+15 [1, 16] 2 (blind, no weak, no colour) (False, False, False) scalars 368 [('(1,1,1;1)', 128), ('(1,2,2;1)', 16), ('(4,1,2;1)', 4), ('(4,2,1;1)', 4), ('(4b,1,2;1)', 4), ('(4b,2,1;1)', 4), ('(6,1,1;1)', 8)]
+15 [14, 29] 2 (blind, no weak, no colour) (False, False, True) scalars 128 [('(1,1,1;1)', 96), ('(1,2,2;1)', 8)]
+15 [0, 15] 2 (blind, no weak, no colour) (False, False, True) scalars 128 [('(1,1,2;8)', 2), ('(1,1,2;8b)', 2), ('(1,2,1;8)', 2), ('(1,2,1;8b)', 2)]
+15 [13, 28] 2 (blind, no weak, no colour) (False, False, True) scalars 192 [('(1,1,1;1)', 128), ('(1,2,2;1)', 16)]
+19 [5, 21] 2 (blind, no weak, no colour) (True, False, False) scalars 128 [('(1,1,1;1)', 64), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2)]
+19 [6, 20] 2 (blind, no weak, no colour) (True, False, False) scalars 256 [('(1,1,1;1)', 64), ('(1,2,1;8)', 4), ('(1,2,1;8b)', 4), ('(4,1,2;1)', 2), ('(4,2,1;1)', 2), ('(4b,1,2;1)', 2), ('(4b,2,1;1)', 2)]
+## fall (build_choose, unchanged), strings looked at before the closed search
+1:7 | neutral fields 82 | multiplets of the division 20
+    TOTAL {'ours': 'pairs 24, multiplets with a falling flat direction 8', 'hidden': 'pairs 88, multiplets with a falling flat direction 12'} | first one to turn: sum of phi^2 = -0.147 M_s^2
+1:8 | neutral fields 64 | multiplets of the division 8
+    TOTAL {'ours': 'pairs 16, multiplets with a falling flat direction 0', 'hidden': 'pairs 56, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 9.0 M_s^2
+2:2 | neutral fields 60 | multiplets of the division 24
+    TOTAL {'ours': 'pairs 20, multiplets with a falling flat direction 8', 'hidden': 'pairs 88, multiplets with a falling flat direction 16'} | first one to turn: sum of phi^2 = -0.019 M_s^2
+4:18 | neutral fields 56 | multiplets of the division 16
+    TOTAL {'ours': 'pairs 40, multiplets with a falling flat direction 6', 'hidden': 'pairs 48, multiplets with a falling flat direction 6'} | first one to turn: sum of phi^2 = -0.026 M_s^2
+4:19 | neutral fields 40 | multiplets of the division 20
+    TOTAL {'ours': 'pairs 48, multiplets with a falling flat direction 2', 'hidden': 'pairs 56, multiplets with a falling flat direction 8'} | first one to turn: sum of phi^2 = 0.005 M_s^2
+5:8 | neutral fields 44 | multiplets of the division 20
+    TOTAL {'ours': 'pairs 8, multiplets with a falling flat direction 4', 'hidden': 'pairs 48, multiplets with a falling flat direction 14'} | first one to turn: sum of phi^2 = -0.007 M_s^2
+6:10 | neutral fields 46 | multiplets of the division 26
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 4', 'hidden': 'pairs 46, multiplets with a falling flat direction 12'} | first one to turn: sum of phi^2 = -0.077 M_s^2
+7:2 | neutral fields 64 | multiplets of the division 16
+    TOTAL {'ours': 'pairs 24, multiplets with a falling flat direction 4', 'hidden': 'pairs 88, multiplets with a falling flat direction 10'} | first one to turn: sum of phi^2 = -0.02 M_s^2
+8:20 | neutral fields 65 | multiplets of the division 36
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 0', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 9.0 M_s^2
+9:18 | neutral fields 71 | multiplets of the division 44
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 0', 'hidden': 'pairs 0, multiplets with a falling flat direction 8'} | first one to turn: sum of phi^2 = 9.0 M_s^2
+10:19 | neutral fields 71 | multiplets of the division 36
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 0', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 9.0 M_s^2
+10:1 | neutral fields 70 | multiplets of the division 16
+    TOTAL {'ours': 'pairs 28, multiplets with a falling flat direction 4', 'hidden': 'pairs 92, multiplets with a falling flat direction 12'} | first one to turn: sum of phi^2 = -0.056 M_s^2
+## bound
+9:18 neutral 71 multiplets 44 | lower limits of sum K u: [(-0.5, 4), (-0.3, 10), (-0.2222, 16), (-0.2, 6), (-0.1667, 8)] | with F (0 = closed, value, limit): [((0, 0.0, 0.0), 44)] | least K [(-0.75, 4), (-0.417, 40)] | 18 s
+10:8 neutral 60 multiplets 16 | lower limits of sum K u: [(-0.7819, 2), (-0.6873, 4), (-0.5797, 2), (-0.5394, 2), (-0.5072, 2), (-0.3627, 2), (-0.1667, 2)] | with F (0 = closed, value, limit): [((0, -0.3627, -0.3627), 2), ((0, -0.4827, -0.4827), 2), ((0, -0.5072, -0.5072), 2), ((0, -0.5394, -0.5394), 2), ((0, -0.6873, -0.6873), 4), ((0, -0.7819, -0.7819), 2), ((0, 0.0, 0.0), 2)] | least K [(-1.241, 8), (-1.238, 4), (
+11:6 neutral 71 multiplets 36 | lower limits of sum K u: [(-0.5, 2), (-0.25, 12), (-0.2222, 8), (-0.2, 6), (-0.1667, 8)] | with F (0 = closed, value, limit): [((0, 0.0, 0.0), 36)] | least K [(-0.75, 2), (-0.417, 32), (-0.333, 2)] | 12 s
+11:2 neutral 70 multiplets 12 | lower limits of sum K u: [(-0.8017, 2), (-0.6631, 2), (-0.6254, 2), (-0.6184, 2), (-0.591, 2), (-0.3973, 2)] | with F (0 = closed, value, limit): [((0, -0.3973, -0.3973), 2), ((0, -0.5388, -0.5388), 2), ((0, -0.6166, -0.6166), 2), ((0, -0.6202, -0.6202), 2), ((0, -0.662, -0.662), 2), ((0, -0.6631, -0.6631), 2)] | least K [(-1.241, 6), (-1.238, 6)] | 2 s
+14:8 neutral 68 multiplets 12 | lower limits of sum K u: [(-0.5895, 4), (-0.5778, 4), (-0.1667, 4)] | with F (0 = closed, value, limit): [((0, -0.076, -0.076), 4), ((0, -0.5778, -0.5778), 4), ((0, -0.5895, -0.5895), 4)] | least K [(-1.241, 8), (-0.417, 4)] | 2 s
+14:9 neutral 68 multiplets 16 | lower limits of sum K u: [(-0.5895, 4), (-0.5778, 4), (-0.1667, 8)] | with F (0 = closed, value, limit): [((0, -0.076, -0.076), 4), ((0, -0.111, -0.111), 4), ((0, -0.5778, -0.5778), 4), ((0, -0.5895, -0.5895), 4)] | least K [(-1.241, 8), (-0.417, 4), (-0.333, 4)] | 2 s
+14:1 neutral 63 multiplets 28 | lower limits of sum K u: [(0.0, 28)] | with F (0 = closed, value, limit): [] | least K [(-0.417, 24), (-0.333, 2), (-0.25, 2)] | 1 s
+14:0 neutral 139 multiplets 4 | lower limits of sum K u: [(-0.2219, 1), (-0.1667, 3)] | with F (0 = closed, value, limit): [((0, -0.111, -0.111), 2), ((0, -0.1111, -0.1111), 1), ((0, -0.2219, -0.2219), 1)] | least K [(-0.417, 1), (-0.333, 3)] | 3 s
+1:8 neutral 64 multiplets 8 | lower limits of sum K u: [(-0.4414, 4), (-0.1667, 4)] | with F (0 = closed, value, limit): [((2, None, None), 8)] | least K [(-1.241, 2), (-1.238, 2), (-1.104, 4)] | 1 s
+15:2 neutral 84 multiplets 12 | lower limits of sum K u: [(-0.6502, 4), (-0.6455, 4), (-0.1667, 4)] | with F (0 = closed, value, limit): [((0, -0.076, -0.076), 4), ((0, -0.6455, -0.6455), 4), ((0, -0.6502, -0.6502), 4)] | least K [(-1.241, 8), (-0.417, 4)] | 6 s
+15:3 neutral 84 multiplets 16 | lower limits of sum K u: [(-0.6502, 4), (-0.6455, 4), (-0.1667, 8)] | with F (0 = closed, value, limit): [((0, -0.076, -0.076), 4), ((0, -0.6455, -0.6455), 4), ((0, -0.6502, -0.6502), 4), ((0, 0.0, 0.0), 4)] | least K [(-1.241, 8), (-0.417, 4), (-0.25, 4)] | 2 s
+15:1 neutral 63 multiplets 42 | lower limits of sum K u: [(0.0, 42)] | with F (0 = closed, value, limit): [] | least K [(-0.417, 38), (-0.333, 2), (-0.25, 2)] | 1 s
+15:14 neutral 56 multiplets 32 | lower limits of sum K u: [(-1.1033, 2), (-0.25, 4), (0.0, 4), (0.0563, 4), (0.0653, 8), (0.0679, 8), (0.1127, 2)] | with F (0 = closed, value, limit): [((0, -0.25, -0.25), 4), ((0, -0.7025, -0.7025), 2)] | least K [(-1.241, 5), (-1.238, 2), (-1.112, 2), (-1.104, 2), (-1.066, 2), (-1.059, 2), (-0.833, 2), (-0.417, 13), (-0.333, 2)] | 1 s
+15:0 neutral 131 multiplets 4 | lower limits of sum K u: [(-0.5051, 2), (-0.2222, 2)] | with F (0 = closed, value, limit): [((0, -0.2222, -0.2222), 2), ((0, -0.5051, -0.5051), 2)] | least K [(-1.104, 2), (-0.417, 2)] | 2 s
+15:13 neutral 65 multiplets 32 | lower limits of sum K u: [(-1.1033, 2), (-1.0135, 2), (-0.9882, 2), (-0.1667, 2), (0.0, 4), (0.1127, 4), (0.1306, 8), (0.1357, 8)] | with F (0 = closed, value, limit): [((2, None, None), 8)] | least K [(-1.241, 5), (-1.238, 2), (-1.104, 2), (-1.066, 2), (-0.833, 6), (-0.417, 5), (-0.333, 6), (-0.25, 4)] | 2 s
+### again, with the pairs that fall alone
+14:1 neutral 63 multiplets 28 | pairs that fall alone 24 | lower limits of sum K u: [(0.0, 28)] | with F (0 = closed, value, limit): [] | least K [(-0.417, 24), (-0.333, 2), (-0.25, 2)] | K - p.p/2, values [(-0.833, 97), (-0.667, 308), (-0.5, 70), (0.0, 456), (0.167, 338), (0.333, 312), (0.5, 80), (1.0, 28), (1.167, 15), (1.333, 60)] 6 s
+15:1 neutral 63 multiplets 42 | pairs that fall alone 0 | lower limits of sum K u: [(0.0, 42)] | with F (0 = closed, value, limit): [] | least K [(-0.417, 38), (-0.333, 2), (-0.25, 2)] | K - p.p/2, values [(-0.833, 196), (-0.667, 530), (-0.5, 100), (0.0, 622), (0.167, 491), (0.333, 438), (0.5, 108), (1.0, 54), (1.167, 30), (1.333, 77)] 1 s
+8:20 neutral 65 multiplets 36 | pairs that fall alone 0 | lower limits of sum K u: [(-0.5, 2), (-0.1667, 16), (0.0, 18)] | with F (0 = closed, value, limit): [((0, 0.0, 0.0), 18)] | least K [(-0.75, 4), (-0.417, 24), (-0.333, 8)] | K - p.p/2, values [(-1.5, 1), (-0.833, 165), (-0.667, 316), (-0.5, 122), (0.0, 593), (0.167, 422), (0.333, 468), (0.5, 134), (1.0, 15), (1.167, 89), (1.333, 8), (1.5, 7)] 2 s
+11:6 neutral 71 multiplets 36 | pairs that fall alone 4 | lower limits of sum K u: [(-0.5, 2), (-0.25, 12), (-0.2222, 8), (-0.2, 6), (-0.1667, 8)] | with F (0 = closed, value, limit): [((0, 0.0, 0.0), 36)] | least K [(-0.75, 2), (-0.417, 32), (-0.333, 2)] | K - p.p/2, values [(-0.833, 175), (-0.667, 287), (-0.5, 150), (0.0, 865), (0.167, 403), (0.333, 426), (0.5, 114), (1.0, 53), (1.167, 53), (1.333, 28), (1.5, 2)] 12 s
+10:19 neutral 71 multiplets 36 | pairs that fall alone 0 | lower limits of sum K u: [(-0.5, 6), (-0.3, 8), (-0.25, 16), (-0.2, 4), (-0.1667, 2)] | with F (0 = closed, value, limit): [((0, 0.0, 0.0), 36)] | least K [(-0.75, 6), (-0.417, 29), (-0.333, 1)] | K - p.p/2, values [(-0.833, 226), (-0.667, 260), (-0.5, 149), (0.0, 776), (0.167, 397), (0.333, 485), (0.5, 111), (1.0, 56), (1.167, 54), (1.333, 40), (1.5, 2)] 9 s
+9:18 neutral 71 multiplets 44 | pairs that fall alone 0 | lower limits of sum K u: [(-0.5, 4), (-0.3, 10), (-0.2222, 16), (-0.2, 6), (-0.1667, 8)] | with F (0 = closed, value, limit): [((0, 0.0, 0.0), 44)] | least K [(-0.75, 4), (-0.417, 40)] | K - p.p/2, values [(-1.5, 2), (-0.833, 245), (-0.667, 319), (-0.5, 172), (0.0, 984), (0.167, 491), (0.333, 572), (0.5, 141), (1.0, 71), (1.167, 74), (1.333, 49), (1.5, 4)] 14 s
+## ours
+8:20 k_Y 1.6667 | net fermions (colour, weak, 6Y, with SU(8)) {(-3, 1, -2, False): 3, (-3, 1, 4, False): 3, (1, 1, -6, False): 3, (1, 2, 3, False): 3, (3, 2, -1, False): 3} | pairs {(3, 1, 4): 3.0, (1, 1, 0): 143.5, (1, 1, 6): 3.0, (3, 1, 2): 8.0, (1, 2, 3): 7.0, (3, 2, 1): 3.0, (1, 2, 0): 16.0, (3, 2, 5): 1.0, (1, 1, 3): 16.0} | of them without SU(8) {(3, 1, 4): 3.0, (1, 1, 0): 66.5, (1, 1, 6): 3.0, (3, 1, 2): 8.0, (1, 2, 3): 7.0, (3, 2, 1): 3.0, (3, 2, 5): 1.0}
+    miss, 1 / alpha, pairs at work: all (0.0, 5.1, {(3, 1, 2): 3.08, (3, 1, 4): 1.12, (3, 2, 1): 3.0, (3, 2, 5): 1.0}) | without SU(8) (0.0, 5.1, {(3, 1, 2): 3.08, (3, 1, 4): 1.12, (3, 2, 1): 3.0, (3, 2, 5): 1.0})
+      (-0.0985, '(1,2,2;1)', 'ordinary', -21.3)
+      (-0.076, '(4,2,1;1)', 'ordinary', 8.0)
+      (-0.0647, '(6,1,1;1)', 'ordinary', -13.3)
+      (-0.0619, '(1,2,2;1)', 'division', -22.7)
+      (-0.0619, '(1,2,2;1)', 'division', 22.7)
+      (-0.0281, '(6,1,1;1)', 'division', -14.7)
+      (-0.0281, '(6,1,1;1)', 'division', 14.7)
+      (-0.0113, '(1,2,2;1)', 'ordinary', -18.7)
+      (-0.0028, '(4,2,1;1)', 'ordinary', 5.3)
+      (-0.0028, '(4b,1,2;1)', 'ordinary', 13.3)
+      (0.0141, '(1,2,2;1)', 'ordinary', -10.7)
+      (0.0324, '(1,1,1;28)', 'ordinary', 18.7)
+      (0.0352, '(4,2,1;1)', 'division', 9.3)
+      (0.0352, '(4b,2,1;1)', 'division', -9.3)
+      (0.0366, '(6,1,1;1)', 'ordinary', -5.3)
+      (0.0366, '(6,1,1;1)', 'ordinary', -5.3)
+      (0.045, '(4,1,2;1)', 'ordinary', 18.7)
+      (0.0563, '(4b,2,1;1)', 'ordinary', 13.3)
+      (0.0563, '(4b,2,1;1)', 'ordinary', 13.3)
+      (0.0605, '(4b,2,1;1)', 'division', -17.3)
+      (0.0605, '(4b,2,1;1)', 'division', -17.3)
+      (0.0661, '(4,1,2;1)', 'division', -22.7)
+      (0.0661, '(4,1,2;1)', 'division', -22.7)
+      (0.0661, '(4,1,2;1)', 'division', -22.7)
+      (0.0661, '(4,1,2;1)', 'division', -22.7)
+      (0.069, '(1,1,1;28)', 'division', 17.3)
+      (0.069, '(1,1,1;28b)', 'division', -17.3)
+      (0.0704, '(4,1,2;1)', 'ordinary', 26.7)
+      (0.076, '(4b,2,1;1)', 'ordinary', -8.0)
+9:18 k_Y 1.6667 | net fermions (colour, weak, 6Y, with SU(8)) {(-3, 1, -2, False): 3, (-3, 1, 4, False): 3, (1, 1, -6, False): 3, (1, 2, 3, False): 3, (3, 2, -1, False): 3} | pairs {(3, 1, 4): 2.0, (1, 1, 6): 2.0, (3, 1, 2): 9.0, (1, 1, 0): 114.5, (1, 2, 3): 8.0, (3, 2, 1): 2.0, (1, 2, 0): 16.0, (3, 2, 5): 1.0, (1, 1, 3): 16.0} | of them without SU(8) {(3, 1, 4): 2.0, (1, 1, 6): 2.0, (3, 1, 2): 9.0, (1, 1, 0): 65.5, (1, 2, 3): 8.0, (3, 2, 1): 2.0, (3, 2, 5): 1.0}
+    miss, 1 / alpha, pairs at work: all (0.0, 9.5, {(1, 2, 0): 1.76, (3, 1, 2): 4.96, (3, 2, 1): 2.0, (3, 2, 5): 1.0}) | without SU(8) (0.0, 20.4, {(3, 1, 2): 2.77, (3, 2, 1): 2.0, (3, 2, 5): 0.56})
+      (-0.0422, '(1,2,2;1)', 'ordinary', -8.0)
+      (-0.0239, '(1,2,2;1)', 'division', -8.0)
+      (-0.0239, '(1,2,2;1)', 'division', 8.0)
+      (-0.0225, '(1,2,2;1)', 'ordinary', -0.0)
+      (-0.0197, '(4b,2,1;1)', 'ordinary', -13.3)
+      (-0.0113, '(1,2,2;1)', 'ordinary', -8.0)
+      (-0.0084, '(6,1,1;1)', 'ordinary', -2.7)
+      (-0.0056, '(4,1,2;1)', 'ordinary', -0.0)
+      (-0.0028, '(4,2,1;1)', 'division', 0.0)
+      (-0.0028, '(4,2,1;1)', 'ordinary', -0.0)
+      (-0.0028, '(4b,1,2;1)', 'ordinary', 8.0)
+      (-0.0028, '(4b,2,1;1)', 'division', -0.0)
+      (-0.0, '(4,2,1;1)', 'ordinary', -8.0)
+      (0.0, '(4b,2,1;1)', 'ordinary', 8.0)
+      (0.0084, '(1,2,2;1)', 'division', -2.7)
+      (0.0084, '(1,2,2;1)', 'division', -2.7)
+      (0.0099, '(6,1,1;1)', 'division', -0.0)
+      (0.0099, '(6,1,1;1)', 'division', 0.0)
+      (0.0113, '(6,1,1;1)', 'ordinary', 8.0)
+      (0.0253, '(4,2,1;1)', 'ordinary', 10.7)
+      (0.0253, '(4b,1,2;1)', 'ordinary', 16.0)
+      (0.0281, '(4,1,2;1)', 'division', -13.3)
+      (0.0281, '(4,1,2;1)', 'division', -13.3)
+      (0.0352, '(1,1,1;28)', 'ordinary', 16.0)
+      (0.0366, '(6,1,1;1)', 'ordinary', 5.3)
+      (0.0422, '(6,1,1;1)', 'division', -8.0)
+      (0.0422, '(6,1,1;1)', 'division', -8.0)
+10:19 k_Y 1.6667 | net fermions (colour, weak, 6Y, with SU(8)) {(-3, 2, 1, False): 3, (1, 1, 6, False): 3, (1, 2, -3, False): 3, (3, 1, -4, False): 3, (3, 1, 2, False): 3} | pairs {(3, 1, 2): 9.0, (3, 2, 1): 2.0, (1, 1, 0): 114.5, (1, 2, 3): 8.0, (1, 1, 3): 16.0, (3, 1, 4): 2.0, (1, 1, 6): 2.0, (1, 2, 0): 16.0, (3, 2, 5): 1.0} | of them without SU(8) {(3, 1, 2): 9.0, (3, 2, 1): 2.0, (1, 1, 0): 65.5, (1, 2, 3): 8.0, (3, 1, 4): 2.0, (1, 1, 6): 2.0, (3, 2, 5): 1.0}
+    miss, 1 / alpha, pairs at work: all (0.0, 9.5, {(1, 2, 0): 1.76, (3, 1, 2): 4.96, (3, 2, 1): 2.0, (3, 2, 5): 1.0}) | without SU(8) (0.0, 20.4, {(3, 1, 2): 2.77, (3, 2, 1): 2.0, (3, 2, 5): 0.56})
+      (-0.0422, '(1,2,2;1)', 'ordinary', -8.0)
+      (-0.0422, '(1,2,2;1)', 'ordinary', -8.0)
+      (-0.031, '(4,1,2;1)', 'ordinary', -8.0)
+      (-0.0099, '(1,2,2;1)', 'division', -8.0)
+      (-0.0099, '(1,2,2;1)', 'division', 8.0)
+      (-0.0, '(4,2,1;1)', 'ordinary', -8.0)
+      (0.0, '(4b,2,1;1)', 'ordinary', 8.0)
+      (0.0028, '(4,1,2;1)', 'division', -8.0)
+      (0.0028, '(4,2,1;1)', 'ordinary', -0.0)
+      (0.0028, '(4b,1,2;1)', 'division', 8.0)
+      (0.0056, '(4b,2,1;1)', 'ordinary', -8.0)
+      (0.0113, '(6,1,1;1)', 'ordinary', 0.0)
+      (0.0141, '(1,2,2;1)', 'ordinary', 0.0)
+      (0.0225, '(4b,2,1;1)', 'division', -8.0)
+      (0.0225, '(4b,2,1;1)', 'division', -8.0)
+      (0.0225, '(6,1,1;1)', 'ordinary', 8.0)
+      (0.0253, '(4b,1,2;1)', 'ordinary', 16.0)
+      (0.0253, '(4b,1,2;1)', 'ordinary', 16.0)
+      (0.0408, '(1,1,1;28)', 'ordinary', 16.0)
+      (0.0422, '(6,1,1;1)', 'division', -8.0)
+      (0.0422, '(6,1,1;1)', 'division', -8.0)
+      (0.0422, '(6,1,1;1)', 'division', -8.0)
+      (0.0422, '(6,1,1;1)', 'division', -8.0)
+15:1 k_Y 1.6667 | net fermions (colour, weak, 6Y, with SU(8)) {(-3, 1, -2, False): 3, (-3, 1, 4, False): 3, (1, 1, -6, False): 3, (1, 2, 3, False): 3, (3, 2, -1, False): 3} | pairs {(1, 1, 0): 103.5, (3, 1, 2): 14.0, (3, 1, 4): 2.0, (1, 1, 6): 2.0, (1, 2, 3): 10.0, (3, 2, 1): 3.0, (1, 1, 3): 24.0, (1, 2, 0): 12.0, (3, 2, 5): 1.0} | of them without SU(8) {(1, 1, 0): 68.5, (3, 1, 2): 14.0, (3, 1, 4): 2.0, (1, 1, 6): 2.0, (1, 2, 3): 10.0, (3, 2, 1): 3.0, (3, 2, 5): 1.0}
+    miss, 1 / alpha, pairs at work: all (0.0, 5.1, {(3, 1, 2): 3.08, (3, 1, 4): 1.12, (3, 2, 1): 3.0, (3, 2, 5): 1.0}) | without SU(8) (0.0, 5.1, {(3, 1, 2): 3.08, (3, 1, 4): 1.12, (3, 2, 1): 3.0, (3, 2, 5): 1.0})
+      (-0.1267, '(1,2,2;1)', 'ordinary', -8.0)
+      (-0.0169, '(1,2,2;1)', 'ordinary', -2.7)
+      (-0.0169, '(1,2,2;1)', 'ordinary', -2.7)
+      (-0.0127, '(6,1,1;1)', 'division', -5.3)
+      (-0.0127, '(6,1,1;1)', 'division', -5.3)
+      (-0.0084, '(4,2,1;1)', 'ordinary', -1.3)
+      (-0.0084, '(4b,1,2;1)', 'ordinary', -1.3)
+      (-0.0042, '(4,1,2;1)', 'division', -1.3)
+      (-0.0042, '(4,1,2;1)', 'division', -1.3)
+      (-0.0042, '(4,1,2;1)', 'division', -1.3)
+      (-0.0042, '(4,2,1;1)', 'division', 1.3)
+      (-0.0042, '(4b,1,2;1)', 'division', 1.3)
+      (-0.0042, '(4b,2,1;1)', 'division', -1.3)
+      (-0.0042, '(4b,2,1;1)', 'division', -1.3)
+      (-0.0042, '(4b,2,1;1)', 'division', -1.3)
+      (-0.0, '(4,1,2;1)', 'ordinary', 1.3)
+      (-0.0, '(4,1,2;1)', 'ordinary', 1.3)
+      (-0.0, '(4b,2,1;1)', 'ordinary', 1.3)
+      (-0.0, '(4b,2,1;1)', 'ordinary', 1.3)
+      (0.0042, '(1,2,2;1)', 'division', 2.7)
+      (0.0042, '(1,2,2;1)', 'division', 2.7)
+      (0.0084, '(1,2,2;1)', 'ordinary', -2.7)
+      (0.0211, '(6,1,1;1)', 'division', 0.0)
+      (0.0211, '(6,1,1;1)', 'division', 0.0)
+      (0.0253, '(6,1,1;1)', 'ordinary', -0.0)
+## build_nofall3 solve D
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+135 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+136 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+137 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+138 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+139 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+140 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+141 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+142 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+143 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+150 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (33.941, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+151 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (33.941, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+152 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (33.941, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+432 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+433 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+434 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+435 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+436 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+437 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+438 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+439 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+440 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (24.0, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+447 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (33.941, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+448 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (33.941, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+449 A1+A1+A2+A7+D3+D3 fermions 594 scalars 414 | anomalous (33.941, 0.0, 0.0833) [('D3', 'A2', ((0, 0, 0, 0, 0), (1, 1, 1, 1, 1))), ('D3', 'A2', ((0, 0, 0, 0, 0), (-1, -1, -1, -1, -1)))]
+    639 strings
+    639 with a place for our forces
+    585 five equal nets
+    267 ('nets', ((0, 0, 0, 0, 0),))
+    36 ('nets', ((-2, 2, 2, -2, 2), (0, 0, 0, 0, 0), (2, -2, -2, 2, -2)))
+    24 three families
+    24 ('nets', ((-3, 1, 1, -3, 1), (-1, -1, -1, -1, -1), (0, 0, 0, 0, 0)))
+    18 ('nets', ((-1, 1, 5, -5, 1), (0, 0, 0, 0, 0), (1, -1, -5, 5, -1)))
+    18 ('nets', ((-4, -2, -6, 0, -2), (-3, 1, 1, -3, 1), (0, 0, 0, 0, 0)))
+    18 ('nets', ((-3, 3, -1, 1, 3), (-1, 1, -3, 3, 1), (0, 0, 0, 0, 0)))
+    18 ('nets', ((-4, 0, 0, -4, 0), (0, 0, 0, 0, 0), (4, 0, 0, 4, 0)))
+    12 ('nets', ((-4, -2, -6, 0, -2), (0, 0, 0, 0, 0), (4, 2, 6, 0, 2)))
+    12 ('nets', ((-2, 0, -4, 2, 0), (0, -2, 2, -4, -2), (0, 0, 0, 0, 0)))
+    12 ('nets', ((-3, -1, -5, 1, -1), (-3, -1, 3, -7, -1), (0, 0, 0, 0, 0)))
+    12 ('nets', ((-2, 2, 2, -2, 2), (2, -2, -2, 2, -2)))
+    9 ('nets', ((0, 0, 0, 0, 0), (2, -2, -2, 2, -2)))
+    9 ('nets', ((-1, -5, -5, -1, -5), (-1, 1, 1, -1, 1), (5, 1, 1, 5, 1)))
+    9 ('nets', ((-3, -3, -3, -3, -3), (1, -1, -1, 1, -1), (3, 3, 3, 3, 3)))
+    9 ('nets', ((-3, -3, -3, -3, -3), (-1, 1, 1, -1, 1), (3, 3, 3, 3, 3)))
+    9 ('nets', ((-3, -1, -5, 1, -1), (-1, 1, 1, -1, 1), (0, 0, 0, 0, 0)))
+    9 ('nets', ((-3, -1, -5, 1, -1), (-2, 2, 2, -2, 2), (0, 0, 0, 0, 0)))
+    9 ('nets', ((-6, -2, -2, -6, -2), (0, 0, 0, 0, 0), (6, 2, 2, 6, 2)))
+    9 ('nets', ((-4, -4, -4, -4, -4), (0, 0, 0, 0, 0), (4, 4, 4, 4, 4)))
+    9 ('nets', ((-2, -2, -2, -2, -2), (0, 0, 0, 0, 0), (2, 2, 2, 2, 2)))
+    9 ('nets', ((-3, -3, -3, -3, -3), (0, -2, 2, -4, -2), (0, 0, 0, 0, 0)))
+80 s
+## build_nofall3, Q1 = A 61, Q2 = A 6, Q3 = A 8
+### content A 61
+== A 61 ['A2', 'A4', 'A4', 'A7']
+  fermions (half) [(('(1,1,1,1)', np.int64(1)), 15), (('(1,1,1,28)', np.int64(1)), 3), (('(1,1,1,8b)', np.int64(0)), 12), (('(1,1,10,1)', np.int64(1)), 3), (('(1,1,5,1)', np.int64(1)), 3), (('(1,1,5b,1)', np.int64(1)), 3), (('(1,10,1,1)', np.int64(1)), 3), (('(1,5,1,1)', np.int64(1)), 3), (('(1,5,5,1)', np.int64(1)), 3), (('(1,5b,1,1)', np.int64(1)), 3), (('(3,5b,1,1)', np.int64(1)), 6), (('(3b,1,5b,1)', np.int64(1)), 6)] once: [(('(1,1,1,70)',), 1), (('(1,5,5b,1)',), 1), (('(1,5b,5,1)',), 1), (('(3,1,1,1)',), 1), (('(3b,1,1,1)',), 1)]
+  scalars (class, smooth, with anomalous part) [(('(1,5,1,1)', np.int64(3), np.float64(-38.3), np.float64(-14.3)), 3), (('(1,1,5,1)', np.int64(2), np.float64(-38.3), np.float64(-14.3)), 3), (('(1,10b,1,1)', np.int64(0), np.float64(-20.3), np.float64(-9.6)), 3), (('(1,1,10b,1)', np.int64(0), np.float64(-20.3), np.float64(-9.6)), 3), (('(1,1,1,1)', np.int64(0), np.float64(55.3), np.float64(-6.1)), 3), (('(1,1,1,28)', np.int64(1), np.float64(-35.4), np.float64(-6.1)), 3), (('(3b,1,1,1)', np.int64(2), np.float64(35.3), np.float64(7.3)), 3), (('(3,1,1,1)', np.int64(3), np.float64(35.3), np.float64(7.3)), 3), (('(3,5,1,1)', np.int64(1), np.float64(21.1), np.float64(14.4)), 3), (('(3b,1,5,1)', np.int64(1), np.float64(21.1), np.float64(14.4)), 3), (('(1,5b,5b,1)', np.int64(1), np.float64(19.2), np.float64(32.5)), 3), (('(1,5b,1,1)', np.int64(2), np.float64(39.1), np.float64(43.1)), 3), (('(1,1,5b,1)', np.int64(3), np.float64(39.1), np.float64(43.1)), 3), (('(3,5,1,1)', np.int64(2), np.float64(37.2), np.float64(61.2)), 3), (('(3b,1,5,1)', np.int64(3), np.float64(37.2), np.float64(61.2)), 3), (('(3,1,1,1)', np.int64(0), np.float64(53.4), np.float64(84.0)), 3), (('(3b,1,1,1)', np.int64(0), np.float64(53.4), np.float64(84.0)), 3)]
+  reading ('A4', 'A4') neutral scalars 273 on with D = 0 273 classes {0: 11, 1: 49, 2: 14, 3: 17} | left ['A1', 'A2'] U(1) left 1
+     fermions (field, conjugate) {'Q': (3, 0), 'u': (3, 0), 'd': (21, 18), 'L': (21, 18), 'e': (3, 0)} | scalars {'Q': 0, 'u': 0, 'd': 18, 'L': 18, 'e': 0, 'Qb': 3, 'ub': 3, 'db': 21, 'Lb': 21, 'eb': 3}
+     steepest of the neutral ones with D = 0 -7.52 {0: 3, 3: 3, 2: 3}
+12 s
+### forces A 61
+A 61 norm of the hypercharge direction (5/6 is k_Y = 5/3) 0.8333
+    fermions (colour, weak, 6Y, lock): {((0, 0, 0), -6.0, 0): 3, ((0, 0, 0), -3.0, 1): 48, ((0, 0, 0), 3.0, 1): 48, ((0, 0, 1), -3.0, 0): 20, ((0, 0, 1), 3.0, 0): 23, ((0, 1, 0), -2.0, 0): 24, ((0, 1, 0), 4.0, 0): 3, ((0, 1, 1), -5.0, 0): 1, ((1, 0, 0), 2.0, 0): 21, ((1, 0, 1), -1.0, 0): 3, ((1, 0, 1), 5.0, 0): 1}
+    pairs [(((0, 0, 0), -3.0, 1), 48), (((1, 0, 0), 2.0, 0), 21), (((0, 0, 1), -3.0, 0), 20), (((1, 0, 1), 5.0, 0), 1)]
+    1 / alpha (1, 2, 3) at 3e17 GeV without the pairs [35.7 47.6 48.3] | miss with free masses 6.117 | common 1 / alpha 41.5 | logs used / possible [((0, 0, 0), np.float64(0.0)), ((1, 0, 0), np.float64(0.01)), ((0, 0, 1), np.float64(0.0)), ((1, 0, 1), np.float64(0.0))]
+    products of first order top: Q u {}
+    products of first order Q d {}
+    products of first order L e {(1, 21.1, 14.4, 'conj'): 3}
+12 s
+### slopes A 61
+A 61 A2+A4+A4+A7 fermions 696 scalars 498 classes {0: 27, 1: 83, 2: 28, 3: 28} | masses fixed by the counting 166 of 166
+    smooth [(-38.3, 10), (-35.4, 28), (-20.3, 20), (19.2, 25), (21.1, 30), (35.3, 6), (37.2, 30), (39.1, 10), (53.4, 6), (55.3, 1)] 
+    with the anomalous part [(-14.3, 10), (-9.6, 20), (-6.1, 29), (7.3, 6), (14.4, 30), (32.5, 25), (43.1, 10), (61.2, 30), (84.0, 6)]
+    steepest with D = 0: -9.76 {0: 1, 3: 6, 2: 6}
+      class 0 alone 54.0 least -20.26
+      class 1 alone 20.48 least -35.42
+      class 2 alone 37.24 least -38.29
+      class 3 alone 37.24 least -38.29
+1 s
+### first A 61
+A 61 all -9.76 | (class, mass, 2 x charge under a b w c) [(0, 55.3, (0, 0, 0, 0)), (3, -38.3, (-2, 2, 0, 0)), (3, -38.3, (0, -2, 2, 0)), (3, -38.3, (2, 0, 0, 0)), (3, -38.3, (0, 0, 0, 0)), (3, -38.3, (0, 0, 0, 0)), (2, 35.3, (0, 0, 0, 0)), (3, 35.3, (0, 0, 0, 0)), (2, -38.3, (0, 0, 0, 0)), (2, -38.3, (0, 0, -2, 2)), (2, -38.3, (0, 0, 0, 0)), (2, -38.3, (0, 0, 0, 0)), (2, -38.3, (0, 0, 0, -2))] | left ['A1', 'A7'] | anomalous sum 122.67
+A 61 neutral -7.52 | (class, mass, 2 x charge under a b w c) [(0, -20.3, (0, 0, 0, 0)), (0, -20.3, (0, 0, 0, 0)), (0, 55.3, (0, 0, 0, 0)), (3, -38.3, (0, 0, 0, 0)), (3, -38.3, (0, 0, 0, 0)), (2, 35.3, (0, 0, 0, 0)), (3, 35.3, (0, 0, 0, 0)), (2, -38.3, (0, 0, 0, 0)), (2, -38.3, (0, 0, 0, 0))] | left ['A1', 'A2', 'A2', 'A7'] | anomalous sum 0.0
+    with a fifth of the sum on fields with our charges: -9.757891074829567
+12 s
+### only A 61
+A 61 ['A2', 'A4', 'A4', 'A7'] all -9.76 {'without the multiplets that hold a weak doublet': -2.25, 'without those that hold colour': -2.25, 'only multiplets with colour but no doublet, and neutral ones': -2.25}
+      without (*,1,*,1) class 1 mass 21.1 weak | least -9.76 | own mass with the anomalous part [14.4]
+      without (*,1,*,1) class 3 mass 37.2 weak | least -9.76 | own mass with the anomalous part [61.2]
+      without (1,*,*,1) class 1 mass 19.2 weak | least -9.76 | own mass with the anomalous part [32.5]
+      without (1,1,*,1) class 0 mass -20.3 weak | least -9.76 | own mass with the anomalous part [-9.6]
+      without (1,1,*,1) class 2 mass -38.3 weak | least -2.8 | own mass with the anomalous part [-14.3]
+      without (1,1,*,1) class 3 mass 39.1 weak | least -9.76 | own mass with the anomalous part [43.1]
+11 s
+### content A 6
+== A 6 ['A1', 'A4', 'A7', 'A3', 'A3']
+  fermions (half) [(('(1,1,1,1,1)', np.int64(1)), 3), (('(1,1,1,1,4b)', np.int64(1)), 3), (('(1,1,1,4b,4)', np.int64(1)), 3), (('(1,1,8b,1,1)', np.int64(0)), 6), (('(1,10,1,1,1)', np.int64(1)), 3), (('(1,5,1,6,1)', np.int64(1)), 3), (('(1,5b,1,1,1)', np.int64(1)), 3), (('(1,5b,1,1,4b)', np.int64(1)), 3), (('(2,1,1,1,1)', np.int64(1)), 3), (('(2,1,1,1,4)', np.int64(1)), 3), (('(2,1,1,4,1)', np.int64(1)), 6), (('(2,1,8,1,1)', np.int64(0)), 3), (('(2,5b,1,1,1)', np.int64(1)), 3)] once: [(('(1,1,70,1,1)',), 1), (('(2,5,1,1,1)',), 1), (('(2,5b,1,1,1)',), 1)]
+  scalars (class, smooth, with anomalous part) [(('(2,1,1,1,4)', np.int64(3), np.float64(-44.0), np.float64(-64.0)), 3), (('(2,1,1,6,1)', np.int64(0), np.float64(-27.9), np.float64(-41.2)), 3), (('(1,10,1,1,1)', np.int64(0), np.float64(-31.7), np.float64(-5.0)), 3), (('(1,1,1,1,4b)', np.int64(0), np.float64(49.6), np.float64(16.2)), 3), (('(1,1,1,1,1)', np.int64(0), np.float64(-8.9), np.float64(17.8)), 3), (('(1,5,1,1,1)', np.int64(2), np.float64(21.4), np.float64(21.4)), 3), (('(2,10,1,1,1)', np.int64(2), np.float64(21.4), np.float64(21.4)), 3), (('(1,5b,1,4b,1)', np.int64(3), np.float64(27.7), np.float64(47.7)), 3), (('(1,1,1,6,1)', np.int64(2), np.float64(100.7), np.float64(60.7)), 3), (('(1,5,1,1,4b)', np.int64(1), np.float64(80.8), np.float64(74.1)), 3), (('(1,5b,1,4b,1)', np.int64(1), np.float64(80.8), np.float64(74.1)), 3), (('(1,1,1,4,4)', np.int64(1), np.float64(78.9), np.float64(92.2)), 3), (('(1,1,1,4,6)', np.int64(2), np.float64(95.0), np.float64(115.0)), 3)]
+  reading ('A4', 'A1') neutral scalars 231 on with D = 0 231 classes {0: 5, 1: 32, 2: 32, 3: 8} | left ['A1', 'A2', 'A7'] U(1) left 1
+     fermions (field, conjugate) {'Q': (3, 0), 'u': (6, 3), 'd': (18, 15), 'L': (24, 21), 'e': (6, 3)} | scalars {'Q': 3, 'u': 0, 'd': 21, 'L': 15, 'e': 0, 'Qb': 6, 'ub': 3, 'db': 24, 'Lb': 18, 'eb': 3}
+     steepest of the neutral ones with D = 0 29.66 {0: 5, 2: 2, 3: 4}
+12 s
+### forces A 6
+A 6 norm of the hypercharge direction (5/6 is k_Y = 5/3) 0.8333
+    fermions (colour, weak, 6Y, lock): {((0, 0, 0), -6.0, 0): 6, ((0, 0, 0), -3.0, 1): 24, ((0, 0, 0), 3.0, 1): 24, ((0, 0, 0), 6.0, 0): 3, ((0, 0, 1), -3.0, 0): 23, ((0, 0, 1), 0.0, 1): 24, ((0, 0, 1), 3.0, 0): 26, ((0, 1, 0), -2.0, 0): 18, ((0, 1, 0), 4.0, 0): 6, ((0, 1, 1), -5.0, 0): 1, ((1, 0, 0), -4.0, 0): 3, ((1, 0, 0), 2.0, 0): 15, ((1, 0, 1), -1.0, 0): 3, ((1, 0, 1), 5.0, 0): 1}
+    pairs [(((0, 0, 1), 0.0, 1), 12.0), (((0, 0, 0), 3.0, 1), 24), (((0, 1, 0), -2.0, 0), 15), (((0, 0, 1), -3.0, 0), 23), (((0, 1, 0), 4.0, 0), 3), (((0, 0, 0), 6.0, 0), 3), (((1, 0, 1), 5.0, 0), 1)]
+    1 / alpha (1, 2, 3) at 3e17 GeV without the pairs [35.7 47.6 48.3] | miss with free masses 0.0 | common 1 / alpha 27.2 | logs used / possible [((0, 0, 1), np.float64(0.48)), ((0, 0, 0), np.float64(0.0)), ((0, 1, 0), np.float64(0.4)), ((0, 0, 1), np.float64(0.0)), ((0, 1, 0), np.float64(0.0)), ((0, 0, 0), np.float64(0.0)), ((1, 0, 1), np.float64(0.0))]
+    products of first order top: Q u {}
+    products of first order Q d {(0, -27.9, -41.2, 'conj'): 6}
+    products of first order L e {(2, 21.4, 21.4, 'conj'): 1}
+12 s
+### slopes A 6
+A 6 A1+A4+A7+D3+D3 fermions 552 scalars 498 classes {0: 27, 1: 56, 2: 55, 3: 28} | masses fixed by the counting 166 of 166
+    smooth [(-44.0, 8), (-31.7, 10), (-27.9, 12), (-8.9, 1), (21.4, 25), (27.7, 20), (49.6, 4), (78.9, 16), (80.8, 40), (95.0, 24), (100.7, 6)] 
+    with the anomalous part [(-64.0, 8), (-41.2, 12), (-5.0, 10), (16.2, 4), (17.8, 1), (21.4, 25), (47.7, 20), (60.7, 6), (74.1, 40), (92.2, 16), (115.0, 24)]
+    steepest with D = 0: -21.52 {0: 3}
+      class 0 alone -21.52 least -31.65
+      class 1 alone 80.16 least 78.89
+      class 2 alone 21.39 least 21.39
+      class 3 alone None least -43.98
+1 s
+### first A 6
+A 6 all -21.52 | (class, mass, 2 x charge under a b w c) [(0, -27.9, (0, 0, -2, 2)), (0, -8.9, (0, 0, 2, 0)), (0, -27.9, (0, 0, 0, -2))] | left ['A1', 'A1', 'A4', 'A7', 'D3'] | anomalous sum 0.0
+A 6 neutral 29.66 | (class, mass, 2 x charge under a b w c) [(0, -31.7, (0, 0, 0, 0)), (0, 49.6, (0, 0, 0, 0)), (0, 49.6, (0, 0, 0, 0)), (0, 49.6, (0, 0, 0, 0)), (0, 49.6, (0, 0, 0, 0)), (2, 21.4, (0, 0, 0, 0)), (2, 100.7, (0, 0, 0, 0)), (3, 27.7, (0, 0, 0, 0)), (3, 27.7, (0, 0, 0, 0)), (3, 27.7, (0, 0, 0, 0)), (3, 27.7, (0, 0, 0, 0))] | left ['A1', 'A2', 'A7'] | anomalous sum -66.67
+    with a fifth of the sum on fields with our charges: -21.52465911841949
+12 s
+### only A 6
+A 6 ['A1', 'A4', 'A7', 'D3', 'D3'] all -21.52 {'without the multiplets that hold a weak doublet': 25.11, 'without those that hold colour': -21.52, 'only multiplets with colour but no doublet, and neutral ones': 25.11}
+      without (*,*,1,1,1) class 2 mass 21.4 weak | least -21.52 | own mass with the anomalous part [21.4]
+      without (*,1,1,*,1) class 0 mass -27.9 weak | least -0.55 | own mass with the anomalous part [-41.2]
+      without (*,1,1,1,*) class 3 mass -44.0 weak | least -21.52 | own mass with the anomalous part [-64.0]
+12 s
+### content A 8
+== A 8 ['A1', 'A1', 'A2', 'A7', 'A3', 'A3']
+  fermions (half) [(('(1,1,1,1,1,1)', np.int64(1)), 6), (('(1,1,1,1,1,4b)', np.int64(1)), 3), (('(1,1,1,1,4b,1)', np.int64(1)), 3), (('(1,1,1,1,4b,4)', np.int64(1)), 3), (('(1,1,1,8,1,1)', np.int64(0)), 3), (('(1,1,3,1,1,4b)', np.int64(1)), 3), (('(1,1,3,1,4b,1)', np.int64(1)), 3), (('(1,1,3,1,6,1)', np.int64(1)), 3), (('(1,1,3b,1,1,1)', np.int64(1)), 6), (('(1,1,3b,8b,1,1)', np.int64(0)), 3), (('(1,2,1,1,1,4b)', np.int64(1)), 3), (('(1,2,1,1,1,6)', np.int64(1)), 3), (('(1,2,3b,1,1,1)', np.int64(1)), 6), (('(2,1,1,1,1,4)', np.int64(1)), 3), (('(2,1,1,1,4,1)', np.int64(1)), 6), (('(2,1,1,8,1,1)', np.int64(0)), 3), (('(2,2,1,1,1,1)', np.int64(1)), 3), (('(2,2,1,1,4,1)', np.int64(1)), 3)] once: [(('(1,1,1,70,1,1)',), 1), (('(1,1,3,1,4,1)',), 1), (('(1,1,3b,1,4b,1)',), 1), (('(2,2,1,1,1,1)',), 2)]
+  scalars (class, smooth, with anomalous part) [(('(2,1,3,1,1,1)', np.int64(3), np.float64(-109.3), np.float64(-142.6)), 3), (('(1,1,1,1,1,1)', np.int64(2), np.float64(-108.4), np.float64(-68.4)), 3), (('(1,1,1,1,4b,1)', np.int64(0), np.float64(-25.3), np.float64(-65.3)), 3), (('(1,1,1,1,6,1)', np.int64(0), np.float64(-29.1), np.float64(-29.1)), 3), (('(2,2,3,1,1,1)', np.int64(0), np.float64(-29.1), np.float64(-29.1)), 3), (('(1,1,3b,1,1,1)', np.int64(2), np.float64(-29.1), np.float64(-29.1)), 3), (('(1,1,3,1,4,1)', np.int64(2), np.float64(-29.1), np.float64(-29.1)), 3), (('(1,2,1,1,4b,1)', np.int64(1), np.float64(-49.0), np.float64(-15.7)), 3), (('(1,1,3,1,1,1)', np.int64(0), np.float64(-6.3), np.float64(-6.3)), 3), (('(1,1,1,1,4b,1)', np.int64(2), np.float64(-6.3), np.float64(-6.3)), 3), (('(1,1,3b,1,1,4b)', np.int64(1), np.float64(30.3), np.float64(23.6)), 3), (('(1,2,1,1,1,4b)', np.int64(3), np.float64(39.4), np.float64(26.1)), 3), (('(1,1,1,1,4b,1)', np.int64(0), np.float64(-10.1), np.float64(29.9)), 3), (('(1,1,1,1,1,1)', np.int64(2), np.float64(73.0), np.float64(33.0)), 3), (('(2,1,1,1,1,4)', np.int64(1), np.float64(28.4), np.float64(41.7)), 3), (('(1,1,1,1,4,4)', np.int64(3), np.float64(37.5), np.float64(44.2)), 3), (('(2,1,3,1,1,1)', np.int64(1), np.float64(53.1), np.float64(46.4)), 3), (('(1,1,1,1,1,4b)', np.int64(0), np.float64(44.5), np.float64(64.5)), 3), (('(2,1,1,1,1,6)', np.int64(2), np.float64(44.5), np.float64(64.5)), 3), (('(1,2,1,1,4b,1)', np.int64(3), np.float64(60.3), np.float64(66.9)), 3)]
+  reading ('A3', 'A2') neutral scalars 171 on with D = 0 171 classes {0: 10, 1: 16, 2: 15, 3: 16} | left ['A1', 'A2', 'A7'] U(1) left 1
+     fermions (field, conjugate) {'Q': (6, 3), 'u': (3, 0), 'd': (24, 21), 'L': (18, 15), 'e': (3, 0)} | scalars {'Q': 0, 'u': 3, 'd': 15, 'L': 21, 'e': 3, 'Qb': 3, 'ub': 6, 'db': 18, 'Lb': 24, 'eb': 6}
+     steepest of the neutral ones with D = 0 -20.59 {2: 3, 3: 3}
+12 s
+### forces A 8
+A 8 norm of the hypercharge direction (5/6 is k_Y = 5/3) 0.8333
+    fermions (colour, weak, 6Y, lock): {((0, 0, 0), -6.0, 0): 3, ((0, 0, 0), -3.0, 1): 48, ((0, 0, 0), 3.0, 1): 48, ((0, 0, 1), -3.0, 0): 16, ((0, 0, 1), 0.0, 1): 24, ((0, 0, 1), 3.0, 0): 19, ((0, 1, 0), -2.0, 0): 25, ((0, 1, 0), 4.0, 0): 3, ((0, 1, 1), -5.0, 0): 1, ((0, 1, 1), 1.0, 0): 3, ((1, 0, 0), 2.0, 0): 22, ((1, 0, 1), -1.0, 0): 6, ((1, 0, 1), 5.0, 0): 1}
+    pairs [(((0, 0, 0), 3.0, 1), 48), (((0, 0, 1), 0.0, 1), 12.0), (((0, 1, 0), -2.0, 0), 22), (((0, 0, 1), -3.0, 0), 16), (((1, 0, 1), -1.0, 0), 3), (((1, 0, 1), 5.0, 0), 1)]
+    1 / alpha (1, 2, 3) at 3e17 GeV without the pairs [35.7 47.6 48.3] | miss with free masses 0.0 | common 1 / alpha 11.1 | logs used / possible [((0, 0, 0), np.float64(0.0)), ((0, 0, 1), np.float64(0.0)), ((0, 1, 0), np.float64(0.17)), ((0, 0, 1), np.float64(0.0)), ((1, 0, 1), np.float64(0.81)), ((1, 0, 1), np.float64(1.0))]
+    products of first order top: Q u {(2, -29.1, -29.1, 'conj'): 1}
+    products of first order Q d {(0, -29.1, -29.1, 'conj'): 4, (2, -29.1, -29.1, 'conj'): 4}
+    products of first order L e {}
+12 s
+### slopes A 8
+A 8 A1+A1+A2+A7+D3+D3 fermions 696 scalars 414 classes {0: 33, 1: 34, 2: 33, 3: 38} | masses fixed by the counting 138 of 138
+    smooth [(-109.3, 6), (-108.4, 1), (-49.0, 8), (-29.1, 33), (-25.3, 4), (-10.1, 4), (-6.3, 7), (28.4, 8), (30.3, 12), (37.5, 16), (39.4, 8), (44.5, 16), (53.1, 6), (60.3, 8)] 
+    with the anomalous part [(-142.6, 6), (-68.4, 1), (-65.3, 4), (-29.1, 33), (-15.7, 8), (-6.3, 7), (23.6, 12), (26.1, 8), (29.9, 4), (33.0, 1), (41.7, 8), (44.2, 16), (46.4, 6), (64.5, 16)]
+    steepest with D = 0: -67.15 {0: 5, 2: 3, 1: 4, 3: 4}
+      class 0 alone -21.52 least -29.12
+      class 1 alone 37.24 least -49.04
+      class 2 alone -21.52 least -108.44
+      class 3 alone 45.72 least -109.3
+1 s
+### first A 8
+A 8 all -67.15 | (class, mass, 2 x charge under a b w c) [(0, -25.3, (-2, 2, 0, 0)), (0, 44.5, (0, 0, 0, 0)), (0, 44.5, (0, 0, 0, 0)), (0, 44.5, (0, 0, 0, 0)), (0, 44.5, (0, 0, 0, 0)), (2, -108.4, (0, 0, 0, 0)), (2, -29.1, (0, 2, 0, -2)), (2, -29.1, (2, -2, 2, -2)), (1, -49.0, (0, -2, 2, 0)), (1, -49.0, (-2, 2, 0, 0)), (1, -49.0, (2, 0, 0, 0)), (1, -49.0, (0, 0, 0, 0)), (3, -109.3, (0, 0, 0, 0)), (3, -109.3, (0, 0, -2, 2)), (3, -109.3, (0, 0, 0, 0)), (3, -109.3, (0, 0, 0, -2))] | left ['A7'] | anomalous sum 80.0
+A 8 neutral -20.59 | (class, mass, 2 x charge under a b w c) [(2, -29.1, (0, 0, 0, 0)), (2, 44.5, (0, 0, 0, 0)), (2, -108.4, (0, 0, 0, 0)), (3, -109.3, (0, 0, 0, 0)), (3, 39.4, (0, 0, 0, 0)), (3, 39.4, (0, 0, 0, 0))] | left ['A1', 'A1', 'A7', 'D3'] | anomalous sum 0.0
+    with a fifth of the sum on fields with our charges: -67.14947432461894
+12 s
+### true A 61
+A 61 derivative 1.0 | energy before and after a rotation 57276.4366 57276.4366
+    Cartan only -9.76 | all D = 0: (mean mass^2, what is left of D, share by class) [(-7.63, 0.00131, {0: 0.33, 1: 0.0, 2: 0.33, 3: 0.33}), (-7.63, 0.00131, {0: 0.33, 1: 0.0, 2: 0.33, 3: 0.33}), (-7.63, 0.00131, {0: 0.33, 1: 0.0, 2: 0.33, 3: 0.33}), (-7.63, 0.00131, {0: 0.33, 1: 0.0, 2: 0.33, 3: 0.33}), (-7.63, 0.00131, {0: 0.33, 1: 0.0, 2: 0.33, 3: 0.33}), (-7.62, 0.0013, {0: 0.33, 1: 0.0, 2: 0.33, 3: 0.33})] 0 s
+1 s

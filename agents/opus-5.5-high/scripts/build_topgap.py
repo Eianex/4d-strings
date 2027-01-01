@@ -2,7 +2,11 @@
 """build-topgap: which visible group separates the top from the bottom and the tau (report build-topgap.md)
 
 groups A B : contents A..B-1 of the cleaned lists of build-nolock: the visible forces of every three-family string (colour, weak, right-handed partner)
-steps WHICH : the flipped SU(5) strings of build-onesix (S0..S12; WHICH = all or a number): first-order collisions of every Higgs with the up, down and lepton pairs, and how many neutral fields join H_u with H_d
+sectors    : halves of the flipped SU(5) strings of build-onesix where the families are born
+steps WHICH : those strings (S0..S12; WHICH = all or a number; needs local/nolock/flip_10.pkl, build_onesix.py flipped 10): first-order collisions of every Higgs, and how many neutral fields join H_u with H_d
+direct K ..: strings of the lists K with the lock and no force that turns u into d
+weak8 K_NUM ..: hidden eights with weak force and what can give them a mass
+matrices WHICH X CLOCK FIELDS NUS : orders of the nine masses with a largest set of fields with D = F = 0; WHICH = number of a flipped string, or K_NUM
 """
 import collections
 import pickle
@@ -24,6 +28,12 @@ def places(s, three):
         right, lq = fac(KIND["d"] - KIND["u"]), fac(KIND["Q"] - KIND["L"])
         out.append((v[0], v[1], tuple(right), tuple(lq), "A7@2" in lock(s, S[2])))
     return out
+
+
+def spot(s, three):
+    """the place of our forces with the lock in SU(8), without a root that turns u into d if there is one"""
+    P = places(s, three)
+    return next((i for i, q in enumerate(P) if q[4] and not q[2]), next(i for i, q in enumerate(P) if q[4]))
 
 
 def groups(a, b):
@@ -223,6 +233,7 @@ def vacuum(x, clock=60., must=1, off=()):
     for v in F.values():
         for w in v:
             rows.append(({prs[w]: 1} | {prs[u]: -1 for u in v if u != w}, 0))
+    rows = rows or [({0: 1}, 1)]
     I, J, V = zip(*[(r, c, a) for r, (d, _) in enumerate(rows) for c, a in d.items()], strict=True)
     L = [LinearConstraint(coo_matrix((V, (I, J)), (len(rows), N)).tocsr(), -np.inf, np.array([b for _, b in rows], float))]
     Z = np.zeros((33, N))
@@ -281,7 +292,7 @@ def matrices(which, x0="0.3", clock="60", fields="", nus="0"):
         M = Mother(int(k))
         _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[int(num)]
         s = NoSusy(M, d, *e).spectrum()
-        p = Place(s, readings(s)[three[next(i for i, q in enumerate(places(s, three)) if q[4] and not q[2])]])
+        p = Place(s, readings(s)[three[spot(s, three)]])
     else:
         s, p = next((s, p) for n, (_a, s, p) in enumerate(strings5("10")) if n == int(which))
     x = Ladder(s, p)
@@ -312,20 +323,22 @@ def matrices(which, x0="0.3", clock="60", fields="", nus="0"):
         for a, i in enumerate(I):
             for b, j in enumerate(J):
                 u, r = p.f[i] + p.f[j], p.fr[i] + p.fr[j]
-                if (h := -np.sign(r[6:].sum())) == fam and r[6:].sum() == -6 * h:
+                if r[6:].sum() and r[6:].sum() == -6 * (h := -np.sign(r[6:].sum())):        # the two halves of the string ask for opposite hands of the Higgs
                     for l, c in H.items():
-                        if c < t[a, b] and (k := O.after(-h * (u + p.b[l]), -h * (r + p.br[l]), 1)) < 9:
+                        if p.br[l, 6:].sum() == 6 * h and c < t[a, b] and (k := O.after(-h * (u + p.b[l]), -h * (r + p.br[l]), 1)) < 9:
                             t[a, b] = min(t[a, b], k + c)
         return t
     F = p.F
     secQ = s.out["f"][2][F["Q"], 2]
     fam = 1 if (secQ == 0).sum() > (secQ == 1).sum() else -1                # hand that gives mass to the families: fields, or conjugates when they come from sector 1
+    fs = s.out["f"][2][:, 2]
+    print("   families by sector", {q: tuple(int((fs[F[q]] == z).sum() - (fs[F["~" + q]] == z).sum()) for z in (0, 1)) for q in "QudLe"})
     M = {"QQ": mass(F["Q"], F["~Q"]), "uu": mass(F["~u"], F["u"]), "dd": mass(F["~d"], F["d"]), "LL": mass(F["L"], F["~L"]), "ee": mass(F["~e"], F["e"]).T}
     for q, t in M.items():
         print("   pairs", q, t.shape, "orders (99: none up to 4)", dict(C(t.ravel().astype(int).tolist())))
     tops = sorted({l for i, j, l in x.T["up"] if "_" in which or x.who(j) in {x.who(k) for k in F["L"]}})
-    U = [l for l in x.H["u"] if p.br[l, 6:].sum() == 6 * fam]
-    DN = [l for l in x.H["d"] if p.br[l, 6:].sum() == 6 * fam]
+    U = [l for l in x.H["u"] if abs(p.br[l, 6:].sum()) == 6]
+    DN = [l for l in x.H["d"] if abs(p.br[l, 6:].sum()) == 6]
 
     def same(a, c):
         """fields that turn H_u number A into C (charges only)"""
@@ -334,7 +347,8 @@ def matrices(which, x0="0.3", clock="60", fields="", nus="0"):
     sec = s.out["f"][2][:, 2]
     Z = np.flatnonzero((p.lf == 0).all(1) & (np.abs(p.f @ A7.T).max(1) < 1e-6) & (sec == (0 if fam == 1 else 1)))
     ZZ = mass(Z, Z) if nus == "1" else None
-    for a in tops:
+    print("   neutral scalars of the division:", p.neutral()[1], "| H_u with a top:", len(tops), "of them from the division (they join one fermion of each half; not followed):", sum(p.br[a, 6:].sum() == 0 for a in tops))
+    for a in [a for a in tops if p.br[a, 6:].sum()]:
         hu, hd = {l: same(a, l) for l in U}, {l: x.both(a, l, "on") for l in DN}
         own = lambda w: {l: c for l, c in w.items() if c < 9}
         hu, hd = own(hu), own(hd)
@@ -358,7 +372,7 @@ def weak8(*ks):
         M = Mother(int(k))
         _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[int(num)]
         s = NoSusy(M, d, *e).spectrum()
-        w = next(i for i, q in enumerate(places(s, three)) if q[4] and not q[2])
+        w = spot(s, three)
         p = Place(s, readings(s)[three[w]])
         r = next(r for r in s.roots if (np.round(2 * p.g * r @ p.S.T).astype(int) == (0, 0, -2, 4)).all())
         A7 = next(r for m, r, w in s.G if m == "A7" and w == 2)

@@ -3,6 +3,8 @@
 
     48 pi^2 m^2 / g^2 = S + V - F     S = sum over complex scalars of the four-scalar contact c_ij, V = 3 C / 2, F = 2 per pair of fermions that the field joins
 order K:NUM ...  : the rule alone on strings K:NUM (or flip:J, the J-th flipped SU(5) x SU(8) string): signs, cures, directions, division scalars
+fall K:NUM ...   : tree level, fourth order: can a neutral field (or a direction with D = F = 0 of neutral ones) and a scalar of the division fall without limit?
+twice K:NUM      : every coupling K with the zero picture on one field and on the other
 rule K:NUM ...   : the rule against the exact masses in local/loop20/masses_K_NUM_8_0.pkl
 """
 import collections
@@ -330,5 +332,66 @@ def order(*names):
         sys.stdout.flush()
 
 
+def quartic(Q, v):
+    """least V4 / v^2 of one multiplet: |sum p_i v_i|^2 / 4 over equal values of weights that no root joins (greedy largest set)"""
+    G = np.round(Q.p[v] @ Q.p[v].T, 4)
+    best = .5
+    for a in range(min(len(v), 12)):
+        s = [a]
+        for b in range(len(v)):
+            if b not in s and (G[b, s] < 1e-6).all():
+                s.append(b)
+                best = min(best, G[np.ix_(s, s)].sum() / 4 / len(s)**2)
+    return best
+
+
+def fall(*names):
+    from scipy.sparse.csgraph import connected_components
+    for nm in names:
+        k, num = nm.split(":")
+        s, pl = flip(num) if k == "flip" else place(k, num)
+        Q = Rule(s)
+        _, comp = connected_components(Q.root)
+        ch = np.round(2 * Q.p @ pl.S.T).astype(int)
+        r8 = next((r for x, r, w in s.G if x == "A7" and w == 2), np.zeros((1, 33)))
+        N = np.flatnonzero((ch == 0).all(1) & (np.abs(Q.p @ r8.T).max(1) < 1e-6) & (Q.hand == 6))
+        z = np.flatnonzero(Q.hand == 0)
+        reps = [np.flatnonzero(comp == c) for c in sorted({comp[i] for i in z}) if c <= comp[Q.conj[np.flatnonzero(comp == c)[0]]]]
+        print(nm, "| neutral fields", len(N), "| multiplets of the division", len(reps))
+        bad, near = {"ours": [0, 0], "hidden": [0, 0]}, 9.
+        for v in reps:
+            ours = (ch[v] != 0).any()
+            neu = (ch[v] == 0).all(1) & (np.abs(Q.p[v] @ r8.T).max(1) < 1e-6)
+            q = max(quartic(Q, v), 0)
+            K = np.array([Q.contact(i, N) for i in (v if len(v) <= 2 else v[[0, -1]])]).min(0)
+            lim = -np.sqrt(2 * q)
+            c = np.zeros(len(Q.p))
+            c[N] = Q.contact(v[0], N)
+            d = least(Q, c, N)
+            w = "ours" if ours else "hidden"
+            m = Q.mass(v[0])[0]
+            if d is not None and d.fun < -1e-6:
+                near = min(near, m / -d.fun)
+            bad[w][0] += int((K < lim - 1e-6).sum())
+            bad[w][1] += int(d is not None and d.fun < -1e-6)
+            print("    ", w, "size", len(v), "sector", tuple(int(x) for x in Q.sec[v[0]]), "neutral inside" if neu.any() else "", "| one-loop mass by the rule", round(m, 4), "| V4 / v^2", round(q, 4), "limit for K", round(lim, 3), "| least K", round(K.min(), 3), "pairs below", int((K < lim - 1e-6).sum()), "| along D = F = 0: least sum K u", None if d is None else round(d.fun, 3), "" if d is None else [(int(d.at[i]), round(float(d.x[i]), 2)) for i in np.flatnonzero(d.x > 1e-9)][:6])
+        print("    TOTAL", {a: f"pairs {b[0]}, multiplets with a falling flat direction {b[1]}" for a, b in bad.items()}, "| first one to turn: sum of phi^2 =", round(near, 3), "M_s^2", flush=True)
+
+
+def twice(nm):
+    """K of the most negative pair: zero picture on one field, on the other, and by adding the exchanged states one by one"""
+    k, num = nm.split(":")
+    s, pl = flip(num) if k == "flip" else place(k, num)
+    Q = Rule(s)
+    ch = np.round(2 * Q.p @ pl.S.T).astype(int)
+    N, z = np.flatnonzero((ch == 0).all(1) & (Q.hand == 6)), np.flatnonzero(Q.hand == 0)
+    worst = {}
+    for i in z[:: max(1, len(z) // 24)]:
+        for j, c in zip(N, Q.contact(i, N), strict=True):
+            worst.setdefault((round(float(Q.p[i] @ Q.p[j]), 3), round(float(c), 4)), (i, j))
+    for (a, c), (i, j) in sorted(worst.items()):
+        print("p.p", a, "| K with the zero picture on the neutral field", c, "| on the scalar of the division", round(float(Q.contact(j, [i])[0]), 4))
+
+
 if __name__ == "__main__":
-    dict(rule=rule, order=order)[sys.argv[1]](*sys.argv[2:])
+    dict(rule=rule, order=order, fall=fall, twice=twice)[sys.argv[1]](*sys.argv[2:])

@@ -39,7 +39,7 @@ Con la misma cantidad encendida, las dos columnas pagan la mitad de energía. Si
 
 - con tres campos: ninguna lo tiene;
 - con cuatro: 9:20 lo tendría por cargas, pero la mano derecha lo prohíbe;
-- con seis: existe en 10:19 y en 9:20, y es demasiado débil con campos pequeños.
+- con seis: existe en las cinco, pero con campos pequeños espero que sea demasiado débil. *No he calculado su tamaño.*
 
 **Paso 6. 9:20, la que mejor trata el color.** Enciende neutros, y nuestras fuerzas siguen enteras hasta φ² = 0,15 M_s². Ningún campo con color entra en sus siete grupos más bajos. Pero sus dos frenos tienen masa² positiva, +0,022 y +0,037, y los neutros no los bajan. *No se encienden.* La fuerza de la derecha solo se rompería junto con la débil, por el Higgs.
 
@@ -98,7 +98,7 @@ Masas: un lazo, unidades g² M_s². 9:20 y 10:19 exactas. Las 81 de 10:19 las ca
 - No cura la segunda columna: sigue en −0,033.
 - Los neutros del orden 1 (83 a 86) no cambian ninguna segunda derivada de los demás campos, en tamaños de 0,02 a 0,6.
 
-**4. Dos columnas** (`breaker`). Energía clásica por φ⁴ a tamaño fijo, con todas las fuerzas: 1/2 con una columna, 1/4 con dos. `numerical`, 13 frenos en cinco cuerdas. Sin las fuerzas U(1): 5/16 y 1/16, que es el «cinco veces» de build-base. `symbolic`, a mano. Un producto de tres con el sextete sumaría 1/2 a las dos columnas, más que la diferencia de 1/4. `heuristic`: con el acoplo de los productos de tres de estas cuerdas; no probado en un freno, porque no hay ninguno.
+**4. Dos columnas** (`breaker`). Energía clásica por φ⁴ a tamaño fijo, con todas las fuerzas: 1/2 con una columna, 1/4 con dos. `numerical`, 14 frenos en cinco cuerdas. Sin las fuerzas U(1): 5/16 y 1/16, que es el «cinco veces» de build-base. `symbolic`, a mano. Un producto de tres con el sextete sumaría 1/2 a las dos columnas, más que la diferencia de 1/4. `heuristic`: con el acoplo de los productos de tres de estas cuerdas; no probado en un freno, porque no hay ninguno.
 
 Menor producto freno × freno × sextete × neutros, hasta doce campos:
 

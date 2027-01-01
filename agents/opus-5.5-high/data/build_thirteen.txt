@@ -1,0 +1,131 @@
+# build-thirteen: string 13:3, exact one-loop masses (g^2 M_s^2); build_loop20.py masses 13 3, then scripts/build_thirteen.py exact, close, group, after, run
+
+## exact against rule: (exact, rule, class, charges, size, field, box, multiplet)
+13:3 multiplets 65 | exact - rule: mean 0.0049 spread 0.012 largest 0.0501 | same sign 54
+   (0.00632, 0.00844, 'division', 'neutral', 2, 404, 3, 'A1@3:2')
+   (0.00632, 0.00844, 'division', 'neutral', 2, 406, 3, 'A1@3:2')
+   (0.00632, 0.00844, 'division', 'neutral', 2, 380, 3, 'A1@3:2')
+   (0.00632, 0.00844, 'division', 'neutral', 2, 382, 3, 'A1@3:2')
+   (0.00765, -0.0, 'division', 'weak', 4, 400, 3, 'A1@1:2 A1@1:2')
+   (0.00765, -0.0, 'division', 'weak', 4, 370, 3, 'A1@1:2 A1@1:2')
+   (0.01994, 0.01689, 'division', 'weak', 4, 166, 1, 'A1@1:2 A1@1:2')
+   (0.01994, 0.01689, 'division', 'weak', 4, 156, 1, 'A1@1:2 A1@1:2')
+   (0.01994, 0.01689, 'division', 'weak', 4, 216, 1, 'A1@1:2 A1@1:2')
+   (0.01994, 0.01689, 'division', 'weak', 4, 206, 1, 'A1@1:2 A1@1:2')
+   (0.03164, 0.03377, 'division', 'neutral', 4, 197, 1, 'A1@3:2 A1@3:2')
+   (0.03164, 0.03377, 'division', 'neutral', 4, 185, 1, 'A1@3:2 A1@3:2')
+   (0.0358, 0.02533, 'division', 'neutral', 4, 170, 1, 'A1@3:2 A1@1:2')
+   (0.0358, 0.02533, 'division', 'neutral', 4, 202, 1, 'A1@3:2 A1@1:2')
+   (0.03581, 0.02533, 'division', 'neutral', 4, 160, 1, 'A1@3:2 A1@1:2')
+   (0.03581, 0.02533, 'division', 'neutral', 4, 212, 1, 'A1@3:2 A1@1:2')
+   (0.04732, 0.02533, 'division', 'colour/neutral', 16, 402, 3, 'A1@1:2 A1@1:2 D3@1:4')
+   (0.04732, 0.02533, 'division', 'colour/neutral', 16, 366, 3, 'A1@1:2 A1@1:2 D3@1:4')
+   (0.05644, 0.05066, 'division', 'neutral', 2, 173, 1, 'A1@3:2')
+   (0.05644, 0.05066, 'division', 'neutral', 2, 163, 1, 'A1@3:2')
+   (0.05644, 0.05066, 'division', 'neutral', 2, 211, 1, 'A1@3:2')
+   (0.05644, 0.05066, 'division', 'neutral', 2, 201, 1, 'A1@3:2')
+   (0.07264, 0.05066, 'division', 'colour/neutral', 8, 178, 1, 'A1@1:2 D3@1:4')
+   (0.07265, 0.05066, 'division', 'colour/neutral', 8, 190, 1, 'A1@1:2 D3@1:4')
+   (-0.16834, -0.11821, 'ordinary', 'charged', 1, 39, 0, '1')
+   (-0.08634, -0.08443, 'ordinary', 'neutral', 1, 56, 0, '1')
+   (-0.05377, -0.04222, 'ordinary', 'weak', 4, 131, 1, 'A1@3:2 A1@1:2')
+   (-0.05142, -0.05066, 'ordinary', 'neutral', 1, 248, 2, '1')
+   (-0.04706, -0.04222, 'ordinary', 'neutral', 2, 144, 1, 'A1@1:2')
+   (-0.04706, -0.04222, 'ordinary', 'neutral', 2, 114, 1, 'A1@1:2')
+   (-0.04027, -0.05066, 'ordinary', 'neutral', 2, 219, 2, 'A1@1:2')
+   (-0.04027, -0.05066, 'ordinary', 'neutral', 2, 240, 2, 'A1@1:2')
+   (-0.03358, -0.04222, 'ordinary', 'neutral', 2, 261, 2, 'A1@1:2')
+   (-0.02838, -0.01689, 'ordinary', 'weak', 8, 279, 3, 'A1@3:2 A1@1:2 A1@1:2')
+   (-0.00771, 0.00844, 'ordinary', 'neutral', 1, 257, 2, '1')
+   (-0.00771, 0.00844, 'ordinary', 'neutral', 1, 262, 2, '1')
+   (-0.00526, -0.00844, 'ordinary', 'neutral', 4, 141, 1, 'A1@1:2 A1@1:2')
+   (-0.00526, -0.00844, 'ordinary', 'neutral', 4, 117, 1, 'A1@1:2 A1@1:2')
+   (-0.00102, -0.00844, 'ordinary', 'colour/neutral', 8, 153, 1, 'A1@3:2 D3@1:4')
+   (-0.00102, -0.00844, 'ordinary', 'colour/neutral', 8, 127, 1, 'A1@3:2 D3@1:4')
+   (0.00107, 0.0, 'ordinary', 'charged/colour', 8, 295, 3, 'A1@3:2 D3@1:4')
+   (0.00107, -0.0, 'ordinary', 'charged/colour', 8, 296, 3, 'A1@3:2 D3@1:4')
+   (0.008, 0.0, 'ordinary', 'colour and weak/weak', 16, 51, 0, 'A1@1:2 A1@1:2 D3@1:4')
+   (0.008, 0.0, 'ordinary', 'neutral', 2, 53, 0, 'A1@3:2')
+   (0.008, 0.0, 'ordinary', 'neutral', 2, 54, 0, 'A1@3:2')
+   (0.00821, 0.01267, 'ordinary', 'eight, neutral', 28, 9, 0, 'A7@2:28')
+   (0.01119, 0.02533, 'ordinary', 'charged', 1, 226, 2, '1')
+   (0.01119, 0.02533, 'ordinary', 'charged', 1, 247, 2, '1')
+   (0.01263, -0.0, 'ordinary', 'neutral', 2, 282, 3, 'A1@1:2')
+   (0.01263, -0.0, 'ordinary', 'neutral', 2, 284, 3, 'A1@1:2')
+   (0.01342, 0.01689, 'ordinary', 'colour/neutral', 8, 280, 3, 'A1@3:2 D3@1:4')
+   (0.02904, 0.00844, 'ordinary', 'neutral', 8, 137, 1, 'A1@3:2 A1@1:2 A1@1:2')
+   (0.03104, 0.02533, 'ordinary', 'neutral', 2, 259, 2, 'A1@1:2')
+   (0.03321, 0.01689, 'ordinary', 'colour', 6, 34, 0, 'D3@1:6')
+   (0.03321, 0.01689, 'ordinary', 'neutral', 1, 55, 0, '1')
+   (0.03329, 0.02533, 'ordinary', 'colour and weak/weak', 8, 249, 2, 'A1@1:2 D3@1:4')
+   (0.03571, 0.02533, 'ordinary', 'neutral', 4, 228, 2, 'A1@3:2 A1@1:2')
+   (0.03572, 0.02533, 'ordinary', 'colour', 6, 222, 2, 'D3@1:6')
+   (0.03572, 0.02533, 'ordinary', 'neutral', 4, 238, 2, 'A1@3:2 A1@1:2')
+   (0.03572, 0.02533, 'ordinary', 'colour', 6, 243, 2, 'D3@1:6')
+   (0.04207, 0.01689, 'ordinary', 'neutral', 4, 308, 3, 'A1@3:2 A1@1:2')
+   (0.04207, 0.01689, 'ordinary', 'neutral', 4, 310, 3, 'A1@3:2 A1@1:2')
+   (0.05443, 0.03377, 'ordinary', 'neutral', 4, 264, 3, 'A1@3:2 A1@1:2')
+   (0.05445, 0.04222, 'ordinary', 'neutral', 2, 229, 2, 'A1@3:2')
+   (0.05445, 0.04222, 'ordinary', 'neutral', 2, 236, 2, 'A1@3:2')
+
+## finer mesh (10 20 7 4 10 8 tail 3)
+144 (1, 0, 0) A1@1:2 | p.t -24.0 helicity 1.0 | main 9.5 contact 575.4 | m^2 / g^2 M_s^2 -0.04691 | 44 s
+248 (2, 0, 0) 1 | p.t 144.0 helicity 1.0 | main 275.69 contact 369.85 | m^2 / g^2 M_s^2 -0.05177 | 81 s
+400 (3, 0, 1) A1@1:2 A1@1:2 | p.t -48.0 helicity 0.0 | main -410.34 contact 320.79 | m^2 / g^2 M_s^2 0.00718 | 119 s
+404 (3, 0, 1) A1@3:2 | p.t 24.0 helicity 0.0 | main 85.07 contact -160.56 | m^2 / g^2 M_s^2 0.00605 | 131 s
+39 (0, 0, 0) 1 | p.t 48.0 helicity -1.0 | main 1830.27 contact 272.88 | m^2 / g^2 M_s^2 -0.16868 | 168 s
+56 (0, 0, 0) 1 | p.t 48.0 helicity -1.0 | main 807.85 contact 272.88 | m^2 / g^2 M_s^2 -0.08668 | 179 s
+
+## steepest group by kind, branch and bound of build_noright first (cut: it misses the group below)
+STRING 13:3 forces A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | ordinary 190 {'neutral': 71, 'colour and weak': 18, 'eight, neutral': 28, 'colour': 48, 'weak': 18, 'charged': 7} masses exact
+   mass^2 charged            multiplets   5 negative   1 least -0.1683 largest +0.0112
+   mass^2 colour             multiplets   8 negative   2 least -0.0010 largest +0.0357
+   mass^2 colour and weak    multiplets   2 negative   0 least +0.0080 largest +0.0333
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0082 largest +0.0082
+   mass^2 neutral            multiplets  28 negative  13 least -0.0863 largest +0.0545
+   mass^2 weak               multiplets   4 negative   2 least -0.0538 largest +0.0333
+   neutral only   -0.0255  fields {'neutral': 7} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3'}
+   no colour      -0.0272  fields {'eight, neutral': 4, 'neutral': 7} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3', "A1@1'": '0/3'}
+   with colour    -0.0242 (search cut) fields {'eight, neutral': 4, 'colour': 1, 'neutral': 7, 'colour and weak': 2} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3', 'weak': '0/3', "A1@1'": '0/3', 'colour SU(4)': '3/15'}
+   with weak      -0.0228 (search cut) fields {'eight, neutral': 4, 'colour': 5, 'neutral': 3, 'weak': 3, 'colour and weak': 1} | forces broken {'A1@3': '0/3', 'A1@1': '0/3', 'weak': '0/3', 'colour SU(4)': '0/15'}
+   with eights    -0.0272 (search cut) fields {'eight, neutral': 4, 'neutral': 7} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3', "A1@1'": '0/3'}
+   ANYTHING       -0.0272 (search cut) fields {'eight, neutral': 4, 'neutral': 7} | forces broken {"A1@3'": '0/3', 'A1@1': '0/3', "A1@1'": '0/3'}
+   division multiplets (kinds, negative): {('weak', False): 6, ('neutral', False): 14, ('colour/neutral', False): 4} 8 s
+
+## the same closed by an integer program
+13:3 masses exact | neutral value -0.02552 bound -0.02552 | [('neutral', 57, 0.1, 0.008), ('neutral', 113, 0.1, 0.008), ('neutral', 110, 0.2, -0.0863), ('neutral', 231, 0.1, 0.0357), ('neutral', 248, 0.2, -0.0514), ('neutral', 260, 0.2, -0.0336), ('neutral', 238, 0.1, 0.0357)] 0 s
+13:3 masses exact | anything value -0.03708 bound -0.03708 | [('charged', 107, 0.25, -0.1683), ('colour', 224, 0.25, 0.0357), ('neutral', 248, 0.25, -0.0514), ('colour', 246, 0.25, 0.0357)] 1 s
+13:3 masses exact | colour value -0.03708 bound -0.03708 | [('charged', 107, 0.25, -0.1683), ('colour', 223, 0.25, 0.0357), ('neutral', 248, 0.25, -0.0514), ('colour', 241, 0.25, 0.0357)] 1 s
+13:3 masses exact | electric value -0.03708 bound -0.03708 | [('charged', 107, 0.25, -0.1683), ('colour', 224, 0.25, 0.0357), ('neutral', 248, 0.25, -0.0514), ('colour', 246, 0.25, 0.0357)] 1 s
+13:3 masses exact | weak value -0.02511 bound -0.02511 | [('charged', 107, 0.075, -0.1683), ('colour', 100, 0.05, 0.0332), ('neutral', 110, 0.1, -0.0863), ('weak', 347, 0.05, -0.0284), ('weak', 335, 0.05, -0.0284), ('colour', 221, 0.125, 0.0357), ('neutral', 248, 0.225, -0.0514), ('weak', 254, 0.05, 0.0333), ('colour and weak', 252, 0.05, 0.0333), ('neutral', 261, 0.1, -0.0336), ('colour', 243, 0.125, 0.0357)] 1 s
+
+## the winning group in the full potential
+13:3 size 0.2 V/g^2 -0.007416 masses alone -0.007416 | steepest slope of the fields that are off 0.0 | charges left 0.0
+   field 107 charged colour weights [0, 0] weak 0 6Y 6.0 mass^2 -0.1683 | with a neutral field and a third one: ['charged']
+   field 224 colour colour weights [0, 2] weak 0 6Y -2.0 mass^2 0.0357 | with a neutral field and a third one: []
+   field 248 neutral colour weights [0, 0] weak 0 6Y -0.0 mass^2 -0.0514 | with a neutral field and a third one: []
+   field 246 colour colour weights [0, -2] weak 0 6Y -4.0 mass^2 0.0357 | with a neutral field and a third one: ['colour']
+   generators broken {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '3/3', 'weak': '3/3', "A1@1'": '3/3', 'colour SU(4)': '6/15'}
+
+## descent with all fields (build_eleven follow)
+13:3 one-loop masses exact | ordinary fields 190 neutral 71 | division scalars 112 neutral 52 charged under ours 60 | products 200 | K with coloured fields, least -0.417
+  size 0.05 neutral: V/g^2 -0.00339 | ordinary 0.055 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0034 weak -0.0406
+  size 0.05 neutral + division: V/g^2 -0.00339 | ordinary 0.055 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0034 weak -0.0405
+  size 0.05 with colour: V/g^2 -0.00339 | ordinary 0.055 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0034 weak -0.0405
+  size 0.05 everything: V/g^2 -0.00780 | ordinary 0.061 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '3/3', 'weak': '3/3', "A1@1'": '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0293 weak -0.0335
+  size 0.2 neutral: V/g^2 -0.01036 | ordinary 0.204 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0023 weak -0.0384
+  size 0.2 neutral + division: V/g^2 -0.01036 | ordinary 0.204 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0023 weak -0.0391
+  size 0.2 with colour: V/g^2 -0.01036 | ordinary 0.204 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0023 weak -0.0407
+  size 0.2 everything: V/g^2 -0.01924 | ordinary 0.206 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '3/3', 'weak': '3/3', "A1@1'": '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0599 weak 0.0002
+  size 0.4 neutral: V/g^2 -0.01734 | ordinary 0.403 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '0/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '0/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0134 weak -0.0431
+  size 0.4 neutral + division: V/g^2 -0.01734 | ordinary 0.403 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '0/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '0/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0134 weak -0.0426
+  size 0.4 with colour: V/g^2 -0.01734 | ordinary 0.403 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '0/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '0/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0134 weak -0.0381
+  size 0.4 everything: V/g^2 -0.02967 | ordinary 0.405 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', "A1@3'": '3/3', 'A1@1': '0/3', 'weak': '3/3', "A1@1'": '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0744 weak 0.0131
+
+## its points
+13:3 0.05 neutral | on: {'neutral': 0.0552} field 107: 0.0 | largest [(110, 0.04), (248, 0.014), (260, 0.001), (261, 0.001), (251, 0.0)] | {'charged': '-0.1726 (1 of 7 negative)', 'colour': '-0.0034 (12 of 48 negative)', 'colour and weak': '+0.0097 (0 of 18 negative)', 'eight, neutral': '+0.0040 (0 of 28 negative)', 'weak': '-0.0406 (12 of 18 negative)'}
+13:3 0.05 everything | on: {'charged': 0.0608} field 107: 0.0608 | largest [(107, 0.061), (109, 0.0), (251, 0.0), (250, 0.0), (249, 0.0)] | {'charged': '-0.1076 (0 of 7 negative)', 'colour': '-0.0111 (12 of 48 negative)', 'colour and weak': '+0.0080 (0 of 18 negative)', 'eight, neutral': '+0.0082 (0 of 28 negative)', 'weak': '-0.0335 (4 of 18 negative)'}
+13:3 0.2 neutral | on: {'neutral': 0.2041} field 107: 0.0 | largest [(110, 0.085), (248, 0.065), (261, 0.034), (260, 0.02), (251, 0.0)] | {'charged': '-0.1812 (1 of 7 negative)', 'colour': '-0.0023 (12 of 48 negative)', 'colour and weak': '+0.0010 (0 of 18 negative)', 'eight, neutral': '-0.0047 (28 of 28 negative)', 'weak': '-0.0482 (12 of 18 negative)'}
+13:3 0.2 everything | on: {'charged': 0.1219, 'neutral': 0.0842} field 107: 0.1219 | largest [(107, 0.122), (248, 0.044), (110, 0.04), (250, 0.0), (249, 0.0)] | {'charged': '-0.0611 (0 of 7 negative)', 'colour': '-0.0133 (24 of 48 negative)', 'colour and weak': '+0.0154 (0 of 18 negative)', 'eight, neutral': '-0.0065 (28 of 28 negative)', 'weak': '+0.0002 (0 of 18 negative)'}
+13:3 0.4 neutral | on: {'neutral': 0.403} field 107: 0.0 | largest [(110, 0.131), (248, 0.128), (261, 0.073), (260, 0.041), (114, 0.007)] | {'charged': '-0.1829 (1 of 7 negative)', 'colour': '+0.0011 (0 of 48 negative)', 'colour and weak': '-0.0134 (12 of 18 negative)', 'eight, neutral': '-0.0185 (28 of 28 negative)', 'weak': '-0.0627 (16 of 18 negative)'}
+13:3 0.4 everything | on: {'charged': 0.151, 'neutral': 0.2536} field 107: 0.151 | largest [(107, 0.151), (248, 0.111), (110, 0.093), (261, 0.043), (260, 0.006)] | {'charged': '-0.0462 (0 of 7 negative)', 'colour': '-0.0279 (24 of 48 negative)', 'colour and weak': '+0.0102 (0 of 18 negative)', 'eight, neutral': '-0.0207 (28 of 28 negative)', 'weak': '+0.0102 (0 of 18 negative)'}

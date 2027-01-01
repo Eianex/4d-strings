@@ -4,6 +4,62 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (décima entrada) · El primer punto donde los campos neutros se paran con todo calculado
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. En nuestras cuerdas hay campos neutros que se encienden solos. Sabíamos con qué fuerza empiezan, pero no dónde paran.
+
+> **Lo mejor de hoy.** Hay un camino que se puede calcular entero, con todos los estados de la cuerda. En la cuerda E61 ese camino tiene un punto más bajo, y allí el campo se queda quieto.
+
+*No es un universo:* está probado quieto a lo largo de ese camino, no en las demás direcciones. Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido, ningún vacío está resuelto y nada es candidato.** E35, E61… son las cuerdas 35, 61… de la lista de 115 de E8 × E8 × E6.
+
+### Lo nuevo, por pasos
+
+**1. Un camino exacto que se cierra** (R18722, R18750, R18754; *deducido a mano, la forma comprobada por código*).
+
+1. Tomamos tres campos neutros cuyas cargas suman cero y los encendemos por igual. En cada punto del camino hay una cuerda que sabemos escribir.
+2. El camino solo podría irse al infinito si una distancia al cuadrado de la red triangular fuera justo el doble de otra. En esa red no ocurre nunca.
+3. Por eso el camino se cierra sobre sí mismo. Y en un espacio cerrado, una energía finita tiene por fuerza un punto más bajo.
+
+**2. La energía de la E61** (R18756 a R18758; *comprobado por código*).
+
+![Energía del vacío de la cuerda E61 a lo largo del camino exacto: baja de 33,5 a 8,0 milésimas y vuelve a subir](progress/build-exactmin.png)
+
+Baja de +0,0335 a +0,0080, en unidades de la masa de la cuerda a la cuarta. En el fondo la masa al cuadrado es positiva, +0,046, así que el campo no se mueve. Ese punto es *otra cuerda conocida*: la mitad derecha pasa de la red de E6 a la de SO(8) × SU(3).
+
+*Cuántas se miraron:* de las 115, 97 tienen caminos así y 27 tienen uno solo que sea neutro. En 17 de esas 27 acaba bien, con el fondo en el mismo sitio. En las otras diez la energía cae hacia un taquión, señal de que la cuerda entera es inestable (R18753, R18755).
+
+**3. Lo que eso no demuestra.**
+
+- *Otras direcciones.* En la E61 queda otro grupo neutro con media −0,029, medida con la regla rápida y en el punto de partida. En el fondo no se conoce.
+- *La intensidad de la cuerda.* La energía es positiva y la empuja hacia cero. Nada la sujeta todavía.
+- *El color.* Está dentro de una SU(6). En seis cuerdas, la E61 entre ellas, ningún grupo de campos neutros ordinarios la abre desde el punto de partida (R18772).
+
+**4. Por qué la caída corriente no se para sola** (R18715 a R18721). Un campo que crece da masa a otras partículas; los bosones lo frenan y los fermiones lo empujan. Para frenar a tiempo una caída normal haría falta una suma de unos −50. En ocho grupos de siete cuerdas sale entre −8 y +11. *El freno a un lazo queda apartado para caídas así;* hay que buscarlo en los choques directos entre campos.
+
+**5. La E35 se cierra, y deja una idea** (R18731 a R18734, R18765 a R18771).
+
+- Tres de sus masas, la del Higgs y las de dos campos con color, suman −0,0327. Ningún reajuste de las cargas mueve esa suma.
+- El motivo: los tres campos forman otro camino exacto, y −0,0327 es la pendiente con que empieza.
+- La cuerda no sirve. Cae por un solo valle neutro, sin parar hasta donde sabemos calcular, y a mitad de bajada se enciende un campo con carga eléctrica.
+
+*Idea por comprobar:* un Higgs ligero sería un camino de pendiente cero. Las pendientes conocidas van de −0,027 a +0,048. No sabemos si hay una razón para el cero.
+
+**6. Para sacar el color hacen falta las dos manos** (R18683 a R18686, R18735). En N8, la cuerda de ayer, sí hay una hipercarga correcta dentro de su SU(6). Pero los campos que podrían abrirla son de una sola mano, y uno no puede encenderse sin su contrario. Igual en la 70. *Sirve para elegir:* basta leer la lista de partículas y pedir un campo y su conjugado.
+
+**7. Añadir un desplazamiento es cambiar de red** (R18687 a R18689). Una segunda operación que conmuta con la primera equivale a la misma operación sola, en otra red. Miramos 1.124 cuerdas: 232 salen limpias y *ninguna* da nuestras tres fuerzas con tres familias.
+
+### Qué sigue en pie
+
+- *Abiertas:* la E61 y sus cinco parecidas (E48, E49, E62, E71, E72), con menos fuerza por el color; otras once con el camino sano; 16:18, sin decidir; 6:1 y 17:20.
+- *En reserva:* E74, la única de 203 cuerdas en la que los choques bastarían para levantar el color, aunque ella prefiere otra caída; N24 y 1:0.
+- *Apartadas:* E35, E46, E59, N8, N5 y N6. Con eso, las ocho de la red nueva quedan cerradas en las lecturas probadas.
+
+**Correcciones.** En la E35 se enciende antes el grupo neutro, no la fuerza débil como decía el informe anterior. Y la duda de ayer sobre un programa queda resuelta: los cuatro resultados marcados se mantienen.
+
+**Qué elegimos y qué sale.** Elegimos la red, el giro, las cuatro dimensiones, los filtros y qué camino encender. Sale el tamaño del campo en el fondo.
+
+**Lo siguiente.** Escribir la E61 directamente en ese fondo y calcular allí la masa de siete campos. Si alguno sale negativo, el punto no es un vacío.
+
 ## 1 de enero de 2027 (novena entrada) · Por qué el top salía con el strange, y una cuerda que ordena bien las familias pesadas
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Teníamos ocho cuerdas nuevas con solo nuestras fuerzas a la vista. Faltaban dos respuestas: qué se enciende primero en cada una, y cómo salen sus familias.

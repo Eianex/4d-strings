@@ -25,6 +25,7 @@ C = collections.Counter
 DIR = "local/readafter/"
 KMAX = 5.                                                                # k_Y = 2 |Y|^2 up to here
 SM = {"Q": {1 / 6: 3}, "qc": {-2 / 3: 3, 1 / 3: 3}, "l": {-.5: 3}, "s": {1.: 3}}
+SEED = 5                                                                 # of the projection that tells classes apart; sure() changes it
 LOOSE = sys.argv[-1] == "su2"                                             # last word su2: Y may have a part inside an SU(2) still whole
 SELF = {"l", "s", "x0"}                                                   # a class w and its opposite -w are the same field read from the other hand
 
@@ -75,7 +76,7 @@ class Places:
         K = np.c_[W @ y0, W @ B.T]
         K[np.abs(K) < 1e-6] = 0
         m = m.copy()
-        H = np.random.default_rng(5).normal(size=33)[:K.shape[1]]
+        H = np.random.default_rng(SEED).normal(size=33)[:K.shape[1]]
         H[0] = abs(H[0])                                                  # a fixed charge is read as positive
         h = K @ H
         if r in SELF or r.startswith("x0"):
@@ -633,6 +634,76 @@ def twin(nm):
     on = np.flatnonzero(u > 1e-6)
     print(f"   free choice: {v:.5f} bound {lo:.5f} | weight on fields charged under SU(3) 0 only, 1 only, both, none:", [round(float(u[x].sum()), 3) for x in (both[0] & ~both[1], both[1] & ~both[0], both[0] & both[1], ~both[0] & ~both[1])])
     print("      forces left by roots", "+".join(sorted(name(x) for x in simple(np.array([h for h in s.roots if np.abs(P[on] @ h).max() < 1e-6])))), "| generators left by block", left(Q, s, N[on], u[on]), "| all blocks at once (found, by roots)", whole(Q, s, N[on], u[on]), flush=True)
+
+
+def holds(P, y):
+    """is y in one of the families found?"""
+    return any(np.abs((y - y0) - (y - y0) @ B.T @ B).max() < 1e-4 for y0, B in P.sol)
+
+
+def control(seconds, *lists):
+    """test: the charge known beforehand must be found at the origin, and again after the best neutral group, in every string stored by build_higgslift.py (LIST = two, twelve, new)"""
+    from build_higgslift import DIR as LIFT
+    from build_higgslift import Case
+    T, t0 = C(), time.time()
+    for what in lists:
+        for path in sorted(glob.glob(LIFT + what + "/*.pkl")):
+            d = pickle.load(open(path, "rb"))
+            if "twin" in d or time.time() - t0 > float(seconds):
+                T["copies or clock"] += 1
+                continue
+            f, H = d["fp"], d["roots"]
+            L = span(f, H, d["p"], d["pz"]) if len(d["pz"]) else span(f, H, d["p"])
+            for nm, S in d["sel"]:
+                a, b, x, c = S
+                y = x - (x @ a) * (2 * a + b) / 3 - (x @ b) * (a + 2 * b) / 3 - (x @ c) * c / 2
+                n = np.round(f @ np.array([a, b, c]).T).astype(int)
+                q = f[(n == (1, 0, 1)).all(1) | (n == (0, 1, 1)).all(1)] @ y
+                y = y / 6 / np.abs(q)[np.abs(q) > 1e-6].min()
+                cs = Case(d, S)
+                g = cs.group(d["m"])
+                for when, on in (("origin", None), ("after the neutral group", None if g is None else d["p"][g[1]])):
+                    if when != "origin" and on is None:
+                        continue
+                    R = H if on is None else H[np.abs(H @ on.T).max(1) < 1e-6]
+                    hid = [h for h in simple(R) if len(h) > 2 and np.abs(h @ np.array([a, b, c]).T).max() < 1e-6]
+                    L0 = less(L, np.vstack([f.sum(0)[None], *([on] if on is not None else []), np.array([a, b, c]), *hid]))
+                    if np.abs(y - y @ L0.T @ L0).max() > 1e-5 or 2 * y @ y > KMAX:
+                        T[what, when, "known charge out of the space searched"] += 1
+                        continue
+                    P = Places(f, a, b, c, L0)
+                    ok = P.total and abs(P.total) == 3 and (holds(P, y) or holds(P, -y))
+                    T[what, when, "found" if ok else "LOST" if P.full else "lost, search cut"] += 1
+                    if not ok:
+                        print("   ", nm, when, "k_Y", round(2 * float(y @ y), 3), "total", P.total, "complete", P.full, flush=True)
+    for k, n in sorted(T.items(), key=str):
+        print(k, n)
+
+
+def sure(seconds, draws, *names):
+    """the searches that found no charge, again with other projections and other orders of the states; without names, the strings of again that fall and keep none"""
+    global SEED
+    M, t0 = pickle.load(open(DIR + "again.pkl", "rb")), time.time()
+    names = names or [nm for nm, z in M.items() if not any(x[3] for x in z["own"][2][3])]
+    T = C()
+    for nm in names:
+        if time.time() - t0 > float(seconds):
+            print("CLOCK at", nm)
+            break
+        s, Q, m, N, src = load(nm)
+        P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+        on = P[np.flatnonzero(first(P, m[N], bad, limit=20)[2] > 1e-6)]
+        r, r0 = [], (s.out["f"], s.roots)
+        for k in range(int(draws)):
+            SEED, rng = 5 + 100 * k, np.random.default_rng(k)
+            o = rng.permutation(len(r0[0][0]))
+            s.out["f"], s.roots = (r0[0][0][o], *r0[0][1:]), np.array(r0[1])[rng.permutation(len(r0[1]))]
+            z = brief(s, on, True)
+            r.append((z[2], sum(len(x[3]) > 0 for x in z[3]), sum(not x[2] for x in z[3])))
+        SEED = 5
+        T["sites with total three" if r[0][0] else "no site with total three", "a charge" if any(x[1] for x in r) else "none", "cut" if any(x[2] for x in r) else "complete"] += 1
+        print(nm, src, "| (sites with total three, with a charge, searches cut) by draw", r, flush=True)
+    print(dict(T))
 
 
 if __name__ == "__main__":

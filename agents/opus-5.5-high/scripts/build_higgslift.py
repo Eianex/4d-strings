@@ -107,6 +107,7 @@ def store(what, seconds="100"):
 class Case:
     """one place of a stored string: kinds of its ordinary scalars"""
     def __init__(self, d, S):
+        d = d | {"prod": np.unique(np.sort(d["prod"], axis=1), axis=0) if len(d["prod"]) else d["prod"]}        # every product was stored once for each pair
         self.d, self.p = d, d["p"]
         a, b, x, c = S
         L = np.round(2 * self.p @ S.T).astype(int)

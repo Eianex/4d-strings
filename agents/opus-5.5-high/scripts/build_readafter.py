@@ -5,7 +5,7 @@ Strings: K:NUM = two operations (build_choose.string), 12:73 and 12:112 = one op
 read NAME...              : places at the origin, first group by the masses on disk or by the rule, places after it
 light NAME PICK         : what stays light after the first group
 drag NAME...             : scalars of the division pulled down by the first group
-mixed SECONDS            : forces mixed of several blocks in the strings that keep no charge
+again SECONDS            : the strings of many that fall, with charges that may enter an SU(2), and forces mixed of several blocks
 loose NAME...            : the same search with a charge that may enter an SU(2) still whole
 grid NAME                : loose fractional charges when T3 of other SU(2)s is added
 down NAME...              : from its first group to SU(3) x SU(2) x U(1) alone
@@ -574,59 +574,40 @@ def drag(*names):
                 print("   place", x[:2], "k_Y", round(2 * float(y @ y), 4), "| pulled:", {q: (len(w), round(float(min(w)), 3)) for q, w in sorted(d.items(), key=lambda r: min(r[1]))}, flush=True)
 
 
-def mixed(secs):
-    """among the strings of many that fall and keep no charge: does the first group leave a force mixed of several blocks, which places() does not see?"""
-    R, out, t0 = pickle.load(open(DIR + ("many_su2.pkl" if LOOSE else "many.pkl"), "rb")), DIR + "mixed.pkl", time.time()
+def again(secs):
+    """the strings of many that fall, once more: only what is left after the first group, after the lone lowest field and after one deal of the same masses, with charges that may enter an SU(2) (rule masses)"""
+    import build_onetest as O
+    from build_choose import Rule, string
+    R, out, t0 = pickle.load(open(DIR + "many.pkl", "rb")), DIR + "again.pkl", time.time()
     M = pickle.load(open(out, "rb")) if glob.glob(out) else {}
     for nm, r in R.items():
-        if nm in M or "origin" not in r or not r["first"][0] or r["first"][0][0] > -1e-6 or any(x[3] for x in r["first"][2][3]):
+        if nm in M or "origin" not in r or not r["first"][0] or r["first"][0][0] > -1e-6:
             continue
         if time.time() - t0 > float(secs):
             break
-        s, Q, m, N, _ = load(nm)
+        s = string(*nm.split(":"))
+        Q = Rule(s)
+        m, comp = O.rule_masses(s, Q)
+        N = np.flatnonzero(Q.hand == 6)
         P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
-        u = first(P, m[N], bad, limit=8)[2]
-        on = np.flatnonzero(u > 1e-6)
-        M[nm] = whole(Q, s, N[on], u[on], tries=8), brief(s, P[on], loose=True)
+        cl = np.array([min(comp[i], comp[Q.conj[i]]) for i in N])
+        uq, at = np.unique(cl, return_inverse=True)
+        val = np.array([m[N][at == j][0] for j in range(len(uq))])
+        deal = val[np.random.default_rng(7).permutation(len(uq))][at]
+        z = {}
+        for what, mu in (("own", m[N]), ("dealt", deal)):
+            g = first(P, mu, bad, limit=8)
+            on = np.flatnonzero(g[2] > 1e-6)
+            z[what] = g[0], len(on), brief(s, P[on], True) if len(on) else None
+            if what == "own":
+                z["mixed"] = whole(Q, s, N[on], g[2][on], tries=6)
+        z["lone"] = brief(s, P[[int(np.argmin(m[N]))]], True)
+        M[nm] = z
         pickle.dump(M, open(out, "wb"))
-        print(nm, "generators left (found, by roots)", M[nm][0], "| forces", r["first"][2][0], "| sites with total three", M[nm][1][2], "| with a charge that may enter an SU(2)", [(x[:2], x[2], sorted({(z[0], z[2]) for z in x[3]})) for x in M[nm][1][3]], flush=True)
-    print("looked", len(M), "with mixtures", sum(a > b for (a, b), _ in M.values()), "with such a charge", sum(any(x[3] for x in z[3]) for _, z in M.values()), flush=True)
-
-
-def loose(*names):
-    """origin, first group and lone lowest field again, with a charge that may have a part inside an SU(2) still whole"""
-    for nm in names:
-        s, Q, m, N, src = load(nm)
-        P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
-        v, lo, u = first(P, m[N], bad)
-        on = np.flatnonzero(u > 1e-6)
-        print("STRING", nm, src, "first", round(v, 5), "bound", round(lo, 5), [(int(N[i]), round(float(m[N[i]]), 4)) for i in on], flush=True)
-        for what, w in (("origin", None), ("after", P[on]), ("lone", P[[int(np.argmin(m[N]))]])):
-            g = brief(s, w, loose=True)
-            print("  ", what, g[0], "| sites with total three", g[2], "|", [(x[:2], "complete" if x[2] else "cut", sorted({(z[0], z[1], z[2]) for z in x[3]})[:8]) for x in g[3]], flush=True)
-
-
-def grid(nm):
-    """a charge with free directions inside SU(2)s still whole: adding their T3 (weight 0 or 1) moves the fractional charges; which sum has fewest loose ones?"""
-    import itertools
-    s, Q, m, N, src = load(nm)
-    P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
-    on = np.flatnonzero(first(P, m[N], bad)[2] > 1e-6)
-    H = np.array([h for h in s.roots if np.abs(P[on] @ h).max() < 1e-6])
-    big = next((X for X in simple(H) if name(X) == "A7"), None)
-    for x in places(s, P[on], True)[0]:
-        if x[4] is None:
-            continue
-        a, b, c, pl = x[4]
-        for y, B in pl.sol:
-            own = [X[0] for X in simple(H) if len(X) == 2 and len(B) and np.abs(X[0] - X[0] @ B.T @ B).max() < 1e-6]
-            fix = [(round(float(y @ X[0]), 3)) for X in simple(H) if len(X) == 2]
-            print("STRING", nm, src, "place", x[:2], "k_Y", round(2 * float(y @ y), 4), "| Y . root of every SU(2):", fix, "| free SU(2)", len(own), "of", len(B), "directions")
-            for z in itertools.product((0, 1), repeat=len(own)):
-                w = y + sum((q * r / 2 for q, r in zip(z, own, strict=True)), 0 * y)
-                v = off(s, pl, a, b, c, w)
-                lo = [p[np.abs(p @ big.T).max(1) < 1e-6] for p in v] if big is not None else v
-                print("     T3 added", z, "k_Y", round(2 * float(w @ w), 4), "sin^2", round(1 / (1 + 2 * float(w @ w)), 4), "| off the grid (fermions, scalars)", [len(p) for p in v], "not under SU(8)", [len(p) for p in lo], flush=True)
+        tl = lambda b: b and [(x[0], x[1], "" if x[2] else "cut", sorted({(w[0], w[2]) for w in x[3]})[:5]) for x in b[3]]
+        print(nm, round(z["own"][0], 4), z["own"][2][0], "| generators (found, by roots)", z["mixed"], "| own", tl(z["own"][2]), "| lone", tl(z["lone"]), "| dealt", round(z["dealt"][0], 4), tl(z["dealt"][2]), round(time.time() - t0), "s", flush=True)
+    yes = lambda b: bool(b and any(x[3] for x in b[3]))
+    print("looked", len(M), "| a charge after own group", sum(yes(z["own"][2]) for z in M.values()), "after the lone field", sum(yes(z["lone"]) for z in M.values()), "both", sum(yes(z["own"][2]) and yes(z["lone"]) for z in M.values()), "| after a dealt group that falls", sum(yes(z["dealt"][2]) for z in M.values() if z["dealt"][0] < -1e-6), "of", sum(z["dealt"][0] < -1e-6 for z in M.values()), "| own groups with mixed forces", sum(z["mixed"][0] > z["mixed"][1] for z in M.values()), "| searches cut", sum(not x[2] for z in M.values() for b in (z["own"][2], z["lone"], z["dealt"][2]) if b for x in b[3]), flush=True)
 
 
 def twin(nm):

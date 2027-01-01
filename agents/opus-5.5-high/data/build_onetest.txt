@@ -292,3 +292,58 @@ STRING 378 own direction -0.0380 [(95, -0.0253, 0.25), (293, -0.0, 0.25), (461, 
 12 kY 1.6667 {(1, 1, 0): 121.5, (3, 2, 5): 1.0, (1, 2, 3): 7.0, (1, 1, 3): 16.0, (3, 1, 2): 8.0} | miss free (6.08, 41.5, {(3, 1, 2): 0.2}) | without lock (6.08, 41.5, {(3, 1, 2): 0.2}) | within 100 (6.08, 41.5)
 31 kY 1.6667 {(1, 1, 0): 121.5, (3, 2, 5): 1.0, (1, 2, 3): 13.0, (1, 1, 3): 26.0, (1, 2, 0): 6.0, (3, 1, 1): 6.0, (3, 1, 2): 8.0} | miss free (0.0, 22.7, {(1, 2, 0): 5.19, (3, 1, 1): 6.0, (3, 2, 5): 0.61}) | without lock (6.08, 41.5, {(3, 1, 2): 0.2}) | within 100 (4.76, 39.9)
 38 kY 1.6667 {(1, 1, 0): 125.5, (3, 2, 5): 1.0, (3, 1, 2): 4.0, (1, 2, 0): 2.0, (1, 1, 3): 22.0, (3, 1, 1): 2.0, (1, 2, 3): 5.0} | miss free (2.9, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | without lock (6.08, 41.5, {(3, 1, 2): 0.2}) | within 100 (5.64, 41.0)
+
+## order twelve, strings 73:0 and 112:0 (build_onetest12.py check, fall, pull, first, bound)
+check: 73:0 fermions 464 scalars 676 odd 64; 112:0 fermions 444 scalars 660 odd 64 | coupling against charges 3e-06, odd with ordinary from both ends 0.0 (both)
+fall: 73:0 neutral 119, 2 odd multiplets of 16 in box 3 (conjugates in 9), limit -0.707: least K -1.375 and -1.375 (12 pairs), least flat sum K u -0.429 and -0.125 | 112:0 neutral 115, least K -1.375 and -0.375 (6 pairs), flat -0.444 and -0.222
+STRING 73:0 | neutral fields by (box, plane) {(0, 2): 2, (0, 3): 14, (2, 0): 27, (4, 0): 75, (6, 0): 1}
+     (search cut)
+  odd multiplet 248 size 16 box 3 planes / 12 [(3, -3, 0)] | 2 p.sel [(0, 0, 1, 0)] feels ['A1@3', 'A7@2']
+     K of one component, by (box, plane) {((0, 2), 0.375): 2, ((0, 3), 0.0): 14, ((2, 0), 0.083): 27, ((4, 0), -1.375): 6, ((4, 0), -0.333): 6, ((4, 0), -0.292): 9, ((4, 0), 0.125): 27, ((4, 0), 0.167): 9, ((4, 0), 0.208): 18, ((6, 0), -0.25): 1}
+     mean of K over all neutral fields -0.013 | falling direction [(209, (2, 0), 0.048, 0.083), (210, (2, 0), 0.095, 0.083), (217, (2, 0), 0.095, 0.083), (219, (2, 0), 0.048, 0.083), (313, (4, 0), 0.143, -1.375), (315, (4, 0), 0.143, -1.375), (355, (4, 0), 0.095, 0.167), (361, (4, 0), 0.048, 0.167), (379, (4, 0), 0.19, -0.292), (391, (4, 0), 0.095, -0.292)]
+     (search cut)
+  odd multiplet 264 size 16 box 3 planes / 12 [(3, -3, 0)] | 2 p.sel [(0, 0, 1, 0)] feels ['A1@3', 'A7@2']
+     K of one component, by (box, plane) {((0, 2), 0.125): 2, ((0, 3), 0.0): 14, ((2, 0), 0.083): 27, ((4, 0), -1.375): 6, ((4, 0), -0.333): 6, ((4, 0), -0.292): 9, ((4, 0), 0.125): 21, ((4, 0), 0.167): 9, ((4, 0), 0.208): 24, ((6, 0), 0.25): 1}
+     mean of K over all neutral fields -0.008 | falling direction [(111, (0, 3), 0.25, 0.0), (315, (4, 0), 0.25, -0.292), (356, (4, 0), 0.25, -0.333), (391, (4, 0), 0.25, 0.125)]
+STRING 112:0 | neutral fields by (box, plane) {(0, 1): 6, (0, 2): 12, (0, 3): 12, (2, 0): 3, (4, 0): 51, (6, 0): 31}
+  odd multiplet 248 size 16 box 3 planes / 12 [(3, -3, 0)] | 2 p.sel [(0, 0, 1, 0)] feels ['A1@1', 'A7@2']
+     K of one component, by (box, plane) {((0, 1), 0.125): 6, ((0, 2), -1.125): 3, ((0, 2), 0.375): 9, ((0, 3), 0.0): 12, ((2, 0), 0.083): 3, ((4, 0), -1.375): 3, ((4, 0), 0.125): 21, ((4, 0), 0.167): 9, ((4, 0), 0.208): 18, ((6, 0), -0.25): 14, ((6, 0), 0.25): 17}
+     mean of K over all neutral fields 0.048 | falling direction [(197, (0, 2), 0.167, -1.125), (247, (2, 0), 0.167, 0.083), (322, (4, 0), 0.167, -1.375), (473, (6, 0), 0.083, -0.25), (476, (6, 0), 0.083, -0.25), (478, (6, 0), 0.083, -0.25), (479, (6, 0), 0.083, -0.25), (494, (6, 0), 0.167, 0.25)]
+     (search cut)
+  odd multiplet 264 size 16 box 3 planes / 12 [(3, -3, 0)] | 2 p.sel [(0, 0, 1, 0)] feels ['A1@1', 'A7@2']
+     K of one component, by (box, plane) {((0, 1), 0.375): 6, ((0, 2), -0.375): 3, ((0, 2), 0.125): 9, ((0, 3), 0.0): 12, ((2, 0), 0.083): 3, ((4, 0), -0.292): 3, ((4, 0), 0.125): 18, ((4, 0), 0.167): 9, ((4, 0), 0.208): 21, ((6, 0), -0.25): 17, ((6, 0), 0.25): 14}
+     mean of K over all neutral fields 0.078 | falling direction [(200, (0, 2), 0.167, -0.375), (247, (2, 0), 0.167, 0.083), (322, (4, 0), 0.167, -0.292), (498, (6, 0), 0.167, -0.25), (501, (6, 0), 0.056, -0.25), (502, (6, 0), 0.056, -0.25), (503, (6, 0), 0.056, -0.25), (504, (6, 0), 0.056, -0.25), (505, (6, 0), 0.056, -0.25), (506, (6, 0), 0.056, -0.25)]
+STRING 73:0 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0802, 15, 6), 'coloured and weak': (-0.0169, 5, 2), 'coloured, not weak': (-0.0802, 15, 7), 'electric': (0.0169, 2, 0), 'hidden': (0.0211, 1, 0), 'neutral': (-0.0464, 30, 12)} | odd multiplets, mass^2 [(39, 0.0802), (40, 0.0802), (129, 0.0802), (130, 0.0802)]
+   neutral multiplets   -0.0084 {'neutral': 4} (search cut)
+        fields [(110, 0, 0.0, 0.25), (320, 4, -0.0464, 0.25), (379, 4, 0.0042, 0.25), (354, 4, 0.0084, 0.25)]
+        odd 39 mass^2 0.0802 sum K u from -0.125 to 0.125 | turns at size 0.642
+        odd 40 mass^2 0.0802 sum K u from -0.375 to -0.125 | turns at size 0.214
+   neutral components   -0.0095 {'Higgs': 2, 'neutral': 9} (search cut)
+        fields [(122, 0, -0.0084, 0.125), (316, 4, 0.0042, 0.063), (315, 4, 0.0042, 0.063), (320, 4, -0.0464, 0.125), (377, 4, 0.0042, 0.125), (380, 4, 0.0042, 0.125), (354, 4, 0.0084, 0.063), (355, 4, 0.0084, 0.062), (215, 2, -0.0253, 0.125), (230, 2, -0.0169, 0.062), (231, 2, -0.0169, 0.063)]
+        odd 39 mass^2 0.0802 sum K u from -0.063 to -0.063 | turns at size 1.283
+        odd 40 mass^2 0.0802 sum K u from -0.188 to -0.188 | turns at size 0.428
+   with colour          -0.0311 {'Higgs': 5, 'coloured and weak': 3, 'coloured, not weak': 2, 'neutral': 3} (search cut)
+   with weak            -0.0311 {'Higgs': 5, 'coloured and weak': 3, 'coloured, not weak': 2, 'neutral': 3} (search cut)
+   electric             none (search cut)
+   anything             -0.0311 {'Higgs': 5, 'coloured and weak': 3, 'neutral': 3, 'coloured, not weak': 2} (search cut)
+        fields [(164, 0, 0.0253, 0.043), (174, 0, -0.0802, 0.287), (473, 6, -0.0084, 0.032), (472, 6, -0.0084, 0.074), (453, 6, -0.0169, 0.085), (460, 6, -0.0169, 0.096), (459, 6, -0.0169, 0.181), (294, 4, 0.0042, 0.021), (293, 4, 0.0042, 0.021), (281, 4, 0.0084, 0.053), (393, 4, 0.0084, 0.032), (350, 4, -0.0464, 0.053), (234, 2, -0.0253, 0.021)]
+        odd 39 mass^2 0.0802 sum K u from -0.324 to -0.324 | turns at size 0.247
+        odd 40 mass^2 0.0802 sum K u from -0.133 to -0.133 | turns at size 0.603
+STRING 112:0 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0253, 11, 3), 'coloured and weak': (-0.0, 3, 1), 'coloured, not weak': (-0.0253, 11, 3), 'electric': (-0.0338, 2, 2), 'hidden': (0.0211, 1, 0), 'neutral': (-0.0169, 22, 3)} | odd multiplets, mass^2 [(32, 0.0422), (33, 0.0422), (96, 0.0422), (97, 0.0422)]
+   neutral multiplets   +0.0000 {'neutral': 2} 
+        fields [(477, 6, 0.0, 0.5), (448, 6, 0.0, 0.5)]
+        odd 32 mass^2 0.0422 sum K u from -0.0 to 0.0 | turns at size None
+        odd 33 mass^2 0.0422 sum K u from -0.0 to 0.0 | turns at size None
+   neutral components   +0.0000 {'neutral': 5} 
+        fields [(477, 6, 0.0, 0.167), (475, 6, 0.0, 0.167), (474, 6, 0.0, 0.167), (452, 6, 0.0, 0.333), (445, 6, 0.0, 0.167)]
+        odd 32 mass^2 0.0422 sum K u from -0.0 to 0.0 | turns at size None
+        odd 33 mass^2 0.0422 sum K u from -0.0 to 0.0 | turns at size None
+   with colour          -0.0084 {'coloured, not weak': 2, 'Higgs': 2} (search cut)
+   with weak            -0.0084 {'coloured, not weak': 4, 'Higgs': 4} (search cut)
+   electric             -0.0338 {'electric': 2} 
+   anything             -0.0338 {'electric': 2} 
+        fields [(469, 6, -0.0338, 0.5), (456, 6, -0.0338, 0.5)]
+        odd 32 mass^2 0.0422 sum K u from 0.0 to 0.0 | turns at size None
+        odd 33 mass^2 0.0422 sum K u from -0.0 to -0.0 | turns at size None
+bound (products of three left free), 73:0: neutral -0.0113, no colour -0.0302, all -0.0535 | 112:0: neutral 0.0, no colour -0.0338, no electric charge and no colour 0.0, all -0.0338
+odd scalars in the 115 strings of order twelve (data/build_twelve_strings.txt): least 64 real, 52 strings with 64; none without

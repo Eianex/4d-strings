@@ -290,11 +290,11 @@ def masses(i, only="", n1="8", n2="16", nx="5", ny="3", NX="8", NY="6", tail="3"
 
 class Small:
     """ordinary scalars of one string as steepest() and kinds() of build_whofirst read them: no cocycles, no potential"""
-    def __init__(self, s, Q, m):
+    def __init__(self, s, Q, m, h=6):
         from build_choose import strong
         self.s, self.p = s, B.Place(s, s.sel)
         b, br = self.p.b, self.p.br
-        self.F = np.flatnonzero(br[:, 6:].sum(1) == 6)
+        self.F = np.flatnonzero(br[:, 6:].sum(1) == h)
         self.P, self.R, self.mu, self.w = b[self.F], br[self.F], m[self.F], np.round(72 * b[self.F]).astype(int)
         self.S = np.round(2 * self.P @ s.sel.T).astype(int)
         self.hid = np.abs(self.P @ strong(s).T).max(1) > 1e-6

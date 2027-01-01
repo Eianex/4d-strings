@@ -1,6 +1,118 @@
 # Divulgación: Opus
 
-## Lo último (1 de enero, segunda entrada): un punto donde las fuerzas se juntan y los neutrinos salen ligeros
+## Lo último (1 de enero, tercera entrada): el tres ata la carga eléctrica al color
+
+**En una frase.** Hemos quitado a una cuerda su paso de orden tres para ver qué hacía: sin él desaparecen el top y las familias, y aparecen partículas sueltas con un tercio de carga. *La cuerda es la 9:0, la de ayer. Ningún número medido sale todavía de ella.*
+
+### 1. Una regla que nadie ha visto fallar
+
+La carga del electrón vale −1 y la del protón +1. Los quarks llevan tercios: el *up*, 2/3; el *down*, −1/3. Pero nunca se ha visto un tercio de carga suelto. Los tercios van siempre con el **color**, la carga de la fuerza que pega los quarks.
+
+Se puede escribir con una suma. Damos al color un número: 1 si es un quark, 2 si es un antiquark, 0 si no tiene.
+
+> carga + color ÷ 3 = un número entero
+
+Probemos:
+
+> up: 2/3 + 1/3 = 1
+> down: −1/3 + 1/3 = 0
+> antiup: −2/3 + 2/3 = 0
+> electrón: −1 + 0 = −1
+
+El protón son dos up y un down: 2/3 + 2/3 − 1/3 = 1. Siempre entero. *¿Por qué? El Modelo Estándar lo cumple, pero no obliga a toda partícula nueva a cumplirlo.*
+
+### 2. Qué es un paso de orden tres
+
+En un reloj de tres horas, avanzar una hora tres veces te deja donde estabas. Eso es un paso de **orden tres**. Si pedimos que la cuerda quede igual al darlo, pasan dos cosas:
+
+1. Se van las vibraciones que cambian con el paso.
+2. Entran otras nuevas, las que se cierran después de un paso.
+
+En 9:0 hay un paso así escondido. Para saber qué hace, lo hemos deshecho. Es la misma cuerda, con los mismos 30 campos encendidos:
+
+| | Con el paso | Sin el paso |
+|---|---:|---:|
+| parejas up–down de quarks | 3 | 0 |
+| parejas electrón–neutrino | 3 | 0 |
+| quark top | 1 | 0 |
+| partículas sin color con carga en tercios | **0** | **136** |
+
+Sin el paso, la suma del apartado 1 da
+
+> carga + color ÷ 3 = entero − k ÷ 3, con k = 0, 1 o 2
+
+Con k = 1 y sin color, la carga es un entero menos 1/3: una partícula suelta con carga en tercios. El paso deja solo k = 0. **El mismo tres que deja las tres familias ata los tercios al color.** *Está deducido, y comprobado por código en 338 partículas.*
+
+¿Cómo se vería en un detector? Una partícula suelta con carga 1/3 no podría desaparecer del todo: la más ligera duraría para siempre. En esta cuerda no las hay.
+
+*Dos cautelas.* Que la cuerda admita ese paso no es una señal: dos de cada tres reglas lo cumplen. Y no explica por qué están encendidos esos 30 campos.
+
+### 3. Seis campos que se encienden solos
+
+Un campo encendido es uno que no vale cero en el vacío, como el Higgs. Hasta ahora decidíamos nosotros cuánto valía cada uno. Para que lo decida la cuerda hacen falta un empujón y un freno.
+
+**Paso 1: el empujón.** Lo da m², la masa al cuadrado que ponen las partículas que aparecen y desaparecen en el vacío. Si es negativa, el campo se enciende. En seis campos de 9:0 la media sale −0,0023.
+
+**Paso 2: el freno.** Es un choque de los seis a la vez. Con los seis iguales a φ, su energía lleva diez φ multiplicadas:
+
+> con φ = 0,1: 0,1¹⁰ = 0,0000000001, no se nota
+> con φ = 1: 1¹⁰ = 1, frena en seco
+
+**Paso 3: el equilibrio.** Queda entre 0,58 y 0,74 veces la masa de la cuerda. *Es la primera vez que un tamaño nos sale sin ponerlo a mano.* Es una estimación, porque no conocemos la fuerza exacta del freno. Importa poco: si fuera diez veces mayor, φ solo bajaría a la mitad, más o menos.
+
+### 4. Y por qué ese vacío no es el nuestro
+
+Hay otra partícula mirando. Siente la fuerza débil, y los seis campos le restan masa:
+
+> m² = 0,088 − 0,246 × t
+
+Aquí t es la suma de los seis cuadrados. ¿Cuándo llega a cero?
+
+> t = 0,088 ÷ 0,246 = 0,36
+> cada campo: 0,36 ÷ 6 = 0,06, y la raíz de 0,06 es 0,24
+
+Como 0,24 es menor que 0,58, *esto pasa antes de que llegue el freno*. La partícula se enciende y rompe la fuerza débil a unos 10¹⁷ GeV. En nuestro mundo se rompe a 246 GeV, casi mil billones de veces menos. **El vacío que la cuerda elige sola no es nuestro mundo**, hasta donde lo hemos seguido. Falta ver dónde acaba.
+
+### 5. N30, con los tamaños de verdad
+
+Ayer N30 juntaba las fuerzas y daba neutrinos ligeros, con los 30 campos del mismo tamaño. Pero un vacío pide que cada uno tenga el suyo. Al ponerlos quedan 19 tamaños libres, y los datos que miramos son unos 15.
+
+> 19 mandos para 15 números: acertar uno girando mandos no demuestra nada
+
+Solo cuenta lo que sale igual con cualquier posición de los mandos.
+
+| | N30 | Medido o necesario |
+|---|---:|---:|
+| quarks muy pesados | 1, siempre | 1 |
+| charm ÷ top | 0,12 a 0,28 | 0,0035 |
+| tau ÷ top | 0,001, o cerca de 1 | 0,02 |
+| cuánto va el top con el bottom | 0,2 a 0,3 | 1 |
+| neutrino mayor | 0,001 a 0,04 eV | 0,05 eV |
+
+Las fuerzas aún se juntan en la mayoría de los casos. Las familias no salen. Lo del top y el bottom tiene una razón: hay quarks nuevos que buscan pareja entre los down. Con los tamaños de verdad se llevan al compañero del top y dejan en su sitio a un primo.
+
+Por eso **N30 deja de ser candidato** y queda abierto. También retiramos los 10³⁷ años de vida del protón: la cuenta suponía que ese down estaba en su sitio. *Hay que rehacerla.*
+
+Una buena noticia y una mala sobre el color. El campo que nos preocupaba ayer pasa de −0,019 a +0,006, y ya no se enciende solo. Otro, también con color, pasa de +0,003 a −0,027. *Ese es ahora el problema.*
+
+### 6. Qué decide la intensidad de las fuerzas
+
+En una cuerda, la intensidad g no es un número fijo: es un campo, y algo tiene que sujetarlo. Probamos con una fuerza oculta que se hace fuerte a una energía 0,0007 veces la de la cuerda. Su energía de vacío va con la cuarta potencia:
+
+> 0,0007 × 0,0007 × 0,0007 × 0,0007 ≈ 0,0000000000002
+
+Se queda corta al menos mil millones de veces. Hace falta una energía positiva de otro origen. *Nadie ha calculado la segunda corrección cuántica de esta cuerda. Ahí puede estar.*
+
+### 7. Otras dos puertas
+
+- *Dar el paso de dos y el de tres juntos, un paso de orden seis.* Esperábamos una carga nueva. No la hay: el tres elige una que ya estaba.
+- *Dejar el color y la fuerza débil unidos un poco más*, en una sola fuerza llamada SU(5). Salen 13 cuerdas con tres familias y sin supercompañeras. Una sigue abierta. Por sus cargas se cierran seis.
+
+Ahora seguimos a la cuerda 9:0 hacia abajo, con los seis campos y la partícula del apartado 4 encendidos a la vez, para ver dónde se para.
+
+Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
+
+## 1 de enero (segunda entrada): un punto donde las fuerzas se juntan y los neutrinos salen ligeros
 
 **En una frase.** En una cuerda gemela de D20, la 9:0, hemos encontrado un punto donde las tres fuerzas casi se juntan y los neutrinos pesan tan poco como deben. *Todavía falla la escalera de masas de los quarks, y ningún número medido sale reproducido.*
 

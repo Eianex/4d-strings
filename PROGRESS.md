@@ -4,6 +4,96 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (tercera entrada) · Para qué sirve el tres: ata la carga eléctrica al color. Y 9:0 enciende sola seis campos
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. La base es la cuerda 9:0. Hemos hecho tres cosas con ella: quitarle el paso de orden tres para ver qué hacía, dejar que elija sus propios campos, y poner en N30 los tamaños de verdad.
+
+> **Lo mejor de hoy.** La misma cuerda, con el paso de orden tres y sin él. *Con él, tres familias, un top y todas las partículas libres con carga entera. Sin él, 136 estados sueltos con carga en tercios.* El tres es lo que ata la carga al color.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido y ningún vacío está resuelto.** N30 deja de ser candidato y pasa a *abierto*.
+
+### Lo nuevo
+
+**1. Para qué sirve el tres** (R18410 a R18419).
+
+En la naturaleza hay una regla que nadie ha visto fallar. Damos al color el número 1 en un quark, 2 en un antiquark y 0 en lo que no tiene color. Entonces *carga + color ÷ 3* es siempre un entero:
+
+- quark up: 2/3 + 1/3 = 1
+- quark down: −1/3 + 1/3 = 0
+- electrón: −1 + 0 = −1
+
+En la cuerda sin el paso sale otra cosa: **carga + color ÷ 3 = −k ÷ 3**, salvo enteros, donde k es 0, 1 o 2. El paso de orden tres deja solo k = 0, que es la regla que vemos. *Está deducido, y comprobado por código en 338 partículas sin una excepción.*
+
+| | Con el paso | Sin el paso |
+|---|---:|---:|
+| dobletes de quarks | 3 | 0 |
+| dobletes de leptones | 3 | 0 |
+| quarks top | 1 | 0 |
+| estados sin color con carga en tercios | **0** | **136** |
+
+*Dos avisos.* Cumplir el criterio del paso no es una señal: lo cumplen dos reglas de cada tres. Y el paso explica la regla de N30, no por qué están encendidos esos 30 campos.
+
+**2. La cuerda enciende seis campos ella sola** (R18396 a R18399, R18336).
+
+Hasta ahora el tamaño de los campos lo poníamos nosotros. En 9:0 hay seis que hacen esto:
+
+1. Encenderlos juntos sale gratis a primer orden.
+2. La primera corrección cuántica los empuja hacia fuera: media de −0,0023.
+3. Lo primero que los frena es un producto de los seis a la vez.
+
+Empujón contra freno, el tamaño queda entre **0,58 y 0,74** veces la masa de la cuerda. *Es la primera vez que un tamaño sale y no se elige.* Es una estimación: el número delante del freno se ha tomado igual a uno.
+
+**3. Pero antes cae un doblete** (R18337 a R18339).
+
+Al crecer, esos seis arrastran a una partícula con fuerza débil. Su masa al cuadrado es 0,088 − 0,246 × t, con t la suma de los cuadrados de los campos. Se hace cero en
+
+- t = 0,088 ÷ 0,246 = 0,36, es decir, cada campo en **0,24**.
+
+Eso ocurre antes del freno. Entonces la fuerza débil se rompe a unos 10¹⁷ GeV, y debería ser a 246. *El vacío que 9:0 elige sola no es nuestro mundo, hasta donde lo hemos seguido.* Falta mirar dónde acaba con ese doblete encendido.
+
+Hay puntos donde el doblete está a salvo. Todos los que hemos encontrado cuestan energía.
+
+**4. N30 con los tamaños de verdad** (R18370 a R18375, R18340).
+
+Antes los 30 campos tenían un tamaño común. Las condiciones D = 0 y F = 0 piden otros, y dejan 19 libres. Como los datos son unos 15, *acertar uno ajustando no prueba nada*. Vale lo que sale igual en todos los casos.
+
+| | N30 | Hace falta | |
+|---|---:|---:|---|
+| un solo quark pesado | siempre | sí | se mantiene |
+| fallo de las fuerzas | bien en 27 de 36 casos | menos de 0,5 | se mantiene, eligiendo |
+| neutrino mayor, eV | 0,001 a 0,04 | 0,05 | algo corto |
+| charm ÷ top | 0,12 a 0,28 | 0,0035 | falla |
+| tau ÷ top | 0,001, o de 0,8 a 1 | 0,02 | falla |
+| V_tb | 0,2 a 0,3 | 1 | falla |
+
+V_tb mide cuánto va el top con el bottom. Falla porque el down de la familia del top se une a un quark nuevo, y queda ligero un primo suyo.
+
+El campo 99, el que podía romper el color, **queda curado**: pasa de −0,019 a +0,006. Otro, el 446, hace lo contrario: de +0,003 a −0,027. *El color sigue abierto.*
+
+**5. La fuerza oculta no sujeta la intensidad g** (R18390 a R18395, R18400).
+
+La energía de la SU(8) oculta se queda **nueve órdenes de magnitud corta**, o más. Hace falta una energía positiva que no sabemos de dónde sale. La pieza que existe y nadie ha calculado es el segundo lazo, la corrección siguiente.
+
+**6. En breve: un paso de orden seis y la otra puerta** (R18355 a R18366, R18418).
+
+- Añadir el tres al paso de orden dos *no trae ninguna carga nueva*: elige una de las que había.
+- Con SU(5) «volteada», una fuerza que une color y débil, salen 13 cuerdas con tres familias y sin supercompañeras. Queda **una abierta, S0**; seis se cierran por sus cargas.
+
+### Correcciones del día
+
+- **La vida del protón de N30, 10³⁷ años, pierde su apoyo.** Suponía que los tres down ligeros eran los de siempre, y uno no lo es. No está recalculada.
+- **«Los tres d ligeros son los buenos»** solo vale con un tamaño común.
+- **El freno en 0,55** del primer cálculo olvidaba un término. Con él, 0,58 a 0,74.
+- **Los 35 campos de D20,** con dos fallos distintos en dos informes: resuelto. Son la misma lista, y la diferencia cabe en el error del método, 0,2 a 0,3.
+
+**Comprobaciones, aparte.** Las familias y fuerzas de N30 ya se conocían. Las dos maneras de medir el empujón de los seis campos coinciden, −0,0023 y −0,0025. Con 9:0 y 35 campos, los tamaños de verdad dan un fallo de 0,11.
+
+**Elegido y reproducido.** Elegidos: la cuerda, qué campos se encienden en N30, sus tamaños, S y g. Salen sin elegir: los seis campos y su tamaño, *pero no en un vacío nuestro*. Reproducido: ningún número medido.
+
+**Cómo quedan.** 9:0, *base, hoy sin ningún punto candidato*. N30, P28, 11:0 y S0, *abiertos*. D20 con 23 campos y N32, *en reserva*. Los 35 campos de 9:0 y seis cuerdas SU(5), *apartados*.
+
+**Qué viene.** Seguir a 9:0 hacia abajo con los seis campos y el doblete encendidos a la vez, y ver dónde para. En marcha, sin conclusiones: `build-own` (eso mismo), `build-step4` (el segundo escalón de las masas) y `build-choose` (otras cuerdas).
+
 ## 1 de enero de 2027 (segunda entrada) · Un punto de la cuerda 9:0 junta las fuerzas y da neutrinos ligeros; fallan las masas de los quarks
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Ayer elegíamos qué campos de D20 están encendidos mirando una sola condición. Hay dos, y *con la segunda cae el mejor punto de D20*. Su gemela, la cuerda 9:0, sí las cumple. **Desde hoy 9:0 es la base.**

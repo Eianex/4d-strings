@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (31 de diciembre): qué pasa al darle la vuelta a la onda
+## Lo último (1 de enero): una bajada que E61 todavía tiene abierta
+
+Imagina que buscas el fondo de un valle. Caminas hacia delante y hacia atrás y en ambos sentidos subes. Al girar hacia un lado descubres que todavía puedes bajar.
+
+En E61 elegimos cuatro dimensiones y un giro de doce pasos. Tres campos que cambian juntos llegan a un mínimo. Pero la intensidad con que interactúa la cuerda también puede cambiar. En la primera corrección cuántica, al reducirla a la mitad la energía en unidades gravitatorias se divide por 2 × 2 × 2 × 2 = 16. Sigue bajando.
+
+**Comprobado con números para ese punto.** El argumento supone que no hay otro aporte que lo frene. Dejamos aquí esta prueba de E61 y volvemos al origen de los modos de un sexto y un tercio.
+
+## 31 de diciembre: qué pasa al darle la vuelta a la onda
 
 En el dibujo de las 24 hebras hay dos hebras sueltas y seis anillos. Girar cada anillo permite desplazarlo entero. Por eso teníamos ocho movimientos posibles cuando buscábamos dos.
 

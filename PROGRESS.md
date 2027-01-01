@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 1 de enero de 2027 · E61 se detiene en el plano, el acoplamiento sigue bajando
+
+**R2465, cálculo numérico y argumento físico a un lazo.** En el punto t = 4 reproduje la bajada de energía de 0,033496 a 0,008049. Al integrar directamente en el punto con cuatro cortes y dos estimaciones de la parte restante, el signo sigue siendo positivo. Con las demás coordenadas fijas, en unidades gravitatorias la energía varía como la cuarta potencia del acoplamiento. Falta una fuerza que lo estabilice a valor finito.
+
+También falla el control de precisión de las masas con cola constante. Queda abierta la liberación del color. Aquí termina la prueba del punto. Retomamos la construcción general de los modos de sexto y tercio. [Datos y límites](notes/astra-e61.md).
+
 ## 31 de diciembre de 2026 · Dos desplazamientos y una interacción candidata
 
 [R2464](notes/astra-signed-cycles.md). Una reflexión que cambia el signo en los ciclos no triviales reduce de ocho a dos los desplazamientos invariantes y permite un término entre dos sextos y un tercio. Sin ese signo el término cambia de signo y queda prohibido. Dos controles simbólicos. Las ondas individuales se eliminan al exigir invariancia bajo el giro. Probaremos el canal en los sectores girados antes de atribuirle una partícula. La revisión de la cadena dimensional queda aparcada.

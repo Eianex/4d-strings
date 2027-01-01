@@ -8,6 +8,8 @@ vacuum NUMBER:PLACE FIELDS CHARGES : one direction with those fields on (complet
 odd NUMBER:PLACE     : table of the couplings of the odd scalars (first time, before vacuum; build_onetest12.py and what it reads in local/onetest)
 survey NUMBER:PLACE FIRST STEP HOLD : one direction for each way of giving mass to the extra Q, u, e, with the odd scalars held (HOLD = 0) or not (no)
 grow NUMBER:PLACE CORE SECONDS HOLD SEED : from one of those ways, mass for as many extra pairs of d and L as possible
+signs NUMBER:PLACE SET SET ... : one-loop mass^2 of the scalars that stay light there
+twin NUMBER:PLACE ... : every scalar that feels our forces against the fermion with the same hidden charges and labels
 third NUMBER:PLACE KIND : products of four and five fields that join the extra pairs of KIND, and the best rank they allow
 fields NUMBER:PLACE  : neutral scalars by box, plane and forces; mass products of the extra pairs with one of them
 """
@@ -398,6 +400,9 @@ def odd(name):
     z = np.flatnonzero(Q.hand == 0)
     with open(f"local/odd_{name.replace(':', '_')}.pkl", "wb") as f:
         pickle.dump((Q.p[N], Q.r[N], comp[z], Q.sec[z][:, 0], np.array([Q.contact(i, N) for i in z])), f)
+    import build_onetest as O
+    with open(f"local/mass_{name.replace(':', '_')}.pkl", "wb") as f:
+        pickle.dump((Q.p, O.rule_masses(s, Q)[0]), f)
     print(name, "neutral", len(N), "odd", len(z))
 
 
@@ -611,6 +616,53 @@ def vacuum(name, core, charges="4", seed="0", most="6", hold=""):
     light(st, on, u)
 
 
+def twin(*names):
+    """the two halves of every five and ten: each chiral fermion field against the scalars with the same hidden charges and labels"""
+    for name in names:
+        st = Str(name)
+        P = st.p[st.neutral]
+        sv = np.linalg.svd(P, full_matrices=False)
+        st.hid = sv[2][sv[1] > 1e-6]
+        F, X = st.o.p.F, {}
+        k = lambda p, z, hid=st.hid: (tuple((np.round(72 * hid @ p, 1) + 0.).tolist()), tuple(z.tolist()))
+        for q in [*KIND, *("~" + x for x in KIND)]:
+            X[q] = C(k(st.fp[i], st.fz[i]) for i in F[q] if st.chir[i])
+            if len(F[q]):
+                l = 2 * st.fp[F[q][0]] @ st.S.T
+                X["s" + q] = C(k(st.p[a], st.z[a]) for a in np.flatnonzero(np.abs(2 * st.p @ st.S.T - l).max(1) < 1e-3))
+        U, D, _ = doublets(st, [])
+        X["sH_u"], X["sH_d"] = (C(k(st.p[a], st.z[a]) for a in x) for x in (U, D))
+        good, line = True, []
+        for a, b in (("~d", "sH_u"), ("d", "sH_d"), ("L", "sd"), ("~L", "s~d"), ("Q", "su"), ("Q", "se"), ("~Q", "s~u"), ("~Q", "s~e"), ("u", "e"), ("~u", "~e")):
+            if a in X and b in X:
+                good &= X[a] == X[b]
+                line.append(f"{a}={b[1:] if b[0] == 's' else b} {sum((X[a] & X[b]).values())}/{sum(X[a].values())}/{sum(X[b].values())}")
+        f = np.flatnonzero(~st.chir & (st.o.p.fr[:, 6:] == 6).all(1))
+        lost = C(tuple(np.abs(np.round(2 * st.fp[i] @ st.S.T)).astype(int).tolist()) for i in f)
+        print(name, "ALL EQUAL" if good else "NOT EQUAL", "| fermion = scalar: common / fermions / scalars", "; ".join(line), "| partners of lost forces that feel ours", sum(v for a, v in lost.items() if any(a)), flush=True)
+
+
+def signs(name, *sets):
+    """one-loop mass^2 at the origin (counting rule, build_onetest) of the scalars that stay light with each SET of fields on (numbers with commas): partners of the light fermions, and Higgs doublets; what may be negative with colour"""
+    import pickle
+    st = Str(name)
+    with open(f"local/mass_{name.replace(':', '_')}.pkl", "rb") as f:
+        p, m = pickle.load(f)
+    at = {st.key(g * x): float(y) for x, y in zip(p, m, strict=True) for g in (1, -1)}
+    F, lab = st.o.p.F, np.round(2 * st.p @ st.S.T).astype(int)
+    L = {q: np.round(2 * st.fp[F[q][0]] @ st.S.T).astype(int) for q in F if len(F[q])}
+    U, D, _ = doublets(st, [])
+    A = {"H_u": (U, D), "H_d": (D, U)} | {q: tuple(np.flatnonzero((lab == g * L[q]).all(1)) for g in (1, -1)) for q in ("Q", "u", "e", "d", "~d")}
+    for one in sets:
+        on, rng, out = [int(x) for x in one.split(",")], np.random.default_rng(5), {}
+        for n, (a, b) in A.items():
+            M = table(st, a, b, on, 6, st.z, st.z, st.p, st.p, rng) if len(b) else np.zeros((len(a), 0))
+            v = kernel(M)
+            mu = np.array([at[st.key(st.p[x])] for x in a])
+            out[n] = np.round(np.linalg.eigvalsh((v * mu) @ v.T), 3).tolist() if len(v) else []
+        print(on, out, "| least with colour", min(min(out[q], default=0) for q in ("Q", "u", "d", "~d")), flush=True)
+
+
 def survey(name, first="0", step="1", hold="0", clock="10"):
     """every FIRST + n STEP of the ways that give mass to all the extra Q, u, e: one direction each (at most one field more per left U(1)), one line each"""
     st = Str(name)
@@ -740,4 +792,4 @@ def flat(name, many="3", seconds="50", want="A,D", most="6"):
 
 
 if __name__ == "__main__":
-    {"fields": fields, "flat": flat, "whole": whole, "choices": choices, "vacuum": vacuum, "third": third, "odd": odd, "survey": survey, "grow": grow}[sys.argv[1]](*sys.argv[2:])
+    {"fields": fields, "flat": flat, "whole": whole, "choices": choices, "vacuum": vacuum, "third": third, "odd": odd, "survey": survey, "grow": grow, "twin": twin, "signs": signs}[sys.argv[1]](*sys.argv[2:])

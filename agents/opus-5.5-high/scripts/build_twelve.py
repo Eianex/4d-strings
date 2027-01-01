@@ -452,10 +452,71 @@ def best(out=""):
             f.write("# clean three-family strings of ONE generator of order twelve: right turn (1,7,4)/12 with a whole turn more, left shift V = V72/72 (33 coordinates, blocks E8 (12) E8 (12) E6 (9) of build_noexo.E, lattice E8+E8+E6), 6 V.x = 3, no tachyon, no gravitino\n# read: build_twelve.Gen([V[0:12], V[12:24], V[24:33]], 12, engine('twelve')).spectrum(); place36/36 = a, b (colour), x (lost), c (weak); NUMBER:PLACE\n" + "\n".join(rows) + "\n")
 
 
+def draw(seconds="55", seed="1", most="40"):
+    """second lattice N(E6^4) minus A2: random order-six squares U with six tens, then up to MOST random V with 2V = U and a place, each; conditions one after another"""
+    T.other("E6E6E6A2A2")
+    rng, n, t0, R6, R, good = np.random.default_rng(int(seed)), C(), time.time(), engine("six"), engine("twelve"), []
+    lab = [T.E.comp(t)[4] for t in T.TYPES]
+    words = set(T.L.words)
+    while time.time() - t0 < float(seconds):
+        j = [int(rng.integers(len(x))) for x in lab]
+        u = [x[i][1] for x, i in zip(lab, j, strict=True)]
+        if tuple(x[i][2] for x, i in zip(lab, j, strict=True)) not in words or not whole(3 * sum(x @ x for x in u)):
+            continue
+        n["U that close"] += 1
+        s = Gen(u, 6, R6)
+        A = [(w, T.chain(T.full(x, s.roots))) for _, x, w in s.G if len(x) >= 4 and w]
+        A = [(w, np.array(x)) for w, x in A if x]
+        if not A:
+            continue
+        P = s.fermions()[0]
+        for w in {w for w, x in A if abs(T.nets(P, x)[0]) == 6}:
+            n["U with six tens"] += 1
+            seen = 0
+            for _ in range(40 * int(most)):
+                if seen >= int(most) or time.time() - t0 > float(seconds):
+                    break
+                v = [x / 2 + rng.integers(0, 2, len(T.E.comp(ty)[1])) @ T.E.comp(ty)[1] / 2 for ty, x in zip(T.TYPES, u, strict=True)]
+                if not whole(6 * sum(x @ x for x in v)):
+                    continue
+                sp = spots(T.TYPES[w - 1], v[w - 1])
+                if not sp:
+                    continue
+                seen += 1
+                n["V with a place"] += 1
+                z = Gen(v, 12, R)
+                f = z.fermions(range(0, 12, 2))[0]
+                three = []
+                for n1, n2, S in sp:
+                    S = np.pad(S, ((0, 0), (T.OFF[w - 1], T.OFF[-1] - T.OFF[w])))
+                    m = T.nets(f, S)
+                    if len(set(m)) == 1 and abs(m[0]) == 3:
+                        three.append((n1, n2, S))
+                if not three:
+                    continue
+                n["three families"] += 1
+                a = z.tachyon()
+                n["tachyon in", a] += 1
+                if a is not None or z.gravitini():
+                    continue
+                lk = [(i + 1, y) for i, (ty, x) in enumerate(zip(T.TYPES, v, strict=True)) if i != w - 1 and (y := locks(ty, x))]
+                n["clean, lock", bool(lk)] += 1
+                good.append((z.vb, w, three, lk, "+".join(sorted(f"{a}@{c}" for a, _, c in z.G)), -1))
+    for a, b in sorted(n.items(), key=str):
+        print("   ", b, a)
+    c = C()
+    for z in good:
+        for d, _ in look(z):
+            c[("lock", str(d["lock"])), ("right", d["right"] > 0), ("SU(4)", d["lepto"] > 0), ("left by D", d["breaker"][1]), d["group"], str(d["pairs"]), str([d["born " + k] for k in "Que"]), str(d["tops"][1])] += 1
+    for a, b in c.most_common(30):
+        print("   ", b, a)
+    pickle.dump(good, open(f"local/twelve_draw_{seed}.pkl", "wb"))
+
+
 def dims(o, q):
     """simple factors felt by a vector, apart from ours"""
     return "+".join(sorted(f"{n}@{w}" for n, r, w in o.s.G if np.abs(r @ q).max() > 1e-6)) or "none"
 
 
 if __name__ == "__main__":
-    {"test": test, "squares": squares, "twelve": twelve, "exam": exam, "one": one, "best": best}[sys.argv[1]](*sys.argv[2:])
+    {"test": test, "squares": squares, "twelve": twelve, "exam": exam, "one": one, "best": best, "draw": draw}[sys.argv[1]](*sys.argv[2:])

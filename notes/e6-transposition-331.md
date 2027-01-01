@@ -11790,11 +11790,11 @@ Informes `build-tristep`, `build-phi4`, `build-hold`, `build-n30` y `build-onesi
 - *Cuarto orden:* B = 5,47 − 4,78 + 2,64 = +3,3. Empuja hacia fuera. **El número que vale es φ = 0,58 a 0,74 M_s** (`heuristic`; coeficiente del producto igual a uno).
 - La parte de μ lineal en la carga sigue a la suma de cargas de los *escalares* ÷ 48π², con signo contrario a la de los fermiones. Coseno 0,95 y 0,93; tamaño, al 2 y al 10 por ciento, sin ajustar. Dos cuerdas: no es un teorema.
 
-- **Corrección de `build-own`** (por integrar en la 120): ese freno vale solo con los dobletes de la división congelados. Con ellos sueltos la energía ya baja a nivel árbol, hasta el tamaño de la cuerda, donde la fórmula acaba.
+- **Corrección de `build-own`** (sección 683, punto 3): ese freno vale solo con los dobletes de la división congelados. Con ellos sueltos la energía ya baja a nivel árbol, hasta el tamaño de la cuerda, donde la fórmula acaba.
 
 **3. Antes del freno cae un doblete débil** (R18337 a R18339). Matriz 4 × 4 completa de los (1,2,1;8), a nivel árbol: k = −0,246, −0,087, +0,072 y +0,095. Con 0,088 g² M_s² de un lazo, t = 0,088 ÷ 0,246 = 0,36, o sea φ = 0,24 M_s.
 
-- *El vacío que 9:0 elige sola rompe la fuerza débil a la escala de la cuerda, hasta donde se ha seguido.* No se ha bajado con el doblete encendido.
+- *El vacío que 9:0 elige sola rompe la fuerza débil a la escala de la cuerda, hasta donde se ha seguido.* No se ha bajado con el doblete encendido. *(Ya se ha bajado: sección 683, punto 3.)*
 - N30 y el punto de 35 tienen ceros de D y F con los cuatro positivos, +0,011 y +0,017. Todos los hallados cuestan energía: +0,022 el más barato. Cuatro búsquedas cortas: no es una imposibilidad.
 - Con 30 campos libres se encienden diez y se apagan veinte (R18402).
 
@@ -11844,9 +11844,84 @@ El 99, curado. El 446 no, y en N30 el 617 tampoco. Las cargas de 99, 446 y 477 s
 - «Los tres d ligeros son los buenos» vale solo con un tamaño común (R18283).
 - Los 35 campos de 10:0, 0,21 / 0,10 y 0,02 / 0,15: **resuelto.** La lista de parejas es la misma; ninguna 1/α difiere en más de 0,3. Los dos valen dentro de lo que afina el método, 0,2 a 0,3. Leído en las dos salidas, sin repetir el cálculo.
 
+## 683. Una operación de orden seis tras las cargas enteras; 9:0 cae a nivel árbol; contar estados sin masa; 11:0 como taller (R18342 a R18450)
+
+Informes `build-onelaw`, `build-own`, `build-choose` y `build-step4`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. Nada es candidato. La ley sigue congelada.*
+
+**1. El elemento g** (R18420 a R18425). x = Q + color ÷ 3 es una raíz perdida del primer E8, con x · x = 2. g = exp 2πi (p · x).
+
+| | giro V | paso de dos W | división | paso de tres T |
+|---|---|---|---|---|
+| producto con x | 0 | 1/2 | 0 | 1/3 en 9:0, 2/3 en 10:0 |
+
+- *Ley* (`symbolic`): Q + color ÷ 3 = b ÷ 2 ∓ k ÷ 3 módulo 1, con b y k los cajones de W y T. Con la etiqueta k de la salida guardada, signo menos en 9:0, como en R18414, y más en 10:0. *El informe escribe + k ÷ 3 para 9:0: es solo el nombre de k.* Sin excepción en los estados sin masa de ocho cuerdas.
+- 9:0 = X ÷ g², con X la cuerda sin el tres. Dividir además por g³ da la SO(10) con supercompañeras.
+
+| N30 | con los dos | sin el 2 | sin el 3 | sin ninguno |
+|---|---:|---:|---:|---:|
+| familias completas | 3 | 6 | 0 | 0 |
+| supercompañeras | no | sí | no | sí |
+| fermiones sin color ni SU(8), con tercios | 0 | 0 | 136 | 262 |
+
+- El 2 separa las fuerzas, parte en dos las familias, quita las supercompañeras y encierra los medios. El 3 borra los tercios sueltos.
+- **g no gira los planos.** Vive en el lado izquierdo; el giro, en el derecho. No une los dos 3 + 1.
+- Un paso con un tercio de T₃R nunca deja neutra una familia completa (R18424). *Retira el siguiente paso de `build-tristep`.*
+
+**2. Un solo paso de orden seis** (R18426 a R18428). S = (w ÷ 6, −w ÷ 6, 0) cierra solo, con 6 S² ÷ 2 = 5. Ata los sextos a SU(6) × SU(3) × SU(2) *juntas*, no a SU(6) sola. De 19 044 cuerdas, ninguna tiene Q, u, d, L, e netos iguales y no nulos. La mejor, (112, 9, 5), da 6, 3, 3, 6, 3, con una SU(6) quiral. *Apartada.* La lista no es completa.
+
+**3. La caída de 9:0** (R18403 a R18409, R18440 a R18445). Con u = φ² de un neutro y v = χ² de un doblete de la división:
+
+    V₄ ÷ g² = ½ u² + ¼ v² + K u v,   sin fondo si K < −1 ÷ √2 = −0,71
+
+- En general, K < −√(2q) con autoenergía q v² (R18344): −0,71 para un (2;8), −1 para un singlete con un 8, −0,45 para un (5;8).
+- 9:0 tiene 6 parejas de 496 y 10:0 tiene 4; K llega a −1,24. Un estado de la división a 1/6 de nivel pone −1,38 en la peor (R18343). Las dos maneras de calcular K coinciden, −1,2383.
+- Mínimo de V₄ con suma de φ² = 1: 0 sin dobletes; −0,135 con los seis; −0,162 con los 124 neutros.
+- **Corrige la sección 682, punto 2:** el freno de los seis vale solo con los dobletes congelados. Con coeficiente 0,1, 1 y 10 sale lo mismo, −0,2513, con tope puesto a mano en φ² = 0,3.
+- El color se rompe si se suelta. Con el color congelado, la SU(2) débil se ata a una SU(2) de SU(8) y queda SU(6), a la mitad de intensidad (`heuristic`).
+- Los seis no eran los primeros: hay al menos 1518 listas mínimas en 9:0 y 1948 en 10:0. Los seis dejan cinco U(1) de más y no eligen la regla de tres de N30.
+- *El fondo no está calculado.* La fórmula acaba hacia φ² = 1,8 M_s².
+
+**4. La regla de contar** (R18342).
+
+    48π² · m² ÷ g² = S + (3 ÷ 2) C − F,   F = 2 por pareja de fermiones
+
+| | 9:0 | 10:0 | 11:0 | S2 | suma |
+|---|---:|---:|---:|---:|---:|
+| signos bien | 91 de 99 | 73 de 85 | 71 de 79 | 75 de 90 | 310 de 353 |
+| siempre «sube» | 60 | 51 | 50 | 56 | 217 |
+| con color | 17 de 19 | 13 de 15 | 17 de 18 | 21 de 22 | 68 de 74 |
+| coseno | 0,957 | **0,948** | 0,947 | 0,961 | |
+
+El examen se fijó antes, sobre 9:0 y 10:0. Signos: pasa. Coseno pedido, 0,95: 10:0 se queda corta por poco, *y no se da por pasado entero*. Error típico, 0,013 a 0,018.
+
+**5. Veintiuna cuerdas** (R18345 a R18347, R18450). Son los ocho contenidos de `build-sister` y las trece SU(5) volteadas.
+
+- *Por parejas* pasan 3: 11:0, S1 y S2. *Con varios neutros a la vez, D = F = 0,* ninguna. La primera caída llega con φ² = 0,43 en 11:0, 0,30 en S1, 0,29 en S2 y 0,14 en 9:0.
+- *Dos números de 9:0, los dos buenos:* 0,14 es la peor dirección; 0,36, la de los seis campos.
+- S1 y S2: escalares de carga eléctrica uno con −0,24 y −0,18. Energía de vacío +0,0287 y +0,0171 M_s⁴. *Apartadas.*
+- 11:0, 11:4, 11:9, 11:10, 11:15 y 11:16, de 70 guardadas, no tienen p · p = −5/6 entre neutro y división (R18429). *Es una marca, no una prueba de vacío.* En 11:0 concuerda con la prueba de parejas.
+
+**6. 11:0, el taller nuevo** (R18348, R18349). La dirección más empinada con D = F = 0 tiene cinco campos y media −0,028. Dos son (4,1,2). Quedan 66 raíces de 78; de las nuestras, las ocho de SU(3) × SU(2). Quedan también U(1) de más.
+
+- *Fallos:* un (6,1,1) a −0,022 y −0,027 sin pareja de tres campos; restos de los (4,1,2) hasta −0,065, en parte comidos por las fuerzas; cuatro Higgs negativos; V = −0,025 M_s⁴; tres familias escalares de sobra.
+- Ninguna suma de cargas impide curar el color con un término D.
+- Los números de campo son los de `build_choose`. Otros programas numeran de otro modo.
+
+**7. S⁴ como segundo escalón** (R18376 a R18381).
+
+- Una sola regla rota por S⁴ da masa M · S⁸ a lo que debe quedar ligero. Hacen falta dos.
+- Con S en equilibrio quedan 2716 de 1 837 080 pares en 9:0, 1840 de 1 509 030 en 10:0 (ninguno con nueve masas) y 1612 de 2 361 960 en 11:0. La regla de N30: 0 de 6561.
+- Nueve ceros de D y F en 9:0. En el de 14 campos, charm = 1,6 · S⁴ · top, de 0,004 a 0,03; hace falta 0,0035. *Fallo de las fuerzas:* 2,5 o más en 9:0 y 2,0 o más en 11:0. Aquí faltan 18 conjuntos de 200 y las masas de sus escalares. Se pide 0,5.
+- *Apartada para orden tres.* Orden dos, imposible en 9:0. Cuatro y nueve, sin mirar.
+- **R18381** (`symbolic`, apoyado en R18373, `heuristic`): con SU(4) × SU(2) × SU(2) y un solo Higgs ligero, top, bottom y tau son un mismo choque. Pesan igual en M_R si el d y la L de esa familia no cambian de sitio. En N30 la L no cambia.
+
+**8. Estados.** 9:0 y 10:0, *apartadas como vacíos*, con sus puntos (N30, N32, P28 y los 23 campos); quedan como laboratorios de cargas. 11:0, *abierta, taller*. 11:9 y 9:20, *abiertas*, sin masas ni prueba con varios campos. S0, S1, S2 y las demás volteadas, *apartadas*. (112, 9, 5), *apartada*.
+
 ## Siguiente paso
 
-**Lo primero.** El vacío propio de 9:0 (sección 682, puntos 2 y 3). *Pregunta exacta:* con los seis campos y los cuatro dobletes (1,2,1;8) 264, 280, 296 y 312 encendidos a la vez, D y F incluidas, ¿dónde se para la energía, y qué queda de la fuerza débil y del color? Lo responde `build-own`, cerrado al abrir esta entrega y por integrar en la 120. En marcha y sin conclusiones aquí: `build-step4` (el segundo escalón de las masas) y `build-choose` (el signo del lazo en otras cuerdas); en espera, `build-onelaw`. *Base:* 9:0, sin ningún punto candidato. *Abiertos:* N30, P28, 11:0 y S0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* los 35 campos de 9:0 y las seis SU(5) cerradas. *Sin calcular:* el segundo lazo; la masa del 446 más allá del primer orden. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** El color de 11:0 (sección 683, punto 6). *Pregunta exacta:* con sus cinco campos encendidos, ¿qué producto más corto da pareja al (6,1,1) negativo? Si existe a orden cuatro, su masa clásica gana a −0,03 con campos pequeños; si no existe a ningún orden, 11:0 se cierra. Lo mira `build-eleven`. Después, 11:9 con las dos pruebas de `build-choose`, y 9:20 si falla. En marcha y sin conclusiones aquí: `build-eleven`, `build-ladder` (qué fuerza visible separa top de bottom y tau) y `build-quiet`. *Abiertas:* 11:0, 11:9 y 9:20. *Apartadas:* 9:0, 10:0 y las trece volteadas. *Sin calcular:* el fondo de 9:0; las fuerzas de 11:0 con las masas de sus escalares; el segundo lazo. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (1 de enero de 2027, tercera entrada): **Lo primero.** El vacío propio de 9:0 (sección 682, puntos 2 y 3). *Pregunta exacta:* con los seis campos y los cuatro dobletes (1,2,1;8) 264, 280, 296 y 312 encendidos a la vez, D y F incluidas, ¿dónde se para la energía, y qué queda de la fuerza débil y del color? Lo responde `build-own`, cerrado al abrir esta entrega y por integrar en la 120. En marcha y sin conclusiones aquí: `build-step4` (el segundo escalón de las masas) y `build-choose` (el signo del lazo en otras cuerdas); en espera, `build-onelaw`. *Base:* 9:0, sin ningún punto candidato. *Abiertos:* N30, P28, 11:0 y S0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* los 35 campos de 9:0 y las seis SU(5) cerradas. *Sin calcular:* el segundo lazo; la masa del 446 más allá del primer orden. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 683: la energía no se para hasta el tamaño de la cuerda; el color se rompe y la fuerza débil se ata a la oculta. El fondo no está calculado.)*
 
 Anteriores (1 de enero de 2027, segunda entrada): **Lo primero.** El campo 99 de N30. *Pregunta exacta:* ¿qué masa al cuadrado de un lazo tiene el (4,2,1) 99 de 9:0 con los 30 campos de N30 encendidos en su cero de D y F, con S y los que rompen? Con el cálculo de `build-phi4`. Si sale negativa, el color se rompe y N30 cae. *Segundo, si es positiva:* las nueve masas con los valores de verdad de los 30 campos en lugar de un x común. *Tercero:* la matriz 2 × 2 de masas de cada pareja de ochos, con el término cruzado. En marcha y sin conclusiones aquí: `build-phi4` y `build-onesix`. *Candidato y base:* N30 de 9:0. *Abiertos:* P28 y 11:0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* 10:0 con 42, 9:0 con 35, N46c, 19:5, 19:6, 10:19 y 9:18. *Sin mirar:* SU(5) y SO(10) volteadas. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 682: 99 queda curado, +0,006; las nueve masas con tamaños de verdad fallan; la matriz de los ochos es 4 × 4 y tiene un −0,25.)*
 

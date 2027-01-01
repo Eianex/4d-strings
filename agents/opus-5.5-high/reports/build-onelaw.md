@@ -4,7 +4,7 @@
 2. **Qué cambia.** El 2 y el 3 no hacen lo mismo: el 2 separa color y fuerza débil y quita las supercompañeras; el 3 borra las cargas en tercios. Y *queda retirado mi siguiente paso de build-tristep*: un paso que ata cargas de ese modo nunca deja tres familias enteras sin tocar. Cuatro fichas hermanas, 11:9, 11:10, 11:15 y 11:16, evitan el choque que tumba 9:0 igual que ya hacía 11:0.
 3. **Nuevo:** que los dos pasos son el cubo y el cuadrado del mismo elemento; el reparto de trabajos; el diseño de orden seis. **Comprobación:** que la carga entera se lee con una raíz perdida, y los candados de orden dos y tres por separado, que ya estaban en build-noexo y build-lock3; que el 2 quite las supercompañeras, en build-nolock.
 
-Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18420 a R18429, solo propuestas. Un autor, sin lector; nivel árbol. Código: `scripts/build_onelaw.py`, `scripts/build_six.py`. Salidas: `data/build_onelaw.txt`.
+Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18420 a R18429, solo propuestas. Un autor, sin lector; nivel árbol. Código: `scripts/build_onelaw.py`, `scripts/build_sixstep.py` (en la rama build-excess, `build_six.py`; renombrado al integrar porque ese nombre es de un programa del 31 de diciembre). Salidas: `data/build_onelaw.txt`.
 
 ---
 

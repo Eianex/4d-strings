@@ -9,6 +9,7 @@ balance      : can S be on with D = 0, for every pair with a top alone
 balanced K N : the same without asking anything of the families, and the powers of S^4 of the three up quarks
 full         : the same with the charges of the right side
 forces       : how far the three forces are from meeting in those sets
+two          : a rule of order two in place of A
 chance SEED  : the same count with the charges of the fermions shuffled
 """
 import itertools
@@ -220,6 +221,54 @@ def forces(most="100", clock="100"):
     rows.sort(key=lambda r: r[0]); a = [round(r[0], 2) for r in rows]
     print("sets", len(rows), "least miss", a[:12], "median", a[len(a) // 2], "| with one heavy up", [round(r[0], 2) for r in rows if r[2] and r[3]][:12], round(time() - t0), "s")
     pickle.dump(rows, open(DIR + "forces.pkl", "wb"))
+
+
+def two():
+    """the same with a rule A of order two, which gives S^4 the charge 1 of 2: sizes 1 and S^4 only"""
+    import build_loop20_forces as L
+    from scipy.optimize import nnls
+    from sixth_susy_parity import coordinates
+    X = np.vstack([p.f, p.b]); E_, f = coordinates(X, g.all); K = L.kernel(f(g.all), len(E_), 2)
+    Q = f(X) @ K.T % 2; q2f, q2b = Q[:len(p.f)], Q[len(p.f):]; s2 = (f(p.b[N.Js]) @ K.T).sum(0) % 2
+    Qf, Qb, qs, on0, ch = pickle.load(open(DIR + "rules.pkl", "rb"))
+    S4, V, q0, n, hs, rg = p.b[N.Js].sum(0), p.b[on0], Qb[on0], Counter(), sorted({int(h) for *_, h in U.TERMS}), np.random.default_rng(3)
+    A = np.array(list(itertools.product(range(2), repeat=len(K))), np.int64); A = A[A @ s2 % 2 == 1]
+    print("independent charges of order two", len(K), "S^4", s2, "rules A", len(A))
+    if not len(A):
+        return
+    co = np.array(list(itertools.product(range(3), repeat=len(qs))), np.int64)
+    B = co[(co @ qs % 3 == 0) & co.any(1)]; B = B[B[np.arange(len(B)), np.argmax(B != 0, 1)] == 1]
+    w0, seen, out = parts(Qf), {}, []
+    Z = q2b[on0] @ A.T % 2 == 0
+    for c in B:
+        w = good_B(w0, c, Qb[hs], Qb[ch])
+        if isinstance(w, str):
+            continue
+        i = q0 @ c % 3 == 0; n["B"] += 1
+        for k in range(len(A)):
+            j = i & Z[:, k]; key = j.tobytes(); n["pairs"] += 1
+            if key not in seen:
+                seen[key] = j.sum() > 1 and nnls(V[j].T, -S4)[1] < 1e-6
+            if seen[key]:
+                n["S balanced"] += 1; n["S balanced, S6 left", w] += 1; best = None
+                for h in hs:
+                    if Qb[h] @ c % 3 == 0:
+                        def grid(I, J, sg, h_=None):
+                            M = np.zeros((len(I), len(J)))
+                            for a, x in enumerate(I):
+                                for b, y in enumerate(J):
+                                    u = Qf[x] + Qf[y] + (0 if h_ is None else Qb[h_]); v_ = q2f[x] + q2f[y] + (0 if h_ is None else q2b[h_])
+                                    M[a, b] = (u @ c % 3 == 0) * .01**int(v_ @ A[k] % 2) * rg.uniform(.5, 1.5)
+                            return M
+                        ker = lambda m: np.linalg.svd(m.T)[2][np.linalg.matrix_rank(m, tol=1e-9):].T if m.any() else np.eye(len(m))
+                        kq, ku = ker(grid(*KIN["Q"], 0)), ker(grid(*KIN["u"], 0))
+                        s_ = np.linalg.svd(kq.T @ grid(KIN["Q"][0], KIN["u"][0], 1, h) @ ku)[1][:3]
+                        lv = tuple(int(round(float(x) / 2)) for x in -np.log10(np.maximum(s_, 1e-99)))
+                        n["powers", w, lv] += 1; best = (h, lv)
+                out.append((on0[j], c, A[k], best, w))
+    for k, v in sorted(n.items(), key=str):
+        print("  ", k, v)
+    pickle.dump(out, open(DIR + "two.pkl", "wb"))
 
 
 def balance(clock="100"):

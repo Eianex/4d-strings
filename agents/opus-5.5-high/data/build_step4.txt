@@ -1,0 +1,173 @@
+build-step4: output of scripts/build_step4.py (9:0 unless said). E = S^4.
+
+== 9:0, pairs: conditions by left charges
+rules B {'B rules': 9841, 'B stops at 2 three light neutrinos': 447, ('B passes, S6 left over', 1): 121, 'B stops at 1 nine masses': 8937, ('B passes, S6 left over', 3): 144, ('B passes, S6 left over', 4): 54, ('B passes, S6 left over', 2): 97, ('B passes, S6 left over', 0): 39, ('B passes, S6 left over', 5): 2}
+pairs {'pairs': 2998377, '3 a top without S^4, alone in its class': 990144, '4 three light families at S^0': 304398}
+different pairs by powers of S^4 of the two other F and F^c: [(((2, 2), (2, 2)), 18459), (((1, 1), (2, 2)), 18090), (((0, 1), (1, 1)), 17469), (((0, 1), (2, 2)), 16803), (((1, 1), (1, 2)), 16596), (((2, 2), (1, 1)), 16569), (((1, 2), (1, 2)), 16551), (((0, 2), (1, 2)), 15354), (((1, 2), (0, 2)), 15210), (((1, 2), (1, 1)), 14319), (((1, 2), (2, 2)), 14220), (((0, 2), (0, 1)), 14139), (((0, 2), (1, 1)), 14067), (((1, 1), (0, 2)), 14040), (((0, 2), (0, 2)), 13959), (((1, 2), (0, 1)), 13212), (((0, 1), (1, 2)), 13167), (((0, 1), (0, 2)), 12825), (((1, 1), (0, 1)), 12555), (((2, 2), (1, 2)), 12366), (((2, 2), (0, 1)), 11943), (((0, 0), (2, 2)), 11493), (((1, 1), (1, 1)), 11151), (((0, 2), (2, 2)), 11052), (((2, 2), (0, 2)), 10827), (((0, 1), (0, 1)), 10440), (((1, 1), (0, 0)), 8118), (((0, 0), (1, 1)), 7929), (((2, 2), (0, 0)), 7200), (((0, 0), (0, 1)), 6390), (((0, 1), (0, 0)), 6039), (((0, 0), (1, 2)), 5976), (((1, 2), (0, 0)), 5841), (((0, 2), (0, 0)), 5796), (((0, 0), (0, 2)), 4689), (((0, 0), (0, 0)), 4131)] 24 s
+
+== 9:0, balance: any top alone, S balanced
+{'pairs': 428985, 'S balanced': 894} 12 s B rules 279 with S balanced 189
+   ((0, 0), (0, 0), 'heavy ups at S^0', 3) 12 of 4131
+   ((0, 0), (0, 1), 'heavy ups at S^0', 1) 12 of 6390
+   ((0, 0), (1, 1), 'heavy ups at S^0', 1) 12 of 7929
+   ((0, 1), (0, 0), 'heavy ups at S^0', 1) 3 of 6039
+   ((0, 1), (0, 1), 'heavy ups at S^0', 1) 50 of 10440
+   ((0, 1), (0, 1), 'heavy ups at S^0', 2) 60 of 10440
+   ((0, 1), (0, 2), 'heavy ups at S^0', 1) 24 of 12825
+   ((0, 1), (0, 2), 'heavy ups at S^0', 3) 3 of 12825
+   ((0, 1), (1, 1), 'heavy ups at S^0', 1) 33 of 17469
+   ((0, 1), (1, 2), 'heavy ups at S^0', 2) 33 of 13167
+   ((0, 1), (2, 2), 'heavy ups at S^0', 2) 110 of 16803
+   ((0, 2), (0, 1), 'heavy ups at S^0', 1) 7 of 14139
+   ((0, 2), (0, 1), 'heavy ups at S^0', 3) 6 of 14139
+   ((0, 2), (0, 2), 'heavy ups at S^0', 1) 10 of 13959
+   ((0, 2), (0, 2), 'heavy ups at S^0', 2) 15 of 13959
+   ((0, 2), (1, 1), 'heavy ups at S^0', 1) 13 of 14067
+   ((0, 2), (1, 2), 'heavy ups at S^0', 1) 15 of 15354
+   ((0, 2), (1, 2), 'heavy ups at S^0', 2) 27 of 15354
+   ((0, 2), (2, 2), 'heavy ups at S^0', 1) 13 of 11052
+   ((1, 1), (0, 1), 'heavy ups at S^0', 1) 9 of 12555
+   ((1, 1), (0, 2), 'heavy ups at S^0', 1) 10 of 14040
+   ((1, 1), (0, 2), 'heavy ups at S^0', 2) 15 of 14040
+   ((1, 1), (1, 2), 'heavy ups at S^0', 2) 45 of 16596
+   ((1, 1), (2, 2), 'heavy ups at S^0', 3) 4 of 18090
+   ((1, 2), (0, 1), 'heavy ups at S^0', 1) 33 of 13212
+   ((1, 2), (0, 1), 'heavy ups at S^0', 2) 6 of 13212
+   ((1, 2), (0, 2), 'heavy ups at S^0', 2) 6 of 15210
+   ((1, 2), (1, 1), 'heavy ups at S^0', 1) 6 of 14319
+   ((1, 2), (1, 1), 'heavy ups at S^0', 2) 6 of 14319
+   ((1, 2), (1, 2), 'heavy ups at S^0', 1) 21 of 16551
+   ((1, 2), (1, 2), 'heavy ups at S^0', 3) 6 of 16551
+   ((1, 2), (2, 2), 'heavy ups at S^0', 1) 24 of 14220
+   ((1, 2), (2, 2), 'heavy ups at S^0', 2) 27 of 14220
+   ((2, 2), (0, 0), 'heavy ups at S^0', 1) 3 of 7200
+   ((2, 2), (0, 1), 'heavy ups at S^0', 1) 65 of 11943
+   ((2, 2), (0, 1), 'heavy ups at S^0', 2) 45 of 11943
+   ((2, 2), (0, 2), 'heavy ups at S^0', 1) 21 of 10827
+   ((2, 2), (1, 1), 'heavy ups at S^0', 3) 9 of 16569
+   ((2, 2), (1, 2), 'heavy ups at S^0', 1) 18 of 12366
+   ((2, 2), (1, 2), 'heavy ups at S^0', 2) 33 of 12366
+   ((2, 2), (2, 2), 'heavy ups at S^0', 1) 24 of 18459
+
+== 9:0, balanced
+{'B': 153, 'B with S balanced': 93, 'pairs': 610173, 'pairs with S balanced': 940} 18 s
+   powers of S^4 of top, charm, up (99 never): [((0, 0, 1), 423), ((0, 1, 2), 394), ((0, 0, 2), 249), ((0, 2, 2), 204), ((1, 1, 2), 187), ((0, 1, 1), 165), ((1, 2, 2), 154), ((1, 1, 1), 98), ((0, 0, 0), 85), ((2, 2, 2), 56), ((1, 2, 3), 43), ((0, 1, 3), 41), ((0, 2, 3), 28), ((0, 0, 3), 25), ((2, 2, 3), 19), ((1, 1, 3), 11), ((1, 3, 3), 4), ((0, 3, 3), 3)]
+{'B': 152, 'B with S balanced': 92, 'pairs': 603612, 'pairs with S balanced': 1422} 19 s
+   powers of S^4 of top, charm, up (99 never): [((0, 1, 2), 582), ((0, 0, 1), 540), ((0, 0, 2), 381), ((0, 1, 1), 324), ((0, 2, 2), 317), ((1, 1, 2), 299), ((1, 2, 2), 274), ((0, 0, 0), 188), ((1, 1, 1), 182), ((2, 2, 2), 130), ((1, 2, 3), 69), ((0, 1, 3), 66), ((0, 2, 3), 50), ((0, 0, 3), 43), ((2, 2, 3), 38), ((1, 1, 3), 14), ((1, 3, 3), 8), ((0, 3, 3), 6)]
+{'B': 152, 'B with S balanced': 95, 'pairs': 623295, 'pairs with S balanced': 354} 19 s
+   powers of S^4 of top, charm, up (99 never): [((0, 0, 1), 191), ((0, 1, 2), 141), ((0, 2, 2), 102), ((1, 1, 2), 82), ((0, 0, 2), 81), ((0, 1, 1), 39), ((1, 2, 2), 35), ((1, 1, 1), 16), ((0, 1, 3), 15), ((0, 0, 0), 12), ((0, 0, 3), 10), ((1, 3, 3), 9), ((2, 2, 2), 6), ((0, 2, 3), 3), ((1, 1, 3), 2)]
+
+== 9:0, states, full
+
+== 9:0, forces of the 129 sets with nine masses (then by number of S6 left: miss, fields, neutrinos, powers of S^4 of the ups, lonely coloured scalars)
+sets 129 least miss [2.47, 2.47, 2.47, 2.47, 2.47, 2.47, 2.78, 2.78, 2.78, 2.78, 2.78, 2.78] median 4.33 | with one heavy up [2.78, 2.78, 2.78, 2.82, 2.82, 2.82, 2.82, 2.82, 2.86, 3.18, 3.18, 3.18] 280 s
+1 90 [(2.78, 18, True, (0.0, 0.3, 1.2), 0), (2.78, 18, True, (0.1, 0.4, 1.2), 0), (2.78, 18, True, (0.1, 0.6, 1.2), 0), (2.78, 18, True, (0.2, 0.5, 1.4), 0), (2.78, 18, True, (0.2, 0.9, 1.2), 0), (2.78, 18, True, (0.3, 0.3, 1.3), 0), (2.82, 14, True, (-0.0, 0.1, 1.1), 0)]
+2 6 [(4.98, 24, True, (0.1, 0.2, 1.0), 0), (4.98, 24, True, (0.2, 0.3, 1.1), 0), (4.98, 24, True, (0.3, 0.5, 0.9), 0), (4.98, 24, True, (0.3, 0.5, 1.1), 0), (4.98, 24, True, (0.4, 0.6, 1.0), 0), (4.98, 24, True, (0.5, 0.7, 1.0), 0)]
+3 18 [(4.24, 19, True, (-0.1, -0.1, 2.2), 1), (4.24, 19, True, (-0.1, -0.1, 2.2), 1), (4.24, 19, True, (-0.1, -0.1, 2.5), 1), (4.24, 19, True, (-0.1, -0.1, 2.5), 1), (4.24, 19, True, (-0.1, 0.0, 2.4), 1), (4.24, 19, True, (-0.1, -0.0, 3.1), 1), (8.13, 15, True, (-0.1, -0.1, 1.2), 2)]
+4 15 [(2.47, 22, False, (-0.2, 0.7, 1.9), 0), (2.47, 22, False, (-0.1, 0.2, 2.7), 0), (2.47, 22, False, (-0.1, 0.2, 2.7), 0), (2.47, 22, False, (-0.1, 0.3, 2.2), 0), (2.47, 22, False, (-0.1, 0.5, 2.0), 0), (2.47, 22, False, (-0.1, 0.5, 2.0), 0), (6.33, 22, True, (0.1, 0.8, 1.3), 2)]
+
+== 9:0, rule of N30 and N32: rules A with S balanced
+N30 rule [0 1 2 0 1 2 1 0 2 1] S^4 0 neutral fields 37 passes 3 | A rules with S balanced 0 of 6561 []
+N32 rule [0 1 2 0 1 2 1 0 2 1] S^4 0 neutral fields 37 passes 3 | A rules with S balanced 0 of 6561 []
+
+== order two
+independent charges of order two 12, all of them 0 for S^4
+
+== the nine sets with D = F = 0 and S on
+0 14 breakers that protect the three neutrinos [((11, 451, 655), [196, 170], False), ((37, 451, 655), [196, 170], False), ((101, 451, 655), [196, 170], False)] B charge of each [(11, 4), (37, 4), (101, 4), (451, 4), (655, 12)] lonely coloured []
+    light d [(2, False, False), (1, True, False)] light L [(2, True, False), (1, True, False)]
+1 14 breakers that protect the three neutrinos [((11, 451, 655), [526, 196], False), ((37, 451, 655), [526, 196], False), ((101, 451, 655), [526, 196], False)] B charge of each [(11, 4), (37, 4), (101, 4), (451, 4), (655, 12)] lonely coloured []
+    light d [(2, False, False), (1, True, False)] light L [(2, True, False), (1, True, False)]
+2 14 breakers that protect the three neutrinos [((11, 451, 655), [170], False), ((37, 451, 655), [170], False), ((101, 451, 655), [170], False)] B charge of each [(11, 4), (37, 4), (101, 4), (451, 4), (655, 12)] lonely coloured []
+    light d [(2, False, False), (1, True, False)] light L [(2, True, False), (1, True, False)]
+3 14 breakers that protect the three neutrinos [((11, 451, 655), [170], False), ((37, 451, 655), [170], False), ((101, 451, 655), [170], False)] B charge of each [(11, 4), (37, 4), (101, 4), (451, 4), (655, 12)] lonely coloured []
+    light d [(2, False, False), (1, True, False)] light L [(2, True, False), (1, True, False)]
+4 14 breakers that protect the three neutrinos [((11, 451, 655), [526, 170], False), ((37, 451, 655), [526, 170], False), ((101, 451, 655), [526, 170], False)] B charge of each [(11, 4), (37, 4), (101, 4), (451, 4), (655, 12)] lonely coloured []
+    light d [(2, False, False), (1, True, False)] light L [(2, True, False), (1, True, False)]
+5 21 breakers that protect the three neutrinos [((11, 451, 655), [170], False), ((37, 451, 655), [170], False), ((101, 451, 655), [170], False)] B charge of each [(11, 4), (37, 4), (101, 4), (451, 4), (655, 12)] lonely coloured []
+    light d [(2, False, False), (1, True, False)] light L [(2, True, False), (1, True, False)]
+6 23 breakers that protect the three neutrinos [((11, 451, 655), [526], False), ((37, 451, 655), [526], False), ((101, 451, 655), [526], False)] B charge of each [(11, 4), (37, 4), (101, 4), (451, 4), (655, 12)] lonely coloured []
+    light d [(2, False, False), (1, True, False)] light L [(2, True, False), (1, True, False)]
+7 23 breakers that protect the three neutrinos [((11, 451, 655), [170], False), ((37, 451, 655), [170], False), ((101, 451, 655), [170], False)] B charge of each [(11, 4), (37, 4), (101, 4), (451, 4), (655, 12)] lonely coloured []
+    light d [(2, False, False), (1, True, False)] light L [(2, True, False), (1, True, False)]
+8 23 breakers that protect the three neutrinos [((11, 451, 655), [526, 196], False), ((37, 451, 655), [526, 196], False), ((101, 451, 655), [526, 196], False)] B charge of each [(11, 4), (37, 4), (101, 4), (451, 4), (655, 12)] lonely coloured []
+    light d [(2, False, False), (1, True, False)] light L [(2, True, False), (1, True, False)]
+
+== set 0 (14 fields): 24 zeros, common size 0.35
+4 miss 3.48 MR 2e+11 S 0.27 largest 0.54 up 1e+00 9e-03 9e-08 down 4e-04 1e-06 2e-10 Vtb 0.39 nu 4e+03 2e+03 1e+00 6
+5 miss 3.31 MR 2e+11 S 0.21 largest 0.56 up 1e+00 7e-03 3e-08 down 4e-04 5e-07 2e-10 Vtb 0.39 nu 1e+04 6e+01 1e-01 11
+6 miss 3.42 MR 2e+11 S 0.25 largest 0.61 up 1e+00 6e-03 2e-08 down 4e-04 1e-07 2e-10 Vtb 0.39 nu 2e+03 7e+01 1e+00 17
+7 miss 3.59 MR 2e+11 S 0.29 largest 0.58 up 1e+00 2e-02 4e-08 down 5e-04 1e-07 2e-10 Vtb 0.39 nu 2e+03 3e+02 1e+00 23
+8 miss 3.77 MR 2e+11 S 0.40 largest 0.63 up 1e+00 3e-02 3e-07 down 2e-04 2e-06 2e-10 Vtb 0.39 nu 2e+03 1e+03 1e+01 29
+9 miss 3.58 MR 2e+11 S 0.28 largest 0.53 up 1e+00 2e-02 2e-08 down 5e-04 5e-08 2e-10 Vtb 0.39 nu 4e+03 2e+02 7e+00 34
+10 miss 3.11 MR 2e+11 S 0.14 largest 0.57 up 1e+00 5e-03 9e-09 down 4e-04 2e-07 2e-10 Vtb 0.39 nu 5e+03 8e+01 2e-03 40
+11 miss 3.32 MR 2e+11 S 0.19 largest 0.68 up 1e+00 2e-03 1e-09 down 3e-04 1e-09 1e-10 Vtb 0.4 nu 2e+02 4e+01 3e-04 46
+12 miss 3.71 MR 2e+11 S 0.37 largest 0.48 up 1e+00 2e-02 2e-07 down 6e-04 2e-06 2e-10 Vtb 0.39 nu 1e+03 2e+02 1e+01 51
+13 miss 3.73 MR 2e+11 S 0.37 largest 0.62 up 1e+00 3e-02 1e-07 down 3e-04 8e-07 2e-10 Vtb 0.39 nu 3e+03 5e+02 3e+01 57
+14 miss 3.70 MR 2e+11 S 0.36 largest 0.62 up 1e+00 2e-02 9e-08 down 3e-04 4e-07 2e-10 Vtb 0.39 nu 1e+04 5e+02 2e+01 63
+15 miss 3.66 MR 2e+11 S 0.33 largest 0.59 up 1e+00 2e-02 4e-08 down 4e-04 1e-07 2e-10 Vtb 0.39 nu 4e+03 3e+02 2e+01 69
+16 miss 3.77 MR 2e+11 S 0.40 largest 0.65 up 1e+00 3e-02 3e-07 down 2e-04 2e-06 2e-10 Vtb 0.39 nu 3e+03 7e+02 2e+01 75
+17 miss 3.69 MR 2e+11 S 0.35 largest 0.54 up 1e+00 2e-02 9e-08 down 4e-04 4e-07 2e-10 Vtb 0.39 nu 3e+03 3e+02 1e+01 80
+18 miss 3.44 MR 2e+11 S 0.23 largest 0.50 up 1e+00 1e-02 2e-08 down 5e-04 2e-07 2e-10 Vtb 0.39 nu 2e+03 2e+02 5e+00 86
+19 miss 3.53 MR 2e+11 S 0.28 largest 0.55 up 1e+00 1e-02 7e-08 down 4e-04 6e-07 2e-10 Vtb 0.39 nu 8e+03 2e+02 6e+00 92
+20 miss 3.78 MR 2e+11 S 0.41 largest 0.51 up 1e+00 2e-02 3e-07 down 4e-04 2e-06 2e-10 Vtb 0.39 nu 2e+03 8e+02 1e+01 98
+21 miss 3.39 MR 2e+11 S 0.24 largest 0.65 up 1e+00 3e-03 5e-09 down 3e-04 8e-09 2e-10 Vtb 0.39 nu 2e+02 1e+01 4e-02 103
+22 miss 3.74 MR 2e+11 S 0.39 largest 0.61 up 1e+00 2e-02 2e-07 down 3e-04 1e-06 2e-10 Vtb 0.39 nu 8e+03 9e+02 2e+01 109
+23 miss 3.52 MR 2e+11 S 0.27 largest 0.53 up 1e+00 1e-02 1e-07 down 4e-04 2e-06 2e-10 Vtb 0.39 nu 4e+03 2e+02 4e-01 115
+    E=np.array([r["S"]**4 for r in ok]); print("zeros",len(d),"miss",np.quantile([r["miss"] for r in ok],[0,.5,1]).round(2),"MR",f"{np.median([r['MR'] for r in ok]):.0e}","S",np.quantile([r["S"] for r in ok],[.1,.5,.9]).round(2),"S^4",[f"{x:.0e}" for x in np.quantile(E,[.1,.5,.9])],"new quarks",[f"{float(x):.0e}" for x in np.median([r["new"][:4] for r in ok],0)])
+zeros 24 miss [3.11 3.57 3.78] MR 2e+11 S [0.21 0.29 0.4 ] S^4 ['2e-03', '7e-03', '2e-02'] new quarks ['1e+10', '4e+10', '1e+11']
+0 top 9.6e-01 (1e+00 to 1e+00) | 0 charm 1.5e-02 (4e-03 to 3e-02) | 0 up 8.2e-08 (8e-09 to 3e-07) | 0 bottom 4.1e-04 (3e-04 to 5e-04) | 0 strange 5.7e-07 (3e-08 to 2e-06) | 0 down 2.0e-10 (2e-10 to 2e-10) | 0 tau 2.9e-06 (1e-06 to 6e-06) | 0 mu 6.5e-08 (6e-09 to 2e-07) | 0 e 8.3e-15 (8e-16 to 3e-14) | 0 V_tb 3.9e-01 (4e-01 to 4e-01) | 0 V_cs 7.0e-01 (7e-01 to 7e-01) | 0 V_cb 3.8e-01 (4e-01 to 4e-01) | 0 V_us 3.3e-01 (3e-01 to 3e-01) | 0 nu3 5.1e+03 (1e+03 to 2e+04) | 0 nu2 3.4e+02 (8e+01 to 1e+03) | 0 nu1 1.1e+01 (2e-02 to 3e+01) | 
+   charm/top goes as (S^4)^0.59 charm/(top S^4) median 1.59 (1.03 to 3.44)
+1 top 6.8e-01 (7e-01 to 7e-01) | 1 charm 1.5e-02 (4e-03 to 3e-02) | 1 up 3.4e-08 (3e-09 to 1e-07) | 1 bottom 2.8e-01 (3e-02 to 7e-01) | 1 strange 2.5e-03 (8e-05 to 2e-02) | 1 down 1.7e-14 (3e-15 to 5e-13) | 1 tau 7.7e-01 (8e-01 to 8e-01) | 1 mu 7.4e-03 (2e-03 to 1e-02) | 1 e 3.6e-14 (3e-15 to 1e-13) | 1 V_tb 9.6e-01 (1e+00 to 1e+00) | 1 V_cs 9.6e-01 (1e+00 to 1e+00) | 1 V_cb 2.5e-03 (7e-04 to 1e-02) | 1 V_us 2.8e-01 (3e-01 to 3e-01) | 1 nu3 2.5e+03 (6e+02 to 9e+03) | 1 nu2 1.7e+02 (4e+01 to 7e+02) | 1 nu1 5.7e+00 (1e-02 to 1e+01) | 
+   charm/top goes as (S^4)^0.59 charm/(top S^4) median 1.59 (1.03 to 3.43)
+
+== sets 5 and 6, four zeros each
+0 miss 6.72 MR 2e+12 S 0.15 largest 0.70 up 2e-01 1e-02 1e-09 down 7e-04 6e-10 2e-17 Vtb 0.0 nu 9e+01 3e-03 2e-03 6
+1 miss 6.25 MR 2e+12 S 0.29 largest 0.63 up 1e-01 8e-03 5e-08 down 5e-04 2e-08 3e-16 Vtb 0.0 nu 1e-01 4e-03 4e-03 12
+2 miss 6.68 MR 2e+12 S 0.19 largest 0.62 up 3e-01 2e-02 3e-09 down 7e-04 1e-09 1e-17 Vtb 0.0 nu 5e+00 4e-03 2e-03 18
+3 miss 6.63 MR 2e+12 S 0.20 largest 0.60 up 2e-01 1e-02 7e-09 down 6e-04 3e-09 9e-17 Vtb 0.0 nu 1e+01 7e-03 5e-03 23
+0 miss 7.55 MR 2e+11 S 0.11 largest 0.75 up 8e-01 2e-04 2e-10 down 7e-04 2e-07 6e-16 Vtb 0.0 nu 4e+06 4e+02 2e+00 6
+1 miss 7.26 MR 2e+11 S 0.21 largest 0.64 up 4e-01 5e-05 8e-10 down 8e-04 8e-08 8e-18 Vtb 0.0 nu 2e+07 5e+02 1e-03 12
+2 miss 7.17 MR 2e+11 S 0.30 largest 0.67 up 9e-01 4e-04 3e-08 down 3e-04 8e-07 3e-16 Vtb 0.0 nu 6e+05 2e+05 4e-07 18
+3 miss 7.36 MR 2e+11 S 0.10 largest 0.81 up 7e-01 5e-05 2e-11 down 7e-04 4e-08 8e-18 Vtb 0.0 nu 8e+08 7e+01 4e+00 24
+
+== 10:0
+independent charges 10 rules 29524 charge of S^4 [2 2 0 0 0 0 0 0 0 0] neutral scalars 124 breakers [548 575 615 653 667]
+{'B': 117, 'B with S balanced': 76, 'pairs': 498636, 'pairs with S balanced': 610} 15 s
+   powers of S^4 of top, charm, up (99 never): [((0, 1, 2), 305), ((0, 0, 1), 184), ((0, 1, 1), 126), ((0, 2, 2), 112), ((0, 0, 2), 107), ((1, 2, 2), 72), ((0, 0, 0), 46), ((1, 1, 2), 41), ((1, 2, 3), 33), ((0, 0, 3), 24), ((0, 1, 3), 22), ((1, 1, 1), 13), ((0, 2, 3), 8), ((1, 1, 3), 5), ((2, 2, 2), 4), ((2, 2, 3), 1)]
+{'B': 117, 'B with S balanced': 80, 'pairs': 524880, 'pairs with S balanced': 592} 22 s
+   powers of S^4 of top, charm, up (99 never): [((0, 1, 2), 305), ((0, 0, 1), 175), ((0, 1, 1), 130), ((0, 0, 2), 101), ((0, 2, 2), 99), ((1, 2, 2), 73), ((0, 0, 0), 44), ((0, 0, 3), 35), ((1, 1, 2), 29), ((1, 2, 3), 25), ((0, 1, 3), 23), ((0, 2, 3), 5), ((1, 1, 1), 4), ((2, 2, 2), 3), ((2, 2, 3), 2), ((1, 1, 3), 1)]
+{'B': 117, 'B with S balanced': 74, 'pairs': 485514, 'pairs with S balanced': 638} 14 s
+   powers of S^4 of top, charm, up (99 never): [((0, 1, 2), 331), ((0, 0, 1), 167), ((0, 0, 2), 126), ((0, 1, 1), 116), ((0, 2, 2), 111), ((1, 2, 2), 63), ((0, 0, 0), 58), ((1, 1, 2), 53), ((0, 0, 3), 37), ((1, 2, 3), 28), ((0, 1, 3), 28), ((1, 1, 1), 13), ((0, 2, 3), 5), ((2, 2, 2), 5), ((1, 1, 3), 1), ((2, 2, 3), 1)]
+{'with Higgs': 3300, '1 one heavy up, none forbidden': 1726, '2 breakers with mirror': 1682, ('rank', 21, 'roots', 64): 1100, 'no breaker with a mirror': 44, ('rank', 20, 'roots', 66): 8, ('rank', 20, 'roots', 64): 206, ('rank', 22, 'roots', 64): 368, '3 only our forces': 368} 8 s | different sets 288 [(23, 64), (21, 44), (24, 24), (17, 24), (19, 24), (18, 16), (20, 16), (28, 16), (22, 16), (16, 16)] [(((0, 1, 2), 3), 175), (((0, 2, 2), 3), 124), (((0, 1, 1), 3), 48), (((0, 1, 3), 3), 21)]
+{'sets': 288, 'nine masses with S^4, full charges': 0, 'three light neutrinos too': 0} 7 s
+## ten
+
+== 11:0 (without the masses of its scalars in the forces)
+independent charges 10 rules 29524 charge of S^4 [0 2 0 0 0 0 0 0 0 0] neutral scalars 124 breakers [ 88  89 604 631 727]
+{'B': 180, 'B with S balanced': 123, 'pairs': 807003, 'pairs with S balanced': 656} 22 s
+   powers of S^4 of top, charm, up (99 never): [((0, 0, 2), 353), ((0, 0, 1), 238), ((0, 1, 2), 181), ((0, 1, 1), 167), ((1, 1, 2), 106), ((0, 2, 2), 98), ((1, 2, 2), 90), ((0, 0, 0), 82), ((0, 2, 3), 81), ((1, 1, 1), 45), ((1, 2, 3), 37), ((0, 0, 3), 31), ((0, 1, 3), 29), ((2, 2, 2), 24), ((1, 1, 3), 4), ((2, 2, 3), 1)]
+{'B': 179, 'B with S balanced': 117, 'pairs': 767637, 'pairs with S balanced': 424} 20 s
+   powers of S^4 of top, charm, up (99 never): [((0, 0, 2), 242), ((0, 0, 1), 176), ((0, 1, 2), 151), ((0, 1, 1), 93), ((0, 0, 0), 56), ((0, 2, 2), 42), ((1, 1, 2), 39), ((1, 2, 2), 38), ((0, 1, 3), 37), ((0, 2, 3), 37), ((1, 2, 3), 22), ((0, 0, 3), 16), ((1, 1, 1), 14), ((2, 2, 2), 8), ((2, 2, 3), 1)]
+{'B': 179, 'B with S balanced': 120, 'pairs': 787320, 'pairs with S balanced': 532} 21 s
+   powers of S^4 of top, charm, up (99 never): [((0, 0, 2), 289), ((0, 0, 1), 216), ((0, 1, 2), 137), ((0, 1, 1), 106), ((1, 1, 2), 81), ((0, 2, 2), 76), ((0, 0, 0), 76), ((0, 2, 3), 56), ((1, 2, 2), 48), ((0, 0, 3), 35), ((1, 1, 1), 33), ((0, 1, 3), 27), ((1, 2, 3), 25), ((2, 2, 2), 24)]
+{'with Higgs': 3768, '1 one heavy up, none forbidden': 1318, '2 breakers with mirror': 1318, ('rank', 22, 'roots', 64): 400, '3 only our forces': 400, ('rank', 21, 'roots', 64): 866, ('rank', 20, 'roots', 64): 52} 6 s | different sets 304 [(19, 104), (24, 32), (20, 32), (23, 32), (16, 32), (22, 24), (17, 16), (18, 16), (14, 16)] [(((0, 2, 2), 1), 80), (((0, 1, 1), 3), 54), (((0, 1, 2), 2), 52), (((0, 1, 1), 1), 48), (((0, 1, 3), 3), 44), (((0, 1, 2), 3), 38), (((0, 2, 2), 3), 24), (((0, 2, 3), 2), 16), (((0, 1, 2), 1), 16), (((0, 1, 1), 2), 12), (((0, 2, 3), 3), 8), (((0, 2, 3), 1), 8)]
+{'sets': 304, 'nine masses with S^4, full charges': 200, 'three light neutrinos too': 176} 9 s
+   ('with neutrinos', (0, 1, 2)) 148
+   ('with neutrinos', (0, 0, 2)) 109
+   ('with neutrinos', (0, 0, 1)) 82
+   ('with neutrinos', (0, 1, 1)) 37
+   ('without', (0, 0, 2)) 35
+   ('with neutrinos', (0, 1, 3)) 27
+   ('with neutrinos', (0, 0, 3)) 22
+   ('with neutrinos', (0, 2, 2)) 14
+   ('without', (0, 0, 3)) 11
+   ('with neutrinos', (1, 2, 2)) 11
+   ('with neutrinos', (0, 2, 3)) 6
+   ('with neutrinos', (1, 1, 1)) 3
+   ('with neutrinos', (1, 2, 3)) 3
+   ('without', (0, 1, 2)) 2
+   ('with neutrinos', (2, 2, 3)) 1
+   ('with neutrinos', (0, 2, 4)) 1
+stopped at 151
+sets 151 least miss [2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01] median 5.14 | with one heavy up [2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01, 2.01] 301 s

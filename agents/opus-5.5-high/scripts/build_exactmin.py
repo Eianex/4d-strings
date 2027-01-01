@@ -12,8 +12,11 @@ whole NAME...  : energy of the whole string at the origin
 light FILE ETA:ANGLE... : change of massless bosons minus fermions
 left NAME IDS : scalars that stay without mass along the modulus
 corners FILE... : symmetry of the compact space and energy at its corners
+falls NAME IDS : steepest neutral group at the origin and with the fields that stay
+flat NAMES FILE : mean mass^2 of the exact moduli of planes 1 and 2 (exact masses read from FILE)
 map FILE...   : the energy over the disc, point = (t = 4 sinh^2 eta, angle 0 to 60 degrees); tachyon where a state of box 3 has v^2 < 1/2
 """
+import ast
 import contextlib
 import io
 import itertools
@@ -138,7 +141,7 @@ def rank(*args):
                         if k is not None:
                             M[a, k] += sg(r, p) * x[j]
                 M[len(g0):] = H @ P.T * x
-                row.append(len(P) - np.linalg.matrix_rank(M, tol=1e-8))
+                row.append(len(P) - int(np.linalg.matrix_rank(M, tol=1e-8)))
             out.append(tuple(row))
         print(name, "| moduli of planes 1, 2, 3: all", out[0], "neutral for colour, weak, Y", out[1], "and the lock", out[2], flush=True)
 
@@ -456,6 +459,60 @@ def corners(*files):
     B = {k: sums(tau, np.arctanh(abs(z)), np.angle(z)) - B0 for k, z in pts.items()}
     for d in D:
         print(d["name"], d["ids"], "| energy minus the origin", {k: f"{energy(wt, d['X'], b)[0]:+.6f}" for k, b in B.items()}, flush=True)
+
+
+def falls(name, ids, most="30"):
+    """steepest neutral group by the rule at the origin, and the steepest one made only of fields that stay without mass along the modulus"""
+    import build_onetest12 as T12
+    from build_whofirst import steepest
+    with contextlib.redirect_stdout(io.StringIO()):
+        s, Q, _ = F.load(name)
+        m, _ = T12.O.rule_masses(s, Q)
+        W = T12.O.Small(s, Q, m, 12)
+    al, g = Q.p[[int(i) for i in ids.split(",")]], Q.conj[W.F]
+    bad = (Q.N[np.ix_(g, g)] > 0) | Q.root[np.ix_(g, g)]
+    stay = (Q.sec[g][:, 0] % 3 != 0) | (np.abs(Q.p[g] @ al.T).max(1) < 1e-6)
+    for what, on in (("all", W.neutral), ("only those that stay", W.neutral & stay)):
+        b, cut = steepest(W, bad, W.mu, on, None, most=int(most))
+        print(name, what, round(float(b[0]), 4), "cut" if cut else "closed", [(int(g[i]), "box", int(Q.sec[g[i]][0]), "stays" if stay[i] else "gets mass", round(float(W.mu[i]), 4), round(float(y), 3)) for i, y in zip(b[1], b[2], strict=True)], flush=True)
+
+
+def flat(*args):
+    """planes 1 and 2: sets of fields of one plane of box 0 with charge zero and no two of them joined by a root (exact moduli): mean mass^2 by the rule; the exact one must be zero"""
+    import re
+    rng = np.random.default_rng(4)
+    ex, same = {}, {}
+    with contextlib.suppress(OSError), open(args[-1]) as fh:
+        for x in fh:
+            m = re.match(r"(\S+)\s+(\d+) box \d+ \| exact (\S+) rule (\S+)", x)
+            if " CLASSES " in x:
+                same = {i: c for c in ast.literal_eval(x.split(" CLASSES ")[1]) for i in c}
+            if m:
+                for i in same.get(int(m[2]), [int(m[2])]):
+                    ex[m[1], 0, i] = float(m[3])
+    for name in args[0].split(","):
+        with contextlib.redirect_stdout(io.StringIO()):
+            s, Q, n = F.load(name)
+        from scipy.sparse.csgraph import connected_components
+        comp = connected_components(Q.root)[1]
+        got = {}
+        for (nm, _, i), v in ex.items():
+            if nm == name[1:]:
+                got[comp[i]] = got[comp[Q.conj[i]]] = v
+        for i in range(2):
+            v = np.flatnonzero((Q.sec[:, 0] == 0) & (Q.r[:, 6 + i] == n))
+            P, seen = Q.p[v], set()
+            m = np.array([float(Q.mass(a)[0]) for a in v])
+            for _ in range(400):
+                r = linprog(rng.normal(size=len(v)), A_eq=np.r_[P.T, np.ones((1, len(v)))], b_eq=np.r_[np.zeros(33), 1.], bounds=[(0, None)] * len(v))
+                if r.status:
+                    break
+                k = np.flatnonzero(r.x > 1e-7)
+                if Q.root[np.ix_(v[k], v[k])].any():
+                    continue
+                e = [got.get(comp[a]) for a in v[k]]
+                seen.add((len(k), tuple(sorted(np.round(r.x[k] / r.x[k].min(), 2).tolist())), round(float(r.x @ m), 4), None if None in e else round(float(r.x[k] @ e), 5)))
+            print(name, "plane", i + 1, "(fields, sizes, mean mass^2 by the rule, exact)", sorted(seen, key=str)[:6], flush=True)
 
 
 def map_(*files, etas=None, angles=(0, 10, 20, 30, 40, 50, 60)):

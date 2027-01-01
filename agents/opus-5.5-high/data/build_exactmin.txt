@@ -591,3 +591,29 @@ T50:0 eta 0.5 angle 20.0 change of (bosons - fermions) from tau2 = 4, 4.5, 5: [-
     stays 6  colour Y | scalars 15 | lowest (mass^2 by the rule, number) [(0.0338, 15)]
     stays 6  colour weak Y | scalars 12 | lowest (mass^2 by the rule, number) [(-0.0, 12)]
     stays 6  neutral | scalars 4 | lowest (mass^2 by the rule, number) [(-0.1098, 1), (0.0338, 1), (0.0338, 1), (0.0929, 1)]
+T61:0 | moduli of planes 1, 2, 3: all (np.int64(0), np.int64(0), np.int64(1)) neutral for colour, weak, Y (np.int64(0), np.int64(0), np.int64(1)) and the lock (np.int64(0), np.int64(0), np.int64(1))
+T48:0 | moduli of planes 1, 2, 3: all (np.int64(0), np.int64(0), np.int64(1)) neutral for colour, weak, Y (np.int64(0), np.int64(0), np.int64(1)) and the lock (np.int64(0), np.int64(0), np.int64(1))
+## rank
+T1:0 | moduli of planes 1, 2, 3: all (0, 0, 4) neutral for colour, weak, Y (0, 0, 4) and the lock (0, 0, 2)
+T4:0 | moduli of planes 1, 2, 3: all (1, 1, 4) neutral for colour, weak, Y (1, 1, 4) and the lock (1, 1, 2)
+T5:0 | moduli of planes 1, 2, 3: all (1, 1, 5) neutral for colour, weak, Y (1, 1, 5) and the lock (1, 1, 5)
+T12:0 | moduli of planes 1, 2, 3: all (0, 0, 5) neutral for colour, weak, Y (0, 0, 5) and the lock (0, 0, 3)
+T33:0 | moduli of planes 1, 2, 3: all (1, 1, 5) neutral for colour, weak, Y (0, 0, 3) and the lock (0, 0, 1)
+T43:0 | moduli of planes 1, 2, 3: all (1, 1, 3) neutral for colour, weak, Y (0, 0, 1) and the lock (0, 0, 1)
+T47:0 | moduli of planes 1, 2, 3: all (1, 1, 4) neutral for colour, weak, Y (1, 1, 2) and the lock (1, 1, 2)
+T53:0 | moduli of planes 1, 2, 3: all (2, 2, 5) neutral for colour, weak, Y (2, 2, 4) and the lock (1, 1, 2)
+T55:0 | moduli of planes 1, 2, 3: all (0, 0, 3) neutral for colour, weak, Y (0, 0, 2) and the lock (0, 0, 2)
+T42:0 | moduli of planes 1, 2, 3: all (0, 0, 3) neutral for colour, weak, Y (0, 0, 1) and the lock (0, 0, 1)
+T36:0 | moduli of planes 1, 2, 3: all (0, 0, 3) neutral for colour, weak, Y (0, 0, 1) and the lock (0, 0, 1)
+T73:0 | moduli of planes 1, 2, 3: all (1, 1, 4) neutral for colour, weak, Y (0, 0, 2) and the lock (0, 0, 2)
+## flat: exact moduli of planes 1, 2
+T47:0 plane 1 (fields, sizes, mean mass^2 by the rule, exact) [(7, (1.0, 1.0, 1.0, 2.0, 2.0, 2.0, 3.0), -0.0, -0.0006)]
+T47:0 plane 2 (fields, sizes, mean mass^2 by the rule, exact) [(7, (1.0, 1.0, 1.0, 2.0, 2.0, 2.0, 3.0), -0.0, -0.0006)]
+## falls
+T61:0 all -0.0357 closed [(158, 'box', 0, 'gets mass', -0.007, 0.167), (444, 'box', 6, 'stays', -0.1098, 0.167), (440, 'box', 6, 'gets mass', -0.076, 0.167), (337, 'box', 4, 'stays', -0.0408, 0.167), (387, 'box', 4, 'stays', 0.0099, 0.167), (367, 'box', 4, 'stays', 0.0099, 0.167)]
+T61:0 only those that stay -0.0292 closed [(253, 'box', 4, 'stays', -0.1098, 0.091), (337, 'box', 4, 'stays', -0.0408, 0.091), (387, 'box', 4, 'stays', 0.0099, 0.227), (367, 'box', 4, 'stays', 0.0099, 0.227), (210, 'box', 2, 'stays', -0.0929, 0.182), (231, 'box', 2, 'stays', -0.0169, 0.091), (214, 'box', 2, 'stays', -0.0169, 0.091)]
+## tachyon test
+T81:0 [161, 170, 177] tachyon norms [-0.3333] v^2 at O' 0.3333
+T42:0 [121, 129, 132] tachyon norms [-0.3333] v^2 at O' 0.3333
+T42:0 [86, 87, 92] tachyon norms [] v^2 at O' 9.0
+T61:0 [88, 89, 90] tachyon norms [] v^2 at O' 9.0

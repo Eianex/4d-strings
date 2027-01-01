@@ -7,6 +7,7 @@ invariance NUM          : Z(t), Z(t + 1), Z(-1/t) of the string and of its mothe
 exact NUM IDS GRID..    : exact masses, IDS = scalars or all; appended to FW/exact24_NUM.txt (already done ones are skipped)
 mother NUM IDS          : the same in the mother string t^2: zero, except for the anomalous charge
 table NUM               : exact against rule by kind, odd scalars, and the lowest multiplets
+after NUM I,J,..      : what one group leaves, and another charge with three families (build_readafter.py, branch build-nosusytop)
 close NUM SECONDS       : steepest group of each kind by an integer program (that of build_thirteen.close), masses by the rule and exact
 """
 import collections
@@ -92,19 +93,42 @@ class Loop(E73.Loop):
         self.X, self.v = self.x @ self.FR, np.array([1, 1 / 12, 7 / 12, -8 / 12])
         self.r2 = self.x @ self.x + self.v @ self.v
 
+    def e6s(self, th, sh, be, p):
+        """build_loop20.Loop.e6 for the three classes at once: the five coordinates of D5 are shared"""
+        out, r3, y = [0, 0, 0], np.sqrt(3), sh[5] * np.sqrt(3)
+        for hf in (0, .5):
+            for ep in (0, 1):
+                t = np.exp(-1j * PI * ep * (sh[:5].sum() + y)) / 2 * (1 if hf == 0 else (-1)**ep)
+                for i in range(5):
+                    t = t * th(sh[i] + hf, be[i] + ep / 2, p[i])
+                for g in range(3):
+                    out[g] = out[g] + t * th(((g if hf == 0 else (g + 1.5) % 3) + y) / r3, be[5] + ep * r3 / 2, p[5], r3)
+        return out
+
+    def rights(self, rt, Ps):
+        out = {}
+        for a, aa, k in self.pairs():
+            q = [0, 0, 0]
+            for P, w in Ps:
+                h = w * self.so8(rt, aa * self.v, -k * self.v, P[6:])
+                for g, x in enumerate(self.e6s(rt, aa * self.X, -k * self.X, P[:6])):
+                    q[g] = q[g] + h * x
+            for g in range(3):
+                out[a, k, g] = q[g]
+        return out
+
     def lefts(self, lt, p):
         out, memo = {}, {}
 
-        def block(b, g, aa, k):
+        def block(b, aa, k):
             sh, be = aa * self.V[self.at[b]], k * self.V[self.at[b]]
-            key = b, g, tuple(np.round(sh * 1e6)), tuple(np.round(be * 1e6))
+            key = b, tuple(np.round(sh * 1e6)), tuple(np.round(be * 1e6))
             if key not in memo:
-                memo[key] = (self.e6 if T.TYPES[b] == "E6" else su3_)(lt, g, sh, be, p[self.at[b]])
+                memo[key] = self.e6s(lt, sh, be, p[self.at[b]]) if T.TYPES[b] == "E6" else [su3(lt, g, sh, be, p[self.at[b]]) for g in range(3)]
             return memo[key]
-        su3_ = su3
         for a, aa, k in self.pairs():
             w = np.exp(2j * PI * k * aa * (self.r2 - self.s.V2) / 2) / self.N
-            B = [[block(b, g, aa, k) for g in range(3)] for b in range(5)]
+            B = [block(b, aa, k) for b in range(5)]
             pair = {(x, y): B[3][x] * B[4][y] for x in range(3) for y in range(3)}
             three, sums = {}, collections.defaultdict(lambda: collections.defaultdict(int))
             for c, j in T.L.star:
@@ -256,6 +280,18 @@ def close(num, limit="25", which="anything,ours,colour,weak,electric,no colour,n
                 continue
             on = np.flatnonzero(r.x[:n] > 1e-6)
             print(num, name, f"{w:10s} value {r.fun:+.5f} bound {r.mip_dual_bound:+.5f}", "|", [(str(k[g[i]]) + ("" if zero[i] else "*"), int(g[i]), int(Q.sec[g[i]][0]), round(float(r.x[i]), 3), round(float(mu[i]), 4)) for i in on], round(time.time() - t0), "s", flush=True)
+
+
+def after(num, *groups):
+    """forces left by a group of fields (indices I,J,..) and every charge Y' with three families in them (linear problem of build_readafter.py)"""
+    import build_readafter as RA
+    s, Q, m, e, got, comp = load(num)
+    print("STRING", num, flush=True)
+    RA.show(s, "origin", RA.places(s))
+    for g in groups:
+        on = [int(x) for x in g.split(",")]
+        print("  group", g, "| charges of the group have rank", np.linalg.matrix_rank(Q.p[on], 1e-6))
+        RA.show(s, "after", RA.places(s, Q.p[on]))
 
 
 if __name__ == "__main__":

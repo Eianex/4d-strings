@@ -9,6 +9,8 @@ mother NUM IDS          : the same in the mother string t^2: zero, except for th
 table NUM               : exact against rule by kind, odd scalars, and the lowest multiplets
 after NUM I,J,..      : what one group leaves, and another charge with three families (build_readafter.py, branch build-nosusytop)
 close NUM SECONDS       : steepest group of each kind by an integer program (that of build_thirteen.close), masses by the rule and exact
+inside NUM I,J,..     : our forces inside a larger force left by the group, counted again from the spectrum
+again NUM CLOSE F,.. : the two groups with masses of other grids
 """
 import collections
 import os
@@ -292,6 +294,96 @@ def after(num, *groups):
         on = [int(x) for x in g.split(",")]
         print("  group", g, "| charges of the group have rank", np.linalg.matrix_rank(Q.p[on], 1e-6))
         RA.show(s, "after", RA.places(s, Q.p[on]))
+
+
+def again(num, closed, *files):
+    """the winning and the neutral group of a close output with the masses of other grids (files = outputs of exact with chosen scalars)"""
+    import ast
+    _, Q, _, e, _, comp = load(num)
+    G = {w: ast.literal_eval(l.split(" | ")[1].rsplit("]", 1)[0] + "]") for l in open(closed) if " exact " in l for w in ("anything", "neutral") if w in l.split("value")[0]}
+    for f in (None, *files):
+        m, got = e.copy(), np.ones(len(e), bool)
+        if f:
+            got[:] = False
+            for l in open(f):
+                if "| exact" in l and "MOTHER" not in l:
+                    i = int(l.split()[1])
+                    v = (comp == comp[i]) | (comp == comp[Q.conj[i]])
+                    m[v], got[v] = float(l.split("| exact")[1].split()[0]), True
+        v = {w: sum(x[3] * m[x[1]] for x in g) / sum(x[3] for x in g) for w, g in G.items()}
+        print(num, os.path.basename(f) if f else "table", "| all there", all(got[x[1]] for g in G.values() for x in g), "| winner", round(v["anything"], 5), "neutral", round(v["neutral"], 5), "gap", round(v["neutral"] - v["anything"], 5), "| largest change of one mass", round(max(abs(m[x[1]] - e[x[1]]) for g in G.values() for x in g), 5), flush=True)
+
+
+def multiplets(W, R, H):
+    """weights W with right labels R gathered in multiplets of the roots H: list of index arrays; components of one multiplet differ by roots and share the rest of the weight"""
+    P = np.linalg.pinv(H) @ H
+    out = []
+    rest, key = np.round(72 * (W - W @ P)).astype(int), {}
+    for i, x in enumerate(map(tuple, np.c_[rest, R].tolist())):
+        key.setdefault(x, []).append(i)
+    HH = {tuple(x) for x in np.round(72 * H).astype(int)}
+    for v in key.values():
+        v, w = np.array(v), np.round(72 * W[v]).astype(int)
+        A = np.array([[tuple(x - y) in HH for y in w] for x in w])
+        _, c = connected_components(A)
+        for j in range(c.max() + 1):
+            u = v[c == j]
+            # equal weights = several copies of the multiplet
+            m = C(map(tuple, np.round(72 * W[u]).astype(int).tolist()))
+            out.append((u, min(m.values())))
+    return out
+
+
+def inside(num, group, colour="A5", weak="A2"):
+    """our forces inside a larger force that survives the group: independent count, without the code that found Y'.  Families, every charge, multiplets of what survives, and the scalars that could break the larger force to ours"""
+    import build_readafter as RA
+    s, Q, m, e, got, _ = load(num)
+    on = Q.p[[int(x) for x in group.split(",")]]
+    res, forces, _ = RA.places(s, on)
+    H = np.array(s.roots)
+    H = H[np.abs(H @ on.T).max(1) < 1e-6]
+    F_ = RA.simple(H)
+    f, tr = s.out["f"][0], s.out["f"][0].sum(0)
+    print("STRING", num, "forces after the group", forces)
+    for nc, nw, _, q, z in res:
+        if (nc, nw) != (colour, weak) or z is None:
+            continue
+        a, b, c, P = z
+        for y, B in P.sol:
+            sg = np.sign(q)
+            big = next(x for x in F_ if np.abs(x @ a).max() > 1e-6)
+            print(" net (3,2)", q, "| free directions of Y", len(B), "| k_Y", round(2 * y @ y, 4), "| Y . fields that are on", np.abs(on @ y).max().round(6), "| Y . trace", round(float(abs(y @ tr)), 6), "| Y along the larger force", round(float(np.linalg.norm(y @ np.linalg.pinv(big) @ big)**2 / (y @ y)), 4), "| a, b, c inside it", all(np.abs(x - x @ np.linalg.pinv(big) @ big).max() < 1e-6 for x in (a, b, c)))
+            n = np.round(f @ np.array([a, b, c]).T).astype(int)
+            top = (n >= 0).all(1)
+            net = C()
+            for (i, j, k), h in zip(n[top].tolist(), f[top] @ y, strict=True):
+                net[i, j, k, round(float(h), 4)] += 1
+            left = {}
+            for (i, j, k, h), x in net.items():
+                left[i, j, k, h] = x - net.get((j, i, k, round(-h, 4)), 0)
+            print(" net left-handed content (colour labels, 2 T3, Y):", {k: v for k, v in sorted(left.items()) if v > 0})
+            tri = (a + 2 * b) / 3
+            for k in "fs":
+                p = s.out[k][0]
+                el = p @ y + p @ c / 2
+                ok = [np.abs(x - np.round(x)) < 1e-4 for x in (el + p @ tri, el - p @ tri)]
+                print(" ", dict(f="fermions", s="scalars")[k], len(p), "| charge + or - colour third is whole:", [int(x.sum()) for x in ok], "| electric charges of the colourless ones", dict(C(np.round(np.abs(el[np.abs(p @ np.array([a, b]).T).max(1) < 1e-6]), 3).tolist())))
+            for k in "fs":
+                p, L = s.out[k][0], C()
+                for u, x in multiplets(p, np.round(12 * s.out[k][1]).astype(int), H):
+                    w = p[u]
+                    dims = tuple(len({tuple(np.round(72 * v @ np.linalg.pinv(r) @ r).astype(int)) for v in w}) for r in [big, *[r for r in F_ if r is not big]])
+                    L[dims, x] += 1
+                print(" ", dict(f="fermions", s="scalars")[k], "under", RA.name(big), [RA.name(r) for r in F_ if r is not big], "(dimensions, copies): number", dict(L))
+            p = Q.p
+            br = np.flatnonzero((np.abs(p @ np.array([a, b, c, y]).T).max(1) < 1e-6) & (np.abs(p @ big.T).max(1) > 1e-6))
+            mu = C()
+            for u, _ in multiplets(p, Q.r, H):
+                v = [i for i in u if i in set(br.tolist())]
+                if v:
+                    d = len({tuple(np.round(72 * p[i] @ np.linalg.pinv(big) @ big).astype(int)) for i in u})
+                    mu[d, round(float(e[v[0]]), 4), "odd" if Q.hand[v[0]] == 0 else "ordinary"] += 1
+            print("  scalars that are neutral for our forces and not for", RA.name(big), "(dimension, exact mass^2 at the origin, kind): number", dict(sorted(mu.items(), key=str)), "| trace sign", sg, flush=True)
 
 
 if __name__ == "__main__":

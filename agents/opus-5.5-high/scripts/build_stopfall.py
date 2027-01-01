@@ -195,5 +195,105 @@ def vac(name, ids):
     line(name, ",".join(map(str, k)))
 
 
+def triples(name):
+    """box 0, plane 3: three fields with roots a + b + c = 0, an exact modulus (left SU(3) with the turn as its 3-cycle)"""
+    s, Q, n = load(name)
+    v = [int(i) for i in np.flatnonzero((Q.sec[:, 0] == 0) & (Q.r[:, 8] == n))]
+    at = {tuple(Q.w[i].tolist()): i for i in v}
+    L = [(i, j, at[k]) for i in v for j in v if i < j and (k := tuple((-Q.w[i] - Q.w[j]).tolist())) in at and at[k] > j]
+    print(name, "fields of box 0 and plane 3", len(v), "triples", len(L))
+    seen = set()
+    for z in L:
+        m = tuple(sorted(round(float(Q.mass(i)[0]), 4) for i in z))
+        if m not in seen:
+            seen.add(m)
+            print("    ", z, "mass^2 by the rule", m, "mean", round(sum(m) / 3, 4), flush=True)
+
+
+def exact(name, ids, etas=".05,.1,.15,.2,.3,.4,.5", n1="6", n2="5", n3="10", n4="8", top="3.", angle="0."):
+    """V along the exact modulus of three fields of triples(), the whole string: only the sectors of t^3 feel it, as a boost between the plane of the left SU(3) and the plane 3 of the right E6.  t = g^2 phi^2 / M_s^2 = 4 sinh^2 eta"""
+    import build_exact73 as E
+    import build_onetest12 as T12
+    L20 = E.L20
+    s, Q, _ = load(name)
+    T12.string = lambda *_: s
+    S = E.Loop(s)
+    ids, etas = [int(i) for i in ids.split(",")], [0.] + [float(x) for x in etas.split(",")]
+    al = Q.p[ids] @ S.FL                                                   # the three roots
+    assert np.abs(al.sum(0)).max() < 1e-9 and np.abs(al @ S.V * 3 - np.round(al @ S.V * 3)).max() < 1e-6
+    be_ = (al[0] - al[1]) / 3                                              # a weight of that SU(3)
+    tau, wt = L20.points(nx=int(n1), ny=int(n2), NX=int(n3), NY=int(n4), Y=float(top))
+    lt, rt, O = L20.Theta(tau, 0 * tau), L20.Theta(-tau.conj(), 0 * tau), np.zeros(22)
+    om = np.exp(2j * PI / 3)
+    a1, a2 = np.array([np.sqrt(2), 0]), np.array([-1 / np.sqrt(2), np.sqrt(1.5)])     # A2
+    f1 = (2 * a1 + a2) / 3
+    N = np.array([(i, j) for i in range(-16, 17) for j in range(-16, 17)])
+    A2 = N @ np.array([a1, a2])
+    cls = [A2 + j * f1 for j in range(3)]                                   # classes of u
+    th = [np.exp(1j * PI * np.multiply.outer(tau, (c**2).sum(1))).sum(1) for c in cls]
+    # right side: E6 = D4 + A2(2); v in A2(2)* = A2* / sqrt 2, classes mod sqrt 2 A2
+    import itertools
+    D = np.array([z for z in itertools.product(range(-3, 4), repeat=4) if sum(z) % 2 == 0 and sum(q * q for q in z) <= 18], float)
+    dc = np.array([[0, 0, 0, 0], [1, 0, 0, 0], [.5, .5, .5, .5], [.5, .5, .5, -.5]])
+    sh4 = np.array([.5, .25, .25, 0])                                        # t^3 inside SO(8)
+    r2 = lambda m: N[((N @ np.array([a1, a2]))**2).sum(1) < 130] @ np.array([a1, a2]) * np.sqrt(2) + m
+    vec = {}
+    half = [np.zeros(2), a1 / np.sqrt(2), a2 / np.sqrt(2), (a1 + a2) / np.sqrt(2)]   # the three vectors of norm 1 go with the three 8s of SO(8)
+    for g in range(3):
+        for d in range(4):
+            vec[g, d] = r2(half[d] + g * np.sqrt(2) * f1)
+    tv = {k: np.exp(-1j * PI * np.multiply.outer(tau.conj(), (c**2).sum(1))).sum(1) for k, c in vec.items()}
+    ca, sa = np.cos(float(angle)), np.sin(float(angle))
+    rot = np.array([[ca, -sa], [sa, ca]])
+
+    def boosted(j, g, d, e):
+        u, v = cls[j], vec[g, d] @ rot
+        m = 13 * np.exp(2 * e)                                            # l^2 + r^2 < 24 asks no more
+        u, v = u[(u**2).sum(1) < m], v[(v**2).sum(1) < m]
+        c, h = np.cosh(e), np.sinh(e)
+        l, r = (c * u[:, None] + h * v[None]), (c * v[None] + h * u[:, None])
+        l, r = (l**2).sum(-1).ravel(), (r**2).sum(-1).ravel()
+        k = l + r < 24
+        return sum(np.exp(1j * PI * (np.multiply.outer(tau, x) - np.multiply.outer(tau.conj(), y))).sum(1) for x, y in [(l[k], r[k])])
+    bo = {(j, g, d, e): boosted(j, g, d, e) for j in range(3) for g in range(3) for d in range(4) for e in etas}
+    Z, chk, big = {e: 0 for e in etas}, 0., 0.
+    for a in range(0, 12, 3):
+        aa = a if a <= 6 else a - 12
+        for k in range(0, 12, 3):
+            # left: theta of the rest, by class of u
+            w = np.exp(2j * PI * k * aa * (S.r2 - s.V2 - S.x @ S.x) / 2) * np.exp(2j * PI * (k // 3) * (aa // 3) * (sh4 @ sh4) / 2) / 12
+            lef = [[np.exp(-1j * PI * 0) * S.e8(lt, aa * S.V[:8], (k * S.V + l * be_)[:8], O[:8]) * S.e8(lt, aa * S.V[8:16], (k * S.V + l * be_)[8:16], O[8:16]) * S.e6(lt, g, aa * S.V[16:], (k * S.V + l * be_)[16:], O[16:]) for g in range(3)] for l in range(3)]
+            so = S.so8(rt, aa * S.v, -k * S.v, np.zeros(4))
+            rest = {}
+            for d in range(4):
+                P = D + dc[d] + aa // 3 * sh4
+                n = (P**2).sum(1)
+                P, n = P[n < 16], n[n < 16]
+                rest[d] = (np.exp(-1j * PI * np.multiply.outer(tau.conj(), n)) * np.exp(-2j * PI * (k // 3) * (P @ sh4))).sum(1)
+            for g in range(3):
+                one = S.e6(rt, g, aa * S.X, -k * S.X, np.zeros(6)) * np.exp(2j * PI * k * aa * (S.x @ S.x) / 2)
+                mine = sum(rest[d] * tv[g, d] for d in range(4)) * np.exp(2j * PI * (k // 3) * (aa // 3) * (sh4 @ sh4) / 2)
+                chk, big = max(chk, np.abs(one - mine).max()), max(big, np.abs(one).max())
+                for j in range(3):
+                    lj = sum(om**(-j * l * 0) * lef[l][g] * np.exp(-2j * PI * l * (cls[j][0] @ cls[1][0])) for l in range(3)) / 3
+                    base = w * lj / th[j] * so
+                    for e in etas:
+                        Z[e] = Z[e] + base * sum(rest[d] * bo[j, g, d, e] for d in range(4))
+    print(name, "right E6 in the two frames: largest difference", f"{chk:.1e}", "of", f"{big:.1e}", flush=True)
+    den = tau.imag * L20.eta(tau)**24 * L20.eta(tau).conj()**12
+    k_, n_ = table(spectrum(s, Q, 12, ids, np.ones(3)))
+    rl = rule(Q, ids, np.ones(3))
+    print("    rule: mean mass^2", round(rl, 5), "| kappa", sorted(C(np.round(k_, 3).tolist()).items()), "| STr kappa", round(float((n_ * k_).sum()), 3))
+    base = None
+    for e in etas[1:]:
+        t, d = 4 * np.sinh(e)**2, ((Z[e] - Z[0.]) / den).real
+        y = np.linspace(float(top), 400, 400001)                             # beyond the last point: the light states alone
+        tail = sum((n_[k_ == q].sum()) * np.trapezoid((np.exp(-PI * q * t * y) - 1) / y**3, y) for q in sorted(set(k_)))
+        v = -((d * wt).sum() + tail) / (32 * PI**4)
+        r = V(k_, n_, t)
+        base = v / t if base is None else base
+        print(f"    eta {e:.3f} t {t:.4f} | V exact {v:+.6e} V/t {v / t:+.5f} | light states {r:+.6e} V/t {r / t:+.5f} | difference / t {(v - r) / t:+.5f}", flush=True)
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])

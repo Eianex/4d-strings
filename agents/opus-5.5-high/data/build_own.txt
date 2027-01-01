@@ -1,0 +1,134 @@
+$ build_own.py first
+extra energy E = K - p.p/2, by p.p: {0.0: [(0.0, 34)], 0.167: [(0.0, 80), (0.168, 16), (0.169, 12), (0.196, 14), (0.204, 26), (0.205, 12), (0.295, 12), (0.296, 26), (0.304, 14), (0.331, 12), (0.332, 16)], 0.333: [(0.0, 68)], 0.5: [(-0.5, 32), (0.0, 52), (0.5, 26)], 0.667: [(-0.0, 26)], 0.833: [(-1.656, 2), (-1.521, 2), (-1.476, 2), (-1.024, 2), (-0.98, 2), (-0.845, 2), (-0.0, 6)]}
+most negative E [(-1.656, 0.833, -1.239, 264, 584), (-1.656, 0.833, -1.239, 280, 597), (-1.521, 0.833, -1.104, 264, 51), (-1.521, 0.833, -1.104, 280, 25), (-1.476, 0.833, -1.06, 296, 595), (-1.476, 0.833, -1.06, 312, 582), (-1.024, 0.833, -0.608, 296, 582), (-1.024, 0.833, -0.608, 312, 595), (-0.98, 0.833, -0.563, 264, 25), (-0.98, 0.833, -0.563, 280, 51), (-0.845, 0.833, -0.429, 264, 597), (-0.845, 0.833, -0.429, 280, 584)]
+t 0.1 phi 0.129 mass^2 / g^2 of the doublets [0.063, 0.079, 0.095, 0.097]
+t 0.2 phi 0.183 mass^2 / g^2 of the doublets [0.039, 0.071, 0.102, 0.107]
+t 0.3 phi 0.224 mass^2 / g^2 of the doublets [0.014, 0.062, 0.11, 0.116]
+t 0.36 phi 0.245 mass^2 / g^2 of the doublets [-0.001, 0.057, 0.114, 0.122]
+t 0.5 phi 0.289 mass^2 / g^2 of the doublets [-0.035, 0.044, 0.124, 0.135]
+t 1.0 phi 0.408 mass^2 / g^2 of the doublets [-0.158, 0.001, 0.16, 0.183]
+t 1.8 phi 0.548 mass^2 / g^2 of the doublets [-0.355, -0.069, 0.218, 0.258]
+
+$ build_own.py quartic 5 40
+six without them | least V4 / (sum phi^2)^2 ['0.00000', '0.00000', '0.00000', '0.00000', '0.00000']
+six with the doublets | least V4 / (sum phi^2)^2 ['-0.13526', '-0.13526', '-0.13526', '-0.13526', '-0.13526']
+    there: {52: 0.043, 595: 0.405, 679: 0.035} doublets [[0.0, 0.0], [0.0, 0.0], [0.199, 0.199], [0.059, 0.059]] 1 s
+thirty of N30 without them | least V4 / (sum phi^2)^2 ['0.00000', '0.00000', '0.00000', '0.00000', '0.00000']
+thirty of N30 with the doublets | least V4 / (sum phi^2)^2 ['-0.13545', '-0.13545', '-0.13545', '-0.13526', '-0.13526']
+    there: {52: 0.036, 562: 0.01, 564: 0.011, 582: 0.214, 595: 0.188, 679: 0.025} doublets [[0.0, 0.0], [0.0, 0.0], [0.231, 0.231], [0.027, 0.027]] 3 s
+124 neutral without them | least V4 / (sum phi^2)^2 ['0.00000', '0.00000', '0.00000', '0.00000', '0.00000']
+124 neutral with the doublets | least V4 / (sum phi^2)^2 ['-0.16188', '-0.16188', '-0.16188', '-0.16188', '-0.15687']
+    there: {25: 0.046, 51: 0.215, 459: 0.124, 584: 0.087, 597: 0.055, 698: 0.004} doublets [[0.123, 0.123], [0.111, 0.111], [0.0, 0.0], [0.0, 0.0]] 4 s
+
+$ build_own.py sizes 0.1,1,10 0
+lam 0.1 draw 0: V / g^2 = -0.2513 | sum phi^2 by kind {'(1,1,1)': 1.126} | doublets by species [0.0, 0.0, 0.626, 0.418] by weight [0.522, 0.522]
+    fields on 4 {595: 0.64, 679: 0.57, 52: 0.57, 673: 0.26}
+    rank broken 6 of 22 | roots that keep every value 46 {'SU(3)+SU(4)': 12, 'SU(2)L': 0, 'SU(2)R': 2, 'SU(8)': 30}
+    largest D 0.6084
+lam 1.0 draw 0: V / g^2 = -0.2513 | sum phi^2 by kind {'(1,1,1)': 1.126} | doublets by species [0.0, 0.0, 0.626, 0.418] by weight [0.522, 0.522]
+    fields on 4 {595: 0.64, 679: 0.57, 52: 0.57, 673: 0.26}
+    rank broken 6 of 22 | roots that keep every value 46 {'SU(3)+SU(4)': 12, 'SU(2)L': 0, 'SU(2)R': 2, 'SU(8)': 30}
+    largest D 0.6084
+lam 10.0 draw 0: V / g^2 = -0.2513 | sum phi^2 by kind {'(1,1,1)': 1.126} | doublets by species [0.0, 0.0, 0.626, 0.418] by weight [0.522, 0.522]
+    fields on 4 {595: 0.64, 679: 0.57, 52: 0.57, 673: 0.26}
+    rank broken 6 of 22 | roots that keep every value 46 {'SU(3)+SU(4)': 12, 'SU(2)L': 0, 'SU(2)R': 2, 'SU(8)': 30}
+    largest D 0.6084
+
+$ build_own.py fourth
+control 482 544 amplitude -0.25 p.p/2 + |F|^2 -0.25
+control 478 609 amplitude 0.5 p.p/2 + |F|^2 0.5
+control 684 11 amplitude 0.0833 p.p/2 + |F|^2 0.0833
+control 10 42 amplitude 0.5 p.p/2 + |F|^2 0.5
+control 643 683 amplitude -0.25 p.p/2 + |F|^2 -0.25
+control 18 36 amplitude 0.5 p.p/2 + |F|^2 0.5
+control pairs without and with a product: [18, 21] largest difference 0.0
+weights {264: ([264, np.int64(252)], np.int64(256), np.int64(260)), 280: ([280, np.int64(268)], np.int64(272), np.int64(276)), 296: ([296, np.int64(284)], np.int64(288), np.int64(292)), 312: ([312, np.int64(300)], np.int64(304), np.int64(308))}
+E between weights [264, np.int64(252), 280, np.int64(268), 296, np.int64(284), 312, np.int64(300)]
+[[-1.    -0.     1.     0.     0.667 -0.333  0.667 -0.333]
+ [-0.    -1.     0.     1.    -0.333  0.667 -0.333  0.667]
+ [ 1.     0.    -1.    -0.     0.667 -0.333  0.667 -0.333]
+ [ 0.     1.    -0.    -1.    -0.333  0.667 -0.333  0.667]
+ [ 0.667 -0.333  0.667 -0.333 -1.    -0.     1.     0.   ]
+ [-0.333  0.667 -0.333  0.667 -0.    -1.     0.     1.   ]
+ [ 0.667 -0.333  0.667 -0.333  1.     0.    -1.    -0.   ]
+ [-0.333  0.667 -0.333  0.667  0.     1.    -0.    -1.   ]]
+p.p / 2 (force exchange):
+[[ 1.     0.     1.     0.     0.667 -0.333  0.667 -0.333]
+ [ 0.     1.     0.     1.    -0.333  0.667 -0.333  0.667]
+ [ 1.     0.     1.     0.     0.667 -0.333  0.667 -0.333]
+ [ 0.     1.     0.     1.    -0.333  0.667 -0.333  0.667]
+ [ 0.667 -0.333  0.667 -0.333  1.     0.     1.     0.   ]
+ [-0.333  0.667 -0.333  0.667  0.     1.     0.     1.   ]
+ [ 0.667 -0.333  0.667 -0.333  1.     0.     1.     0.   ]
+ [-0.333  0.667 -0.333  0.667  0.     1.     0.     1.   ]]
+264 other weights, same doublet or same eight: -0.5 -0.5
+280 other weights, same doublet or same eight: -0.5 -0.5
+296 other weights, same doublet or same eight: -0.5 -0.5
+312 other weights, same doublet or same eight: -0.5 -0.5
+
+$ build_own_control.py
+control K = p.p/2+F2 [28, 31] 2.1684100681707008e-08
+self 46 -1.000000005
+self 679 -1.0000000050000002
+self 99 -1.0000000050000002
+self 1 -1.000000005
+root neighbours [-0.5000000025, -0.5000000025, -0.5000000025]
+background [0.707+0.j 0.707+0.j 0.   +0.j 0.   +0.j]
+amplitude - D diagonal
+[[-0.+0.j -0.+0.j -0.+0.j -0.+0.j]
+ [-0.+0.j -0.+0.j -0.+0.j -0.+0.j]
+ [-0.+0.j -0.+0.j -0.+0.j  0.-0.j]
+ [-0.+0.j -0.+0.j  0.+0.j -0.+0.j]]
+background [0.707+0.j    0.   +0.707j 0.   +0.j    0.   +0.j   ]
+amplitude - D diagonal
+[[-0.+0.j  0.+0.j -0.+0.j -0.+0.j]
+ [-0.-0.j -0.+0.j -0.+0.j -0.+0.j]
+ [-0.+0.j -0.+0.j -0.+0.j  0.-0.j]
+ [-0.+0.j -0.+0.j  0.+0.j -0.+0.j]]
+background [0.707+0.j 0.   +0.j 0.707+0.j 0.   +0.j]
+amplitude - D diagonal
+[[-0.+0.j -0.-0.j -0.+0.j -0.+0.j]
+ [-0.+0.j -0.+0.j  0.-0.j -0.+0.j]
+ [-0.+0.j  0.+0.j -0.+0.j  0.-0.j]
+ [-0.-0.j -0.-0.j  0.+0.j -0.+0.j]]
+background [0.5+0.j 0.5+0.j 0.5+0.j 0.5+0.j]
+amplitude - D diagonal
+[[-0.+0.j -0.-0.j -0.+0.j -0.+0.j]
+ [-0.+0.j -0.+0.j -0.-0.j -0.+0.j]
+ [-0.-0.j -0.+0.j -0.+0.j -0.-0.j]
+ [-0.-0.j -0.-0.j -0.+0.j -0.+0.j]]
+
+$ build_own.py left
+six | rank 5 of 10 | discrete rule of orders [] 33
+N30 | rank 10 of 10 | discrete rule of orders [3] 33
+four 595 644 679 687 | rank 3 of 10 | discrete rule of orders [] 33
+
+$ build_own.py brakes 9 6
+order 4 | products of zero charge 1714 | allowed by the right labels 1462
+order 5 | products of zero charge 2386 | allowed by the right labels 2105
+order 6 | products of zero charge 61794 | allowed by the right labels 58873
+minimal sets 1518 branches left 14 3 s
+first brake by order (0: none up to 6) {4: 1493, 0: 4, 5: 4, 6: 17}
+  slope -0.0123 (635, 644, 677, 679) | brake order, products, a = root of sum a^2, energy won: None
+  slope -0.0123 (624, 644, 677, 679) | brake order, products, a = root of sum a^2, energy won: None
+  slope -0.0148 (553, 556, 562, 644, 677, 679) | brake order, products, a = root of sum a^2, energy won: None
+  slope -0.009 (556, 562, 595, 644, 677, 699) | brake order, products, a = root of sum a^2, energy won: None
+  slope -0.0113 (456, 562, 589, 595, 603, 677, 679) | brake order, products, a = root of sum a^2, energy won: (6, 3, 1.193, 0.01282)
+  slope -0.0113 (456, 562, 589, 590, 595, 677, 679) | brake order, products, a = root of sum a^2, energy won: (6, 3, 1.193, 0.01281)
+  slope -0.0113 (456, 562, 595, 602, 603, 677, 679) | brake order, products, a = root of sum a^2, energy won: (6, 3, 1.193, 0.01281)
+  slope -0.0113 (456, 562, 590, 595, 602, 677, 679) | brake order, products, a = root of sum a^2, energy won: (6, 3, 1.193, 0.01281)
+  slope -0.0153 (556, 562, 595, 603, 644, 647, 677, 679) | brake order, products, a = root of sum a^2, energy won: (4, 1, 1.116, 0.01274)
+  slope -0.0153 (556, 562, 590, 595, 644, 647, 677, 679) | brake order, products, a = root of sum a^2, energy won: (4, 1, 1.116, 0.01274)
+  slope -0.015 (456, 562, 567, 589, 595, 679) | brake order, products, a = root of sum a^2, energy won: (6, 3, 1.01, 0.01227)
+  slope -0.015 (456, 562, 567, 595, 602, 679) | brake order, products, a = root of sum a^2, energy won: (6, 3, 1.01, 0.01226)
+  slope -0.0277 (456, 562, 589, 595, 644, 647, 677, 679) | brake order, products, a = root of sum a^2, energy won: (4, 3, 0.737, 0.01001)
+  slope -0.0277 (456, 562, 595, 602, 644, 647, 677, 679) | brake order, products, a = root of sum a^2, energy won: (4, 3, 0.736, 0.01001)
+
+$ build_own.py rule 9
+string 9 scalars without hand, highest weights {(0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1): 4, (0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0): 4}
+K below -0.707: 12 of 992 | least: [(-1.239, 264, 584, -0.018), (-1.239, 280, 597, -0.018), (-1.239, 704, 584, -0.018), (-1.239, 720, 597, -0.018), (-1.104, 264, 51, -0.0209), (-1.104, 280, 25, -0.0208), (-1.104, 704, 51, -0.0209), (-1.104, 720, 25, -0.0208)]
+
+$ build_own.py rule 10
+string 10 scalars without hand, highest weights {(0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1): 4, (0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0): 4}
+K below -0.707: 8 of 992 | least: [(-1.242, 306, 24, -0.0565), (-1.242, 322, 52, -0.0565), (-1.242, 712, 24, -0.0565), (-1.242, 728, 52, -0.0565), (-1.113, 274, 25, -0.0565), (-1.113, 290, 53, -0.0565), (-1.113, 744, 25, -0.0565), (-1.113, 760, 53, -0.0565)]
+

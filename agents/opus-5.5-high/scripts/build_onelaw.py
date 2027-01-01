@@ -38,7 +38,7 @@ def glue():
         parts = []
         for i, c in enumerate(w):
             x = np.zeros(0)
-            for top in range(1, 5):
+            for _ in range(1):
                 v = B.short(B.TYPES[i], c, np.zeros(B.OFF[i + 1] - B.OFF[i]))
                 if len(v):
                     x = v[np.argmin((v * v).sum(1))]
@@ -56,7 +56,7 @@ def gen(k, name):
     print(f"{k}:0 {name} | Q^2, C^2, (Q+C)^2, (N/2)^2", [round(float(v @ v), 4) for v in (q, c, q + c, h)], "| products Q.C, (Q+C).N/2", round(float(q @ c), 4), round(float((q + c) @ h), 4))
     R = np.vstack([B.B.R if B.B.R.shape[1] == 33 else B.B.R.T, glue()])
     for nm, v in (("Q + C", q + c), ("N/2", h), ("Q + C + N/2", q + c + h)):
-        f = lambda X: round(float((X @ v + 1e-7) % 1), 4)
+        f = lambda X, v=v: round(float((X @ v + 1e-7) % 1), 4)
         print("   ", nm, "| on roots and classes of the lattice", dict(C(f(y) for y in R)), "| V, W, d, T:", f(M.v), f(M.W), f(D), f(T))
 
 
@@ -82,8 +82,8 @@ def single(A):
 
 
 def family(x, P):
-    lab = np.round(2 * P.p.g * -x.out["f"][0] @ P.p.S.T).astype(int)
-    return {q: int(sum(w * (lab == w * 2 * np.array(B.KIND[q])).all(1).sum() for w in (1, -1))) for q in "QudLe"}
+    lab = np.round(36 * P.p.g * -x.out["f"][0] @ P.p.S.T).astype(int)
+    return {q: int(sum(w * (lab == w * 36 * np.array(B.KIND[q])).all(1).sum() for w in (1, -1))) for q in "QudLe"}
 
 
 def four(k, name):

@@ -1,5 +1,5 @@
 # ruff: noqa: E501, E731, E741, N803, N806
-"""build-quiet: a string with a turn of order three, where the sector of the division never has a massless scalar (report build-quiet.md)
+"""build-nofall: a string with a turn of order three, where the sector of the division never has a massless scalar (report build-nofall.md)
 
 Left lattice L = vectors of the Niemeier lattice A7^2 D5^2 orthogonal to an A2 (inside the second A7, or inside the second D5); right lattice E6, turned by 1/3 in its three planes.
 Division: h = (-1)^F e(p.z), z = the weight of class 4 of the first SU(8) (norm 2): no root is cut, and z is also the lock of the half charges.

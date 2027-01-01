@@ -1,300 +1,171 @@
-**Qué se ha construido:** dos salidas a la caída clásica. Una cuerda guardada, **10:19**, cuya energía clásica no baja, a cuarto orden, en ninguna dirección examinada. Y una clase nueva hecha a mano, con giro de orden tres, *sin ningún escalar sin masa de la división*.
-**Qué cambia:** propongo **10:19** como cuerda base en vez de 9:0 y de 11:0. Tiene tres familias, k_Y = 5/3, sus fuerzas se pueden juntar, y el único campo de color claramente negativo es el que rompe la fuerza de la derecha. *D21 no se asigna:* falta su vacío, y hay medias cargas que notan la fuerza débil.
-**Nuevo y comprobación:** nuevo, el recuento por sectores, las cuatro cuerdas que pasan, la búsqueda cerrada y la construcción «candado = división». Comprobación: que el orden tres no deja escalares de la división (nosusy-cubic) y las masas de un lazo (reglas de build-choose y de nosusy-htypes).
+> **AVISO (integración 109).** *El punto guardado de M68 no es un vacío.* Las frases de este informe que lo dan por bueno caen con [build-sixthree](build-sixthree.md). Ver las dos correcciones de abajo.
 
-# build-quiet: una cuerda sin supercompañeras cuya energía de árbol no caiga
+**Qué se ha construido:** M68, una cuerda de tres familias con las dos uniones y el top de la regla, y un vacío suyo con D = 0 y F = 0 (términos de hasta cinco campos) en el que solo quedan nuestras fuerzas y una SU(3) oculta.
+**Qué elección cambia:** la fuerza oculta conviene obtenerla *rompiendo una SU(6)*, no buscándola ya limpia. Pero M68 no sustituye a M65: dos de sus tripletes ocultos quedan demasiado ligeros y el freno no se puede aplicar.
+**Qué es nuevo y qué es comprobación:** nuevos aquí, los dos filtros sobre 468 cuerdas, la rebaja que se vuelve empujón al romper la SU(6), y el método que resuelve D y F a la vez con todos los campos. Comprobación: los 25 contenidos de dos operaciones salen idénticos con el programa nuevo.
+**Elegido y calculado:** elegidos, la tercera operación, la cuerda, la paridad, el top y el mínimo de 0,05 para cada unión. Calculados, qué campos se apagan, qué fuerzas quedan, el orden de la constante y las masas. *No* calculados, los coeficientes de los acoplos: puestos entre 0,7 y 1,4.
 
-Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18446 a R18449 y R18460 a R18469, solo propuestas. Un autor, sin lector. *La sección A se escribió y se subió antes de contar (ad4c72d0) y no se ha tocado; sus correcciones están en el apartado 1.* Datos: `data/build_quiet.txt`. Código: `scripts/build_quiet.py` y `scripts/build_quiet3.py`.
+> **Corrección (31 de diciembre, en la pasada `build-sixthree`): el punto guardado de M68 NO es un vacío.** La SU(6) oculta no tiene ocho parejas 6 + 6̄: tiene dos 15, dos 6 y seis 6̄. Los acoplos 15 · 6̄ · 6̄ llevan un signo menos que este programa no ponía. Con los signos buenos no aparece ninguna solución con valores por debajo de 1 en esa combinación de paridad y top. Caen los apartados 4 y 5, los pasos 6 y 7 de la página y R17566, R17567, R17568 y R17570. Siguen en pie las cuentas de los apartados 2 y 3, salvo «8 parejas 6 + 6̄», que debe leerse «índice total 8». El programa corregido es `build_sixthree.py`.
+>
+> **Segunda corrección (mismo día).** El primer filtro sumaba dos veces: contaba las parejas que se tragan los bosones además de las que ya tenían masa. Con una SU(6) rota a SU(3), cada 15 deja un triplete propio que nadie se traga, y su masa necesita al menos seis valores. Por eso *no es cierto* que en las 66 hijas de M65 con SU(6) «toda la materia oculta pueda pesar con uno o dos valores»: siempre quedan dos tripletes. Cae esa parte de R17563 y las filas «dentro de SU(6)» de R17562. Las filas con SU(4), tampoco repasadas, quedan en duda. Falta también un tercer punto, sin efecto en las listas: los valores de las uniones no llevaban atados sus signos relativos, y con dos uniones de color encendidas a la vez el color se rompía. Todo está rehecho en [build-sixthree](build-sixthree.md).
 
-## Para el propietario
+# build-quiet: una cuerda cuya fuerza oculta no lleve materia ligera
 
-**Paso 1. El problema.** Para quitar las supercompañeras dividimos la cuerda por un signo. La división trae escalares nuevos. En 9:0 esos escalares hunden la energía *clásica*, y la cuerda cae lejos de nuestro mundo.
+Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17559 a R17576, solo propuestas. Un autor, un programa, sin lector. Programa: [build_quiet.py](../scripts/build_quiet.py). Salida: [build_quiet.txt](../data/build_quiet.txt). Punto: [build_quiet_point.json](../data/build_quiet_point.json). Listas: `data/build_quiet_hits_*.json`, `build_quiet_filter_*.json` y `build_quiet_types.json`.
 
-**Paso 2. La idea, a mano.** Si la división no trae ningún escalar sin masa, los demás conservan la energía de la cuerda madre, que nunca es negativa. Se sostiene, con un límite: vale para campos menores que la escala de la cuerda.
+## 1. Una página
 
-**Paso 3. Dónde nacen esos escalares.** La cuerda gira sus direcciones ocultas. Con un giro de orden seis hay sectores 0, 1, 2, 3, 4 y 5:
+**Paso 1. Qué fuerza oculta conviene.** El freno necesita una fuerza oculta que empuje al dilatón con la intensidad justa cuando 1/α = 20. Una SU(2) empuja muy poco. Una SU(3) sin materia da un gravitino de 9 × 10⁸ GeV, y una SU(4), de 10¹¹ GeV. Las dos sirven.
 
-- sectores 0, 2 y 4: la división trae solo fermiones;
-- sectores 1, 3 y 5: trae también escalares.
+**Paso 2. La materia oculta rebaja el empujón.** Cada pareja de partículas ocultas con masa pequeña resta fuerza. Una SU(3) admite muy poca rebaja, unos dos valores de 0,37. Una SU(4) admite unos siete.
 
-Las 444 cuerdas guardadas son de orden seis, y todas los tienen. **Un giro de orden tres solo usa 0, 2 y 4, y nunca los tiene.**
+**Paso 3. Romper una fuerza grande hace lo contrario.** Si la SU(3) sale de romper una SU(6), los bosones que se vuelven pesados *aumentan* el empujón, y además se tragan tres parejas de tripletes. Queda menos materia oculta y más fuerza.
 
-**Paso 4. Primera salida: escalares que no hunden nada.** Tenerlos no obliga a caer. He pasado la prueba a las 26 cuerdas con candado y fuerza de la derecha que faltaban. **Pasan cuatro: 8:20, 9:18, 10:19 y 15:1.** De las 21 que miró build-choose no pasaba ninguna.
+**Paso 4. Los dos filtros.** Había 468 cuerdas con la tercera operación, ya hechas.
 
-**Paso 5. Por qué 10:19.** De las cuatro, es la que mejor trata el color:
+| | Hijas de M65 | Hijas de la hermana |
+|---|---:|---:|
+| Con tres familias y las dos uniones | 354 | 114 |
+| Toda la materia oculta puede pesar con uno o dos valores | 66 | 6 |
+| Además, valores obligados por debajo de 0,4 | 63 | 6 |
 
-| En 10:19 | empujón de un lazo | ¿bueno? |
+Las 69 cumplen también el límite de rebaja del paso 2. Con solo dos operaciones, únicamente la SU(4) de M65 y la de su gemela lo cumplen, y ya las conocíamos.
+
+**Paso 5. La elegida, M68.** Entre las que conservan la paridad del protón, las dos uniones y el top, es la que menos rebaja con los valores obligados más bajos.
+
+**Paso 6. Su vacío.** Con todos los campos en juego, D = 0 y F = 0 se cumplen a la vez. Las ecuaciones apagan 3 de 34 campos. Quedan las dos uniones, el top y *ninguna fuerza de más*. El valor mayor es 0,53 en unidades de la cuerda.
+
+**Paso 7. El primer fallo.** Al apagarse esos tres campos, dos de los cinco tripletes ocultos pierden su masa corta. Pesan unos 10¹¹ y 3 × 10¹² GeV, y la fuerza oculta actúa a 3 × 10¹³ GeV. *Hay materia más ligera que la propia fuerza*, así que la fórmula del freno no vale.
+
+**Veredicto.** El filtro «puede pesar» no basta. Hay que preguntar si pesa *en el vacío*. Ahora hay un método que lo contesta en segundos.
+
+## 2. Qué fuerza y cuánta rebaja (a mano)
+
+La constante del freno es W₀ = −(1 + 2as) · P · e^(−as), con a·s = πx/C y x = 1/α. C vale N para SU(N). P es la rebaja. Con x = 20:
+
+| Grupo oculto | Gravitino con P = 1 (GeV) | Valores de 0,37 que admite P, para 10¹² / 10¹⁰ / 10⁸ GeV |
 |---|---:|---|
-| un (4,1,2), que rompe la fuerza de la derecha | −0,031 | sí, hace falta |
-| sextetos de color | +0,011 a +0,042 | sí |
-| los demás campos de color | entre 0 y +0,025 | sí, uno justo en cero |
-| cuatro Higgs | −0,042 y −0,010 | demasiados, y demasiado fuerte |
+| SU(2) | 4 × 10⁴ | ninguno: hace falta P mayor que 1 |
+| SU(3) | 9 × 10⁸ | −7,0 / −2,4 / 2,2 |
+| SU(4) | 1 × 10¹¹ | −2,0 / 2,6 / 7,2 |
+| SU(5) | 2 × 10¹² | 0,9 / 5,5 / 10,2 |
+| SU(6), SO(8) | 2 × 10¹³ | 2,8 / 7,4 / 12,1 |
+| SO(10) | 2 × 10¹⁴ | 5,2 / 9,8 / 14,4 |
+| E6 | 2 × 10¹⁵ | 7,4 / 12,0 / 16,6 |
 
-Además hay dos parejas de quarks de más. Con ellas las tres fuerzas se juntan: 1 ÷ α = 20. *Es «cabe», no «sale»: elijo las masas de las parejas.*
+Un número negativo pide P mayor que 1. *Heuristic: factores de orden uno puestos a 1.*
 
-**Paso 6. El precio de 10:19.** Hay partículas con media carga que notan la fuerza débil. SU(8) las esconde a todas, pero al confinar podría romper la fuerza débil antes de tiempo. Por eso no estaba entre las elegidas. *Hay una cura posible:* un campo 28 de SU(8) les daría masa sin tocar la fuerza débil.
+**Cómo se calcula P.** Al bajar de la fuerza grande a la pequeña,
 
-**Paso 7. Segunda salida: una cuerda nueva de orden tres.** El candado dice: media carga, número impar de ochos. Eso ya es un signo para cada estado. Uso *ese mismo signo* para quitar las supercompañeras, y ninguna fuerza se rompe al hacerlo. En una sola red hay 984 giros de orden tres; 54 dan tres familias, con tres contenidos, Q1, Q2 y Q3. Ninguno es todavía nuestro mundo:
+  **P = (producto de las masas de la materia ÷ producto de los cuadrados de las masas de los bosones rotos)^(1/C).**
 
-- *Q1:* su caída, de un lazo, empieza sin tocar ninguna de nuestras fuerzas. Pero estas no se juntan: falta 6,1.
-- *Q2:* las fuerzas cuadran, pero la fuerza débil se rompe a la escala de la cuerda.
-- *Q3:* cae con el color.
+- Una pareja de tripletes con masa de un valor u aporta u.
+- Romper SU(6) → SU(3) quita 6 − 3 = 3 unidades y aporta u⁻⁶.
+- La regla es *literature* (empalme de escalas, hep-th/9509066, citado de memoria y no reabierto). Aplicarla aquí es *heuristic*.
 
-**Paso 8. Qué decisión permite tomar.** Pasar el taller de 11:0 a 10:19 y seguir su propio descenso. Guardar la clase de orden tres como reserva: su condición es más fuerte, pero sus cuerdas están menos hechas.
+**Ejemplo, M68.** Su SU(6) tiene 8 parejas 6 + 6̄. Tres se las comen los bosones y quedan 5. Si las cinco pesaran un valor, P = (u⁵ ÷ u⁶)^(1/3) = u^(−1/3). La materia no costaría nada.
 
-## 1. Correcciones a la sección A
+**Qué quita materia por estructura.** La tercera operación, con el desplazamiento oculto y la traslación, baja las parejas de la SU(6) de 18 a 12, 8 o 3.
 
-- **A3** decía que los sectores 1, 2 y 3 pueden traer escalares. El 2 no: solo los impares. `numerical`, lista de estados derechos sin masa
-- **A4** esperaba que las cuerdas con familias nacidas en la división tuvieran también escalares suyos. **Falso:** en Q1, Q2 y Q3 todas las familias nacen en la división y no hay ningún escalar.
-- **A4** temía un choque con el candado. No lo hay con orden tres. Con orden seis sí, de hecho: ninguna de las 164 con candado está libre.
-- **A5** esperaba algunas de las 444 sin escalares de la división. Hay cero.
+## 3. Los dos filtros (cuentas, sin vacíos)
 
-## 2. El filtro de las cuerdas guardadas (`numerical`; `build_quiet.py right, count, who, flipped`)
+**Con dos operaciones, 25 contenidos.** Ninguno de los de un solo top pasa, salvo M65 y su gemela (contenido 24).
 
-| Paso | quedan |
-|---|---:|
-| cuerdas limpias de tres familias | 444 |
-| **sin escalares sin masa de la división** | **0** |
-| con candado | 164 |
-| con candado y fuerza de la derecha | 68 |
-| de ellas, medias cargas ciegas al color y a la débil | 16 |
-| ninguno de sus escalares de la división con color ni fuerza débil | 0 de 16 |
-| volteadas de build-onesix sin escalares de la división | 0 de 13 |
-
-- Mínimo de escalares reales de la división: 16, en seis cuerdas. Dos tienen candado (0:1 y 0:5), pero no fuerza de la derecha entera.
-- En 11 de las 13 volteadas esos escalares son solo ochos, sin SU(5).
-- **Condición débil.** build-choose (853d67b8) corrigió mi regla: el umbral es −√(2q), con q el cuarto orden propio del escalar. El −0,71 solo vale para un (2;8). Uso su regla y su código, sin cambios.
-
-**Las 34 cuerdas con candado y fuerza de la derecha** (68 en parejas espejo), `build_quiet.py bound`. Busco la menor suma de K · φ² entre neutros con D = 0 y sin dos campos de un mismo producto de tres. Es un programa entero, cerrado: valor y cota coinciden.
-
-| | cuerdas |
-|---|---:|
-| ya miradas por build-choose, ninguna pasa | 8 |
-| miradas aquí | 26 |
-| ninguna dirección plana baja | 6, más 1:8 y 15:13 sin decidir |
-| y además ninguna pareja cae sola | **4: 8:20, 9:18, 10:19, 15:1** |
-
-- Las otras dos de las seis son 11:6 (4 parejas caen) y 14:1 (24 parejas). En 1:8 no existe ninguna dirección plana, pero caen parejas. En 15:13 el programa no da solución para ocho multipletes, y otros tienen K = −1,24.
-- **15:1 pasa también sin usar F:** basta D = 0. Es la más segura en esto.
-- *Hueco:* en las otras tres no cubro direcciones donde dos productos de F se cancelan entre sí.
-- En siete de las 26 (1:7, 2:2, 4:18, 4:19, 5:8, 6:10 y 7:2) el recuento es el de `build_choose.py fall`, con búsqueda a veces cortada. Como encuentra caídas, el «no pasa» es firme. En 8:20, 10:19 y 9:18 su búsqueda no cerraba, y por eso hice la mía.
-
-**Lectura cambiada de 9:0.** Probé a llamar «débil» a la otra SU(2). Entonces los escalares de la división no tocan la fuerza débil. *No la salva:* con los neutros y los campos que romperían la derecha sueltos, el color se rompe, también con la división apagada. `numerical`, cuarto orden, con tope puesto a mano
-
-## 3. 10:19 (`numerical`; `build_quiet.py ours`, `build_choose.py order`)
-
-- **Grupo:** SU(4) × SU(2) × SU(2) × SU(8), con tres SU(2) más y U(1). k_Y = 5/3. 508 fermiones y 636 escalares reales; 36 multipletes de escalares de la división.
-- **Familias:** tres netas de Q, u, d, L y e. Parejas de más, sin ochos: 9 d, 8 L, 2 Q, 2 u, 2 e y 1 (3,2) con 6Y = 5.
-- **Fuerzas:** fallo 0,0 sin usar las parejas con ochos, 1 ÷ α = 20,4. Trabajan 2 parejas Q, 2,8 de d y 0,6 de (3,2)₅. Masas elegidas: tres tipos. Condiciones: dos. Reproducido: nada. Supone rota la fuerza de la derecha a la escala de la cuerda.
-- **Top:** once Higgs con un producto Q u de primer orden, cada uno con un solo quark pesado.
-- **Escalares,** en g² M_s², con la regla de contar de build-choose. *La regla acierta el signo en 310 de 353 grupos y en 68 de 74 de color; los valores pequeños no son seguros.*
-
-| multiplete | masa² | carga anómala |
-|---|---:|---:|
-| (1,2,2), dos | −0,042 | −8 |
-| **(4,1,2)** | **−0,031** | −8 |
-| (1,2,2) de la división, dos | −0,010 | ∓8 |
-| (4,2,1) | −0,000 | −8 |
-| (4̄,2,1) | 0,000 y +0,006 | +8 y −8 |
-| (4̄,1,2), dos | +0,025 | +16 |
-| (6,1,1), corrientes | +0,011 y +0,023 | 0 y +8 |
-| (6,1,1), de la división, cuatro | +0,042 | −8 |
-| 28 de SU(8) | +0,041 | +16 |
-
-- **Dos roturas de carga distinta,** lo que pedía build-sister: (4,1,2) con −8 y (4̄,1,2) con +16. *Solo la primera es negativa.*
-- **Sobra una familia escalar de color,** no tres como en 9:0, 10:0 y 11:0.
-- **Su propia caída,** a un lazo: dos neutros iguales, −0,017 de media. No he buscado su freno ni qué enciende después.
-- **Medias cargas.** Los ochos de mano izquierda son cuatro (1,2,1;8) y dos (1,1,2;8̄), más un 28̄. Los cuatro dobletes débiles no tienen pareja de carga opuesta, solo entre ellos: (2;8) (2;8) contiene un singlete débil que es un 28. Encender ese 28 rompe SU(8) a Sp(8) y conserva «par o impar». `symbolic` la cuenta de grupos; `conjecture` que ese producto exista y que el 28 se encienda
-
-| | 8:20 | 9:18 | **10:19** | 15:1 |
-|---|---|---|---|---|
-| color más negativo que no rompe la derecha | (4,2,1) −0,076 | (4̄,2,1) −0,020 | (4,2,1) −0,000 | (6,1,1) −0,013 |
-| fuerzas sin ochos | 0,0; 1 ÷ α = 5 | 0,0; 20 | 0,0; 20 | 0,0; 5 |
-| Higgs más negativo | −0,099 | −0,042 | −0,042 | −0,127 |
-
-*1 ÷ α = 5 es acoplo fuerte: ahí un lazo no es fiable.*
-
-## 4. La construcción de orden tres (`build_quiet3.py`)
-
-Tabla de lo que sale:
-
-| | Q1 | Q2 | Q3 |
-|---|---|---|---|
-| fuerzas no abelianas | SU(3) SU(5) SU(5) SU(8) | SU(2) SU(5) SU(4) SU(4) SU(8) | SU(2)² SU(3) SU(4)² SU(8) |
-| color en / débil en | SU(5) / SU(5) | SU(5) / SU(2) | SU(4) / SU(3) |
-| tres familias, k_Y = 5/3, candado | sí | sí | sí |
-| fallo de las fuerzas con masas libres | **6,1** | 0,0 | 0,0 |
-| peor caída a un lazo, en g² M_s² ÷ (96π²) | −7,5 | −21,5 | −66 |
-| qué rompe esa caída | nada nuestro | solo la débil | color y débil |
-
-**Lo que se impone.**
-
-1. Cuatro dimensiones, seis coordenadas compactas en la red E₆, y un giro de 1/3 en sus tres planos.
-2. Lado izquierdo: la red de Niemeier A₇² D₅², quitándole una SU(3). Hay dos maneras: de la segunda SU(8) o de una SO(10). *La elegí porque trae una SU(8) entera, y el candado la pide para k_Y = 5/3* (nosusy-confine).
-3. División: signo de fermión por e(p · z), con z el peso de clase 4 de esa SU(8), z² = 2.
-4. Un desplazamiento v de orden tres que no toca esa SU(8). Aquí sí recorro todas las clases, 345 + 639.
-
-**Lo que se deduce.**
-
-- **Ninguna fuerza se rompe con la división**, porque z tiene producto entero con todas las raíces. `symbolic`
-- **Todas las compañeras de las fuerzas se van**, por lo mismo. `symbolic`
-- **No hay taquión.** Haría falta un vector de longitud² 1 o 0 en la red movida por z, y no hay ninguno; en los sectores girados lo impide el lado derecho. `numerical` lo primero, `literature` interna (R9060 a R9071) lo segundo
-- **No hay escalares sin masa de la división**, para ningún v. `symbolic`
-- **La hipercarga.** El bosón de gauge que une color y débil en SU(5) se llama w. Aquí w es un vector de la red movida por z: se pierde como fuerza y queda como *fermión* de la división. Por eso w y z miden lo mismo salvo enteros: *media carga si y solo si impar en ochos*, para todos los estados, pesados incluidos. `symbolic`
-- k_Y = 5/3: la dirección de la hipercarga tiene longitud² 5/6. `numerical`, en las tres
-
-**Controles.** Anomalías: en 18 giros de los 345, SU(N)³ da cero y tr q³ = (1/12)(q · q)(T · q), con resto menor que 10⁻⁵. La energía D² es la misma antes y después de una rotación finita, y su derivada coincide con diferencias. `numerical`
-
-**Por qué tres.** Cada estado girado sale por triplicado, por los tres puntos que el giro deja fijos en la red de momentos. El número neto sin ese tres es 1. *El tres de las familias es aquí el tres del giro*; que el otro factor valga 1 lo elijo yo: pasa en 54 de 984.
-
-## 5. Contenido de Q1, Q2 y Q3 (`content`, `forces`)
-
-Fermiones de mano izquierda. Las familias, con sus parejas de más, nacen todas en la división; los ochos, todos en la parte corriente.
-
-| | Q1 | Q2 | Q3 |
-|---|---:|---:|---:|
-| fermiones / escalares complejos | 696 / 498 | 552 / 498 | 696 / 414 |
-| parejas d de más | 21 | 15 | 22 |
-| parejas L de más | 20 | 23 | 16 |
-| parejas Q / u / e de más | 0 / 0 / 0 | 0 / 3 / 3 | 3 / 0 / 0 |
-| parejas (3,2) con 6Y = 5 | 1 | 1 | 1 |
-| dobletes débiles con ochos, Y = 0 | 0 | 24 | 24 |
-| singletes con ochos, carga ±1/2 | 48 + 48 | 24 + 24 | 48 + 48 |
-| top de primer orden | no | no | sí, uno |
-| down o leptón de primer orden | leptón | los dos | down |
-
-- **Ochos ciegos** (sin color ni fuerza débil) solo en Q1. En Q2 y Q3 hay 24 dobletes con ochos, que notarían la fuerza débil al confinar SU(8). *Con SU(8) en la fase de confinamiento, no sé si rompen la débil.* `conjecture`
-- **Con todos los neutros encendidos y D = 0** queda en los tres SU(3) × SU(2) × U(1)_Y, sin ninguna U(1) de más. En Q1 uno de esos campos es un 28 y rompe SU(8); en Q2 y Q3 SU(8) queda entera. `numerical`, por cargas
-- Entonces las parejas de más *pueden* tener masa: están en la misma mitad y ninguna carga lo prohíbe. No he calculado esas masas. `heuristic`
-- **Familias de escalares con color que sobran:** tres, también aquí. En la cuenta neta de Q1 los escalares son tres anti-familias, sin pareja por cargas. Tienen masa de un lazo.
-
-**Fuerzas** (`numerical`, un lazo, M_s = 3 · 10¹⁷ GeV, cada pareja con masa libre entre 1 TeV y M_s). Sin parejas, 1 ÷ α vale 35,7; 47,6; 48,3.
-
-- *Q1 falla por 6,1.* Una pareja d con una L forman un grupo completo y no cambian la diferencia. No hay parejas Q ni dobletes con Y = 0, que son las que ayudan.
-- *Q2 pasa con 0,0 y 1 ÷ α = 27*, gracias a los 24 dobletes con ochos. *Q3 pasa con 0,0 y 1 ÷ α = 11.*
-- Dos tipos de masa elegidos bastan, y hay dos condiciones: **es «cabe», no «sale»**. Elegidos 2, reproducidos 0.
-
-## 6. Masas de un lazo y caídas de Q1, Q2 y Q3 (`slopes`, `true`, `first`, `only`, `fall`)
-
-Unidades: g² M_s² ÷ (96π²). *Para pasar a M_s², dividir por 947 y multiplicar por g².* Son los recuentos exactos de nosusy-htypes con los coeficientes de higgs-zero, más la parte anómala. Las claves de ese recuento cubren todos los escalares de las tres cuerdas. *El encargo ofrecía la regla de signos de build-choose; en esta clase existe esta, que da también el tamaño.* No he integrado ninguna masa aparte.
-
-| Escalares más negativos | sin parte anómala | con ella |
-|---|---:|---:|
-| Q1: (5) de cada SU(5) | −38,3 | −14,3 |
-| Q1: (10̄) de cada SU(5) | −20,3 | −9,6 |
-| Q1: 28 de SU(8) | −35,4 | −6,1 |
-| Q2: (2;4) | −44,0 | −64,0 |
-| Q2: (2;6) | −27,9 | −41,2 |
-| Q2: (10) de SU(5) | −31,7 | −5,0 |
-| Q3: (2;3) | −109,3 | −142,6 |
-
-**Direcciones con D = 0.** La condición con todos los generadores es más fuerte que la de las cargas que conmutan. En Q1 la segunda da −9,8 y la primera −7,5. `numerical`, seis arranques con el mismo fondo
-
-- **Q1.** Nueve campos neutros con el mismo tamaño: un 10̄ y dos 5 de cada SU(5), dos tripletes de SU(3) y un singlete. Queda SU(3)_color × SU(3) × SU(2) × SU(8) y U(1); la débil está dentro de la segunda SU(3). Cada clase de campos por separado sube (+20 a +54).
-- **Q1, más abajo.** Con un tope a mano de φ = 0,3 M_s y todo suelto menos los campos con ochos, el color *sí* se rompe: quedan nueve generadores. *Así que Q1 solo empieza bien.* Usé una copia por clase; no es el fondo verdadero.
-- **Q2.** Sin los multipletes con doblete débil, toda dirección sube, +25 o más. La que baja es (2;6) (2;6) por un singlete. Quitando solo ese (2;6), el mínimo es −0,55.
-- **Q2, campos neutros solos.** Se para sin tope: un campo del 10, con φ = 0,07 M_s. Deja el color, la débil y la hipercarga. En ese punto un triplete de color del mismo 10 sigue en −5,0 y los dobletes en −66. *El color falla por poco; la débil, por mucho.*
-- **Frenos.** La de Q2 cabe en una sola línea de letras, así que es plana a todo orden de árbol (R9463): no hay freno. En Q1 hacen falta dos copias en dos clases y la regla de las letras deja un producto de orden nueve para algunas copias; para otras no. *No cuento con él.* `heuristic`
-
-**Precio de la condición.** Sin escalares de la división hay una paridad exacta: un fermión de la división y uno corriente no forman masa a ningún orden. Aquí no estorba, porque las familias están todas en la misma mitad. `symbolic`; ya estaba en nosusy-e6
-
-## 7. Recomendación
-
-1. **Cuerda base nueva: 10:19.** No cae clásicamente donde he podido mirar, sus fuerzas caben, y el color está casi limpio.
-2. **Su punto más débil:** las medias cargas que notan la fuerza débil. Si el 28 no se enciende, SU(8) puede romper la fuerza débil a su propia escala. El segundo punto débil son los cuatro Higgs negativos, común a todas las nuestras.
-3. **Reserva: la clase de orden tres.** Cumple la condición fuerte siempre. Sus tres primeros contenidos no sirven como están.
-
-Frases de las 32 que rompe: la supersimetría en el espacio-tiempo.
-
-## 8. Límites
-
-- **De 10:19 no hay vacío,** ni masas exactas de un lazo, ni reglas entre familias. Lo clásico es a cuarto orden, con neutros y un escalar de la división cada vez.
-- *Comprobación no terminada:* las anomalías de la variante D (SU(3) quitada de una SO(10)) se cortaron por tiempo. En la A están hechas en 18 giros.
-- *Descuido de orden:* unos minutos corrieron dos procesos míos a la vez. No afecta a los números.
-- Una sola red de las 31 de la clase, un solo signo z, y v sin tocar SU(8). *No es una exclusión de nada.*
-- De cada pareja de factores miro una colocación del color y la débil por número de familias. Puede haber otras.
-- Las masas de un lazo son las del punto vacío, y las caídas, a cuarto orden. El fondo no está calculado.
-- «Top de primer orden: no» usa cargas y el número de giros, no el valor del acoplamiento.
-- Sin escalares de la división la energía de árbol no es negativa *cerca del punto vacío*. Los estados pesados de la división pueden volverse ligeros con φ del orden de M_s.
-- La fuerza oculta SU(8) y sus condensados no están calculados.
-
-## 9. Títulos propuestos
-
-- **R18446** (`symbolic`): Tree amplitudes among ordinary scalars of a string divided by a sign are exactly those of the mother string, at every number of legs.
-- **R18447** (`numerical`): For the turn (1,1,2)/6 massless scalars of the division sector appear only in the odd turned sectors.
-- **R18448** (`numerical`): None of the 444 clean three-family strings of build-nolock, nor of the 13 flipped ones, is free of massless division scalars; the least number is 16 real ones.
-- **R18449** (`numerical`): In the 16 strings with half charges blind to colour and weak force, some division scalar always feels the weak force.
-- **R18460** (`numerical`): Of the 34 distinct strings with lock and right-handed force, four (8:20, 9:18, 10:19, 15:1) have no falling pair and no falling D = F = 0 direction at fourth order, cancellations inside F aside.
-- **R18461** (`numerical`): In 15:1 the same holds from D = 0 alone.
-- **R18462** (`numerical`): 10:19 has three families, k_Y = 5/3, two extra Q pairs, and meets unification with free pair masses at 1/alpha = 20.4 without using SU(8) fields.
-- **R18463** (`numerical`): By the sign rule of build-choose the only clearly negative coloured multiplet of 10:19 is the right-handed breaker (4,1,2), -0.031 g^2 M_s^2.
-- **R18464** (`symbolic`): With an order-three turn the sign that locks half charges to SU(8) can be the sign that removes the superpartners; no gauge group is broken and every state obeys the lock.
-- **R18465** (`numerical`): On the lattice A7^2 D5^2 minus A2, 54 of 984 order-three turns give exactly three families with k_Y = 5/3, in three contents without tachyons or massless division scalars.
-- **R18466** (`numerical`): In Q1 the steepest D-flat one-loop slope is -7.5 g^2 M_s^2 / 96 pi^2, along nine equal fields neutral under our forces and SU(8).
-- **R18467** (`numerical`): In Q2 every D-flat direction without weak doublets rises by at least +25; the one that falls, -21.5, holds two weak doublets and a singlet.
-- **R18468** (`numerical`): Q1 misses unification by 6.1 in 1/alpha with free pair masses; Q2 and Q3 fit.
-- **R18469** (`numerical`): Reading 9:0 with its two SU(2) exchanged does not save colour.
-
-## 10. Siguiente paso exacto
-
-1. **Masas exactas de un lazo de 10:19** con `build_loop20.py` (unos 20 minutos). Deciden el signo del (4,2,1) que está en cero y el del (4,1,2).
-2. **Seguir su caída** con neutros, (4,1,2), división y color sueltos, como en build-own: ¿queda SU(3) × SU(2) × U(1)?
-3. **El 28:** ¿existe el producto (1,2,1;8) (1,2,1;8) 28̄, y lo puede encender la cuerda? Si no, 10:19 cae y entra 9:18.
-
-Para la clase de orden tres: la misma construcción en otra red de Niemeier con SU(8) entera.
-
-## 11. Líneas para el mapa
-
-- **10:19 · abierta, propuesta de cuerda base** · sin caída clásica a cuarto orden; fuerzas bien; medias cargas con fuerza débil por curar.
-- 9:18, 8:20 y 15:1 · reserva · tampoco caen; color negativo.
-- Giro de orden tres con «candado = división» · **abierta, clase nueva** · sin escalares de la división; 54 giros con tres familias en la primera red.
-- Q1, SU(3) SU(5)² SU(8) · taller · empieza a caer sin tocar nuestras fuerzas; fuerzas a 6,1.
-- Q2, SU(2) SU(5) SU(4)² SU(8) · taller · fuerzas bien; rompe la débil demasiado arriba.
-- Q3 · apartada · cae con color.
-
-## A. A mano, antes de contar
-
-### A1. El enunciado
-
-La división multiplica cada estado por un signo. Los de signo + y sin girar son los *corrientes*. El sector de la división, d, trae estados nuevos. En todo choque hay una regla: **el número de estados de la división es par.**
-
-1. *Solo corrientes fuera.* En un dibujo de árbol sin lazos, si fuera no hay ninguno de la división, dentro tampoco: cortar una línea interior separa el dibujo en dos, y cada mitad tendría uno solo. **Los estados de la división no aparecen ni como intercambio, sea cual sea su masa.**
-2. Entonces los choques de árbol entre corrientes son *exactamente* los de la cuerda madre, con cualquier número de patas y a cualquier orden en la longitud de la cuerda.
-3. La madre tiene supercompañeras y su energía de árbol es D² + F², nunca negativa.
-
-**Conclusión:** con la división apagada, la energía de árbol no baja nunca, y una dirección plana de la madre sigue plana del todo. `symbolic`. Hipótesis: árbol, cuerda madre con supercompañeras, y estados corrientes solamente.
-
-### A2. Dónde falla la idea tal como está
-
-Quitar los escalares *sin masa* de la división no los quita todos. Quedan los pesados, con masa m₀² = 4N en M_s² y nivel N = 1/6, 1/3, 1/2… Al encender un campo φ,
-
-    masa² = m₀² + g² K φ²
-
-Con K = −1,24 y N = 1/6, se hace cero en φ² = 0,67 ÷ (0,37 · 1,24) = 1,5, o sea φ = 1,2 M_s. **La energía puede caer, pero solo con campos del tamaño de la cuerda.** En 9:0 la caída empieza en 0,24 M_s porque parte de una masa de un lazo.
-
-*Así que la idea no da «no puede caer». Da «no cae cerca del punto vacío»: hay una zona plana de radio del orden de M_s.* Los puntos que usamos, con φ de 0,3 a 0,8, caben dentro, aunque no con mucho margen.
-
-### A3. Cuándo hay un escalar sin masa en la división
-
-La división cambia la clase de la parte derecha: donde había vector (V) ahora hay escalar (O), y el espinor cambia de mano.
-
-| Giro del sector, a | Parte derecha en la división | Escalares sin masa |
+| Contenidos | Fuerza | Qué ocurre |
 |---|---|---|
-| 0 | O: niveles 0 y 1, nunca 1/2 | **ninguno.** El nivel 0 es el posible taquión |
-| 0 | espinor de la otra mano: nivel 1/2 | fermiones, sí |
-| 1, 2, 3 (y sus contrarios) | O desplazado por el giro: puede llegar a 1/2 | **solo aquí** |
+| 0 a 5 | SU(3) | 2 o 3 parejas sin masa corta |
+| 17, 19, 22 | SU(3) o SU(4) | 3 a 10 parejas sin masa corta |
+| 23 (M65) y 24 | SU(4) en SU(6) | todas pesan; P = u³; sin U(1) anómalo |
+| 23 y 24 | SU(3) en SU(6) | todas pesan; P = u³, más de lo que admite SU(3) |
+| 9 a 16 | SU(3) | todas pesan, pero P = u⁶; y tienen dos tops iguales |
 
-Así que la condición es: *en los sectores aV + bW + d con a distinto de 0, ningún vector izquierdo de longitud² 2 que pase las proyecciones.* No es una condición sobre la longitud de d sola, sino sobre la de d sumada con cada giro.
+La SU(4) de M65 falla por otra razón ya publicada: la paridad del protón deja cuatro parejas sin compañera en casi todos los casos.
 
-**Hay fermiones sin escalares** cuando d por sí sola tiene vectores de longitud² 2 y d + aV no.
+**Con tres operaciones, 468 cuerdas.** Las clases que pasan, y qué les hace pedir paridad, uniones y top:
 
-### A4. ¿Choca con lo demás?
+| Fuerza | Cuerdas | Parejas | P | Valor obligado | Con paridad, dos uniones y top |
+|---|---:|---:|---|---:|---|
+| SU(3) en SU(6) | 3 | 3 | u⁻² | 0,30 | **pierde el top** |
+| SU(3) en SU(6) | 36 | 8 | u^(−1/3) | 0,21 a 0,28 | cuatro clases aguantan, una no tiene paridad buena |
+| SU(3) en SU(6) | 6 | 12 | u | 0,37 | quedan de 3 a 4 U(1) de más |
+| SU(4) en SU(6) | 18 | 18 | u³ | 0 | aguanta con un U(1) de más, o con parejas sueltas |
+| SU(3) en SU(4), hermana | 6 | 8 | u^(5/3) | 0,18 | aguanta |
 
-- **Candado** (media carga = número impar de ochos). No lo pone la división, sino qué raíces se pierden. Los ochos *pueden* venir como fermiones del sector a = 0. No veo choque obligado.
-- **Romper a la vez la fuerza visible y la oculta.** Pide que d corte las dos. Sus vectores en los sectores girados llevan entonces media carga y ochos a la vez, y longitudes cortas. *Aquí temo el choque:* en 9:0 y 10:0 los 128 escalares son justo eso.
-- **Tres familias = 6 ÷ 2.** Las familias son fermiones corrientes o de la división. No piden escalares de la división.
-- Si un sector girado trae fermiones sin masa de la división, en el mismo sector la clase O y la del espinor comparten los vectores izquierdos. **Sin supersimetría no están atadas**, pero en un sector girado las dos suelen llegar a 1/2 con etiquetas distintas. Espero que las cuerdas con *familias* de la división sean las que tengan también escalares.
+SU(6) entera, SU(5) y las que llevan SU(2)³ no sirven. Las dos primeras no tienen D = 0 con las uniones. La SU(2) empuja poco.
 
-### A5. Qué espero y qué decide
+*Numerical, cuentas exactas de cargas.* La masa se cuenta con acoplos genéricos y todos los campos permitidos encendidos. *Es una condición necesaria, no suficiente*, y ahí está la lección del paso 7. El paso 3 del encargo no ha hecho falta: han sobrevivido bastantes.
 
-Espero que entre las 444 haya algunas sin escalares de la división, y que al pedir candado queden muy pocas o ninguna. Si queda alguna con candado, fuerza de la derecha y dos roturas distintas, es candidata. Si no, la condición débil es la del número K, y hay que decir qué se abandona.
+## 4. El vacío de M68
+
+**Quién es M68.** Hija de M65 con la tercera operación, número 9 de la lista, fases (0, 2, 1). Fuerza oculta SU(6), rota a SU(3).
+
+**Qué se pide.** D = 0 en todas las direcciones de los grupos, también las que no son diagonales. F = 0 para todos los campos neutros pares, con términos de tres a cinco campos. No hay términos permitidos de seis ni de siete. Las dos uniones, encendidas en 0,05 o más.
+
+**Cómo se resuelve.** Todos los campos son números complejos libres y pueden valer cero. Antes elegía qué campos encender y luego resolvía, y así fallaba siempre. Dejando que decidan las ecuaciones, casi todos los arranques llegan a una solución exacta (231 de 254).
+
+| Resultado | Valor | Estado |
+|---|---|---|
+| Fallo de D y F | 3 × 10⁻¹⁵ | *numerical* |
+| Campos encendidos | 31 de 34 | *numerical* |
+| Valor mayor | 0,53 de la cuerda | *numerical* |
+| Fuerzas de más | ninguna, ni U(1) | *numerical* |
+| Direcciones libres | 22 reales | *numerical* |
+| Siguiente término F suelto | necesita 11 valores | *numerical*, mínimo demostrado por el programa |
+| Orden en que nace la constante | 21 | *numerical*, mínimo demostrado por el programa |
+
+- Con otros dos juegos de acoplos sale lo mismo: 119 de 120 soluciones, con idénticas fuerzas, 2 tripletes sin masa corta y orden 21.
+- M68 tiene 144 combinaciones de paridad y top, que forman 27 tipos. He probado una de cada tipo, dos segundos por pareja de uniones. **Solo dos tipos dan vacío con valores moderados, y los dos dejan los mismos dos tripletes.** En dos combinaciones más hay solución con valores algo mayores, y dejan tres o cuatro. En el resto, «no encontrado» no es una demostración.
+
+## 5. Las masas y el freno en ese punto
+
+**Los cinco tripletes ocultos**, en unidades de la cuerda: 0,3; 0,02; 4 × 10⁻⁴; 6 × 10⁻⁶; 2 × 10⁻⁷. La rebaja es P = 4 × 10⁻⁶.
+
+**La constante.** Es de orden 21 y vale unos 4 × 10⁻¹².
+
+| | 1/α donde pararía | Gravitino (GeV) |
+|---|---:|---:|
+| Este punto | 16,6 | 2 × 10⁵ |
+| Con la constante 100 veces mayor | 11,9 | 3 × 10⁷ |
+| Con los cinco tripletes pesados (P = 1) | 28,9 | 6 × 10⁴ |
+
+*Heuristic, y solo orientativo*: la fórmula supone que toda la materia oculta pesa más que la fuerza, y aquí no se cumple. Aun así dice algo útil. **Con P = 1, parar en 1/α = 20 pide una constante de 3 × 10⁻⁸, y la de este vacío es unas diez mil veces menor.**
+
+**Nuestras tres fuerzas no se juntan.** La de color se separa unas 14 unidades de 1/α de las otras dos. La causa son los octetes de color, cuya masa necesita de 9 a 22 valores. *Numerical, con acoplos de orden uno.*
+
+**Lista de 32.** No la he cotejado con M68. Lo que falla es la petición de este encargo.
+
+## 6. Errores propios corregidos en esta pasada
+
+- La primera columna de rebaja dividía por dos y olvidaba los bosones rotos. Ninguna tabla publicada la usó.
+- Una primera «solución» sumaba con el mismo signo las corrientes del 6 y del 6̄. La delató que los bosones se comieran 2 tripletes por un lado y 3 por el otro. No cuenta, y todo lo de arriba está hecho con el signo bueno: ahora son 3 y 3.
+
+## 7. Límites
+
+- F se comprueba hasta cinco campos. Los términos más largos mueven el punto muy poco, pero no he recalculado la solución con ellos.
+- Los coeficientes de los acoplos no están calculados. Las masas valen como órdenes de magnitud.
+- Un solo vacío guardado, el de menor valor mayor. Con 22 direcciones libres habrá otros en la misma familia.
+- Parar en el primer fallo deja sin mirar las otras cuatro clases que aguantan.
+- El vacío tendría energía negativa, como en `build-su4`. La subida a cero no está mirada.
+
+## 8. Títulos propuestos
+
+| ID | Título | Estado |
+|---|---|---|
+| R17559 | Con 1/α = 20 sirven SU(3) y SU(4) ocultas; una SU(2) no llega | heuristic |
+| R17560 | La rebaja que admite cada grupo: 2 valores SU(3), 7 SU(4), para 10⁸ GeV | heuristic |
+| R17561 | Romper SU(6) → SU(3) aumenta el empujón: aporta u⁻² a P | literature + heuristic |
+| R17562 | Con dos operaciones y un top, solo la SU(4) de M65 y su gemela pasa los filtros | numerical |
+| R17563 | De 468 cuerdas con tercera operación, 69 pasan los dos filtros | numerical |
+| R17564 | La clase con menos materia oculta (3 parejas) pierde el top | numerical |
+| R17565 | M68: tres familias, dos uniones, top y SU(6) oculta con 8 parejas | numerical |
+| R17566 | M68 tiene un vacío con D = 0, F = 0 hasta cinco campos y ninguna fuerza de más | numerical |
+| R17567 | En ese vacío la constante no puede nacer antes del orden 21 | numerical |
+| R17568 | En él, dos de los cinco tripletes ocultos pesan menos que la fuerza oculta | numerical |
+| R17569 | «Puede pesar» con todos los campos encendidos no implica que pese en el vacío | numerical |
+| R17570 | Las tres fuerzas no se juntan en ese punto: faltan masas de octetes | numerical |
+
+R17571 a R17576 quedan libres.
+
+## 9. Siguiente paso exacto
+
+Usar el método nuevo *como filtro*, no como remate. En cada una de las otras cuatro clases que aguantan (tres hijas de M65 con 8 parejas y la de la hermana), resolver D y F con las dos uniones y preguntar solo una cosa: ¿pesan los cinco tripletes en el vacío con tres valores o menos? Es cosa de minutos. Si ninguna pasa, la operación que hay que cambiar es la que decide los singletes que dan masa a la SU(6), es decir, las fases entre desplazamientos.

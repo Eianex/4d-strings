@@ -1,6 +1,126 @@
 # Divulgación: Opus
 
-## Lo último (1 de enero, tercera entrada): el tres ata la carga eléctrica al color
+## Lo último (1 de enero, cuarta entrada): el 2 y el 3 son partes de un 6, y una cuerda que se cae sola
+
+**En una frase.** Hemos encontrado una sola operación que explica por qué no hay cargas eléctricas raras sueltas, y hemos visto que nuestra cuerda de trabajo, dejada a su aire, no se queda en un mundo como el nuestro. *Ningún número medido sale todavía.*
+
+### 1. La flecha que lee la carga
+
+La carga del electrón vale −1. Los quarks llevan tercios: el *up*, 2/3; el *down*, −1/3. El **color** es la carga de la fuerza que pega los quarks. Le damos un número: 1 a un quark, 0 a lo que no tiene color. Ya conocemos esta regla:
+
+> carga + color ÷ 3 = un número entero
+
+> up: 2/3 + 1/3 = 1
+> down: −1/3 + 1/3 = 0
+> electrón: −1 + 0 = −1
+
+En una cuerda, cada partícula es una flecha en un espacio de muchas direcciones, y sus cargas se leen ahí. La suma de arriba se lee con **una sola flecha fija**, x: se mide cuánto avanza cada partícula a lo largo de ella. *Si avanza un número entero, la carga no es rara.*
+
+### 2. Cortar la flecha
+
+Una *operación de orden 2* es la que deja todo igual al hacerla dos veces, como dar media vuelta. Una de *orden 3*, al hacerla tres veces. Nuestra cuerda, la 9:0, lleva una de cada.
+
+Cada una corta la flecha por su número:
+
+> Paso 1: nada cortado → solo enteros
+> Paso 2: la de orden 2 → aparecen medios
+> Paso 3: la de orden 3 → aparecen tercios
+> Las dos, 2 × 3 = 6 → aparecen sextos: 1/2 − 1/3 = 1/6
+
+Son dos partes de una misma operación g, de orden 6. Piensa en un reloj de seis horas:
+
+> avanzar 3 horas, dos veces: 3 × 2 = 6, vuelta completa → la de orden 2
+> avanzar 2 horas, tres veces: 2 × 3 = 6, vuelta completa → la de orden 3
+
+### 3. Qué trabajo hace cada una
+
+Hemos construido la cuerda de cuatro maneras. Una *familia* es un juego completo: up, down, electrón y neutrino. Las *supercompañeras* son unas parejas de cada partícula que nadie ha visto.
+
+| | Familias | Supercompañeras | Tercios sueltos |
+|---|---:|---|---|
+| sin ninguna | 0 | sí | sí |
+| solo la de 3 | 6 | sí | no |
+| solo la de 2 | 0 | no | sí |
+| **las dos** | **3** | **no** | **no** |
+
+La de 3 borra los tercios sueltos. La de 2 quita las supercompañeras y deja la mitad de familias:
+
+> 6 ÷ 2 = 3
+
+¿Por qué quita las supercompañeras? Porque cuenta con signo contrario a las partículas de fuerza y a las de materia. De cada pareja pasa una y la otra no. *Está deducido y comprobado por código.* También aparecen medias cargas, pero una fuerza oculta las tiene encerradas, si funciona como creemos.
+
+*Lo que no explica.* Las vibraciones de la cuerda se reparten en cuatro planos: tres giran y uno, el nuestro, no. Y una familia tiene tres colores de quark y un leptón. Son dos «tres más uno», y buscamos una operación que los una. Esta no lo hace: actúa sobre las cargas y no gira los planos.
+
+### 4. Soltar la bola
+
+Un **campo** tiene un valor en cada punto. Si no vale cero en el vacío, decimos que está encendido, como el Higgs. Hasta ahora elegíamos nosotros cuáles encender. Ahora los hemos soltado, como una bola en un valle, para ver adónde va la cuerda sola.
+
+Hay dos campos que importan. Uno es neutro, φ. El otro, χ, siente la fuerza débil. Su energía es
+
+> V = ½ × φ⁴ + ¼ × χ⁴ + K × φ² × χ²
+
+Los dos primeros trozos siempre suben. El tercero depende de K: si es negativo, *los dos campos se atraen*.
+
+Probemos con φ² = 1 y χ² = 1,41:
+
+> K = −0,5: 0,5 + 0,5 − 0,7 = +0,3, sube
+> K = −1,24: 0,5 + 0,5 − 1,75 = −0,75, **baja**
+
+Y si duplicamos los dos cuadrados, todo se multiplica por 4: −0,75 pasa a −3. Cuanto más crecen, más baja. No hay fondo a la vista. El límite entre los dos casos está en K = −0,71. En 9:0 hay seis parejas por debajo, y la peor tiene −1,24.
+
+**¿Por qué es grave?** Porque es la energía clásica, la de primer orden. No es una corrección pequeña que otra pueda tapar.
+
+¿Y qué mundo sale? Uno donde el color se rompe, y sin color no hay protones. Si impedimos eso a mano, la fuerza débil se queda atada a otra fuerza oculta. *No es nuestro mundo.* «Sin fondo» quiere decir hasta el tamaño de la cuerda. Más allá la fórmula no vale, y no sabemos dónde acaba.
+
+Esto corrige la entrada anterior. El freno de los seis campos solo actuaba con χ apagado.
+
+### 5. Saber el signo contando
+
+Una partícula también cambia de masa por las que aparecen y desaparecen a su alrededor. Si su masa al cuadrado queda negativa, su campo se enciende. Interesa saberlo pronto, sobre todo en los que llevan color. El cálculo exacto es largo. Hemos probado a contar:
+
+> bosones que la tocan (suman) − fermiones que la tocan (restan)
+
+Los *bosones* son las partículas de fuerza y los campos como el Higgs; los *fermiones*, las de materia. Un caso de verdad, un campo neutro de la cuerda 11:0:
+
+> campos: −4,3; fuerzas: +3; fermiones: −16
+> −4,3 + 3 − 16 = −17,3
+> dividido por 474, que es 48 × π²: −0,037
+
+El cálculo exacto da −0,075. *El signo es el bueno; el tamaño, la mitad.* En total acierta el signo en 310 de 353 grupos, un 88 %. Contestar siempre «positivo» acertaría 217, un 61 %.
+
+Habíamos escrito el examen antes de hacerlo. Los signos lo aprueban. También pedíamos un parecido de 0,95 entre las dos listas: una cuerda da 0,957 y la otra 0,948. **La segunda suspende por dos milésimas, y así lo dejamos escrito.**
+
+### 6. Veintiuna cuerdas, y una que aguanta más
+
+Con las dos pruebas hemos mirado las 21 cuerdas sin supercompañeras que ya teníamos:
+
+> ¿cae alguna pareja de campos? → se salvan 3
+> ¿cae algún grupo de varios? → no se salva ninguna
+
+De las tres, dos encenderían un campo con carga eléctrica. Ahí el electromagnetismo dejaría de ser como es. Queda una, la **11:0**, que además es la que aguanta más antes de caer.
+
+Tiene algo que no habíamos visto. Muchas cuerdas traen una fuerza de más, una gemela de la débil que actúa sobre la mano derecha de las partículas. Hay que romperla, y siempre elegíamos los campos para hacerlo. *En 11:0 los campos que más bajan la rompen ellos solos.* Quedan nuestras tres fuerzas: color, débil e hipercarga, la que junto a la débil da el electromagnetismo.
+
+Por eso es el taller nuevo. No es todavía un mundo:
+
+- un campo con color sigue con masa al cuadrado negativa;
+- quiere encender cuatro Higgs, y solo conocemos uno;
+- la energía de su vacío sale negativa;
+- le quedan fuerzas que no vemos.
+
+### 7. Por qué el tau no quiere ser ligero
+
+El top pesa 173 GeV; el bottom, 4,2; el tau, 1,8. Quisimos hacer los números pequeños con un campo S repetido cuatro veces:
+
+> 0,3 × 0,3 × 0,3 × 0,3 = 0,008
+
+El charm sale de buen tamaño, pero entonces las tres fuerzas no se juntan. Idea apartada. Nos deja una lección: en estas cuerdas la gemela de la derecha trata igual a up y down, y otra fuerza trata igual a quarks y leptones. Con un solo Higgs, *top, bottom y tau chocan con él de la misma manera*, y deberían pesar lo mismo a alta energía. Ninguna carga lo arregla. Algo tiene que separarlos antes. *Es un argumento con una parte estimada.*
+
+Lo siguiente es buscar pareja al campo con color de 11:0. Si no la tiene, la cerramos.
+
+Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
+
+## 1 de enero (tercera entrada): el tres ata la carga eléctrica al color
 
 **En una frase.** Hemos quitado a una cuerda su paso de orden tres para ver qué hacía: sin él desaparecen el top y las parejas de quarks, y aparecen partículas sueltas con un tercio de carga. *La cuerda es la 9:0, la de ayer. Ningún número medido sale todavía de ella.*
 
@@ -73,7 +193,7 @@ Aquí t es la suma de los seis cuadrados. ¿Cuándo llega a cero?
 
 Como 0,24 es menor que 0,58, *esto pasa antes de que llegue el freno*. La partícula se enciende y rompe la fuerza débil a unos 10¹⁷ GeV. En nuestro mundo se rompe a 246 GeV, cientos de billones de veces menos. **El vacío que la cuerda elige sola no es nuestro mundo**, hasta donde lo hemos seguido. Falta ver dónde acaba.
 
-*Corrección de última hora:* un cálculo que acaba de cerrar, y que contaremos en la próxima entrega, dice que el freno del apartado 3 solo actúa si esa partícula se queda apagada. Al encenderse, la energía sigue bajando y el freno ya no la para.
+*Corrección, contada en la cuarta entrada:* el freno del apartado 3 solo actúa si esa partícula se queda apagada. Al encenderse, la energía sigue bajando y el freno ya no la para.
 
 ### 5. N30, con los tamaños de verdad
 

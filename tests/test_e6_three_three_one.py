@@ -13529,3 +13529,125 @@ def test_r18335_r18419_integration_119() -> None:
         ]
         assert max(gap) < 0.31
     assert round(2 / 3 * log(2e10 / 5e9) / (2 * pi), 2) == 0.15
+
+
+def test_r18342_r18450_integration_120() -> None:
+    """Integration 120: element of order six, fall of 9:0, counting rule, S^4, 21 strings."""
+    import re
+    from fractions import Fraction
+    from math import pi, sqrt
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    own, step, choose, law = (
+        (data / f"build_{name}.txt").read_text(encoding="utf-8")
+        for name in ("own", "step4", "choose", "onelaw")
+    )
+
+    def part(whole: str, first: str, last: str | None = None) -> str:
+        start = whole.index(first)
+        return whole[start : whole.index(last, start + 1) if last else None]
+
+    # R18409, R18344: V4 = u^2/2 + q v^2 + K u v turns negative iff K < -sqrt(2q)
+    for q in (0.25, 0.5, 0.1):
+        edge = -sqrt(2 * q)
+        for shift, falls in ((-0.01, True), (0.01, False)):
+            k = edge + shift
+            u = sqrt(2 * q)  # best ratio u / v
+            assert (u * u / 2 + q + k * u < 0) is falls
+    # R18403: weights n_i with sum n_i p_i = 0 are the exponents of a product without charge
+    assert sum(n * p for n, p in ((1, 2), (2, -1))) == 0
+    # R18404, R18405, R18406, R18440, R18441, R18442
+    brakes = part(own, "brakes 9 6")
+    assert "minimal sets 1518 branches left 14" in brakes
+    first = re.search(r"first brake by order .*?\{(.*?)\}", brakes)
+    assert first is not None
+    orders = {int(a): int(b) for a, b in re.findall(r"(\d+): (\d+)", first.group(1))}
+    assert orders == {4: 1493, 0: 4, 5: 4, 6: 17} and sum(orders.values()) == 1518
+    assert "six | rank 5 of 10 | discrete rule of orders []" in own
+    assert "N30 | rank 10 of 10 | discrete rule of orders [3]" in own
+    assert "K below -0.707: 12 of 992" in own and "K below -0.707: 8 of 992" in own
+    low = {
+        name: float(x)
+        for name, x in re.findall(r"^(.*?) \| least V4 .*?\['(-?[\d.]+)'", own, re.M)
+    }
+    assert low["six with the doublets"] < -0.135 and low["124 neutral with the doublets"] < -0.161
+    assert all(abs(x) < 1e-9 for name, x in low.items() if "without" in name)
+    falls_to = re.findall(r"lam [\d.]+ draw 0: V / g\^2 = (-[\d.]+)", own)
+    assert len(falls_to) == 3 and len(set(falls_to)) == 1
+
+    # R18377 to R18380
+    for start, end, pairs, good in (
+        ("== 9:0, balanced", "== 9:0, states", 1837080, 2716),
+        ("== 10:0", "== 11:0", 1509030, 1840),
+        ("== 11:0", None, 2361960, 1612),
+    ):
+        piece = part(step, start, end)
+        assert sum(map(int, re.findall(r"'pairs': (\d+)", piece))) == pairs
+        assert sum(map(int, re.findall(r"'pairs with S balanced': (\d+)", piece))) == good
+    assert step.count("A rules with S balanced 0 of 6561") == 2
+    assert "independent charges of order two 12, all of them 0 for S^4" in step
+    assert "sets 129 least miss [2.47" in step and "sets 151 least miss [2.01" in step
+    assert "charm/(top S^4) median 1.59" in step
+
+    # R18342, R18343: the exam, multiplet by multiplet in the stored summary
+    seen = {}
+    for name in ("10:0=", "9:0=", "flip:2=", "11:0="):
+        piece = choose[choose.index("\n" + name) :]
+        hit = re.search(r"rule against exact: signs right (\d+) always positive (\d+)", piece)
+        colour = re.search(r"coloured: signs right (\d+) of (\d+) always positive (\d+)", piece)
+        size = re.search(r"multiplets (\d+) negative", piece)
+        assert hit and colour and size
+        seen[name] = (int(size[1]), int(hit[1]), int(hit[2]), *(int(x) for x in colour.groups()))
+    assert [sum(x) for x in zip(*seen.values(), strict=True)] == [353, 310, 217, 68, 74, 50]
+    assert abs(1 / (48 * pi**2) - (1 / (16 * pi**3)) * (pi / 3)) < 1e-15
+    assert "on the neutral field -1.2383 | on the scalar of the division -1.2383" in choose
+    # R18345, R18346
+    clean, sizes = [], {}
+    for block in re.split(r"\n(?=\S+ \| neutral fields)", choose)[1:]:
+        total = re.search(r"TOTAL .*?'pairs (\d+),.*?'hidden': 'pairs (\d+),", block)
+        turn = re.search(r"first one to turn: sum of phi\^2 = (-?[\d.]+)", block)
+        assert total and turn
+        name = block.split(" |")[0]
+        sizes[name] = float(turn[1])
+        if total[1] == total[2] == "0":
+            clean.append(name)
+    assert len(sizes) == 21 and sorted(clean) == ["11:0", "flip:1", "flip:2"]
+    assert max(sizes, key=lambda x: sizes[x]) == "11:0" and abs(sizes["9:0"] - 0.14) < 0.006
+    # R18347 to R18349
+    roll = part(choose, "## roll", "\n9:0 direction")
+    assert "roots left 66 of 78 | of ours 8 | rank of the direction 4" in roll
+    assert "mass with D -0.0271 bare -0.032 D3@1:6" in roll
+    assert "m^2 / g^2 M_s^2 -0.23718" in choose and "bare -0.1779 1 weights 2" in choose
+
+    # R18420: the law by hand for known particles, and every stored massless sector
+    for charge, colour in ((Fraction(2, 3), 1), (Fraction(-1, 3), 1), (Fraction(-1), 0)):
+        assert (charge + Fraction(colour, 3)).denominator == 1
+    for start, end, sign in (("== four9", "== four10", -1), ("== four10", "== more_9", 1)):
+        rows = re.findall(r"\(([\d.]+), ([\d.]+), (\d), (\d)\): (\d+)", part(law, start, end))
+        assert len(rows) > 20
+        for six, eights, b, k, _ in rows:
+            assert (float(six) - 3 * int(b) - sign * 2 * int(k)) % 6 == 0
+            assert int(float(eights)) == int(b)
+    # R18421, R18425
+    nets = [
+        set(map(int, re.findall(r": (\d)", x)))
+        for x in re.findall(r"net \{(.*?)\}", part(law, "== four9", "== four10"))
+    ]
+    assert nets == [{3}, {6}, {0, 3}, {0, 3}]
+    assert law.count("scalars with an odd number of eights 128 of 184") == 2
+    # R18426, R18427: six times half the square is whole; no string with five equal nets
+    assert 6 * (Fraction(30, 36) + Fraction(30, 36)) / 2 == 5
+    hits = re.findall(r"^HIT .*?\((.*?)\)$", part(law, "== make3", "== hidden"), re.M)
+    assert hits and not any(len(set(x.split(", "))) == 1 for x in hits)
+    assert "6, 3, 3, 6, 3" in hits and "strings 19044" in law
+    lock = part(law, "string ('112', '9', '5'", "string ('18'")
+    assert lock.count("second E8 0") == 2
+    # R18429
+    free = re.findall(
+        r"^(\d+:\d+) \|.*products -5/6: with weak states of the division 0, with any state "
+        r"of the division 0\b",
+        law,
+        re.M,
+    )
+    assert sorted(free) == sorted(["11:0", "11:4", "11:9", "11:10", "11:15", "11:16"])

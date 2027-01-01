@@ -20,16 +20,24 @@ ONE = 6 * np.r_[np.zeros(6, int), 1, 1, 1]
 
 
 class Pot:
-    def __init__(self, k):
+    def __init__(self, k, mother=False):
         k = int(k)
         M = Mother(k)
         _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[0]
         self.s = s = NoSusy(M, d, *e).spectrum()
         self.p = p = Place(s, readings(s)[three[0]])
         self.g = g = Gate(p, 4).order()
+        if mother:                                                          # the string with superpartners that W (-1)^F cuts: our scalars and forces, and the partners of our fermions (not the eights)
+            from types import SimpleNamespace
+            h, u = p.fr[:, 6:].sum(1), np.r_[np.zeros(6, int), 3, 3, 3]
+            good = p.br[:, 6:].sum(1) == 6
+            self.cut = int(good.sum()), len(s.roots)
+            self.s = SimpleNamespace(roots=np.vstack([s.roots, p.f[h == -9]]))
+            self.p = p = SimpleNamespace(b=np.vstack([p.b[good], -p.f[h == 3]]), br=np.vstack([p.br[good], u - p.fr[h == 3]]), S=p.S)
         mu = np.full(len(p.b), np.nan)
-        for z in pickle.load(open(f"local/loop20/masses_{k}_0_8_0.pkl", "rb")):
+        for z in [] if mother else pickle.load(open(f"local/loop20/masses_{k}_0_8_0.pkl", "rb")):
             mu[z["members"]] = mu[z["conj"]] = z["m2"]
+        mu = 0 * np.ones(len(mu)) if mother else mu
         assert not np.isnan(mu).any()
         self.hel = p.br[:, 6:].sum(1)
         self.F = np.flatnonzero(self.hel == 6)                               # fields of the good hand
@@ -62,8 +70,8 @@ class Pot:
 
 class Full(Pot):
     """V / g^2 as a function of the 318 complex fields, with every sign from the cocycle of the lattice (p; K, r; picture) and the D terms of all the roots"""
-    def __init__(self, k, mu=True):
-        super().__init__(k)
+    def __init__(self, k, mu=True, mother=False):
+        super().__init__(k, mother)
         import cypari2
         from build_nolock import T10
         pari = cypari2.Pari()

@@ -1,8 +1,13 @@
-# ruff: noqa: E501, E731, E741, N803, N806
+# ruff: noqa: B023, E501, E731, E741, N803, N806
 """build-phi4: the clean point of 9:0 with its real values, and the potential of 9:0 to fourth order at one loop (report build-phi4.md)
 
 Units M_s = 1; u = |phi|^2.  Needs build_pot20.py and its files in local/.
 space K POINT OUT : zeros of D and F on the fields of POINT: dimension, the zero with the most even values, products of four fields
+quartic K PATH    : do products of four fields keep the zeros?
+real K PATH SCALES : forces, top, new quarks and M_R with the real values of the fields
+beta K DIRECTION  : masses g^2 k u of the light states along a direction and B = sum k^2 of bosons minus fermions; control with the string that has superpartners
+eights, cross K DIRECTION : tree masses of the scalars of the division (1,2,1;8), diagonal and whole matrix; control against V
+safe K PATH OUT   : zero of D and F whose lightest eight is heaviest
 """
 import collections
 import itertools
@@ -96,7 +101,7 @@ def even(Z, x, steps=400):
         _U, s, Vt = np.linalg.svd(J)
         N = Vt[(s > 1e-7).sum():]
         d = N.T @ (N @ (g * np.repeat([1, 1], n) * np.r_[u, u]))             # ascent weighted by u so that small fields grow by a fraction
-        if val_up := N @ g @ (N @ d) <= 0:
+        if N @ g @ (N @ d) <= 0:
             d = N.T @ (N @ g)
         d /= np.abs(d / np.sqrt(np.r_[u, u])).max()
         while h > 1e-6:
@@ -269,10 +274,10 @@ class Sizes:
 
 def real(k, path, scale="1.0,2.0,4.0", mfile="local/loop20/masses_{k}_0_8_0.pkl"):
     """forces with the real values: a field phi counts as x = g phi M_s / M (g = 0.61, M_s = 7.4e17, M = 5e17 GeV); SCALE: sum of u, the only size left free.  Same rule as build_loop20_forces.close: one hand at tree level, conjugates at one loop"""
+    import mpmath as mp
     from build_nolock import KIND, Gate, Mother, NoSusy, Place, readings, sizes, strong
     from build_nolock import D as DD
-    from build_nolock_hand import MS, A, SM, above
-    import mpmath as mp
+    from build_nolock_hand import MS, SM, A, above
     mp.mp.dps = 60
     PUSH = {"d": (2 / 9, 0, 1 / 3), "L": (1 / 3, 1 / 3, 0), "Q": (1 / 9, 1, 2 / 3), "u": (8 / 9, 0, 1 / 3), "e": (2 / 3, 0, 0)}
     z0 = pickle.load(open(path, "rb"))
@@ -384,5 +389,452 @@ def real(k, path, scale="1.0,2.0,4.0", mfile="local/loop20/masses_{k}_0_8_0.pkl"
         print("  sum u", sc, "x from", x.min().round(3), "to", x.max().round(3), f"| MISS {best[0]:.2f} MR {best[1]:.1e} 1/alpha {best[2]} top {tops} masses", {nm: [f"{w_:.0e}" for w_ in y] for nm, y in best[3].items()}, flush=True)
 
 
+def same_signs(V, t3, y3, E):
+    """two lattice bases choose signs differently: sign s_i of every field of V with f_V s = f_other, from the products of three and the roots"""
+    n = len(V.F)
+    rows, rhs = [], []
+    yM = {tuple(t): y for t, y in zip(np.asarray(t3).tolist(), np.asarray(y3).tolist(), strict=True)}
+    for t, y in zip(V.t3.tolist(), V.y.tolist(), strict=True):
+        rows.append(sum(1 << i for i in t))
+        rhs.append(int(yM[tuple(t)] != y))
+    eM = {tuple(np.round(72 * r).astype(int)): (j, i, e) for j, i, e, r in E}
+    for x, (j, i, e, r) in enumerate(V.E):
+        k = tuple(np.round(72 * r).astype(int))
+        if k not in eM:
+            k, j, i = tuple(-np.array(k)), i, j
+        at = {(int(a), int(b)): int(c) for a, b, c in zip(*eM[k], strict=True)}
+        for a, b, c in zip(j, i, e, strict=True):
+            rows.append((1 << int(a)) | (1 << int(b)) | (1 << (n + x)))         # the sign of a root is free too
+            rhs.append(int(at[int(a), int(b)] != c))
+    N, piv = n + len(V.E), {}
+    for a, b in zip(rows, rhs, strict=True):
+        a |= b << N
+        while a & ((1 << N) - 1):
+            l = (a & ((1 << N) - 1)).bit_length() - 1
+            if l not in piv:
+                piv[l] = a
+                break
+            a ^= piv[l]
+        else:
+            assert a == 0, "signs of the two lattices do not match"
+    sol = 0
+    for l in sorted(piv):
+        a = piv[l] ^ (1 << l)
+        sol |= (((a & ((1 << N) - 1) & sol).bit_count() + (a >> N)) & 1) << l
+    return np.array([1 - 2 * (sol >> i & 1) for i in range(n)])
+
+
+def point(V, w):
+    f = np.zeros(len(V.F), complex)
+    if w.endswith("pkl"):
+        z = pickle.load(open(w, "rb"))
+        f[[V.at[i] for i in z["fields"]]] = z["phi"]
+    else:
+        for t in w.split(","):
+            a, b = t.split(":")
+            f[V.at[int(a)]] = np.sqrt(complex(b))
+    return f / np.linalg.norm(f)
+
+
+class Beta:
+    """coefficient of the fourth-order logarithm.  The unturned part of 9:0 is a string with superpartners cut by W (-1)^F: bosons with W = +1, fermions with W = -1.  In the string with superpartners
+    every level is a full multiplet, so the fermion matrix gives both: k of the bosons from its W = +1 block, k of the fermions from its W = -1 block.  The eights (turned part) come apart"""
+    def __init__(self, k):
+        self.V, self.M = Full(k), Full(k, mother=True)
+        V, M = self.V, self.M
+        self.n = n = len(M.F)
+        assert (M.w[:len(V.F)] == V.w).all() and (M.R[:len(V.F)] == V.R).all()
+        ev = np.arange(n) < len(V.F)
+        mine = {tuple(np.round(72 * r).astype(int)) for r in V.s.roots}
+        self.evr = np.array([tuple(np.round(72 * r).astype(int)) in mine for *_x, r in M.E])
+        self.sign = same_signs(V, M.t3, M.y, M.E)
+        self.cart = np.linalg.svd(M.P, full_matrices=False)[2]
+        self.ev = np.r_[ev, np.repeat(self.evr, 2), np.ones(len(self.cart), bool)]
+        self.sp = self.coef(M.t3, M.y)
+
+    @staticmethod
+    def coef(t, y):
+        r = [(t[:, a], t[:, b], t[:, c], y) for a, b, c in itertools.permutations(range(3))]
+        return [np.concatenate(z) for z in zip(*r, strict=True)]
+
+    def matrix(self, h):
+        """fermion masses / g at the values h (mother fields): chiral fermions, then charged partners of the forces, then neutral ones"""
+        M, n = self.M, self.n
+        G = np.zeros((n, len(self.ev)), complex)
+        i, j, l, y = self.sp
+        np.add.at(G, (i, j), y * h[l])
+        for q, (J, I, e, _r) in enumerate(M.E):                             # phi+ E psi and phi+ E+ psi
+            np.add.at(G[:, n + 2 * q], I, e * h[J].conj())
+            np.add.at(G[:, n + 2 * q + 1], J, e * h[I].conj())
+        G[:, n + 2 * len(M.E):] = h.conj()[:, None] * (M.P @ self.cart.T)
+        A = np.zeros((len(self.ev),) * 2, complex)
+        A[:n] = G
+        A[n:, :n] = G[:, n:].T
+        return A
+
+    def parts(self, h):
+        A, out = self.matrix(h), {}
+        out["mixing"] = np.abs(A[np.ix_(self.ev, ~self.ev)]).max()
+        for nm, e in (("bosons", self.ev), ("fermions", ~self.ev)):
+            out[nm] = np.linalg.svd(A[np.ix_(e, e)], compute_uv=False)**2
+        return out
+
+
+def beta(k, *what):
+    """k of every light state along directions: FILE of a point, or list of field:weight"""
+    Q = Beta(k)
+    V, M = Q.V, Q.M
+    print("string", k, "| chiral fields of the string with superpartners", Q.n, "| in this string", len(V.F), "| roots that move them, both signs", 2 * len(M.E), "in this string", 2 * int(Q.evr.sum()), "| rank", len(Q.cart))
+    for w in what:
+        f = np.zeros(len(V.F), complex)
+        if w.endswith("pkl"):
+            z = pickle.load(open(w, "rb"))
+            f[[V.at[i] for i in z["fields"]]] = z["phi"]
+        else:
+            for t in w.split(","):
+                a, b = t.split(":")
+                f[V.at[int(a)]] = np.sqrt(complex(b))
+        f /= np.linalg.norm(f)
+        h = np.zeros(Q.n, complex)
+        h[:len(f)] = Q.sign * f
+        o = Q.parts(h)
+        r = {nm: 2 * o[nm] for nm in ("bosons", "fermions")}
+        B = float((r["bosons"] * o["bosons"]).sum() - (r["fermions"] * o["fermions"]).sum())
+        V.use, M.use = 0 * V.mu, 0 * M.mu
+        print("direction", w, "| slope", round(float(V.mu @ np.abs(f)**2), 4), "| tree V here and in the string with superpartners", f"{V.value(f):.1e} {M.value(h):.1e}", "| mixing of the two parities", o["mixing"])
+        H = np.linalg.eigvalsh(V.hessian(f))
+        kv = o["bosons"]
+        # bosons of the real spectrum: scalars by the Hessian of V, vectors by the charges moved
+        T = []
+        for c in np.linalg.svd(V.P, full_matrices=False)[2]:
+            T.append(1j * (V.P @ c) * f)
+        for j, i, e, _r in V.E:
+            for ph in (1, 1j):
+                d = np.zeros(len(f), complex)
+                np.add.at(d, j, ph * e * f[i])
+                np.add.at(d, i, -np.conj(ph) * e * f[j])
+                T.append(d / np.sqrt(2))
+        T = np.array(T)
+        mv = np.linalg.eigvalsh((T.conj() @ T.T).real)
+        show = lambda x: dict(sorted(C(np.round(x[np.abs(x) > 1e-6], 3).tolist()).items()))
+        print("   vectors, k:", show(mv))
+        print("   scalars, k:", show(H), "least", round(H.min(), 6))
+        print("   sum k^2 of bosons: 3 per vector + scalars", round(float(3 * (mv**2).sum() + (H**2).sum()), 4), "| from the fermion matrix of the string with superpartners", round(float(2 * (kv**2).sum()), 4))
+        print("   fermions, k:", show(o["fermions"]), "sum k^2 x 2:", round(float(2 * (o["fermions"]**2).sum()), 4), "| sum k: bosons", round(float(3 * mv.sum() + H.sum()), 4), "fermions", round(float(2 * o["fermions"].sum()), 4))
+        L = lambda x: float((x[x > 1e-9]**2 * np.log(x[x > 1e-9])).sum())
+        print("   sum k^2 ln k, bosons minus fermions, without the eights:", round(2 * L(kv) - 2 * L(o["fermions"]), 4))
+        # the eights: turned scalars (hand 0) and unturned fermions of the other hand
+        p, at = V.p, lambda a, b: tuple(np.round(72 * a).astype(int)) + tuple(b)
+        on = {}
+        for i in np.flatnonzero(np.abs(f) > 1e-9):
+            for s_ in (1, -1):
+                on[at(s_ * V.P[i], s_ * V.R[i])] = abs(f[i])
+        h3 = np.flatnonzero(p.fr[:, 6:].sum(1) == -3)
+        x = [(i, j) for i in h3 for j in range(len(p.f)) if at(p.f[i] + p.f[j], p.fr[i] + p.fr[j]) in on]
+        e0 = np.flatnonzero(p.br[:, 6:].sum(1) == 0)
+        mass = {at(a, b) for a, b in zip(p.b, p.br, strict=True)}
+        pole = sum(at(p.b[i] + s_ * V.P[j], 0 * p.br[i])[:33] in {m[:33] for m in mass} for i in e0 for j in np.flatnonzero(np.abs(f) > 1e-9) for s_ in (1, -1))
+        g2 = C(np.round(p.b[e0] @ V.P[np.abs(f) > 1e-9].T, 2).ravel().tolist())
+        print("   eights: fermions", len(h3), "mass products with one field on", len(x), "| scalars", len(e0), "left charge of scalar +- field equal to a light state", pole, "| products of charges", dict(sorted(g2.items())))
+        print("   B without the eights:", round(B, 4), flush=True)
+
+
+def eights(k, *what):
+    """tree masses g^2 k u of every scalar along a D = F = 0 direction by the four-point amplitude <chi+ phi phi+ chi> at zero momentum, for pairs of exponentials:
+        k = a [b' + 1/2 - t],   t = - sum_w b (psi(-a) + psi(b)),   a = product of left charges, b' of right vectors, b = right vector of chi with each zero-picture vector of phi (weights w)
+    linear terms in a drop with D = 0.  Control: the 636 ordinary scalars must give the diagonal of the Hessian of V"""
+    from build_loop20 import Loop, current, picture, scalars
+    from scipy.special import psi
+    V = Full(k)
+    S = Loop(k, 0)
+    S.s.spectrum()
+    _s, r6, cur = current()
+    p, R, _ = scalars(S)
+    assert np.abs(p + V.p.b).max() < 1e-9                                    # V counts with the opposite sign of all labels
+    e0 = np.flatnonzero(V.p.br[:, 6:].sum(1) == 0)
+    memo = {}
+
+    def one(i, j, d=1e-5):
+        key = tuple(np.round(R[j], 5))
+        if key not in memo:
+            z = picture(R[j, :6], R[j, 6:], r6, cur, S.x)[0]
+            memo[key] = np.array([x for x, _ in z]), np.array([w for _, w in z])
+        P, w = memo[key]
+        key = key, tuple(np.round(R[i], 5)), round(float(p[i] @ p[j]), 5)
+        if key in memo:
+            return memo[key]
+        c = memo[key] = []
+        for s in (d, -d):                                                   # whole products: limit from both sides
+            a, bb = p[i] @ p[j], R[i] @ R[j]
+            b = P @ R[i]
+            assert np.abs(b - a - np.round(b - a)).max() < 1e-5
+            a, b = a + s, np.round(b - a) + a + s
+            c.append(a * (bb + .5 + (w * b * (psi(-a) + psi(b))).sum() - (w * b).sum() * (psi(-a) + psi(a))))
+        return c
+    for w in what:
+        f = np.zeros(len(V.F), complex)
+        if w.endswith("pkl"):
+            z = pickle.load(open(w, "rb"))
+            f[[V.at[i] for i in z["fields"]]] = z["phi"]
+        else:
+            for t in w.split(","):
+                a, b = t.split(":")
+                f[V.at[int(a)]] = np.sqrt(complex(b))
+        f /= np.linalg.norm(f)
+        u, on = np.abs(f)**2, np.flatnonzero(np.abs(f) > 1e-9)
+        V.use = 0 * V.mu
+        n = len(f)
+        H = np.diag(V.hessian(f))
+        H = (H[:n] + H[n:]) / 2
+        off = [i for i in range(n) if u[i] < 1e-12]
+        K = np.array([[one(V.F[i], V.F[j]) for j in on] for i in off])
+        q = np.einsum("ijs,j->is", K, u[on])
+        print("direction", w, "| tree V", f"{V.value(f):.1e}", "| control, scalars off", len(off), "difference with the Hessian, largest, two limits", np.abs(q - H[off][:, None]).max(0).round(5), "values", C(H[off].round(3).tolist()).most_common(6))
+        K = np.array([[one(i, V.F[j]) for j in on] for i in e0])
+        q = np.einsum("ijs,j->is", K, u[on])
+        print("   eights: k", dict(sorted(C(q.mean(1).round(4).tolist()).items())), "limits differ", np.abs(q[:, 0] - q[:, 1]).max().round(5), "| sum k", q.mean(1).sum().round(4), "| sum k^2, diagonal only (least value)", (q.mean(1)**2).sum().round(4), flush=True)
+
+
+class Four:
+    """whole tree mass matrix g^2 K sum|phi|^2 of the scalars of one charge under our forces, from <chi'+ Phi Phi chi> at zero momentum, Phi = sum f V + conjugate, every exponential with its sign"""
+    def __init__(self, k):
+        import os
+
+        import cypari2
+        from build_loop20 import Loop, current
+        self.V = V = Full(k)
+        keep = f"local/phi4/four_{k}.pkl"
+        if os.path.exists(keep):
+            self.__dict__.update(pickle.load(open(keep, "rb")))
+            return
+        pari, p = cypari2.Pari(), V.p
+        S = Loop(k, 0)
+        SR, r6, cur = current()
+        self.met = met = np.zeros((43, 43))
+        met[:33, :33], met[33:39, 33:39], met[39:42, 39:42], met[42, 42] = np.eye(33) / 72**2, -np.linalg.inv(SR @ SR.T) / 36, -np.eye(3) / 36, 1
+        v = np.array([1, 1, -2]) / 6
+        T, c, beta = [], [], []                                              # supercurrent: root of E6 and one unit of a plane, one picture down
+        for (pl, _sg), co in cur.items():
+            for i in np.flatnonzero(np.abs(co) > 1e-9):
+                for s in (1, -1):
+                    if abs((q := r6[i] @ S.x + s * v[pl - 1]) - round(q)) < 1e-6:
+                        T.append(np.r_[np.zeros(33), np.round(6 * SR @ r6[i]), 6 * s * (np.arange(3) == pl - 1), -1])
+                        c.append(co[i])
+                        beta.append(np.r_[np.round(r6[i] @ np.linalg.inv(SR)), s * (np.arange(3) == pl - 1), 1])        # the last one counts pictures
+        T, self.c, beta = np.array(T).astype(int), np.array(c), np.array(beta).astype(int)
+        self.X = np.c_[np.round(72 * p.b), p.br, np.ones(len(p.b))].astype(int)
+        R = np.c_[np.round(72 * V.s.roots), np.zeros((len(V.s.roots), 10))].astype(int)
+        al = np.vstack([self.X, R, T])
+        H = pari.mathnf(pari.matrix(*al.shape, [int(z) for z in al.ravel()]).mattranspose())
+        m = int(H.matsize()[1])
+        B = np.array([[float(H[i, j]) for i in range(43)] for j in range(m)])
+        G = np.round(B @ met @ B.T).astype(int)
+        assert np.abs(B @ met @ B.T - G).max() < 1e-3 and (np.diag(G) % 2 == 0).all()
+        self.B, self.G, self.Tr = B, G, np.tril(G, -1) % 2
+        co = np.round(np.linalg.solve(B @ B.T, B @ al.T).T).astype(int)
+        assert np.abs(co @ B - al).max() < 1e-4
+        n = len(self.X)
+        self.cx, cr, self.ct = co[:n], co[n:n + len(R)], co[n + len(R):]
+        # phases of the supercurrent: from the signs used in current() (E6, and three anticommuting planes) to the signs of this lattice
+        A = np.round(SR @ SR.T).astype(int)
+        E6 = np.tril(A, -1) + np.eye(6, dtype=int)
+        own = np.zeros((10, 10), int)
+        own[:6, :6], own[6:9, 6:9] = E6, np.tril(np.ones((3, 3), int), -1)
+        K = pari.mathnf(pari.matrix(*beta.shape, [int(z) for z in beta.ravel()]).mattranspose())
+        mk = int(K.matsize()[1])
+        BK = np.array([[float(K[i, j]) for i in range(10)] for j in range(mk)])
+        tk = np.round(np.linalg.lstsq(BK.T, beta.T, rcond=None)[0].T).astype(int)
+        assert np.abs(tk @ BK - beta).max() < 1e-6
+        ck = np.round(np.linalg.lstsq(tk.astype(float), self.ct.astype(float), rcond=None)[0]).astype(int)   # big coordinates of the basis (the picture unit goes with the planes)
+        assert np.abs(tk @ ck - self.ct).max() == 0
+        D = (ck @ self.Tr @ ck.T + (BK @ own @ BK.T).round().astype(int)) % 2
+        print("supercurrent terms", len(T), "| the two sign rules differ by a symmetric form:", bool((D == D.T).all()))
+        q = np.array([sum(D[i, j] * t[i] * t[j] for i in range(mk) for j in range(i)) + sum(D[i, i] * t[i] * (t[i] - 1) // 2 for i in range(mk)) for t in tk])
+        self.c = self.c * (1 - 2 * (q % 2))
+        # signs of products of three and of the roots in this lattice
+        eps = self.eps
+        cf = self.cx[V.F]
+        y = eps(cf[V.t3[:, 0]], cf[V.t3[:, 1]]) * eps(cf[V.t3[:, 0]] + cf[V.t3[:, 1]], cf[V.t3[:, 2]])
+        E = []
+        for j, i, _e, r in V.E:
+            a = next(x for x in range(len(V.s.roots)) if np.abs(V.s.roots[x] - r).max() < 1e-9)
+            E.append((j, i, eps(np.broadcast_to(cr[a], (len(i), m)), cf[i]), r))
+        self.sign = same_signs(V, V.t3, y, E)
+        self.E = E
+        self.key = {tuple(z): i for i, z in enumerate(self.X[:, :42].tolist())}
+        self.conj = np.array([self.key[tuple((-z[:42]).tolist())] for z in self.X])
+        pickle.dump({x: y for x, y in self.__dict__.items() if x != "V"}, open(keep, "wb"))
+
+    def eps(self, a, b):
+        return 1 - 2 * (((a @ self.Tr) * b).sum(-1) % 2)
+
+    def zero(self, v):
+        """zero picture of the exponential v (coordinates): vectors and coefficients (right norm 2, so whole norm 2 - 2 = 0 from 2)"""
+        w = self.ct + v
+        nrm = np.einsum("ij,jk,ik->i", self.ct, self.G, self.ct) / 2 + self.ct @ self.G @ v      # half the change of the norm
+        ok = np.abs(nrm + 1) < 1e-9
+        return w[ok], self.c[ok] * self.eps(self.ct[ok], np.broadcast_to(v, self.ct[ok].shape))
+
+    @staticmethod
+    def area(A, Ab, B, Bb, x, y):
+        """integral of z^A zbar^Ab (1-z)^B (1-zbar)^Bb / pi, exponents moved by x and y"""
+        import mpmath as mp
+        g, r = mp.gamma, mp.rgamma
+        return g(1 + A + x) * g(1 + B + y) * g(-Ab - Bb - 1 - x - y) * r(-Ab - x) * r(-Bb - y) * r(A + B + 2 + x + y)
+
+    def matrix(self, f, group, size=1e-4, ratio=-.5, parts=None):
+        """K[i', i] on the states GROUP (indices of p.b); f in the signs of V"""
+        import mpmath as mp
+        mp.mp.dps = 40
+        V, met = self.V, self.met
+        y_, h, Z, low = mp.mpf(size), {}, {}, {}
+        x_ = y_ * ratio
+        for n_ in np.flatnonzero(np.abs(f) > 1e-9):                          # background: V_J with f, its conjugate with conj(f)
+            i = int(V.F[n_])
+            a = complex(f[n_] * self.sign[n_])
+            j, v = int(self.conj[i]), self.cx[i]
+            h[i], h[j] = a, a.conjugate()
+            w, c = Z[i] = self.zero(v)
+            Z[j] = -w, c.conj() * self.eps(w, -w)                            # exact hermitian conjugate, and the same for the lower picture
+            low[i], low[j] = (1, v, 1), (-1, -v, int(self.eps(v, -v)))
+        nn = {i: (np.abs(Z[i][1])**2).sum() for i in h}
+        byp = collections.defaultdict(list)
+        for i in h:
+            byp[tuple(self.X[i, :33])].append(i)
+        L = lambda a, b: float(a[:33] @ b[:33]) / 72**2
+        Rr = lambda a, b: -float(a[33:42] @ met[33:42, 33:42] @ b[33:42])
+        TX = {i: Z[i][0] @ self.B for i in h}
+        memo, out = {}, np.zeros((len(group),) * 2, complex)
+
+        def area(A, Ab, B, Bb):
+            k = round(A, 6), round(Ab, 6), round(B, 6), round(Bb, 6)
+            if k not in memo:
+                fr = mp.mpf(round(A * 72)) / 72                              # exact fractions: differences are whole
+                memo[k] = self.area(fr, fr + round(Ab - A), round(B) if abs(B - round(B)) < 1e-6 else mp.mpf(round(B * 72)) / 72, (round(B) if abs(B - round(B)) < 1e-6 else mp.mpf(round(B * 72)) / 72) + round(Bb - B), x_, y_)
+            return memo[k]
+        for n2, i2 in enumerate(group):
+            for n1, i1 in enumerate(group):
+                need, tot = self.X[i2] - self.X[i1], mp.mpc(0)
+                v1, v2 = self.cx[i1], self.cx[i2]
+                for J in h:                                                  # J next to chi (at z), K_ at 1
+                    for K_ in byp.get(tuple(need[:33] - self.X[J, :33]), ()):
+                        A, B = L(self.X[J], self.X[i1]), L(self.X[J], self.X[K_])
+                        am = mp.mpc(0)
+                        s0 = int(self.eps(v2, -v2))
+                        for a, (wa, ca) in enumerate(zip(*Z[J], strict=True)):
+                            hit = np.flatnonzero((wa + Z[K_][0] == v2 - v1).all(1))
+                            for b in hit:
+                                wb, cb = Z[K_][0][b], Z[K_][1][b]
+                                s = s0 * int(self.eps(-v2, wb)) * int(self.eps(-v2 + wb, wa)) * int(self.eps(-v2 + wb + wa, v1))
+                                am += s * complex(ca * cb) * area(A, Rr(TX[J][a], self.X[i1]), B, Rr(TX[J][a], TX[K_][b])) / float(np.sqrt(nn[J] * nn[K_]))
+                        if low[J][0] + low[K_][0] == 0 and (self.X[J, 33:42] + self.X[K_, 33:42] == need[33:42]).all():
+                            # piece k.psi of both: same exponentials in the lower picture, one more (1 - zbar)^-1, factor of the momenta
+                            (_, wa, sa), (_, wb, sb) = low[J], low[K_]
+                            s = s0 * sa * sb * int(self.eps(-v2, wb)) * int(self.eps(-v2 + wb, wa)) * int(self.eps(-v2 + wb + wa, v1))
+                            am -= s * y_ * area(A, Rr(self.X[J], self.X[i1]), B, Rr(self.X[J], self.X[K_]) - 1)
+                        tot += am * h[J] * h[K_]
+                        if parts is not None:
+                            parts.append((n2, n1, J, K_, -complex(am) / 2))
+                out[n2, n1] = -complex(tot) / 2
+        return out
+
+
+def cross(k, *what):
+    """mass matrices of the eights along directions, with the cross terms; control: the same amplitude for the (1,2,2) and for our other ordinary charged scalars against the Hessian of V"""
+    Q = Four(k)
+    V = Q.V
+    p, g = V.p, V.g
+    lab = np.round(p.b @ g.all.T).astype(int)
+    hel = p.br[:, 6:].sum(1)
+    e0 = np.flatnonzero((hel == 0) & (p.b @ g.all.T > -1e-6).all(1))
+    kinds = C(tuple(lab[i].tolist()) for i in e0)
+    print("string", k, "highest weights of the eights", dict(kinds))
+    ho = [tuple(l.tolist()) for l in lab[np.abs(hel) == 6] if (l >= 0).all() and l.any()]
+    for w in what:
+        f = point(V, w)
+        V.use = 0 * V.mu
+        print("direction", w, "| tree V", f"{V.value(f):.1e}", flush=True)
+        for l, _ in C(ho).most_common(4):
+            G = [i for i in np.flatnonzero((lab == l).all(1)) if abs(hel[i]) == 6]
+            M = Q.matrix(f, G)
+            H = np.zeros_like(M)
+            for a, i in enumerate(G):                                        # second derivatives of V in the same states
+                good = hel[i] == 6
+                n_ = V.at[i if good else int(Q.conj[i])]
+                for s, e in ((1, 1e-4), (1j, 1e-4)):
+                    d = np.zeros(len(f), complex)
+                    d[n_] = s * e
+                    dg = (V.value(f + d, True)[1] - V.value(f - d, True)[1]) / 2 / e
+                    dg = np.array([dg[V.at[j]] * Q.sign[V.at[j]] if hel[j] == 6 else dg[V.at[int(Q.conj[j])]].conj() * Q.sign[V.at[int(Q.conj[j])]] * Q.eps(Q.cx[j], -Q.cx[j]) for j in G])
+                    H[:, a] += dg * (np.conj(s) if good else s) / 2 * Q.sign[n_] * (1 if good else Q.eps(Q.cx[i], -Q.cx[i]))
+            off = ~np.eye(len(G), dtype=bool)
+            print("   control, charge", l, "states", len(G), "| largest off-diagonal of V", np.abs(H[off]).max().round(4) if len(G) > 1 else 0, "| amplitude minus V, diagonal and off", np.abs((M - H)[~off]).max().round(4), np.abs((M - H)[off]).max().round(4) if len(G) > 1 else 0, "| k", np.linalg.eigvalsh(M).round(3).tolist(), np.linalg.eigvalsh(H).round(3).tolist(), flush=True)
+        for l in kinds:
+            G = [i for i in np.flatnonzero((lab == l).all(1)) if hel[i] == 0]
+            M, M2 = Q.matrix(f, G), Q.matrix(f, G, ratio=.3)
+            e = np.linalg.eigvalsh((M + M.conj().T) / 2)
+            print("   eights", l, "fields", [int(i) for i in G], "| diagonal", np.diag(M).real.round(4).tolist(), "| off-diagonal, largest", np.abs(M - np.diag(np.diag(M))).max().round(4), "| hermitian to", f"{np.abs(M - M.conj().T).max():.0e}", "other limit", f"{np.abs(M - M2).max():.0e}", "| k", e.round(4).tolist(), "sum k^2", round(float((e**2).sum()), 4), flush=True)
+
+
+def safe(k, path, out, least=".004", steps="150"):
+    """among the zeros of D and F on the fields of PATH (sum u = 1, every u above LEAST): the one whose lightest eight is heaviest"""
+    Q = Four(k)
+    V = Q.V
+    p = V.p
+    z = pickle.load(open(path, "rb"))
+    a = [V.at[i] for i in z["fields"]]
+    Z = Zero(V, a)
+    lab = np.round(p.b @ V.g.all.T).astype(int)
+    e0 = np.flatnonzero((p.br[:, 6:].sum(1) == 0) & (p.b @ V.g.all.T > -1e-6).all(1))
+    G = [int(i) for i in e0 if (lab[i] == lab[e0[0]]).all()]
+    f, parts = np.zeros(len(V.F), complex), []
+    f[a] = z["phi"]
+    M0 = Q.matrix(f, G, parts=parts)
+    n = Z.n
+    slot = {int(i): (m, 0) for m, i in enumerate(z["fields"])} | {int(Q.conj[i]): (m, 1) for m, i in enumerate(z["fields"])}
+    T = np.zeros((4, 4, 2 * n, 2 * n), complex)
+    for i, j, J, K_, c in parts:
+        (x, s), (y, r) = slot[J], slot[K_]
+        T[i, j, x + n * s, y + n * r] += c
+    sg = Q.sign[a]
+
+    def mat(x):
+        h = (x[:n] + 1j * x[n:]) * sg
+        h = np.r_[h, h.conj()]
+        M = np.einsum("ijab,a,b->ij", T, h, h)
+        return (M + M.conj().T) / 2
+    x = np.r_[z["phi"].real, z["phi"].imag]
+    print("tensor against the matrix", np.abs(mat(x) - M0).max().round(8), "| trace of the even zero", np.trace(mat(x)).real.round(4))
+    rng, best = np.random.default_rng(4), None
+    lo = float(least)
+
+    def val(y):
+        y = y / np.linalg.norm(y)
+        u = y[:n]**2 + y[n:]**2
+        return np.linalg.eigvalsh(mat(y))[0] - 20 * np.maximum(lo - u, 0).sum()
+    for run in range(4):
+        y = x if run == 0 else Z.sharp(x + .05 * rng.normal(size=2 * n))
+        y, h = y / np.linalg.norm(y), .05
+        for _ in range(int(steps)):
+            J = np.vstack([Z.jac(y), 2 * y])
+            s, Vt = np.linalg.svd(J)[1:]
+            N = Vt[(s > 1e-7).sum():]
+            g = np.array([(val(y + 1e-6 * d) - val(y - 1e-6 * d)) / 2e-6 for d in N])
+            g = g + .3 * np.linalg.norm(g) * rng.normal(size=len(g)) / np.sqrt(len(g))      # the least eigenvalue has corners
+            d = N.T @ g / np.linalg.norm(g)
+            for h in h * np.array([2, 1, .5, .25, .125]):  # noqa: B020
+                w = Z.sharp(y + h * d, 8)
+                w = w / np.linalg.norm(w)
+                if np.abs(Z.eq(w)).max() < 1e-11 and val(w) > val(y):
+                    y = w
+                    break
+            h = max(min(h, .2), 1e-5)
+        u = y[:n]**2 + y[n:]**2
+        print("   run", run, "least k of the eights", np.linalg.eigvalsh(mat(y)).round(4).tolist(), "value", round(float(val(y)), 4), "| u from", u.min().round(4), "to", u.max().round(4), "| slope", round(float(V.mu[a] @ u), 4), flush=True)
+        if best is None or val(y) > val(best):
+            best = y
+    pickle.dump(dict(z, phi=best[:n] + 1j * best[n:]), open(out, "wb"))
+
+
 if __name__ == "__main__":
-    dict(space=space, quartic=quartic, real=real)[sys.argv[1]](*sys.argv[2:])
+    dict(space=space, quartic=quartic, real=real, beta=beta, eights=eights, cross=cross, safe=safe)[sys.argv[1]](*sys.argv[2:])

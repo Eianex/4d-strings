@@ -7,7 +7,6 @@ fall             : falling pairs and falling flat directions of the scalars of t
 loop I           : checks of the one-loop sum of string I (modular invariance, massless count) and V
 masses I [IDS]   : exact one-loop masses against the counting rule
 """
-import collections
 import glob
 import itertools
 import pickle
@@ -287,6 +286,129 @@ def masses(i, only="", n1="8", n2="16", nx="5", ny="3", NX="8", NY="6", tail="3"
         pickle.dump(D, open(DIR + f"masses_{i}.pkl", "wb"))
         v = np.flatnonzero(comp == comp[a])
         print(a, "box", int(s.out["s"][2][a, 0]), "size", len(v), "hand", int(Q.hand[a]), "ours", ch[v].any(0).astype(int).tolist(), "| exact", round(m2, 5), "rule", round(float(Q.mass(a)[0]), 5), "| pole", f"{G.c:.0e}", round(time.time() - t0), "s", flush=True)
+
+
+class Small:
+    """ordinary scalars of one string as steepest() and kinds() of build_whofirst read them: no cocycles, no potential"""
+    def __init__(self, s, Q, m):
+        from build_choose import strong
+        self.s, self.p = s, B.Place(s, s.sel)
+        b, br = self.p.b, self.p.br
+        self.F = np.flatnonzero(br[:, 6:].sum(1) == 6)
+        self.P, self.R, self.mu, self.w = b[self.F], br[self.F], m[self.F], np.round(72 * b[self.F]).astype(int)
+        self.S = np.round(2 * self.P @ s.sel.T).astype(int)
+        self.hid = np.abs(self.P @ strong(s).T).max(1) > 1e-6
+        self.neutral = (self.S == 0).all(1) & ~self.hid
+
+
+def rule_masses(s, Q, i=None):
+    """by the counting rule, or exact where masses_I.pkl has them"""
+    _, comp = connected_components(Q.root)
+    m, D = np.full(len(Q.p), np.nan), {}
+    if i is not None:
+        try:
+            D = pickle.load(open(DIR + f"masses_{i}.pkl", "rb"))
+        except FileNotFoundError:
+            pass
+    for c in range(comp.max() + 1):
+        v = np.flatnonzero(comp == c)
+        if np.isnan(m[v[0]]):
+            x = D.get(c, D.get(comp[Q.conj[v[0]]], Q.mass(v[0])[0]))
+            m[v] = m[Q.conj[v]] = x
+    return m, comp
+
+
+def first(*which):
+    """steepest group of ordinary fields with charge zero and D = F = 0, by kind, and the least mass^2 of every kind; breakers with a product breaker breaker sextet"""
+    from build_whofirst import kinds, steepest
+    A = load()
+    for i in which:
+        s = One(A[int(i)])
+        Q = Rule(s)
+        m, _ = rule_masses(s, Q, i)
+        V = Small(s, Q, m)
+        k, c = kinds(V, Q)
+        k = np.where(np.char.startswith(k.astype(str), "(4,1,2)"), "coloured, not weak", np.where(k == "(4,2,1)", "coloured and weak", k))
+        g = Q.conj[V.F]
+        bad = (Q.N[np.ix_(g, g)] > 0) | Q.root[np.ix_(g, g)]
+        low = {str(x): (round(float(V.mu[k == x].min()), 4), len({c[j] for j in np.flatnonzero(k == x)}), len({c[j] for j in np.flatnonzero((k == x) & (V.mu < 0))})) for x in sorted(set(k))}
+        zero = np.flatnonzero(Q.hand == 0)
+        print("STRING", i, s.nc + "+" + s.nw, "| kind: least mass^2, multiplets, negative", low, "| odd boxes: least", round(float(m[zero].min()), 4), "negative", int((m[zero] < 0).sum()), "of", len(zero), flush=True)
+        ok = np.ones(len(V.F), bool)
+        for nm, al, need in (("neutral only", k == "neutral", None), ("with colour", ok, V.S[:, :2].any(1)), ("with weak", ok, V.S[:, 3] != 0), ("electric or half charge", ok, V.S.any(1) & ~V.S[:, :2].any(1) & (V.S[:, 3] == 0)), ("anything", ok, None)):
+            if need is not None and not need.any():
+                continue
+            b, cut = steepest(V, bad, V.mu, al, need, most=60)
+            print(f"   {nm:24s}", "none" if b is None else f"{b[0]:+.4f} {dict(C(str(x) for x in k[b[1]]))}", "(search cut)" if cut else "", "| scalars", [] if b is None else [(int(g[x]), round(float(V.mu[x]), 4)) for x in b[1]], flush=True)
+
+
+def goes(*which):
+    """does the string go where it falls? the scalars of the odd boxes along its own steepest neutral group: sum of K u for each, and the size where the first one turns negative"""
+    from build_whofirst import kinds, steepest
+    A = load()
+    for i in which:
+        s = One(A[int(i)])
+        Q = Rule(s)
+        m, comp = rule_masses(s, Q, i)
+        V = Small(s, Q, m)
+        k, _ = kinds(V, Q)
+        g = Q.conj[V.F]
+        bad = (Q.N[np.ix_(g, g)] > 0) | Q.root[np.ix_(g, g)]
+        b, cut = steepest(V, bad, V.mu, k == "neutral", most=60)
+        rows, ch = [], np.round(2 * Q.p @ s.sel.T).astype(int)
+        for c in sorted({comp[x] for x in np.flatnonzero(Q.hand == 0)}):
+            v = np.flatnonzero(comp == c)
+            if comp[Q.conj[v[0]]] < c:
+                continue
+            x = float(Q.contact(v[0], g[b[1]]) @ b[2])
+            rows.append((round(x, 3), round(float(m[v[0]]), 4), int(Q.sec[v[0]][0]), "colour" if ch[v][:, :2].any() else "weak" if ch[v][:, 3].any() else "electric", round(-float(m[v[0]]) / x, 3) if x < -1e-6 else None))
+        rows.sort()
+        t = [r[4] for r in rows if r[4] is not None]
+        print("STRING", i, f"own direction {b[0]:+.4f}", [(int(g[x]), round(float(V.mu[x]), 4), round(float(y), 3)) for x, y in zip(b[1], b[2], strict=True)], "(search cut)" if cut else "", "| odd multiplets", len(rows), "that go down", len(t), "| first turns at size", min(t) if t else None, "| (sum K u, mass^2, box, kind, size)", rows[:5], flush=True)
+
+
+def same(seconds="100"):
+    """Z at one point and bosons - fermions of every string that differs"""
+    A, t0, c = load(), time.time(), C()
+    for n, d in enumerate(pickle.load(open(DIR + "keep.pkl", "rb"))):
+        if time.time() - t0 > float(seconds):
+            print("CLOCK at", n)
+            break
+        s = One(A[d["i"]])
+        k = [len(s.out[q][0]) for q in "fsv"]
+        z = L20.Zfun(Loop(s), [.11 + 1.3j])[0]
+        c[round(z.real, 4), round(z.imag, 4), k[1] + 2 * (k[2] + 22) + 4 - 2 * k[0]] += 1
+    print("(Re Z, Im Z, bosons - fermions): strings", dict(c), round(time.time() - t0), "s")
+
+
+def sextet(seconds="100"):
+    """strings with lock and a right-handed force: does a multiplet that breaks it (coloured, with a component without our charges) join itself or another breaker in a product of three with a coloured field?"""
+    A, t0, c = load(), time.time(), C()
+    try:
+        D = pickle.load(open(DIR + "sextet.pkl", "rb"))
+    except FileNotFoundError:
+        D = {}
+    todo = [d for d in pickle.load(open(DIR + "keep.pkl", "rb")) if d["lock"] and d["charged"]]
+    for d in todo:
+        if d["i"] in D:
+            continue
+        if time.time() - t0 > float(seconds):
+            print("CLOCK")
+            break
+        s = One(A[d["i"]])
+        Q = Rule(s)
+        ch, (_, comp) = np.round(2 * Q.p @ s.sel.T).astype(int), connected_components(Q.root)
+        col, zero = (ch[:, :2] != 0).any(1), (ch == 0).all(1)
+        br = {comp[x] for x in np.flatnonzero(zero & (Q.hand != 0)) if col[comp == comp[x]].any()}
+        on = np.array([x in br for x in comp])
+        i, j = np.nonzero(Q.N * np.outer(on & zero, on & col & (ch[:, 3] == 0)))
+        D[d["i"]] = len(br) // 2, len(i), sorted({round(float(Q.mass(np.flatnonzero(comp == x)[0])[0]), 4) for x in br})
+        pickle.dump(D, open(DIR + "sextet.pkl", "wb"))
+    for d in todo:
+        if d["i"] in D:
+            x = D[d["i"]]
+            c[d["place"][1], "breakers" if x[0] else "no breaker", "product" if x[1] else "no product", "one below -0.03" if x[2] and x[2][0] < -.03 else "none below -0.03"] += 1
+    print("done", len(D), "of", len(todo), dict(c))
 
 
 if __name__ == "__main__":

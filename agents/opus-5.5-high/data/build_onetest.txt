@@ -1,0 +1,294 @@
+# build-onetest, data. 1 January 2027. Strings of build-oneturn (numbers = lines of data/build_oneturn_strings.txt, branch build-excess @ 41255db6)
+# masses in g^2 M_s^2, sizes = sum of phi^2 in M_s^2
+## lists
+strings 450 {('lock', True): 318, ('lock', False): 132} | that differ 147 9 s
+lock Counter({True: 110, False: 37}) | (colour, weak, other charged roots of our block, lock) Counter({(('A5', 'A1'), 22, True): 48, (('D3', 'A1'), 8, True): 44, (('D3', 'A1'), 8, False): 37, (('A2', 'A1'), 0, True): 18})
+families by box [('{0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)}', 65), ('{4: (3, 3, 3, 3, 3)}', 48), ('{0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}', 18), ('{0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)}', 16)]
+{'i': 11, 'lock': [('A1+A1+D3', 1)], 'place': (2, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A1@5+A2@2+A2@3+D3@1', 'f': 416, 's': 756, 'odd': 192, 'copies': 4}
+{'i': 12, 'lock': [('A1+A1+D3', 1), ('A1+A1+D3', 3)], 'place': (2, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'f': 408, 's': 732, 'odd': 128, 'copies': 6}
+{'i': 13, 'lock': [('A1+A1+D3', 1)], 'place': (3, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A1@5+A2@2+A2@3+D3@1', 'f': 416, 's': 756, 'odd': 192, 'copies': 4}
+{'i': 31, 'lock': [('A1+A5', 1)], 'place': (2, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@3+A2@2+A4@3+A5@1', 'f': 512, 's': 900, 'odd': 288, 'copies': 8}
+{'i': 32, 'lock': [('A1+A5', 1)], 'place': (2, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@3+A1@3+A1@4+A1@5+A2@2+A2@3+A5@1', 'f': 528, 's': 948, 'odd': 320, 'copies': 8}
+{'i': 38, 'lock': [('A1+A1+D3', 2)], 'place': (1, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@2+A1@3+A2@1+D3@2+D3@3', 'f': 416, 's': 756, 'odd': 192, 'copies': 2}
+{'i': 66, 'lock': [('A1+A1+D3', 1)], 'place': (3, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@1+A1@2+A1@3+A2@3+D3@1+D3@2', 'f': 416, 's': 756, 'odd': 192, 'copies': 6}
+{'i': 101, 'lock': [('A1+A1+D3', 1)], 'place': (2, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@1+A1@2+A1@3+A2@2+D3@1+D3@3', 'f': 416, 's': 756, 'odd': 192, 'copies': 4}
+{'i': 109, 'lock': [('A1+A1+D3', 1), ('A1+A1+D3', 3)], 'place': (2, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'f': 408, 's': 732, 'odd': 128, 'copies': 12}
+{'i': 123, 'lock': [('A1+A1+D3', 3)], 'place': (2, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A1@5+A2@1+A2@2+D3@3', 'f': 416, 's': 756, 'odd': 192, 'copies': 2}
+{'i': 164, 'lock': [('A1+A5', 1)], 'place': (3, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@3+A2@3+A4@2+A5@1', 'f': 512, 's': 900, 'odd': 288, 'copies': 10}
+{'i': 165, 'lock': [('A1+A5', 1)], 'place': (3, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@2+A1@3+A1@4+A1@5+A2@2+A2@3+A5@1', 'f': 528, 's': 948, 'odd': 320, 'copies': 8}
+{'i': 218, 'lock': [('A1+A1+D3', 1), ('A1+A1+D3', 2)], 'place': (3, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A2@3+D3@1+D3@2', 'f': 408, 's': 732, 'odd': 128, 'copies': 8}
+{'i': 264, 'lock': [('A1+A1+D3', 2), ('A1+A1+D3', 3)], 'place': (1, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@1+D3@2+D3@3', 'f': 408, 's': 732, 'odd': 128, 'copies': 4}
+{'i': 348, 'lock': [('A1+A1+D3', 3)], 'place': (1, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@3+A1@3+A2@1+D3@2+D3@3', 'f': 416, 's': 756, 'odd': 192, 'copies': 2}
+{'i': 378, 'lock': [('A1+A5', 1)], 'place': (3, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@2+A1@3+A1@4+A1@5+A2@2+A2@3+A5@1', 'f': 528, 's': 948, 'odd': 320, 'copies': 2}
+{'i': 379, 'lock': [('A1+A1+D3', 3)], 'place': (2, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@3+A1@3+A2@2+D3@1+D3@3', 'f': 416, 's': 756, 'odd': 192, 'copies': 2}
+{'i': 448, 'lock': [('A1+A1+D3', 3)], 'place': (1, 'A2', 'A1'), 'extra': 0, 'charged': 0, 'boxes': {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)}, 'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A1@5+A2@1+A2@2+D3@3', 'f': 416, 's': 756, 'odd': 192, 'copies': 1}
+
+## fall: kind of odd scalar: [multiplets, pairs beyond the limit, multiplets with a falling D = F = 0 direction]
+28 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 107 | {'weak lock': [4, 24, 4], 'electric lock': [4, 24, 4]} | 7 s
+29 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 107 | {'weak lock': [8, 28, 8], 'electric lock': [8, 28, 8], 'colour lock': [4, 4, 4]} | 8 s
+30 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 67 | {'colour lock': [4, 4, 4], 'weak lock': [6, 26, 6], 'electric lock': [6, 26, 6]} | 10 s
+31 (2, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 151 | {'electric lock': [20, 66, 20], 'weak lock': [8, 8, 8]} | 15 s
+32 (2, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 159 | {'electric lock': [20, 96, 20], 'weak lock': [4, 30, 4]} | 20 s
+33 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 225 | {'weak': [8, 64, 8], 'colour': [8, 54, 8], 'electric': [12, 76, 12]} | 26 s
+34 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 237 | {'weak': [14, 162, 14], 'electric': [10, 100, 10], 'colour': [4, 38, 4]} | 36 s
+35 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'weak': [10, 108, 10], 'electric': [8, 94, 8], 'colour': [4, 38, 4]} | 43 s
+36 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'weak': [10, 108, 10], 'electric': [8, 94, 8], 'colour': [4, 38, 4]} | 49 s
+37 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'electric': [10, 78, 10], 'weak': [10, 76, 10], 'colour': [4, 26, 4]} | 56 s
+38 (1, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 139 | {'weak lock': [4, 24, 4], 'electric lock': [26, 142, 26]} | 63 s
+48 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 107 | {'weak lock': [8, 28, 8], 'colour lock': [4, 4, 4], 'electric lock': [8, 28, 8]} | 65 s
+49 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 237 | {'electric': [10, 100, 10], 'weak': [10, 100, 10], 'colour': [4, 36, 4]} | 73 s
+50 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 237 | {'electric': [10, 100, 10], 'weak': [10, 100, 10], 'colour': [4, 36, 4]} | 82 s
+52 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 223 | {'electric': [8, 76, 8], 'weak': [8, 88, 8], 'colour': [6, 46, 6]} | 90 s
+59 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 107 | {'colour lock': [4, 6, 4], 'weak lock': [8, 28, 8], 'electric lock': [8, 28, 8]} | 92 s
+60 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 20, 10], 'colour lock': [6, 6, 4]} | 95 s
+61 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 20, 10], 'colour lock': [6, 6, 4]} | 97 s
+62 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 193 | {'weak lock': [6, 84, 6]} | 101 s
+63 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 193 | {'weak lock': [6, 84, 6]} | 105 s
+64 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'colour lock': [4, 14, 4], 'weak lock': [8, 68, 8]} | 111 s
+65 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'weak lock': [8, 68, 8], 'colour lock': [4, 14, 4]} | 117 s
+66 (3, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 139 | {'electric lock': [26, 142, 26], 'weak lock': [4, 24, 4]} | 124 s
+72 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 237 | {'colour': [4, 36, 4], 'weak': [10, 100, 10], 'electric': [10, 100, 10]} | 133 s
+76 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 225 | {'electric': [12, 76, 12], 'colour': [8, 48, 8], 'weak': [8, 64, 8]} | 141 s
+77 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'weak': [10, 84, 10], 'electric': [10, 82, 10], 'colour': [4, 22, 4]} | 148 s
+78 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'weak': [10, 108, 10], 'electric': [8, 94, 8], 'colour': [4, 36, 4]} | 154 s
+79 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'electric': [8, 82, 8], 'weak': [10, 108, 10], 'colour': [4, 36, 4]} | 161 s
+80 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 237 | {'electric': [10, 100, 10], 'weak': [14, 166, 14], 'colour': [4, 36, 4]} | 171 s
+86 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 20, 10], 'colour lock': [6, 15, 4]} | 174 s
+87 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 20, 10], 'colour lock': [6, 15, 4]} | 176 s
+88 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 125 | {'weak lock': [6, 48, 6]} | 180 s
+89 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 125 | {'weak lock': [6, 48, 6]} | 183 s
+90 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'weak lock': [8, 68, 8], 'colour lock': [4, 18, 4]} | 188 s
+91 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'weak lock': [8, 68, 8], 'colour lock': [4, 18, 4]} | 194 s
+99 (3, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 147 | {'weak lock': [8, 44, 8], 'electric lock': [6, 38, 6]} | 198 s
+100 (3, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 223 | {'electric': [8, 94, 8], 'colour': [6, 48, 6], 'weak': [8, 76, 8]} | 206 s
+101 (2, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 139 | {'electric lock': [26, 142, 26], 'weak lock': [4, 24, 4]} | 215 s
+109 (2, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 105 | {'electric lock': [14, 64, 14]} | 218 s
+110 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 16, 10], 'colour lock': [6, 6, 4]} | 221 s
+111 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 16, 10], 'colour lock': [6, 6, 4]} | 224 s
+112 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 125 | {'weak lock': [6, 64, 6]} | 227 s
+113 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 125 | {'weak lock': [6, 64, 6]} | 230 s
+114 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'colour lock': [4, 14, 4], 'weak lock': [8, 64, 8]} | 236 s
+115 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'weak lock': [8, 64, 8], 'colour lock': [4, 14, 4]} | 241 s
+123 (2, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 139 | {'electric lock': [22, 108, 22], 'weak lock': [4, 20, 4]} | 244 s
+124 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 225 | {'weak': [12, 76, 12], 'electric': [8, 66, 8], 'colour': [8, 53, 8]} | 252 s
+125 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 237 | {'electric': [14, 168, 14], 'weak': [10, 100, 10], 'colour': [4, 37, 4]} | 262 s
+126 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 233 | {'weak': [8, 82, 8], 'colour': [4, 39, 4], 'electric': [10, 110, 10]} | 270 s
+127 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 233 | {'electric': [10, 110, 10], 'weak': [8, 94, 8], 'colour': [4, 39, 4]} | 276 s
+128 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 233 | {'weak': [10, 82, 10], 'electric': [10, 86, 10], 'colour': [4, 23, 4]} | 284 s
+136 (2, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 16, 10], 'colour lock': [6, 6, 4]} | 286 s
+137 (2, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 16, 10], 'colour lock': [6, 6, 4]} | 289 s
+138 (2, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 193 | {'weak lock': [6, 72, 6]} | 293 s
+139 (2, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 193 | {'weak lock': [6, 72, 6]} | 297 s
+140 (2, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'colour lock': [4, 14, 4], 'weak lock': [8, 64, 8]} | 303 s
+141 (2, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'weak lock': [8, 64, 8], 'colour lock': [4, 14, 4]} | 308 s
+146 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 225 | {'colour': [8, 48, 8], 'weak': [8, 64, 8], 'electric': [12, 76, 12]} | 316 s
+147 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'weak': [10, 84, 10], 'electric': [10, 82, 10], 'colour': [4, 22, 4]} | 324 s
+148 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 237 | {'weak': [14, 166, 14], 'electric': [10, 100, 10], 'colour': [4, 36, 4]} | 333 s
+149 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'colour': [4, 36, 4], 'weak': [10, 108, 10], 'electric': [8, 82, 8]} | 340 s
+150 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'weak': [10, 108, 10], 'electric': [8, 94, 8], 'colour': [4, 36, 4]} | 346 s
+151 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 131 | {'colour lock': [4, 12, 4], 'weak lock': [10, 34, 10], 'electric lock': [6, 10, 6]} | 350 s
+152 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 143 | {'electric lock': [6, 38, 6], 'colour lock': [4, 10, 4], 'weak lock': [2, 2, 2]} | 353 s
+153 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 151 | {'weak lock': [4, 18, 4], 'electric lock': [4, 18, 4], 'colour lock': [4, 12, 4]} | 357 s
+164 (3, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 151 | {'electric lock': [20, 66, 20], 'weak lock': [8, 8, 8]} | 362 s
+165 (3, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 159 | {'electric lock': [20, 96, 20], 'weak lock': [4, 30, 4]} | 368 s
+166 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 237 | {'weak': [10, 100, 10], 'colour': [4, 36, 4], 'electric': [10, 100, 10]} | 377 s
+167 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 237 | {'weak': [10, 100, 10], 'electric': [10, 100, 10], 'colour': [4, 36, 4]} | 386 s
+192 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 147 | {'electric lock': [8, 44, 8], 'weak lock': [6, 34, 6]} | 390 s
+194 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 225 | {'electric': [12, 76, 12], 'weak': [8, 64, 8], 'colour': [8, 48, 8]} | 399 s
+195 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'electric': [8, 82, 8], 'weak': [10, 108, 10], 'colour': [4, 36, 4]} | 406 s
+196 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'weak': [10, 108, 10], 'electric': [8, 94, 8], 'colour': [4, 36, 4]} | 413 s
+197 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'electric': [10, 82, 10], 'weak': [10, 84, 10], 'colour': [4, 22, 4]} | 422 s
+198 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 237 | {'electric': [10, 100, 10], 'weak': [14, 166, 14], 'colour': [4, 36, 4]} | 433 s
+209 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 223 | {'colour': [6, 50, 6], 'weak': [8, 88, 8], 'electric': [8, 76, 8]} | 441 s
+218 (3, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 105 | {'electric lock': [14, 60, 14]} | 443 s
+236 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 225 | {'colour': [8, 48, 8], 'weak': [8, 64, 8], 'electric': [12, 76, 12]} | 449 s
+237 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 233 | {'weak': [10, 76, 10], 'electric': [10, 78, 10], 'colour': [4, 24, 4]} | 457 s
+245 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 223 | {'electric': [8, 76, 8], 'weak': [8, 88, 8], 'colour': [6, 46, 6]} | 465 s
+253 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 147 | {'weak lock': [6, 32, 6], 'electric lock': [8, 40, 8]} | 469 s
+264 (1, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 105 | {'electric lock': [14, 60, 14]} | 472 s
+291 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'colour lock': [6, 9, 4], 'weak lock': [10, 20, 10]} | 474 s
+292 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'colour lock': [6, 9, 4], 'weak lock': [10, 20, 10]} | 477 s
+293 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 193 | {'weak lock': [6, 84, 6]} | 481 s
+294 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 193 | {'weak lock': [6, 84, 6]} | 485 s
+295 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'weak lock': [8, 68, 8], 'colour lock': [4, 16, 4]} | 490 s
+296 (1, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'weak lock': [8, 68, 8], 'colour lock': [4, 16, 4]} | 495 s
+298 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 223 | {'weak': [8, 76, 8], 'electric': [8, 94, 8], 'colour': [6, 48, 6]} | 503 s
+301 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 107 | {'weak lock': [4, 16, 4], 'electric lock': [4, 22, 4]} | 504 s
+302 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 107 | {'electric lock': [4, 20, 4], 'weak lock': [4, 20, 4]} | 506 s
+303 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 107 | {'electric lock': [8, 32, 8], 'weak lock': [8, 28, 8], 'colour lock': [4, 4, 4]} | 507 s
+304 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 147 | {'electric lock': [10, 43, 10], 'weak lock': [10, 38, 10]} | 510 s
+307 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 131 | {'electric lock': [6, 8, 6], 'weak lock': [10, 32, 10], 'colour lock': [4, 12, 4]} | 514 s
+308 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 151 | {'weak lock': [4, 20, 4], 'colour lock': [4, 12, 4], 'electric lock': [4, 20, 4]} | 518 s
+309 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 143 | {'colour lock': [4, 8, 4], 'electric lock': [6, 38, 6], 'weak lock': [2, 2, 2]} | 522 s
+318 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 147 | {'electric lock': [8, 40, 8], 'weak lock': [6, 32, 6]} | 526 s
+322 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 149 | {'weak lock': [4, 32, 4], 'electric lock': [4, 36, 4]} | 529 s
+323 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 149 | {'weak lock': [4, 36, 4], 'electric lock': [4, 32, 4]} | 532 s
+324 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 147 | {'electric lock': [10, 38, 10], 'weak lock': [10, 38, 10]} | 535 s
+325 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 107 | {'weak lock': [8, 28, 8], 'colour lock': [4, 4, 4], 'electric lock': [8, 28, 8]} | 537 s
+326 (2, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 67 | {'colour lock': [4, 4, 4], 'weak lock': [6, 26, 6], 'electric lock': [6, 26, 6]} | 539 s
+328 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 147 | {'weak lock': [6, 36, 6], 'electric lock': [8, 44, 8]} | 543 s
+336 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 107 | {'weak lock': [4, 16, 4], 'electric lock': [4, 20, 4]} | 545 s
+337 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 107 | {'weak lock': [4, 20, 4], 'electric lock': [4, 16, 4]} | 546 s
+338 (1, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 107 | {'colour lock': [4, 4, 4], 'weak lock': [8, 28, 8], 'electric lock': [8, 28, 8]} | 548 s
+341 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 67 | {'electric lock': [6, 26, 6], 'colour lock': [4, 5, 4], 'weak lock': [6, 26, 6]} | 550 s
+348 (1, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 139 | {'electric lock': [26, 142, 26], 'weak lock': [4, 24, 4]} | 557 s
+356 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 20, 10], 'colour lock': [6, 12, 4]} | 559 s
+357 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 165 | {'weak lock': [10, 20, 10], 'colour lock': [6, 12, 4]} | 562 s
+358 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 125 | {'weak lock': [6, 48, 6]} | 565 s
+359 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 125 | {'weak lock': [6, 48, 6]} | 569 s
+360 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'weak lock': [8, 68, 8], 'colour lock': [4, 16, 4]} | 574 s
+361 (3, 'A5', 'A1') charged 22 {4: (3, 3, 3, 3, 3)} | neutral 189 | {'weak lock': [8, 68, 8], 'colour lock': [4, 16, 4]} | 579 s
+373 (3, 'D3', 'A1') charged 8 {0: (2, 1, 1, 2, 1), 4: (1, 2, 2, 1, 2)} | neutral 107 | {'weak lock': [8, 28, 8], 'colour lock': [4, 4, 4], 'electric lock': [8, 28, 8]} | 581 s
+378 (3, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 159 | {'electric lock': [20, 96, 20], 'weak lock': [4, 30, 4]} | 586 s
+379 (2, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 139 | {'electric lock': [26, 142, 26], 'weak lock': [4, 24, 4]} | 594 s
+382 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 131 | {'electric lock': [10, 37, 10], 'weak lock': [6, 8, 6], 'colour lock': [4, 14, 4]} | 597 s
+384 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 151 | {'electric lock': [4, 22, 4], 'colour lock': [4, 12, 4], 'weak lock': [4, 20, 4]} | 601 s
+386 (2, 'D3', 'A1') charged 8 {0: (1, 2, 2, 1, 2), 4: (2, 1, 1, 2, 1)} | neutral 143 | {'colour lock': [4, 8, 4], 'electric lock': [2, 4, 2], 'weak lock': [6, 38, 6]} | 605 s
+448 (1, 'A2', 'A1') charged 0 {0: (3, 3, -1, -2, 3), 4: (0, 0, 4, 5, 0)} | neutral 139 | {'electric lock': [22, 108, 22], 'weak lock': [4, 20, 4]} | 608 s
+[((1, 'colour', False), 32), ((1, 'colour', True), 258), ((1, 'electric', True), 646), ((1, 'weak', True), 830), ((3, 'colour', True), 148), ((3, 'electric', True), 358), ((3, 'weak', True), 250)]
+
+## sextet
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+done 92 of 92 {('A5', 'breakers', 'no product', 'none below -0.03'): 48, ('D3', 'breakers', 'no product', 'none below -0.03'): 44}
+
+## first (masses by the rule)
+STRING 12 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0253, 15, 5), 'coloured and weak': (0.038, 3, 0), 'coloured, not weak': (-0.0253, 18, 5), 'electric': (-0.0633, 3, 2), 'hidden': (-0.038, 12, 2), 'neutral': (-0.0887, 35, 19)} | odd boxes: least 0.019 negative 0 of 128
+   neutral only             -0.0145 {'neutral': 7}  | scalars [(95, -0.0253), (227, -0.0253), (427, 0.0), (341, -0.038), (340, -0.038), (392, 0.0127), (395, 0.0127)]
+   with colour              -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'hidden': 2, 'neutral': 3, 'Higgs': 1}  | scalars [(162, 0.038), (106, -0.0127), (258, -0.038), (263, -0.038), (404, -0.0887), (436, 0.0127), (341, -0.038), (340, -0.038)]
+   with weak                -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'hidden': 2, 'neutral': 3, 'Higgs': 1} (search cut) | scalars [(171, 0.038), (106, -0.0127), (258, -0.038), (263, -0.038), (404, -0.0887), (430, 0.0127), (339, -0.038), (342, -0.038)]
+   electric or half charge  -0.0101 {'coloured, not weak': 4, 'electric': 1, 'hidden': 2, 'neutral': 4} (search cut) | scalars [(106, -0.0127), (104, 0.038), (258, -0.038), (263, -0.038), (247, -0.0253), (426, -0.0887), (435, 0.0633), (431, -0.0), (341, -0.038), (340, -0.038), (376, -0.0253)]
+   anything                 -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'hidden': 2, 'neutral': 3, 'Higgs': 1}  | scalars [(171, 0.038), (106, -0.0127), (258, -0.038), (263, -0.038), (404, -0.0887), (430, 0.0127), (339, -0.038), (342, -0.038)]
+STRING 11 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0422, 7, 6), 'coloured and weak': (0.0464, 3, 0), 'coloured, not weak': (-0.0169, 11, 5), 'electric': (-0.0549, 3, 2), 'hidden': (0.0084, 6, 0), 'neutral': (-0.0675, 45, 18)} | odd boxes: least -0.0359 negative 8 of 192
+   neutral only             -0.0317 {'neutral': 4}  | scalars [(172, -0.0675), (273, -0.0211), (434, 0.0296), (302, -0.0675)]
+   with colour              -0.0145 {'coloured, not weak': 3, 'neutral': 4} (search cut) | scalars [(150, -0.0042), (274, -0.0338), (431, 0.0296), (368, -0.0675), (388, 0.0211), (397, 0.0211), (394, -0.0675)]
+   with weak                -0.0101 {'neutral': 6, 'coloured, not weak': 1, 'coloured and weak': 1, 'Higgs': 1} (search cut) | scalars [(168, 0.0211), (111, 0.0084), (120, -0.0042), (119, 0.0464), (274, -0.0338), (434, 0.0296), (365, -0.0296), (394, -0.0675), (390, -0.0042)]
+   electric or half charge  -0.0108 {'neutral': 6, 'coloured, not weak': 2, 'electric': 1, 'Higgs': 2} (search cut) | scalars [(172, -0.0675), (120, -0.0042), (115, 0.0464), (265, 0.0296), (442, -0.0211), (303, -0.0675), (315, -0.0042), (333, -0.0675), (349, -0.0042), (394, -0.0675), (393, 0.0464)]
+   anything                 -0.0317 {'neutral': 4} (search cut) | scalars [(175, -0.0675), (272, -0.0211), (431, 0.0296), (303, -0.0675)]
+STRING 13 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0422, 7, 6), 'coloured and weak': (0.0464, 3, 0), 'coloured, not weak': (-0.0169, 11, 5), 'electric': (-0.0549, 3, 2), 'hidden': (0.0084, 6, 0), 'neutral': (-0.0675, 45, 18)} | odd boxes: least -0.0359 negative 8 of 192
+   neutral only             -0.0317 {'neutral': 4}  | scalars [(184, -0.0675), (264, 0.0296), (349, -0.0675), (345, -0.0211)]
+   with colour              -0.0145 {'coloured, not weak': 3, 'neutral': 4} (search cut) | scalars [(138, -0.0042), (265, 0.0296), (410, -0.0675), (427, 0.0211), (440, 0.0211), (437, -0.0675), (302, -0.0338)]
+   with weak                -0.0101 {'coloured, not weak': 1, 'coloured and weak': 1, 'neutral': 5, 'Higgs': 1} (search cut) | scalars [(109, -0.0042), (108, 0.0464), (97, 0.0084), (281, 0.0422), (412, -0.0296), (434, -0.0042), (437, -0.0675), (302, -0.0338)]
+   electric or half charge  -0.0108 {'neutral': 6, 'electric': 1, 'coloured, not weak': 2, 'Higgs': 2} (search cut) | scalars [(184, -0.0675), (100, 0.0464), (109, -0.0042), (273, -0.0211), (349, -0.0675), (375, -0.0042), (379, -0.0675), (391, -0.0042), (439, 0.0464), (437, -0.0675), (337, 0.0296)]
+   anything                 -0.0317 {'neutral': 4} (search cut) | scalars [(184, -0.0675), (273, -0.0211), (348, -0.0675), (337, 0.0296)]
+STRING 31 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0718, 13, 9), 'coloured and weak': (0.0127, 3, 0), 'coloured, not weak': (-0.038, 20, 9), 'electric': (-0.0887, 3, 2), 'neutral': (-0.0507, 38, 10)} | odd boxes: least 0.0063 negative 0 of 288
+   neutral only             -0.0127 {'neutral': 8}  | scalars [(95, 0.0253), (94, 0.0253), (260, -0.0338), (288, -0.0084), (467, -0.0464), (463, -0.0084), (393, -0.0464), (387, -0.0084)]
+   with colour              -0.0473 {'coloured, not weak': 4, 'electric': 1, 'neutral': 3, 'Higgs': 2} (search cut) | scalars [(108, -0.038), (122, 0.0507), (113, -0.0887), (82, -0.0507), (270, -0.0211), (253, -0.0084), (402, -0.0464), (426, -0.0464), (458, 0.0169), (389, -0.0464)]
+   with weak                -0.0538 {'neutral': 2, 'Higgs': 2}  | scalars [(82, -0.0507), (268, -0.0718), (403, -0.0464), (389, -0.0464)]
+   electric or half charge  -0.0108 {'neutral': 3, 'electric': 1, 'Higgs': 4} (search cut) | scalars [(81, -0.0507), (99, 0.0127), (240, 0.0169), (297, -0.0718), (403, -0.0464), (463, -0.0084), (390, -0.0464), (380, -0.0211)]
+   anything                 -0.0538 {'neutral': 2, 'Higgs': 2}  | scalars [(70, -0.0507), (268, -0.0718), (403, -0.0464), (391, -0.0464)]
+STRING 32 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.038, 11, 9), 'coloured and weak': (0.0127, 3, 0), 'coloured, not weak': (-0.038, 19, 4), 'electric': (-0.0887, 3, 2), 'neutral': (-0.076, 42, 23)} | odd boxes: least -0.019 negative 8 of 320
+   neutral only             -0.0380 {'neutral': 4}  | scalars [(93, -0.0253), (271, -0.0507), (414, -0.076), (331, -0.0)]
+   with colour              -0.0334 {'neutral': 4, 'coloured, not weak': 3, 'Higgs': 4} (search cut) | scalars [(143, -0.0507), (147, -0.038), (125, -0.038), (77, -0.038), (271, -0.0507), (267, -0.038), (312, -0.038), (470, -0.0253), (391, -0.0253), (404, -0.0253), (405, -0.0253)]
+   with weak                -0.0334 {'neutral': 4, 'coloured, not weak': 3, 'Higgs': 4} (search cut) | scalars [(143, -0.0507), (147, -0.038), (125, -0.038), (77, -0.038), (289, -0.038), (271, -0.0507), (267, -0.038), (470, -0.0253), (391, -0.0253), (404, -0.0253), (405, -0.0253)]
+   electric or half charge  -0.0177 {'neutral': 5, 'electric': 1, 'Higgs': 2} (search cut) | scalars [(88, -0.0253), (99, 0.0127), (284, -0.038), (271, -0.0507), (413, -0.0), (423, -0.0), (334, -0.076), (394, -0.0253)]
+   anything                 -0.0380 {'neutral': 4} (search cut) | scalars [(88, -0.0253), (271, -0.0507), (414, -0.076), (333, -0.0)]
+STRING 38 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0422, 11, 2), 'coloured and weak': (0.0464, 3, 0), 'coloured, not weak': (-0.0169, 16, 5), 'electric': (-0.0549, 3, 2), 'hidden': (0.0042, 9, 0), 'neutral': (-0.0718, 58, 28)} | odd boxes: least -0.0359 negative 24 of 192
+   neutral only             -0.0063 {'neutral': 4} (search cut) | scalars [(173, 0.0084), (299, -0.0422), (422, 0.0169), (348, -0.0084)]
+   with colour              -0.0228 {'coloured, not weak': 4, 'neutral': 4, 'Higgs': 3} (search cut) | scalars [(159, -0.0042), (120, -0.0042), (101, -0.0675), (278, 0.0211), (266, -0.0422), (292, 0.0211), (381, 0.0169), (424, -0.0718), (429, 0.0422), (353, -0.0718), (357, 0.0422)]
+   with weak                -0.0253 {'neutral': 3, 'Higgs': 2, 'hidden': 2} (search cut) | scalars [(101, -0.0675), (279, 0.0211), (266, -0.0422), (391, 0.0042), (424, -0.0718), (323, 0.0042), (309, 0.0169)]
+   electric or half charge  -0.0068 {'electric': 1, 'Higgs': 3, 'neutral': 4} (search cut) | scalars [(123, 0.0464), (259, -0.0169), (381, 0.0169), (424, -0.0718), (305, -0.0338), (308, -0.0464), (315, 0.0042), (310, 0.0169)]
+   anything                 -0.0253 {'neutral': 2, 'hidden': 2} (search cut) | scalars [(101, -0.0675), (266, -0.0422), (394, 0.0042), (320, 0.0042)]
+STRING 66 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0422, 11, 2), 'coloured and weak': (0.0464, 3, 0), 'coloured, not weak': (-0.0169, 16, 5), 'electric': (-0.0549, 3, 2), 'hidden': (0.0042, 9, 0), 'neutral': (-0.0718, 58, 28)} | odd boxes: least -0.0359 negative 24 of 192
+   neutral only             -0.0063 {'neutral': 4} (search cut) | scalars [(186, 0.0084), (290, -0.0422), (437, 0.0169), (367, -0.0084)]
+   with colour              -0.0228 {'coloured, not weak': 4, 'neutral': 4, 'Higgs': 2, 'hidden': 2} (search cut) | scalars [(173, -0.0042), (134, -0.0042), (97, -0.0675), (270, -0.0422), (266, 0.0211), (295, 0.0211), (374, 0.0042), (429, 0.0422), (425, -0.0718), (302, 0.0042), (359, 0.0422), (354, -0.0718)]
+   with weak                -0.0253 {'neutral': 3, 'Higgs': 2, 'hidden': 2} (search cut) | scalars [(97, -0.0675), (282, 0.0211), (270, -0.0422), (373, 0.0042), (425, -0.0718), (303, 0.0042), (307, 0.0169)]
+   electric or half charge  -0.0068 {'electric': 1, 'Higgs': 2, 'neutral': 5} (search cut) | scalars [(104, 0.0464), (263, -0.0169), (376, -0.0464), (425, -0.0718), (308, 0.0169), (319, -0.0338), (316, 0.0042), (305, -0.0464)]
+   anything                 -0.0253 {'neutral': 2, 'hidden': 2} (search cut) | scalars [(97, -0.0675), (270, -0.0422), (374, 0.0042), (302, 0.0042)]
+STRING 101 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0422, 11, 2), 'coloured and weak': (0.0464, 3, 0), 'coloured, not weak': (-0.0169, 16, 5), 'electric': (-0.0549, 3, 2), 'hidden': (0.0042, 9, 0), 'neutral': (-0.0718, 58, 28)} | odd boxes: least -0.0359 negative 24 of 192
+   neutral only             -0.0225 {'neutral': 7} (search cut) | scalars [(270, 0.0169), (306, -0.0464), (313, 0.0042), (318, -0.0338), (396, -0.0338), (419, -0.0718), (437, -0.0084)]
+   with colour              -0.0220 {'coloured, not weak': 4, 'neutral': 7, 'Higgs': 3, 'hidden': 2} (search cut) | scalars [(148, -0.0042), (100, -0.0675), (119, -0.0042), (301, 0.0169), (282, 0.0422), (306, -0.0464), (316, 0.0042), (319, -0.0338), (391, 0.0549), (374, 0.0042), (377, 0.0042), (396, -0.0338), (419, -0.0718), (337, 0.0211), (352, 0.0211), (366, -0.0422)]
+   with weak                -0.0253 {'neutral': 3, 'Higgs': 2, 'hidden': 4} (search cut) | scalars [(100, -0.0675), (301, 0.0169), (285, 0.0042), (288, 0.0042), (375, 0.0042), (376, 0.0042), (419, -0.0718), (339, 0.0211), (366, -0.0422)]
+   electric or half charge  -0.0068 {'electric': 1, 'Higgs': 2, 'neutral': 5} (search cut) | scalars [(120, 0.0464), (301, 0.0169), (306, -0.0464), (313, 0.0042), (318, -0.0338), (395, -0.0464), (419, -0.0718), (365, -0.0169)]
+   anything                 -0.0253 {'neutral': 2, 'hidden': 2} (search cut) | scalars [(100, -0.0675), (286, 0.0042), (376, 0.0042), (366, -0.0422)]
+STRING 109 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0253, 15, 5), 'coloured and weak': (0.038, 3, 0), 'coloured, not weak': (-0.0253, 18, 5), 'electric': (-0.0633, 3, 2), 'hidden': (-0.038, 12, 2), 'neutral': (-0.0887, 35, 19)} | odd boxes: least 0.019 negative 0 of 128
+   neutral only             -0.0145 {'neutral': 7}  | scalars [(91, -0.0253), (237, -0.0253), (368, -0.038), (396, -0.038), (422, 0.0127), (421, 0.0127), (338, 0.0)]
+   with colour              -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'hidden': 2, 'neutral': 3, 'Higgs': 1}  | scalars [(169, 0.038), (104, -0.0127), (258, -0.038), (261, -0.038), (367, -0.038), (368, -0.038), (315, -0.0887), (344, 0.0127)]
+   with weak                -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'hidden': 2, 'neutral': 3, 'Higgs': 1}  | scalars [(170, 0.038), (104, -0.0127), (258, -0.038), (261, -0.038), (367, -0.038), (368, -0.038), (315, -0.0887), (343, 0.0127)]
+   electric or half charge  -0.0101 {'coloured, not weak': 4, 'electric': 1, 'hidden': 2, 'neutral': 4} (search cut) | scalars [(100, -0.0127), (103, 0.038), (257, -0.038), (262, -0.038), (246, -0.0253), (367, -0.038), (368, -0.038), (412, -0.0253), (347, -0.0), (342, 0.0633), (337, -0.0887)]
+   anything                 -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'hidden': 2, 'neutral': 3, 'Higgs': 1}  | scalars [(170, 0.038), (104, -0.0127), (258, -0.038), (261, -0.038), (367, -0.038), (368, -0.038), (315, -0.0887), (343, 0.0127)]
+STRING 123 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0422, 7, 6), 'coloured and weak': (0.0464, 3, 0), 'coloured, not weak': (-0.0169, 11, 5), 'electric': (-0.0549, 3, 2), 'hidden': (0.0084, 6, 0), 'neutral': (-0.0675, 45, 18)} | odd boxes: least -0.0359 negative 8 of 192
+   neutral only             -0.0317 {'neutral': 4}  | scalars [(188, -0.0675), (262, 0.0296), (367, -0.0675), (343, -0.0211)]
+   with colour              -0.0114 {'neutral': 5, 'coloured and weak': 1, 'Higgs': 1, 'coloured, not weak': 1} (search cut) | scalars [(193, 0.0211), (116, 0.0464), (274, -0.0338), (390, -0.0042), (414, -0.0675), (412, 0.0211), (429, -0.0675), (334, 0.0296)]
+   with weak                -0.0101 {'neutral': 6, 'coloured and weak': 1, 'coloured, not weak': 1, 'Higgs': 1} (search cut) | scalars [(163, 0.0211), (118, 0.0464), (115, -0.0042), (99, 0.0084), (265, 0.0296), (414, -0.0675), (413, -0.0042), (430, -0.0296), (302, -0.0338)]
+   electric or half charge  -0.0034 {'neutral': 5, 'coloured, not weak': 2, 'electric': 1, 'Higgs': 2} (search cut) | scalars [(161, 0.0084), (157, -0.0675), (115, -0.0042), (112, 0.0464), (381, -0.0042), (398, -0.0675), (416, 0.0464), (414, -0.0675), (419, 0.0338), (428, -0.0296)]
+   anything                 -0.0317 {'neutral': 4} (search cut) | scalars [(191, -0.0675), (265, 0.0296), (365, -0.0675), (340, -0.0211)]
+STRING 164 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0718, 13, 9), 'coloured and weak': (0.0127, 3, 0), 'coloured, not weak': (-0.038, 20, 9), 'electric': (-0.0887, 3, 2), 'neutral': (-0.0507, 38, 10)} | odd boxes: least 0.0063 negative 0 of 288
+   neutral only             -0.0127 {'neutral': 7}  | scalars [(102, 0.0253), (267, -0.0084), (295, -0.0338), (445, -0.0084), (442, -0.0464), (368, -0.0084), (365, -0.0464)]
+   with colour              -0.0473 {'coloured, not weak': 5, 'electric': 1, 'neutral': 4, 'Higgs': 2} (search cut) | scalars [(131, -0.038), (122, -0.0887), (121, -0.038), (113, 0.0507), (69, -0.0507), (253, -0.0084), (311, -0.0211), (414, -0.0464), (448, -0.0464), (470, 0.0169), (335, -0.0464), (371, -0.0464)]
+   with weak                -0.0538 {'neutral': 2, 'Higgs': 2}  | scalars [(95, -0.0507), (280, -0.0718), (412, -0.0464), (363, -0.0464)]
+   electric or half charge  -0.0108 {'electric': 1, 'neutral': 3, 'Higgs': 4} (search cut) | scalars [(74, 0.0127), (93, -0.0507), (244, 0.0169), (309, -0.0718), (444, -0.0464), (445, -0.0084), (335, -0.0464), (389, -0.0211)]
+   anything                 -0.0538 {'neutral': 2, 'Higgs': 2}  | scalars [(95, -0.0507), (280, -0.0718), (412, -0.0464), (363, -0.0464)]
+STRING 165 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.038, 11, 9), 'coloured and weak': (0.0127, 3, 0), 'coloured, not weak': (-0.038, 19, 4), 'electric': (-0.0887, 3, 2), 'neutral': (-0.076, 42, 23)} | odd boxes: least -0.019 negative 8 of 320
+   neutral only             -0.0380 {'neutral': 4}  | scalars [(99, -0.0253), (274, -0.0507), (423, -0.0), (345, -0.076)]
+   with colour              -0.0285 {'coloured, not weak': 3, 'Higgs': 4, 'neutral': 1} (search cut) | scalars [(114, -0.038), (93, -0.038), (297, -0.038), (263, -0.0127), (484, -0.0253), (473, -0.0253), (383, -0.0253), (394, -0.0253)]
+   with weak                -0.0361 {'coloured, not weak': 3, 'neutral': 5, 'Higgs': 6} (search cut) | scalars [(136, -0.038), (114, -0.038), (81, -0.038), (98, -0.0253), (303, -0.038), (275, -0.038), (274, -0.0507), (320, -0.038), (424, -0.0), (465, -0.0253), (470, -0.0253), (371, -0.076), (406, -0.0253), (394, -0.0253)]
+   electric or half charge  -0.0177 {'electric': 1, 'neutral': 5, 'Higgs': 2} (search cut) | scalars [(82, 0.0127), (98, -0.0253), (287, -0.038), (274, -0.0507), (411, -0.0), (424, -0.0), (345, -0.076), (404, -0.0253)]
+   anything                 -0.0380 {'neutral': 4} (search cut) | scalars [(98, -0.0253), (274, -0.0507), (425, -0.076), (344, -0.0)]
+STRING 218 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0253, 15, 5), 'coloured and weak': (0.038, 3, 0), 'coloured, not weak': (-0.0253, 18, 5), 'electric': (-0.0633, 3, 2), 'hidden': (-0.038, 12, 2), 'neutral': (-0.0887, 35, 19)} | odd boxes: least 0.019 negative 0 of 128
+   neutral only             -0.0145 {'neutral': 7}  | scalars [(93, -0.0253), (227, -0.0), (409, -0.0253), (274, -0.038), (277, -0.038), (332, 0.0127), (337, 0.0127)]
+   with colour              -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'neutral': 3, 'Higgs': 1, 'hidden': 2}  | scalars [(162, 0.038), (101, -0.0127), (239, -0.0887), (231, 0.0127), (351, -0.038), (356, -0.038), (274, -0.038), (277, -0.038)]
+   with weak                -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'neutral': 3, 'Higgs': 1, 'hidden': 2}  | scalars [(162, 0.038), (101, -0.0127), (239, -0.0887), (231, 0.0127), (351, -0.038), (356, -0.038), (274, -0.038), (277, -0.038)]
+   electric or half charge  -0.0101 {'coloured, not weak': 4, 'electric': 1, 'neutral': 4, 'hidden': 2} (search cut) | scalars [(95, -0.0127), (89, 0.038), (226, -0.0887), (232, 0.0633), (236, 0.0), (351, -0.038), (356, -0.038), (422, -0.0253), (273, -0.038), (278, -0.038), (321, -0.0253)]
+   anything                 -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'neutral': 3, 'Higgs': 1, 'hidden': 2}  | scalars [(158, 0.038), (101, -0.0127), (239, -0.0887), (234, 0.0127), (351, -0.038), (356, -0.038), (273, -0.038), (278, -0.038)]
+STRING 264 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0253, 15, 5), 'coloured and weak': (0.038, 3, 0), 'coloured, not weak': (-0.0253, 18, 5), 'electric': (-0.0633, 3, 2), 'hidden': (-0.038, 12, 2), 'neutral': (-0.0887, 35, 19)} | odd boxes: least 0.019 negative 0 of 128
+   neutral only             -0.0145 {'neutral': 7}  | scalars [(95, -0.0253), (237, -0.0), (438, -0.0253), (276, -0.038), (275, -0.038), (327, 0.0127), (330, 0.0127)]
+   with colour              -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'neutral': 3, 'Higgs': 1, 'hidden': 2}  | scalars [(167, 0.038), (115, -0.0127), (247, -0.0887), (233, 0.0127), (363, -0.038), (366, -0.038), (274, -0.038), (277, -0.038)]
+   with weak                -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'neutral': 3, 'Higgs': 1, 'hidden': 2}  | scalars [(177, 0.038), (114, -0.0127), (247, -0.0887), (227, 0.0127), (363, -0.038), (366, -0.038), (274, -0.038), (277, -0.038)]
+   electric or half charge  -0.0101 {'coloured, not weak': 4, 'electric': 1, 'neutral': 4, 'hidden': 2} (search cut) | scalars [(114, -0.0127), (112, 0.038), (232, 0.0633), (228, 0.0), (234, -0.0887), (365, -0.038), (364, -0.038), (427, -0.0253), (274, -0.038), (277, -0.038), (340, -0.0253)]
+   anything                 -0.0253 {'coloured and weak': 1, 'coloured, not weak': 1, 'neutral': 3, 'Higgs': 1, 'hidden': 2}  | scalars [(177, 0.038), (114, -0.0127), (247, -0.0887), (227, 0.0127), (363, -0.038), (366, -0.038), (274, -0.038), (277, -0.038)]
+STRING 348 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0422, 11, 2), 'coloured and weak': (0.0464, 3, 0), 'coloured, not weak': (-0.0169, 16, 5), 'electric': (-0.0549, 3, 2), 'hidden': (0.0042, 9, 0), 'neutral': (-0.0718, 58, 28)} | odd boxes: least -0.0359 negative 24 of 192
+   neutral only             -0.0190 {'neutral': 4} (search cut) | scalars [(101, -0.0042), (275, 0.0338), (442, -0.0718), (339, -0.0338)]
+   with colour              -0.0228 {'coloured, not weak': 4, 'neutral': 4, 'Higgs': 2, 'hidden': 2} (search cut) | scalars [(187, -0.0042), (132, -0.0042), (109, -0.0675), (273, -0.0422), (269, 0.0211), (294, 0.0211), (379, 0.0042), (442, -0.0718), (434, 0.0422), (307, 0.0042), (371, -0.0718), (362, 0.0422)]
+   with weak                -0.0253 {'neutral': 3, 'Higgs': 2, 'hidden': 2} (search cut) | scalars [(109, -0.0675), (280, 0.0211), (273, -0.0422), (379, 0.0042), (442, -0.0718), (307, 0.0042), (312, 0.0169)]
+   electric or half charge  -0.0051 {'neutral': 3, 'electric': 1, 'Higgs': 2, 'hidden': 2} (search cut) | scalars [(109, -0.0675), (123, 0.0464), (266, -0.0169), (273, -0.0422), (379, 0.0042), (406, 0.0169), (307, 0.0042), (345, -0.0464)]
+   anything                 -0.0253 {'neutral': 2, 'hidden': 2} (search cut) | scalars [(109, -0.0675), (273, -0.0422), (378, 0.0042), (308, 0.0042)]
+STRING 378 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.038, 11, 9), 'coloured and weak': (0.0127, 3, 0), 'coloured, not weak': (-0.038, 19, 4), 'electric': (-0.0887, 3, 2), 'neutral': (-0.076, 42, 23)} | odd boxes: least -0.019 negative 8 of 320
+   neutral only             -0.0380 {'neutral': 4}  | scalars [(95, -0.0253), (293, -0.0), (461, -0.0507), (338, -0.076)]
+   with colour              -0.0367 {'coloured, not weak': 3, 'neutral': 6, 'Higgs': 4} (search cut) | scalars [(135, -0.038), (114, -0.038), (85, -0.038), (95, -0.0253), (263, -0.0253), (312, -0.076), (417, -0.038), (461, -0.0507), (345, -0.0), (403, -0.0253), (400, -0.0253), (399, -0.0253), (394, -0.0253)]
+   with weak                -0.0370 {'coloured, not weak': 3, 'neutral': 7, 'Higgs': 4} (search cut) | scalars [(135, -0.038), (114, -0.038), (85, -0.038), (95, -0.0253), (293, -0.0), (312, -0.076), (417, -0.038), (436, -0.038), (461, -0.0507), (345, -0.0), (402, -0.0253), (401, -0.0253), (399, -0.0253), (394, -0.0253)]
+   electric or half charge  -0.0177 {'electric': 1, 'neutral': 6, 'Higgs': 4} (search cut) | scalars [(78, 0.0127), (95, -0.0253), (295, -0.0), (286, -0.076), (250, -0.0253), (427, -0.038), (424, -0.038), (461, -0.0507), (349, -0.0), (345, -0.0), (384, -0.0253)]
+   anything                 -0.0380 {'neutral': 4} (search cut) | scalars [(95, -0.0253), (286, -0.076), (461, -0.0507), (345, -0.0)]
+STRING 379 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0422, 11, 2), 'coloured and weak': (0.0464, 3, 0), 'coloured, not weak': (-0.0169, 16, 5), 'electric': (-0.0549, 3, 2), 'hidden': (0.0042, 9, 0), 'neutral': (-0.0718, 58, 28)} | odd boxes: least -0.0359 negative 24 of 192
+   neutral only             -0.0225 {'neutral': 7} (search cut) | scalars [(275, 0.0169), (312, -0.0464), (327, -0.0338), (318, 0.0042), (377, -0.0338), (423, -0.0718), (438, -0.0084)]
+   with colour              -0.0211 {'coloured, not weak': 5, 'neutral': 7, 'hidden': 2, 'Higgs': 2} (search cut) | scalars [(152, -0.0042), (115, -0.0042), (97, -0.0675), (261, 0.0422), (312, -0.0464), (327, -0.0338), (318, 0.0042), (374, 0.0549), (379, 0.0042), (380, 0.0042), (377, -0.0338), (420, 0.0422), (423, -0.0718), (336, 0.0211), (358, -0.0422), (357, 0.0211)]
+   with weak                -0.0253 {'neutral': 3, 'Higgs': 2, 'hidden': 2} (search cut) | scalars [(97, -0.0675), (287, 0.0169), (291, 0.0042), (379, 0.0042), (423, -0.0718), (332, 0.0211), (358, -0.0422)]
+   electric or half charge  -0.0068 {'electric': 1, 'Higgs': 2, 'neutral': 5} (search cut) | scalars [(113, 0.0464), (283, 0.0169), (289, -0.0464), (301, -0.0338), (298, 0.0042), (378, -0.0464), (423, -0.0718), (356, -0.0169)]
+   anything                 -0.0253 {'neutral': 5, 'Higgs': 2} (search cut) | scalars [(97, -0.0675), (287, 0.0169), (312, -0.0464), (324, -0.0338), (321, 0.0042), (423, -0.0718), (357, 0.0211)]
+STRING 448 A2+A1 | kind: least mass^2, multiplets, negative {'Higgs': (-0.0422, 7, 6), 'coloured and weak': (0.0464, 3, 0), 'coloured, not weak': (-0.0169, 11, 5), 'electric': (-0.0549, 3, 2), 'hidden': (0.0084, 6, 0), 'neutral': (-0.0675, 45, 18)} | odd boxes: least -0.0359 negative 8 of 192
+   neutral only             -0.0317 {'neutral': 4}  | scalars [(180, -0.0675), (273, -0.0211), (373, -0.0675), (334, 0.0296)]
+   with colour              -0.0145 {'coloured, not weak': 3, 'neutral': 4} (search cut) | scalars [(156, -0.0042), (263, 0.0296), (441, -0.0675), (426, 0.0211), (437, 0.0211), (433, -0.0675), (309, -0.0338)]
+   with weak                -0.0127 {'neutral': 5, 'Higgs': 2} (search cut) | scalars [(112, 0.0084), (131, -0.0422), (281, -0.0338), (385, -0.0042), (433, -0.0675), (302, 0.0422), (334, 0.0296)]
+   electric or half charge  -0.0051 {'neutral': 4, 'coloured, not weak': 2, 'electric': 1, 'Higgs': 3} (search cut) | scalars [(116, -0.0042), (113, -0.0042), (129, -0.0042), (123, 0.0464), (404, -0.0675), (387, -0.0042), (386, -0.0042), (425, 0.0338), (433, -0.0675), (431, 0.0464)]
+   anything                 -0.0317 {'neutral': 4} (search cut) | scalars [(180, -0.0675), (263, 0.0296), (372, -0.0675), (345, -0.0211)]
+
+## goes
+STRING 11 own direction -0.0317 [(172, -0.0675, 0.25), (273, -0.0211, 0.25), (434, 0.0296, 0.25), (302, -0.0675, 0.25)]  | odd multiplets 26 that go down 14 | first turns at size 0.036 | (sum K u, mass^2, box, kind, size) [(-0.414, 0.0148, 1, 'electric', 0.036), (-0.414, 0.0274, 1, 'weak', 0.066), (-0.414, 0.0401, 3, 'electric', 0.097), (-0.331, 0.0675, 1, 'electric', 0.204), (-0.329, 0.0675, 1, 'electric', 0.205)]
+STRING 32 own direction -0.0380 [(93, -0.0253, 0.25), (271, -0.0507, 0.25), (414, -0.076, 0.25), (331, -0.0, 0.25)]  | odd multiplets 24 that go down 14 | first turns at size -0.118 | (sum K u, mass^2, box, kind, size) [(-0.34, -0.019, 1, 'electric', -0.056), (-0.34, 0.0823, 1, 'electric', 0.242), (-0.338, 0.0317, 3, 'electric', 0.094), (-0.299, 0.095, 3, 'weak', 0.317), (-0.256, 0.038, 1, 'electric', 0.148)]
+STRING 12 own direction -0.0145 [(95, -0.0253, 0.143), (227, -0.0253, 0.143), (427, 0.0, 0.143), (341, -0.038, 0.143), (340, -0.038, 0.143), (392, 0.0127, 0.143), (395, 0.0127, 0.143)]  | odd multiplets 14 that go down 10 | first turns at size 0.113 | (sum K u, mass^2, box, kind, size) [(-0.189, 0.0443, 3, 'electric', 0.234), (-0.169, 0.019, 1, 'electric', 0.113), (-0.169, 0.019, 1, 'electric', 0.113), (-0.169, 0.0317, 1, 'electric', 0.187), (-0.169, 0.0317, 1, 'electric', 0.187)]
+STRING 31 own direction -0.0127 [(95, 0.0253, 0.125), (94, 0.0253, 0.125), (260, -0.0338, 0.125), (288, -0.0084, 0.125), (467, -0.0464, 0.125), (463, -0.0084, 0.125), (393, -0.0464, 0.125), (387, -0.0084, 0.125)]  | odd multiplets 28 that go down 13 | first turns at size 0.038 | (sum K u, mass^2, box, kind, size) [(-0.313, 0.0359, 1, 'electric', 0.115), (-0.313, 0.0359, 1, 'electric', 0.115), (-0.313, 0.0359, 1, 'electric', 0.115), (-0.313, 0.0359, 1, 'electric', 0.115), (-0.166, 0.0063, 3, 'electric', 0.038)]
+STRING 38 own direction -0.0063 [(173, 0.0084, 0.25), (299, -0.0422, 0.25), (422, 0.0169, 0.25), (348, -0.0084, 0.25)] (search cut) | odd multiplets 30 that go down 14 | first turns at size -0.299 | (sum K u, mass^2, box, kind, size) [(-0.38, -0.0359, 3, 'electric', -0.094), (-0.38, 0.0021, 1, 'electric', 0.006), (-0.38, 0.0021, 1, 'electric', 0.006), (-0.38, 0.0148, 3, 'electric', 0.039), (-0.34, 0.0232, 1, 'electric', 0.068)]
+STRING 13 own direction -0.0317 [(184, -0.0675, 0.25), (264, 0.0296, 0.25), (349, -0.0675, 0.25), (345, -0.0211, 0.25)]  | odd multiplets 26 that go down 19 | first turns at size 0.028 | (sum K u, mass^2, box, kind, size) [(-0.382, 0.0148, 1, 'electric', 0.039), (-0.382, 0.0274, 1, 'weak', 0.072), (-0.382, 0.0401, 3, 'electric', 0.105), (-0.365, 0.0296, 1, 'electric', 0.081), (-0.363, 0.0675, 1, 'electric', 0.186)]
+STRING 123 own direction -0.0317 [(188, -0.0675, 0.25), (262, 0.0296, 0.25), (367, -0.0675, 0.25), (343, -0.0211, 0.25)]  | odd multiplets 26 that go down 19 | first turns at size 0.028 | (sum K u, mass^2, box, kind, size) [(-0.382, 0.0148, 1, 'electric', 0.039), (-0.382, 0.0274, 1, 'weak', 0.072), (-0.382, 0.0401, 3, 'electric', 0.105), (-0.365, 0.0296, 1, 'electric', 0.081), (-0.363, 0.0675, 1, 'electric', 0.186)]
+STRING 448 own direction -0.0317 [(180, -0.0675, 0.25), (273, -0.0211, 0.25), (373, -0.0675, 0.25), (334, 0.0296, 0.25)]  | odd multiplets 26 that go down 19 | first turns at size 0.028 | (sum K u, mass^2, box, kind, size) [(-0.382, 0.0148, 1, 'electric', 0.039), (-0.382, 0.0274, 1, 'weak', 0.072), (-0.382, 0.0401, 3, 'electric', 0.105), (-0.365, 0.0296, 1, 'electric', 0.081), (-0.363, 0.0675, 1, 'electric', 0.186)]
+STRING 165 own direction -0.0380 [(99, -0.0253, 0.25), (274, -0.0507, 0.25), (423, -0.0, 0.25), (345, -0.076, 0.25)]  | odd multiplets 24 that go down 13 | first turns at size -0.09 | (sum K u, mass^2, box, kind, size) [(-0.338, 0.095, 3, 'weak', 0.281), (-0.299, 0.0317, 3, 'electric', 0.106), (-0.288, -0.019, 1, 'electric', -0.066), (-0.288, 0.0823, 1, 'electric', 0.286), (-0.256, 0.038, 1, 'electric', 0.148)]
+STRING 378 own direction -0.0380 [(95, -0.0253, 0.25), (293, -0.0, 0.25), (461, -0.0507, 0.25), (338, -0.076, 0.25)]  | odd multiplets 24 that go down 14 | first turns at size -0.11 | (sum K u, mass^2, box, kind, size) [(-0.371, 0.038, 1, 'electric', 0.103), (-0.365, 0.095, 3, 'weak', 0.26), (-0.338, 0.0317, 3, 'electric', 0.094), (-0.327, -0.019, 1, 'electric', -0.058), (-0.327, 0.0823, 1, 'electric', 0.252)]
+
+## exact masses, string 11
+302 box 2 size 2 hand 6 ours [0, 0, 0, 0] | exact -0.06861 rule -0.06755 | pole 6e+01 22 s
+434 box 2 size 2 hand 6 ours [0, 0, 0, 0] | exact 0.02561 rule 0.02955 | pole 6e+01 34 s
+273 box 2 size 2 hand 6 ours [0, 0, 0, 0] | exact -0.02505 rule -0.02111 | pole 6e+01 45 s
+119 box 0 size 6 hand 6 ours [1, 1, 1, 1] | exact 0.04536 rule 0.04644 | pole 3e-01 56 s
+150 box 0 size 3 hand 6 ours [1, 1, 1, 0] | exact -0.00212 rule -0.00422 | pole 3e-01 67 s
+172 box 0 size 2 hand 6 ours [0, 0, 0, 0] | exact -0.06861 rule -0.06755 | pole 3e-01 79 s
+274 box 2 size 1 hand 6 ours [0, 0, 0, 0] | exact -0.03202 rule -0.03377 | pole 6e+01 91 s
+457 box 3 size 2 hand 0 ours [0, 0, 1, 0] | exact -0.03372 rule -0.03588
+230 box 1 size 2 hand 0 ours [0, 0, 1, 0] | exact 0.01383 rule 0.01478
+
+## same: all 147 strings Z(0.11 + 1.3 i) = 4326.9245 - 3362.2543 i, bosons - fermions 48; V = +0.01322 M_s^4 (strings 11, 12, 31, 32, 38 integrated)
+
+## forces with free masses
+11 kY 1.6667 {(1, 1, 0): 125.5, (3, 2, 5): 1.0, (1, 2, 3): 5.0, (1, 1, 3): 22.0, (1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 4.0} | miss free (2.9, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | without lock (6.08, 41.5, {(3, 1, 2): 0.2}) | within 100 (5.64, 41.0)
+32 kY 1.6667 {(1, 1, 0): 121.5, (3, 2, 5): 1.0, (1, 2, 3): 13.0, (1, 1, 3): 34.0, (1, 2, 0): 6.0, (3, 1, 1): 6.0, (3, 1, 2): 8.0} | miss free (0.0, 22.7, {(1, 2, 0): 5.19, (3, 1, 1): 6.0, (3, 2, 5): 0.61}) | without lock (6.08, 41.5, {(3, 1, 2): 0.2}) | within 100 (4.76, 39.9)
+12 kY 1.6667 {(1, 1, 0): 121.5, (3, 2, 5): 1.0, (1, 2, 3): 7.0, (1, 1, 3): 16.0, (3, 1, 2): 8.0} | miss free (6.08, 41.5, {(3, 1, 2): 0.2}) | without lock (6.08, 41.5, {(3, 1, 2): 0.2}) | within 100 (6.08, 41.5)
+31 kY 1.6667 {(1, 1, 0): 121.5, (3, 2, 5): 1.0, (1, 2, 3): 13.0, (1, 1, 3): 26.0, (1, 2, 0): 6.0, (3, 1, 1): 6.0, (3, 1, 2): 8.0} | miss free (0.0, 22.7, {(1, 2, 0): 5.19, (3, 1, 1): 6.0, (3, 2, 5): 0.61}) | without lock (6.08, 41.5, {(3, 1, 2): 0.2}) | within 100 (4.76, 39.9)
+38 kY 1.6667 {(1, 1, 0): 125.5, (3, 2, 5): 1.0, (3, 1, 2): 4.0, (1, 2, 0): 2.0, (1, 1, 3): 22.0, (3, 1, 1): 2.0, (1, 2, 3): 5.0} | miss free (2.9, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2}) | without lock (6.08, 41.5, {(3, 1, 2): 0.2}) | within 100 (5.64, 41.0)

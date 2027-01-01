@@ -127,11 +127,11 @@ def load(k, num, which=0):
 
 class Rules:
     """rules of order three of a string (they keep SU(4) x SU(2) x SU(2) x SU(8)) as vectors u: charge of a state = 3 p.u mod 3"""
-    def __init__(self, p, g):
+    def __init__(self, p, g, m=3):
         self.A = np.vstack([p.f, p.b])
         self.E, self.f = coordinates(self.A, g.all)
-        self.K = kernel(self.f(g.all), len(self.E), 3)
-        self.Q = self.f(self.A) @ self.K.T % 3
+        self.K = kernel(self.f(g.all), len(self.E), m)
+        self.Q = self.f(self.A) @ self.K.T % m
         self.dual = np.linalg.pinv(self.E).T                                # rows: dual basis
 
 
@@ -518,6 +518,103 @@ def door(k):
         print("     D = 0: fields on", len(on), "of them in a 10 or 10b", int(ch.sum()), "| roots of SU(5) and other visible left", left, "| U(1) left besides charge-blind ones", u1, "| neutral without hand", odd, "| heavy quarks at first order", p.tops()[:2], flush=True)
 
 
+def light5(k, first, last, tries="12", m="3"):
+    """every rule of order M of strings FIRST..LAST of door(): families 10 with charge f, 5b with -3f, singlets e with 5f and a Higgs 5 with -2f (all three Yukawas allowed); what the rule leaves light besides; D = 0 with only the fields it allows, a 10 and its 10b among them, and only our forces and SU(8) left"""
+    for n, (_a, s, p) in enumerate(strings5(k)):
+        if int(first) <= n < int(last):
+            fivelight(f"S {n}", s, p, tries, int(m))
+
+
+def fivelight(n, s, p, tries="12", m=3):
+    """the count of light5() for one string"""
+    from types import SimpleNamespace
+    A4, A7 = next(x for m, x, w in s.G if m == "A4" and w == 1), next(x for m, x, w in s.G if m == "A7" and w == 2)
+    R = Rules(SimpleNamespace(f=p.f, b=p.b), SimpleNamespace(all=np.vstack([A4, A7])), m)
+    co = np.array(list(np.ndindex(*(m,) * len(R.K))), np.int8)[1:]
+    co = co[co[np.arange(len(co)), np.argmax(co != 0, 1)] == 1]
+    Q = R.Q.astype(np.int16) @ co.T.astype(np.int16) % m
+    Qf, Qb = Q[:len(p.f)], Q[len(p.f):]
+    F = {}
+    for q in "QudLe":
+        x, y = (np.stack([(Qf[p.F[z]] == c).sum(0) for c in range(m)], 1) for z in (q, "~" + q))
+        F[q] = x - y[:, [-c % m for c in range(m)]]                                       # net number of every charge
+    ok = np.zeros(len(co), int) - 1
+    for f in range(m):
+        want, h = {"Q": f, "u": -3 * f % m, "L": -3 * f % m, "e": 5 * f % m}, -2 * f % m
+        H = (Qb[p.B["H_d"]] == h).any(0) | (Qb[p.B["H_u"]] == -h % m).any(0)
+        good = H.copy()
+        for q, c in want.items():
+            good &= F[q][:, c] >= (3 if q != "e" else 0)
+        ok[good & (ok < 0)] = f
+    I = np.flatnonzero(ok >= 0)
+    spare = {q: np.abs(F[q][I] - 3 * np.eye(m, dtype=int)[c]).sum(1) // 2 for q, c in (("Q", ok[I]), ("u", -3 * ok[I] % m), ("L", -3 * ok[I] % m))}
+    D_ = np.abs(F["d"][I] - 3 * np.eye(m, dtype=int)[ok[I]]).sum(1) // 2
+    cnt = C(zip(spare["Q"].tolist(), spare["u"].tolist(), D_.tolist(), spare["L"].tolist(), strict=True))
+    cls = np.round((((co[I].astype(int) @ R.K) % m @ R.dual) ** 2).sum(1)).astype(int) % (2 * m)
+    print("string", n, "| rules", len(co), "| three families married with all Yukawas", len(I), "| spare pairs (Q, u, d, L), most frequent", cnt.most_common(6))
+    al, _ = p.neutral()
+    t = [j for j in range(len(I)) if 2 <= spare["Q"][j] <= 4 and spare["u"][j] == 0]
+    col = np.array([tenkind(p, A4, x) for x in p.b[al]])
+    both_ = ((Qb[al][:, I] == 0) & (col == 1)[:, None]).any(0) & ((Qb[al][:, I] == 0) & (col == -1)[:, None]).any(0)
+    r0 = len(t), int((cls[t] == 0).sum())
+    t = [j for j in t if both_[j]]
+    t.sort(key=lambda j: spare["L"][j])
+    r = C()
+    for j in t[:int(tries)]:
+        on = al[Qb[al, I[j]] == 0]
+        z = zero(p, on)
+        vis = s.roots[np.abs(s.roots @ A7.T).max(1) < 1e-6]
+        left = int((np.abs(vis @ p.b[z].T).max(1) < 1e-6).sum()) if len(z) else len(vis)
+        rank = 22 - int(np.linalg.matrix_rank(np.vstack([p.b[z], p.S, A7]), tol=1e-6))
+        nb = int((np.abs(p.b[z] @ A4.T).max(1) > 1e-6).sum())
+        r["pairs of 10", int(spare["Q"][j]), "of 5 (D, H)", int(spare["L"][j]), "class", int(cls[j]), "fields on", len(z), "in 10 or 10b", nb, "roots left", left, "U(1) left", rank, "PASSES" if left == 8 and not rank and nb else ""] += 1
+    print("     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides:", *r0, "(of class 0) | of them with a 10 and a 10b without charge:", len(t), int((cls[t] == 0).sum()), "| breakers on offer: 10", int((col == 1).sum()), "10b", int((col == -1).sum()), "| D = 0 of the first", min(len(t), int(tries)))
+    for q, v in r.most_common():
+        print("       ", v, *q, flush=True)
+
+
+def tenkind(p, A4, v):
+    """1, -1, 0: the neutral scalar v lies in a 10, in a 10b, in neither"""
+    w = v @ np.linalg.pinv(A4) @ A4
+    if np.abs(w).max() < 1e-6:
+        return 0
+    q = p.f[p.F["Q"][0]] @ np.linalg.pinv(A4) @ A4                           # a Q of the families lies in a 10
+    return 1 if whole((w - q) @ np.linalg.pinv(A4)).all() else -1            # same class of weights: the difference is a combination of roots
+
+
+def zero(p, on):
+    """largest set of the fields ON that can be on together with D = 0"""
+    from scipy.optimize import linprog
+    P, m = p.b[on], len(on)
+    if not m:
+        return on
+    r = linprog(np.r_[np.zeros(m), -np.ones(m)], A_ub=np.hstack([-np.eye(m), np.eye(m)]), b_ub=np.zeros(m), A_eq=np.hstack([P.T, np.zeros((33, m))]), b_eq=np.zeros(33), bounds=[(0, None)] * m + [(0, 1)] * m, method="highs")
+    return on[r.x[m:] > .5]
+
+
+def tens(k, first, last):
+    """least number of neutral scalars (all that can be on with D = 0; field only, conjugates only through a picture of the other hand) in the mass of every 10 with every 10b, and of 5b with 5; same conventions as point() of build_sister"""
+    from build_loop20_forces import Hol
+    for n, (_a, s, p) in enumerate(strings5(k)):
+        if not int(first) <= n < int(last):
+            continue
+        A4 = next(x for m, x, w in s.G if m == "A4" and w == 1)
+        al, _ = p.neutral()
+        on = zero(p, al[np.abs(p.b[al] @ A4.T).max(1) < 1e-6])
+        O, perp = Hol(p.b[on], p.br[on], 4), np.eye(33) - np.linalg.pinv(A4) @ A4
+        f = five(s, p, p.f)
+        print("string S", n, "| neutral singlets on with D = 0", len(on), "| trace on our four labels", np.round(p.S @ p.f.sum(0), 6).tolist())
+        for x, y in (("10", "10b"), ("5", "5b")):
+            I, J = f[x, "1"], f[y, "1"]
+            t = np.full((len(I), len(J)), 9)
+            for a, i in enumerate(I):
+                for b, j in enumerate(J):
+                    u, r = (p.f[i] + p.f[j]) @ perp, p.fr[i] + p.fr[j]
+                    t[a, b] = O.least(u, r) if r[6:].sum() == 6 else O.least(-u, -r)
+            print("    ", x, "with", y, "orders (9 = none up to 4 fields):", C(t.ravel().tolist()).most_common())
+            print(np.array2string(t, prefix="      ", max_line_width=150), flush=True)
+
+
 def order6(k, which, seed, many):
     """flipped SU(5): the cube is the step of order two number WHICH of flipped() with three whole families and lock; the square is a random T of order three that keeps SU(5) x SU(8)"""
     from types import SimpleNamespace
@@ -546,6 +643,9 @@ def order6(k, which, seed, many):
         t = x.out["f"][2][:, 3]
         nu = (lb == 0).all(1) & (np.abs(x.out["s"][0] @ A4.T).max(1) > 1e-6)
         print("   rule", "".join(map(str, c)), "+".join(sorted(f"{z}@{w}" for z, _, w in x.G)), "| Q, u by t", *[tuple(net(a, t == z) for z in range(3)) for a in "Qu"], "| lock", lock(x, SimpleNamespace(S=sel)), "| tachyon, gravitini", x.bad(), "| f, s", len(t), len(lb), "| breakers", int(nu.sum()), flush=True)
+        names = [(z, w) for z, _, w in x.G]
+        if ("A4", 1) in names and ("A7", 2) in names:
+            fivelight(f"cube {which}, rule {''.join(map(str, c))}", x, Place(x, sel))
     for q, v in sorted(n.items(), key=str):
         print("   ", v, *q)
 
@@ -575,4 +675,4 @@ def back(k, num, path):
 
 
 if __name__ == "__main__":
-    {"wanted": wanted, "divide": divide, "hunt": hunt, "flipped": flipped, "order6": order6, "door": door, "back": back, "both": both, "level": level, "known": known}[sys.argv[1]](*sys.argv[2:])
+    {"wanted": wanted, "divide": divide, "hunt": hunt, "flipped": flipped, "order6": order6, "door": door, "light5": light5, "tens": tens, "back": back, "both": both, "level": level, "known": known}[sys.argv[1]](*sys.argv[2:])

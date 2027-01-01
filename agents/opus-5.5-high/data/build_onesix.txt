@@ -1,4 +1,114 @@
-### flipped 10
+# build-onesix: outputs of scripts/build_onesix.py (run with the stored strings of build-nolock). Torsions and steps in the basis of the script
+
+### known10
+10_N43 fields 43 | class (3u)^2 mod 6: 4 | {'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []} breakers [2, 2]
+10_N46 fields 46 | class (3u)^2 mod 6: 2 | {'F': [2, 2, 2], 'Fc': [1, 1, 1], 'S6': [2, 2, 2], 'H': []} breakers [1, 1]
+10_N43c fields 31 | class (3u)^2 mod 6: 4 | {'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []} breakers [2, 2]
+10_N46c fields 30 | class (3u)^2 mod 6: 2 | {'F': [2, 2, 2], 'Fc': [1, 1, 1], 'S6': [2, 2, 2], 'H': []} breakers [1, 1]
+
+### known9
+9_clean35 fields 35 | class (3u)^2 mod 6: 2 | {'F': [2, 2, 2, 2], 'Fc': [0, 0, 2], 'S6': [2, 2, 2, 2, 2, 2, 2], 'H': [2]} breakers []
+
+### known11
+11_E11 fields 32 | class (3u)^2 mod 6: 0 | {'F': [0, 0, 0, 2], 'Fc': [0, 0, 0], 'S6': [1, 1, 1, 1], 'H': []} breakers [0, 1]
+11_E46 fields 46 | class (3u)^2 mod 6: 0 | {'F': [0, 0, 0, 2], 'Fc': [0, 0, 0], 'S6': [1, 1, 1, 1], 'H': []} breakers [0, 1]
+
+### both43
+rule [0, 0, 0, 0, 1, 1, 0, 2, 1, 1] + 0 / 3 of 2 T3R | class 4 | fields on and breakers neutral False
+rule [0, 0, 0, 0, 1, 1, 0, 2, 1, 1] + 1 / 3 of 2 T3R | class 0 | fields on and breakers neutral False
+rule [0, 0, 0, 0, 1, 1, 0, 2, 1, 1] + 2 / 3 of 2 T3R | class 0 | fields on and breakers neutral False
+
+### w10
+string 10 0 | rules 29524 class 0: 9841 | three families married: 1903
+    144 one of each  light (6,1,1) 0 class 0
+    198 one of each  light (6,1,1) 0 class 2
+    144 one of each  light (6,1,1) 0 class 4
+    36 three equal  light (6,1,1) 0 class 0
+    48 three equal  light (6,1,1) 0 class 2
+    24 three equal  light (6,1,1) 0 class 4
+    60 three equal  light (6,1,1) 3 class 0
+    30 three equal  light (6,1,1) 3 class 2
+    45 three equal  light (6,1,1) 3 class 4
+    4 three equal family charge 0 light (6,1,1) 0 class 0
+    6 three equal family charge 0 light (6,1,1) 0 class 2
+    3 three equal family charge 0 light (6,1,1) 0 class 4
+    48 three equal family charge 0 light (6,1,1) 3 class 0
+    24 three equal family charge 0 light (6,1,1) 3 class 2
+    36 three equal family charge 0 light (6,1,1) 3 class 4
+    222 two and one  light (6,1,1) 1 class 0
+    222 two and one  light (6,1,1) 1 class 2
+    204 two and one  light (6,1,1) 1 class 4
+    78 two and one  light (6,1,1) 2 class 0
+    93 two and one  light (6,1,1) 2 class 2
+    126 two and one  light (6,1,1) 2 class 4
+    18 two and one  light (6,1,1) 4 class 0
+    24 two and one  light (6,1,1) 4 class 2
+    12 two and one  light (6,1,1) 4 class 4
+    12 two and one  light (6,1,1) 5 class 0
+    18 two and one  light (6,1,1) 5 class 2
+    24 two and one  light (6,1,1) 5 class 4
+    divisible, three equal families, three light (6,1,1), no light (1,2,2): 48 | neutral fields they allow [(40, 16), (41, 16), (31, 8), (38, 8)]
+
+### w9
+string 9 0 | rules 29524 class 0: 9841 | three families married: 1903
+    144 one of each  light (6,1,1) 0 class 0
+    180 one of each  light (6,1,1) 0 class 2
+    162 one of each  light (6,1,1) 0 class 4
+    27 three equal  light (6,1,1) 0 class 0
+    27 three equal  light (6,1,1) 0 class 2
+    27 three equal  light (6,1,1) 0 class 4
+    54 three equal  light (6,1,1) 3 class 0
+    63 three equal  light (6,1,1) 3 class 2
+    45 three equal  light (6,1,1) 3 class 4
+    13 three equal family charge 0 light (6,1,1) 0 class 0
+    18 three equal family charge 0 light (6,1,1) 0 class 2
+    9 three equal family charge 0 light (6,1,1) 0 class 4
+    36 three equal family charge 0 light (6,1,1) 3 class 0
+    18 three equal family charge 0 light (6,1,1) 3 class 2
+    27 three equal family charge 0 light (6,1,1) 3 class 4
+    174 two and one  light (6,1,1) 1 class 0
+    201 two and one  light (6,1,1) 1 class 2
+    192 two and one  light (6,1,1) 1 class 4
+    84 two and one  light (6,1,1) 2 class 0
+    120 two and one  light (6,1,1) 2 class 2
+    120 two and one  light (6,1,1) 2 class 4
+    30 two and one  light (6,1,1) 4 class 0
+    30 two and one  light (6,1,1) 4 class 2
+    21 two and one  light (6,1,1) 4 class 4
+    30 two and one  light (6,1,1) 5 class 0
+    30 two and one  light (6,1,1) 5 class 2
+    21 two and one  light (6,1,1) 5 class 4
+    divisible, three equal families, three light (6,1,1), no light (1,2,2): 24 | neutral fields they allow [(45, 5), (36, 3), (47, 3), (40, 3), (41, 3)]
+
+### w11
+string 11 0 | rules 29524 class 0: 9841 | three families married: 1903
+    144 one of each  light (6,1,1) 0 class 0
+    162 one of each  light (6,1,1) 0 class 2
+    180 one of each  light (6,1,1) 0 class 4
+    6 three equal  light (6,1,1) 0 class 0
+    9 three equal  light (6,1,1) 0 class 2
+    12 three equal  light (6,1,1) 0 class 4
+    72 three equal  light (6,1,1) 3 class 0
+    96 three equal  light (6,1,1) 3 class 2
+    48 three equal  light (6,1,1) 3 class 4
+    4 three equal family charge 0 light (6,1,1) 0 class 0
+    6 three equal family charge 0 light (6,1,1) 0 class 2
+    3 three equal family charge 0 light (6,1,1) 0 class 4
+    48 three equal family charge 0 light (6,1,1) 3 class 0
+    24 three equal family charge 0 light (6,1,1) 3 class 2
+    36 three equal family charge 0 light (6,1,1) 3 class 4
+    174 two and one  light (6,1,1) 1 class 0
+    210 two and one  light (6,1,1) 1 class 2
+    183 two and one  light (6,1,1) 1 class 4
+    84 two and one  light (6,1,1) 2 class 0
+    120 two and one  light (6,1,1) 2 class 2
+    120 two and one  light (6,1,1) 2 class 4
+    60 two and one  light (6,1,1) 5 class 0
+    60 two and one  light (6,1,1) 5 class 2
+    42 two and one  light (6,1,1) 5 class 4
+    divisible, three equal families, three light (6,1,1), no light (1,2,2): 36 | neutral fields they allow [(41, 8), (37, 8), (44, 8), (42, 8), (39, 4)]
+
+### flip10
 string 10 V (10, 21, 37) | steps of the first E8 that leave SU(5): 6 | others [6, 14]
     768 does not close
     42 no tachyon, no superpartners
@@ -84,7 +194,8 @@ string 10 V (10, 21, 37) | steps of the first E8 that leave SU(5): 6 | others [6
    three families: ('A1@1+A4@1+A7@2+D3@3', (-3, -3, -3, -3, -3), ('A7@2',), 10, 500, 692)
    three families: ('A1@1+A1@3+A1@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 10, 468, 836)
    three families: ('A1@1+A1@3+A1@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 10, 468, 836)
-### door 10
+
+### door10
 string S 0 A1@1+A2@3+A4@1+A7@2 | fermions, scalars, vectors [536, 792, 84] | extra vectors 0 | anomaly [0.0, 70.6541, 0.0833] | tachyon None gravitini 0
      fermions {'1x1': 141, '1x28b': 1, '1x70': 1, '1x8': 9, '1x8b': 5, '10x1': 6, '10bx1': 3, '5x1': 8, '5bx1': 11}
      scalars by hand (-, 0, +) {'1x1': (117, 0, 117), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 2, 0), '1x8b': (0, 2, 0), '10x1': (1, 0, 4), '10bx1': (4, 0, 1), '5x1': (12, 0, 9), '5x8': (0, 2, 0), '5bx1': (9, 0, 12), '5bx8b': (0, 2, 0)}
@@ -137,3 +248,1115 @@ string S 12 A1@1+A1@3+A1@3+A4@1+A7@2 | fermions, scalars, vectors [468, 836, 82]
      fermions {'1x1': 121, '1x28b': 1, '1x70': 1, '1x8': 6, '1x8b': 2, '10x1': 6, '10bx1': 3, '5x1': 8, '5bx1': 11}
      scalars by hand (-, 0, +) {'1x1': (139, 0, 139), '1x28': (0, 0, 1), '1x28b': (1, 0, 0), '1x8': (0, 12, 0), '1x8b': (0, 12, 0), '10x1': (1, 0, 4), '10bx1': (4, 0, 1), '5x1': (12, 0, 9), '5bx1': (9, 0, 12)}
      D = 0: fields on 137 of them in a 10 or 10b 5 | roots of SU(5) and other visible left 8 | U(1) left besides charge-blind ones 0 | neutral without hand 0 | heavy quarks at first order (7, [1, 1, 1, 1, 1, 1, 1])
+
+### light5
+string S 0 | rules 88573 | three families married with all Yukawas 661 | spare pairs (Q, u, d, L), most frequent [((1, 0, 4, 5), 81), ((1, 0, 5, 4), 81), ((2, 0, 9, 7), 81), ((2, 0, 6, 5), 54), ((1, 0, 4, 4), 54), ((0, 0, 3, 3), 54)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 243 of them class 0: 84 | breakers on offer 5 | D = 0 of the first 12
+        2 pairs of 10 2 of 5 (D, H) 3 class 4 fields on 22 in 10 or 10b 0 roots left 20 U(1) left 4 
+        2 pairs of 10 2 of 5 (D, H) 3 class 4 fields on 37 in 10 or 10b 0 roots left 20 U(1) left 1 
+        2 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 28 in 10 or 10b 0 roots left 20 U(1) left 4 
+        1 pairs of 10 2 of 5 (D, H) 3 class 4 fields on 16 in 10 or 10b 0 roots left 20 U(1) left 6 
+        1 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 16 in 10 or 10b 0 roots left 20 U(1) left 6 
+        1 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 37 in 10 or 10b 0 roots left 20 U(1) left 1 
+        1 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 22 in 10 or 10b 0 roots left 20 U(1) left 4 
+        1 pairs of 10 2 of 5 (D, H) 3 class 2 fields on 36 in 10 or 10b 0 roots left 20 U(1) left 4 
+        1 pairs of 10 2 of 5 (D, H) 3 class 2 fields on 44 in 10 or 10b 0 roots left 20 U(1) left 2 
+string S 1 | rules 88573 | three families married with all Yukawas 3118 | spare pairs (Q, u, d, L), most frequent [((0, 0, 3, 3), 486), ((0, 0, 0, 0), 364), ((1, 1, 5, 5), 243), ((1, 1, 3, 3), 243), ((0, 1, 4, 4), 162), ((1, 0, 5, 4), 162)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 7 | D = 0 of the first 0
+string S 2 | rules 88573 | three families married with all Yukawas 2983 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 364), ((0, 0, 3, 3), 216), ((1, 0, 4, 3), 216), ((1, 1, 5, 4), 216), ((1, 0, 3, 3), 216), ((0, 0, 2, 2), 162)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 5 | D = 0 of the first 0
+string S 3 | rules 88573 | three families married with all Yukawas 553 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 121), ((0, 1, 5, 6), 108), ((0, 2, 3, 4), 54), ((0, 1, 4, 5), 54), ((0, 2, 4, 5), 54), ((0, 2, 3, 5), 54)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 7 | D = 0 of the first 0
+string S 4 | rules 88573 | three families married with all Yukawas 3253 | spare pairs (Q, u, d, L), most frequent [((0, 0, 3, 3), 648), ((0, 1, 4, 5), 216), ((1, 0, 2, 3), 216), ((1, 0, 4, 3), 216), ((0, 1, 4, 3), 216), ((1, 0, 3, 3), 216)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 5 | D = 0 of the first 0
+string S 5 | rules 88573 | three families married with all Yukawas 3118 | spare pairs (Q, u, d, L), most frequent [((0, 0, 3, 3), 486), ((0, 0, 0, 0), 364), ((1, 0, 1, 1), 216), ((1, 1, 2, 2), 189), ((1, 1, 3, 3), 162), ((0, 1, 1, 1), 108)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 5 | D = 0 of the first 0
+string S 6 | rules 88573 | three families married with all Yukawas 769 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 121), ((2, 0, 8, 7), 108), ((1, 0, 6, 6), 54), ((1, 0, 6, 7), 54), ((2, 0, 5, 7), 54), ((1, 0, 5, 6), 54)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 243 of them class 0: 90 | breakers on offer 3 | D = 0 of the first 12
+        2 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 41 in 10 or 10b 0 roots left 20 U(1) left 2 
+        2 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 55 in 10 or 10b 0 roots left 20 U(1) left 2 
+        2 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 13 in 10 or 10b 0 roots left 22 U(1) left 6 
+        1 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 14 in 10 or 10b 0 roots left 20 U(1) left 7 
+        1 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 0 in 10 or 10b 0 roots left 24 U(1) left 11 
+        1 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 64 in 10 or 10b 0 roots left 20 U(1) left 2 
+        1 pairs of 10 2 of 5 (D, H) 3 class 4 fields on 52 in 10 or 10b 0 roots left 20 U(1) left 1 
+        1 pairs of 10 2 of 5 (D, H) 3 class 2 fields on 46 in 10 or 10b 0 roots left 20 U(1) left 2 
+        1 pairs of 10 2 of 5 (D, H) 3 class 0 fields on 30 in 10 or 10b 0 roots left 20 U(1) left 3 
+string S 7 | rules 88573 | three families married with all Yukawas 2821 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 202), ((0, 0, 2, 2), 189), ((0, 0, 3, 3), 189), ((1, 0, 1, 1), 189), ((1, 1, 3, 3), 135), ((1, 0, 4, 3), 135)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 5 | D = 0 of the first 0
+string S 8 | rules 88573 | three families married with all Yukawas 3145 | spare pairs (Q, u, d, L), most frequent [((0, 0, 3, 3), 486), ((0, 0, 0, 0), 364), ((1, 1, 3, 3), 243), ((1, 1, 5, 5), 216), ((1, 1, 2, 2), 162), ((1, 0, 5, 4), 162)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 7 | D = 0 of the first 0
+string S 9 | rules 88573 | three families married with all Yukawas 634 | spare pairs (Q, u, d, L), most frequent [((0, 1, 5, 6), 81), ((0, 1, 7, 6), 54), ((0, 1, 7, 8), 54), ((0, 2, 5, 6), 54), ((0, 0, 3, 3), 54), ((0, 0, 0, 0), 40)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 9 | D = 0 of the first 0
+string S 10 | rules 88573 | three families married with all Yukawas 3064 | spare pairs (Q, u, d, L), most frequent [((0, 0, 3, 3), 486), ((0, 0, 0, 0), 364), ((1, 1, 3, 3), 243), ((1, 1, 5, 5), 162), ((1, 0, 4, 3), 162), ((1, 0, 5, 4), 162)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 7 | D = 0 of the first 0
+string S 11 | rules 88573 | three families married with all Yukawas 2659 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 364), ((0, 0, 3, 3), 216), ((0, 1, 3, 3), 216), ((0, 0, 2, 2), 162), ((1, 1, 4, 5), 162), ((1, 0, 4, 3), 162)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 5 | D = 0 of the first 0
+string S 12 | rules 88573 | three families married with all Yukawas 2956 | spare pairs (Q, u, d, L), most frequent [((0, 0, 3, 3), 459), ((0, 0, 0, 0), 364), ((1, 1, 2, 2), 135), ((1, 1, 3, 3), 135), ((1, 0, 2, 3), 108), ((0, 1, 1, 1), 108)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 of them class 0: 0 | breakers on offer 5 | D = 0 of the first 0
+
+### light5_0
+string S 0 | rules 88573 | three families married with all Yukawas 661 | spare pairs (Q, u, d, L), most frequent [((1, 0, 4, 5), 81), ((1, 0, 5, 4), 81), ((2, 0, 9, 7), 81), ((2, 0, 6, 5), 54), ((1, 0, 4, 4), 54), ((0, 0, 3, 3), 54)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 243 84 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 4 10b 1 | D = 0 of the first 0
+
+### light5_m2
+string S 0 | rules 4095 | three families married with all Yukawas 127 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 63), ((2, 0, 0, 2), 32), ((1, 0, 4, 5), 32)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 32 16 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 4 10b 1 | D = 0 of the first 0
+string S 1 | rules 4095 | three families married with all Yukawas 511 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 319), ((1, 1, 1, 1), 64), ((1, 0, 2, 3), 64), ((0, 1, 3, 4), 64)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 5 10b 2 | D = 0 of the first 0
+string S 2 | rules 4095 | three families married with all Yukawas 575 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 319), ((1, 1, 1, 1), 64), ((1, 0, 0, 1), 64), ((0, 1, 1, 0), 64), ((0, 1, 1, 2), 64)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 4 10b 1 | D = 0 of the first 0
+string S 3 | rules 4095 | three families married with all Yukawas 159 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 63), ((0, 2, 2, 4), 32), ((0, 2, 2, 0), 32), ((0, 1, 5, 6), 32)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 5 10b 2 | D = 0 of the first 0
+string S 4 | rules 4095 | three families married with all Yukawas 511 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 319), ((1, 1, 1, 1), 64), ((0, 1, 3, 4), 64), ((1, 0, 2, 3), 64)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 4 10b 1 | D = 0 of the first 0
+string S 5 | rules 4095 | three families married with all Yukawas 511 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 319), ((1, 1, 1, 1), 64), ((1, 0, 2, 3), 64), ((0, 1, 3, 4), 64)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 4 10b 1 | D = 0 of the first 0
+string S 6 | rules 4095 | three families married with all Yukawas 127 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 63), ((2, 0, 0, 2), 32), ((1, 0, 4, 5), 32)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 32 8 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 3 10b 0 | D = 0 of the first 0
+string S 7 | rules 4095 | three families married with all Yukawas 575 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 319), ((1, 1, 1, 1), 64), ((1, 0, 0, 1), 64), ((0, 1, 1, 2), 64), ((0, 1, 1, 0), 64)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 4 10b 1 | D = 0 of the first 0
+string S 8 | rules 4095 | three families married with all Yukawas 511 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 319), ((1, 1, 1, 1), 64), ((1, 0, 2, 3), 64), ((0, 1, 3, 4), 64)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 5 10b 2 | D = 0 of the first 0
+string S 9 | rules 4095 | three families married with all Yukawas 159 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 63), ((0, 2, 2, 0), 32), ((0, 2, 2, 4), 32), ((0, 1, 5, 6), 32)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 6 10b 3 | D = 0 of the first 0
+string S 10 | rules 4095 | three families married with all Yukawas 511 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 319), ((1, 1, 1, 1), 64), ((0, 1, 3, 4), 64), ((1, 0, 2, 3), 64)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 5 10b 2 | D = 0 of the first 0
+string S 11 | rules 4095 | three families married with all Yukawas 575 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 319), ((1, 1, 1, 1), 64), ((0, 1, 1, 2), 64), ((1, 0, 0, 1), 64), ((0, 1, 1, 0), 64)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 4 10b 1 | D = 0 of the first 0
+string S 12 | rules 4095 | three families married with all Yukawas 511 | spare pairs (Q, u, d, L), most frequent [((0, 0, 0, 0), 319), ((1, 1, 1, 1), 64), ((1, 0, 2, 3), 64), ((0, 1, 3, 4), 64)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 4 10b 1 | D = 0 of the first 0
+
+### tens
+string S 0 | neutral singlets on with D = 0 110 | trace on our four labels [0.0, -0.0, 0.0, 0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(2, 9), (9, 8), (3, 1)]
+[[9 9 9]
+       [9 2 2]
+       [9 2 2]
+       [9 2 2]
+       [9 2 2]
+       [9 2 3]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 43), (9, 35), (1, 7), (4, 2), (3, 1)]
+[[1 9 9 2 2 9 2 2 2 9 2]
+       [1 9 9 2 2 9 2 2 2 9 2]
+       [1 9 9 2 2 9 2 2 2 9 2]
+       [1 9 9 2 2 9 2 2 2 9 2]
+       [9 1 1 9 9 3 9 9 9 1 9]
+       [4 9 9 2 2 9 2 2 2 9 2]
+       [4 9 9 2 2 9 2 2 2 9 2]
+       [2 9 9 2 2 9 2 2 2 9 2]]
+string S 1 | neutral singlets on with D = 0 108 | trace on our four labels [0.0, -0.0, 0.0, -0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 6), (2, 4)]
+[[9 9]
+       [9 2]
+       [9 2]
+       [9 2]
+       [9 2]]
+     5 with 5b orders (9 = none up to 4 fields): [(9, 49), (2, 42), (1, 7), (3, 5), (4, 5)]
+[[1 9 9 2 2 9 9 9 2 2 2 2]
+       [1 9 9 2 2 9 9 9 2 2 2 2]
+       [1 9 9 2 2 9 9 9 2 2 2 2]
+       [1 9 9 2 2 9 9 9 2 2 2 2]
+       [9 1 1 9 9 3 4 4 9 9 9 9]
+       [4 9 9 4 4 9 9 9 2 2 2 2]
+       [9 2 2 9 9 1 2 2 9 9 9 9]
+       [2 9 9 2 2 9 9 9 3 3 2 2]
+       [2 9 9 2 2 9 9 9 2 2 3 3]]
+string S 2 | neutral singlets on with D = 0 116 | trace on our four labels [-0.0, -0.0, 0.0, 0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 8), (2, 4), (3, 3), (1, 3)]
+[[9 9 9]
+       [9 3 2]
+       [9 3 2]
+       [9 3 1]
+       [9 1 2]
+       [9 1 2]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 44), (9, 35), (1, 8), (4, 1)]
+[[1 9 9 9 9 2 2 2 2 2 2]
+       [1 9 9 9 9 2 2 2 2 2 2]
+       [1 9 9 9 9 2 2 2 2 2 2]
+       [1 9 9 9 9 2 2 2 2 2 2]
+       [1 9 9 9 9 2 2 2 2 2 2]
+       [1 9 9 9 9 2 2 2 2 2 2]
+       [9 1 1 2 2 9 9 9 9 9 9]
+       [4 9 9 9 9 2 2 2 2 2 2]]
+string S 3 | neutral singlets on with D = 0 134 | trace on our four labels [-0.0, 0.0, -0.0, -0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 6), (1, 3), (3, 1)]
+[[9 9]
+       [9 1]
+       [9 1]
+       [9 3]
+       [9 1]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 52), (9, 49), (1, 4), (3, 2), (4, 1)]
+[[9 9 1 2 2 9 2 9 2 2 9 2]
+       [9 9 1 2 2 9 2 9 2 2 9 2]
+       [9 9 1 2 2 9 2 9 2 2 9 2]
+       [9 9 1 2 2 9 2 9 2 2 9 2]
+       [2 2 9 9 9 2 9 2 9 9 2 9]
+       [9 9 3 2 2 9 2 9 2 2 9 2]
+       [9 9 3 2 2 9 2 9 2 2 9 2]
+       [2 2 9 9 9 2 9 2 9 9 4 9]
+       [9 9 2 2 2 9 2 9 2 2 9 2]]
+string S 4 | neutral singlets on with D = 0 108 | trace on our four labels [-0.0, 0.0, -0.0, 0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 8), (2, 4), (1, 3), (4, 2), (3, 1)]
+[[9 9 9]
+       [9 1 2]
+       [9 1 2]
+       [9 3 1]
+       [9 4 2]
+       [9 4 2]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 38), (9, 36), (4, 8), (1, 4), (3, 2)]
+[[9 9 1 2 2 2 2 9 2 2 9]
+       [9 9 1 2 2 2 2 9 2 2 9]
+       [9 9 1 2 2 2 2 9 2 2 9]
+       [9 9 1 2 2 2 2 9 2 2 9]
+       [2 2 9 9 9 9 9 2 9 9 4]
+       [9 9 4 4 4 2 2 9 2 2 9]
+       [9 9 2 4 4 4 4 9 2 2 9]
+       [9 9 9 2 2 2 2 9 3 3 9]]
+string S 5 | neutral singlets on with D = 0 132 | trace on our four labels [0.0, 0.0, -0.0, 0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 8), (1, 4), (2, 3), (3, 3)]
+[[9 9 9]
+       [9 2 3]
+       [9 2 3]
+       [9 1 1]
+       [9 1 3]
+       [9 2 1]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 45), (9, 35), (1, 5), (3, 3)]
+[[3 1 9 2 9 2 9 2 2 9 2]
+       [1 3 9 2 9 2 9 2 2 9 2]
+       [1 1 9 1 9 2 9 2 2 9 2]
+       [2 2 9 3 9 2 9 2 2 9 2]
+       [2 2 9 2 9 2 9 2 2 9 2]
+       [2 2 9 2 9 2 9 2 2 9 2]
+       [9 9 2 9 2 9 2 9 9 2 9]
+       [2 2 9 2 9 2 9 2 2 9 2]]
+string S 6 | neutral singlets on with D = 0 130 | trace on our four labels [0.0, 0.0, -0.0, 0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 10), (2, 9), (3, 5), (1, 4)]
+[[9 9 9 9]
+       [9 2 3 2]
+       [9 2 3 2]
+       [9 1 1 2]
+       [9 1 3 1]
+       [9 2 3 2]
+       [9 2 3 2]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 35), (9, 21), (3, 7), (1, 5), (4, 2)]
+[[3 1 9 2 2 2 9 2 2 9]
+       [1 3 9 2 2 2 9 2 2 9]
+       [1 1 9 1 2 2 9 2 2 9]
+       [2 2 9 3 2 2 9 2 2 9]
+       [4 4 9 2 2 2 9 2 2 9]
+       [2 2 9 2 3 3 9 2 2 9]
+       [2 2 9 2 2 2 9 3 3 9]]
+string S 7 | neutral singlets on with D = 0 116 | trace on our four labels [-0.0, 0.0, 0.0, -0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 8), (1, 4), (3, 3), (2, 3)]
+[[9 9 9]
+       [9 1 1]
+       [9 1 3]
+       [9 2 3]
+       [9 2 3]
+       [9 2 1]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 43), (9, 35), (3, 5), (1, 5)]
+[[3 9 1 9 9 2 2 9 2 2 2]
+       [1 9 3 9 9 2 2 9 2 2 2]
+       [1 9 1 9 9 1 2 9 2 2 2]
+       [2 9 2 9 9 3 2 9 2 2 2]
+       [2 9 2 9 9 2 2 9 2 2 3]
+       [2 9 2 9 9 2 2 9 2 2 3]
+       [9 2 9 2 2 9 9 2 9 9 9]
+       [2 9 2 9 9 2 2 9 2 2 2]]
+string S 8 | neutral singlets on with D = 0 108 | trace on our four labels [0.0, -0.0, 0.0, -0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 6), (2, 4)]
+[[9 9]
+       [9 2]
+       [9 2]
+       [9 2]
+       [9 2]]
+     5 with 5b orders (9 = none up to 4 fields): [(9, 49), (2, 44), (1, 9), (3, 6)]
+[[3 9 1 9 9 2 9 2 9 2 2 2]
+       [1 9 3 9 9 2 9 2 9 2 2 2]
+       [1 9 1 9 9 1 9 2 9 2 2 2]
+       [2 9 2 9 9 3 9 2 9 2 2 2]
+       [9 2 9 2 1 9 1 9 2 9 9 9]
+       [9 3 9 3 1 9 3 9 1 9 9 9]
+       [2 9 2 9 9 2 9 2 9 2 2 2]
+       [2 9 2 9 9 2 9 2 9 2 2 2]
+       [2 9 2 9 9 2 9 2 9 2 2 2]]
+string S 9 | neutral singlets on with D = 0 82 | trace on our four labels [-0.0, 0.0, -0.0, -0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 4)]
+[[9]
+       [9]
+       [9]
+       [9]]
+     5 with 5b orders (9 = none up to 4 fields): [(9, 63), (2, 30), (3, 18), (4, 10), (1, 9)]
+[[3 9 1 9 9 2 9 9 9 2 2 2 2]
+       [1 9 3 9 9 2 9 9 9 2 2 2 2]
+       [1 9 1 9 9 1 9 9 9 2 2 2 2]
+       [2 9 2 9 9 3 9 9 9 3 3 3 3]
+       [9 2 9 2 1 9 1 4 4 9 9 9 9]
+       [9 4 9 4 1 9 3 3 3 9 9 9 9]
+       [4 9 4 9 9 2 9 9 9 2 2 2 2]
+       [9 4 9 4 2 9 1 2 2 9 9 9 9]
+       [3 9 3 9 9 4 9 9 9 3 3 2 2]
+       [3 9 3 9 9 4 9 9 9 2 2 3 3]]
+string S 10 | neutral singlets on with D = 0 148 | trace on our four labels [-0.0, -0.0, 0.0, 0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 6), (2, 2), (1, 2)]
+[[9 9]
+       [9 2]
+       [9 2]
+       [9 1]
+       [9 1]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 51), (9, 49), (1, 5), (3, 3)]
+[[2 2 2 2 1 9 9 9 9 9 2 2]
+       [2 2 2 2 1 9 9 9 9 9 2 2]
+       [9 9 9 9 9 3 3 3 1 1 9 9]
+       [2 2 2 2 2 9 9 9 9 9 2 2]
+       [2 2 2 2 2 9 9 9 9 9 2 2]
+       [2 2 2 2 2 9 9 9 9 9 2 2]
+       [2 2 2 2 2 9 9 9 9 9 2 2]
+       [2 2 2 2 2 9 9 9 9 9 2 2]
+       [9 9 9 9 9 1 2 2 2 2 9 9]]
+string S 11 | neutral singlets on with D = 0 124 | trace on our four labels [-0.0, -0.0, 0.0, 0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 8), (2, 4), (1, 3), (4, 2), (3, 1)]
+[[9 9 9]
+       [9 4 2]
+       [9 4 2]
+       [9 1 2]
+       [9 1 2]
+       [9 3 1]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 41), (9, 35), (3, 8), (4, 4)]
+[[9 9 9 9 9 9 9 4 4 3 2]
+       [2 2 2 2 2 3 3 9 9 9 9]
+       [2 2 2 2 2 3 3 9 9 9 9]
+       [2 2 2 2 2 3 3 9 9 9 9]
+       [2 2 2 2 2 2 2 9 9 9 9]
+       [2 2 2 2 2 2 2 9 9 9 9]
+       [2 2 2 2 3 4 4 9 9 9 9]
+       [2 2 2 2 2 2 2 9 9 9 9]]
+string S 12 | neutral singlets on with D = 0 132 | trace on our four labels [-0.0, -0.0, -0.0, 0.0]
+     10 with 10b orders (9 = none up to 4 fields): [(9, 8), (2, 4), (3, 3), (1, 3)]
+[[9 9 9]
+       [9 3 1]
+       [9 3 2]
+       [9 3 2]
+       [9 1 2]
+       [9 1 2]]
+     5 with 5b orders (9 = none up to 4 fields): [(2, 49), (9, 35), (1, 4)]
+[[9 2 2 9 2 2 9 9 1 2 2]
+       [9 2 2 9 2 2 9 9 1 2 2]
+       [2 9 9 2 9 9 1 1 9 9 9]
+       [9 2 2 9 2 2 9 9 2 2 2]
+       [9 2 2 9 2 2 9 9 2 2 2]
+       [9 2 2 9 2 2 9 9 2 2 2]
+       [9 2 2 9 2 2 9 9 2 2 2]
+       [9 2 2 9 2 2 9 9 2 2 2]]
+
+### pr2
+S 0 {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} label 9 with our charges 20
+S 1 {'Q': (4, 1), 'u': (6, 3), 'd': (11, 8), 'L': (12, 9), 'e': (6, 3)} label 9 with our charges 20
+S 2 {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} label 9 with our charges 20
+S 3 {'Q': (4, 1), 'u': (6, 3), 'd': (11, 8), 'L': (12, 9), 'e': (6, 3)} label 9 with our charges 20
+S 4 {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} label 9 with our charges 20
+S 5 {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} label 9 with our charges 20
+S 6 {'Q': (6, 3), 'u': (4, 1), 'd': (13, 10), 'L': (10, 7), 'e': (4, 1)} label 9 with our charges 20
+S 7 {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} label 9 with our charges 20
+S 8 {'Q': (4, 1), 'u': (6, 3), 'd': (11, 8), 'L': (12, 9), 'e': (6, 3)} label 9 with our charges 20
+S 9 {'Q': (3, 0), 'u': (7, 4), 'd': (10, 7), 'L': (13, 10), 'e': (7, 4)} label 9 with our charges 20
+S 10 {'Q': (4, 1), 'u': (6, 3), 'd': (11, 8), 'L': (12, 9), 'e': (6, 3)} label 9 with our charges 20
+S 11 {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} label 9 with our charges 20
+S 12 {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} label 9 with our charges 20
+
+### order6
+cube only 0 of 26 ('A1@1+A2@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 10, 536, 792) | free charges 11
+   rule 12011211000 A2@0+A7@2+D5@0 | Q, u by t (-1, -2, 0) (1, -3, -1) | lock True | tachyon, gravitini (None, 0) | f, s 600 756 | breakers 10
+    2 (Q + u) / 2 = -0.5
+    1 (Q + u) / 2 = -1.0
+    1 (Q + u) / 2 = -3.0
+    7 (Q + u) / 2 = 0.0
+    7 (Q + u) / 2 = 0.5
+    9 (Q + u) / 2 = 1.0
+    6 (Q + u) / 2 = 1.5
+    9 (Q + u) / 2 = 2.0
+    4 (Q + u) / 2 = 2.5
+    3 (Q + u) / 2 = 3.0
+    1 (Q + u) / 2 = 9.0
+    1 net (-1, 0, -1, 0, 1)
+    1 net (-1, 1, -2, 2, 1)
+    1 net (-1, 1, -3, 3, -15)
+    1 net (-1, 1, 1, -1, 2)
+    1 net (-1, 2, 0, 1, 1)
+    1 net (-2, 0, -4, 2, 2)
+    1 net (-2, 1, -1, 0, 1)
+    1 net (-3, -3, -3, -3, -3)
+    2 net (0, 0, -1, 1, 0)
+    1 net (0, 0, 0, 0, 0)
+    1 net (0, 0, 8, -8, 0)
+    1 net (0, 1, -1, 2, 1)
+    1 net (0, 1, -1, 2, 2)
+    1 net (0, 1, 0, 1, 1)
+    1 net (0, 1, 3, -2, 1)
+    1 net (0, 2, -1, 3, 1)
+    1 net (0, 2, 0, 2, 0)
+    1 net (0, 2, 2, 0, 0)
+    1 net (1, 0, -3, 4, 1)
+    1 net (1, 0, 2, -1, 1)
+    1 net (1, 1, -4, 6, 0)
+    1 net (1, 1, 1, 1, 1)
+    1 net (1, 1, 3, -1, 1)
+    2 net (1, 2, 2, 1, 2)
+    1 net (1, 2, 4, -1, 2)
+    1 net (1, 3, 0, 4, 0)
+    1 net (1, 3, 3, 1, 0)
+    1 net (14, 4, 16, 2, 4)
+    1 net (2, 0, 0, 2, 0)
+    1 net (2, 0, 3, -1, 2)
+    1 net (2, 0, 5, -3, 0)
+    2 net (2, 1, 1, 2, 1)
+    1 net (2, 1, 3, 0, 0)
+    1 net (2, 2, 1, 3, 2)
+    1 net (2, 2, 2, 2, 0)
+    1 net (2, 2, 2, 2, 1)
+    1 net (2, 2, 3, 1, 0)
+    1 net (2, 3, 7, -2, 0)
+    1 net (2, 4, 0, 6, 4)
+    1 net (3, 1, 2, 2, 1)
+    1 net (3, 1, 3, 1, 1)
+    1 net (4, 0, 6, -2, 1)
+    1 net (4, 1, 5, 0, 2)
+    1 net (4, 2, 2, 4, 0)
+    1 net (4, 2, 6, 0, 2)
+    1 net (5, 0, 11, -6, 2)
+    1 net (5, 0, 2, 3, 2)
+cube only 2 of 26 ('A1@1+A1@3+A1@3+A4@1+A7@2', (3, 3, 3, 3, 3), ('A7@2',), 14, 532, 676) | free charges 11
+    1 (Q + u) / 2 = -0.5
+    6 (Q + u) / 2 = 0.0
+    13 (Q + u) / 2 = 0.5
+    11 (Q + u) / 2 = 1.0
+    7 (Q + u) / 2 = 1.5
+    4 (Q + u) / 2 = 2.0
+    5 (Q + u) / 2 = 2.5
+    3 (Q + u) / 2 = 3.0
+    1 net (-1, 7, 7, -1, 7)
+    1 net (0, -1, 1, -2, -1)
+    1 net (0, 0, 0, 0, 0)
+    1 net (0, 0, 2, -2, 2)
+    1 net (0, 1, -1, 2, 1)
+    2 net (0, 1, -1, 2, 2)
+    1 net (0, 1, 1, 0, 1)
+    1 net (0, 1, 2, -1, 1)
+    2 net (0, 2, -2, 4, 1)
+    1 net (0, 2, -2, 4, 2)
+    1 net (0, 2, 1, 1, 2)
+    1 net (0, 2, 4, -2, 2)
+    1 net (0, 4, -6, 10, 0)
+    1 net (0, 6, -6, 12, 6)
+    1 net (1, -1, 3, -3, 0)
+    1 net (1, -1, 5, -5, -1)
+    1 net (1, -1, 7, -7, 2)
+    1 net (1, 0, -2, 3, 3)
+    1 net (1, 0, 1, 0, 1)
+    1 net (1, 0, 2, -1, 1)
+    1 net (1, 1, -1, 3, 0)
+    2 net (1, 1, 1, 1, 0)
+    1 net (1, 2, 0, 3, 0)
+    1 net (1, 2, 1, 2, 1)
+    1 net (1, 2, 2, 1, -1)
+    1 net (2, -1, -1, 2, 1)
+    1 net (2, -1, 2, -1, 1)
+    1 net (2, -1, 2, -1, 4)
+    1 net (2, -1, 3, -2, 4)
+    1 net (2, -1, 7, -6, 3)
+    1 net (2, -2, 6, -6, -2)
+    1 net (2, 0, 1, 1, 0)
+    1 net (2, 0, 2, 0, 2)
+    1 net (2, 1, 1, 2, 1)
+    1 net (2, 1, 3, 0, 0)
+    1 net (2, 1, 3, 0, 1)
+    1 net (2, 1, 7, -4, 2)
+    1 net (2, 2, 1, 3, 1)
+    1 net (2, 2, 2, 2, 1)
+    1 net (2, 3, 1, 4, 3)
+    1 net (3, -1, 6, -4, -1)
+    1 net (3, 1, 4, 0, -1)
+    1 net (3, 2, 0, 5, 1)
+    1 net (3, 2, 5, 0, 2)
+    1 net (3, 2, 7, -2, 1)
+    1 net (3, 2, 7, -2, 2)
+    1 net (4, 2, -2, 8, -1)
+cube only 8 of 26 ('A1@1+A4@1+A7@2+D3@3', (3, 3, 3, 3, 3), ('A7@2',), 10, 484, 724) | free charges 11
+    2 (Q + u) / 2 = -0.5
+    1 (Q + u) / 2 = -1.0
+    1 (Q + u) / 2 = -3.0
+    7 (Q + u) / 2 = 0.0
+    6 (Q + u) / 2 = 0.5
+    16 (Q + u) / 2 = 1.0
+    9 (Q + u) / 2 = 1.5
+    5 (Q + u) / 2 = 2.0
+    2 (Q + u) / 2 = 2.5
+    1 (Q + u) / 2 = 6.0
+    1 net (-1, -1, -5, 3, 3)
+    1 net (-1, 0, 2, -3, 0)
+    1 net (-1, 1, -3, 3, 1)
+    1 net (-1, 2, 0, 1, 2)
+    1 net (-1, 3, 0, 2, 1)
+    1 net (-2, -4, 0, -6, -4)
+    1 net (0, -1, 4, -5, 1)
+    1 net (0, 0, -1, 1, 2)
+    1 net (0, 0, -2, 2, 0)
+    3 net (0, 0, 0, 0, 0)
+    1 net (0, 1, -3, 4, 1)
+    2 net (0, 1, 1, 0, 1)
+    1 net (0, 2, 0, 2, -1)
+    1 net (0, 2, 1, 1, 2)
+    1 net (0, 3, -2, 5, 1)
+    1 net (0, 3, 0, 3, 1)
+    1 net (1, 0, 0, 1, 3)
+    1 net (1, 0, 4, -3, 2)
+    1 net (1, 1, -2, 4, 2)
+    1 net (1, 1, 0, 2, 0)
+    1 net (1, 1, 0, 2, 1)
+    1 net (1, 1, 1, 1, 1)
+    2 net (1, 1, 1, 1, 2)
+    1 net (1, 1, 2, 0, 1)
+    1 net (1, 2, 0, 3, 2)
+    1 net (1, 2, 2, 1, 2)
+    1 net (1, 4, -1, 6, -1)
+    1 net (2, -2, -2, 2, -2)
+    1 net (2, 0, 1, 1, 2)
+    1 net (2, 0, 2, 0, 0)
+    1 net (2, 0, 2, 0, 2)
+    1 net (2, 0, 3, -1, 1)
+    1 net (2, 1, 1, 2, 1)
+    1 net (2, 1, 3, 0, 1)
+    1 net (2, 2, -2, 6, 2)
+    2 net (2, 2, 2, 2, 0)
+    1 net (2, 2, 3, 1, 9)
+    1 net (2, 2, 7, -3, 2)
+    1 net (2, 3, 1, 4, 3)
+    1 net (3, -1, 2, 0, 0)
+    1 net (3, -1, 8, -6, -1)
+    1 net (3, 0, 0, 3, 2)
+    1 net (3, 0, 1, 2, 1)
+    1 net (3, 0, 4, -1, 0)
+    1 net (5, 7, 3, 9, 7)
+cube only 16 of 26 ('A2@3+A4@1+A7@2', (-3, -3, -3, -3, -3), ('A7@2',), 14, 532, 676) | free charges 11
+   rule 01202200010 A4@1+A7@2 | Q, u by t (3, 0, 0) (3, 0, 0) | lock True | tachyon, gravitini (None, 0) | f, s 277 294 | breakers 6
+string cube 16, rule 01202200010 | rules 88573 | three families married with all Yukawas 1579 | spare pairs (Q, u, d, L), most frequent [((0, 0, 2, 2), 972), ((0, 0, 0, 0), 607)]
+     rules that leave 2 to 4 whole pairs 10 + 10b, and only 5 + 5b of the kind (D, H) besides: 0 0 (of class 0) | of them with a 10 and a 10b without charge: 0 0 | breakers on offer: 10 3 10b 0 | D = 0 of the first 0
+    1 (Q + u) / 2 = -1.0
+    1 (Q + u) / 2 = -3.0
+    6 (Q + u) / 2 = 0.0
+    14 (Q + u) / 2 = 0.5
+    9 (Q + u) / 2 = 1.0
+    12 (Q + u) / 2 = 1.5
+    3 (Q + u) / 2 = 2.0
+    3 (Q + u) / 2 = 3.0
+    1 (Q + u) / 2 = 6.0
+    1 net (-1, -1, 1, -3, 3)
+    1 net (-1, 2, -3, 4, 2)
+    1 net (-2, -4, 0, -6, -4)
+    1 net (0, 0, 0, 0, 0)
+    1 net (0, 0, 0, 0, 3)
+    1 net (0, 0, 1, -1, 0)
+    2 net (0, 1, -1, 2, 1)
+    1 net (0, 1, -1, 2, 3)
+    1 net (0, 1, -2, 3, 2)
+    1 net (0, 1, 0, 1, 1)
+    1 net (0, 1, 0, 1, 2)
+    1 net (0, 1, 2, -1, 0)
+    1 net (0, 2, -2, 4, 1)
+    1 net (0, 2, -3, 5, 2)
+    1 net (0, 2, 0, 2, 0)
+    1 net (0, 3, -1, 4, 0)
+    1 net (0, 3, 1, 2, 3)
+    1 net (1, -1, -3, 3, 1)
+    1 net (1, -1, 4, -4, 3)
+    1 net (1, 0, 0, 1, 0)
+    1 net (1, 0, 1, 0, 0)
+    2 net (1, 0, 1, 0, 2)
+    1 net (1, 0, 2, -1, 2)
+    1 net (1, 1, 1, 1, 1)
+    1 net (1, 1, 1, 1, 2)
+    1 net (1, 1, 2, 0, 0)
+    1 net (1, 2, 0, 3, 0)
+    1 net (1, 2, 0, 3, 2)
+    1 net (1, 2, 1, 2, 2)
+    1 net (1, 2, 3, 0, -1)
+    1 net (1, 2, 3, 0, 0)
+    1 net (1, 2, 5, -2, 0)
+    1 net (1, 2, 6, -3, -1)
+    1 net (2, -1, 5, -4, -1)
+    1 net (2, -2, 6, -6, -2)
+    1 net (2, 0, -5, 7, 0)
+    1 net (2, 0, 2, 0, 0)
+    1 net (2, 1, 0, 3, 1)
+    1 net (2, 1, 2, 1, 1)
+    1 net (2, 1, 3, 0, 0)
+    1 net (2, 10, 10, 2, 10)
+    1 net (2, 2, 2, 2, 2)
+    1 net (2, 2, 5, -1, 2)
+    1 net (3, -1, -3, 5, 0)
+    1 net (3, 3, 3, 3, 3)
+    1 net (4, 0, 2, 2, 0)
+    1 net (4, 2, 6, 0, 2)
+    1 net (6, 0, 12, -6, 0)
+cube only 20 of 26 ('A1@1+A4@1+A7@2+D3@3', (3, 3, 3, 3, 3), ('A7@2',), 14, 452, 756) | free charges 11
+    1 (Q + u) / 2 = -1.0
+    1 (Q + u) / 2 = -3.0
+    4 (Q + u) / 2 = 0.0
+    12 (Q + u) / 2 = 0.5
+    12 (Q + u) / 2 = 1.0
+    13 (Q + u) / 2 = 1.5
+    3 (Q + u) / 2 = 2.0
+    2 (Q + u) / 2 = 2.5
+    2 (Q + u) / 2 = 3.0
+    1 net (-1, -1, -1, -1, 1)
+    1 net (-1, 1, -3, 3, 1)
+    1 net (-1, 4, 3, 0, 4)
+    1 net (-2, 2, -6, 6, 2)
+    1 net (-4, -2, -6, 0, -2)
+    1 net (0, 0, 0, 0, 0)
+    1 net (0, 1, -1, 2, 1)
+    2 net (0, 1, -1, 2, 2)
+    1 net (0, 1, 0, 1, 1)
+    1 net (0, 2, -2, 4, 2)
+    1 net (0, 2, 2, 0, 2)
+    1 net (0, 2, 3, -1, 1)
+    1 net (0, 3, -2, 5, 0)
+    1 net (0, 3, -5, 8, 0)
+    1 net (0, 3, 1, 2, 1)
+    1 net (1, 0, -1, 2, 2)
+    2 net (1, 0, 0, 1, 0)
+    1 net (1, 0, 0, 1, 3)
+    1 net (1, 0, 1, 0, 2)
+    1 net (1, 0, 2, -1, 0)
+    1 net (1, 0, 2, -1, 1)
+    1 net (1, 1, 0, 2, 0)
+    1 net (1, 1, 1, 1, 1)
+    1 net (1, 1, 1, 1, 2)
+    1 net (1, 1, 2, 0, 2)
+    1 net (1, 1, 3, -1, 0)
+    1 net (1, 2, 0, 3, 0)
+    1 net (1, 2, 1, 2, 2)
+    1 net (1, 2, 2, 1, 1)
+    1 net (1, 3, -1, 5, 0)
+    1 net (2, -1, 4, -3, 1)
+    1 net (2, -2, 6, -6, -2)
+    1 net (2, 0, 1, 1, 1)
+    2 net (2, 0, 2, 0, 0)
+    1 net (2, 0, 4, -2, 3)
+    1 net (2, 1, 0, 3, -1)
+    1 net (2, 1, 2, 1, 0)
+    2 net (2, 1, 7, -4, -1)
+    1 net (2, 2, 2, 2, 0)
+    1 net (2, 2, 2, 2, 1)
+    1 net (2, 3, 1, 4, 3)
+    1 net (2, 4, -2, 8, -1)
+    1 net (3, 0, 0, 3, 3)
+    1 net (3, 2, 2, 3, 8)
+    1 net (3, 3, 1, 5, 1)
+    1 net (4, -1, -1, 4, 1)
+11_E11 class 0 | tachyon, gravitini of the string / T: (None, 0)
+   string / T | group A1@0+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars, vectors [474, 696, 78] bosons - fermions -48
+     fermions (field, mirror) {'Q': (7, 1), 'u': (7, 1), 'd': (15, 9), 'L': (14, 8), 'e': (7, 1)} | net {'Q': 6, 'u': 6, 'd': 6, 'L': 6, 'e': 6}
+     scalars (one hand, other hand, no hand) {'Q': (1, 7, 0), 'u': (0, 6, 0), 'd': (8, 14, 0), 'L': (9, 15, 0), 'e': (0, 6, 0)}
+     net Q, u by t [3, 1, 2] [3, 2, 1] | lock True
+     neutral fields the rule allows 35 of 129
+11_E46 class 0 | tachyon, gravitini of the string / T: (None, 0)
+   string / T | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [474, 696, 78] bosons - fermions -48
+     fermions (field, mirror) {'Q': (7, 1), 'u': (7, 1), 'd': (15, 9), 'L': (14, 8), 'e': (7, 1)} | net {'Q': 6, 'u': 6, 'd': 6, 'L': 6, 'e': 6}
+     scalars (one hand, other hand, no hand) {'Q': (1, 7, 0), 'u': (0, 6, 0), 'd': (8, 14, 0), 'L': (9, 15, 0), 'e': (0, 6, 0)}
+     net Q, u by t [3, 1, 2] [3, 2, 1] | lock True
+     neutral fields the rule allows 49 of 129
+
+### f5b
+pairs of 10, (D,H), (u,L) (0, 0, 0) miss 6.33 GeV ['-', '-', '-', '3e+17'] 1/a5 48
+pairs of 10, (D,H), (u,L) (0, 3, 0) miss 6.33 GeV ['-', '1e+13', '-', '3e+17'] 1/a5 45
+pairs of 10, (D,H), (u,L) (1, 0, 0) miss 2.02 GeV ['1e+03', '-', '-', '3e+17'] 1/a5 37
+pairs of 10, (D,H), (u,L) (1, 3, 0) miss 2.05 GeV ['1e+03', '4e+15', '-', '3e+17'] 1/a5 36
+pairs of 10, (D,H), (u,L) (1, 3, 1) miss 2.05 GeV ['1e+03', '4e+15', '3e+17', '3e+17'] 1/a5 36
+pairs of 10, (D,H), (u,L) (0, 3, 1) miss 6.33 GeV ['-', '1e+13', '3e+17', '3e+17'] 1/a5 45
+pairs of 10, (D,H), (u,L) (2, 0, 0) miss 0.01 GeV ['3e+05', '-', '-', '1e+17'] 1/a5 30
+pairs of 10, (D,H), (u,L) (2, 3, 0) miss 0.01 GeV ['3e+05', '4e+15', '-', '1e+17'] 1/a5 29
+pairs of 10, (D,H), (u,L) (2, 1, 0) miss 0.01 GeV ['3e+05', '1e+13', '-', '1e+17'] 1/a5 29
+
+### f5c
+exotic pair at 1e+14 real pairs 1 miss 4.16 pairs 1e+03 M5 3e+17 1/a5 35
+exotic pair at 1e+14 real pairs 2 miss 0.23 pairs 1e+03 M5 2e+17 1/a5 24
+exotic pair at 1e+14 real pairs 3 miss 0.01 pairs 1e+07 M5 1e+17 1/a5 23
+exotic pair at 7e+14 real pairs 1 miss 3.64 pairs 1e+03 M5 3e+17 1/a5 35
+exotic pair at 7e+14 real pairs 2 miss 0.07 pairs 1e+03 M5 1e+17 1/a5 25
+exotic pair at 7e+14 real pairs 3 miss 0.02 pairs 4e+07 M5 1e+17 1/a5 25
+exotic pair at 1e+16 real pairs 1 miss 2.93 pairs 1e+03 M5 3e+17 1/a5 36
+exotic pair at 1e+16 real pairs 2 miss 0.02 pairs 8e+03 M5 1e+17 1/a5 27
+exotic pair at 1e+16 real pairs 3 miss 0.01 pairs 3e+08 M5 1e+17 1/a5 28
+
+### p28 (known)
+10_P28 fields 28 class (3u)^2 mod 6: 4
+
+### div10
+rule 0 0010211020 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D4@0 | fermions, scalars, vectors [532, 612, 90] bosons - fermions -224
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [0, 0, 0] | cpu 0
+rule 1 0010211022 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D4@0 | fermions, scalars, vectors [532, 612, 90] bosons - fermions -224
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [0, 0, 0] | cpu 0
+rule 2 0010211100 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D4@0 | fermions, scalars, vectors [532, 612, 90] bosons - fermions -224
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [0, 0, 0] | cpu 0
+rule 3 0010211102 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D4@0 | fermions, scalars, vectors [532, 612, 90] bosons - fermions -224
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [0, 0, 0] | cpu 0
+rule 4 0011211100 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D4@0 | fermions, scalars, vectors [532, 612, 90] bosons - fermions -224
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [0, 0, 0] | cpu 0
+rule 5 0011211102 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D4@0 | fermions, scalars, vectors [532, 612, 90] bosons - fermions -224
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [0, 0, 0] | cpu 0
+rule 6 0011211210 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D4@0 | fermions, scalars, vectors [532, 612, 90] bosons - fermions -224
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [0, 0, 0] | cpu 0
+rule 7 0011211212 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D4@0 | fermions, scalars, vectors [532, 612, 90] bosons - fermions -224
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [0, 0, 0] | cpu 0
+rule 8 1200110021 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 2, 0] | cpu 0
+rule 9 1200110022 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 2, 0] | cpu 0
+rule 10 1200110101 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, 2, -2] | cpu 0
+rule 11 1200110102 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, 2, -2] | cpu 0
+rule 12 1200220122 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [440, 744, 84] bosons - fermions 80
+     vectors born in t = 1, 2: 10 touching ours 8 | net Q by t [0, -2, 0] | cpu 0
+rule 13 1200220202 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [440, 744, 84] bosons - fermions 80
+     vectors born in t = 1, 2: 10 touching ours 8 | net Q by t [0, -2, 0] | cpu 0
+rule 14 1201220012 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [440, 744, 84] bosons - fermions 80
+     vectors born in t = 1, 2: 10 touching ours 8 | net Q by t [0, -2, 0] | cpu 0
+rule 15 1201220202 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [440, 744, 84] bosons - fermions 80
+     vectors born in t = 1, 2: 10 touching ours 8 | net Q by t [0, -2, 0] | cpu 0
+rule 16 1202110021 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, 2, -2] | cpu 0
+rule 17 1202110022 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, 2, -2] | cpu 0
+rule 18 1202110211 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 2, 0] | cpu 0
+rule 19 1202110212 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 2, 0] | cpu 0
+rule 20 1210101000 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [440, 744, 84] bosons - fermions 80
+     vectors born in t = 1, 2: 10 touching ours 8 | net Q by t [0, 0, -2] | cpu 0
+rule 21 1210101110 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [440, 744, 84] bosons - fermions 80
+     vectors born in t = 1, 2: 10 touching ours 8 | net Q by t [0, 0, -2] | cpu 0
+rule 22 1210211100 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, -2, 2] | cpu 0
+rule 23 1210211101 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, -2, 2] | cpu 0
+rule 24 1210211210 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 0, 2] | cpu 0
+rule 25 1210211211 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 0, 2] | cpu 0
+rule 26 1211211020 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 0, 2] | cpu 0
+rule 27 1211211021 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 0, 2] | cpu 0
+rule 28 1211211210 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, -2, 2] | cpu 0
+rule 29 1211211211 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, -2, 2] | cpu 0
+rule 30 1212101000 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [440, 744, 84] bosons - fermions 80
+     vectors born in t = 1, 2: 10 touching ours 8 | net Q by t [0, 0, -2] | cpu 0
+rule 31 1212101220 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [440, 744, 84] bosons - fermions 80
+     vectors born in t = 1, 2: 10 touching ours 8 | net Q by t [0, 0, -2] | cpu 0
+rule 32 1220122011 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, 2, -2] | cpu 0
+rule 33 1220122012 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, 2, -2] | cpu 0
+rule 34 1220122121 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 2, 0] | cpu 0
+rule 35 1220122122 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 2, 0] | cpu 0
+rule 36 1220202110 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 0, 2] | cpu 0
+rule 37 1220202111 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 0, 2] | cpu 0
+rule 38 1220202220 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, -2, 2] | cpu 0
+rule 39 1220202221 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, -2, 2] | cpu 0
+rule 40 1221202000 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, -2, 2] | cpu 0
+rule 41 1221202001 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, -2, 2] | cpu 0
+rule 42 1221202220 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 0, 2] | cpu 0
+rule 43 1221202221 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 0, 2] | cpu 0
+rule 44 1222122011 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 2, 0] | cpu 0
+rule 45 1222122012 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [504, 616, 84] bosons - fermions -176
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [0, 2, 0] | cpu 0
+rule 46 1222122201 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, 2, -2] | cpu 0
+rule 47 1222122202 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [532, 684, 86] bosons - fermions -160
+     vectors born in t = 1, 2: 14 touching ours 12 | net Q by t [0, 2, -2] | cpu 0
+
+### zero10
+rule 0 0010021011 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 2 touching ours 0 | net Q by t [3, 0, 0] | cpu 0
+rule 1 0010021012 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 2 touching ours 0 | net Q by t [3, 0, 0] | cpu 0
+rule 2 0010210110 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 3 0010210111 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 4 0010210220 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 5 0010210221 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 6 0011210000 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 7 0011210001 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 8 0011210220 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 9 0011210221 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 10 1200000111 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 2 touching ours 0 | net Q by t [3, 0, 0] | cpu 0
+rule 11 1200111010 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 12 1200111011 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 13 1200111200 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 14 1200111201 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 15 1200222020 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 0, 3] | cpu 0
+rule 16 1200222210 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 0, 3] | cpu 0
+rule 17 1201222020 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 0, 3] | cpu 0
+rule 18 1201222100 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 0, 3] | cpu 0
+rule 19 1202111120 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 20 1202111121 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 21 1202111200 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 22 1202111201 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 23 1210021121 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 2 touching ours 0 | net Q by t [3, 0, 0] | cpu 0
+rule 24 1210102022 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 3, 0] | cpu 0
+rule 25 1210102212 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 3, 0] | cpu 0
+rule 26 1210210001 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 27 1210210002 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 28 1210210221 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 29 1210210222 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 30 1211210001 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 31 1211210002 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 32 1211210111 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 33 1211210112 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 34 1212102102 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 3, 0] | cpu 0
+rule 35 1212102212 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 3, 0] | cpu 0
+rule 36 1220120000 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 37 1220120001 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 38 1220120220 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 39 1220120221 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 40 1220201011 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 41 1220201012 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 42 1220201201 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 43 1220201202 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 44 1221201011 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 45 1221201012 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 46 1221201121 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 47 1221201122 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 48 1222120110 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 49 1222120111 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 50 1222120220 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 51 1222120221 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+
+### rand10
+rule 0 2122122000 torsions 21 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | fermions, scalars, vectors [488, 728, 76] bosons - fermions -48
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [-1, -1, -1] | cpu 0
+rule 1 0220120201 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | fermions, scalars, vectors [408, 696, 76] bosons - fermions 80
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [2, -1, 2] | cpu 0
+rule 2 1020210010 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | fermions, scalars, vectors [420, 588, 78] bosons - fermions -48
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [-1, -1, -1] | cpu 0
+rule 3 0110200022 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | fermions, scalars, vectors [408, 696, 76] bosons - fermions 80
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [1, 3, -1] | cpu 0
+rule 4 0012111211 torsions 20 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A1@3+A7@2+D3@0+D4@0 | fermions, scalars, vectors [550, 744, 100] bosons - fermions -108
+     vectors born in t = 1, 2: 24 touching ours 12 | net Q by t [1, -3, 2] | cpu 0
+rule 5 1001201220 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [540, 680, 88] bosons - fermions -176
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [2, -2, 0] | cpu 0
+rule 6 0200120110 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [492, 628, 96] bosons - fermions -116
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [0, 0, 0] | cpu 0
+rule 7 2212122100 torsions 21 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [0, 2, 4] | cpu 0
+rule 8 2101022121 torsions 11 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [476, 620, 92] bosons - fermions -100
+     vectors born in t = 1, 2: 18 touching ours 16 | net Q by t [1, 0, -1] | cpu 0
+rule 9 1222102122 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [3, 1, 2] | cpu 0
+rule 10 0000210011 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [2, 4, 0] | cpu 0
+rule 11 0102012122 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [508, 604, 78] bosons - fermions -208
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [2, 2, 3] | cpu 0
+rule 12 2200010112 torsions 01 | tachyon (1, 1, 1, 1) gravitini 0
+rule 13 2022220201 torsions 11 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [548, 696, 78] bosons - fermions -196
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [3, 3, 4] | cpu 0
+rule 14 2101111002 torsions 11 | tachyon None gravitini 0 | anomaly 0.0 | group A7@2+D3@0+D3@0+D3@1 | fermions, scalars, vectors [468, 800, 92] bosons - fermions 96
+     vectors born in t = 1, 2: 18 touching ours 8 | net Q by t [0, -2, 0] | cpu 0
+rule 15 2101110020 torsions 01 | tachyon None gravitini 0 | anomaly 0.0 | group A2@0+A7@2+D3@0+D4@0 | fermions, scalars, vectors [464, 780, 98] bosons - fermions 96
+     vectors born in t = 1, 2: 24 touching ours 20 | net Q by t [0, -1, 1] | cpu 0
+rule 16 2021000100 torsions 01 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [468, 824, 88] bosons - fermions 112
+     vectors born in t = 1, 2: 16 touching ours 12 | net Q by t [1, -2, 1] | cpu 0
+rule 17 0200101221 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | fermions, scalars, vectors [358, 592, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [0, 0, 0] | cpu 0
+rule 18 2011012222 torsions 21 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | fermions, scalars, vectors [472, 552, 76] bosons - fermions -192
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [2, 2, -1] | cpu 0
+rule 19 1002021200 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [446, 704, 80] bosons - fermions 20
+     vectors born in t = 1, 2: 8 touching ours 0 | net Q by t [1, 2, -1] | cpu 0
+rule 20 2110122120 torsions 11 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A1@1+A7@2+D4@0 | fermions, scalars, vectors [568, 936, 90] bosons - fermions 28
+     vectors born in t = 1, 2: 18 touching ours 12 | net Q by t [0, 2, -2] | cpu 0
+rule 21 0100221202 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [474, 696, 78] bosons - fermions -48
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [2, 3, 1] | cpu 0
+rule 22 2022000100 torsions 01 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A7@2+D3@0+D3@1 | fermions, scalars, vectors [512, 612, 86] bosons - fermions -192
+     vectors born in t = 1, 2: 14 touching ours 8 | net Q by t [1, 1, 2] | cpu 0
+rule 23 2220211112 torsions 01 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [2, 0, 1] | cpu 0
+rule 24 0211120012 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A2@0+A7@2+D4@0 | fermions, scalars, vectors [460, 800, 92] bosons - fermions 112
+     vectors born in t = 1, 2: 18 touching ours 12 | net Q by t [3, 0, -3] | cpu 0
+rule 25 0202211210 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [436, 576, 86] bosons - fermions -76
+     vectors born in t = 1, 2: 10 touching ours 8 | net Q by t [2, 0, -2] | cpu 0
+rule 26 2220211102 torsions 21 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [1, 0, 2] | cpu 0
+rule 27 2122011100 torsions 01 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [0, -3, 0] | cpu 0
+rule 28 2100021020 torsions 21 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars, vectors [572, 684, 78] bosons - fermions -256
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [2, 0, 0] | cpu 0
+rule 29 0100210100 torsions 10 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [516, 632, 80] bosons - fermions -192
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [0, -2, -1] | cpu 0
+rule 30 2022000010 torsions 21 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [508, 604, 78] bosons - fermions -208
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [2, 3, 2] | cpu 0
+rule 31 2120010000 torsions 11 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [448, 608, 96] bosons - fermions -48
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, -1, 1] | cpu 0
+rule 32 2222011010 torsions 21 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [508, 820, 80] bosons - fermions 12
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [3, 1, 2] | cpu 0
+rule 33 1222120110 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [536, 848, 94] bosons - fermions 12
+     vectors born in t = 1, 2: 22 touching ours 16 | net Q by t [3, 2, 1] | cpu 0
+rule 34 1002102110 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [496, 740, 78] bosons - fermions -48
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [3, 0, 0] | cpu 0
+rule 35 1102100022 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | fermions, scalars, vectors [464, 740, 76] bosons - fermions 12
+     vectors born in t = 1, 2: 2 touching ours 0 | net Q by t [1, 1, 4] | cpu 0
+rule 36 2120111122 torsions 01 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A5@0+A7@2 | fermions, scalars, vectors [456, 632, 92] bosons - fermions -48
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [1, 1, 1] | cpu 0
+rule 37 1012221001 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [592, 776, 82] bosons - fermions -196
+     vectors born in t = 1, 2: 8 touching ours 0 | net Q by t [4, 4, 2] | cpu 0
+rule 38 2010210000 torsions 11 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [480, 704, 80] bosons - fermions -48
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [3, 1, 2] | cpu 0
+rule 39 2012022010 torsions 01 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | fermions, scalars, vectors [412, 508, 76] bosons - fermions -116
+     vectors born in t = 1, 2: 2 touching ours 0 | net Q by t [-1, 0, 1] | cpu 0
+rule 40 0121121120 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [500, 640, 80] bosons - fermions -152
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [4, 4, 0] | cpu 0
+rule 41 2112222012 torsions 21 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [2, 2, -1] | cpu 0
+rule 42 0022001210 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A1@3+A2@0+A7@2+D4@0 | fermions, scalars, vectors [558, 788, 94] bosons - fermions -92
+     vectors born in t = 1, 2: 20 touching ours 12 | net Q by t [2, 1, -3] | cpu 0
+rule 43 1111011010 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [500, 636, 78] bosons - fermions -160
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [0, -1, 2] | cpu 0
+rule 44 1221201202 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | fermions, scalars, vectors [488, 728, 76] bosons - fermions -48
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [2, 2, 2] | cpu 0
+rule 45 1121211222 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [504, 888, 80] bosons - fermions 88
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [2, 4, 0] | cpu 0
+rule 46 1210101010 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A7@2+D3@0+D3@1 | fermions, scalars, vectors [560, 648, 84] bosons - fermions -256
+     vectors born in t = 1, 2: 10 touching ours 0 | net Q by t [3, 2, 2] | cpu 0
+rule 47 1221100120 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [472, 804, 94] bosons - fermions 96
+     vectors born in t = 1, 2: 20 touching ours 16 | net Q by t [0, -4, 1] | cpu 0
+rule 48 0022020011 torsions 20 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@3+A1@3+A5@0+A7@2 | fermions, scalars, vectors [534, 724, 94] bosons - fermions -108
+     vectors born in t = 1, 2: 18 touching ours 16 | net Q by t [0, -4, -2] | cpu 0
+rule 49 1021212011 torsions 12 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | fermions, scalars, vectors [474, 696, 78] bosons - fermions -48
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [2, 3, 1] | cpu 0
+rule 50 2121020110 torsions 11 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [424, 640, 86] bosons - fermions 12
+     vectors born in t = 1, 2: 12 touching ours 8 | net Q by t [-1, 0, 1] | cpu 0
+rule 51 2010210020 torsions 01 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [536, 704, 80] bosons - fermions -160
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [1, -2, 2] | cpu 0
+rule 52 2120111021 torsions 11 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
+     vectors born in t = 1, 2: 6 touching ours 0 | net Q by t [2, 1, 0] | cpu 0
+rule 53 0012212011 torsions 20 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A1@3+A7@2+D3@0+D3@1 | fermions, scalars, vectors [668, 812, 86] bosons - fermions -304
+     vectors born in t = 1, 2: 10 touching ours 0 | net Q by t [0, -4, -1] | cpu 0
+rule 54 0111221200 torsions 20 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | fermions, scalars, vectors [408, 696, 76] bosons - fermions 80
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [0, 3, 0] | cpu 0
+rule 55 1001222122 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A2@0+A5@0+A7@2 | fermions, scalars, vectors [468, 512, 96] bosons - fermions -184
+     vectors born in t = 1, 2: 24 touching ours 16 | net Q by t [0, -4, 2] | cpu 0
+rule 56 2100121012 torsions 21 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [508, 636, 78] bosons - fermions -176
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [1, -1, 3] | cpu 0
+rule 57 1111021002 torsions 22 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | fermions, scalars, vectors [336, 496, 76] bosons - fermions 24
+     vectors born in t = 1, 2: 2 touching ours 0 | net Q by t [0, 0, 0] | cpu 0
+rule 58 1100120212 torsions 02 | tachyon None gravitini 0 | anomaly 0.0 | group A1@1+A1@1+A2@0+A7@2+D3@1 | fermions, scalars, vectors [474, 696, 78] bosons - fermions -48
+     vectors born in t = 1, 2: 4 touching ours 0 | net Q by t [3, 2, 1] | cpu 0
+rule 59 0212200210 torsions 00 | tachyon None gravitini 0 | anomaly 0.0 | group A1@0+A7@2+D3@0+D3@0+D3@1 | fermions, scalars, vectors [548, 632, 94] bosons - fermions -228
+     vectors born in t = 1, 2: 20 touching ours 8 | net Q by t [1, 1, 2] | cpu 0
+
+### hunt10
+rule 0 2122122000 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (-1, -1, -1) (0, -1, -2) | lock True | tachyon, gravitini (None, 0) | f, s (488, 728)
+      light by label {'F': [0, 1, 2], 'Fc': [1, 2, 2], 'S6': [1, 1, 1], 'H': [1, 1]} | tops (8, [1, 1, 1, 1, 1, 3]) | scalars (hand) {'(4,1,2;1)-': [1, 2], '(4,1,2;1)+': [0, 1, 1, 2, 2], '(4,2,1;1)-': [0, 1, 1, 2], '(4,2,1;1)+': [0], '(4b,1,2;1)-': [0, 1, 1, 2, 2], '(4b,1,2;1)+': [1, 2], '(4b,2,1;1)-': [0], '(4b,2,1;1)+': [0, 1, 1, 2]}
+rule 1 0220120201 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (2, -1, 2) (1, 0, 2) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [0, 0, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': [1, 1]} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 1, 1], '(4,1,2;1)+': [2], '(4,2,1;1)-': [2], '(4,2,1;1)+': [0, 1, 1, 2], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 0, 1, 1], '(4b,2,1;1)-': [0, 1, 1, 2], '(4b,2,1;1)+': [2]}
+rule 2 1020210010 | A1@0+A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (-1, -1, -1) (0, -2, -1) | lock True | tachyon, gravitini (None, 0) | f, s (420, 588)
+      light by label {'F': [0, 1, 1], 'Fc': [1, 1, 2], 'S6': [2, 2, 2], 'H': [2, 2, 2]} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [2], '(4,1,2;1)+': [0, 1, 2, 2], '(4,2,1;1)-': [0, 1, 2, 2], '(4,2,1;1)+': [0], '(4b,1,2;1)-': [0, 1, 2, 2], '(4b,1,2;1)+': [2], '(4b,2,1;1)-': [0], '(4b,2,1;1)+': [0, 1, 2, 2]}
+rule 3 0110200022 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (1, 3, -1) (2, 1, 0) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [0, 1, 1], 'Fc': [0, 0, 1], 'S6': [1], 'H': [2]} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 2, 2, 2], '(4,1,2;1)+': [1], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 0, 0, 2], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [0, 2, 2, 2], '(4b,2,1;1)-': [0, 0, 0, 2], '(4b,2,1;1)+': [0]}
+rule 18 2011012222 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (2, 2, -1) (0, 1, 2) | lock True | tachyon, gravitini (None, 0) | f, s (472, 552)
+      light by label {'F': [0, 0, 1], 'Fc': [1, 1, 2], 'S6': [2], 'H': []} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 2, 2], '(4,1,2;1)+': [1], '(4,2,1;1)-': [2], '(4,2,1;1)+': [1, 1, 2, 2], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [0, 0, 2, 2], '(4b,2,1;1)-': [1, 1, 2, 2], '(4b,2,1;1)+': [2]}
+rule 23 2220211112 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (2, 0, 1) (1, 3, -1) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 2], 'Fc': [0, 1, 1], 'S6': [2], 'H': [1, 1]} | tops (9, [1, 1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1], '(4,1,2;1)+': [0], '(4,2,1;1)-': [0, 1], '(4,2,1;1)+': [0, 0, 2, 2, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 0, 0, 1], '(4b,2,1;1)-': [0, 0, 2, 2, 2], '(4b,2,1;1)+': [0, 1]}
+rule 26 2220211102 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (1, 0, 2) (1, 3, -1) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 1, 2], 'Fc': [0, 1, 1], 'S6': [], 'H': [1, 1]} | tops (9, [1, 1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 1, 1, 2], '(4,1,2;1)+': [2], '(4,2,1;1)-': [0, 1], '(4,2,1;1)+': [0, 0, 2, 2, 2], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 1, 1, 2], '(4b,2,1;1)-': [0, 0, 2, 2, 2], '(4b,2,1;1)+': [0, 1]}
+rule 27 2122011100 | A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (0, -3, 0) (0, -2, -1) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [1, 1, 1], 'Fc': [1, 1, 1], 'S6': [1, 1, 1], 'H': [1, 1, 1]} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [1, 2], '(4,1,2;1)+': [1, 2, 2, 2, 2], '(4,2,1;1)-': [1, 2, 2, 2], '(4,2,1;1)+': [2], '(4b,1,2;1)-': [1, 2, 2, 2, 2], '(4b,1,2;1)+': [1, 2], '(4b,2,1;1)-': [2], '(4b,2,1;1)+': [1, 2, 2, 2]}
+rule 29 0100210100 | A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (0, -2, -1) (1, -3, -1) | lock True | tachyon, gravitini (None, 0) | f, s (516, 632)
+      light by label {'F': [1, 1, 2], 'Fc': [1, 1, 1, 2], 'S6': [1, 1, 1], 'H': []} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0], '(4,1,2;1)+': [0, 1, 2, 2], '(4,2,1;1)-': [0, 1, 2, 2, 2], '(4,2,1;1)+': [0, 0], '(4b,1,2;1)-': [0, 1, 2, 2], '(4b,1,2;1)+': [0], '(4b,2,1;1)-': [0, 0], '(4b,2,1;1)+': [0, 1, 2, 2, 2]}
+rule 31 2120010000 | A1@1+A1@1+A2@0+A5@0+A7@2 | Q, u by t (3, -1, 1) (2, 1, 0) | lock True | tachyon, gravitini (None, 0) | f, s (448, 608)
+      our forces are mixed or enlarged
+rule 34 1002102110 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (3, 0, 0) (0, 2, 1) | lock True | tachyon, gravitini (None, 0) | f, s (496, 740)
+      light by label {'F': [0, 0, 0, 1], 'Fc': [1, 1, 2], 'S6': [], 'H': [2, 2, 2]} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 2], '(4,1,2;1)+': [2], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 1, 2, 2], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 0, 0, 2], '(4b,2,1;1)-': [0, 1, 2, 2], '(4b,2,1;1)+': [0]}
+rule 36 2120111122 | A1@0+A1@0+A1@1+A5@0+A7@2 | Q, u by t (1, 1, 1) (2, 0, 1) | lock True | tachyon, gravitini (None, 0) | f, s (456, 632)
+      our forces are mixed or enlarged
+rule 41 2112222012 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (2, 2, -1) (1, 1, 1) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 1], 'Fc': [0, 1, 2], 'S6': [], 'H': [1]} | tops (8, [1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 2, 2], '(4,1,2;1)+': [0, 1], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 0, 1, 2], '(4b,1,2;1)-': [0, 1], '(4b,1,2;1)+': [0, 0, 0, 2, 2], '(4b,2,1;1)-': [0, 0, 1, 2], '(4b,2,1;1)+': [0]}
+rule 47 1221100120 | A1@1+A2@0+A5@0+A7@2 | Q, u by t (0, -4, 1) (-1, 0, -2) | lock True | tachyon, gravitini (None, 0) | f, s (472, 804)
+      our forces are mixed or enlarged
+rule 52 2120111021 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (2, 1, 0) (2, 0, 1) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 2], 'Fc': [0, 0, 2], 'S6': [1, 1], 'H': [1, 1]} | tops (8, [1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1, 2], '(4,1,2;1)+': [0, 1], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 0, 0, 1], '(4b,1,2;1)-': [0, 1], '(4b,1,2;1)+': [0, 0, 0, 1, 2], '(4b,2,1;1)-': [0, 0, 0, 1], '(4b,2,1;1)+': [0]}
+rule 54 0111221200 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (0, 3, 0) (3, 0, 0) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [1, 1, 1], 'Fc': [0, 0, 0, 1], 'S6': [1, 1], 'H': []} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 2, 2, 2], '(4,1,2;1)+': [0], '(4,2,1;1)-': [2], '(4,2,1;1)+': [0, 0, 0, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 2, 2, 2], '(4b,2,1;1)-': [0, 0, 0, 2], '(4b,2,1;1)+': [2]}
+rule 56 2100121012 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (1, -1, 3) (0, 2, 1) | lock True | tachyon, gravitini (None, 0) | f, s (508, 636)
+      light by label {'F': [0, 1, 2], 'Fc': [1, 1, 2], 'S6': [1], 'H': []} | tops (8, [1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 1, 1, 1, 2], '(4,1,2;1)+': [2, 2], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 1, 2, 2], '(4b,1,2;1)-': [2, 2], '(4b,1,2;1)+': [0, 1, 1, 1, 2], '(4b,2,1;1)-': [0, 1, 2, 2], '(4b,2,1;1)+': [0]}
+rule 62 2012101211 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (1, -2, -2) (0, -3, 0) | lock True | tachyon, gravitini (None, 0) | f, s (420, 588)
+      light by label {'F': [0], 'Fc': [], 'S6': [2], 'H': [1]} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0], '(4,1,2;1)+': [1, 1, 2, 2], '(4,2,1;1)-': [0, 2, 2, 2], '(4,2,1;1)+': [0], '(4b,1,2;1)-': [1, 1, 2, 2], '(4b,1,2;1)+': [0], '(4b,2,1;1)-': [0], '(4b,2,1;1)+': [0, 2, 2, 2]}
+rule 63 1220221221 | A1@1+A2@0+A5@0+A7@2 | Q, u by t (0, -1, -2) (0, 0, -3) | lock True | tachyon, gravitini (None, 0) | f, s (472, 804)
+      our forces are mixed or enlarged
+rule 72 0220120111 | A1@0+A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (2, 0, 1) (1, 0, 2) | lock True | tachyon, gravitini (None, 0) | f, s (428, 604)
+      light by label {'F': [0, 0, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': [1, 1]} | tops (6, [1, 1, 1, 1, 2]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1], '(4,1,2;1)+': [0], '(4,2,1;1)-': [2], '(4,2,1;1)+': [0, 1, 1, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 0, 0, 1], '(4b,2,1;1)-': [0, 1, 1, 2], '(4b,2,1;1)+': [2]}
+rule 73 2110020000 | A1@1+A1@1+A2@0+A5@0+A7@2 | Q, u by t (3, 1, -1) (2, 0, 1) | lock True | tachyon, gravitini (None, 0) | f, s (448, 608)
+      our forces are mixed or enlarged
+rule 80 1001222010 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (2, 2, -1) (1, 2, 0) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [0, 0, 1], 'Fc': [0, 1, 2], 'S6': [], 'H': [2, 2]} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 2, 2], '(4,1,2;1)+': [1], '(4,2,1;1)-': [1], '(4,2,1;1)+': [0, 1, 2, 2], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [0, 0, 2, 2], '(4b,2,1;1)-': [0, 1, 2, 2], '(4b,2,1;1)+': [1]}
+rule 83 2210022211 | A1@1+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (1, 0, 2) (2, 2, -1) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [0, 2, 2], 'Fc': [0, 0, 1], 'S6': [1, 1], 'H': [1, 1, 1]} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 1, 1], '(4,1,2;1)+': [0], '(4,2,1;1)-': [1], '(4,2,1;1)+': [0, 0, 2, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 0, 1, 1], '(4b,2,1;1)-': [0, 0, 2, 2], '(4b,2,1;1)+': [1]}
+rule 84 1021202022 | A1@0+A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (3, 1, -1) (0, 1, 2) | lock True | tachyon, gravitini (None, 0) | f, s (496, 740)
+      light by label {'F': [0, 0, 0], 'Fc': [1, 2, 2], 'S6': [1], 'H': [1]} | tops (8, [1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 2], '(4,1,2;1)+': [1], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 1, 1, 2], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [0, 0, 0, 2], '(4b,2,1;1)-': [0, 1, 1, 2], '(4b,2,1;1)+': [0]}
+rule 88 2022220220 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (0, 1, 2) (2, 0, 1) | lock True | tachyon, gravitini (None, 0) | f, s (420, 588)
+      light by label {'F': [2, 2, 2], 'Fc': [0, 0, 2, 2], 'S6': [1], 'H': [1, 1]} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [1, 1, 1, 2], '(4,1,2;1)+': [1], '(4,2,1;1)-': [1], '(4,2,1;1)+': [0, 0, 1, 1], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [1, 1, 1, 2], '(4b,2,1;1)-': [0, 0, 1, 1], '(4b,2,1;1)+': [1]}
+rule 90 0202022001 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (2, 0, 1) (1, 1, 1) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 2], 'Fc': [0, 1, 2], 'S6': [2], 'H': []} | tops (9, [1, 1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1], '(4,1,2;1)+': [0], '(4,2,1;1)-': [0, 0], '(4,2,1;1)+': [0, 0, 0, 1, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 0, 0, 1], '(4b,2,1;1)-': [0, 0, 0, 1, 2], '(4b,2,1;1)+': [0, 0]}
+rule 97 2001212021 | A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (0, 0, 3) (0, 1, 2) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [2, 2, 2], 'Fc': [1, 2, 2], 'S6': [2, 2, 2, 2], 'H': [2, 2, 2]} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 1, 1, 1], '(4,1,2;1)+': [0], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 1, 1, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 1, 1, 1], '(4b,2,1;1)-': [0, 1, 1, 2], '(4b,2,1;1)+': [0]}
+rule 100 1120002121 | A1@1+A1@1+A1@1+A1@3+A2@0+A7@2+D3@1 | Q, u by t (-1, -2, 0) (2, -1, -4) | lock True | tachyon, gravitini (None, 0) | f, s (420, 740)
+    li = light(nm)
+    x, y = C(nm[a]), C(-v % 3 for v in nm[b])
+
+### hunt10b
+rule 100 1120002121 | A1@1+A1@1+A1@1+A1@3+A2@0+A7@2+D3@1 | Q, u by t (-1, -2, 0) (2, -1, -4) | lock True | tachyon, gravitini (None, 0) | f, s (420, 740)
+      light by label {'F': [0, 1, 1], 'Fc': [1, 2, 2, 2, 2], 'S6': [2], 'H': [2, 2, 2]} | tops (5, [1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)+': [0, 2, 2], '(4,2,1;1)-': [1, 1, 1, 1, 2], '(4,2,1;1)+': [0, 0], '(4b,1,2;1)-': [0, 2, 2], '(4b,2,1;1)-': [0, 0], '(4b,2,1;1)+': [1, 1, 1, 1, 2]}
+rule 101 0000102110 | A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (2, 0, 1) (2, 1, 0) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 2], 'Fc': [0, 0, 2], 'S6': [1, 1], 'H': [1, 1]} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1], '(4,1,2;1)+': [0], '(4,2,1;1)-': [0, 1], '(4,2,1;1)+': [0, 0, 0, 1, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 0, 0, 1], '(4b,2,1;1)-': [0, 0, 0, 1, 2], '(4b,2,1;1)+': [0, 1]}
+rule 102 2111021011 | A1@0+A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (3, 0, 0) (1, 1, 1) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 0], 'Fc': [0, 1, 2], 'S6': [], 'H': []} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 0], '(4,1,2;1)+': [0], '(4,2,1;1)-': [0, 0], '(4,2,1;1)+': [0, 0, 0, 1, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 0, 0, 0], '(4b,2,1;1)-': [0, 0, 0, 1, 2], '(4b,2,1;1)+': [0, 0]}
+rule 108 2202222002 | A1@0+A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | Q, u by t (0, -2, -1) (0, -3, 0) | lock True | tachyon, gravitini (None, 0) | f, s (448, 512)
+      light by label {'F': [1, 1, 2], 'Fc': [1, 1, 1], 'S6': [2], 'H': [1, 1]} | tops (3, [1, 1, 1]) | scalars (hand) {'(4,1,2;1)+': [1, 2, 2], '(4,2,1;1)-': [2, 2, 2], '(4b,1,2;1)-': [1, 2, 2], '(4b,2,1;1)+': [2, 2, 2]}
+rule 110 1021202122 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (1, -2, -2) (0, 0, -3) | lock True | tachyon, gravitini (None, 0) | f, s (420, 588)
+      light by label {'F': [0], 'Fc': [], 'S6': [1], 'H': [2]} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0], '(4,1,2;1)+': [1, 1, 2, 2], '(4,2,1;1)-': [0, 1, 1, 1], '(4,2,1;1)+': [0], '(4b,1,2;1)-': [1, 1, 2, 2], '(4b,1,2;1)+': [0], '(4b,2,1;1)-': [0], '(4b,2,1;1)+': [0, 1, 1, 1]}
+rule 111 2102121102 | A1@1+A2@0+A5@0+A7@2 | Q, u by t (0, -2, -1) (0, -3, 0) | lock True | tachyon, gravitini (None, 0) | f, s (472, 804)
+      our forces are mixed or enlarged
+rule 115 1120102112 | A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (0, 0, -3) (1, -2, -2) | lock True | tachyon, gravitini (None, 0) | f, s (444, 776)
+      light by label {'F': [2, 2, 2], 'Fc': [1, 1, 2, 2], 'S6': [1, 1, 1], 'H': [2, 2, 2, 2, 2, 2]} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0], '(4,1,2;1)+': [0, 1, 1, 1], '(4,2,1;1)-': [0, 1, 1, 2, 2], '(4,2,1;1)+': [0, 0], '(4b,1,2;1)-': [0, 1, 1, 1], '(4b,1,2;1)+': [0], '(4b,2,1;1)-': [0, 0], '(4b,2,1;1)+': [0, 1, 1, 2, 2]}
+rule 116 0121120110 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (2, 0, 1) (0, 1, 2) | lock True | tachyon, gravitini (None, 0) | f, s (420, 588)
+      light by label {'F': [0, 0, 2, 2], 'Fc': [2, 2, 2], 'S6': [2], 'H': [2, 2]} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 1, 1], '(4,1,2;1)+': [1], '(4,2,1;1)-': [1], '(4,2,1;1)+': [1, 1, 1, 2], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [0, 0, 1, 1], '(4b,2,1;1)-': [1, 1, 1, 2], '(4b,2,1;1)+': [1]}
+rule 118 0202110222 | A1@0+A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (2, -1, 2) (0, 3, 0) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 2], 'Fc': [1, 1, 2], 'S6': [2, 2, 2, 2], 'H': [2, 2]} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 1, 1], '(4,1,2;1)+': [2], '(4,2,1;1)-': [0, 1], '(4,2,1;1)+': [0, 1, 2, 2, 2], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 0, 1, 1], '(4b,2,1;1)-': [0, 1, 2, 2, 2], '(4b,2,1;1)+': [0, 1]}
+rule 120 2010121202 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (0, 0, 3) (3, 0, 0) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [2, 2, 2], 'Fc': [0, 0, 0, 2], 'S6': [2, 2], 'H': []} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 1, 1, 1], '(4,1,2;1)+': [0], '(4,2,1;1)-': [1], '(4,2,1;1)+': [0, 0, 0, 1], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 1, 1, 1], '(4b,2,1;1)-': [0, 0, 0, 1], '(4b,2,1;1)+': [1]}
+rule 121 0010021212 | A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | Q, u by t (0, 4, -1) (3, 0, 0) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [1, 1, 1], 'Fc': [0, 0, 0], 'S6': [1, 1, 1], 'H': []} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [2, 2, 2, 2], '(4,1,2;1)+': [1], '(4,2,1;1)-': [0, 0], '(4,2,1;1)+': [0, 0, 0, 0, 0], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [2, 2, 2, 2], '(4b,2,1;1)-': [0, 0, 0, 0, 0], '(4b,2,1;1)+': [0, 0]}
+rule 128 0100021202 | A1@0+A1@1+A1@1+A1@1+A7@2+D3@1 | Q, u by t (1, 3, -1) (2, 2, -1) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [0, 1, 1], 'Fc': [0, 0, 1], 'S6': [1], 'H': [2]} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 2, 2, 2], '(4,1,2;1)+': [1], '(4,2,1;1)-': [1], '(4,2,1;1)+': [0, 0, 2, 2], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [0, 2, 2, 2], '(4b,2,1;1)-': [0, 0, 2, 2], '(4b,2,1;1)+': [1]}
+rule 136 0100201202 | A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | Q, u by t (0, -1, -2) (0, -3, 0) | lock True | tachyon, gravitini (None, 0) | f, s (456, 628)
+      our forces are mixed or enlarged
+rule 138 2021212102 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (1, -1, 3) (1, 2, 0) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [0, 2, 2], 'Fc': [0, 1, 2], 'S6': [2, 2, 2], 'H': [2, 2]} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 1, 1, 1], '(4,1,2;1)+': [2], '(4,2,1;1)-': [1], '(4,2,1;1)+': [0, 1, 2, 2], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 1, 1, 1], '(4b,2,1;1)-': [0, 1, 2, 2], '(4b,2,1;1)+': [1]}
+rule 148 0221211220 | A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (3, -1, 1) (3, 0, 0) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 0], 'Fc': [0, 0, 0, 1], 'S6': [], 'H': [2, 2, 2, 2]} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1], '(4,1,2;1)+': [2], '(4,2,1;1)-': [0, 2], '(4,2,1;1)+': [0, 0, 0, 0, 2], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 0, 0, 1], '(4b,2,1;1)-': [0, 0, 0, 0, 2], '(4b,2,1;1)+': [0, 2]}
+rule 151 1000121022 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (1, -3, -1) (0, -1, -2) | lock True | tachyon, gravitini (None, 0) | f, s (420, 588)
+      light by label {'F': [0], 'Fc': [], 'S6': [], 'H': [1]} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0], '(4,1,2;1)+': [1, 2, 2, 2], '(4,2,1;1)-': [0, 1, 1, 2], '(4,2,1;1)+': [0], '(4b,1,2;1)-': [1, 2, 2, 2], '(4b,1,2;1)+': [0], '(4b,2,1;1)-': [0], '(4b,2,1;1)+': [0, 1, 1, 2]}
+rule 152 2200211112 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (2, -1, 2) (1, 3, -1) | lock True | tachyon, gravitini (None, 0) | f, s (496, 740)
+      light by label {'F': [0, 0, 2], 'Fc': [0, 1, 1], 'S6': [], 'H': [1, 1, 1, 1]} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 1, 1], '(4,1,2;1)+': [2], '(4,2,1;1)-': [1], '(4,2,1;1)+': [0, 2, 2, 2], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 0, 1, 1], '(4b,2,1;1)-': [0, 2, 2, 2], '(4b,2,1;1)+': [1]}
+rule 160 1220022010 | A1@1+A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (2, 1, 0) (2, 1, 0) | lock True | tachyon, gravitini (None, 0) | f, s (480, 816)
+      light by label {'F': [0, 0, 1], 'Fc': [0, 0, 1], 'S6': [2, 2], 'H': [2, 2]} | tops (10, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1, 2, 2], '(4,1,2;1)+': [0, 1, 2], '(4,2,1;1)+': [0, 0, 2], '(4b,1,2;1)-': [0, 1, 2], '(4b,1,2;1)+': [0, 0, 0, 1, 2, 2], '(4b,2,1;1)-': [0, 0, 2]}
+rule 164 1101111001 | A1@0+A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | Q, u by t (0, -1, -2) (0, 0, -3) | lock True | tachyon, gravitini (None, 0) | f, s (448, 512)
+      light by label {'F': [1, 2, 2], 'Fc': [2, 2, 2], 'S6': [1], 'H': [2, 2]} | tops (3, [1, 1, 1]) | scalars (hand) {'(4,1,2;1)+': [1, 1, 2], '(4,2,1;1)-': [1, 1, 1], '(4b,1,2;1)-': [1, 1, 2], '(4b,2,1;1)+': [1, 1, 1]}
+rule 166 0001022001 | A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (3, 0, 0) (-1, 3, 1) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 0, 1], 'Fc': [1, 1, 1, 2], 'S6': [2, 2, 2, 2], 'H': [1, 1]} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 2], '(4,1,2;1)+': [2], '(4,2,1;1)-': [0, 0], '(4,2,1;1)+': [0, 1, 2, 2, 2], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 0, 0, 2], '(4b,2,1;1)-': [0, 1, 2, 2, 2], '(4b,2,1;1)+': [0, 0]}
+rule 169 1120200022 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (1, 2, 0) (1, -1, 3) | lock True | tachyon, gravitini (None, 0) | f, s (496, 740)
+      light by label {'F': [0, 1, 2], 'Fc': [0, 2, 2], 'S6': [2, 2], 'H': [2, 2, 2, 2, 2, 2]} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 1, 2, 2], '(4,1,2;1)+': [1], '(4,2,1;1)-': [0, 2], '(4,2,1;1)+': [0, 0, 1, 1, 1], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [0, 1, 2, 2], '(4b,2,1;1)-': [0, 0, 1, 1, 1], '(4b,2,1;1)+': [0, 2]}
+rule 170 0212110001 | A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (0, -1, -2) (1, -3, -1) | lock True | tachyon, gravitini (None, 0) | f, s (420, 588)
+      light by label {'F': [1, 2, 2], 'Fc': [1, 1, 1, 2], 'S6': [2, 2], 'H': []} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0], '(4,1,2;1)+': [0, 1, 1, 2], '(4,2,1;1)-': [1, 2, 2, 2], '(4,2,1;1)+': [0], '(4b,1,2;1)-': [0, 1, 1, 2], '(4b,1,2;1)+': [0], '(4b,2,1;1)-': [0], '(4b,2,1;1)+': [1, 2, 2, 2]}
+rule 174 0011010112 | A1@0+A1@0+A1@1+A1@1+A1@3+A1@3+A2@0+A7@2+D3@1 | Q, u by t (-1, -1, -1) (-1, -1, -1) | lock True | tachyon, gravitini (None, 0) | f, s (544, 676)
+      light by label {'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)+': [0, 1, 2], '(4,2,1;1)-': [0, 0, 1, 2], '(4,2,1;1)+': [0], '(4b,1,2;1)-': [0, 1, 2], '(4b,2,1;1)-': [0], '(4b,2,1;1)+': [0, 0, 1, 2]}
+rule 183 1201201001 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (2, 0, 1) (2, 1, 0) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 1], 'Fc': [0, 0, 1], 'S6': [2, 2], 'H': [2, 2]} | tops (8, [1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1, 2], '(4,1,2;1)+': [0, 2], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 0, 0, 2], '(4b,1,2;1)-': [0, 2], '(4b,1,2;1)+': [0, 0, 0, 1, 2], '(4b,2,1;1)-': [0, 0, 0, 2], '(4b,2,1;1)+': [0]}
+rule 185 1002000212 | A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (0, -2, -1) (-1, 0, -2) | lock True | tachyon, gravitini (None, 0) | f, s (516, 632)
+      light by label {'F': [1, 1, 2], 'Fc': [0, 1, 2], 'S6': [1], 'H': []} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0], '(4,1,2;1)+': [0, 1, 2, 2], '(4,2,1;1)-': [0, 0, 1, 1, 2], '(4,2,1;1)+': [0, 2], '(4b,1,2;1)-': [0, 1, 2, 2], '(4b,1,2;1)+': [0], '(4b,2,1;1)-': [0, 2], '(4b,2,1;1)+': [0, 0, 1, 1, 2]}
+rule 189 1220110111 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (-1, 0, -2) (1, -1, -3) | lock True | tachyon, gravitini (None, 0) | f, s (488, 728)
+      light by label {'F': [0, 1, 2], 'Fc': [1, 2, 2, 2], 'S6': [1, 1], 'H': [1, 1]} | tops (9, [1, 1, 1, 1, 1, 1, 3]) | scalars (hand) {'(4,1,2;1)-': [2], '(4,1,2;1)+': [0, 1, 1, 2], '(4,2,1;1)-': [0, 1, 1, 1, 2], '(4,2,1;1)+': [0, 0], '(4b,1,2;1)-': [0, 1, 1, 2], '(4b,1,2;1)+': [2], '(4b,2,1;1)-': [0, 0], '(4b,2,1;1)+': [0, 1, 1, 1, 2]}
+rule 198 1212111112 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (3, 0, 0) (3, 0, 0) | lock True | tachyon, gravitini (None, 0) | f, s (508, 636)
+      light by label {'F': [0, 0, 0, 2], 'Fc': [0, 0, 0, 2], 'S6': [1, 1, 1, 1], 'H': [1, 1, 1, 1]} | tops (9, [1, 1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1], '(4,1,2;1)+': [1], '(4,2,1;1)-': [0, 1], '(4,2,1;1)+': [0, 0, 0, 0, 1], '(4b,1,2;1)-': [1], '(4b,1,2;1)+': [0, 0, 0, 1], '(4b,2,1;1)-': [0, 0, 0, 0, 1], '(4b,2,1;1)+': [0, 1]}
+rule 203 1220122002 | A1@0+A1@0+A1@1+A1@1+A7@2+D3@1 | Q, u by t (-1, -1, -1) (0, -1, -2) | lock True | tachyon, gravitini (None, 0) | f, s (488, 728)
+      light by label {'F': [0, 1, 2], 'Fc': [1, 2, 2], 'S6': [1, 1, 1], 'H': [1, 1]} | tops (8, [1, 1, 1, 1, 1, 3]) | scalars (hand) {'(4,1,2;1)-': [1, 2], '(4,1,2;1)+': [0, 1, 1, 2, 2], '(4,2,1;1)-': [0, 1, 1, 2], '(4,2,1;1)+': [0], '(4b,1,2;1)-': [0, 1, 1, 2, 2], '(4b,1,2;1)+': [1, 2], '(4b,2,1;1)-': [0], '(4b,2,1;1)+': [0, 1, 1, 2]}
+rule 204 1210211001 | A1@0+A1@0+A1@0+A1@1+A5@0+A7@2 | Q, u by t (0, -2, -1) (0, -3, 0) | lock True | tachyon, gravitini (None, 0) | f, s (472, 804)
+      our forces are mixed or enlarged
+rule 207 2000000102 | A1@0+A1@0+A1@1+A1@1+A1@1+A7@2+D3@1 | Q, u by t (1, -1, 3) (1, 0, 2) | lock True | tachyon, gravitini (None, 0) | f, s (496, 740)
+      light by label {'F': [0, 2, 2], 'Fc': [0, 2, 2], 'S6': [], 'H': [1, 1]} | tops (9, [1, 1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 1, 1, 1], '(4,1,2;1)+': [2], '(4,2,1;1)-': [0, 0], '(4,2,1;1)+': [0, 0, 0, 1, 1], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 1, 1, 1], '(4b,2,1;1)-': [0, 0, 0, 1, 1], '(4b,2,1;1)+': [0, 0]}
+rule 209 0021011102 | A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (0, -2, -1) (0, -3, 0) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [1, 1, 1], 'Fc': [1, 1, 1], 'S6': [1, 1, 1], 'H': [1, 1, 1]} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [2], '(4,1,2;1)+': [1, 2, 2, 2], '(4,2,1;1)-': [1, 2, 2, 2, 2], '(4,2,1;1)+': [1, 2], '(4b,1,2;1)-': [1, 2, 2, 2], '(4b,1,2;1)+': [2], '(4b,2,1;1)-': [1, 2], '(4b,2,1;1)+': [1, 2, 2, 2, 2]}
+rule 210 0000210201 | A1@0+A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (3, 0, 0) (3, 0, 0) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 0, 1], 'Fc': [0, 0, 0, 1], 'S6': [2, 2, 2, 2], 'H': [2, 2, 2, 2]} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 2], '(4,1,2;1)+': [2], '(4,2,1;1)-': [0, 2], '(4,2,1;1)+': [0, 0, 0, 0, 2], '(4b,1,2;1)-': [2], '(4b,1,2;1)+': [0, 0, 0, 2], '(4b,2,1;1)-': [0, 0, 0, 0, 2], '(4b,2,1;1)+': [0, 2]}
+rule 218 0120212021 | A1@0+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (0, 3, 0) (3, 0, 0) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [1, 1, 1], 'Fc': [0, 0, 0, 1], 'S6': [1, 1], 'H': []} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 2, 2, 2], '(4,1,2;1)+': [0], '(4,2,1;1)-': [2], '(4,2,1;1)+': [0, 0, 0, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 2, 2, 2], '(4b,2,1;1)-': [0, 0, 0, 2], '(4b,2,1;1)+': [2]}
+rule 222 2212200202 | A1@1+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (1, 1, 1) (1, 2, 0) | lock True | tachyon, gravitini (None, 0) | f, s (408, 696)
+      light by label {'F': [0, 1, 2], 'Fc': [0, 1, 1], 'S6': [1], 'H': [1, 1, 1, 1]} | tops (6, [1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 1, 2], '(4,1,2;1)+': [0], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 0, 2, 2], '(4b,1,2;1)-': [0], '(4b,1,2;1)+': [0, 0, 1, 2], '(4b,2,1;1)-': [0, 0, 2, 2], '(4b,2,1;1)+': [0]}
+rule 224 1122221011 | A1@1+A1@1+A1@1+A1@3+A7@2+D3@1 | Q, u by t (0, -2, -1) (-1, -1, -1) | lock True | tachyon, gravitini (None, 0) | f, s (400, 696)
+      light by label {'F': [1, 1, 2], 'Fc': [0, 2, 2], 'S6': [], 'H': [2, 2, 2, 2]} | tops (4, [1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0], '(4,1,2;1)+': [0, 1, 2, 2], '(4,2,1;1)-': [0, 1, 1, 2], '(4,2,1;1)+': [1], '(4b,1,2;1)-': [0, 1, 2, 2], '(4b,1,2;1)+': [0], '(4b,2,1;1)-': [1], '(4b,2,1;1)+': [0, 1, 1, 2]}
+rule 225 1200102221 | A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (2, 1, 0) (2, 0, 1) | lock True | tachyon, gravitini (None, 0) | f, s (444, 764)
+      light by label {'F': [0, 0, 2], 'Fc': [0, 0, 2], 'S6': [1, 1], 'H': [1, 1]} | tops (8, [1, 1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0, 0, 0, 1, 2], '(4,1,2;1)+': [0, 1], '(4,2,1;1)-': [0], '(4,2,1;1)+': [0, 0, 0, 1], '(4b,1,2;1)-': [0, 1], '(4b,1,2;1)+': [0, 0, 0, 1, 2], '(4b,2,1;1)-': [0, 0, 0, 1], '(4b,2,1;1)+': [0]}
+rule 233 2012021101 | A1@0+A1@1+A1@1+A2@0+A7@2+D3@1 | Q, u by t (0, -1, -2) (-1, -2, 0) | lock True | tachyon, gravitini (None, 0) | f, s (516, 632)
+      light by label {'F': [1, 2, 2], 'Fc': [0, 1, 2], 'S6': [2], 'H': []} | tops (7, [1, 1, 1, 1, 1, 1, 1]) | scalars (hand) {'(4,1,2;1)-': [0], '(4,1,2;1)+': [0, 1, 1, 2], '(4,2,1;1)-': [0, 0, 1, 2, 2], '(4,2,1;1)+': [0, 1], '(4b,1,2;1)-': [0, 1, 1, 2], '(4b,1,2;1)+': [0], '(4b,2,1;1)-': [0, 1], '(4b,2,1;1)+': [0, 0, 1, 2, 2]}
+string 10 0 seed 7 rules 100 240
+    140 strings
+    45 ('families', 'broken', '')
+    44 ('families', 'whole', 0)
+    9 ('families', 'whole', 6)
+    4 ('families', 'whole', 9)
+    7 ('three families', 'lock', 'clean', 'one label')
+    31 ('three families', 'lock', 'clean', 'several')

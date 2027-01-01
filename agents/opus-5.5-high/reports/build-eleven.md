@@ -1,10 +1,10 @@
 # build-eleven: el mundo que 11:0 elige por sí sola
 
-1. **Qué se ha construido.** El vacío que arranca la propia cuerda 11:0, sin elegir campos, y una cuenta de tres números que dice en cualquier cuerda sin supercompañeras qué se enciende primero.
-2. **Qué cambia.** **11:0 se cierra como vacío propio.** Su dirección más empinada no es la de los cinco neutros: es un trío con color, uᶜ·dᶜ·D′ᶜ, que ningún término D puede curar. *El color se rompe antes que nada.* La cuenta pasa a ser condición de diseño para build-quiet.
-3. **Nuevo:** el trío, el veto sobre su suma de masas, la cuenta C + P − F y la tabla de las 21 cuerdas. **Comprobación:** que con los cinco neutros queda el grupo del Modelo Estándar. **Corrige** build-choose, que solo miró campos neutros.
+1. **Qué se ha construido.** El vacío que arranca 11:0 sin elegir campos; una cuenta de tres números que dice qué cae primero en cualquier cuerda sin supercompañeras; y las masas exactas de otra cuerda, **9:20**.
+2. **Qué cambia.** *11:0 se cierra como vacío propio:* lo primero que enciende lleva color. **El taller pasa a 9:20.** Allí todos los escalares con color son positivos, y de tres Higgs solo uno es negativo, justo uno que da masa a un quark up a primer orden.
+3. **Nuevo:** lo de 9:20, el trío con color de 11:0 y su veto, y la cuenta C + P − F. **Comprobación:** que con los cinco neutros de 11:0 queda el grupo del Modelo Estándar. **Corrige** build-choose, que solo miró campos neutros.
 
-Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18451 a R18456, solo propuestas. Un autor, sin lector. Datos: `data/build_eleven.txt`. Código: `scripts/build_eleven.py`.
+Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18451 a R18459, solo propuestas. Un autor, sin lector. Datos: `data/build_eleven.txt`. Código: `scripts/build_eleven.py`.
 
 ## Para el propietario, por pasos
 
@@ -40,11 +40,31 @@ Con supercompañeras, F = C + P siempre, y nada se mueve. Sin ellas:
 
 *El grupo que más fermiones une de sobra es el que cae primero.* En 11:0 los tres con color unen 17, 17 y 14, contra 13, 13 y 10.
 
-**Paso 7. Qué decisión permite.** Ninguna de las 21 cuerdas que tenemos sirve como vacío propio de nuestro mundo. En 18 cae primero algo con carga eléctrica, débil o de color. Las otras tres, 10:0, 7:6 y 19:5, empiezan bien y ya estaban cerradas por otra cosa. La cuerda siguiente se puede pedir con una cuenta de enteros, antes de integrar nada.
+**Paso 7. La cuerda que sí cumple.** El coordinador me pidió mirar dos más, 11:9 y 9:20. 11:9 también enciende color. **9:20 no:**
+
+| en 9:20, masa² exacta | | |
+|---|---|---:|
+| escalares con color | 7 grupos de 7 positivos | +0,011 a +0,077 |
+| Higgs | 1 de 3 negativo | −0,005 |
+| los que romperían la fuerza de la derecha | positivos | +0,022 y +0,037 |
+| lo primero que cae | seis neutros | −0,029 de media |
+
+Y no le sobran familias de escalares, que era un defecto de 9:0, 10:0 y 11:0. *De las que hemos mirado, es la primera con el color a salvo en el punto vacío y un solo Higgs que quiere encenderse.*
+
+**Paso 8. Lo que falta en 9:20.**
+
+1. La fuerza de la derecha no se rompe sola.
+2. Un grupo de escalares con media carga, atados a una fuerza oculta, baja: −0,023.
+3. Al bajar mucho la energía, con φ² = 0,43, el Higgs también se enciende. Rompería la fuerza débil a la escala de la cuerda.
+4. El freno de los seis neutros existe, pero llega tarde.
+
+**Paso 9. Qué decisión permite.** Trabajar en 9:20. 11:0 queda solo como punto elegido.
 
 Mapa:
 
 - 11:0 · **cerrada como vacío propio** · enciende uᶜ·dᶜ·D′ᶜ y rompe el color; solo sirve como punto elegido
+- 9:20 · **abierta, taller nuevo** · color positivo, un Higgs negativo; falta romper la derecha
+- 11:9 · apartada · enciende color y fuerza oculta
 - cuenta C + P − F · **herramienta** · condición para build-quiet
 
 ## 1. El (6,1,1)
@@ -153,15 +173,65 @@ Para hacerse una idea, medias en los grupos con color de esas tres cuerdas:
 - **El mismo par en seis volteadas.** En S2, S4, S5, S7, S11 y S12 cae un par con carga eléctrica y las mismas cuentas: C = 2 y 2, P = 11 y 7, F = 29 y 25. *Es el mismo defecto de la madre en seis cuerdas.*
 - S0, S8 y S10: la dirección junta campos unidos por una fuerza, y su energía de árbol puede no ser cero. Su puesto en la tabla es provisional.
 
-## 6. Límites
+## 6. Las dos cuerdas pedidas: 11:9 y 9:20
+
+Las dos tienen SU(4) × SU(4) oculta en vez de SU(8). En 9:20 las fuerzas son SU(4) × SU(2) × SU(2), con SU(4) × SU(4) × SU(2) ocultas. Todos los fermiones con media carga sienten una SU(4) oculta: 64, y ninguno suelto.
+
+| prueba | 11:0 | 11:9 | **9:20** |
+|---|---|---|---|
+| parejas que caen | 0 | 0 | 64, *todas con escalares sin nuestras cargas* |
+| direcciones planas que caen, con nuestras cargas | 2 grupos | 2 grupos | **0** |
+| las mismas, ocultas o neutras | 0 | 2 | 20 |
+| escalares de la división con nuestras cargas | 64 | 32 | **ninguno** |
+| lo primero que cae | color | color y SU(4) oculta | **solo neutros** |
+
+`numerical`. En 11:0 y 9:20 con masas exactas; en 11:9 con la regla.
+
+**9:20 no pasa la prueba plana, pero cae sin tocarnos.** Lo que cae es neutro o de una SU(4) oculta. *19:5 también enciende primero neutros, pero sus escalares de la división sí llevan color.* Por eso la he seguido a ella.
+
+**Masas exactas de 9:20** (`numerical`, 83 grupos):
+
+| | masa² |
+|---|---|
+| (6,1,1), tres | +0,028, +0,077, +0,077 |
+| (4,2,1) y (4̄,2,1) | +0,011 y +0,055 |
+| (4,1,2) y (4̄,1,2), los que rompen | +0,022 y +0,037 |
+| (1,2,2), tres Higgs | +0,013, +0,013 y **−0,0054** |
+| (1,1,2;4), media carga | **−0,023** y +0,023 |
+| neutros de la división | 6 de 16 negativos, hasta −0,066 |
+| energía del vacío | +0,0169 M_s⁴ |
+
+- **La regla había acertado.** La conté antes de la integral: color 7 de 7 y qué cae primero. Signos totales: 66 de 83, contra 59 diciendo siempre «sube». *Falló justo en el Higgs*, al que daba +0,001.
+- **El Higgs negativo da un top.** Hay tres choques de primer orden Q · u · Higgs, cada uno con un solo quark. Uno es con el Higgs negativo. `numerical`
+- **Escalares:** un (4,2,1) por cada (4̄,2,1), y un (4,1,2) por cada (4̄,1,2). Ninguna familia de sobra. `numerical`
+- **Fermiones:** Q 4 y 1 espejo, u 3, e 3, d 7 y 4, L 8 y 5. Tres familias netas (build-onelaw).
+
+**La energía hacia abajo**, ahora con los 44 escalares de la división sueltos:
+
+| suma de φ² | V ÷ g² | de ello en la división | color | débil | menor masa² con color |
+|---:|---:|---:|---|---|---:|
+| 0,02 | −0,0016 | 0,006 | entero | entera | +0,008 |
+| 0,05 | −0,0034 | 0,016 | entero | entera | +0,005 |
+| 0,15 | −0,0083 | 0,051 | entero | entera | −0,004 |
+| 0,43 | −0,0360 | 0,174 | entero | **rota** | −0,11 |
+
+`numerical`. En todas, la derecha sigue entera hasta que la rompe el Higgs.
+
+- *El tope influye.* Un campo con masa² negativa pequeña se queda apagado porque otros bajan más deprisa. Con un freno de verdad se encendería. **El color está a salvo de forma clara solo hasta φ² = 0,05.**
+- **El peligro para el color está aquí.** Los escalares neutros de la división chocan con campos de color con K hasta −1,24. Si se encienden mucho, arrastran al color. `numerical`
+- **El freno propio existe.** El producto de los seis neutros está permitido, a orden seis. Con coeficiente 0,1, 1 y 10 pararía en φ² de unos 11, 3,5 y 1,1. *Más allá de 0,43 en los tres casos.* `heuristic`
+
+## 7. Límites
 
 - Masas de un lazo del punto vacío; no las he recalculado con campos encendidos.
 - F solo de orden tres en la bajada.
 - El trío es la dirección más empinada *desde el punto vacío*. No demuestra que no haya otro mínimo lejos.
 - En S0 y S5 la búsqueda se cortó en 400 ramas.
 - No he seguido los Higgs más allá de φ² = 0,43.
+- En 9:20 he dejado fuera las mezclas entre dos escalares distintos de la división. Solo pueden bajar más la energía.
+- En 9:20 no he calculado las fuerzas ni qué pares de más reciben masa.
 
-## 7. Registro propuesto
+## 8. Registro propuesto
 
 - **R18451** (`numerical`): The steepest D = F = 0 direction of 11:0 is a coloured triple of mean mass squared -0.040 that breaks SU(3).
 - **R18452** (`symbolic`): A set of fields with total charge zero and negative sum of masses squared has a negative member for every D term.
@@ -169,7 +239,14 @@ Para hacerse una idea, medias en los grupos con color de esas tres cuerdas:
 - **R18454** (`numerical`): With the five neutral fields half of the light (6,1,1) of 11:0 has no partner at any order.
 - **R18455** (`numerical`): The five leave no discrete rule of order two or three and no mass for d or L at first order.
 - **R18456** (`numerical`): In 18 of 21 strings the first direction to fall carries electric, weak or colour charge.
+- **R18457** (`numerical`): In 9:20 all seven coloured scalar multiplets have positive one-loop mass and one of three Higgs is negative.
+- **R18458** (`numerical`): In 9:20 no scalar of the division carries our charges, and the scalars have no net families.
+- **R18459** (`numerical`): In 9:20 the negative Higgs gives mass to one up-type quark at first order.
 
-## 8. Siguiente paso exacto
+## 9. Siguiente paso exacto
 
-Pasar la condición 1 a build-quiet como filtro: en cada cuerda sin escalares de la división, buscar con un programa lineal el grupo neutro con más exceso F − C − P. Son segundos por cuerda. Seguir solo con las que tengan ese máximo en campos neutros con un rompedor de la derecha dentro.
+Seguir 9:20, en este orden:
+
+1. *Cómo se rompe la fuerza de la derecha.* Sus dos campos pesan +0,022 y +0,037. Buscar el neutro cuyo choque K con ellos sea más negativo: los escalares de la división llegan a −1,24 con campos de color. Ver si baja el (4,1,2) antes que el (4,2,1).
+2. *Las fuerzas:* qué pares d y L quedan ligeros con los seis neutros encendidos.
+3. Pasar la condición 1 del apartado 5 a build-quiet, como filtro de segundos por cuerda.

@@ -181,3 +181,144 @@ flip:9 | neutral only: -0.0325 | every ordinary field: -0.0433 colour electric o
 flip:10 | neutral only: -0.0094 | every ordinary field: -0.0279 colour weak electric or right  14 by the rule -0.0279 2 x (C + products - pairs) + division -0.0279 per field C, products, pairs [(5, 3, 6), (5, 3, 6), (5, 3, 6), (5, 3, 6), (2, 10, 10)] two joined by a force
 flip:11 | neutral only: -0.0306 | every ordinary field: -0.0675 electric or right  2 by the rule -0.0675 2 x (C + products - pairs) + division -0.0675 per field C, products, pairs [(2, 11, 29), (2, 7, 25)] 
 flip:12 | neutral only: -0.0366 | every ordinary field: -0.0675 electric or right  2 by the rule -0.0675 2 x (C + products - pairs) + division -0.0675 per field C, products, pairs [(2, 11, 29), (2, 7, 25)] 
+## two_fall
+   (no SU(8) lock with a right-handed force: first place with three families)
+11:9 | neutral fields 124 | multiplets of the division 4
+     (search cut)
+     hidden size 16 sector (1, 0, 1)  | one-loop mass by the rule 0.0957 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.125 [(123, 0.05), (135, 0.1), (145, 0.05), (193, 0.05), (197, 0.25), (232, 0.15)]
+     (search cut)
+     hidden size 16 sector (1, 0, 1)  | one-loop mass by the rule 0.0957 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.125 [(126, 0.1), (142, 0.05), (144, 0.05), (192, 0.25), (200, 0.05), (232, 0.1)]
+     ours size 16 sector (3, 1, 1)  | one-loop mass by the rule 0.0732 | V4 / v^2 0.0938 limit for K -0.433 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(94, 0.25), (97, 0.25), (329, 0.25), (332, 0.25)]
+     ours size 16 sector (3, 1, 1)  | one-loop mass by the rule 0.0732 | V4 / v^2 0.0938 limit for K -0.433 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(98, 0.25), (111, 0.25), (328, 0.25), (331, 0.25)]
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 2', 'hidden': 'pairs 0, multiplets with a falling flat direction 2'} | first one to turn: sum of phi^2 = 0.293 M_s^2
+   (no SU(8) lock with a right-handed force: first place with three families)
+9:20 | neutral fields 66 | multiplets of the division 20
+     hidden size 6 sector (1, 1, 1)  | one-loop mass by the rule 0.0612 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.463 [(74, 0.1), (87, 0.1), (99, 0.1), (100, 0.1), (104, 0.1), (105, 0.1)]
+     hidden size 1 sector (1, 1, 1) neutral inside | one-loop mass by the rule -0.0528 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 3 | along D = F = 0: least sum K u -0.505 [(74, 0.25), (99, 0.25), (158, 0.25), (259, 0.25)]
+     hidden size 6 sector (1, 1, 1)  | one-loop mass by the rule 0.0612 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.463 [(79, 0.1), (82, 0.1), (99, 0.1), (100, 0.1), (104, 0.1), (105, 0.1)]
+     hidden size 1 sector (1, 1, 1) neutral inside | one-loop mass by the rule -0.0528 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 3 | along D = F = 0: least sum K u -0.505 [(82, 0.25), (99, 0.25), (155, 0.25), (259, 0.25)]
+     hidden size 6 sector (1, 1, 1)  | one-loop mass by the rule 0.0429 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.115 [(99, 0.08), (104, 0.08), (105, 0.15), (148, 0.15), (179, 0.08), (184, 0.23)]
+     hidden size 1 sector (1, 1, 1) neutral inside | one-loop mass by the rule -0.012 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 3 | along D = F = 0: least sum K u -0.522 [(101, 0.17), (102, 0.17), (155, 0.17), (163, 0.17), (249, 0.17), (259, 0.17)]
+     hidden size 1 sector (1, 1, 1) neutral inside | one-loop mass by the rule 0.0218 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.48 [(87, 0.2), (100, 0.2), (101, 0.1), (102, 0.1), (154, 0.1), (159, 0.2)]
+     hidden size 6 sector (1, 1, 1)  | one-loop mass by the rule 0.0429 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.115 [(100, 0.08), (104, 0.08), (105, 0.15), (148, 0.15), (175, 0.23), (187, 0.08)]
+     hidden size 1 sector (1, 1, 1) neutral inside | one-loop mass by the rule -0.012 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 3 | along D = F = 0: least sum K u -0.522 [(101, 0.17), (102, 0.17), (158, 0.17), (160, 0.17), (249, 0.17), (258, 0.17)]
+     hidden size 1 sector (1, 1, 1) neutral inside | one-loop mass by the rule 0.0218 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.48 [(79, 0.2), (100, 0.2), (101, 0.1), (102, 0.1), (157, 0.1), (163, 0.2)]
+     hidden size 2 sector (1, 1, 1) neutral inside | one-loop mass by the rule 0.0239 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 6 | along D = F = 0: least sum K u -0.577 [(89, 0.13), (99, 0.12), (103, 0.12), (111, 0.13), (154, 0.13), (159, 0.13)]
+     hidden size 1 sector (1, 1, 1) neutral inside | one-loop mass by the rule 0.0324 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 4 | along D = F = 0: least sum K u -0.697 [(87, 0.22), (100, 0.22), (154, 0.11), (159, 0.22), (184, 0.11), (193, 0.11)]
+     hidden size 2 sector (1, 1, 1) neutral inside | one-loop mass by the rule 0.0239 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 6 | along D = F = 0: least sum K u -0.577 [(81, 0.13), (99, 0.12), (103, 0.12), (111, 0.13), (157, 0.13), (163, 0.13)]
+     hidden size 1 sector (1, 1, 1) neutral inside | one-loop mass by the rule 0.0324 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 4 | along D = F = 0: least sum K u -0.697 [(79, 0.22), (100, 0.22), (157, 0.11), (163, 0.22), (175, 0.11), (193, 0.11)]
+     hidden size 2 sector (3, 1, 1) neutral inside | one-loop mass by the rule 0.0155 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.623 [(69, 0.06), (87, 0.17), (99, 0.22), (105, 0.06), (148, 0.06), (160, 0.17)]
+     hidden size 1 sector (3, 1, 1) neutral inside | one-loop mass by the rule 0.007 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 4 | along D = F = 0: least sum K u -0.508 [(105, 0.17), (148, 0.17), (158, 0.17), (175, 0.17), (189, 0.17), (249, 0.17)]
+     hidden size 1 sector (3, 1, 1) neutral inside | one-loop mass by the rule -0.0225 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 1 | along D = F = 0: least sum K u -0.338 [(99, 0.25), (111, 0.25), (157, 0.25), (164, 0.25)]
+     hidden size 1 sector (3, 1, 1) neutral inside | one-loop mass by the rule -0.0225 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 1 | along D = F = 0: least sum K u -0.338 [(99, 0.25), (111, 0.25), (154, 0.25), (160, 0.25)]
+     hidden size 2 sector (3, 1, 1) neutral inside | one-loop mass by the rule 0.0155 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.623 [(69, 0.06), (79, 0.17), (100, 0.22), (105, 0.06), (148, 0.06), (163, 0.17)]
+     hidden size 1 sector (3, 1, 1) neutral inside | one-loop mass by the rule 0.007 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 4 | along D = F = 0: least sum K u -0.508 [(105, 0.17), (148, 0.17), (155, 0.17), (184, 0.17), (189, 0.17), (249, 0.17)]
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 0', 'hidden': 'pairs 64, multiplets with a falling flat direction 20'} | first one to turn: sum of phi^2 = -0.104 M_s^2
+11:0 | neutral fields 129 | multiplets of the division 2
+     ours size 32 sector (3, 1, 1)  | one-loop mass by the rule 0.107 | V4 / v^2 0.0938 limit for K -0.433 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(179, 0.25), (182, 0.25), (447, 0.25), (468, 0.25)]
+     ours size 32 sector (3, 1, 1)  | one-loop mass by the rule 0.107 | V4 / v^2 0.0938 limit for K -0.433 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(204, 0.25), (208, 0.25), (466, 0.25), (470, 0.25)]
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 2', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.428 M_s^2
+## two_count
+   (no SU(8) lock with a right-handed force: first place with three families)
+11:9 | neutral only: -0.013 | every ordinary field: -0.0195 colour electric or right SU(8)  11 by the rule -0.0195 2 x (C + products - pairs) + division -0.0195 per field C, products, pairs [(6, 0, 18), (6, 0, 10), (6, 0, 10), (6, 0, 10), (2, 0, 11)] two joined by a force
+   (no SU(8) lock with a right-handed force: first place with three families)
+9:20 | neutral only: -0.0243 | every ordinary field: -0.0243 neutral only 6 by the rule -0.0243 2 x (C + products - pairs) + division -0.0243 per field C, products, pairs [(2, 1, 4), (2, 3, 0), (2, 0, 4), (2, 0, 0), (2, 2, 17)] 
+## two_order
+   (no SU(8) lock with a right-handed force: first place with three families)
+11:9 A1@1+A1@1+A1@1+A1@3+A1@3+D3@1+D3@2+D3@2 | fermions, scalars 412 572 | multiplets 73 negative 16 | length of the anomalous charge 45.25
+     ordinary colour | multiplets 7 negative 2 below -0.013 2 | least -0.0169 largest 0.0591
+     ordinary electric charge only | multiplets 2 negative 2 below -0.013 0 | least -0.0042 largest -0.0042
+     division electric charge only | multiplets 2 negative 0 below -0.013 0 | least 0.0732 largest 0.0732
+     ordinary hidden | multiplets 2 negative 1 below -0.013 1 | least -0.0366 largest 0.0014
+     division hidden | multiplets 2 negative 0 below -0.013 0 | least 0.0957 largest 0.0957
+     ordinary neutral | multiplets 54 negative 9 below -0.013 6 | least -0.0464 largest 0.0844
+     ordinary weak | multiplets 4 negative 2 below -0.013 1 | least -0.0141 largest 0.0014
+     least mean mass over D = 0 without looking at the products of three -0.013
+     neutral fields 124 | least mean mass over D = 0 with no product of three in the way -0.013 with 6 fields [(76, 'neutral', 0.0225, 0.273), (126, 'neutral', -0.0464, 0.273), (135, 'neutral', -0.0464, 0.091), (231, 'neutral', -0.0169, 0.091), (244, 'neutral', 0.0042, 0.182), (270, 'neutral', -0.0169, 0.091)] {'neutral': 6}
+     the same with fields that carry only electric charge too: 124 fields, least -0.013 | [(76, 0, 0.0225), (126, 0, -0.0464), (135, 0, -0.0464), (231, 0, -0.0169), (244, 0, 0.0042), (270, 0, -0.0169)]
+     colour | fields 42 without partner at first order 42 of them negative 12 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 28 without partner at first order 12 of them negative 12 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 16 without partner at first order 16 of them negative 16 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+   (no SU(8) lock with a right-handed force: first place with three families)
+9:20 A1@1+A1@1+A1@3+D3@1+D3@2+D3@2 | fermions, scalars 380 404 | multiplets 83 negative 31 | length of the anomalous charge 34.25
+     ordinary breaker colour | multiplets 2 negative 0 below -0.013 0 | least 0.0155 largest 0.031
+     ordinary colour | multiplets 3 negative 0 below -0.013 0 | least 0.0183 largest 0.0535
+     ordinary colour and weak | multiplets 2 negative 0 below -0.013 0 | least 0.0042 largest 0.045
+     ordinary electric charge only | multiplets 2 negative 1 below -0.013 1 | least -0.0183 largest 0.0211
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0281 largest 0.0281
+     division hidden | multiplets 4 negative 0 below -0.013 0 | least 0.0429 largest 0.0612
+     ordinary neutral | multiplets 50 negative 24 below -0.013 12 | least -0.069 largest 0.0675
+     division neutral | multiplets 16 negative 6 below -0.013 4 | least -0.0528 largest 0.0324
+     ordinary weak | multiplets 3 negative 0 below -0.013 0 | least 0.0014 largest 0.007
+     least mean mass over D = 0 without looking at the products of three -0.031
+     neutral fields 66 | least mean mass over D = 0 with no product of three in the way -0.0243 with 6 fields [(105, 'neutral', -0.0366, 0.167), (148, 'neutral', -0.0042, 0.167), (155, 'neutral', 0.0106, 0.167), (175, 'neutral', -0.0056, 0.167), (189, 'neutral', -0.069, 0.167), (249, 'neutral', -0.0408, 0.167)] {'neutral': 6}
+     the same with fields that carry only electric charge too: 68 fields, least -0.0243 | [(105, 0, -0.0366), (148, 0, -0.0042), (155, 0, 0.0106), (175, 0, -0.0056), (189, 0, -0.069), (249, 0, -0.0408)]
+     colour | fields 42 without partner at first order 30 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 16 without partner at first order 16 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 18 without partner at first order 16 of them negative 8 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+## ex_9_20
+   (no SU(8) lock with a right-handed force: first place with three families)
+9:20= A1@1+A1@1+A1@3+D3@1+D3@2+D3@2 | fermions, scalars 380 404 | multiplets 83 negative 24 | length of the anomalous charge 34.25
+     ordinary breaker colour | multiplets 2 negative 0 below -0.013 0 | least 0.022 largest 0.0371
+     ordinary colour | multiplets 3 negative 0 below -0.013 0 | least 0.0279 largest 0.0771
+     ordinary colour and weak | multiplets 2 negative 0 below -0.013 0 | least 0.0109 largest 0.0554
+     ordinary electric charge only | multiplets 2 negative 1 below -0.013 1 | least -0.0227 largest 0.0226
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0316 largest 0.0316
+     division hidden | multiplets 4 negative 0 below -0.013 0 | least 0.0437 largest 0.0687
+     ordinary neutral | multiplets 50 negative 16 below -0.013 10 | least -0.0765 largest 0.0756
+     division neutral | multiplets 16 negative 6 below -0.013 4 | least -0.0662 largest 0.04
+     ordinary weak | multiplets 3 negative 1 below -0.013 0 | least -0.0054 largest 0.0126
+     rule against exact: signs right 66 always positive 59 | cosine all 0.958 ordinary 0.952 slope 1.156 spread 0.0094
+     coloured: signs right 7 of 7 always positive 7
+     least mean mass over D = 0 without looking at the products of three -0.03
+     neutral fields 66 | least mean mass over D = 0 with no product of three in the way -0.0294 with 6 fields [(105, 'neutral', -0.0447, 0.167), (148, 'neutral', 0.0045, 0.167), (155, 'neutral', -0.0037, 0.167), (184, 'neutral', 0.0122, 0.167), (189, 'neutral', -0.0765, 0.167), (249, 'neutral', -0.0684, 0.167)] {'neutral': 6}
+     the same with fields that carry only electric charge too: 68 fields, least -0.0294 | [(105, 0, -0.0447), (148, 0, 0.0045), (155, 0, -0.0037), (184, 0, 0.0122), (189, 0, -0.0765), (249, 0, -0.0684)]
+     colour | fields 42 without partner at first order 30 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 16 without partner at first order 16 of them negative 4 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 18 without partner at first order 16 of them negative 8 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+   (no SU(8) lock with a right-handed force: first place with three families)
+9:20= | neutral only: -0.0294 | every ordinary field: -0.0294 neutral only 6 by the rule -0.0243 2 x (C + products - pairs) + division -0.0243 per field C, products, pairs [(2, 1, 4), (2, 3, 0), (2, 0, 4), (2, 0, 0), (2, 2, 17)] 
+## en_9_20
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+divided Z(t), Z(t + 1), Z(-1/t): [160.99760362-897.23257294j 160.99760362-897.23257294j
+ 160.99760362-897.23257294j] other point (4502.78080379-3281.36763737j)
+   tau2 2.0 tau2 x average of Z: (-152.729544-0j)
+   tau2 4.0 tau2 x average of Z: (-223.36331+0j)
+   points 440 I up to tau2 = 4: -45.702422
+## follow_exact
+   (no SU(8) lock with a right-handed force: first place with three families)
+9:20 one-loop masses exact | ordinary fields 158 neutral 66 | division scalars 44 neutral 20 charged under ours 0 | products 36 | K with coloured fields, least -1.238
+  size 0.02 neutral: V/g^2 -0.00158 | ordinary 0.026 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0098 weak -0.0113
+  size 0.02 neutral + division: V/g^2 -0.00160 | ordinary 0.020 (right breakers 0.000 Higgs 0.000) division 0.006 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0079 weak -0.0092
+  size 0.02 with colour: V/g^2 -0.00160 | ordinary 0.020 (right breakers 0.000 Higgs 0.000) division 0.006 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0079 weak -0.0092
+  size 0.02 everything: V/g^2 -0.00160 | ordinary 0.020 (right breakers 0.000 Higgs 0.000) division 0.006 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0079 weak -0.0092
+  size 0.05 neutral: V/g^2 -0.00324 | ordinary 0.055 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0098 weak -0.0185
+  size 0.05 neutral + division: V/g^2 -0.00344 | ordinary 0.040 (right breakers 0.000 Higgs 0.000) division 0.016 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0048 weak -0.0129
+  size 0.05 with colour: V/g^2 -0.00344 | ordinary 0.040 (right breakers 0.000 Higgs 0.000) division 0.016 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0048 weak -0.0129
+  size 0.05 everything: V/g^2 -0.00344 | ordinary 0.040 (right breakers 0.000 Higgs 0.000) division 0.016 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0048 weak -0.0129
+  size 0.15 neutral: V/g^2 -0.00710 | ordinary 0.153 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0013 weak -0.0306
+  size 0.15 neutral + division: V/g^2 -0.00834 | ordinary 0.104 (right breakers 0.000 Higgs 0.000) division 0.051 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0035 weak -0.0353
+  size 0.15 with colour: V/g^2 -0.00834 | ordinary 0.104 (right breakers 0.000 Higgs 0.000) division 0.051 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0035 weak -0.0353
+  size 0.15 everything: V/g^2 -0.00834 | ordinary 0.104 (right breakers 0.000 Higgs 0.000) division 0.051 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0035 weak -0.0354
+  size 0.43 neutral: V/g^2 -0.01585 | ordinary 0.433 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0041 weak -0.0359
+  size 0.43 neutral + division: V/g^2 -0.03059 | ordinary 0.259 (right breakers 0.000 Higgs 0.000) division 0.182 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0466 weak -0.1182
+  size 0.43 with colour: V/g^2 -0.03059 | ordinary 0.259 (right breakers 0.000 Higgs 0.000) division 0.182 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0466 weak -0.1182
+  size 0.43 everything: V/g^2 -0.03598 | ordinary 0.270 (right breakers 0.000 Higgs 0.137) division 0.174 | generators untouched {'A1@3': '3/3', 'weak': '0/3', 'right': '0/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.1075 weak -0.0603
+## t920
+   (no SU(8) lock with a right-handed force: first place with three families)
+six: [(-0.0447, [1, 1, 1, 1, 1, -5, 1, 1, 4]), (0.0045, [2, 2, 2, 2, -4, -4, 2, 2, 2]), (-0.0037, [-4, -4, -4, 2, 2, 2, 2, 2, 2]), (0.0122, [2, 2, -4, 2, -4, 2, 2, 2, 2]), (-0.0765, [-4, 2, 2, 2, 2, -4, 2, 2, 2]), (-0.0684, [-3, 3, 3, 3, -3, -3, 3, 3, 0])] sum 0
+product of the six to the power 1 allowed True
+product of the six to the power 2 allowed True
+first brakes (order, field, mass^2, powers, inside) [(6, 229, -0.0684, (1, 1, 1, 1, 1, 0), True), (6, 279, -0.0037, (1, 1, 0, 1, 1, 1), True), (6, 280, 0.0045, (1, 0, 1, 1, 1, 1), True), (6, 287, -0.0037, (1, 1, 0, 1, 1, 1), False), (6, 292, 0.0122, (1, 1, 1, 0, 1, 1), False), (6, 301, 0.0122, (1, 1, 1, 0, 1, 1), True), (6, 306, -0.0765, (1, 1, 1, 1, 0, 1), True), (6, 363, -0.0447, (0, 1, 1, 1, 1, 1), True)]
+tops 3 [1, 1, 1]
+  Q 96 u 47 Higgs 10 mass^2 0.0126 hand 6
+  Q 96 u 65 Higgs 2 mass^2 0.0126 hand 6
+  Q 245 u 344 Higgs 359 mass^2 -0.0054 hand 6
+Higgs fields Counter({0.0126: 8, -0.0054: 4, 0.0554: 2, 0.0109: 2})
+net scalar families (4,2,1)-(4b,2,1): {'Q': 2, 'u': 2, 'd': 8, 'L': 8, 'e': 2, 'H_u': 8, 'H_d': 8}
+coloured weights by mass^2 [(0.0109, 6), (0.022, 6), (0.0279, 6), (0.0371, 6), (0.0554, 6), (0.0771, 12)]
+scalars of the good hand:  {'Q': 1, 'u': 1, 'd': 4, 'L': 4, 'e': 1} mirrors {'Q': 1, 'u': 1, 'd': 4, 'L': 4, 'e': 1}
+fermions 380 odd charge entries without strong hidden force: 0 with: 64

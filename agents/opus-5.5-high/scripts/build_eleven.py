@@ -491,7 +491,7 @@ def follow(name, sizes="0.05,0.15,0.43", seed="0", tries="250"):
             # the coloured and weak fields that stay off: diagonal mass
             d = u @ V.P / 2
             dm = V.mu + V.P @ d + t @ K
-            off = lambda g, dm=dm, u=u: round(float(dm[g & (u < 1e-4 * size)].min()), 4)
+            off = lambda g, dm=dm, u=u, size=size: round(float(dm[g & (u < 1e-4 * size)].min()), 4)
             print(f"  size {size} {what}: V/g^2 {v:.5f} | ordinary {u.sum():.3f} (right breakers {u[col & True].sum():.3f} Higgs {u[~col & (S[:, 3] != 0)].sum():.3f}) division {t.sum():.3f} | generators untouched", out, "| least diagonal mass^2 of fields off: colour", off(col), "weak", off(~col & (S[:, 3] != 0)), flush=True)
             pickle.dump((f, t, z), open(f"local/eleven/follow_{k}_{num}_{size}_{what.replace(' ', '')}.pkl", "wb"))
 

@@ -1967,3 +1967,594 @@ multiplets 5 scalars covered 468 points 5100
 293 (2, 0, 0) 1 | p.t 8.0 helicity 1.0 | main 389.8 contact 865.78 | m^2 / g^2 M_s^2 -0.1007 | 77 s
 301 (2, 0, 0) 1 | p.t -56.0 helicity 1.0 | main 224.88 contact 1154.3 | m^2 / g^2 M_s^2 -0.11061 | 97 s
 102 s
+== anyd two
+0:0 | unweighed 83 | highest least -0.0197 | Higgses aside -0.0197
+0:1 | unweighed 56 | highest least 0.0605 | Higgses aside 0.0605
+0:14 | unweighed 51 | highest least None | Higgses aside None
+0:2 | unweighed 82 | highest least 0.0661 | Higgses aside 0.0661
+0:3 | unweighed 114 | highest least 0.0675 | Higgses aside 0.0675
+0:4 | unweighed 88 | highest least 0.0605 | Higgses aside 0.0605
+10:0 | unweighed 73 | highest least -0.0084 | Higgses aside None
+10:1 | unweighed 90 | highest least None | Higgses aside None
+10:19 | unweighed 27 | highest least -0.0084 | Higgses aside None
+10:4 | unweighed 75 | highest least -0.0243 | Higgses aside -0.0243
+10:8 | unweighed 96 | highest least 0.0181 | Higgses aside None
+11:0 | unweighed 95 | highest least -0.0169 | Higgses aside -0.0169
+11:1 | unweighed 94 | highest least 0.0056 | Higgses aside 0.0056
+11:2 | unweighed 120 | highest least None | Higgses aside None
+11:6 | unweighed 45 | highest least -0.0063 | Higgses aside 0.0056
+12:0 | unweighed 86 | highest least -0.038 | Higgses aside 0.0127
+12:1 | unweighed 71 | highest least -0.0107 | Higgses aside 0.0101
+13:0 | unweighed 111 | highest least -0.0169 | Higgses aside -0.0169
+13:1 | unweighed 127 | highest least -0.0148 | Higgses aside 0.0296
+13:10 | unweighed 122 | highest least -0.0014 | Higgses aside 0.019
+13:11 | unweighed 90 | highest least -0.0274 | Higgses aside 0.038
+13:12 | unweighed 88 | highest least -0.0887 | Higgses aside -0.0887
+13:2 | unweighed 127 | highest least 0.0211 | Higgses aside 0.0211
+13:3 | unweighed 71 | highest least -0.0084 | Higgses aside 0.0056
+13:4 | unweighed 81 | highest least 0.0021 | Higgses aside 0.0021
+14:0 | unweighed 114 | highest least -0.0056 | Higgses aside -0.0056
+14:1 | unweighed 85 | highest least 0.0169 | Higgses aside 0.0169
+14:8 | unweighed 44 | highest least None | Higgses aside None
+14:9 | unweighed 12 | highest least None | Higgses aside None
+15:0 | unweighed 43 | highest least None | Higgses aside None
+15:1 | unweighed 85 | highest least -0.0056 | Higgses aside None
+15:13 | unweighed 111 | highest least 0.0366 | Higgses aside None
+15:14 | unweighed 64 | highest least 0.0253 | Higgses aside None
+15:2 | unweighed 40 | highest least None | Higgses aside None
+15:3 | unweighed 8 | highest least None | Higgses aside None
+16:0 | unweighed 101 | highest least None | Higgses aside None
+16:13 | unweighed 60 | highest least None | Higgses aside None
+16:14 | unweighed 76 | highest least None | Higgses aside None
+16:17 | unweighed 51 | highest least None | Higgses aside None
+16:18 | unweighed 76 | highest least None | Higgses aside None
+16:19 | unweighed 106 | highest least None | Higgses aside None
+17:0 | unweighed 86 | highest least None | Higgses aside None
+17:20 | unweighed 36 | highest least None | Higgses aside None
+18:0 | unweighed 125 | highest least None | Higgses aside None
+18:18 | unweighed 75 | highest least None | Higgses aside None
+19:0 | unweighed 151 | highest least -0.0063 | Higgses aside -0.0063
+19:12 | unweighed 51 | highest least None | Higgses aside None
+19:13 | unweighed 104 | highest least -0.0095 | Higgses aside -0.0095
+19:5 | unweighed 94 | highest least -0.0232 | Higgses aside -0.0232
+19:6 | unweighed 62 | highest least -0.0169 | Higgses aside 0.0169
+1:0 | unweighed 52 | highest least None | Higgses aside None
+1:7 | unweighed 50 | highest least 0.0181 | Higgses aside None
+1:8 | unweighed 60 | highest least None | Higgses aside None
+1:9 | unweighed 44 | highest least None | Higgses aside None
+2:0 | unweighed 99 | highest least -0.0084 | Higgses aside -0.0084
+2:2 | unweighed 66 | highest least None | Higgses aside None
+3:0 | unweighed 125 | highest least -0.0056 | Higgses aside -0.0056
+3:1 | unweighed 75 | highest least -0.0056 | Higgses aside -0.0056
+4:0 | unweighed 75 | highest least 0.0169 | Higgses aside 0.0169
+4:1 | unweighed 75 | highest least 0.0169 | Higgses aside 0.0169
+4:18 | unweighed 66 | highest least -0.0394 | Higgses aside -0.0394
+4:19 | unweighed 66 | highest least 0.0394 | Higgses aside 0.0394
+4:2 | unweighed 91 | highest least 0.0507 | Higgses aside 0.0507
+5:0 | unweighed 123 | highest least -0.0253 | Higgses aside -0.0253
+5:8 | unweighed 82 | highest least -0.0338 | Higgses aside 0.0056
+6:0 | unweighed 75 | highest least -0.0056 | Higgses aside -0.0056
+6:1 | unweighed 75 | highest least -0.0056 | Higgses aside -0.0056
+6:10 | unweighed 64 | highest least None | Higgses aside None
+6:18 | unweighed 50 | highest least None | Higgses aside None
+6:19 | unweighed 82 | highest least None | Higgses aside None
+6:2 | unweighed 91 | highest least 0.0394 | Higgses aside 0.0394
+6:20 | unweighed 56 | highest least 0.0285 | Higgses aside 0.0285
+7:0 | unweighed 127 | highest least -0.0084 | Higgses aside -0.0084
+7:16 | unweighed 56 | highest least 0.0306 | Higgses aside 0.0306
+7:2 | unweighed 94 | highest least -0.0274 | Higgses aside -0.0274
+7:6 | unweighed 86 | highest least -0.0549 | Higgses aside -0.0549
+8:0 | unweighed 87 | highest least 0.0074 | Higgses aside 0.0074
+8:20 | unweighed 27 | highest least None | Higgses aside None
+9:0 | unweighed 77 | highest least None | Higgses aside None
+9:18 | unweighed 27 | highest least None | Higgses aside None
+   ('dealt', 'all') 151
+   ('dealt', 'all but Higgses') 27
+   ('dealt', 'no') 62
+   ('string', 'all') 49
+   ('string', 'all but Higgses') 12
+   ('string', 'no') 19
+== anyd twelve
+0:0 | unweighed 57 | highest least None | Higgses aside None
+1:0 | unweighed 57 | highest least None | Higgses aside None
+10:0 | unweighed 57 | highest least None | Higgses aside None
+100:0 | unweighed 30 | highest least None | Higgses aside None
+101:0 | unweighed 57 | highest least None | Higgses aside None
+102:0 | unweighed 57 | highest least None | Higgses aside None
+103:0 | unweighed 57 | highest least None | Higgses aside None
+104:0 | unweighed 70 | highest least None | Higgses aside None
+104:1 | unweighed 81 | highest least -0.0225 | Higgses aside -0.0042
+105:0 | unweighed 30 | highest least None | Higgses aside None
+105:1 | unweighed 30 | highest least None | Higgses aside None
+106:0 | unweighed 81 | highest least -0.0225 | Higgses aside -0.0042
+106:1 | unweighed 70 | highest least None | Higgses aside None
+107:0 | unweighed 105 | highest least -0.0028 | Higgses aside -0.0028
+108:0 | unweighed 105 | highest least -0.0028 | Higgses aside -0.0028
+109:0 | unweighed 84 | highest least -0.019 | Higgses aside -0.019
+11:0 | unweighed 57 | highest least None | Higgses aside None
+110:0 | unweighed 75 | highest least 0.0169 | Higgses aside 0.0169
+111:0 | unweighed 105 | highest least None | Higgses aside None
+111:1 | unweighed 105 | highest least None | Higgses aside None
+112:0 | unweighed 88 | highest least -0.0084 | Higgses aside -0.0042
+112:1 | unweighed 88 | highest least -0.0084 | Higgses aside -0.0042
+112:2 | unweighed 88 | highest least -0.0084 | Higgses aside -0.0042
+112:3 | unweighed 88 | highest least -0.0084 | Higgses aside -0.0042
+113:0 | unweighed 75 | highest least None | Higgses aside None
+114:0 | unweighed 75 | highest least None | Higgses aside None
+12:0 | unweighed 57 | highest least None | Higgses aside None
+13:0 | unweighed 57 | highest least None | Higgses aside None
+14:0 | unweighed 57 | highest least None | Higgses aside None
+15:0 | unweighed 30 | highest least None | Higgses aside None
+16:0 | unweighed 30 | highest least None | Higgses aside None
+17:0 | unweighed 57 | highest least None | Higgses aside None
+18:0 | unweighed 57 | highest least None | Higgses aside None
+19:0 | unweighed 57 | highest least None | Higgses aside None
+2:0 | unweighed 57 | highest least None | Higgses aside None
+20:0 | unweighed 57 | highest least None | Higgses aside None
+21:0 | unweighed 57 | highest least None | Higgses aside None
+22:0 | unweighed 105 | highest least -0.0028 | Higgses aside -0.0028
+23:0 | unweighed 105 | highest least -0.0028 | Higgses aside -0.0028
+24:0 | unweighed 75 | highest least None | Higgses aside None
+25:0 | unweighed 75 | highest least None | Higgses aside None
+26:0 | unweighed 39 | highest least None | Higgses aside None
+26:1 | unweighed 39 | highest least None | Higgses aside None
+27:0 | unweighed 39 | highest least None | Higgses aside None
+27:1 | unweighed 39 | highest least None | Higgses aside None
+28:0 | unweighed 32 | highest least None | Higgses aside None
+28:1 | unweighed 32 | highest least None | Higgses aside None
+29:0 | unweighed 32 | highest least None | Higgses aside None
+29:1 | unweighed 32 | highest least None | Higgses aside None
+3:0 | unweighed 57 | highest least None | Higgses aside None
+30:0 | unweighed 105 | highest least -0.0028 | Higgses aside -0.0028
+31:0 | unweighed 105 | highest least -0.0028 | Higgses aside -0.0028
+32:0 | unweighed 60 | highest least None | Higgses aside None
+32:1 | unweighed 71 | highest least -0.0225 | Higgses aside -0.0042
+33:0 | unweighed 39 | highest least -0.0169 | Higgses aside -0.0169
+33:1 | unweighed 39 | highest least -0.0169 | Higgses aside -0.0169
+34:0 | unweighed 71 | highest least -0.0225 | Higgses aside -0.0042
+34:1 | unweighed 60 | highest least None | Higgses aside None
+35:0 | unweighed 44 | highest least None | Higgses aside None
+35:1 | unweighed 44 | highest least None | Higgses aside None
+36:0 | unweighed 56 | highest least None | Higgses aside None
+36:1 | unweighed 56 | highest least None | Higgses aside None
+37:0 | unweighed 43 | highest least None | Higgses aside None
+37:1 | unweighed 56 | highest least -0.0169 | Higgses aside None
+38:0 | unweighed 39 | highest least None | Higgses aside None
+38:1 | unweighed 39 | highest least None | Higgses aside None
+39:0 | unweighed 32 | highest least None | Higgses aside None
+39:1 | unweighed 32 | highest least None | Higgses aside None
+4:0 | unweighed 30 | highest least None | Higgses aside None
+40:0 | unweighed 39 | highest least None | Higgses aside None
+40:1 | unweighed 39 | highest least None | Higgses aside None
+41:0 | unweighed 32 | highest least None | Higgses aside None
+41:1 | unweighed 32 | highest least None | Higgses aside None
+42:0 | unweighed 123 | highest least -0.0141 | Higgses aside -0.0141
+43:0 | unweighed 57 | highest least None | Higgses aside None
+43:1 | unweighed 57 | highest least None | Higgses aside None
+44:0 | unweighed 49 | highest least None | Higgses aside None
+44:1 | unweighed 49 | highest least None | Higgses aside None
+45:0 | unweighed 56 | highest least None | Higgses aside None
+45:1 | unweighed 56 | highest least None | Higgses aside None
+46:0 | unweighed 44 | highest least None | Higgses aside None
+46:1 | unweighed 44 | highest least None | Higgses aside None
+47:0 | unweighed 37 | highest least None | Higgses aside None
+47:1 | unweighed 50 | highest least -0.0169 | Higgses aside None
+48:0 | unweighed 63 | highest least None | Higgses aside None
+49:0 | unweighed 63 | highest least None | Higgses aside None
+5:0 | unweighed 30 | highest least None | Higgses aside None
+50:0 | unweighed 45 | highest least None | Higgses aside None
+50:1 | unweighed 45 | highest least None | Higgses aside None
+51:0 | unweighed 45 | highest least None | Higgses aside None
+51:1 | unweighed 45 | highest least None | Higgses aside None
+52:0 | unweighed 32 | highest least None | Higgses aside None
+52:1 | unweighed 32 | highest least None | Higgses aside None
+53:0 | unweighed 38 | highest least -0.0014 | Higgses aside None
+53:1 | unweighed 38 | highest least -0.0014 | Higgses aside None
+54:0 | unweighed 32 | highest least None | Higgses aside None
+54:1 | unweighed 32 | highest least None | Higgses aside None
+55:0 | unweighed 213 | highest least -0.0443 | Higgses aside -0.0443
+56:0 | unweighed 213 | highest least -0.0443 | Higgses aside -0.0443
+57:0 | unweighed 57 | highest least None | Higgses aside None
+57:1 | unweighed 57 | highest least None | Higgses aside None
+58:0 | unweighed 49 | highest least None | Higgses aside None
+58:1 | unweighed 49 | highest least None | Higgses aside None
+59:0 | unweighed 44 | highest least None | Higgses aside None
+59:1 | unweighed 44 | highest least None | Higgses aside None
+6:0 | unweighed 57 | highest least None | Higgses aside None
+60:0 | unweighed 56 | highest least None | Higgses aside None
+60:1 | unweighed 56 | highest least None | Higgses aside None
+61:0 | unweighed 63 | highest least None | Higgses aside None
+62:0 | unweighed 63 | highest least None | Higgses aside None
+63:0 | unweighed 95 | highest least None | Higgses aside None
+63:1 | unweighed 95 | highest least None | Higgses aside None
+63:2 | unweighed 95 | highest least None | Higgses aside None
+63:3 | unweighed 95 | highest least None | Higgses aside None
+63:4 | unweighed 95 | highest least None | Higgses aside None
+63:5 | unweighed 95 | highest least None | Higgses aside None
+64:0 | unweighed 95 | highest least None | Higgses aside None
+64:1 | unweighed 95 | highest least None | Higgses aside None
+64:2 | unweighed 95 | highest least None | Higgses aside None
+64:3 | unweighed 95 | highest least None | Higgses aside None
+64:4 | unweighed 95 | highest least None | Higgses aside None
+64:5 | unweighed 95 | highest least None | Higgses aside None
+65:0 | unweighed 123 | highest least -0.0141 | Higgses aside -0.0141
+66:0 | unweighed 105 | highest least None | Higgses aside None
+66:1 | unweighed 105 | highest least None | Higgses aside None
+67:0 | unweighed 57 | highest least None | Higgses aside None
+67:1 | unweighed 57 | highest least None | Higgses aside None
+68:0 | unweighed 49 | highest least None | Higgses aside None
+68:1 | unweighed 49 | highest least None | Higgses aside None
+69:0 | unweighed 63 | highest least None | Higgses aside None
+7:0 | unweighed 57 | highest least None | Higgses aside None
+70:0 | unweighed 63 | highest least None | Higgses aside None
+71:0 | unweighed 63 | highest least None | Higgses aside None
+72:0 | unweighed 63 | highest least None | Higgses aside None
+73:0 | unweighed 91 | highest least -0.0535 | Higgses aside -0.0535
+73:1 | unweighed 91 | highest least -0.0535 | Higgses aside -0.0535
+73:2 | unweighed 91 | highest least -0.0535 | Higgses aside -0.0535
+73:3 | unweighed 91 | highest least -0.0535 | Higgses aside -0.0535
+74:0 | unweighed 39 | highest least None | Higgses aside None
+74:1 | unweighed 39 | highest least None | Higgses aside None
+75:0 | unweighed 32 | highest least None | Higgses aside None
+75:1 | unweighed 32 | highest least None | Higgses aside None
+76:0 | unweighed 123 | highest least -0.0141 | Higgses aside -0.0141
+77:0 | unweighed 104 | highest least -0.0204 | Higgses aside None
+77:1 | unweighed 108 | highest least -0.0211 | Higgses aside None
+78:0 | unweighed 108 | highest least -0.0211 | Higgses aside None
+78:1 | unweighed 104 | highest least -0.0204 | Higgses aside None
+79:0 | unweighed 84 | highest least -0.0113 | Higgses aside None
+79:1 | unweighed 76 | highest least -0.0109 | Higgses aside None
+8:0 | unweighed 57 | highest least None | Higgses aside None
+80:0 | unweighed 88 | highest least -0.0 | Higgses aside 0.0014
+80:1 | unweighed 88 | highest least -0.0 | Higgses aside 0.0014
+80:2 | unweighed 88 | highest least -0.0 | Higgses aside 0.0014
+80:3 | unweighed 88 | highest least -0.0 | Higgses aside 0.0014
+81:0 | unweighed 104 | highest least -0.0135 | Higgses aside 0.0127
+82:0 | unweighed 63 | highest least None | Higgses aside None
+83:0 | unweighed 63 | highest least None | Higgses aside None
+84:0 | unweighed 75 | highest least None | Higgses aside None
+85:0 | unweighed 75 | highest least None | Higgses aside None
+86:0 | unweighed 123 | highest least -0.0056 | Higgses aside -0.0056
+87:0 | unweighed 75 | highest least 0.0169 | Higgses aside 0.0169
+88:0 | unweighed 75 | highest least 0.0169 | Higgses aside 0.0169
+89:0 | unweighed 105 | highest least None | Higgses aside None
+89:1 | unweighed 105 | highest least None | Higgses aside None
+9:0 | unweighed 57 | highest least None | Higgses aside None
+90:0 | unweighed 63 | highest least None | Higgses aside None
+91:0 | unweighed 63 | highest least None | Higgses aside None
+92:0 | unweighed 75 | highest least None | Higgses aside None
+93:0 | unweighed 75 | highest least None | Higgses aside None
+94:0 | unweighed 95 | highest least None | Higgses aside None
+94:1 | unweighed 95 | highest least None | Higgses aside None
+94:2 | unweighed 95 | highest least None | Higgses aside None
+94:3 | unweighed 95 | highest least None | Higgses aside None
+94:4 | unweighed 95 | highest least None | Higgses aside None
+94:5 | unweighed 95 | highest least None | Higgses aside None
+95:0 | unweighed 95 | highest least None | Higgses aside None
+95:1 | unweighed 95 | highest least None | Higgses aside None
+95:2 | unweighed 95 | highest least None | Higgses aside None
+95:3 | unweighed 95 | highest least None | Higgses aside None
+95:4 | unweighed 95 | highest least None | Higgses aside None
+95:5 | unweighed 95 | highest least None | Higgses aside None
+96:0 | unweighed 51 | highest least -0.0127 | Higgses aside -0.0127
+96:1 | unweighed 51 | highest least -0.0127 | Higgses aside -0.0127
+97:0 | unweighed 57 | highest least None | Higgses aside None
+98:0 | unweighed 57 | highest least None | Higgses aside None
+99:0 | unweighed 57 | highest least None | Higgses aside None
+   ('dealt', 'all') 459
+   ('dealt', 'all but Higgses') 32
+   ('dealt', 'no') 67
+   ('string', 'all') 142
+   ('string', 'all but Higgses') 15
+   ('string', 'no') 29
+== anyd new
+N0 | unweighed 68 | highest least -0.0084 | Higgses aside None
+N24 | unweighed 79 | highest least -0.0169 | Higgses aside -0.007
+N26 | unweighed 82 | highest least -0.0239 | Higgses aside -0.0169
+N30 | unweighed 79 | highest least -0.0169 | Higgses aside -0.007
+N34 | unweighed 64 | highest least -0.031 | Higgses aside -0.0084
+N5 | unweighed 75 | highest least -0.0182 | Higgses aside -0.0125
+N6 | unweighed 48 | highest least -0.02 | Higgses aside None
+N8 | unweighed 45 | highest least -0.0182 | Higgses aside None
+   ('dealt', 'all') 2
+   ('dealt', 'all but Higgses') 12
+   ('dealt', 'no') 10
+   ('string', 'all but Higgses') 3
+   ('string', 'no') 5
+== exact 35, grid 6 12
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+35:0 multiplets 98 classes 42 CLASSES [[0, 52], [3, 60], [4, 7, 56, 57], [5, 8, 54, 58], [10, 53], [104, 107], [105, 108], [110], [111, 116], [117], [131], [264], [280, 287, 318, 325], [281, 300, 321, 338], [282, 301, 319, 339], [284, 322], [304, 305, 315, 316], [306], [307], [342, 344, 416, 418], [343, 417], [346, 420], [351, 425], [352, 371, 387, 400], [353, 370, 386, 403], [354, 368, 384, 401], [357, 372, 388, 405], [358, 373, 389, 406], [367, 383, 399, 415], [426, 437], [428, 429, 435, 436], [430, 434], [442], [443, 444], [445], [446], [461], [462], [478], [480, 481], [484], [486]]
+35:0  280 box 2 | exact 0.012381 rule 0.01689 | p . sum p of fermions -28.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 20 s
+35:0  281 box 2 | exact 0.013497 rule 0.00844 | p . sum p of fermions -40.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 29 s
+35:0  282 box 2 | exact 0.011266 rule 0.02533 | p . sum p of fermions -16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 37 s
+35:0  284 box 2 | exact 0.038827 rule 0.03377 | p . sum p of fermions -16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 47 s
+35:0  352 box 4 | exact 0.069513 rule 0.06755 | p . sum p of fermions -56.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 65 s
+35:0  353 box 4 | exact 0.043462 rule 0.04644 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 73 s
+35:0  354 box 4 | exact 0.064373 rule 0.06333 | p . sum p of fermions -56.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 81 s
+35:0  357 box 4 | exact 0.017967 rule 0.02111 | p . sum p of fermions -56.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 90 s
+35:0  358 box 4 | exact 0.064373 rule 0.06333 | p . sum p of fermions -56.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 98 s
+35:0  367 box 4 | exact -0.108575 rule -0.10554 | p . sum p of fermions 112.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 107 s
+35:0  442 box 4 | exact 0.048488 rule 0.05066 | p . sum p of fermions -48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 125 s
+35:0  443 box 4 | exact 0.055715 rule 0.05066 | p . sum p of fermions -48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 134 s
+35:0  445 box 4 | exact 0.010049 rule 0.01689 | p . sum p of fermions -72.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 144 s
+35:0  446 box 4 | exact 0.048489 rule 0.05066 | p . sum p of fermions -48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 154 s
+35:0  461 box 4 | exact -0.129709 rule -0.11821 | p . sum p of fermions 96.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 164 s
+35:0  484 box 6 | exact 0.084876 rule 0.09288 | p . sum p of fermions 96.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 184 s
+35:0  486 box 6 | exact -0.117766 rule -0.10976 | p . sum p of fermions -96.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 192 s
+35:0  0 box 0 | exact 0.066507 rule 0.06755 | p . sum p of fermions 80.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 208 s
+35:0  3 box 0 | exact 0.018859 rule 0.01689 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 215 s
+35:0  4 box 0 | exact -0.007193 rule -0.00422 | p . sum p of fermions -16.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 223 s
+35:0  5 box 0 | exact 0.013719 rule 0.01267 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 230 s
+35:0  10 box 0 | exact 0.003236 rule 0.00422 | p . sum p of fermions -4.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 237 s
+35:0  104 box 0 | exact 0.021941 rule 0.01689 | p . sum p of fermions -16.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 252 s
+35:0  105 box 0 | exact -0.03095 rule -0.01689 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 260 s
+35:0  110 box 0 | exact -0.018729 rule 0.0 | p . sum p of fermions -16.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 268 s
+35:0  111 box 0 | exact -0.004505 rule 0.0 | p . sum p of fermions -4.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 275 s
+35:0  117 box 0 | exact -0.023724 rule -0.01689 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 282 s
+35:0  131 box 0 | exact -0.130042 rule -0.13509 | p . sum p of fermions -160.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 289 s
+35:0  264 box 1 | exact 0.062863 rule 0.05488 | p . sum p of fermions 36.0 | pole 5e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 308 s
+35:0  304 box 2 | exact 0.030384 rule 0.02533 | p . sum p of fermions -24.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 326 s
+35:0  306 box 2 | exact 0.010049 rule 0.01689 | p . sum p of fermions -24.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 335 s
+35:0  307 box 2 | exact -0.002173 rule -0.0 | p . sum p of fermions -48.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 344 s
+35:0  426 box 4 | exact 0.078796 rule 0.07599 | p . sum p of fermions -48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 363 s
+35:0  428 box 4 | exact 0.068766 rule 0.07177 | p . sum p of fermions -48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 371 s
+35:0  430 box 4 | exact -0.004348 rule -0.0 | p . sum p of fermions -72.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 379 s
+35:0  342 box 4 | exact 0.04727 rule 0.04222 | p . sum p of fermions -56.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 400 s
+35:0  343 box 4 | exact 0.031931 rule 0.05066 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 408 s
+35:0  346 box 4 | exact 0.026935 rule 0.03377 | p . sum p of fermions -56.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 417 s
+35:0  351 box 4 | exact -0.079381 rule -0.08443 | p . sum p of fermions 112.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 425 s
+35:0  462 box 5 | exact 0.062867 rule 0.05488 | p . sum p of fermions -36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 457 s
+35:0  478 box 6 | exact 0.089495 rule 0.08443 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 474 s
+35:0  480 box 6 | exact -0.062487 rule -0.06755 | p . sum p of fermions -80.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 483 s
+== exact 35, grid 8 16
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+35:0  461 box 4 | exact -0.13016 rule -0.11821 | p . sum p of fermions 96.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 28 s
+35:0  445 box 4 | exact 0.009953 rule 0.01689 | p . sum p of fermions -72.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 42 s
+35:0  486 box 6 | exact -0.117766 rule -0.10976 | p . sum p of fermions -96.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 72 s
+35:0  10 box 0 | exact 0.003644 rule 0.00422 | p . sum p of fermions -4.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 100 s
+35:0  117 box 0 | exact -0.02382 rule -0.01689 | p . sum p of fermions 8.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 132 s
+35:0  111 box 0 | exact -0.004423 rule 0.0 | p . sum p of fermions -4.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 147 s
+35:0  110 box 0 | exact -0.018943 rule 0.0 | p . sum p of fermions -16.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 161 s
+35:0  104 box 0 | exact 0.021963 rule 0.01689 | p . sum p of fermions -16.0 | pole 3e-01 grid 8 16 5 3 8 6 2.8 2e-3 | 175 s
+35:0  430 box 4 | exact -0.004295 rule -0.0 | p . sum p of fermions -72.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 206 s
+== string 35: ex35
+missing 0
+neutral -0.13 -0.1351
+weak -0.0237 -0.0169
+colour -0.0045 0.0
+electric -0.0045 0.0
+odd 0.0629
+neutral blind (-0.0384, -0.0384, [(132, 0.06, -0.0187, ''), (343, 0.06, 0.0319, ''), (417, 0.06, 0.0319, ''), (433, 0.19, -0.0043, ''), (434, 0.19, -0.0043, ''), (461, 0.06, -0.1297, ''), (488, 0.31, -0.1178, ''), (490, 0.06, 0.0849, '')])
+neutral (-0.0384, -0.0384, [(132, 0.06, -0.0187, ''), (343, 0.06, 0.0319, ''), (417, 0.06, 0.0319, ''), (433, 0.19, -0.0043, ''), (434, 0.19, -0.0043, ''), (461, 0.06, -0.1297, ''), (488, 0.31, -0.1178, ''), (490, 0.06, 0.0849, '')])
+anything (-0.0403, -0.0403, [(132, 0.05, -0.0187, ''), (310, 0.05, 0.01, 'w'), (314, 0.05, 0.01, 'w'), (343, 0.05, 0.0319, ''), (417, 0.05, 0.0319, ''), (433, 0.2, -0.0043, ''), (434, 0.2, -0.0043, ''), (461, 0.05, -0.1297, ''), (488, 0.3, -0.1178, '')])
+no neutral-only: needs ours (-0.0389, -0.0389, [(132, 0.02, -0.0187, ''), (310, 0.03, 0.01, 'w'), (343, 0.06, 0.0319, ''), (361, 0.02, 0.018, 'w'), (364, 0.02, 0.018, 'w'), (372, 0.04, 0.018, 'w'), (394, 0.04, 0.018, 'w'), (411, 0.04, 0.018, 'w'), (417, 0.06, 0.0319, ''), (433, 0.15, -0.0043, ''), (434, 0.15, -0.0043, ''), (461, 0.1, -0.1297, ''), (488, 0.27, -0.1178, '')])
+== string 35: who35
+[('A70', 56, 'lock'), ('A31', 12, 'colour'), ('A12', 2, ''), ('A13', 2, 'weak'), ('A14', 2, ''), ('A15', 2, '')]
+159 singlet 1 -0.1351 exact -0.13  n sec [0, 0, 0]
+461 singlet 1 -0.1182 exact -0.1297  n sec [4, 0, 0]
+488 A14:2 2 -0.1098 exact -0.1178  nn sec [6, 0, 0]
+383 singlet 1 -0.1055 exact -0.1086  n sec [4, 0, 0]
+399 singlet 1 -0.1055 exact -0.1086  n sec [4, 0, 0]
+415 singlet 1 -0.1055 exact -0.1086  n sec [4, 0, 0]
+367 singlet 1 -0.1055 exact -0.1086  n sec [4, 0, 0]
+425 singlet 1 -0.0844 exact -0.0794  n sec [4, 0, 0]
+351 singlet 1 -0.0844 exact -0.0794  n sec [4, 0, 0]
+492 A14:2 2 -0.0675 exact -0.0625  nn sec [6, 0, 0]
+493 A14:2 2 -0.0675 exact -0.0625  nn sec [6, 0, 0]
+136 A12:2 2 -0.0169 exact -0.0309  nn sec [0, 0, 0]
+144 A13:2 A15:2 4 -0.0169 exact -0.0237 w  sec [0, 0, 0]
+133 A12:2 2 -0.0169 exact -0.0309  nn sec [0, 0, 0]
+215 singlet 1 -0.0042 exact -0.0072  n sec [0, 0, 0]
+218 singlet 1 -0.0042 exact -0.0072  n sec [0, 0, 0]
+165 singlet 1 -0.0042 exact -0.0072  n sec [0, 0, 0]
+166 singlet 1 -0.0042 exact -0.0072  n sec [0, 0, 0]
+434 A14:2 2 -0.0 exact -0.0043  nn sec [4, 0, 0]
+430 A14:2 2 -0.0 exact -0.0043  nn sec [4, 0, 0]
+307 A14:2 2 -0.0 exact -0.0022  nn sec [2, 0, 0]
+139 A31:4 A15:2 8 0.0 exact -0.0045 c n sec [0, 0, 0]
+145 A31:4 A13:2 8 0.0 exact -0.0045 cw  sec [0, 0, 0]
+132 singlet 1 0.0 exact -0.0187  n sec [0, 0, 0]
+212 A31:4 A13:2 A14:2 16 0.0042 exact 0.0032 cw  sec [0, 0, 0]
+169 A31:4 A14:2 A15:2 16 0.0042 exact 0.0032 c nn sec [0, 0, 0]
+281 singlet 1 0.0084 exact 0.0135  n sec [2, 0, 0]
+321 singlet 1 0.0084 exact 0.0135  n sec [2, 0, 0]
+338 singlet 1 0.0084 exact 0.0135  n sec [2, 0, 0]
+300 singlet 1 0.0084 exact 0.0135  n sec [2, 0, 0]
+163 A12:2 2 0.0127 exact 0.0137  nn sec [0, 0, 0]
+167 A12:2 2 0.0127 exact 0.0137  nn sec [0, 0, 0]
+213 A12:2 2 0.0127 exact 0.0137  nn sec [0, 0, 0]
+216 A12:2 2 0.0127 exact 0.0137  nn sec [0, 0, 0]
+287 A31:4 A15:2 8 0.0169 exact 0.0124 c n sec [2, 0, 0]
+325 A31:4 A15:2 8 0.0169 exact 0.0124 c n sec [2, 0, 0]
+318 A31:4 A13:2 8 0.0169 exact 0.0124 cw  sec [2, 0, 0]
+280 A31:4 A13:2 8 0.0169 exact 0.0124 cw  sec [2, 0, 0]
+306 A13:2 A14:2 A15:2 8 0.0169 exact 0.01 w  sec [2, 0, 0]
+445 A13:2 A15:2 4 0.0169 exact 0.01 w  sec [4, 0, 0]
+135 singlet 1 0.0169 exact 0.0219  n sec [0, 0, 0]
+138 singlet 1 0.0169 exact 0.0219  n sec [0, 0, 0]
+162 A14:2 2 0.0169 exact 0.0189  nn sec [0, 0, 0]
+219 A14:2 2 0.0169 exact 0.0189  nn sec [0, 0, 0]
+388 A13:2 A15:2 4 0.0211 exact 0.018 w  sec [4, 0, 0]
+372 A13:2 A15:2 4 0.0211 exact 0.018 w  sec [4, 0, 0]
+405 A13:2 A15:2 4 0.0211 exact 0.018 w  sec [4, 0, 0]
+357 A13:2 A15:2 4 0.0211 exact 0.018 w  sec [4, 0, 0]
+304 singlet 1 0.0253 exact 0.0304  n sec [2, 0, 0]
+305 singlet 1 0.0253 exact 0.0304  n sec [2, 0, 0]
+315 singlet 1 0.0253 exact 0.0304  n sec [2, 0, 0]
+316 singlet 1 0.0253 exact 0.0304  n sec [2, 0, 0]
+282 A12:2 2 0.0253 exact 0.0113  nn sec [2, 0, 0]
+301 A12:2 2 0.0253 exact 0.0113  nn sec [2, 0, 0]
+319 A12:2 2 0.0253 exact 0.0113  nn sec [2, 0, 0]
+339 A12:2 2 0.0253 exact 0.0113  nn sec [2, 0, 0]
+346 A13:2 A15:2 4 0.0338 exact 0.0269 w  sec [4, 0, 0]
+420 A13:2 A15:2 4 0.0338 exact 0.0269 w  sec [4, 0, 0]
+284 A14:2 2 0.0338 exact 0.0388  nn sec [2, 0, 0]
+322 A14:2 2 0.0338 exact 0.0388  nn sec [2, 0, 0]
+416 A14:2 2 0.0422 exact 0.0473  nn sec [4, 0, 0]
+342 A14:2 2 0.0422 exact 0.0473  nn sec [4, 0, 0]
+344 A14:2 2 0.0422 exact 0.0473  nn sec [4, 0, 0]
+418 A14:2 2 0.0422 exact 0.0473  nn sec [4, 0, 0]
+370 singlet 1 0.0464 exact 0.0435  n sec [4, 0, 0]
+386 singlet 1 0.0464 exact 0.0435  n sec [4, 0, 0]
+403 singlet 1 0.0464 exact 0.0435  n sec [4, 0, 0]
+353 singlet 1 0.0464 exact 0.0435  n sec [4, 0, 0]
+443 singlet 1 0.0507 exact 0.0557  n sec [4, 0, 0]
+442 singlet 1 0.0507 exact 0.0485  n sec [4, 0, 0]
+444 singlet 1 0.0507 exact 0.0557  n sec [4, 0, 0]
+446 A31:6 A12:2 12 0.0507 exact 0.0485 c  sec [4, 0, 0]
+417 singlet 1 0.0507 exact 0.0319  n sec [4, 0, 0]
+343 singlet 1 0.0507 exact 0.0319  n sec [4, 0, 0]
+354 A12:2 2 0.0633 exact 0.0644  nn sec [4, 0, 0]
+358 A31:6 6 0.0633 exact 0.0644 c  sec [4, 0, 0]
+401 A12:2 2 0.0633 exact 0.0644  nn sec [4, 0, 0]
+406 A31:6 6 0.0633 exact 0.0644 c  sec [4, 0, 0]
+384 A12:2 2 0.0633 exact 0.0644  nn sec [4, 0, 0]
+389 A31:6 6 0.0633 exact 0.0644 c  sec [4, 0, 0]
+368 A12:2 2 0.0633 exact 0.0644  nn sec [4, 0, 0]
+373 A31:6 6 0.0633 exact 0.0644 c  sec [4, 0, 0]
+160 A70:28 28 0.0675 exact 0.0665  nnnnnnnnnnnnnnnnnnnnnnnnnnnn sec [0, 0, 0]
+236 A70:28 28 0.0675 exact 0.0665  nnnnnnnnnnnnnnnnnnnnnnnnnnnn sec [0, 0, 0]
+352 A14:2 2 0.0675 exact 0.0695  nn sec [4, 0, 0]
+400 A14:2 2 0.0675 exact 0.0695  nn sec [4, 0, 0]
+387 A14:2 2 0.0675 exact 0.0695  nn sec [4, 0, 0]
+371 A14:2 2 0.0675 exact 0.0695  nn sec [4, 0, 0]
+428 singlet 1 0.0718 exact 0.0688  n sec [4, 0, 0]
+429 singlet 1 0.0718 exact 0.0688  n sec [4, 0, 0]
+435 singlet 1 0.0718 exact 0.0688  n sec [4, 0, 0]
+436 singlet 1 0.0718 exact 0.0688  n sec [4, 0, 0]
+426 A12:2 A14:2 4 0.076 exact 0.0788  nnnn sec [4, 0, 0]
+437 A12:2 A14:2 4 0.076 exact 0.0788  nnnn sec [4, 0, 0]
+496 A14:2 2 0.0844 exact 0.0895  nn sec [6, 0, 0]
+490 A14:2 2 0.0929 exact 0.0849  nn sec [6, 0, 0]
+== string 35: dee35
+negative norm columns? p shape (324, 33)
+free mean -0.0384 rank 7 of 8 misfit 0.0 |D| 0.122 left ['A1', 'A1', 'A1', 'A3', 'A7'] [132, 343, 417, 433, 434, 461, 488, 490]
+    mass -0.0572 push 0.0 table 306 we Y 0.5 states 4
+    mass -0.046 push 0.312 table 445 we Y 0.5 states 4
+    mass -0.0378 push 0.0 table 357 we Y 0.5 states 4
+    mass -0.0378 push 0.0 table 372 we Y 0.5 states 4
+    mass -0.0378 push 0.0 table 388 we Y 0.5 states 4
+    mass -0.0378 push 0.0 table 405 we Y 0.5 states 4
+    mass -0.0262 push 0.0 table 169 ce Y 0.333 states 3
+    mass -0.0262 push 0.0 table 169 ce Y 0.667 states 3
+    mass -0.0262 push 0.0 table 169 e Y 1.0 states 1
+    mass -0.0262 push 0.0 table 212 cwe Y 0.167 states 6
+    mass -0.0262 push 0.0 table 212 we Y 0.5 states 2
+    mass -0.0133 push 0.312 table 306 we Y 0.5 states 4
+    mass -0.0119 push 0.0 table 139 ce Y 0.333 states 3
+    mass -0.0119 push 0.0 table 139 ce Y 0.667 states 3
+    H: [-0.0089, -0.0089, -0.0089, -0.0089] breaker [-0.0119, -0.0119, -0.0119, -0.0119, -0.0119, -0.0119, -0.0119, -0.0119] squark [-0.0119, -0.0119, -0.0119, -0.0119, -0.0119, -0.0119, -0.0119, -0.0119]
+lifts Q mean -0.0334 rank 7 of 9 misfit 0.014331 |D| 0.122 left ['A1', 'A1', 'A1', 'A3', 'A7'] [132, 175, 343, 417, 433, 434, 461, 488, 490]
+    mass -0.0568 push 0.0 table 306 we Y 0.5 states 4
+    mass -0.0496 push 0.231 table 445 we Y 0.5 states 4
+    mass -0.0432 push 0.0 table 357 we Y 0.5 states 4
+    mass -0.0432 push 0.0 table 372 we Y 0.5 states 4
+    mass -0.0432 push 0.0 table 388 we Y 0.5 states 4
+    mass -0.0432 push 0.0 table 405 we Y 0.5 states 4
+    mass -0.0271 push 0.0 table 144 we Y 0.5 states 4
+    mass -0.0224 push 0.0 table 169 ce Y 0.333 states 3
+    mass -0.0224 push 0.0 table 169 ce Y 0.667 states 3
+    mass -0.0224 push 0.0 table 169 e Y 1.0 states 1
+    mass -0.0224 push 0.0 table 212 cwe Y 0.167 states 6
+    mass -0.0224 push 0.0 table 212 we Y 0.5 states 2
+    mass -0.0128 push 0.0 table 346 we Y 0.5 states 4
+    mass -0.0128 push 0.0 table 420 we Y 0.5 states 4
+    H: [-0.0271, -0.0271, -0.0271, -0.0271] breaker [-0.01, -0.01, -0.01, -0.01, -0.01, -0.01, -0.01, -0.01] squark [0.0044, 0.0044, 0.0044, 0.0044, 0.0044, 0.0044, 0.0044, 0.0044]
+breaks SU4 mean -0.035 rank 9 of 11 misfit 0.013465 |D| 0.133 left ['A1', 'A1', 'A2', 'A7'] [132, 140, 328, 343, 349, 417, 430, 439, 461, 489, 491]
+    mass -0.0658 push 0.0 table 372 we Y 0.5 states 2
+    mass -0.064 push 0.0 table 306 we Y 0.5 states 2
+    mass -0.0579 push 0.0 table 372 we Y 0.5 states 2
+    mass -0.056 push 0.0 table 306 we Y 0.5 states 2
+    mass -0.0533 push 0.259 table 445 we Y 0.5 states 2
+    mass -0.0454 push 0.259 table 445 we Y 0.5 states 2
+    mass -0.0401 push 0.0 table 388 we Y 0.5 states 2
+    mass -0.0401 push 0.0 table 405 we Y 0.5 states 2
+    mass -0.0375 push 0.0 table 325 ce Y 0.333 states 3
+    mass -0.0369 push 0.0 table 169 ce Y 0.333 states 3
+    mass -0.0369 push 0.0 table 212 we Y 0.5 states 2
+    mass -0.0321 push 0.0 table 388 we Y 0.5 states 2
+    mass -0.0321 push 0.0 table 405 we Y 0.5 states 2
+    mass -0.0295 push 0.0 table 325 ce Y 0.667 states 3
+    H: [-0.0055, -0.0055, -0.0134, -0.0134] breaker [-0.0216, -0.0136, -0.0136, -0.0136, -0.0136, -0.0057, -0.0057, -0.0057] squark [-0.0136, -0.0136, -0.0136, -0.0136, -0.0136, -0.0136, -0.0057, -0.0057]
+both mean -0.0298 rank 11 of 14 misfit 0.018107 |D| 0.161 left ['A1', 'A2', 'A7'] [132, 133, 140, 162, 290, 320, 328, 343, 367, 417, 430, 439, 461, 489]
+    mass -0.1008 push 0.0 table 306 we Y 0.5 states 2
+    mass -0.0902 push 0.0 table 306 we Y 0.5 states 2
+    mass -0.0753 push 0.191 table 445 we Y 0.5 states 2
+    mass -0.0649 push 0.0 table 357 we Y 0.5 states 2
+    mass -0.0647 push 0.191 table 445 we Y 0.5 states 2
+    mass -0.061 push 0.0 table 169 ce Y 0.667 states 3
+    mass -0.061 push 0.0 table 169 e Y 1.0 states 1
+    mass -0.061 push 0.0 table 212 cwe Y 0.167 states 6
+    mass -0.0571 push 0.0 table 388 we Y 0.5 states 2
+    mass -0.0543 push 0.0 table 357 we Y 0.5 states 2
+    mass -0.0504 push 0.0 table 169 ce Y 0.333 states 3
+    mass -0.0504 push 0.0 table 212 we Y 0.5 states 2
+    mass -0.0464 push 0.0 table 388 we Y 0.5 states 2
+    mass -0.0453 push 0.009 table 372 we Y 0.5 states 2
+    H: [-0.0108, -0.0108, -0.0002, -0.0002] breaker [-0.0329, -0.0329, -0.0329, -0.0223, -0.0223, -0.0223, -0.0223, -0.0117] squark [-0.0102, -0.0102, 0.0004, 0.0004, 0.0004, 0.0004, 0.0004, 0.0004]
+all coloured and electric, Higgs aside neutrals above -0.0384 highest least None None
+all coloured and electric, Higgs aside neutrals above -0.1 highest least 0.0191 ('Higgs then', [-0.0709, -0.0709, -0.0709, -0.0709, -0.0374, -0.0374])
+all coloured and electric, Higgs aside neutrals above -1.0 highest least 0.1691 ('Higgs then', [-0.3709, -0.3709, -0.3709, -0.3709, -0.3374, -0.3374])
+everything that is not neutral neutrals above -0.0384 highest least None None
+everything that is not neutral neutrals above -0.1 highest least -0.0109 ('Higgs then', [-0.0109, -0.0109, -0.0109, -0.0109, -0.0109, -0.0109])
+everything that is not neutral neutrals above -1.0 highest least -0.0109 ('Higgs then', [-0.0109, -0.0109, -0.0109, -0.0109, -0.0109, -0.0109])
+== string 35: cert35
+all highest least -0.0109 by tables {144: 0.333, 145: 0.333, 139: 0.333} masses {144: -0.0237, 145: -0.0045, 139: -0.0045} forbidden pairs inside 0
+those no neutral weighs no combination: some D lifts them all
+tables no neutral weighs [144, 280, 287, 318, 325, 446]
+all but H no combination: some D lifts them all
+unweighed but H no combination: some D lifts them all
+H alone no combination: some D lifts them all
+colour no combination: some D lifts them all
+H charges broken by neutrals, norm [1.095 1.095 1.095 1.095]
+== string 35: push35
+charges of one triple add to zero: [144, 145, 143] sum of masses -0.0327 product? False
+largest push per x 0.4 bound 0.4
+push 0.1 mean -0.0334 bound -0.0334 x for zero sum 0.327 | best D of the set: least of ours at x = 0, that x, 0.42: [-0.0109, -0.0058, -0.0058] | D of the set itself: H [-0.027, -0.027, -0.027, -0.027] least -0.057 [(132, 0.01), (162, 0.1), (343, 0.11), (417, 0.11), (430, 0.22), (439, 0.12), (461, 0.11), (489, 0.23), (491, 0.01)]
+push 0.15 mean -0.0288 bound -0.0288 x for zero sum 0.218 | best D of the set: least of ours at x = 0, that x, 0.42: [-0.0109, -0.0015, 0.0024] | D of the set itself: H [-0.029, -0.029, -0.029, -0.029] least -0.031 [(175, 0.09), (219, 0.06), (343, 0.11), (353, 0.02), (370, 0.02), (417, 0.09), (430, 0.16), (434, 0.13), (461, 0.13), (489, 0.18)]
+push 0.2 mean -0.0236 bound -0.0236 x for zero sum 0.163 | best D of the set: least of ours at x = 0, that x, 0.42: [-0.0109, -0.0021, 0.0036] | D of the set itself: H [-0.03, -0.03, -0.03, -0.03] least -0.031 [(162, 0.13), (233, 0.07), (343, 0.07), (386, 0.04), (403, 0.04), (417, 0.11), (430, 0.16), (434, 0.09), (461, 0.16), (488, 0.13)]
+push 0.25 mean -0.0184 bound -0.0184 x for zero sum 0.131 | best D of the set: least of ours at x = 0, that x, 0.42: [-0.0109, -0.0058, -0.0058] | D of the set itself: H [-0.046, -0.046, -0.046, -0.046] least -0.046 [(162, 0.18), (219, 0.07), (343, 0.11), (353, 0.07), (370, 0.07), (417, 0.04), (430, 0.15), (439, 0.04), (461, 0.18), (489, 0.08)]
+push 0.3 mean -0.0133 bound -0.0133 x for zero sum 0.109 | best D of the set: least of ours at x = 0, that x, 0.42: [-0.0109, -0.0058, -0.0058] | D of the set itself: H [-0.047, -0.047, -0.047, -0.047] least -0.047 [(175, 0.16), (233, 0.14), (343, 0.02), (386, 0.09), (403, 0.09), (417, 0.11), (430, 0.08), (434, 0.06), (461, 0.21), (489, 0.03)]
+push 0.4 mean -0.0009 bound -0.0009 x for zero sum 0.082 | best D of the set: least of ours at x = 0, that x, 0.42: [-0.0109, -0.0058, -0.0058] | D of the set itself: H [-0.043, -0.043, -0.043, -0.043] least -0.049 [(162, 0.2), (219, 0.2), (343, 0.1), (417, 0.1), (443, 0.1), (444, 0.1), (461, 0.2)]
+== string 35: tol35
+charges of one triple add to zero: [144, 145, 143] sum of masses -0.0327 product? False
+largest push per x 0.4 bound 0.4
+push 0.12 rank 8 lit 10 | zero at x never | ours all least departure of the lit fields at 0.42 None 
+push 0.12 rank 8 lit 10 | zero at x never | ours but H least departure of the lit fields at 0.42 0.0558 ('common', -0.0331, 'H', -0.0257)
+push 0.15 rank 8 lit 10 | zero at x 0.296 | ours all least departure of the lit fields at 0.42 0.0821 ('common', -0.0309, 'H', 0.0)
+push 0.15 rank 8 lit 10 | zero at x 0.296 | ours but H least departure of the lit fields at 0.42 0.0538 ('common', -0.0352, 'H', -0.0217)
+push 0.17 rank 8 lit 10 | zero at x never | ours all least departure of the lit fields at 0.42 None 
+push 0.17 rank 8 lit 10 | zero at x never | ours but H least departure of the lit fields at 0.42 0.0544 ('common', -0.0346, 'H', -0.0228)
+push 0.2 rank 8 lit 10 | zero at x 0.259 | ours all least departure of the lit fields at 0.42 0.0821 ('common', -0.0309, 'H', 0.0)
+push 0.2 rank 8 lit 10 | zero at x 0.259 | ours but H least departure of the lit fields at 0.42 0.0538 ('common', -0.0352, 'H', -0.0217)
+push 0.22 rank 8 lit 10 | zero at x never | ours all least departure of the lit fields at 0.42 None 
+push 0.22 rank 8 lit 10 | zero at x never | ours but H least departure of the lit fields at 0.42 0.0544 ('common', -0.0346, 'H', -0.0228)
+== string 35: brk35
+blind to the lock neutral in a 4: [(140, -0.0045), (172, 0.0032), (180, 0.0032), (290, 0.0124), (328, 0.0124)]
+  largest share in the 4s 0.5714285714286025 bound 0.5714285714286025
+  share 0.05 -0.03673 -0.03673 [(132, 0.067, -0.0187), (140, 0.025, -0.0045), (328, 0.025, 0.0124), (343, 0.067, 0.0319), (349, 0.025, 0.0473), (417, 0.042, 0.0319), (430, 0.177, -0.0043), (439, 0.177, -0.0043), (461, 0.067, -0.1297), (489, 0.286, -0.1178), (491, 0.042, 0.0849)] left ['A1', 'A1', 'A2', 'A7'] {'weak': (6, 0, 6, inf), 'colour': (12, 0, 12, inf), 'hidden and weak': (0, 0, 0, 0.0), 'electric': (1, 0, 1, inf)}
+     x 0 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 12)]
+     x 0.1 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+     x 0.3 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+  share 0.1 -0.03505 -0.03505 [(132, 0.072, -0.0187), (140, 0.05, -0.0045), (328, 0.05, 0.0124), (343, 0.072, 0.0319), (349, 0.05, 0.0473), (417, 0.022, 0.0319), (430, 0.166, -0.0043), (439, 0.166, -0.0043), (461, 0.072, -0.1297), (489, 0.259, -0.1178), (491, 0.022, 0.0849)] left ['A1', 'A1', 'A2', 'A7'] {'weak': (6, 0, 6, inf), 'colour': (12, 0, 12, inf), 'hidden and weak': (0, 0, 0, 0.0), 'electric': (1, 0, 1, inf)}
+     x 0 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 12)]
+     x 0.1 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+     x 0.3 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+  share 0.2 -0.03309 -0.03309 [(132, 0.105, -0.0187), (137, 0.005, -0.0309), (140, 0.1, -0.0045), (283, 0.053, 0.0113), (290, 0.053, 0.0124), (319, 0.058, 0.0113), (328, 0.047, 0.0124), (433, 0.263, -0.0043), (439, 0.053, -0.0043), (461, 0.053, -0.1297), (488, 0.211, -0.1178)] left ['A1', 'A2', 'A7'] {'weak': (6, 0, 6, inf), 'colour': (12, 0, 12, inf), 'hidden and weak': (0, 0, 0, 0.0), 'electric': (1, 0, 1, inf)}
+     x 0 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 12)]
+     x 0.1 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+     x 0.3 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+any neutral neutral in a 4: [(140, -0.0045), (172, 0.0032), (180, 0.0032), (290, 0.0124), (328, 0.0124)]
+  largest share in the 4s 0.5714285714285701 bound 0.5714285714285701
+  share 0.05 -0.03673 -0.03673 [(132, 0.067, -0.0187), (140, 0.025, -0.0045), (328, 0.025, 0.0124), (343, 0.067, 0.0319), (344, 0.025, 0.0473), (417, 0.042, 0.0319), (433, 0.177, -0.0043), (434, 0.177, -0.0043), (461, 0.067, -0.1297), (488, 0.286, -0.1178), (490, 0.042, 0.0849)] left ['A1', 'A1', 'A2', 'A7'] {'weak': (6, 0, 6, inf), 'colour': (12, 0, 12, inf), 'hidden and weak': (0, 0, 0, 0.0), 'electric': (1, 0, 1, inf)}
+     x 0 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 12)]
+     x 0.1 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+     x 0.3 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+  share 0.1 -0.03505 -0.03505 [(132, 0.072, -0.0187), (140, 0.05, -0.0045), (328, 0.05, 0.0124), (343, 0.072, 0.0319), (344, 0.05, 0.0473), (417, 0.022, 0.0319), (433, 0.166, -0.0043), (434, 0.166, -0.0043), (461, 0.072, -0.1297), (488, 0.259, -0.1178), (490, 0.022, 0.0849)] left ['A1', 'A1', 'A2', 'A7'] {'weak': (6, 0, 6, inf), 'colour': (12, 0, 12, inf), 'hidden and weak': (0, 0, 0, 0.0), 'electric': (1, 0, 1, inf)}
+     x 0 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 12)]
+     x 0.1 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+     x 0.3 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+  share 0.2 -0.03309 -0.03309 [(132, 0.105, -0.0187), (137, 0.005, -0.0309), (140, 0.1, -0.0045), (282, 0.058, 0.0113), (290, 0.047, 0.0124), (320, 0.053, 0.0113), (328, 0.053, 0.0124), (430, 0.263, -0.0043), (434, 0.053, -0.0043), (461, 0.053, -0.1297), (489, 0.211, -0.1178)] left ['A1', 'A2', 'A7'] {'weak': (6, 0, 6, inf), 'colour': (12, 0, 12, inf), 'hidden and weak': (0, 0, 0, 0.0), 'electric': (1, 0, 1, inf)}
+     x 0 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 12)]
+     x 0.1 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]
+     x 0.3 [(-0.0237, 4), (-0.0045, 15), (0.0032, 30), (0.01, 4)]

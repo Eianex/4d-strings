@@ -1,38 +1,44 @@
-1. **Qué se ha construido.** El enlace entre los neutros que caen primero y nuestros Higgs, en las 203 cuerdas distintas del fichero. Y todas las masas exactas de la cuerda 74, donde ese enlace alcanza a casi todo.
-2. **Qué cambia.** En las 80 cuerdas de dos operaciones y en las 8 de la red nueva, *ninguna* caída de neutros ordinarios puede salvar la fuerza débil y el color a la vez, aunque se enciendan todos los neutros juntos. De las 115 de orden doce solo una puede intentarlo: **la 74**. En ella hay un conjunto de neutros que levanta todo el color y deja *exactamente una* pareja de Higgs sin levantar. Pero no es el camino que la cuerda prefiere.
-3. **Nuevo:** la 74, con sus 58 multipletes exactos; y que en todas las cuerdas hay Higgs que ningún neutro puede pesar. **Comprobación:** la parte A se subió antes de contar; control con las masas repartidas al azar; dos mallas.
+1. **Qué se ha construido.** El enlace entre los neutros que caen primero y nuestros Higgs, en las 203 cuerdas distintas del fichero. Y las masas exactas completas de dos cuerdas nuevas, **la 35** y la 74.
+2. **Qué cambia.** La 35 es la primera que encuentro en que, con color y Higgs negativos en el origen, *todo lo que falla se reduce a una sola suma de tres masas²*, −0,033. Ningún reajuste de cargas la cambia, y un producto con neutros la compensa a una caída de 0,26 a 0,30. En ella solo hay una pareja de Higgs negativa. Las 8 de la red nueva quedan cerradas para esta vía, se reajuste lo que se reajuste.
+3. **Nuevo:** la suma que no cambia, las tablas exactas de la 35 y la 74, y que en la 35 los neutros pueden romper SU(4) hasta el color. **Comprobación:** la parte A se subió antes de contar; masas repartidas al azar; dos mallas. **Sin lograr:** un punto en reposo.
 
 # build-higgslift: ¿puede la caída pesar los Higgs que sobran?
 
-Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18707 a R18709 y R18725 a R18734, solo propuestas. Un autor, sin lector. Datos: `data/build_higgslift.txt`. Código: `scripts/build_higgslift.py`. *La sección A se subió antes de contar y no se ha tocado.*
+Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18707 a R18709 y R18725 a R18734, solo propuestas. Un autor, sin lector. Datos: `data/build_higgslift.txt`. Código: `scripts/build_higgslift.py` y `scripts/higgslift35/`. *La sección A se subió antes de contar y no se ha tocado.*
 
 ## Para el propietario, por pasos
 
 **Paso 1. El problema.** En nuestras cuerdas, varios Higgs empiezan con masa² negativa. Un campo así rueda solo. Si rueda a la escala de la cuerda, el W y el Z pesarían unas 10¹⁴ veces más de lo que se mide.
 
-**Paso 2. La esperanza.** Antes, o a la vez, ruedan campos neutros S. Si S se junta con dos Higgs en un producto S·H·H′, al encenderse S les da masa. Un Higgs negativo pasaría a positivo.
+**Paso 2. Primera ayuda: los productos.** Antes ruedan campos neutros S. Si S se junta con dos Higgs en un producto S·H·H′, al encenderse S les da masa. Solo empuja hacia arriba.
 
-**Paso 3. Lo que sale a mano.** Ese producto solo empuja hacia arriba. Nada prohíbe que exista. Así que había que contar.
+**Paso 3. Segunda ayuda: el reajuste.** Al encenderse los neutros se rompen varias fuerzas U(1). Cada una deja un pequeño desnivel, D. Un campo de carga q pasa a pesar m² + q·D. A unos los sube y a otros los baja.
 
-**Paso 4. El recuento.** En cada cuerda enciendo *todos* los neutros a la vez, que es lo más favorable posible. Después miro qué sigue negativo.
+**Paso 4. Solo con productos no basta.** Encendiendo *todos* los neutros a la vez, los productos salvan una cuerda de las 203: la 74.
 
-- red nueva: se salvan 0 de 8;
-- dos operaciones: se salvan 0 de las 67 que tenían algo negativo;
-- orden doce: se salva 1 de 115.
+**Paso 5. Con las dos ayudas se abre.** Pregunto si algún reajuste sube a la vez todo lo que los productos no alcanzan:
 
-**Paso 5. Por qué.** En las 203 cuerdas hay Higgs que no aparecen en ningún producto útil. Para ellos da igual lo que caiga. Su masa en el origen es la que se queda.
+- dos operaciones: puede ocurrir en 49 de 80;
+- orden doce: en 89 de 115;
+- red nueva: en 0 de 8.
 
-**Paso 6. La excepción, la 74.** Tiene el color dentro de una SU(4), la fuerza débil, la derecha y una simetría SU(3) entre campos repetidos. Con 15 neutros encendidos:
+Es una condición necesaria, no un vacío hecho. El azar da números parecidos.
 
-- caída 0: hay doce estados con color negativos, a −0,018;
-- caída 0,2: −0,009;
-- caída 0,4: +0,0003. Ya no cae ninguno.
+**Paso 6. La cuerda 35.** Tiene el color en una SU(4), la fuerza débil y la derecha. Nuestros campos negativos son solo tres:
 
-Con los Higgs pasa lo mismo, un poco después: siete de los ocho tipos dejan de ser negativos en 0,42. **Queda uno, a −0,018.** Es el candidato a Higgs.
+- un Higgs H, pareja (2,2): −0,0237;
+- un campo tipo Q: −0,0045;
+- un campo tipo u^c, d^c: −0,0045.
 
-**Paso 7. Lo que falla.** La 74 prefiere otro camino. El que ella elige baja más deprisa, −0,020 frente a −0,013, y no levanta nada. Además, 0,42 es justo donde nuestra cuenta deja de valer. Y el Higgs que queda sigue a la escala de la cuerda, no a 125 GeV.
+**Paso 7. Una suma que no se mueve.** Las cargas de esos tres suman cero. Entonces, si un reajuste sube a uno, baja a otro lo mismo. La suma, −0,0237 − 0,0045 − 0,0045 = −0,0327, *es la misma para cualquier D*.
 
-**Paso 8. Qué decisión permite tomar.** Para elegir cuerda ya no basta que caiga un neutro. Se mira antes, sin integrales, qué campos no puede pesar nadie. Esos tienen que empezar positivos. Cumplen eso 13 de las 80, ninguna de las 8, y la 74.
+Solo un producto puede cambiarla. La 35 lo tiene: un neutro empuja a Q y otro a u^c. Si una quinta parte de la caída va a ellos, la suma llega a cero en 0,16. Para que además quepan los demás campos hace falta 0,26.
+
+**Paso 8. Qué significa.** El Higgs puede quedar en cero o muy cerca sin que se encienda el color. Hay sitio para un Higgs ligero. *No hay razón todavía para que caiga justo ahí*: sería una cifra ajustada.
+
+**Paso 9. Lo que falla.** El reajuste no se elige libremente: lo fijan los neutros encendidos. Con el que ellos fijan, H sale a −0,03. Haría falta que los frenos de la caída fueran muy desiguales entre campos. No he encontrado el punto en reposo.
+
+**Paso 10. Qué decisión permite tomar.** La 35 pasa por delante de la 74 y de las 8 de la red nueva para buscar ese punto.
 
 ## 1. Las listas
 
@@ -44,7 +50,9 @@ Con los Higgs pasa lo mismo, un poco después: siete de los ocho tipos dejan de 
 
 Masas de la regla de signos, sin integrales. Error: hasta 0,05 en orden seis y 0,0085 en orden doce. Por eso separo lo que usa masas de lo que no.
 
-## 2. Lo que no usa masas
+## 2. Lo que no usa masas: los productos
+
+*Las secciones 2, 3 y 6 son con D = 0, sin reajuste de las U(1). El reajuste va en la 7, y cambia la conclusión.*
 
 Enciendo todos los neutros que pueden entrar en un grupo de carga cero. Acoplos de tamaño uno con fases al azar: es el caso de rango máximo. `symbolic` en los productos, `numerical` en el rango.
 
@@ -56,9 +64,9 @@ Enciendo todos los neutros que pueden entrar en un grupo de carga cero. Acoplos 
 
 La cota de A5 explica casi todo: n_u − n_d no es cero en 263 de 274 lecturas. Las dos sin color suelto son 15:2 y 15:3, que no tienen escalares ordinarios con color.
 
-**¿Es forzoso?** No por un principio: la 74 es el contraejemplo para los negativos. Pero *que siempre quede algún Higgs sin pesar* se cumple en las 274 lecturas. No lo he demostrado en general.
+**¿Es forzoso?** No por un principio: la 74 es el contraejemplo para los negativos. Pero *que siempre quede algún Higgs sin masa de producto* se cumple en las 274 lecturas. No lo he demostrado en general.
 
-**Qué excluye y con qué hipótesis.** Excluye salvar lo nuestro con neutros *ordinarios*, a *tercer orden*. No excluye: los escalares de la división, los productos de cuarto orden, ni los reajustes de las U(1).
+**Qué excluye y con qué hipótesis.** Excluye salvarlo con neutros *ordinarios*, a *tercer orden* y con D = 0. No excluye: los escalares de la división, los productos de cuarto orden, ni los reajustes de las U(1), que sí ayudan (sección 7).
 
 ## 3. Lo que sí usa masas
 
@@ -102,6 +110,10 @@ Las 2 son otra vez la 74: +2 U en color, en eléctrico y en Higgs. *Es un margen
 
 Con el mejor grupo neutro: en ninguna. La ley A7 lo encarece: donde queda un Higgs suelto queda un triplete d. En la 74, con un conjunto elegido: **sí, una pareja** (2,2), es decir, un H_u y un H_d. Masa² en el origen −0,0177 g² M_s².
 
+En la 35 queda también **una sola pareja** (2,2), y ahí no hace falta elegir: no hay más Higgs negativos. Masa² −0,0237. Su único producto es con dos campos de la SU(4). Un programa entero cerrado da que ningún grupo neutro libre contiene el que la levantaría, a tercer orden.
+
+Las 46 y 59 dan las mismas masas, clases y normas de cargas que la 35. Probablemente son la misma cuerda; no lo he demostrado.
+
 ## 6. La cuerda 74, con masas exactas
 
 Las 58 tablas de escalares, malla 6 × 12. Ninguna supera 10 en la columna del polo. Repetí con la malla 8 × 16 los campos de la segunda tabla. `numerical`
@@ -113,7 +125,7 @@ Las 58 tablas de escalares, malla 6 × 12. Ninguna supera 10 en la columna del p
 | Higgs H | (2,2) × 3 | −0,0296 | −0,0341 | −0,0340 |
 | Higgs h | (2,2) × 4 | −0,0084 | −0,0177 | |
 | Higgs K | (2,2) | +0,0464 | +0,0419 | |
-| sextetos de color, dos | 6 | −0,0084 | −0,0178 | |
+| sextetos de color, dos | 6 | −0,0084 | −0,0177 | −0,0177 |
 | sextetos pesados | 6 × 4 | +0,0211 | +0,0166 | +0,0167 |
 | tipo Q y L | (4,2,1) × 3 | +0,0127 | +0,0127 | +0,0127 |
 | tipo u, d, e | (4,1,2) × 3 | +0,0127 | +0,0127 | |
@@ -147,7 +159,56 @@ La ventaja es 0,0005, y el cambio entre mallas llega a 0,0002. *Neutro primero, 
 
 **Lo que no consigue.** El color sigue en SU(4): su rompedor, (4,1,2), está a +0,0127. Es el mismo defecto que en 15:2.
 
-## 7. Otra que sale bien a medias: 16:18
+## 7. El reajuste y la cuerda 35
+
+**La regla.** En un punto quieto, un campo apagado pesa m² + p·D + K·x. D es el desnivel de las U(1) rotas (build-vac34, C1). Si varios campos tienen cargas que suman cero, *la suma de sus m² no depende de D*. `symbolic`
+
+**La cuenta cerrada.** Tomo los campos nuestros que ningún neutro pesa. Busco la D que más sube al peor, con todas las U(1) que los neutros pueden romper. Es un programa lineal: o hay tal D, o hay una combinación de carga cero con suma negativa que lo impide.
+
+| | 80 | 186 | 8 |
+|---|---:|---:|---:|
+| lecturas en que alguna D los sube a todos | **49** | **142** (89 cuerdas de 115) | **0** |
+| los sube a todos menos a algún Higgs | 12 | 15 | 3 |
+| ni eso | 19 | 29 | 5 |
+| al azar, los sube a todos | 151 de 240 | 459 de 558 | 2 de 24 |
+
+`numerical`, regla. Las 8 fallan entre −0,0084 y −0,031: la N0, justo en el error de la regla (0,0085); las otras siete, por el doble o más. *Necesaria, no suficiente:* no pido nada a los neutros ni miro si D se alcanza. Las cuerdas no salen mejor que el azar.
+
+**La 35, exacta.** Fuerzas: SU(4) de color × SU(2)_L × SU(2)_R × otras dos SU(2) × SU(8) con cerradura. Las 42 clases de tablas, malla 6 × 12; los que deciden, también en 8 × 16. Polo ≤ 5. Impares ≥ +0,063.
+
+| Campo | Tabla | Regla | Exacta | Malla 2 |
+|---|---|---:|---:|---:|
+| Higgs H | (2,2) | −0,0169 | **−0,0237** | −0,0238 |
+| tipo Q y L | (4,2,1) | 0,0000 | **−0,0045** | −0,0044 |
+| tipo u^c, d^c, e^c, ν^c | (4,1,2) | 0,0000 | **−0,0045** | −0,0044 |
+| siguiente con color | (4,2,1; 2) | +0,0042 | +0,0032 | +0,0036 |
+| siguiente Higgs | (2,2) | +0,0169 | +0,0100 | +0,0100 |
+| neutros más bajos | 1 | −0,1351 · −0,1182 | −0,1300 · −0,1297 | · −0,1302 |
+| neutro doble | 2 | −0,1098 | −0,1178 | −0,1178 |
+
+**La combinación que manda.** Con los campos nuestros todos juntos, la mejor D deja al peor en −0,0109. La impide una sola terna, H + (4,2,1) + (4,1,2), a partes iguales: −0,0327 ÷ 3. Quitando H de la lista, alguna D sube todo lo demás. Ese producto H·Q·Q^c tiene carga cero, pero la cuerda no lo da a tercer orden.
+
+**El empuje.** (4,2,1) tiene producto con un neutro doble, y (4,1,2) con otro. Los dos neutros empiezan en +0,019. Exijo que una parte f de la caída vaya a ellos:
+
+| f | media del mejor grupo | la terna llega a cero en x = | todo lo nuestro puede ser ≥ 0 desde x = |
+|---:|---:|---:|---:|
+| 0 | −0,0384 | nunca | nunca |
+| 0,10 | −0,0334 | 0,33 | no con ese grupo |
+| 0,15 | −0,0288 | 0,22 | **0,30** |
+| 0,20 | −0,0236 | 0,16 | **0,26** |
+| 0,30 | −0,0133 | 0,11 | no con ese grupo |
+
+La última columna elige la mejor D entre las U(1) que rompe ese grupo. Está por debajo del 0,42 donde vale la cuenta. `numerical`, árbol sobre el lazo del origen.
+
+**Por qué no es un vacío todavía.**
+
+- La D que fijan los propios neutros deja H entre −0,027 y −0,03 con f de 0,10 a 0,20, y otros campos más bajos.
+- Para usar la D buena, los neutros encendidos tendrían que apartarse 0,08 de su equilibrio común. Es casi tanto como sus masas². Lo tendría que dar el freno a cuarto orden, que no he calculado.
+- El grupo que más baja de todos no es neutro: −0,0403, con una décima parte en el segundo Higgs (2,2). El mejor neutro va a −0,0384. *La cuerda prefiere por poco romper la fuerza débil.*
+
+**Romper SU(4).** Hay una pareja neutra, una en (4,1,2), a −0,0045, y otra en su contraria, a +0,0124. Con un 5 % de la caída en cada una sale un grupo libre a −0,0351, y quedan SU(3) de color × SU(2) débil. Es lo que falta en la 74 y en 15:2. Con esa pareja no he exigido aún el empuje f a la vez que la D buena. `numerical`
+
+## 8. Otra que sale bien a medias: 16:18
 
 De las 80 busqué las que no tienen nada nuestro negativo. En 16:18 el mejor grupo de cualquier clase son dos neutros.
 
@@ -161,44 +222,49 @@ De las 80 busqué las que no tienen nada nuestro negativo. En 16:18 el mejor gru
 
 La media del grupo neutro es −0,060, tres veces la de la 74. Pero Higgs y color van en la misma tabla, y su masa² es *cero dentro del error*. Sin decidir. Y el color está en una SU(6) cuyo rompedor es positivo. `numerical`
 
-## 8. Límites
+## 9. Límites
 
 - Solo neutros ordinarios y productos de tres. Los escalares de la división, aparte.
 - Con x ≠ 0, árbol sobre el lazo del origen. x = 0,42 está en el borde de donde vale el cuarto orden.
 - El conjunto de la 74 está *elegido*: 15 campos y sus pesos. La cuerda no lo elige.
-- Salvo en la 74 y en los campos de 16:18, las masas son de la regla.
+- Salvo en la 35, la 74 y los campos de 16:18, las masas son de la regla.
+- En la 74 no he añadido el reajuste D; la cuenta de la sección 6 es con D = 0.
 - La condición sin traza no dice que las U(1) se reajusten de verdad, solo que no es imposible.
-- Las 9 cuerdas restantes de orden seis con una familia por plano no entran.
+- Solo entran cuerdas de dos operaciones o de orden doce. Las de orden seis con una operación, no.
 
-Elegido: las listas, dónde están nuestras fuerzas, el conjunto de la 74. Reproducido: nada medido.
+Elegido: las listas, dónde están nuestras fuerzas, el conjunto de la 74, la parte f y la D de la 35. Reproducido: nada medido.
 
-## 9. Aviso sobre build_readafter
+## 10. Aviso sobre build_readafter
 
-build-exact24 vio que `build_readafter.py` no encontraba la Y conocida en N0 y N34. *Causa: usó la versión anterior a mi arreglo del redondeo.* Con ella reproduzco los dos ceros; con la actual, la Y sale siempre. «Sin Y′ hasta k_Y = 5» **sigue en pie** donde se publicó: en 13:3, en 73 y en 34 de las 56 caídas no queda ningún sitio con tres familias, y eso es un recuento que no usa ese programa. En 10:4 la búsqueda completa da cero en 4 de 4 repeticiones. La 112 sí conserva una carga, como ya se decía. Detalle y pruebas en build-readafter.md.
+build-exact24 vio que `build_readafter.py` no encontraba la Y conocida en N0 y N34. *Causa: usó la versión anterior a mi arreglo del redondeo.* Con ella reproduzco los dos ceros; con la actual, la Y sale siempre, y de 306 cargas conocidas halla 275; las otras 31 avisan de búsqueda cortada. «Sin Y′ hasta k_Y = 5» **sigue en pie** donde se publicó: en 13:3, en 73 y en 34 de las 56 caídas no queda ningún sitio con tres familias, y eso es un recuento que no usa ese programa. En 10:4 la búsqueda completa da cero en 4 de 4 repeticiones. La 112 sí conserva una carga, como ya se decía. Detalle y pruebas en build-readafter.md.
 
-## 10. Títulos propuestos
+## 11. Títulos propuestos
 
 - **R18707** · Un producto neutro · Higgs · Higgs′ solo sube masas²: no rompe D = F = 0 ni baja a nadie en el origen. `symbolic`, en la regla
 - **R18708** · Higgs que ningún neutro ordinario puede pesar: al menos |n_u − n_d|. `symbolic`
 - **R18709** · En las 274 lecturas de 203 cuerdas hay algún Higgs que ningún neutro ordinario pesa a tercer orden. `numerical`
-- **R18725** · En las 80 y en las 8, ninguna caída neutra ordinaria levanta todo lo negativo con color o Higgs; en las 115, solo la 74 puede. `numerical`, regla
+- **R18725** · Con D = 0, en las 80 y en las 8, ninguna caída neutra ordinaria levanta todo lo negativo con color o Higgs; en las 115, solo la 74 puede. `numerical`, regla
 - **R18726** · El mejor grupo neutro no levanta todos los Higgs en ninguna cuerda de las tres listas. `numerical`, regla
 - **R18727** · Sin la traza, lo que nadie puede pesar queda positivo en 16 de 80, 1 de 115 y 0 de 8. `numerical`, regla
 - **R18728** · En la 74 un conjunto de 15 neutros levanta todo el color en x = 0,39 y deja una sola pareja de Higgs, a −0,018. `numerical`
 - **R18729** · La 74 prefiere otro grupo neutro, −0,0203 contra −0,0127, que no levanta nada. `numerical`, 58 tablas exactas
 - **R18730** · En 16:18 el primer grupo es neutro, −0,060, y el (6,2) con Higgs y color tiene masa² cero dentro del error. `numerical`
-- R18731 a R18734 quedan libres.
+- **R18731** · Si las cargas de varios campos suman cero, la suma de sus masas² no depende del reajuste de las U(1); solo la cambian los productos. `symbolic`
+- **R18732** · Con cualquier reajuste, lo que ningún neutro pesa puede subir entero en 49 de 80, 89 de 115 y 0 de 8 cuerdas; condición necesaria. `numerical`, regla
+- **R18733** · En la 35 lo único que impide subir todo lo nuestro es la terna H + (4,2,1) + (4,1,2), −0,0327; un grupo neutro con f = 0,2 deja sitio desde x = 0,26. `numerical`, 42 clases exactas
+- **R18734** · En la 35 una pareja neutra de (4,1,2) y su contraria rompe SU(4) × SU(2)_R hasta SU(3) en un grupo libre a −0,035. `numerical`
 
-## 11. Siguiente paso exacto
+## 12. Siguiente paso exacto
 
-En la 74: bajar por el camino que ella prefiere, −0,0203, y mirar qué se enciende después. Los 15 neutros buenos siguen ahí, con masa² media negativa. La pregunta es si el segundo tramo de la caída los recoge antes de que se enciendan los sextetos, −0,018. Se decide con el potencial de cuarto orden de la 74, que falta por escribir en orden doce.
+En la 35: calcular el freno a cuarto orden de sus neutros y buscar el punto en reposo, con f ≥ 0,15 y la pareja que rompe SU(4) encendida. Pasa si la D que sale de las ecuaciones deja todo lo que lleva color ≥ 0. Se cierra si los frenos no llegan a 0,08 de diferencia entre campos. Después, mirar si hay un motivo para que H quede en cero.
 
-## 12. Líneas para el mapa
+## 13. Líneas para el mapa
 
-- **74** · candidata nueva · única en que los neutros pueden levantar todo el color; deja una pareja de Higgs; falla que prefiere otro camino y que SU(4) no se rompe
+- **35** · candidata nueva, la primera · un solo Higgs negativo y una sola suma que compensar; SU(4) se puede romper; falta el punto en reposo
+- 74 · más débil que la 35 · única en que los neutros pueden levantar todo el color; deja una pareja de Higgs; falla que prefiere otro camino y que SU(4) no se rompe
 - 16:18 · por decidir · cae por dos neutros; Higgs y color en la misma tabla, con masa² cero dentro del error
-- Las 8 de la red nueva · más débiles · ninguna caída neutra ordinaria salva lo negativo
-- Caída por neutros · cerrada a tercer orden en las 80 y las 8 para salvar lo negativo
+- Las 8 de la red nueva · más débiles · ni productos ni reajustes salvan todo lo negativo en una caída neutra ordinaria
+- Caída por neutros · abierta en 49 de 80 y 89 de 115 si las U(1) se reajustan; cerrada en las 8
 
 ## A. A mano, antes de contar
 

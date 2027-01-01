@@ -7,6 +7,7 @@ chiral LIST ...      : net families of fermions and of scalars
 ceiling LIST ...     : what no neutral fall can lift
 kernel LIST ...      : the same without masses, and by chance
 rest LIST ...        : the mass at the origin without the trace of the charges, for what cannot be weighed
+anyd LIST ...        : the same with the broken charges readjusted at will
 reach LIST           : cost of a neutral set that touches the negative Higgs
 """
 import ast
@@ -416,6 +417,44 @@ def rest(*lists):
                         o.append((q, [round(float(z), 1) for z in (a, b, h.min())], "negative doublets", int((h < -1e-6).sum()) // 2))
                 print(nm, d["forces"], "(colour, electric, Higgs)", *o, flush=True)
         print(what, *sorted(T.items()), sep="\n   ")
+
+
+def least(c, mu, q, N):
+    """highest value that the least mass of the fields q can take when the charges broken by the neutral fields N are readjusted at will (m + p.D), and the combination that fixes it; None = no limit"""
+    from scipy.optimize import linprog
+    if not len(q):
+        return None, None
+    u, s, vt = np.linalg.svd(c.p[N], full_matrices=False)
+    T = vt[:(s > 1e-8).sum()]
+    r = linprog(mu[q], A_eq=np.r_[(c.p[q] @ T.T).T, np.ones((1, len(q)))], b_eq=np.r_[np.zeros(len(T)), 1], bounds=(0, 1))
+    return (None, None) if r.x is None else (float(r.fun), q[r.x > 1e-7])
+
+
+def anyd(what, deals="3", only=""):
+    """with every neutral on and any readjustment of the broken charges: what stays negative among the fields that no neutral weighs"""
+    tot = C()
+    for f in sorted(glob.glob(DIR + what + "/*.pkl")):
+        d = pickle.load(open(f, "rb"))
+        if "twin" in d or (only and d["name"] not in only.split(",")):
+            continue
+        uq, at = np.unique(d["comp"], return_inverse=True)
+        val = np.array([d["m"][at == j][0] for j in range(len(uq))])
+        rng = np.random.default_rng(5)
+        mus = [d["m"]] + [val[rng.permutation(len(uq))][at] for _ in range(int(deals))]
+        for nm, S in d["sel"]:
+            c = Case(d, S)
+            N = np.flatnonzero(c.neutral)
+            can = {int(t) for z in c.d["prod"] for s in z if c.neutral[s] for t in z if t != s}
+            q = np.array([i for i in np.flatnonzero(~c.neutral) if int(i) not in can], int)
+            q2 = q[~c.higgs[q]]
+            for k, mu in enumerate(mus):
+                a, b = least(c, mu, q, N)[0] if len(N) else float(mu[q].min()), least(c, mu, q2, N)[0] if len(N) and len(q2) else None
+                al, bl = a is None or a >= -1e-9, b is None or b >= -1e-9
+                tot["string" if k == 0 else "dealt", "all" if al else "all but Higgses" if bl else "no"] += 1
+                if k == 0:
+                    print(nm, "| unweighed", len(q), "| highest least", a if a is None else round(a, 4), "| Higgses aside", b if b is None else round(b, 4), flush=True)
+    for k in sorted(tot):
+        print("  ", k, tot[k])
 
 
 if __name__ == "__main__":

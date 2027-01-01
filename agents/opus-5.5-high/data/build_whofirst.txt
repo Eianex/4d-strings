@@ -1,0 +1,255 @@
+# build-whofirst, data. 1 January 2027. Masses in g^2 M_s^2, sizes = sum of phi^2 in M_s^2, V in g^2 M_s^4
+# exact masses: 9:20 (build-eleven) and 10:19 (computed by build-base, build_loop20.py masses 10 19; 15 multiplets repeated here, same numbers). 9:18, 8:20, 15:1 by the counting rule
+
+## table 9:20 and 10:19 (10:19 BY THE RULE, superseded by the next block)
+   (no SU(8) lock with a right-handed force: first place with three families)
+STRING 9:20 masses exact | ordinary 158 {'Higgs': 12, 'neutral': 64, 'hidden': 16, '(4,1,2)': 16, 'sextet': 18, '(4,2,1)': 16, 'hidden eight, charged': 16}
+   neutral only                         -0.0294  | fields 6 {'neutral': 6} | sum of masses^2 -0.177 | forces broken {}
+   breaker (neutral part) with neutral  none 
+   (4,1,2), any part                    -0.0219  | fields 14 {'(4,1,2)': 4, 'neutral': 8, 'Higgs': 2} | sum of masses^2 -0.073 | forces broken {'weak': '0/3', 'right': '0/3', 'colour SU(4)': '3/15'}
+   sextet                               -0.0133  | fields 11 {'neutral': 9, 'sextet': 2} | sum of masses^2 -0.047 | forces broken {'colour SU(4)': '10/15'}
+   (4,2,1)                              -0.0202  | fields 9 {'neutral': 7, '(4,2,1)': 2} | sum of masses^2 -0.157 | forces broken {'weak': '0/3', 'colour SU(4)': '8/15'}
+   Higgs                                -0.0233  | fields 10 {'neutral': 8, 'Higgs': 2} | sum of masses^2 -0.219 | forces broken {'A1@3': '0/3', 'weak': '0/3', 'right': '0/3'}
+   half charge                          -0.0157 (search cut) | fields 10 {'hidden': 1, 'neutral': 7, 'hidden eight, charged': 2} | sum of masses^2 -0.142 | forces broken {'right': '0/3', 'D3@2': '8/15', "D3@2'": '8/15'}
+   hidden                               -0.0131  | fields 12 {'hidden': 4, 'neutral': 8} | sum of masses^2 -0.045 | forces broken {'D3@2': '0/15', "D3@2'": '0/15'}
+   ANYTHING                             -0.0294  | fields 6 {'neutral': 6} | sum of masses^2 -0.177 | forces broken {}
+   DIVISION multiplets: [(('neutral', -0.0662), 2), (('neutral', -0.0158), 2), (('neutral', -0.0064), 2), (('neutral', 0.0029), 2), (('neutral', 0.0141), 2), (('neutral', 0.0195), 2), (('neutral', 0.0289), 2), (('neutral', 0.04), 2), (('hidden', 0.0437), 2), (('hidden', 0.0687), 2)]
+STRING 10:19 masses by the rule | ordinary 190 {'neutral': 68, 'sextet': 18, 'hidden': 28, '(4,2,1)': 40, 'Higgs': 12, '(4,1,2)': 24}
+   neutral only                         -0.0169  | fields 2 {'neutral': 2} | sum of masses^2 -0.034 | forces broken {}
+   breaker (neutral part) with neutral  -0.0076  | fields 7 {'neutral': 5, '(4,1,2)': 2} | sum of masses^2 -0.025 | forces broken {'A1@3': '0/3', "A1@3'": '0/3', 'right': '0/3', 'colour SU(4)': '8/15'}
+   (4,1,2), any part                    -0.0084 (search cut) | fields 6 {'sextet': 1, 'neutral': 3, '(4,1,2)': 2} | sum of masses^2 -0.017 | forces broken {'right': '0/3', 'colour SU(4)': '3/15'}
+   sextet                               +0.0051 (search cut) | fields 9 {'sextet': 1, '(4,2,1)': 2, 'neutral': 4, '(4,1,2)': 2} | sum of masses^2 0.028 | forces broken {'weak': '0/3', 'A1@1': '0/3', 'A1@3': '0/3', "A1@3'": '0/3', 'right': '0/3', 'colour SU(4)': '0/15'}
+   (4,2,1)                              -0.0135  | fields 6 {'(4,2,1)': 4, 'neutral': 2} | sum of masses^2 -0.034 | forces broken {'weak': '0/3', 'colour SU(4)': '3/15'}
+   Higgs                                -0.0135  | fields 6 {'neutral': 2, 'Higgs': 2, '(4,1,2)': 2} | sum of masses^2 -0.068 | forces broken {'weak': '0/3', 'right': '0/3', 'colour SU(4)': '8/15'}
+   hidden                               -0.0093 (search cut) | fields 12 {'hidden': 4, 'sextet': 1, 'neutral': 3, '(4,1,2)': 2, 'Higgs': 2} | sum of masses^2 -0.051 | forces broken {'weak': '0/3', 'right': '0/3', 'colour SU(4)': '3/15'}
+   ANYTHING                             -0.0169  | fields 2 {'neutral': 2} | sum of masses^2 -0.034 | forces broken {}
+   DIVISION multiplets: [(('Higgs', -0.0099), 2), (('(4,1,2)', 0.0028), 2), (('neutral', 0.0056), 4), (('neutral', 0.007), 4), (('neutral', 0.0197), 2), (('(4,2,1)', 0.0225), 2), (('neutral', 0.0296), 4), (('neutral', 0.0422), 8), (('sextet', 0.0422), 4), (('neutral', 0.0521), 4)]
+
+## table 10:19 exact
+STRING 10:19 masses exact | ordinary 190 {'neutral': 68, 'sextet': 18, 'hidden': 28, '(4,2,1)': 40, 'Higgs': 12, '(4,1,2)': 24}
+   neutral only                         -0.0414  | fields 2 {'neutral': 2} | sum of masses^2 -0.083 | forces broken {}
+   breaker (neutral part) with neutral  -0.0175  | fields 6 {'neutral': 4, '(4,1,2)': 2} | sum of masses^2 -0.01 | forces broken {'right': '0/3', 'colour SU(4)': '8/15'}
+   (4,1,2), any part                    -0.0302  | fields 6 {'neutral': 2, 'Higgs': 2, '(4,1,2)': 2} | sum of masses^2 -0.137 | forces broken {'weak': '0/3', 'right': '0/3', 'colour SU(4)': '8/15'}
+   sextet                               +0.0126 (search cut) | fields 7 {'sextet': 1, '(4,2,1)': 1, 'neutral': 1, '(4,1,2)': 2, 'Higgs': 2} | sum of masses^2 0.036 | forces broken {'weak': '0/3', 'A1@1': '0/3', 'right': '0/3', 'colour SU(4)': '3/15'}
+   (4,2,1)                              -0.0332  | fields 4 {'(4,2,1)': 2, 'neutral': 2} | sum of masses^2 -0.083 | forces broken {'weak': '0/3', 'colour SU(4)': '8/15'}
+   Higgs                                -0.0302  | fields 6 {'neutral': 2, 'Higgs': 2, '(4,1,2)': 2} | sum of masses^2 -0.137 | forces broken {'weak': '0/3', 'right': '0/3', 'colour SU(4)': '8/15'}
+   hidden                               -0.0220 (search cut) | fields 9 {'hidden': 4, 'neutral': 5} | sum of masses^2 0.015 | forces broken {'A1@1': '0/3'}
+   ANYTHING                             -0.0414  | fields 2 {'neutral': 2} | sum of masses^2 -0.083 | forces broken {}
+   DIVISION multiplets: [(('neutral', -0.021), 4), (('Higgs', -0.0148), 2), (('(4,1,2)', -0.0024), 2), (('(4,2,1)', 0.02), 2), (('neutral', 0.0262), 4), (('neutral', 0.0326), 4), (('neutral', 0.0386), 2), (('neutral', 0.0511), 8), (('sextet', 0.0511), 4), (('neutral', 0.0734), 2), (('neutral', 0.0795), 2)]
+
+## table 9:18 8:20
+STRING 9:18 masses by the rule | ordinary 190 {'neutral': 68, 'hidden': 28, '(4,2,1)': 40, '(4,1,2)': 24, 'Higgs': 12, 'sextet': 18}
+   neutral only                         -0.0038  | fields 6 {'neutral': 6} | sum of masses^2 -0.065 | forces broken {}
+   breaker (neutral part) with neutral  -0.0017  | fields 9 {'(4,1,2)': 2, 'neutral': 7} | sum of masses^2 -0.045 | forces broken {'right': '0/3', 'A2@3': '0/8', 'colour SU(4)': '8/15'}
+   (4,1,2), any part                    -0.0046 (search cut) | fields 15 {'neutral': 9, 'sextet': 2, '(4,1,2)': 2, 'Higgs': 2} | sum of masses^2 -0.051 | forces broken {'weak': '0/3', 'right': '0/3', 'A2@3': '0/8', 'colour SU(4)': '3/15'}
+   sextet                               -0.0052 (search cut) | fields 11 {'neutral': 4, 'Higgs': 2, 'sextet': 3, '(4,1,2)': 2} | sum of masses^2 -0.082 | forces broken {'weak': '0/3', 'right': '0/3', 'colour SU(4)': '3/15'}
+   (4,2,1)                              -0.0026 (search cut) | fields 16 {'neutral': 5, 'hidden': 4, '(4,1,2)': 1, 'sextet': 2, '(4,2,1)': 2, 'Higgs': 2} | sum of masses^2 0.084 | forces broken {'weak': '0/3', 'right': '0/3', 'colour SU(4)': '3/15'}
+   Higgs                                -0.0063 (search cut) | fields 14 {'neutral': 8, 'hidden': 4, 'Higgs': 2} | sum of masses^2 0.048 | forces broken {'weak': '0/3', 'right': '0/3', 'A2@3': '3/8'}
+   hidden                               -0.0063 (search cut) | fields 14 {'neutral': 8, 'hidden': 4, 'Higgs': 2} | sum of masses^2 0.048 | forces broken {'weak': '0/3', 'right': '0/3', 'A2@3': '3/8'}
+   ANYTHING                             -0.0063 (search cut) | fields 14 {'neutral': 8, 'hidden': 4, 'Higgs': 2} | sum of masses^2 0.048 | forces broken {'weak': '0/3', 'right': '0/3', 'A2@3': '3/8'}
+   DIVISION multiplets: [(('neutral', -0.0352), 2), (('neutral', -0.0338), 2), (('Higgs', -0.0239), 2), (('neutral', -0.007), 2), (('(4,2,1)', -0.0028), 2), (('neutral', -0.0), 2), (('Higgs', 0.0084), 2), (('neutral', 0.0084), 2), (('sextet', 0.0099), 2), (('neutral', 0.0099), 2), (('neutral', 0.0141), 2), (('neutral', 0.0211), 2), (('neutral', 0.0239), 2), (('neutral', 0.0267), 2), (('(4,1,2)', 0.0281), 2), (('neutral', 0.0366), 2), (('neutral', 0.0408), 2), (('sextet', 0.0422), 2), (('neutral', 0.0422), 4), (('neutral', 0.0464), 2), (('neutral', 0.0507), 2)]
+STRING 8:20 masses by the rule | ordinary 184 {'neutral': 62, '(4,2,1)': 40, '(4,1,2)': 24, 'Higgs': 12, 'sextet': 18, 'hidden': 28}
+   neutral only                         -0.0056  | fields 5 {'neutral': 5} | sum of masses^2 -0.121 | forces broken {}
+   breaker (neutral part) with neutral  none 
+   (4,1,2), any part                    none (search cut)
+   sextet                               -0.0000 (search cut) | fields 9 {'hidden': 4, 'sextet': 2, 'Higgs': 2, 'neutral': 1} | sum of masses^2 0.115 | forces broken {'weak': '0/3', 'right': '0/3', 'colour SU(4)': '10/15'}
+   (4,2,1)                              none (search cut)
+   Higgs                                none (search cut)
+   hidden                               none (search cut)
+   ANYTHING                             -0.0099 (search cut) | fields 8 {'(4,1,2)': 2, 'Higgs': 2, 'neutral': 4} | sum of masses^2 -0.163 | forces broken {'weak': '0/3', 'right': '0/3', 'colour SU(4)': '8/15'}
+   DIVISION multiplets: [(('neutral', -0.0872), 2), (('neutral', -0.0732), 4), (('Higgs', -0.0619), 2), (('sextet', -0.0281), 2), (('neutral', 0.0225), 4), (('(4,2,1)', 0.0352), 2), (('neutral', 0.0478), 2), (('(4,2,1)', 0.0605), 2), (('neutral', 0.0619), 4), (('(4,1,2)', 0.0661), 4), (('hidden', 0.069), 2), (('neutral', 0.0788), 4), (('neutral', 0.0901), 2)]
+
+## table 15:1
+STRING 15:1 masses by the rule | ordinary 148 {'(4,1,2)': 24, '(4,2,1)': 24, 'Higgs': 16, 'neutral': 60, 'sextet': 24}
+   neutral only                         +0.0113  | fields 3 {'neutral': 3} | sum of masses^2 0.034 | forces broken {'D3@3': '3/15'}
+   breaker (neutral part) with neutral  -0.0127  | fields 4 {'neutral': 2, '(4,1,2)': 2} | sum of masses^2 -0.051 | forces broken {'right': '0/3', 'colour SU(4)': '8/15'}
+   (4,1,2), any part                    -0.0358  | fields 13 {'(4,1,2)': 2, 'neutral': 7, 'Higgs': 2, '(4,2,1)': 2} | sum of masses^2 -0.16 | forces broken {'weak': '0/3', 'right': '0/3', 'D3@3': '3/15', 'colour SU(4)': '3/15'}
+   sextet                               -0.0267  | fields 12 {'neutral': 8, 'sextet': 2, 'Higgs': 2} | sum of masses^2 -0.084 | forces broken {'weak': '0/3', 'right': '0/3', 'D3@3': '0/15', 'colour SU(4)': '6/15'}
+   (4,2,1)                              -0.0358  | fields 11 {'(4,2,1)': 1, 'neutral': 7, 'Higgs': 2, '(4,1,2)': 1} | sum of masses^2 -0.16 | forces broken {'weak': '0/3', 'right': '0/3', 'D3@3': '3/15', 'colour SU(4)': '8/15'}
+   Higgs                                -0.0439  | fields 9 {'neutral': 7, 'Higgs': 2} | sum of masses^2 -0.16 | forces broken {'weak': '0/3', 'right': '0/3', 'D3@3': '3/15'}
+   ANYTHING                             -0.0439  | fields 8 {'neutral': 6, 'Higgs': 2} | sum of masses^2 -0.186 | forces broken {'weak': '0/3', 'right': '0/3', 'D3@3': '3/15'}
+   DIVISION multiplets: [(('neutral', -0.1309), 4), (('sextet', -0.0127), 2), (('neutral', -0.0084), 8), (('(4,1,2)', -0.0042), 4), (('(4,2,1)', -0.0042), 4), (('neutral', 0.0042), 4), (('Higgs', 0.0042), 2), (('neutral', 0.0211), 8), (('sextet', 0.0211), 2), (('neutral', 0.0253), 4)]
+
+## build_eleven follow 10:19 exact
+10:19 one-loop masses exact | ordinary fields 190 neutral 71 | division scalars 128 neutral 58 charged under ours 70 | products 224 | K with coloured fields, least -0.75
+  size 0.02 neutral: V/g^2 -0.00091 | ordinary 0.024 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.02 neutral + division: V/g^2 -0.00091 | ordinary 0.024 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.02 with colour: V/g^2 -0.00091 | ordinary 0.024 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.02 everything: V/g^2 -0.00109 | ordinary 0.024 (right breakers 0.000 Higgs 0.024) division 0.000 | generators untouched {'weak': '0/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0353 weak -0.0065
+  size 0.05 neutral: V/g^2 -0.00215 | ordinary 0.054 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.05 neutral + division: V/g^2 -0.00215 | ordinary 0.054 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.05 with colour: V/g^2 -0.00215 | ordinary 0.054 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.05 everything: V/g^2 -0.00235 | ordinary 0.054 (right breakers 0.000 Higgs 0.034) division 0.000 | generators untouched {'weak': '0/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0361 weak -0.009
+  size 0.15 neutral: V/g^2 -0.00629 | ordinary 0.154 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.15 neutral + division: V/g^2 -0.00629 | ordinary 0.154 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.15 with colour: V/g^2 -0.00629 | ordinary 0.154 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.15 everything: V/g^2 -0.00649 | ordinary 0.154 (right breakers 0.000 Higgs 0.034) division 0.000 | generators untouched {'weak': '0/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0361 weak -0.009
+  size 0.6 neutral: V/g^2 -0.02491 | ordinary 0.604 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.6 neutral + division: V/g^2 -0.02491 | ordinary 0.604 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.6 with colour: V/g^2 -0.02491 | ordinary 0.604 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '3/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0332 weak -0.0529
+  size 0.6 everything: V/g^2 -0.02510 | ordinary 0.604 (right breakers 0.000 Higgs 0.034) division 0.000 | generators untouched {'weak': '0/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0361 weak -0.009
+
+## build_eleven follow 9:20
+   (no SU(8) lock with a right-handed force: first place with three families)
+9:20 one-loop masses exact | ordinary fields 158 neutral 66 | division scalars 44 neutral 20 charged under ours 0 | products 36 | K with coloured fields, least -1.238
+  size 0.15 neutral: V/g^2 -0.00710 | ordinary 0.153 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0013 weak -0.0306
+  size 0.15 neutral + division: V/g^2 -0.00834 | ordinary 0.104 (right breakers 0.000 Higgs 0.000) division 0.051 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0035 weak -0.0353
+  size 0.15 with colour: V/g^2 -0.00834 | ordinary 0.104 (right breakers 0.000 Higgs 0.000) division 0.051 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0035 weak -0.0353
+  size 0.15 everything: V/g^2 -0.00834 | ordinary 0.104 (right breakers 0.000 Higgs 0.000) division 0.051 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0035 weak -0.0353
+  size 0.3 neutral: V/g^2 -0.01189 | ordinary 0.303 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour 0.0011 weak -0.0341
+  size 0.3 neutral + division: V/g^2 -0.01808 | ordinary 0.179 (right breakers 0.000 Higgs 0.000) division 0.129 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0241 weak -0.0977
+  size 0.3 with colour: V/g^2 -0.01808 | ordinary 0.179 (right breakers 0.000 Higgs 0.000) division 0.129 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0241 weak -0.0977
+  size 0.3 everything: V/g^2 -0.02063 | ordinary 0.186 (right breakers 0.000 Higgs 0.087) division 0.124 | generators untouched {'A1@3': '3/3', 'weak': '0/3', 'right': '0/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.056 weak -0.0413
+  size 0.6 neutral: V/g^2 -0.02087 | ordinary 0.603 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0056 weak -0.0364
+  size 0.6 neutral + division: V/g^2 -0.05224 | ordinary 0.362 (right breakers 0.000 Higgs 0.000) division 0.252 | generators untouched {'A1@3': '3/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0761 weak -0.145
+  size 0.6 with colour: V/g^2 -0.05471 | ordinary 0.332 (right breakers 0.225 Higgs 0.000) division 0.287 | generators untouched {'A1@3': '0/3', 'weak': '3/3', 'right': '3/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '10/15'} | least diagonal mass^2 of fields off: colour -0.0554 weak -0.2123
+  size 0.6 everything: V/g^2 -0.06277 | ordinary 0.380 (right breakers 0.000 Higgs 0.202) division 0.238 | generators untouched {'A1@3': '3/3', 'weak': '0/3', 'right': '0/3', 'D3@2': '15/15', "D3@2'": '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.1749 weak -0.085
+
+## build_eleven follow 9:18 8:20 15:1
+9:18 one-loop masses by the rule | ordinary fields 190 neutral 71 | division scalars 128 neutral 58 charged under ours 70 | products 214 | K with coloured fields, least -0.75
+  size 0.02 neutral: V/g^2 -0.00111 | ordinary 0.024 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0142 weak -0.0418
+  size 0.02 neutral + division: V/g^2 -0.00111 | ordinary 0.024 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0142 weak -0.0418
+  size 0.02 with colour: V/g^2 -0.00111 | ordinary 0.024 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0142 weak -0.0418
+  size 0.02 everything: V/g^2 -0.00111 | ordinary 0.024 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '0/3', 'right': '0/3', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0142 weak -0.0419
+  size 0.05 neutral: V/g^2 -0.00224 | ordinary 0.053 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0071 weak -0.0399
+  size 0.05 neutral + division: V/g^2 -0.00224 | ordinary 0.053 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0071 weak -0.0399
+  size 0.05 with colour: V/g^2 -0.00224 | ordinary 0.053 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0072 weak -0.0399
+  size 0.05 everything: V/g^2 -0.00228 | ordinary 0.054 (right breakers 0.000 Higgs 0.012) division 0.000 | generators untouched {'weak': '0/3', 'right': '0/3', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0112 weak -0.0188
+  size 0.15 neutral: V/g^2 -0.00411 | ordinary 0.151 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '0/3', 'A2@3': '3/8', 'A7@2': '63/63', 'colour SU(4)': '8/15'} | least diagonal mass^2 of fields off: colour -0.0115 weak -0.0318
+  size 0.15 neutral + division: V/g^2 -0.00464 | ordinary 0.107 (right breakers 0.000 Higgs 0.000) division 0.045 | generators untouched {'weak': '3/3*', 'right': '3/3*', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0028 weak -0.0355
+  size 0.15 with colour: V/g^2 -0.00464 | ordinary 0.107 (right breakers 0.000 Higgs 0.000) division 0.045 | generators untouched {'weak': '3/3*', 'right': '3/3*', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0028 weak -0.0356
+  size 0.15 everything: V/g^2 -0.00493 | ordinary 0.125 (right breakers 0.000 Higgs 0.035) division 0.027 | generators untouched {'weak': '0/3*', 'right': '0/3*', 'A2@3': '8/8', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0107 weak -0.0184
+8:20 one-loop masses by the rule | ordinary fields 184 neutral 65 | division scalars 196 neutral 60 charged under ours 80 | products 172 | K with coloured fields, least -0.75
+  size 0.02 neutral: V/g^2 -0.00259 | ordinary 0.029 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0905 weak -0.0905
+  size 0.02 neutral + division: V/g^2 -0.00259 | ordinary 0.029 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0905 weak -0.0905
+  size 0.02 with colour: V/g^2 -0.00259 | ordinary 0.029 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0905 weak -0.0905
+  size 0.02 everything: V/g^2 -0.00259 | ordinary 0.029 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0905 weak -0.0905
+  size 0.05 neutral: V/g^2 -0.00498 | ordinary 0.057 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.1044 weak -0.1044
+  size 0.05 neutral + division: V/g^2 -0.00501 | ordinary 0.051 (right breakers 0.000 Higgs 0.000) division 0.007 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0996 weak -0.0996
+  size 0.05 with colour: V/g^2 -0.00501 | ordinary 0.051 (right breakers 0.000 Higgs 0.000) division 0.007 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0996 weak -0.0996
+  size 0.05 everything: V/g^2 -0.00508 | ordinary 0.058 (right breakers 0.000 Higgs 0.018) division 0.000 | generators untouched {'weak': '0/3', 'right': '0/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.1003 weak -0.1003
+  size 0.15 neutral: V/g^2 -0.00959 | ordinary 0.152 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.1306 weak -0.1306
+  size 0.15 neutral + division: V/g^2 -0.00999 | ordinary 0.075 (right breakers 0.000 Higgs 0.000) division 0.079 | generators untouched {'weak': '3/3*', 'right': '3/3*', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.1011 weak -0.1011
+  size 0.15 with colour: V/g^2 -0.00999 | ordinary 0.075 (right breakers 0.000 Higgs 0.000) division 0.079 | generators untouched {'weak': '3/3*', 'right': '3/3*', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.1011 weak -0.1011
+  size 0.15 everything: V/g^2 -0.01062 | ordinary 0.154 (right breakers 0.018 Higgs 0.086) division 0.000 | generators untouched {'weak': '0/3', 'right': '0/3', 'A7@2': '63/63', 'D3@3': '15/15', 'colour SU(4)': '10/15'} | least diagonal mass^2 of fields off: colour -0.127 weak -0.127
+15:1 one-loop masses by the rule | ordinary fields 148 neutral 63 | division scalars 184 neutral 68 charged under ours 116 | products 0 | K with coloured fields, least -0.417
+  size 0.02 neutral: V/g^2 -0.00061 | ordinary 0.022 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0103 weak -0.1192
+  size 0.02 neutral + division: V/g^2 -0.00321 | ordinary 0.000 (right breakers 0.000 Higgs 0.000) division 0.032 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0058 weak -0.1109
+  size 0.02 with colour: V/g^2 -0.00321 | ordinary 0.000 (right breakers 0.000 Higgs 0.000) division 0.032 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0058 weak -0.1109
+  size 0.02 everything: V/g^2 -0.00321 | ordinary 0.000 (right breakers 0.000 Higgs 0.000) division 0.032 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0058 weak -0.1109
+  size 0.05 neutral: V/g^2 -0.00123 | ordinary 0.052 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0118 weak -0.1168
+  size 0.05 neutral + division: V/g^2 -0.00645 | ordinary 0.000 (right breakers 0.000 Higgs 0.000) division 0.060 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.005 weak -0.0966
+  size 0.05 with colour: V/g^2 -0.00645 | ordinary 0.000 (right breakers 0.000 Higgs 0.000) division 0.060 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.005 weak -0.0966
+  size 0.05 everything: V/g^2 -0.00645 | ordinary 0.000 (right breakers 0.000 Higgs 0.000) division 0.060 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.005 weak -0.0966
+  size 0.15 neutral: V/g^2 -0.00305 | ordinary 0.152 (right breakers 0.000 Higgs 0.000) division 0.000 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15'} | least diagonal mass^2 of fields off: colour -0.0161 weak -0.1161
+  size 0.15 neutral + division: V/g^2 -0.01419 | ordinary 0.000 (right breakers 0.000 Higgs 0.000) division 0.156 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15*'} | least diagonal mass^2 of fields off: colour -0.013 weak -0.0545
+  size 0.15 with colour: V/g^2 -0.01419 | ordinary 0.000 (right breakers 0.000 Higgs 0.000) division 0.156 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15*'} | least diagonal mass^2 of fields off: colour -0.013 weak -0.0546
+  size 0.15 everything: V/g^2 -0.01419 | ordinary 0.000 (right breakers 0.000 Higgs 0.000) division 0.156 | generators untouched {'weak': '3/3', 'right': '3/3', 'A7@2': '7/63', 'D3@3': '15/15', 'colour SU(4)': '15/15*'} | least diagonal mass^2 of fields off: colour -0.013 weak -0.0546
+
+## after 10:19 exact
+STRING 10:19
+  size 0.02 neutral          on: ordinary 0.024 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0414 | {'(4,1,2)': '-0.0332 (7 of 21 negative)', '(4,2,1)': '-0.0004 (16 of 40 negative)', 'Higgs': '-0.0529 (8 of 12 negative)', 'hidden': '+0.0393 (0 of 28 negative)', 'sextet': '+0.0219 (0 of 18 negative)'}
+  size 0.02 neutral+division on: ordinary 0.024 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0414 | {'(4,1,2)': '-0.0332 (7 of 21 negative)', '(4,2,1)': '-0.0004 (16 of 40 negative)', 'Higgs': '-0.0529 (8 of 12 negative)', 'hidden': '+0.0393 (0 of 28 negative)', 'sextet': '+0.0219 (0 of 18 negative)'}
+  size 0.05 neutral          on: ordinary 0.054 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0414 | {'(4,1,2)': '-0.0332 (7 of 21 negative)', '(4,2,1)': '-0.0004 (16 of 40 negative)', 'Higgs': '-0.0529 (8 of 12 negative)', 'hidden': '+0.0393 (0 of 28 negative)', 'sextet': '+0.0219 (0 of 18 negative)'}
+  size 0.05 neutral+division on: ordinary 0.054 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0414 | {'(4,1,2)': '-0.0332 (7 of 21 negative)', '(4,2,1)': '-0.0004 (16 of 40 negative)', 'Higgs': '-0.0529 (8 of 12 negative)', 'hidden': '+0.0393 (0 of 28 negative)', 'sextet': '+0.0219 (0 of 18 negative)'}
+  size 0.15 neutral          on: ordinary 0.154 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0414 | {'(4,1,2)': '-0.0332 (7 of 21 negative)', '(4,2,1)': '-0.0004 (16 of 40 negative)', 'Higgs': '-0.0529 (8 of 12 negative)', 'hidden': '+0.0393 (0 of 28 negative)', 'sextet': '+0.0219 (0 of 18 negative)'}
+  size 0.15 neutral+division on: ordinary 0.154 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0414 | {'(4,1,2)': '-0.0332 (7 of 21 negative)', '(4,2,1)': '-0.0004 (16 of 40 negative)', 'Higgs': '-0.0529 (8 of 12 negative)', 'hidden': '+0.0393 (0 of 28 negative)', 'sextet': '+0.0219 (0 of 18 negative)'}
+  size 0.6 neutral          on: ordinary 0.604 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0414 | {'(4,1,2)': '-0.0332 (7 of 21 negative)', '(4,2,1)': '-0.0004 (16 of 40 negative)', 'Higgs': '-0.0529 (8 of 12 negative)', 'hidden': '+0.0393 (0 of 28 negative)', 'sextet': '+0.0219 (0 of 18 negative)'}
+  size 0.6 neutral+division on: ordinary 0.604 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0414 | {'(4,1,2)': '-0.0332 (7 of 21 negative)', '(4,2,1)': '-0.0004 (16 of 40 negative)', 'Higgs': '-0.0529 (8 of 12 negative)', 'hidden': '+0.0393 (0 of 28 negative)', 'sextet': '+0.0219 (0 of 18 negative)'}
+
+## after, other strings (the 10:19 block there is by the rule: left out)
+STRING 9:20
+  size 0.15 neutral          on: ordinary 0.153 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0336 | {'(4,1,2)': '+0.0013 (0 of 14 negative)', '(4,2,1)': '+0.0075 (0 of 16 negative)', 'Higgs': '-0.0306 (4 of 12 negative)', 'hidden': '+0.0416 (0 of 16 negative)', 'hidden eight, charged': '-0.0312 (8 of 16 negative)', 'sextet': '+0.0229 (0 of 18 negative)'}
+  size 0.15 neutral+division on: ordinary 0.104 breaker 0.0000 division 0.051 | slope of the fields that are on -0.0490 | {'(4,1,2)': '+0.0112 (0 of 14 negative)', '(4,2,1)': '-0.0035 (8 of 16 negative)', 'Higgs': '-0.0353 (12 of 12 negative)', 'hidden': '+0.0481 (0 of 16 negative)', 'hidden eight, charged': '-0.0187 (8 of 16 negative)', 'sextet': '+0.0210 (0 of 18 negative)'}
+  size 0.3 neutral          on: ordinary 0.303 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0311 | {'(4,1,2)': '+0.0013 (0 of 14 negative)', '(4,2,1)': '+0.0011 (0 of 16 negative)', 'Higgs': '-0.0341 (4 of 12 negative)', 'hidden': '+0.0451 (0 of 16 negative)', 'hidden eight, charged': '-0.0285 (8 of 16 negative)', 'sextet': '+0.0256 (0 of 18 negative)'}
+  size 0.3 neutral+division on: ordinary 0.179 breaker 0.0000 division 0.129 | slope of the fields that are on -0.0828 | {'(4,1,2)': '+0.0223 (0 of 14 negative)', '(4,2,1)': '-0.0183 (8 of 16 negative)', 'Higgs': '-0.0977 (8 of 12 negative)', 'hidden': '+0.0577 (0 of 16 negative)', 'hidden eight, charged': '+0.0062 (0 of 16 negative)', 'sextet': '-0.0241 (6 of 18 negative)'}
+  size 0.6 neutral          on: ordinary 0.603 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0294 | {'(4,1,2)': '+0.0021 (0 of 14 negative)', '(4,2,1)': '-0.0056 (8 of 16 negative)', 'Higgs': '-0.0364 (4 of 12 negative)', 'hidden': '+0.0471 (0 of 16 negative)', 'hidden eight, charged': '-0.0245 (8 of 16 negative)', 'sextet': '+0.0275 (0 of 18 negative)'}
+  size 0.6 neutral+division on: ordinary 0.362 breaker 0.0000 division 0.252 | slope of the fields that are on -0.1450 | {'(4,1,2)': '+0.0379 (0 of 14 negative)', '(4,2,1)': '-0.0338 (8 of 16 negative)', 'Higgs': '-0.1450 (8 of 12 negative)', 'hidden': '+0.0733 (0 of 16 negative)', 'hidden eight, charged': '+0.0373 (0 of 16 negative)', 'sextet': '-0.0761 (12 of 18 negative)'}
+STRING 9:18
+  size 0.02 neutral          on: ordinary 0.024 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0430 | {'(4,1,2)': '-0.0046 (14 of 21 negative)', '(4,2,1)': '-0.0142 (8 of 40 negative)', 'Higgs': '-0.0418 (12 of 12 negative)', 'hidden': '+0.0297 (0 of 28 negative)', 'sextet': '-0.0033 (6 of 18 negative)'}
+  size 0.02 neutral+division on: ordinary 0.024 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0430 | {'(4,1,2)': '-0.0046 (14 of 21 negative)', '(4,2,1)': '-0.0142 (8 of 40 negative)', 'Higgs': '-0.0418 (12 of 12 negative)', 'hidden': '+0.0297 (0 of 28 negative)', 'sextet': '-0.0033 (6 of 18 negative)'}
+  size 0.05 neutral          on: ordinary 0.053 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0326 | {'(4,1,2)': '-0.0060 (14 of 21 negative)', '(4,2,1)': '-0.0071 (8 of 40 negative)', 'Higgs': '-0.0399 (12 of 12 negative)', 'hidden': '+0.0226 (0 of 28 negative)', 'sextet': '+0.0018 (0 of 18 negative)'}
+  size 0.05 neutral+division on: ordinary 0.053 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0326 | {'(4,1,2)': '-0.0060 (14 of 21 negative)', '(4,2,1)': '-0.0071 (8 of 40 negative)', 'Higgs': '-0.0399 (12 of 12 negative)', 'hidden': '+0.0226 (0 of 28 negative)', 'sextet': '+0.0018 (0 of 18 negative)'}
+  size 0.15 neutral          on: ordinary 0.151 breaker 0.0023 division 0.000 | slope of the fields that are on -0.0092 | {'(4,1,2)': '-0.0115 (14 of 21 negative)', '(4,2,1)': '-0.0000 (0 of 40 negative)', 'Higgs': '-0.0318 (12 of 12 negative)', 'hidden': '+0.0037 (0 of 28 negative)', 'sextet': '+0.0002 (0 of 18 negative)'}
+  size 0.15 neutral+division on: ordinary 0.107 breaker 0.0000 division 0.045 | slope of the fields that are on -0.0196 | {'(4,1,2)': '-0.0028 (7 of 21 negative)', '(4,2,1)': '-0.0023 (8 of 40 negative)', 'Higgs': '-0.0355 (10 of 12 negative)', 'hidden': '+0.0102 (0 of 28 negative)', 'sextet': '-0.0010 (6 of 18 negative)'}
+STRING 8:20
+  size 0.02 neutral          on: ordinary 0.029 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0911 | {'(4,1,2)': '+0.0020 (0 of 21 negative)', '(4,2,1)': '-0.0614 (8 of 40 negative)', 'Higgs': '-0.0888 (8 of 12 negative)', 'hidden': '+0.0275 (0 of 28 negative)', 'sextet': '-0.0550 (6 of 18 negative)'}
+  size 0.02 neutral+division on: ordinary 0.029 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0911 | {'(4,1,2)': '+0.0020 (0 of 21 negative)', '(4,2,1)': '-0.0614 (8 of 40 negative)', 'Higgs': '-0.0888 (8 of 12 negative)', 'hidden': '+0.0275 (0 of 28 negative)', 'sextet': '-0.0550 (6 of 18 negative)'}
+  size 0.05 neutral          on: ordinary 0.057 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0681 | {'(4,1,2)': '+0.0067 (0 of 21 negative)', '(4,2,1)': '-0.0476 (8 of 40 negative)', 'Higgs': '-0.0796 (12 of 12 negative)', 'hidden': '+0.0229 (0 of 28 negative)', 'sextet': '-0.0458 (6 of 18 negative)'}
+  size 0.05 neutral+division on: ordinary 0.051 breaker 0.0000 division 0.007 | slope of the fields that are on -0.0722 | {'(4,1,2)': '+0.0034 (0 of 21 negative)', '(4,2,1)': '-0.0490 (8 of 40 negative)', 'Higgs': '-0.0778 (12 of 12 negative)', 'hidden': '+0.0245 (0 of 28 negative)', 'sextet': '-0.0473 (6 of 18 negative)'}
+  size 0.15 neutral          on: ordinary 0.152 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0244 | {'(4,1,2)': '+0.0268 (0 of 21 negative)', '(4,2,1)': '-0.0214 (8 of 40 negative)', 'Higgs': '-0.0405 (12 of 12 negative)', 'hidden': '+0.0142 (0 of 28 negative)', 'sextet': '-0.0283 (6 of 18 negative)'}
+  size 0.15 neutral+division on: ordinary 0.075 breaker 0.0000 division 0.079 | slope of the fields that are on -0.0365 | {'(4,1,2)': '+0.0101 (0 of 21 negative)', '(4,2,1)': '-0.0260 (8 of 40 negative)', 'Higgs': '-0.0470 (12 of 12 negative)', 'hidden': '+0.0168 (0 of 28 negative)', 'sextet': '-0.0330 (6 of 18 negative)'}
+STRING 15:1
+  size 0.02 neutral          on: ordinary 0.022 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0235 | {'(4,1,2)': '-0.0103 (7 of 21 negative)', '(4,2,1)': '-0.0103 (8 of 24 negative)', 'Higgs': '-0.1192 (12 of 16 negative)', 'sextet': '+0.0216 (0 of 24 negative)'}
+  size 0.02 neutral+division on: ordinary 0.000 breaker 0.0000 division 0.032 | slope of the fields that are on +nan | {'(4,1,2)': '-0.0058 (21 of 21 negative)', '(4,2,1)': '-0.0058 (24 of 24 negative)', 'Higgs': '-0.1109 (12 of 16 negative)', 'sextet': '+0.0253 (0 of 24 negative)'}
+  size 0.05 neutral          on: ordinary 0.052 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0198 | {'(4,1,2)': '-0.0118 (7 of 21 negative)', '(4,2,1)': '-0.0118 (8 of 24 negative)', 'Higgs': '-0.1168 (12 of 16 negative)', 'sextet': '+0.0204 (0 of 24 negative)'}
+  size 0.05 neutral+division on: ordinary 0.000 breaker 0.0000 division 0.060 | slope of the fields that are on +nan | {'(4,1,2)': '-0.0050 (21 of 21 negative)', '(4,2,1)': '-0.0050 (24 of 24 negative)', 'Higgs': '-0.0966 (12 of 16 negative)', 'sextet': '+0.0253 (0 of 24 negative)'}
+  size 0.15 neutral          on: ordinary 0.152 breaker 0.0000 division 0.000 | slope of the fields that are on -0.0167 | {'(4,1,2)': '-0.0161 (21 of 21 negative)', '(4,2,1)': '-0.0161 (24 of 24 negative)', 'Higgs': '-0.1161 (16 of 16 negative)', 'sextet': '+0.0200 (0 of 24 negative)'}
+  size 0.15 neutral+division on: ordinary 0.000 breaker 0.0000 division 0.156 | slope of the fields that are on +nan | {'(4,1,2)': '-0.0130 (14 of 21 negative)', '(4,2,1)': '-0.0130 (16 of 24 negative)', 'Higgs': '-0.0545 (4 of 16 negative)', 'sextet': '+0.0264 (0 of 24 negative)'}
+
+## energy 8:20 and 15:1
+mother Z(t), Z(t + 1), Z(-1/t): [-0.+0.j -0.+0.j -0.+0.j] other point -0j
+divided Z(t), Z(t + 1), Z(-1/t): [199.60783874-894.9904376j 199.60783874-894.9904376j
+ 199.60783874-894.9904376j] other point (4507.44032352-3277.49177043j)
+   tau2 2.0 tau2 x average of Z: (-105.736019-0j)
+   tau2 3.0 tau2 x average of Z: (-166.923522-0j)
+   tau2 4.0 tau2 x average of Z: (-175.380552-5e-06j)
+   points 216 I up to tau2 = 4: -20.4856
+   points 440 I up to tau2 = 4: -20.483533
+11 s
+mother Z(t), Z(t + 1), Z(-1/t): [-0.+0.j -0.+0.j -0.+0.j] other point -0j
+divided Z(t), Z(t + 1), Z(-1/t): [142.09397358-865.00996115j 142.09397358-865.00996115j
+ 142.09397358-865.00996115j] other point (4311.71403928-3211.56659776j)
+   tau2 2.0 tau2 x average of Z: (-133.904739+0j)
+   tau2 3.0 tau2 x average of Z: (-184.523121-0j)
+   tau2 4.0 tau2 x average of Z: (-191.578353+2e-06j)
+   points 216 I up to tau2 = 4: -38.497481
+   points 440 I up to tau2 = 4: -38.495415
+11 s
+
+## exact masses of 15 multiplets of 10:19
+274 (2, 0, 0) A1@3:2 | p.t -48.0 helicity 1.0 | main -347.52 contact -112.2 | m^2 / g^2 M_s^2 0.03687 | 21 s
+230 (2, 0, 0) 1 | p.t -32.0 helicity 1.0 | main -518.1 contact 836.75 | m^2 / g^2 M_s^2 -0.02556 | 41 s
+231 (2, 0, 0) A1@1:2 A1@1:2 | p.t -32.0 helicity 1.0 | main 111.23 contact -188.49 | m^2 / g^2 M_s^2 0.0062 | 47 s
+321 (3, 0, 0) A1@1:2 D3@1:4 | p.t -0.0 helicity -1.0 | main 4.74 contact -0.15 | m^2 / g^2 M_s^2 -0.00037 | 65 s
+325 (3, 0, 0) 1 | p.t 0.0 helicity -1.0 | main 515.95 contact -0.15 | m^2 / g^2 M_s^2 -0.04137 | 71 s
+326 (3, 0, 0) 1 | p.t 0.0 helicity -1.0 | main 515.95 contact -0.15 | m^2 / g^2 M_s^2 -0.04137 | 78 s
+36 (0, 0, 0) A1@1:2 A1@1:2 D3@1:4 | p.t 16.0 helicity -1.0 | main -230.76 contact 76.62 | m^2 / g^2 M_s^2 0.01236 | 93 s
+41 (0, 0, 0) D3@1:6 | p.t -32.0 helicity -1.0 | main -120.3 contact -152.34 | m^2 / g^2 M_s^2 0.02187 | 99 s
+55 (0, 0, 0) A1@3:2 | p.t 16.0 helicity -1.0 | main -230.77 contact 76.61 | m^2 / g^2 M_s^2 0.01236 | 104 s
+287 (3, 0, 0) A1@1:2 D3@1:4 | p.t 32.0 helicity -1.0 | main -438.47 contact 284.28 | m^2 / g^2 M_s^2 0.01237 | 120 s
+115 (1, 0, 0) A1@1:2 D3@1:4 | p.t 32.0 helicity 1.0 | main 197.66 contact 216.7 | m^2 / g^2 M_s^2 -0.03323 | 137 s
+126 (1, 0, 0) A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -313.55 contact 216.68 | m^2 / g^2 M_s^2 0.00777 | 145 s
+134 (1, 0, 0) A1@1:2 A1@1:2 | p.t 0.0 helicity 1.0 | main 157.91 contact 501.12 | m^2 / g^2 M_s^2 -0.05286 | 162 s
+250 (2, 0, 0) A1@1:2 | p.t 48.0 helicity 1.0 | main -244.71 contact 455.16 | m^2 / g^2 M_s^2 -0.01688 | 179 s
+256 (2, 0, 0) A1@1:2 D3@1:4 | p.t 0.0 helicity 1.0 | main 18.54 contact -341.15 | m^2 / g^2 M_s^2 0.02587 | 185 s
+
+## rest: steepest groups one after another, 10:19
+off [] | least mean -0.0414 closed [('neutral', 85, 0.5, -0.0414), ('neutral', 84, 0.5, -0.0414)]
+off [84] | least mean -0.0414 closed [('neutral', 86, 0.5, -0.0414), ('neutral', 83, 0.5, -0.0414)]
+off [84, 86] | least mean -0.016 closed [('neutral', 13, 0.17, 0.0219), ('neutral', 11, 0.17, -0.0243), ('Higgs', 54, 0.17, 0.0062), ('Higgs', 54, 0.17, 0.0062), ('Higgs', 25, 0.17, -0.0529), ('Higgs', 22, 0.17, -0.0529)]
+off [22, 84, 86] | least mean -0.0135 closed [('Higgs', 54, 0.25, 0.0062), ('(4,1,2)', 58, 0.25, 0.0259), ('(4,1,2)', 16, 0.25, -0.0332), ('Higgs', 25, 0.25, -0.0529)]
+off [22, 25, 84, 86] | least mean -0.012 closed [('neutral', 92, 0.17, -0.0286), ('neutral', 91, 0.17, -0.0286), ('(4,1,2)', 61, 0.17, 0.0259), ('(4,1,2)', 58, 0.17, 0.0259), ('(4,1,2)', 16, 0.33, -0.0332)]
+off [16, 22, 25, 84, 86] | least mean -0.0004 closed [('(4,2,1)', 81, 0.5, -0.0004), ('(4,2,1)', 79, 0.5, -0.0004)]
+off [16, 22, 25, 79, 84, 86] | least mean 0.0035 cut [('(4,2,1)', 87, 0.1, 0.0124), ('(4,2,1)', 87, 0.1, 0.0124), ('neutral', 93, 0.1, 0.0045), ('neutral', 92, 0.1, -0.0286), ('neutral', 91, 0.1, -0.0286), ('neutral', 90, 0.1, 0.0045), ('(4,1,2)', 61, 0.1, 0.0259), ('(4,1,2)', 58, 0.1, 0.0259), ('neutral', 23, 0.1, 0.0036), ('neutral', 19, 0.1, 0.0036)]
+STRING 10:19
+   breakers 16 (-0.0332) 16 (-0.0332): quartic/g^2 one field 0.500, two colours and both right signs 0.250 | least product with a sextet: order 6, right labels allow it, neutrals {81: 1, 82: 1, 161: 1}, sextet mass^2 0.0455
+   breakers 16 (-0.0332) 58 (+0.0259): quartic/g^2 one field 0.500, two colours and both right signs 0.333 | least product with a sextet: none by charges
+   breakers 16 (-0.0332) 61 (+0.0259): quartic/g^2 one field 0.500, two colours and both right signs 0.333 | least product with a sextet: none by charges
+   breakers 58 (+0.0259) 58 (+0.0259): quartic/g^2 one field 0.500, two colours and both right signs 0.250 | least product with a sextet: order 7, right labels allow it, neutrals {152: 1, 109: 1, 141: 1, 132: 1}, sextet mass^2 0.0219
+   breakers 58 (+0.0259) 61 (+0.0259): quartic/g^2 one field 0.500, two colours and both right signs 0.167 | least product with a sextet: order 4, right labels allow it, neutrals {109: 1}, sextet mass^2 0.0219
+   breakers 61 (+0.0259) 61 (+0.0259): quartic/g^2 one field 0.500, two colours and both right signs 0.250 | least product with a sextet: order 7, right labels allow it, neutrals {125: 1, 109: 1, 149: 1, 136: 1}, sextet mass^2 0.0219
+   (no SU(8) lock with a right-handed force: first place with three families)
+STRING 9:20
+   breakers 14 (+0.0220) 14 (+0.0220): quartic/g^2 one field 0.500, two colours and both right signs 0.250 | least product with a sextet: order 6, right labels allow it, neutrals {157: 1, 7: 1, 63: 1}, sextet mass^2 0.0771
+   breakers 14 (+0.0220) 94 (+0.0371): quartic/g^2 one field 0.500, two colours and both right signs 0.250 | least product with a sextet: none by charges
+   breakers 94 (+0.0371) 94 (+0.0371): quartic/g^2 one field 0.500, two colours and both right signs 0.250 | least product with a sextet: order 4, right labels forbid it, neutrals {63: 1}, sextet mass^2 0.0279
+   (no SU(8) lock with a right-handed force: first place with three families)
+STRING 9:20 k_Y 1.6667 | left over (colour, weak, 6Y, hidden strong) {(-3, 1, 4, False): 3, (1, 1, -6, False): 3, (-3, 1, -2, False): 3, (1, 2, 3, False): 3, (3, 2, -1, False): 3} | pairs {(1, 1, 0): 107.5, (3, 1, 4): 0.0, (1, 1, 6): 0.0, (3, 1, 2): 4.0, (1, 2, 3): 5.0, (1, 1, 3): 24.0, (3, 2, 1): 1.0, (1, 2, 0): 4.0} | without hidden strong force {(1, 1, 0): 55.5, (3, 1, 2): 4.0, (1, 2, 3): 5.0, (3, 2, 1): 1.0}
+   pairs all | free (0.0, 30.9, {(1, 2, 0): 1.73, (3, 1, 2): 2.93, (3, 2, 1): 1.0}) | within 10 of the string scale (5.77, 41.0, {(1, 2, 0): 0.01, (3, 1, 2): 0.28, (3, 2, 1): 0.07}) | within 100 of the string scale (5.26, 40.1, {(1, 2, 0): 0.22, (3, 1, 2): 0.55, (3, 2, 1): 0.14}) | within 1000 of the string scale (4.75, 39.1, {(1, 2, 0): 0.43, (3, 1, 2): 0.83, (3, 2, 1): 0.21})
+   pairs without hidden | free (1.84, 35.1, {(3, 1, 2): 1.2, (3, 2, 1): 1.0}) | within 10 of the string scale (5.79, 41.1, {(3, 1, 2): 0.26, (3, 2, 1): 0.07}) | within 100 of the string scale (5.49, 40.6, {(3, 1, 2): 0.33, (3, 2, 1): 0.14}) | within 1000 of the string scale (5.2, 40.2, {(3, 1, 2): 0.4, (3, 2, 1): 0.21})
+   no pair at work: miss (6.29, 42.0)
+STRING 10:19 k_Y 1.6667 | left over (colour, weak, 6Y, hidden strong) {(3, 1, 2, False): 3, (-3, 2, 1, False): 3, (1, 2, -3, False): 3, (1, 1, 6, False): 3, (3, 1, -4, False): 3} | pairs {(3, 1, 2): 9.0, (3, 2, 1): 2.0, (1, 1, 0): 114.5, (1, 2, 3): 8.0, (1, 1, 3): 16.0, (3, 1, 4): 2.0, (1, 1, 6): 2.0, (1, 2, 0): 16.0, (3, 2, 5): 1.0} | without hidden strong force {(3, 1, 2): 9.0, (3, 2, 1): 2.0, (1, 1, 0): 65.5, (1, 2, 3): 8.0, (3, 1, 4): 2.0, (1, 1, 6): 2.0, (3, 2, 5): 1.0}
+   pairs all | free (0.0, 9.6, {(1, 2, 0): 1.73, (3, 1, 2): 4.93, (3, 2, 1): 2.0, (3, 2, 5): 1.0}) | within 10 of the string scale (5.19, 39.9, {(1, 2, 0): 0.29, (3, 1, 2): 0.62, (3, 2, 1): 0.14}) | within 100 of the string scale (4.09, 37.8, {(1, 2, 0): 0.77, (3, 1, 2): 1.24, (3, 2, 1): 0.28}) | within 1000 of the string scale (2.99, 35.8, {(1, 2, 0): 1.26, (3, 1, 2): 1.87, (3, 2, 1): 0.41})
+   pairs without hidden | free (0.0, 20.3, {(3, 1, 2): 2.76, (3, 2, 1): 2.0, (3, 2, 5): 0.57}) | within 10 of the string scale (5.49, 40.6, {(3, 1, 2): 0.33, (3, 2, 1): 0.14}) | within 100 of the string scale (4.91, 39.8, {(3, 1, 2): 0.47, (3, 2, 1): 0.28}) | within 1000 of the string scale (4.32, 38.9, {(3, 1, 2): 0.61, (3, 2, 1): 0.41})
+   no pair at work: miss (6.29, 42.0)

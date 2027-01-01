@@ -13326,3 +13326,24 @@ def test_r18226_r18354_integration_118() -> None:
     assert "clean35.pkl fields 35 | charged ones 8 pairs not read 0 | every field on" in sister
     assert sister.count(": 0.03521") == 2 and sister.count(": -0.07411") == 4
     assert round(0.088 / 0.074, 1) == 1.2
+
+    # build-nine (R18281 to R18289): v cancels, the count, and N30
+    nine = (data / "build_nine.txt").read_text(encoding="utf-8")
+    top, scale, join, own = 120.0, 5e17, 0.3, 0.002
+    light = [top**2 * own * v**2 * scale / (join * v * scale) ** 2 for v in (1e-6, 1e-4)]
+    assert abs(light[0] / light[1] - 1) < 1e-9
+    assert "'sets': 89, '1 nine masses': 89, '2 partner for the top': 55" in nine
+    assert "'3 for the three families': 33, '4 d not swapped': 6, 'd not swapped alone': 18" in nine
+    assert round(33 * 18 / 89, 1) == 6.7
+    vacuum = part(nine, "## vacuum N30", "products of three")
+    assert all(float(x) < 1e-16 for x in re.findall(r"^\d (\d\S+)$", vacuum, re.M))
+    assert "rank 22 of 22, roots left 64" in vacuum and "mean mu 0.0153" in vacuum
+    forces = part(nine, "## forces N30", "## neutrinos N30")
+    wide = part(forces, "x 0.8 without", "x 0.99 without")
+    assert re.findall(r"miss ([\d.]+)", wide) == ["0.39", "0.10", "0.02"]
+    assert "x 0.8 MR 2e+12 170 (6) top 1.1: 7e-02 6e-03" in nine
+    assert "x 0.8 MR 7e+12 170 (12) top 1.1: 4e-02 4e-03" in nine
+    assert "(99, -0.019, 0, 99)" in part(nine, "N30 ONE in lattice True")
+    assert 50 < 0.2 / 3.5e-3 < 0.6 / 3.5e-3 < 172 and 7 <= 1.4e-2 / 2e-3 < 1.4e-2 / 4e-4 <= 35.1
+    lives = re.findall(r"through SU\(4\): about (\S+) years", nine)
+    assert len(lives) == 4 and min(map(float, lives)) == 2e37

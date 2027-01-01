@@ -1,9 +1,15 @@
 # ruff: noqa: E501, E731, E741, N803, N806
 """build-weakthree: the direction in which the weak SU(3) of string 73 becomes SU(2) (report build-weakthree.md; needs local/twelve_*_8.pkl of build_twelve.py)
 
+flat NUMBER:PLACE N SECONDS : least sets with D = 0, F = 0 up to six fields, the weak SU(3) broken and the wanted masses; N sets
+whole NUMBER:PLACE KINDS SECONDS OFF CHARGES : one set that gives mass to every extra pair of KINDS (products up to four or five), breaks the weak SU(3) and CHARGES of the left U(1); OFF = fields kept off
+choices NUMBER:PLACE KINDS SECONDS CHARGES ORDERS SHOW : every way of giving mass to all the extra pairs of KINDS, one product per pair: can it have D = F = 0?
+vacuum NUMBER:PLACE FIELDS CHARGES : one direction with those fields on (completed to D = F = 0): light content, up, bottom and tau matrices, sizes, alignment of the breakers
+third NUMBER:PLACE KIND : products of four and five fields that join the extra pairs of KIND, and the best rank they allow
 fields NUMBER:PLACE  : neutral scalars by box, plane and forces; mass products of the extra pairs with one of them
 """
 import collections
+import itertools
 import sys
 
 import build_ten as T10
@@ -115,5 +121,507 @@ def fields(name):
             print("     ", int(np.flatnonzero(F[k] == i)[0]), int(np.flatnonzero(F["~" + k] == j)[0]), [(int(a), st.born(st.box[a], st.z[a]), st.rep(st.p[a])) for a in v])
 
 
+def terms(st, on, most=6, off=True):
+    """products of up to MOST fields of ON, or of ON with exactly one field outside: {(sorted on-fields), off field or None}"""
+    on, out = sorted(int(a) for a in on), []
+    wp, whole_on = np.round(72 * st.p).astype(int), set(on)
+    for n in range(2, most + 1):
+        for s in itertools.combinations_with_replacement(on, n):
+            q = wp[list(s)].sum(0)
+            if n >= 3 and not q.any() and st.ok(st.z[list(s)]):
+                out.append((s, None))
+            if off and n < most:
+                for b in st.at.get(tuple((-q).tolist()), ()):
+                    if b not in whole_on and st.ok(np.vstack([st.z[list(s)], st.z[b]])):
+                        out.append((s, int(b)))
+    return out
+
+
+def insert(st, A, B, on, most=6):
+    """{(i, j): (order, fields)} least product f_i f_j phi^k with fields of ON"""
+    on, out = [int(a) for a in on], {}
+    fp, wp = np.round(72 * st.fp).astype(int), np.round(72 * st.p).astype(int)
+    by = collections.defaultdict(list)
+    for n in range(1, most - 1):
+        for s in itertools.combinations_with_replacement(on, n):
+            by[tuple((-wp[list(s)].sum(0)).tolist())].append(s)
+    for i in A:
+        for j in B:
+            if st.chir[i] and st.chir[j]:
+                for s in by.get(tuple((fp[i] + fp[j]).tolist()), ()):
+                    if st.ok(np.vstack([st.fz[i], st.fz[j], st.z[list(s)]])):
+                        out.setdefault((int(i), int(j)), (len(s) + 2, s))
+    return out
+
+
+def rank(A, B, m, rng=None):
+    rng = rng or np.random.default_rng(0)
+    M = np.zeros((len(A), len(B)))
+    for a, i in enumerate(A):
+        for b, j in enumerate(B):
+            if (int(i), int(j)) in m:
+                M[a, b] = rng.normal() * .3**(m[int(i), int(j)][0] - 3)
+    return int(np.linalg.matrix_rank(M, tol=1e-9)) if M.size else 0, M
+
+
+def small(st, N, most=4):
+    """sets of 1, 2, 3 (MOST - 1) neutral fields that cannot be on together: a product of up to MOST fields, one of them perhaps outside"""
+    N = np.array([int(a) for a in N])
+    h = np.random.default_rng(3).integers(-2**40, 2**40, 33)
+    wp = np.round(72 * st.p).astype(np.int64)
+    ha, order = wp @ h, np.argsort(wp @ h)
+    hs, bad = ha[order], set()
+
+    def hits(sums):
+        lo, hi = np.searchsorted(hs, -sums, "left"), np.searchsorted(hs, -sums, "right")
+        return [(k, order[m]) for k in np.flatnonzero(hi > lo) for m in range(lo[k], hi[k])]
+    for n in range(2, most):
+        sub = np.array(list(itertools.combinations_with_replacement(range(len(N)), n)))
+        keep = np.array([not any(tuple(sorted(set(N[list(c)].tolist()))) in bad for m in range(1, n + 1) for c in itertools.combinations(s, m)) for s in sub.tolist()]) if bad else np.ones(len(sub), bool)
+        sub = N[sub[keep]]
+        for k, b in hits(ha[sub].sum(1)):
+            s = sub[k]
+            if st.ok(np.vstack([st.z[s], st.z[b]])):
+                bad.add(tuple(sorted(set(s.tolist()))))
+    return [b for b in bad if not any(c != b and set(c) < set(b) for c in bad if len(c) < len(b))]
+
+
+def solve(st, want, ban, cuts, unit=.05, mass=(), limit=20, size=True):
+    """least set (MILP): sum u p = 0, u > UNIT where on; WANT: lists of which at least one is on; BAN: fields that stay off; CUTS: sets not all on; MASS: for each kind {(row, column): [products]}, one product per column, rows all different"""
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    from scipy.sparse import csr_matrix
+    N = [int(a) for a in st.neutral]
+    n, at = len(N), {a: k for k, a in enumerate(N)}
+    prod = [(q, r, c, s) for q, m in enumerate(mass) for (r, c), v in m.items() for s in v]
+    tot = 2 * n + len(prod)
+    A, lo, hi = [], [], []
+
+    def row(d, a, b):
+        A.append(d)
+        lo.append(a)
+        hi.append(b)
+    for x in np.round(st.p[N].T, 9):
+        if np.abs(x).max() > 1e-9:
+            row({k: v for k, v in enumerate(x) if v}, 0, 0)
+    for k in range(n):
+        row({k: 1, n + k: -1}, -np.inf, 0)
+        row({k: -1, n + k: unit}, -np.inf, 0)
+    for w in want:
+        row({n + at[int(a)]: 1 for a in w if int(a) in at}, 1, np.inf)
+    for c in cuts:
+        row({n + at[a]: 1 for a in c}, -np.inf, len(c) - 1)
+    for k, (_, _, _, s) in enumerate(prod):
+        for a in set(s):
+            row({2 * n + k: 1, n + at[a]: -1}, -np.inf, 0)
+    for g in {(q, "c", c) for q, _, c, _ in prod} | {(q, "r", r) for q, r, _, _ in prod}:
+        row({2 * n + k: 1 for k, (q, r, c, _) in enumerate(prod) if q == g[0] and g[2] == (c if g[1] == "c" else r)}, *((1, 1) if g[1] == "c" else (0, 1)))
+    I = [i for i, d in enumerate(A) for _ in d]
+    M = csr_matrix(([v for d in A for v in d.values()], (I, [k for d in A for k in d])), (len(A), tot))
+    up = np.ones(tot)
+    for a in ban:
+        if int(a) in at:
+            up[at[int(a)]] = up[n + at[int(a)]] = 0
+    r = milp(np.r_[np.zeros(n), np.ones(n) * bool(size), np.zeros(len(prod))], constraints=LinearConstraint(M, lo, hi), integrality=np.r_[np.zeros(n), np.ones(tot - n)], bounds=Bounds(0, up), options=dict(time_limit=limit))
+    if r.x is None:
+        return r.status, None, None
+    on = [N[k] for k in range(n) if r.x[n + k] > .5]
+    return r.status, on, [float(r.x[at[a]]) for a in on]
+
+
+def twins(st, N):
+    """pairs of fields joined by a kept root with the same right-moving labels: both on would leave an off-diagonal D term"""
+    R, out = {st.key(r) for r in st.o.s.roots}, []
+    for a, b in itertools.combinations([int(x) for x in N], 2):
+        if (st.z[a] == st.z[b]).all() and st.key(st.p[a] - st.p[b]) in R:
+            out.append((a, b))
+    return out
+
+
+def report(st, on, u, most=6):
+    F, s = st.o.p.F, st.o.s
+    P = st.p[on]
+    left = s.roots[np.abs(s.roots @ P.T).max(1) < 1e-6]
+    from nosusy_z3_class import algebra
+    print("  ON", [(a, st.born(st.box[a], st.z[a]), st.rep(st.p[a]), round(x, 3)) for a, x in zip(on, u, strict=True)])
+    lock = np.linalg.matrix_rank(st.o.H, tol=1e-6)
+    print("  forces left", "+".join(sorted(n for n, _ in [(g[0], g[1]) for g in algebra(left)])), "| extra U(1) left", 22 - int(np.linalg.matrix_rank(np.vstack([P, st.S]), tol=1e-6)) - lock)
+    res = {}
+    for k in KIND:
+        m = insert(st, F[k], F["~" + k], on, most)
+        r3 = rank(F[k], F["~" + k], {a: b for a, b in m.items() if b[0] == 3})[0]
+        r, M = rank(F[k], F["~" + k], m)
+        res[k] = (len(F["~" + k]), r3, r)
+        print("    ", k, "extra pairs", len(F["~" + k]), "| rank at three", r3, "| up to", most, r, "| orders", dict(C(b[0] for b in m.values())))
+    return res
+
+
+def options(st, kind, most, bad):
+    """{(row, column): products} of neutral fields, free of D and F by themselves, for the extra pairs of KIND"""
+    F, N = st.o.p.F, [int(a) for a in st.neutral]
+    fp, wp = np.round(72 * st.fp).astype(np.int64), np.round(72 * st.p).astype(np.int64)
+    h = np.random.default_rng(3).integers(-2**40, 2**40, 33)
+    out = {}
+    for n in range(1, most - 1):
+        s = np.array(list(itertools.combinations_with_replacement(N, n)))
+        q = (wp @ h)[s].sum(1)
+        o = np.argsort(q)
+        qs = q[o]
+        for a, i in enumerate(F[kind]):
+            for b, j in enumerate(F["~" + kind]):
+                w = -(fp[i] + fp[j]) @ h
+                for k in o[np.searchsorted(qs, w, "left"):np.searchsorted(qs, w, "right")]:
+                    c = s[k]
+                    u = sorted(set(c.tolist()))
+                    if st.chir[i] and st.chir[j] and not any(frozenset(x) in bad for m in range(1, len(u) + 1) for x in itertools.combinations(u, m)) and st.ok(np.vstack([st.fz[i], st.fz[j], st.z[c]])):
+                        out.setdefault((a, b), []).append(tuple(c.tolist()))
+    return out
+
+
+def doublets(st, on, most=6):
+    """scalar weak doublets H_u, H_d: numbers and rank of their mass matrix"""
+    c = st.S[3] / 2
+    l = np.round(2 * st.p @ st.S.T).astype(int)
+    U = np.flatnonzero((l == [0, 0, 0, -2]).all(1))
+    D = np.flatnonzero((l == [0, 0, 0, 2]).all(1))
+    assert c is not None
+    wp, by, m = np.round(72 * st.p).astype(int), collections.defaultdict(list), {}
+    for n in range(1, most - 1):
+        for s in itertools.combinations_with_replacement([int(a) for a in on], n):
+            by[tuple((-wp[list(s)].sum(0)).tolist())].append(s)
+    for i in U:
+        for j in D:
+            for s in by.get(tuple((wp[i] + wp[j]).tolist()), ()):
+                if st.ok(np.vstack([st.z[i], st.z[j], st.z[list(s)]])):
+                    m.setdefault((int(i), int(j)), (len(s) + 2, s))
+    return U, D, m
+
+
+def whole(name, kinds="Que", seconds="60", off="", charges="0", orders="4", most="6"):
+    import time
+    t0, st = time.time(), Str(name)
+    N = st.neutral
+    cuts = [tuple(c) for c in twins(st, N) + small(st, N)]
+    bad = {frozenset(c) for c in cuts}
+    mass = [options(st, k, int(orders), bad) for k in kinds if k != "-"]
+    print(name, "kinds", kinds, "entries", [{a: len(v) for a, v in m.items()} for m in mass], round(time.time() - t0), "s", flush=True)
+    want, n, ban = [list(N[np.abs(st.p[N] @ st.wr.T).max(1) > 1e-6])], 0, [int(x) for x in off.split(",") if x]
+    best = None
+    lock = np.linalg.matrix_rank(st.o.H, tol=1e-6)
+    while time.time() - t0 < float(seconds):
+        status, on, u = solve(st, want, ban, cuts, mass=mass, limit=15, unit=.02)
+        n += 1
+        if on is None:
+            print("no set, status", status, "(2 = none exists, 1 = clock)", "rounds", n, "cuts", len(cuts), "extra charges asked", len(want) - 1)
+            break
+        b = terms(st, on, int(most))
+        if b:
+            cuts += list({tuple(sorted(set(s))) for s, _ in b})
+            continue
+        best = on, u, status
+        V = np.linalg.svd(np.vstack([st.p[on], st.S, st.o.H, 1e-3 * np.eye(33)]))[2]
+        rk = np.linalg.matrix_rank(np.vstack([st.p[on], st.S, st.o.H]), tol=1e-6)
+        q = np.abs(st.p[N] @ V[rk:].T).max(1) > 1e-6
+        left = 22 - int(rk) if lock else None
+        print("   set of", len(on), "status", status, "extra U(1) left", left, round(time.time() - t0), "s", flush=True)
+        if len(want) > int(charges) or not left or not q.any():
+            break
+        want.append(list(N[q]))
+    if best:
+        on, u, status = best
+        print("BEST", on, "least set" if status == 0 else "clock: not proved least", "rounds", n)
+        report(st, on, u)
+        U, D, m = doublets(st, on)
+        print("     scalar doublets H_u", len(U), "H_d", len(D), "rank of their masses at three, six", rank(U, D, {a: b for a, b in m.items() if b[0] == 3})[0], rank(U, D, m)[0])
+
+
+def matchings(m):
+    """every choice of one product per column with different rows: sets of fields that must be on"""
+    cols, out = sorted({c for _, c in m}), set()
+
+    def go(k, rows, on):
+        if k == len(cols):
+            out.add(frozenset(on))
+            return
+        for (r, c), v in m.items():
+            if c == cols[k] and r not in rows:
+                for s in v:
+                    go(k + 1, rows | {r}, on | set(s))
+    go(0, frozenset(), frozenset())
+    return out
+
+
+def dive(st, want, core, cuts, nodes=400, seed=0):
+    """set with D = 0 that holds CORE and one of each list of WANT and no set of CUTS: linear programmes with random costs, branching on the collisions; (set, sizes) or (None, whether the search closed)"""
+    from scipy.optimize import linprog
+    rng, N = np.random.default_rng(seed), [int(a) for a in st.neutral]
+    at, P = {a: k for k, a in enumerate(N)}, st.p[N].T
+    P = P[np.abs(P).max(1) > 1e-9]
+    cost = 1 + rng.random(len(N))
+    Aw = -np.array([[1. if a in set(w) else 0. for a in N] for w in want]) if want else None
+    has = [[] for _ in N]
+    for q, c in enumerate(cuts):
+        for a in c:
+            has[at[a]].append(q)
+    todo, n = [frozenset()], 0
+    while todo and n < nodes:
+        off = todo.pop()
+        n += 1
+        r = linprog(cost, A_eq=P, b_eq=np.zeros(len(P)), A_ub=Aw, b_ub=-np.ones(len(want)) if want else None, bounds=[(1. if a in core else 0., 0. if a in off else None) for a in N], method="highs")
+        if r.x is None:
+            continue
+        on = {N[k] for k in np.flatnonzero(r.x > 1e-7)}
+        hit = next((cuts[q] for a in on for q in has[at[a]] if cuts[q] <= on), None)
+        if hit is None:
+            on = sorted(on)
+            return on, [float(r.x[at[a]]) for a in on]
+        for a in sorted(hit - core, key=lambda a: r.x[at[a]], reverse=True):  # last one pushed is tried first: the least used field goes off
+            todo.append(off | {a})
+    return None, not todo
+
+
+def complete(st, core, cuts, charges=0, most=6, clock=8., nodes=400):
+    """core of fields on -> set with D = F = 0 that contains it, or the reason why not.  CHARGES: how many times to ask for one more left U(1)"""
+    import time
+    N, core = [int(a) for a in st.neutral], set(core)
+    weak = [a for a in N if np.abs(st.wr @ st.p[a]).max() > 1e-6]
+    if any(c <= core for c in cuts):
+        return "two of its own fields collide", None
+    t0, want, best, seed = time.time(), [] if core & set(weak) else [weak], None, 0
+    off = {next(iter(c - core)) for c in cuts if len(c - core) == 1}
+    while time.time() - t0 < clock:
+        on, u = dive(st, want, core, cuts, nodes, seed)
+        if on is None:
+            if best:
+                return "done", best
+            return ("closed: no set" if u else "search cut"), None
+        b = terms(st, on, most)
+        if b:
+            new = {frozenset(s) for s, _ in b}
+            if any(c <= core for c in new):
+                return ("a longer product of its own fields collides" if best is None else "done"), best
+            cuts += [c for c in new if not any(d < c for d in new)]
+            continue
+        best = on, u
+        seed += 1
+        rk = np.linalg.matrix_rank(np.vstack([st.p[on], st.S, st.o.H]), tol=1e-6)
+        V = np.linalg.svd(np.vstack([st.p[on], st.S, st.o.H, 1e-4 * np.eye(33)]))[2]
+        q = [a for a in N if np.abs(st.p[a] @ V[rk:].T).max() > 1e-6 and a not in off]
+        if charges <= 0 or not q:
+            return "done", best
+        charges -= 1
+        core, want = set(on), [q]
+        if any(c <= core for c in cuts):
+            return "done", best
+    return ("done" if best else "clock"), best
+
+
+def room(st, core, cuts):
+    """fields that do not collide with the core, and a positive solution of D = 0 with the core on (linear, without looking at collisions among the others)"""
+    from scipy.optimize import linprog
+    N, core = [int(a) for a in st.neutral], set(core)
+    off = {next(iter(c - core)) for c in cuts if len(c - core) == 1}
+    K = [a for a in N if a not in off]
+    r = linprog(np.ones(len(K)), A_eq=st.p[K].T, b_eq=np.zeros(33), bounds=[(1. if a in core else 0., None) for a in K], method="highs")
+    return K, r.x
+
+
+def choices(name, kinds="Que", seconds="50", charges="0", orders="4", show="2", first="0", step="1"):
+    import time
+    t0, st = time.time(), Str(name)
+    cuts = [tuple(c) for c in twins(st, st.neutral) + small(st, st.neutral)]
+    bad = {frozenset(c) for c in cuts}
+    M = [matchings(options(st, k, int(orders), bad)) for k in kinds]
+    cores = {frozenset().union(*z) for z in itertools.product(*M)}
+    ok = [c for c in cores if not any(b <= c for b in bad)]
+    ok = sorted(ok, key=lambda c: (len(c), sorted(c)))
+    # one of each: same charges up to the order of the copies is not used; all are tried
+    print(name, kinds, "ways", [len(m) for m in M], "together", len(cores), "without a collision of their own", len(ok), "by size", dict(C(len(c) for c in ok)), round(time.time() - t0), "s", flush=True)
+    fc = [frozenset(x) for x in cuts]
+    rm = [room(st, c, fc) for c in ok]
+    print("with D = 0 possible among the fields that do not collide with them", sum(x is not None for _, x in rm), "| fields that stay free", sorted(C(len(k) for k, _ in rm).items()), round(time.time() - t0), "s", flush=True)
+    why = C()
+    for c, (K, x) in zip(ok, rm, strict=True):
+        if x is None:
+            why[tuple(sorted(a for a in c if np.abs(st.wr @ st.p[a]).max() > 1e-6))] += 1
+    print("no D = 0: fields of the weak SU(3) in the core", dict(why.most_common(12)))
+    ok = [c for c, (_, x) in zip(ok, rm, strict=True) if x is not None]
+    c, good = C(), []
+    for k in range(int(first), len(ok), int(step)):
+        if time.time() - t0 > float(seconds):
+            print("CLOCK at", k)
+            break
+        why, b = complete(st, ok[k], fc, int(charges))
+        c[why] += 1
+        if b:
+            good.append((len(b[0]), sorted(ok[k]), b))
+    print("tried", sum(c.values()), dict(c), round(time.time() - t0), "s")
+    for _, co, b in sorted(good, key=lambda x: x[0])[:int(show)]:
+        print("CORE", co)
+        report(st, b[0], b[1])
+        U, D, m = doublets(st, b[0])
+        print("     scalar doublets H_u", len(U), "H_d", len(D), "rank of their masses at three, six", rank(U, D, {a: x for a, x in m.items() if x[0] == 3})[0], rank(U, D, m)[0], flush=True)
+
+
+def kernel(M, tol=1e-7):
+    """rows: states that stay light"""
+    if not M.size or not np.abs(M).max():
+        return np.eye(len(M))
+    u, s, _ = np.linalg.svd(M)
+    return u[:, (s > tol * s[0]).sum():].T
+
+
+def table(st, A, B, on, most, zA, zB, pA, pB, rng):
+    """generic numbers in the entries A B phi^k (k = 1 ... MOST - 2)"""
+    by, wp, M = collections.defaultdict(list), np.round(72 * st.p).astype(int), np.zeros((len(A), len(B)))
+    for n in range(1, most - 1):
+        for s in itertools.combinations_with_replacement(on, n):
+            by[tuple((-wp[list(s)].sum(0)).tolist())].append(s)
+    for a, i in enumerate(A):
+        for b, j in enumerate(B):
+            for s in by.get(tuple(np.round(72 * (pA[i] + pB[j])).astype(int).tolist()), ()):
+                if st.ok(np.vstack([zA[i], zB[j], st.z[list(s)]])):
+                    M[a, b] += rng.normal()
+    return M
+
+
+def yukawa(st, A, B, H, on, extra, sA=0., sH=0.):
+    """{number of fields phi (0 ... EXTRA): tensor A B H} with generic numbers; sA, sH: shift of the weights to the right component"""
+    rng, out = np.random.default_rng(11), {}
+    wp = np.round(72 * st.p).astype(int)
+    pA, pB, pH = (np.round(72 * (x + y)).astype(int) for x, y in ((st.fp[A], sA), (st.fp[B], 0.), (st.p[H], sH)))
+    for n in range(extra + 1):
+        Y, by = np.zeros((len(A), len(B), len(H))), collections.defaultdict(list)
+        for s in itertools.combinations_with_replacement(on, n):
+            by[tuple((-wp[list(s)].sum(0)).tolist()) if n else (0,) * 33].append(s)
+        for a, b, h in itertools.product(range(len(A)), range(len(B)), range(len(H))):
+            if not (st.chir[A[a]] and st.chir[B[b]]):
+                continue
+            for s in by.get(tuple((pA[a] + pB[b] + pH[h]).tolist()), ()):
+                if st.ok(np.vstack([st.fz[A[a]], st.fz[B[b]], st.z[H[h]], *([st.z[list(s)]] if n else [])])):
+                    Y[a, b, h] += rng.normal()
+        out[n] = Y
+    return out
+
+
+def light(st, on, u, most=6, verbose=True):
+    """what is left in the direction: numbers of light states, rank of the up, bottom and tau matrices of the light ones by number of fields"""
+    F, rng = st.o.p.F, np.random.default_rng(5)
+    K, n = {}, {}
+    for k in KIND:
+        M = table(st, F[k], F["~" + k], on, most, st.fz, st.fz, st.fp, st.fp, rng)
+        K[k] = kernel(M)
+        n[k], n["~" + k] = len(K[k]), len(kernel(M.T))
+    c = st.S[3]
+    U, D, _ = doublets(st, [])
+    M = table(st, U, D, on, most, st.z, st.z, st.p, st.p, rng)
+    KU, KD = kernel(M), kernel(M.T)
+    out = dict(light={k: (n[k], n["~" + k]) for k in KIND}, scalar_doublets=(len(KU), len(KD)))
+    sizes = {}
+    for nm, (A, B, H, a, h, kA, kB, kH) in dict(up=(F["Q"], F["u"], U, 0., 0., K["Q"], K["u"], KU), bottom=(F["Q"], F["d"], D, -c, 0., K["Q"], K["d"], KD), tau=(F["L"], F["e"], D, 0., -c, K["L"], K["e"], KD)).items():
+        Y = yukawa(st, A, B, H, on, 2 if verbose else 0, a, h)
+        r = {}
+        for q, y in Y.items():
+            w = np.einsum("ia,jb,hc,abc->ijh", kA, kB, kH, y)
+            r[q] = [int(np.linalg.matrix_rank(w[:, :, x], tol=1e-7)) for x in range(w.shape[2])] if w.size else []
+            g = np.einsum("ijh,h->ij", w, np.random.default_rng(1).normal(size=w.shape[2]))
+            r[q] = dict(generic_Higgs=int(np.linalg.matrix_rank(g, tol=1e-7)), columns=[round(float(z), 2) for z in np.linalg.norm(w, axis=(0, 2))], box_of_H=sorted({int(st.box[H[x]]) for x in np.flatnonzero(np.abs(np.einsum("ijh,hc->c", np.abs(w), np.abs(kH))) > 1e-7)}))
+        out[nm] = r
+        sizes[nm] = Y
+    if verbose:
+        print("     light u by field", [[(st.born((12 - st.o.s.out["f"][2][F["u"][x], 0]) % 12, st.fz[F["u"][x]]), round(float(v[x])**2, 2)) for x in np.flatnonzero(np.abs(v) > 1e-6)] for v in K["u"]])
+        for k, v in out.items():
+            print("     ", k, v)
+    return out
+
+
+def vacuum(name, core, charges="4", seed="0", most="6"):
+    st = Str(name)
+    fc = [frozenset(x) for x in twins(st, st.neutral) + small(st, st.neutral)]
+    why, b = complete(st, [int(x) for x in core.split(",")], fc, int(charges), clock=45.)
+    print(name, "core", core, why)
+    if not b:
+        return
+    on, u = b
+    s = np.array(u) / sum(u)
+    report(st, on, u)
+    print("     shares of sum phi^2:", {a: round(float(x), 3) for a, x in zip(on, s, strict=True)}, "| largest", round(float(s.max()), 3), "| box 4 together", round(float(sum(x for a, x in zip(on, s, strict=True) if st.box[a] == 4)), 3))
+    W = [a for a in on if np.abs(st.wr @ st.p[a]).max() > 1e-6]
+    print("     breakers of the weak SU(3)", W, "share", round(float(sum(x for a, x in zip(on, s, strict=True) if a in W)), 3))
+    # does a product of three punish two breakers that point to different rows?
+    for a, c in itertools.combinations_with_replacement(W, 2):
+        o = []
+        for r in st.wr:
+            for q in st.at.get(st.key(st.p[c] + r), ()):
+                if (st.z[q] == st.z[c]).all():
+                    o += [int(z) for z in st.at.get(st.key(-st.p[a] - st.p[q]), ()) if st.ok(np.vstack([st.z[a], st.z[q], st.z[z]]))]
+        print("       breakers", a, c, "turned apart by the weak SU(3): products of three that cost energy", len(o))
+    light(st, on, u)
+
+
+def third(name, kind="Q", most="5"):
+    """extra pairs of KIND: entries of each order with any neutral fields (no twins, no forbidden pairs inside one product)"""
+    st = Str(name)
+    F, N = st.o.p.F, [int(a) for a in st.neutral]
+    fp, wp = np.round(72 * st.fp).astype(int), np.round(72 * st.p).astype(int)
+    bad = {frozenset(c) for c in twins(st, N) + small(st, N)}
+    A, B = F[kind], F["~" + kind]
+    want = {tuple((-fp[i] - fp[j]).tolist()) for i in A for j in B}
+    by = collections.defaultdict(list)
+    h = np.random.default_rng(3).integers(-2**40, 2**40, 33)
+    for n in range(1, int(most) - 1):
+        s = np.array(list(itertools.combinations_with_replacement(N, n)))
+        q = (wp @ h)[s].sum(1)
+        for w in want:
+            for k in np.flatnonzero(q == np.array(w) @ h):
+                by[w].append(tuple(s[k].tolist()))
+    m, tot = {}, collections.defaultdict(list)
+    for i in A:
+        for j in B:
+            for s in by[tuple((-fp[i] - fp[j]).tolist())]:
+                if st.ok(np.vstack([st.fz[i], st.fz[j], st.z[list(s)]])):
+                    free = not any(frozenset(c) in bad for k in range(1, len(set(s)) + 1) for c in itertools.combinations(sorted(set(s)), k))
+                    tot[int(np.flatnonzero(A == i)[0]), int(np.flatnonzero(B == j)[0]), len(s) + 2, free].append(s)
+                    if free:
+                        m.setdefault((int(i), int(j)), (len(s) + 2, s))
+    for k, v in sorted(tot.items()):
+        print("   ", kind, "row", k[0], "column", k[1], "order", k[2], "free of first-order F" if k[3] else "blocked by F or D", len(v), [[(a, st.born(st.box[a], st.z[a]), st.rep(st.p[a])) for a in s] for s in v[:2]])
+    for o in range(3, int(most) + 1):
+        print("   rank with products up to", o, rank(A, B, {a: b for a, b in m.items() if b[0] <= o})[0], "of", len(B))
+
+
+def flat(name, many="3", seconds="50", want="A,D", most="6"):
+    import time
+    t0, st = time.time(), Str(name)
+    F, N = st.o.p.F, st.neutral
+    weak = np.abs(st.p[N] @ st.wr.T).max(1) > 1e-6
+    need = {"weak": N[weak]}
+    for k in "Que":
+        m = st.mass(F[k], F["~" + k], N)
+        for j in {b for _, b in m}:
+            need[k, int(np.flatnonzero(F["~" + k] == j)[0])] = sorted({a for (_, y), v in m.items() if y == j for a in v})
+    print(name, "first-order needs", {str(k): len(v) for k, v in need.items()})
+    cuts, found = twins(st, N), 0
+    extra = small(st, N)
+    print("pairs with an off-diagonal D", len(cuts), "| sets that a product of three or four forbids", len(extra), dict(C(len(c) for c in extra)), round(time.time() - t0), "s")
+    cuts += extra
+    sets = [list(v) for k, v in need.items() if k == "weak" or want == "all" or k[0] in want]
+    n = 0
+    while found < int(many) and time.time() - t0 < float(seconds):
+        status, on, u = solve(st, sets, [], cuts)
+        n += 1
+        if on is None:
+            print("no set left, status", status, "rounds", n, "cuts", len(cuts))
+            break
+        bad = terms(st, on, int(most))
+        if bad:
+            cuts += list({tuple(sorted(set(s))) for s, _ in bad})
+            continue
+        found += 1
+        print("SET", found, "size", len(on), "rounds", n, "cuts", len(cuts), round(time.time() - t0), "s")
+        report(st, on, u)
+        cuts.append(tuple(on))
+    print("end: rounds", n, "cuts", len(cuts), round(time.time() - t0), "s", "least size now" , len(on) if on else None)
+
+
 if __name__ == "__main__":
-    {"fields": fields}[sys.argv[1]](*sys.argv[2:])
+    {"fields": fields, "flat": flat, "whole": whole, "choices": choices, "vacuum": vacuum, "third": third}[sys.argv[1]](*sys.argv[2:])

@@ -159,6 +159,71 @@ def sift(first, last, clock="100"):
     print("points", len(small), round(time() - t0), "s", Counter((v[0], v[1] > 0, v[2], v[3]) for v, _ in small.values()).most_common(40))
 
 
+def strict(z):
+    """the rule: for each Higgs with a first-order top, every class of light nu^c that the Higgs joins with a light Q without breakers must find enough neutrals left over; {Higgs: [(light nu^c, left over)]}"""
+    on, br = np.array(z[0]), np.array(z[1])
+    c = Charges(on)
+    k, mk, kp = c.key(FJ), c.key(-FJ), c.key(FJ @ PG)
+    full = {q: (Counter(k[I].tolist()), Counter(mk[K_].tolist())) for q, (I, K_) in SETS.items()}
+    light = lambda q, i: full[q][0][int(k[i])] - full[q][1][int(k[i])]
+    C0, out = Count(c, FREE), {}
+    hs = {int(h) for i, j, h in U.TERMS if light("Q", i) > 0 and light("u", j) > 0}
+    first = {int(k[j]): int(j) for j in SETS["u"][0] if light("u", j) > 0}
+    for h in hs:
+        Q = {int(x) for x in c.key(-(FJ[[i for i in SETS["Q"][0] if light("Q", i) > 0]] + BJ[h]) @ PG)}
+        out[h] = [(light("u", j), max((C0.left(-FJ[n] - BJ[b])[1] for n in nuc(j) for b in br if C0.left(-FJ[n] - BJ[b])[0]), default=0)) for j in first.values() if int(kp[j]) in Q]
+    return out
+
+
+def passes(r):
+    return any(v and all(a <= b for a, b in v) for v in r.values())
+
+
+def sets():
+    """the sets with nine masses that build-point20 stored, copied to local/nine: {(on, breakers): (number of (6,1,1) left, first sieve of the forces)}"""
+    out = {}
+    for q in (0, 1):
+        for key, v in pickle.load(open(f"local/nine/second_9_{q}.pkl", "rb")).items():
+            out[key] = v[0][3], v[0][2][0]
+    for z in pickle.load(open("local/nine/sieve_9.pkl", "rb")):
+        out.setdefault((z[1], z[2]), (z[4], z[0][0]))
+    return out
+
+
+def down(z):
+    """True if the light d quarks of (4b,1,2) stay light when the breakers join them with the (6,1,1): no class of them finds a mirror quark left over"""
+    c, br = Charges(np.array(z[0])), np.array(z[1])
+    k, mk = c.key(FJ), c.key(-FJ)
+    I, K_ = SETS["d"]
+    a, b = Counter(k[I].tolist()), Counter(mk[K_].tolist())
+    for i in I:
+        if abs(p.f[i] @ g.all[4]) > .5 and a[int(k[i])] > b[int(k[i])]:
+            for x in c.key(np.array([FJ[i] + s * BJ[q] for q in br for s in (1, -1)])):
+                if b[int(x)] > a[int(x)]:
+                    return False
+    return True
+
+
+def count(most="1", clock="60"):
+    """how many sets with first sieve under MOST pass, in this order: nine masses with a Higgs of a first-order top; its nu^c has a partner left over; so have the three light nu^c; the light d are not swapped"""
+    t0, tot, keep = time(), Counter(), []
+    for (on, br), (n6, miss) in sorted(sets().items(), key=lambda y: y[1][1]):
+        if miss < float(most):
+            if time() - t0 > float(clock):
+                print("stopped at sieve", miss); break
+            J_, r = joint((on, br)), strict((on, br))
+            H = [h for h in J_ if J_[h][1] == (3, 3, 3)]
+            one = [h for h in H if J_[h][0] > 0]
+            three = [h for h in one if sum(a for a, _ in r[h]) >= 3 and all(a <= b for a, b in r[h])]
+            dd = down((on, br))
+            tot["sets"] += 1; tot["1 nine masses"] += bool(H); tot["2 partner for the top"] += bool(one); tot["3 for the three families"] += bool(three); tot["4 d not swapped"] += bool(three) and dd
+            tot["d not swapped alone"] += dd
+            if three and dd:
+                keep.append((n6, round(miss, 2), on, br, three))
+    print(dict(tot), Counter((z[0], z[1], z[3]) for z in keep).most_common(20))
+    pickle.dump(keep, open("local/nine/keep.pkl", "wb"))
+
+
 def rule(files):
     for f in files.split(","):
         r, lab, b, h, nc, rk = extra(pickle.load(open(f, "rb")))
@@ -167,5 +232,12 @@ def rule(files):
             print("    (left over with S^4, left over, there are, field +1 or conjugate -1, n n with two breakers, breaker, nu^c)", y)
 
 
+def old(files):
+    """the rule at points already computed"""
+    for f in files.split(","):
+        r = strict(pickle.load(open(f, "rb")))
+        print(f.split("/")[-1], "passes" if passes(r) else "fails", r)
+
+
 if __name__ == "__main__":
-    dict(rule=rule, sift=sift)[sys.argv[1]](*sys.argv[2:])
+    dict(rule=rule, sift=sift, count=count, old=old)[sys.argv[1]](*sys.argv[2:])

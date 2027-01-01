@@ -7,6 +7,7 @@ down SIZES SEEDS : the energy followed down with sum of phi^2 at most SIZE: the 
 forces FILE ...  : forces left at a point of down or steep, whatever its orientation
 steep            : steepest D = F = 0 direction with and without the coloured fields
 count STRING ... : the same for any string, with the count C + products - fermion pairs
+follow K:NUM SIZES : any string, division scalars included (their couplings with every ordinary field; mixtures of two of them left out)
 signs, matter, brake : averages by sign; fermions with the five on; first products that stop the five
 """
 import collections
@@ -343,7 +344,7 @@ def count(*names):
             for z in pickle.load(open(f"local/loop20/masses_{k}_{num}_8_0.pkl", "rb")):
                 m[z["members"] + z["conj"]] = z["m2"]
         ch = np.round(2 * Q.p @ pl.S.T).astype(int)
-        r8 = next((r for x, r, w in s.G if x == "A7" and w == 2), np.zeros((1, 33)))
+        r8 = B.strong(s)
         hid = np.abs(Q.p @ r8.T).max(1) > 1e-6
         zero = (ch == 0).all(1) & ~hid
         out = []
@@ -383,5 +384,117 @@ def signs():
         print(a[0], "positive" if a[1] else "negative", len(r), "| mean C, products, fermion pairs, anomalous part, division part, mass x 48 pi^2:", np.mean(r, 0).round(2).tolist())
 
 
+def anyfull(k, num):
+    """Full potential of build_pot20 for any stored string, one-loop masses exact if they are on disk, by the rule if not"""
+    import build_choose as B
+    from build_pot20 import ONE, Full, Pot
+    s, pl = B.place(k, num)
+    Q = B.Rule(s)
+    m = np.full(len(Q.p), np.nan)
+    try:
+        for z in pickle.load(open(f"local/loop20/masses_{k}_{num}_8_0.pkl", "rb")):
+            m[z["members"] + z["conj"]] = z["m2"]
+    except FileNotFoundError:
+        pass
+    exact = not np.isnan(m).any()
+    if not exact:
+        from scipy.sparse.csgraph import connected_components
+        _, comp = connected_components(Q.root)
+        for c in range(comp.max() + 1):
+            v = np.flatnonzero(comp == c)
+            m[v] = Q.mass(v[0])[0]
+        m = np.where(Q.hand < 0, m[Q.conj], m)
+
+    class Mid(Pot):
+        def __init__(self, *_a):
+            self.s, self.p = s, pl
+            self.F = np.flatnonzero(pl.br[:, 6:].sum(1) == 6)
+            self.P, self.R, self.mu = pl.b[self.F], pl.br[self.F], m[self.F]
+            self.at = {int(i): n for n, i in enumerate(self.F)}
+            self.w = np.round(72 * self.P).astype(int)
+            self.key = {tuple(a) + tuple(b): i for i, (a, b) in enumerate(zip(self.w, self.R, strict=True))}
+            self.three = []
+            for i, j in itertools.combinations(range(len(self.F)), 2):
+                l = self.key.get(tuple(-self.w[i] - self.w[j]) + tuple(ONE - self.R[i] - self.R[j]))
+                if l is not None and l > j:
+                    self.three.append((i, j, l))
+            self.S = np.round(2 * self.P @ np.array(pl.S).T).astype(int)
+            self.hid = np.abs(self.P @ B.strong(s).T).max(1) > 1e-6
+            self.neutral = (self.S == 0).all(1) & ~self.hid
+
+    class Any(Full, Mid):
+        pass
+    return Any(k), Q, m, exact
+
+
+def labels(V):
+    r = [x for x in V.s.roots if x @ np.random.default_rng(0).normal(size=33) > 0]
+    lab = {}
+    for m, x, w in V.s.G:
+        sp, q = np.linalg.pinv(x) @ x, np.round(2 * x @ np.array(V.p.S).T).astype(int)
+        nm = "colour SU(4)" if q[:, :2].any() else "weak" if q[:, 3].any() else "right" if q[:, 2].any() else f"{m}@{w}"
+        nm += "'" * sum(k.startswith(nm) for k in lab)
+        lab[nm] = [y for y in r if np.abs(y - y @ sp).max() < 1e-6], x
+    return lab
+
+
+def follow(name, sizes="0.05,0.15,0.43", seed="0", tries="250"):
+    from scipy.optimize import minimize
+    k, num = name.split(":")
+    V, Q, m, exact = anyfull(k, num)
+    n, S, lab = len(V.F), V.S, labels(V)
+    z = np.flatnonzero((Q.hand == 0) & (np.arange(len(Q.p)) < Q.conj))
+    K = np.array([Q.contact(i, Q.conj[V.F]) for i in z])
+    c = np.array([Q.contact(i, z) for i in z]) + 1.5 * (Q.root[np.ix_(z, z)] | Q.root[np.ix_(z, Q.conj[z])]) + 3 * np.eye(len(z))
+    c = (c + c.T) / 2
+    own = np.eye(len(z)) * np.diag(c) / 4 + (c - np.diag(np.diag(c))) / 2    # V = sum_ij own u_i u_j
+    zs = np.round(2 * Q.p[z] @ np.array(V.p.S).T).astype(int)
+    zn = (zs == 0).all(1) & (np.abs(Q.p[z] @ np.vstack([r for _, r, w in V.s.G if w == 2]).T).max(1) < 1e-6)
+    print(name, "one-loop masses", "exact" if exact else "by the rule", "| ordinary fields", n, "neutral", int(V.neutral.sum()), "| division scalars", len(z), "neutral", int(zn.sum()), "charged under ours", int((zs != 0).any(1).sum()), "| products", len(V.three), "| K with coloured fields, least", round(float(K[:, S[:, :2].any(1)].min()), 3))
+    col = S[:, :2].any(1)
+    for size in map(float, sizes.split(",")):
+        rng = np.random.default_rng(int(seed))
+        for what, free, dv in (("neutral", V.neutral, False), ("neutral + division", V.neutral, True), ("with colour", V.neutral | col, True), ("everything", col | True, True)):
+            best = None
+            for _ in range(2):
+                a = np.flatnonzero(free)
+                q, l = len(a), len(z)
+                x0 = .3 * np.sqrt(size / q) * rng.normal(size=2 * q + l)
+
+                def fun(x, a=a, q=q, size=size, dv=dv):
+                    h = np.zeros(n, complex)
+                    h[a] = x[:q] + 1j * x[q:2 * q]
+                    e = x[2 * q:] * dv
+                    u, t = np.abs(h)**2, e**2
+                    v, g = V.value(h, True)
+                    v += m[z] @ t + t @ K @ u + t @ own @ t
+                    g = g + (t @ K) * h
+                    ge = 2 * e * (m[z] + K @ u + 2 * own @ t)
+                    o = max(u.sum() + t.sum() - size, 0)
+                    g = g[a] + 10 * o * h[a]
+                    return v + 5 * o * o, np.r_[2 * g.real, 2 * g.imag, ge + 20 * o * e]
+                r = minimize(fun, x0, jac=True, method="L-BFGS-B", options=dict(maxiter=int(tries), ftol=1e-12))
+                if best is None or r.fun < best[0]:
+                    best = r.fun, r.x, a, q
+            v, x, a, q = best
+            f = np.zeros(n, complex)
+            f[a] = x[:q] + 1j * x[q:2 * q]
+            t = x[2 * q:]**2 * dv
+            u = np.abs(f)**2
+            f[u < 1e-4 * size] = 0
+            out = {}
+            for nm, (y, w) in lab.items():
+                T = moved(V, f, y, np.linalg.qr(w.T)[0].T)
+                left = len(T) - int((np.linalg.svd(T, compute_uv=False) > 1e-3).sum())
+                hit = [i for i in np.flatnonzero(t > 1e-4 * size) if np.abs(Q.p[z[i]] @ w.T).max() > 1e-6]
+                out[nm] = f"{left}/{2 * len(y) + len(w)}" + ("*" if hit else "")
+            # the coloured and weak fields that stay off: diagonal mass
+            d = u @ V.P / 2
+            dm = V.mu + V.P @ d + t @ K
+            off = lambda g, dm=dm, u=u: round(float(dm[g & (u < 1e-4 * size)].min()), 4)
+            print(f"  size {size} {what}: V/g^2 {v:.5f} | ordinary {u.sum():.3f} (right breakers {u[col & True].sum():.3f} Higgs {u[~col & (S[:, 3] != 0)].sum():.3f}) division {t.sum():.3f} | generators untouched", out, "| least diagonal mass^2 of fields off: colour", off(col), "weak", off(~col & (S[:, 3] != 0)), flush=True)
+            pickle.dump((f, t, z), open(f"local/eleven/follow_{k}_{num}_{size}_{what.replace(' ', '')}.pkl", "wb"))
+
+
 if __name__ == "__main__":
-    dict(partner=partner, rest=rest, brake=brake, down=down, forces=forces, steep=steep, matter=matter, count=count, signs=signs)[sys.argv[1]](*sys.argv[2:])
+    dict(partner=partner, rest=rest, brake=brake, down=down, forces=forces, steep=steep, matter=matter, count=count, signs=signs, follow=follow)[sys.argv[1]](*sys.argv[2:])

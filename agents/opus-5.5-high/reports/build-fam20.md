@@ -6,6 +6,8 @@
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R18272 a R18279 y R18310 a R18319, solo propuestas. Un autor, sin lector; nivel árbol más una estimación de un lazo. *La sección A se escribió y se subió antes de calcular (cc82aa21) y no se ha tocado; su regla A1 estaba mal, y se corrige en la sección 1.*
 
+> **Nota del 1 de enero de 2027 (integración 117).** El desacuerdo de la sección 2 está resuelto: build-loop20 cortaba productos con tres campos grandes y retira su 0,41 y su 1,8. En el punto de 42 los dos dan 0,21 y 0,10. En el de 48 dan 0,67 y 0,73 aquí, 0,80 y 0,79 allí; el valor común es 0,7 a 0,8.
+
 ## Página para el propietario
 
 **Paso 1. Quién da masa a quién.** Un quark up pesa si el producto Q · u · Higgs es neutro. Si no lo es, hay que añadir campos encendidos. Cada campo grande cuesta un factor x, entre 0,3 y 0,6. Cada campo que rompe SU(4) cuesta v = M_R/M, unas 6 · 10⁻⁵.

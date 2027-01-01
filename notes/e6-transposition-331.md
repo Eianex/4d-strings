@@ -12128,9 +12128,89 @@ Los túneles por debajo de 550 viven a varias M_s, donde el cuarto orden no vale
 
 **8. Estados.** *Resultado:* gemelos; cancelación del top; separación por planos; espejo de la 73. *Abiertas:* 4:1, sin nada con color negativo por la regla, pero nada conocido rompe su SU(6); 6:1, con aviso de color; 17:20; las otras 113 de orden doce; la 73 lejos del origen. *Apartadas:* las 147, 73 como base, 112, 13:3, 11:6 y 14:1. Buscar y no encontrar no prueba que sea imposible.
 
+## 687. Ocho cuerdas con tres planos distintos y solo nuestras fuerzas; lo que protege el color también lo encierra; leer las fuerzas después de caer; la cuerda 70; la ley del espejo (R18554 a R18671)
+
+Informes `build-freeweak`, `build-coloursafe`, `build-readafter` y `build-noswap`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. Nada es candidato. La ley sigue congelada.* Masas en g² M_s², salvo donde se diga.
+
+**Nombres.** «N24» es la cuerda 24 de la red nueva, N(E6⁴) menos SU(3). No es la 24 de las 115 de E8 × E8 × E6. «Cuerda 70» sí es de esas 115.
+
+**1. La lista cerrada** (R18554 a R18557, R18559). Una operación de orden doce, giro (1,7,4)/12, en N(E6⁴) menos SU(3), con nuestras fuerzas en un bloque E6. Sin sorteo.
+
+| condición | quedan |
+|---|---:|
+| la cuerda cierra | 338 656 374 |
+| sin taquión | 32 658 |
+| sin gravitino | 9 402 |
+| con candado | 6 922 |
+| tres familias | 80 |
+| espectros distintos | **8** |
+
+Las 80 tienen tres planos distintos, solo SU(3) × SU(2) × hipercarga de nuestro lado y k_Y = 5/3. *Hasta hoy eran dos virtudes en cuerdas distintas.* En el cajón 0 cabe como mucho un producto Q u H, y nunca tres Q ni tres u en tres planos (`symbolic`).
+
+**2. N24, abierta** (R18558, R18600, R18603, R18604). Cuerda de trabajo, mejor de 8.
+
+- Único producto de arriba a primer orden: Q₃ u₁ H₂, uno por plano.
+- Con los neutros encendidos quedan, a primer orden, 3 Q, 3 u, 3 e, 7 d y 8 L. *Sobran 4 parejas d y 5 parejas L.*
+- Bottom y tau salen del mismo H_d, y el bottom comparte Q con el top (`heuristic`). Del mismo H_d pueden salir strange y muon al mismo orden: *problema abierto*.
+- Las fuerzas se juntan en 1/α = 32,4 con *dos masas elegidas*.
+- Quién va primero, por la regla: neutros −0,0106, dos Higgs −0,0169. El error de la regla es 0,0085: **sin decidir**. Por la regla el neutro no va primero en ninguna de las 8; en 7 la diferencia es menor que el error.
+
+**3. Por qué aguantaba el color de 4:1** (R18660 a R18662). En las 80 cuerdas distintas de dos operaciones con candado, el signo de un escalar con color lo marca sobre todo la otra mitad de la división (correlación 0,70; la fuerza, 0,28). La 4:1 es la excepción: su color está dentro de una SU(6). Y ningún conjunto de neutros ordinarios con D = 0 rompe esa SU(6), porque los seis que la sienten tiran hacia el mismo lado (`symbolic`). **4:1: abierta → apartada.** De las 14 sin nada cargado negativo, 13 esconden el color en SU(6) y una en SU(4); ninguna llega a SU(3) × SU(2) con D = 0 y F = 0 sin cancelaciones. Con cancelaciones no se ha probado.
+
+**4. 1:0, abierta y en reserva** (R18663 a R18665). Tres familias, candado, y ningún escalar con color o carga negativo; el menor, +0,0157. Mejor grupo neutro, −0,0004; mejor con color, −0,0007: *empate dentro del error*. Romper su SU(6) rompe también el candado. Quedan tres parejas d ligeras a primer orden.
+
+*Las búsquedas que estaban por rehacer*, cerradas y con la regla, en unidades de g² M_s² ÷ 48π²: 6:1, neutro −0,7 y con carga −4,0; 17:20, −8,0 y −5,3; 13:0, −10,0 y −9,6, con un campo suelto en −24. Las dos primeras siguen **sin decidir**, porque el error es de unas 8. La 9:20 no tiene el candado en SU(8) en esta lectura.
+
+**5. Dejar caer y leer después** (R18628, R18629, R18640 a R18647). Es una idea de la coordinación: soltar la cuerda y buscar luego color, fuerza débil y carga en lo que queda. Con los campos encendidos, Y′ · p = 0: un sistema lineal, cerrado hasta k_Y = 5.
+
+| cuerda | primer grupo | ¿queda una carga con tres familias? |
+|---|---:|---|
+| 13:3 | −0,037 | no |
+| 73 | −0,038 | no: caen las dos SU(3) |
+| 112 | −0,018 | no: caen las dos SU(3) |
+| 10:4 | −0,073 | no |
+| **15:2** | **−0,0746** | sí, k_Y = 5/3 |
+
+*El azar:* de 56 cuerdas que caen, 22 conservan una carga; con las mismas masas repartidas al azar, 19. **La caída no busca nuestras fuerzas.** La 15:2 funciona porque no tiene ningún escalar ordinario con color. Queda **abierta**: le falta frenar el Higgs (−0,10), bajar SU(4) a SU(3) y perder la fuerza de la derecha. Su ventaja, −0,0746 contra −0,0709, sale de la malla n = 8, *sin comprobar*.
+
+**6. La ley del espejo** (R18632, R18633, R18671). t⁷ = t · t⁶, y t⁶ conmuta con todas las fuerzas de la madre t². Solo cambia color por débil si la fuerza madre que contiene a los dos se parte en dos mitades iguales.
+
+    SU(6) → SU(3) × SU(3)   sí        SU(6) → SU(4) × SU(2)   no
+    SU(8) → SU(4) × SU(4)   sí        SO(10), E6              no
+
+Se cumple en los 186 sitios de las 115 cuerdas: 36 con espejo, 150 sin él. En las 80 de la red nueva es imposible.
+
+**7. La cuerda 70, abierta** (R18634 a R18639). Seis cuerdas con todas sus masas exactas, de 150 sitios ordenados con la regla; pasa una.
+
+| cuerda | neutro | rival con carga | |
+|---|---:|---:|---|
+| **70** | **−0,046** | −0,031 | neutro primero |
+| 42 | −0,030 | −0,029 | sin decidir |
+| 100 | −0,017 | −0,020 | sin decidir |
+| 47 | −0,018 | −0,032 | débil primero |
+| 81 | −0,004 | −0,018 | electricidad o color |
+| 87 | −0,044 | −0,035 | neutro, pero sin candado y con impares negativos |
+
+Es la primera de orden doce cuyo primer grupo es neutro con masas exactas. Rompe cinco de sus siete U(1) y ninguna fuerza mayor. *Precio:* fuerza de la derecha, y el color dentro de una SU(6) entera: la misma trampa de 4:1.
+
+**Sin fuerza de la derecha, E8 × E8 × E6 se cierra en el origen** (R18601, R18637, R18638). Son 35 sitios de nueve cuerdas: 55, 56, 63, 64, 73, 81, 94, 95 y 112. En 34 decide la regla; en la 81, las masas exactas. La 73 las tenía ya, con el mismo veredicto (R18617). No se ha mirado lejos del origen.
+
+**8. Correcciones.**
+
+- *Mallas.* El error de `build_loop20.py masses` baja como 1/n². Un campo de 4:1 da 0,370 con n = 8 y 0,168 con n = 12. El programa de orden doce, con malla 6 × 12, se equivoca hasta 0,06 cuando su «pole» pasa de 10; pasó en ocho masas de la 42.
+- *Llevan la nota «grid not checked», sin recalcular:* R18237, R18289, R18340, R18341, R18342, R18347, R18349, R18402, R18404, R18451, R18457, R18470, R18474, R18484 a R18486, R18521, R18623, R18625 y R18627; de los nuevos, R18640, R18641, R18644 y R18647. En la 73, el campo 320 (R18615 a R18618, R18642).
+- *El espejo no excluye por sí solo el origen de la 73* (R18671): cambia nombres. Sigue fuera porque su primer grupo rompe la fuerza débil y los neutros van detrás.
+- *R18523 queda sustituido por R18641:* en 112 el primer grupo lleva color y fuerza débil, −0,018; el eléctrico sube de −0,034 a −0,015.
+- *La lista de sitios con k_Y = 5/3 no era toda.* Hay otros con 7/3, 8/3, 11/3 y 14/3: cada paso suma la parte T₃ de otra SU(2), que vale 1.
+- *La regla de contar* da demasiado altos los singletes más negativos, de 0,036 a 0,050, y en 1:0 falla 5,8 unidades de media. Un margen de 3 unidades no decide.
+
+**9. Estados.** *Resultado:* las ocho cuerdas de la red nueva; qué marca el color; la ley del espejo. *Abiertas:* N24 (de trabajo), 70, 15:2, 6:1 y 17:20. *Abierta, en reserva:* 1:0. *Apartada:* 4:1. *Por mirar:* 19:5 y 13:4. *Cerrados en el origen:* los 35 sitios. Los informes llaman «candidatas» a 1:0 y 15:2: aquí no lo son. Buscar y no encontrar no prueba que sea imposible.
+
 ## Siguiente paso
 
-**Lo primero.** Poner la condición al principio (sección 686, puntos 2 y 7). *Pregunta exacta:* ¿qué cuerdas no tienen ningún escalar con color ni con carga eléctrica más negativo que su neutro más negativo? Primero la regla y el programa cerrado `build_thirteen.py close` en 4:1, 6:1, 9:20 y 17:20; después, masas exactas solo de los campos que deciden. En orden doce, además, ningún t^m puede cambiar el color por otra fuerza (`build_exact73.py swap`). En marcha y sin conclusiones aquí: `build-coloursafe`, `build-noswap` y `build-freeweak`. *Abiertas:* 4:1, 6:1, 17:20, las 113 y la 73 lejos del origen. *Sin calcular:* qué rompe la SU(6) de 4:1; la vida de la 73 con el estado intercambiado como campo propio; la razón de las 8 unidades. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** ¿Quién se enciende primero en N24? (sección 687, punto 2). *Cálculo exacto:* las masas a un lazo de sus dos Higgs del cajón 6, del Higgs del top, del campo con color más bajo y de los neutros del grupo de −0,0106, con dos mallas y mirando el «pole». Si va primero un neutro, sigue el descenso; si no, lo mismo en las cuerdas 8 y 34 de su lista. En la 70, antes de bajar nada: *¿hay algún neutro que rompa su SU(6) con D = F = 0?* En la 15:2: la masa² del Higgs con los cuatro neutros encendidos, y la malla. En marcha y sin conclusiones aquí: `build-exact24`, `build-vac24` y `build-fallen`. *Sin calcular:* las masas de strange y muon en N24; el cuarto orden de 1:0. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (1 de enero de 2027, séptima entrada): **Lo primero.** Poner la condición al principio (sección 686, puntos 2 y 7). *Pregunta exacta:* ¿qué cuerdas no tienen ningún escalar con color ni con carga eléctrica más negativo que su neutro más negativo? Primero la regla y el programa cerrado `build_thirteen.py close` en 4:1, 6:1, 9:20 y 17:20; después, masas exactas solo de los campos que deciden. En orden doce, además, ningún t^m puede cambiar el color por otra fuerza (`build_exact73.py swap`). En marcha y sin conclusiones aquí: `build-coloursafe`, `build-noswap` y `build-freeweak`. *Abiertas:* 4:1, 6:1, 17:20, las 113 y la 73 lejos del origen. *Sin calcular:* qué rompe la SU(6) de 4:1; la vida de la 73 con el estado intercambiado como campo propio; la razón de las 8 unidades. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 687: 4:1 no tiene quien rompa su SU(6) y se aparta; 1:0 no tiene nada cargado negativo, pero empata; en orden doce pasa la 70, y el espejo solo existe con dos mitades iguales. 6:1 y 17:20, con la búsqueda cerrada y la regla, quedan dentro del error.)*
 
 Anteriores (1 de enero de 2027, sexta entrada): **Lo primero.** La caída de la 73 (sección 685, punto 6). *Pregunta exacta, a mano:* ¿qué estado intermedio da K = −1,375, y qué condición sobre V lo quita? Con ella se filtran las otras 113 de orden doce antes de calcular nada. A la vez, dos números deciden: cuánto vive el vacío de partida (`build-lifetime`) y cuánto pesan los dos tripletes de color (`build-dtsplit`). En marcha y sin conclusiones aquí: esos dos y `build-weakthree` (romper la SU(3) que contiene a la débil en la 73). *Abiertas:* las 113 y 17:20. *En reserva:* 13:3, Q1 y Q2. *Sin calcular:* los tamaños de bottom y tau en las 75; las fuerzas y la caída de las 113. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 686: K = −1,375 viene de un estado con masa² M_s² ÷ 3; la vida queda sin decidir; los tripletes pesan unos 2 · 10¹⁶ GeV en la cuerda 12. 13:3, apartada.)*
 

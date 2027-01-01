@@ -7,8 +7,11 @@ fall K:NUM CAPS SEEDS : the descent, scalars of the division included
 flow K:NUM SEEDS STOPS SMALL FREEZE : the same by steepest descent in time, without a cap
 higgs K:NUM SIZES   : masses of Higgs, breakers and charged fields along the first group
 split K:NUM         : fourth-order products that tell top from bottom
+brake K:NUM         : pair of breakers with one and two columns; order of the product of the first group
+lowest K:NUM        : exact against rule, and what the first group breaks
 """
 import collections
+import os
 import pickle
 import sys
 
@@ -30,10 +33,10 @@ def load(nm):
     m, done, t = r.copy(), set(), s.out["f"][0].sum(0)
     rep = {c: np.flatnonzero(cp == c) for c in sorted(set(cp))}
     sig = {c: (len(v), round(float(r[v[0]]), 4), round(abs(float(Q.p[v[0]] @ t)), 2), abs(int(Q.hand[v[0]]))) for c, v in rep.items()}
-    try:
-        L = pickle.load(open(f"local/loop20/masses_{nm.replace(':', '_')}_8_0.pkl", "rb"))
-    except FileNotFoundError:
-        L = []
+    L = []
+    for part in (0, 7):                                                     # 7: run of this pass
+        f = f"local/loop20/masses_{nm.replace(':', '_')}_8_{part}.pkl"
+        L += pickle.load(open(f, "rb")) if os.path.exists(f) else []
     own = {cp[z["i"]]: z["m2"] for z in L}
     for c, v in rep.items():
         x = own.get(c, next((y for d, y in own.items() if sig[d] == sig[c]), None))
@@ -366,6 +369,56 @@ def split(nm):
                         n[side, "sectors", int(sf[i][0]), int(sf[j][0]), "sextet half", int(sf[j][2]), "X" if Q.hand[q] == 0 else "ordinary"] += 1
                         seen.add((i, j))
     print(nm, "| allowed by charges alone", dict(bych), "| by every label", dict(n), "| pairs fermion-sextet joined", len(seen), flush=True)
+
+
+def brake(nm):
+    """the pair of breakers with opposite charges with one and two columns; order of the product of the first group and of the group with a breaker"""
+    from build_eleven import Right
+    F = Fall(nm)
+    Q, R = F.Q, dict(F.B)["R"]
+    z = np.flatnonzero(Q.hand == 0)
+    br = [i for i in z if F.what(i).startswith("breaker, right")]
+    for i in br:
+        for k in br:
+            if k > i and np.abs(Q.p[i] + Q.p[k]).max() < 1e-6 and k != Q.conj[i]:
+                e1 = table(Q, np.array([i, k]))
+                mi = [j for j in z if F.cp[j] == F.cp[i] and not Q.root[i, j] and not Q.root[i, Q.conj[j]] and j not in (i, Q.conj[i]) and np.abs((Q.p[j] + Q.p[i]) @ R.T).max() < 1e-6]
+                two = C()
+                for j in mi:
+                    l = [x for x in z if F.cp[x] == F.cp[k] and np.abs(Q.p[x] + Q.p[j]).max() < 1e-6 and x != Q.conj[j]]
+                    for x in l:
+                        two[round(float(table(Q, np.array([i, k, j, x])).sum() / 16), 4)] += 1
+                print(nm, "pair", i, k, "| quartic with one column", round(float(e1.sum() / 4), 4), "| with two equal columns", dict(two), flush=True)
+    G = Right()
+    for n in range(1, 4):
+        v = np.repeat(F.on, n)
+        print("   first group", F.on.tolist(), "parts", F.part.round(3).tolist(), "| product of", len(v), "fields: charge", round(float(np.abs(Q.p[v].sum(0)).max()), 6), "| allowed by the right labels", bool(G.ok(Q.r[v].sum(0), len(v))), flush=True)
+
+
+def lowest(nm):
+    """exact against rule masses, first group with both, which of our forces it breaks, and K of our fields along the group that touches none of them (blocks read with the rule's first group)"""
+    s, Q, m, r, cp, done = load(nm)
+    N = np.flatnonzero(Q.hand == 6)
+    bad = (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+    g = first(Q.p[N], r[N], bad)
+    a, b, c, y, _ = site(s, Q, N[np.flatnonzero(g[2] > 1e-6)])
+    B = blocks(s, a, c, y)
+    what = {k: rep(Q.p[cp == k], B) for k in set(cp)}
+    low = lambda v, k: round(float(v[cp == k][0]), 4)
+    print(nm, "| first group by the rule", round(g[0], 4), "| exact (rule, exact)", [(what[k], low(r, k), low(m, k)) for k in sorted(done)])
+    print("   lowest", [(what[k], low(m, k), "exact" if k in done else "rule") for k in sorted(set(cp[Q.hand == 6]), key=lambda k: low(m, k))[:7]])
+    for t, no in (("any", ()), ("without colour", ("4c",)), ("without colour or weak", ("4c", "L"))):
+        n = N[[not any(x in what[cp[i]] for x in no) for i in N]]
+        g = first(Q.p[n], m[n], (Q.N[np.ix_(n, n)] > 0) | Q.root[np.ix_(n, n)])
+        if g is None:
+            print("  ", t, "none")
+            continue
+        q = np.flatnonzero(g[2] > 1e-6)
+        K = sum(g[2][x] * Q.contact(n[x], np.arange(len(Q.p))) for x in q)
+        print("  ", t, round(g[0], 4), [(what[cp[n[x]]], round(float(g[2][x]), 2)) for x in q], "| roots broken", {z: int((np.abs(X @ Q.p[n[q]].T).max(1) > 1e-6).sum()) for z, X in B})
+    for k in sorted(set(cp[Q.hand == 6]), key=lambda k: low(m, k)):
+        if ("4c" in what[k] or "L" in what[k]) and low(m, k) < 0:
+            print("      ", what[k], low(m, k), "K", sorted({round(float(x), 3) + 0. for x in K[cp == k]}), flush=True)
 
 
 if __name__ == "__main__":

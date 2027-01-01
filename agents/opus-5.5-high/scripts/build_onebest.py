@@ -2,6 +2,8 @@
 """build-oneturn, part two: the strings of ONE generator with three families, one by one (report build-oneturn.md; needs local/six_E6E6E6A2A2_*.pkl of build_oneturn.py six)
 
 data OUT             : the list as a file, with V and the boxes of the families; read back with V / 36
+every                : the law in every state of every string, and planes of Q, u, e, twins and first-order tops in those without right-handed force
+planes NUMBER ...    : box and plane of every family, first-order products of Q and u; forces with free masses
 law NUMBER ...       : fraction of charge against the turn of the planes, state by state
 list                 : contents that differ, with pairs, first-order tops, breaker, scalars of the odd sectors, half charges
 """
@@ -190,5 +192,88 @@ def law(*num):
             print("   ", n, q)
 
 
+def planes(*num):
+    """where every Q, u, d, L, e is born: box, plane (box 0: the plane whose label differs; box 2, 4: labels of E6), net contents for the forces, first-order tops"""
+    from build_nofall import miss
+    L = load()
+    for i in map(int, num):
+        o = Our(L[i])
+        p, sec = o.p, o.s.out["f"][2][:, 0]
+        print("string", i, "+".join(sorted(f"{a}@{c}" for a, _, c in o.s.G)))
+        for k in KIND:
+            for g in ("", "~"):
+                v = p.F[g + k]
+                if len(v):
+                    print("   ", g + k, dict(C((int(sec[j]), tuple(int(z) for z in p.fr[j][6:])) for j in v)))
+        print("   ", "H_u", dict(C((int(o.s.out["s"][2][j, 0]), tuple(int(z) for z in p.br[j][6:])) for j in p.B["H_u"])))
+        for a, b, h in p.tops()[2]:
+            print("    product", "Q", p.fr[a][6:].tolist(), "u", p.fr[b][6:].tolist(), "H_u", h, p.br[h][6:].tolist(), "boxes", int(sec[a]), int(sec[b]), "| overlap Q.Q'", [round(float(p.f[a] @ p.f[z]), 2) for z in p.F["Q"]])
+        # contents under the three forces, half charges included
+        a, b, x, c = p.S
+        col = (2 * a + b) / 3, (a + 2 * b) / 3
+        y = x - (x @ a) * col[0] - (x @ b) * col[1] - (x @ c) * c / 2
+        l = np.round(p.f @ np.array([a, b, c]).T).astype(int)
+        d = {(0, 0): 1, (1, 0): 3, (0, 1): -3, (1, 1): 8, (2, 0): 6, (0, 2): -6}
+        n = C((d[tuple(v[:2].tolist())], int(v[2]) + 1, round(6 * float(q @ y)) + 0, bool(np.abs(o.H @ q).max() > 1e-6)) for v, q in zip(l, p.f, strict=True) if (v >= 0).all())
+        pairs = {True: C(), False: C()}
+        left = C()
+        for (e, w, q, h), v in n.items():
+            k = (-e if abs(e) in (3, 6) else e, w, -q, h)
+            left[e, w, q, h] = v - n[k] if k != (e, w, q, h) else 0
+            if k >= (e, w, q, h):
+                pairs[h][abs(e), w, abs(q)] += min(v, n.get(k, 0)) / (1 if k != (e, w, q, h) else 2)
+        print("    k_Y", round(2 * float(y @ y), 4), "net (colour, weak, 6Y, feels the lock)", {k: v for k, v in left.items() if v > 0})
+        print("    pairs without the lock", dict(pairs[False]), "with it", dict(pairs[True]))
+        print("    forces, miss, 1 / alpha, pairs at work: without the lock", miss(pairs[False]), "| all", miss(pairs[False] + pairs[True]))
+
+
+def every():
+    D, c, n = pickle.load(open("local/onebest.pkl", "rb")), C(), C()
+    for i, z in enumerate(load()):
+        o = Our(z)
+        x = np.array(z[4][2])
+        for kind in ("f", "s", "v"):
+            P, _, S = o.s.out[kind]
+            odd = np.round(2 * P @ x).astype(int) % 2
+            n["states"] += len(P)
+            n["fraction of charge different from the turn"] += int((odd != S[:, 0] % 2).sum())
+        if i % 9 == 0:
+            n["strings with an anomaly (every ninth looked at)"] += T.B.anomaly(T.Box(-o.p.f))[0] > 1e-4
+        if not (D[i]["lock"] and D[i]["breaker"][1] == 8):
+            continue
+        p = o.p
+        pl = {k: sorted(int(np.argmax(p.fr[j][6:] * np.sign(p.fr[j][6:].prod()))) + 1 for j in p.F[k]) for k in "Que"}
+        q = {int(np.argmax(p.fr[j][6:] * np.sign(p.fr[j][6:].prod()))) + 1: j for j in p.F["Q"]}
+        top = p.tops()[2]
+        c["planes", str(pl), "Q1 and Q2 same charges", bool(np.abs(p.f[q[1]] - p.f[q[2]]).max() < 1e-6), "products (plane of Q, of u, of H)", str(sorted((int(np.argmax(p.fr[a][6:] * np.sign(p.fr[a][6:].prod()))) + 1, int(np.argmax(p.fr[b][6:] * np.sign(p.fr[b][6:].prod()))) + 1, int(np.argmax(np.abs(p.br[h][6:]))) + 1) for a, b, h in top))] += 1
+        c["odd scalars that feel colour", D[i]["odd_coloured"], "weak", D[i]["odd_weak"], "half charges with colour", D[i]["half_coloured"], "weak", D[i]["half_weak"], "pairs", str(D[i]["pairs"])] += 1
+    for a, b in [*n.items(), *c.items()]:
+        print("   ", b, a)
+
+
+def chance(seconds="45"):
+    """tachyon and lock on random strings with a place k = 3, whatever their families"""
+    tl, hit = pickle.load(open("local/squares_E6E6E6A2A2_0.pkl", "rb"))
+    rng, n, t0 = np.random.default_rng(7), C(), time.time()
+    while time.time() - t0 < float(seconds):
+        i, w, _ = hit[rng.integers(len(hit))]
+        u = [tl[ty][z][0] for ty, z in zip(T.TYPES, i, strict=True)]
+        vb = []
+        for ty, x in zip(T.TYPES, u, strict=True):
+            s = T.E.comp(ty)[1]
+            vb.append(rng.integers(0, 2, len(s)) @ s / 2 - x)
+        if not T.whole(3 * sum(x @ x for x in vb)):
+            continue
+        s = T.Turn(vb=vb).centre()
+        S = next((S for k, S in s.places().items() if k[5] == 3 and k[0] == w - 1), None)
+        if S is None:
+            continue
+        f = T.nets(s.fermions((0, 2, 4))[0], S)
+        three, ok = len(set(f)) == 1 and abs(f[0]) == 3, s.tachyon() is None
+        n["random with a place", "three" if three else "other", "no tachyon" if ok else "tachyon"] += 1
+        n["lock", bool(s.lock(S[2]))] += 1
+    print(sorted(n.items(), key=str))
+
+
 if __name__ == "__main__":
-    {"list": table, "data": data, "law": law}[sys.argv[1]](*sys.argv[2:])
+    {"list": table, "data": data, "law": law, "every": every, "chance": chance, "planes": planes}[sys.argv[1]](*sys.argv[2:])

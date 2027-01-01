@@ -14049,3 +14049,82 @@ def test_r18554_r18671_integration_124() -> None:
     assert abs((-0.1366 - 0.0100) / 2 + 0.0733) < 1e-4
     # R18628: each SU(2) added to the charge raises k_Y by one
     assert [round(1 / (1 + 5 / 3 + n), 3) for n in range(4)] == [0.375, 0.273, 0.214, 0.176]
+
+
+def test_r18605_r18741_integration_125() -> None:
+    """Integration 125: exact order of the eight strings, crossed families, N34, 15:2."""
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    text = {
+        name: (data / f"build_{name}.txt").read_text(encoding="utf-8")
+        for name in "exact24 vac24 free70 vac34 fallen".split()
+    }
+
+    # R18605, R18606: the group that wins is never the neutral one, by more than 0.002
+    first = {}
+    for n, kind, value in re.findall(
+        r"^(\d+) exact (anything|neutral) +value (-[\d.]+) bound", text["exact24"], re.M
+    ):
+        first[int(n), kind] = float(value)
+    names = {n for n, _ in first}
+    assert names == {0, 5, 6, 8, 24, 26, 30, 34}
+    gap = {n: first[n, "neutral"] - first[n, "anything"] for n in names}
+    assert min(gap.values()) > 0.0027 and gap[24] < 0.0028 and max(gap, key=gap.get) == 5
+    grids = re.findall(r"^24 .*? gap (0[\d.]+) \|", text["exact24"], re.M)
+    assert len(grids) == 6 and all(0.0024 < float(x) < 0.0031 for x in grids)
+    # R18608: string 8, both hands, all charges whole
+    eight = text["exact24"].split("## string 8")[1].split("# in\n")[1].split("# exact")[0]
+    assert sorted(re.findall(r"net \(3,2\) (-?\d+) .*? k_Y ([\d.]+)", eight)) == [
+        ("-3", "1.6667"),
+        ("3", "1.6667"),
+    ]
+    assert "fermions 456 | charge + or - colour third is whole: [456," in eight
+    assert "scalars 676 | charge + or - colour third is whole: [676," in eight
+
+    # R18666: (H_u, H_d) and (~d, d) in equal numbers, and three H_d more than H_u
+    for n, up, down in ((24, 8, 11), (34, 6, 9), (8, 5, 8)):
+        assert f"{n} ALL EQUAL" in text["vac24"]
+        assert f"~d=H_u {up}/{up}/{up}; d=H_d {down}/{down}/{down}" in text["vac24"]
+        assert down - up == 3
+
+    # R18694: boxes of a product of three add up to 0 or 12
+    boxes = {
+        (a, b, c)
+        for a in (0, 2, 4, 6)
+        for b in (0, 2, 4, 6)
+        for c in (0, 2, 4, 6)
+        if a <= b <= c and (a + b + c) % 12 == 0
+    }
+    assert boxes == {(0, 0, 0), (0, 6, 6), (2, 4, 6), (4, 4, 4)}
+    assert [6 * x % 12 for x in (1, 7, 4)] == [6, 6, 0]
+    # R18693: the fields of string 70 that feel X all have the same sign
+    signs = re.search(r"=== six\n.*?neutral chiral \[(.*?)\]\n", text["free70"], re.S)
+    assert signs is not None and signs[1] == "(0.0, 107), (2.0, 6)"
+    # R18697: N34 has three pairs of twins, N24 one
+    pairs = text["free70"].split("=== p34")[1].split("=== p30")[0]
+    assert pairs.count("[(0, 6, 'box 4', 'box 2'), (4, 8, ") == 2
+    assert "[(0, 1, 'box 6', 'box 6')]" in text["free70"]
+
+    # R18712: best that any readjustment of the U(1)s does for each twin, in units of 1 / 48 pi^2
+    best = dict(
+        re.findall(r"^     only (\w+) \| best worst mass\^2 (-?[\d.]+)", text["vac34"], re.M)
+    )
+    assert best["e2"] == "-11.1" and float(best["u1"]) > 0 and min(map(float, best.values())) < -11
+    assert abs(-11.1 / (48 * 3.14159265**2) + 0.0234) < 1e-4
+    # R18740, last case by hand: two Q and two d pairs, shares x and y of 2 x 1 unit of b
+    a1, a2, a3, unit = 35.65, 47.63, 48.38, 5.32
+    q, d = 0.72, 0.83
+    b = (2 * (2 / 15 * q + 4 / 15 * d), 2 * 2 * q, 2 * (4 / 3 * q + 2 / 3 * d))
+    ends = [a - unit * x for a, x in zip((a1, a2, a3), b, strict=True)]
+    assert max(ends) - min(ends) < 0.2 and abs(sum(ends) / 3 - 32.3) < 0.2
+
+    # R18700, R18701: the Higgs does not feel the fall and the breakers go up
+    rows = re.findall(
+        r"at ([\d.]+) \{'Higgs': \{-0\.1018: .*?'breaker, other': \{([\d.]+):",
+        text["fallen"].split("=== freeze")[1].split("STRING")[0],
+    )
+    assert [float(x) for x, _ in rows] == [0.0, 0.05, 0.1, 0.2, 0.4]
+    rise = [float(y) for _, y in rows]
+    assert rise == sorted(rise) and rise[0] == 0.0144

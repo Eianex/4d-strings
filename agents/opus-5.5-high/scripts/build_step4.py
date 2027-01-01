@@ -8,6 +8,7 @@ states       : D = 0 with S on, breakers, no force left over
 balance      : can S be on with D = 0, for every pair with a top alone
 balanced K N : the same without asking anything of the families, and the powers of S^4 of the three up quarks
 full         : the same with the charges of the right side
+forces       : how far the three forces are from meeting in those sets
 chance SEED  : the same count with the charges of the fermions shuffled
 """
 import itertools
@@ -23,6 +24,7 @@ import numpy as np
 p, g = N.p, N.g
 KIN = N.SETS
 AR = g.all[4]
+DIR = "local/nine/step4_" + ("" if N.Z.K0 == 9 else f"{N.Z.K0}_")
 
 
 def rules():
@@ -32,7 +34,7 @@ def rules():
     Q = f(A) @ K.T % 3; qs = (f(p.b[N.Js]) @ K.T).sum(0) % 3
     al, _ = p.neutral(); z = np.abs(p.b[al] @ g.all.T).max(1) > 1e-6
     print("independent charges", len(K), "rules", (3**len(K) - 1) // 2, "charge of S^4", qs, "neutral scalars", (~z).sum(), "breakers", al[z])
-    pickle.dump((Q[:len(p.f)], Q[len(p.f):], qs, al[~z], al[z]), open("local/nine/step4_rules.pkl", "wb"))
+    pickle.dump((Q[:len(p.f)], Q[len(p.f):], qs, al[~z], al[z]), open(DIR + "rules.pkl", "wb"))
 
 
 def parts(qf):
@@ -62,7 +64,7 @@ def good_B(z, c, h, br):
 
 
 def pairs(seed="", clock="100", show=True):
-    Qf, Qb, qs, on0, ch = pickle.load(open("local/nine/step4_rules.pkl", "rb"))
+    Qf, Qb, qs, on0, ch = pickle.load(open(DIR + "rules.pkl", "rb"))
     r, t0 = len(qs), time()
     T = np.array([(i, j, h) for i, j, h in U.TERMS])
     if seed:                                                               # the charges of the families are dealt again inside each kind
@@ -107,7 +109,7 @@ def pairs(seed="", clock="100", show=True):
         print("rules B", dict(n)); print("pairs", dict(tot))
         print("different pairs by powers of S^4 of the two other F and F^c:", Counter(x[2:] for x in {(tuple(o[0].tolist()), tuple(o[1].tolist()), o[3], o[4]) for o in out}).most_common(40), round(time() - t0), "s")
         if not seed:
-            pickle.dump(out, open("local/nine/step4_pairs.pkl", "wb"))
+            pickle.dump(out, open(DIR + "pairs.pkl", "wb"))
     return tot, out
 
 
@@ -138,10 +140,10 @@ BASE = np.vstack([p.S, g.H])
 
 def states(clock="100"):
     """balanced pairs with one up quark of size 1: all the fields that can be on with D = 0 and S, breakers with their mirror, no force left over, the ups again; to local/nine/step4_sets.pkl"""
-    _, _, _, _, ch = pickle.load(open("local/nine/step4_rules.pkl", "rb"))
+    _, _, _, _, ch = pickle.load(open(DIR + "rules.pkl", "rb"))
     n, t0, keep, seen = Counter(), time(), {}, {}
     for k in range(3):
-        for on, c, a, h, lv, w in pickle.load(open(f"local/nine/step4_bal_{k}.pkl", "rb")):
+        for on, c, a, h, lv, w in pickle.load(open(DIR + f"bal_{k}.pkl", "rb")):
             n["with Higgs"] += 1
             if lv[0] or not lv[1] or lv[2] == 99:
                 continue
@@ -163,12 +165,12 @@ def states(clock="100"):
                 n["3 only our forces"] += 1
                 keep.setdefault((tuple(v[0][0].tolist()), tuple(v[0][1].tolist())), []).append((h, lv, w, c, a))
     print(dict(n), round(time() - t0), "s | different sets", len(keep), Counter(len(k[0]) for k in keep).most_common(10), Counter(x[1:3] for v in keep.values() for x in v).most_common(12))
-    pickle.dump(keep, open("local/nine/step4_sets.pkl", "wb"))
+    pickle.dump(keep, open(DIR + "sets.pkl", "wb"))
 
 
 def full():
     """the sets of states with all the charges, those of the right side included: nine masses and three light neutrinos when S^4 counts as neutral; powers of S^4 of the three ups; S6 and doublets left over; to local/nine/step4_full.pkl"""
-    sets, n, out, t0, one = pickle.load(open("local/nine/step4_sets.pkl", "rb")), Counter(), [], time(), N.Charges
+    sets, n, out, t0, one = pickle.load(open(DIR + "sets.pkl", "rb")), Counter(), [], time(), N.Charges
     rg, E = np.random.default_rng(3), .01
     for (on, br) in sets:
         n["sets"] += 1
@@ -199,14 +201,32 @@ def full():
             n["with neutrinos" if H3 else "without", tuple(int(round(x)) for x in lv)] += 1
             out.append((on, br, int(h), lv, bool(H3), dd))
     print({k: v for k, v in n.items() if not isinstance(k, tuple)}, round(time() - t0), "s"); [print("  ", k, v) for k, v in n.most_common() if isinstance(k, tuple)]
-    pickle.dump(out, open("local/nine/step4_full.pkl", "wb"))
+    pickle.dump(out, open(DIR + "full.pkl", "wb"))
+
+
+def forces(most="100", clock="100"):
+    """how far the three forces are from meeting in the sets of full (nine masses with S^4), all the fields at 0.45 and S = 0.35 (0.1 second); S8=2 in the environment"""
+    import build_n30 as M
+    rows, t0, seen = [], time(), {}
+    for on, br, h, lv, nu, _dd in pickle.load(open(DIR + "full.pkl", "rb")):
+        seen.setdefault((on, br), []).append((h, lv, nu))
+    for (on, br), v in sorted(seen.items(), key=lambda y: (not y[1][0][2], len(y[0][0])))[:int(most)]:
+        if time() - t0 > float(clock):
+            print("stopped at", len(rows)); break
+        M.Values.size = {i: .45 for i in on}
+        pickle.dump((on, br, (1, 0)), open(DIR + "tmp.pkl", "wb"))
+        P = U.Point(DIR + "tmp.pkl"); f = [P.forces(M.E1, s_) for s_ in (.35, .1)]
+        rows.append((min(float(x[0]) for x in f), len(on), any(x[1][0] < .4 and x[1][1] >= .6 for x in v), v[0][2], on, br))
+    rows.sort(key=lambda r: r[0]); a = [round(r[0], 2) for r in rows]
+    print("sets", len(rows), "least miss", a[:12], "median", a[len(a) // 2], "| with one heavy up", [round(r[0], 2) for r in rows if r[2] and r[3]][:12], round(time() - t0), "s")
+    pickle.dump(rows, open(DIR + "forces.pkl", "wb"))
 
 
 def balance(clock="100"):
     """every pair that leaves a top alone, whatever the powers of S^4 of the other two families: can the fields neutral under both rules balance the D terms of S? how many heavy up quarks without S^4; to local/nine/step4_balance.pkl"""
     from scipy.optimize import nnls
-    out = pickle.load(open("local/nine/step4_pairs.pkl", "rb"))
-    Qf, Qb, _qs, on0, ch = pickle.load(open("local/nine/step4_rules.pkl", "rb"))
+    out = pickle.load(open(DIR + "pairs.pkl", "rb"))
+    Qf, Qb, _qs, on0, ch = pickle.load(open(DIR + "rules.pkl", "rb"))
     S4, V, q0, t0, n, good, seen = p.b[N.Js].sum(0), p.b[on0], Qb[on0], time(), Counter(), [], {}
     z, B = parts(Qf), {}
     done = set()
@@ -235,7 +255,7 @@ def balance(clock="100"):
     print({k: v for k, v in n.items() if not isinstance(k, tuple)}, round(time() - t0), "s", "B rules", len(B), "with S balanced", sum(B.values()))
     for k, v in sorted((k, v) for k, v in n.items() if isinstance(k, tuple) and k[0] != "pairs"):
         print("  ", k[1:], v, "of", n["pairs", k[1], k[2]])
-    pickle.dump(good, open("local/nine/step4_balance.pkl", "wb"))
+    pickle.dump(good, open(DIR + "balance.pkl", "wb"))
 
 
 def levels(z, c, a, q):
@@ -254,7 +274,7 @@ def levels(z, c, a, q):
 def balanced(part="0", of="1", clock="100"):
     """all the pairs (rule B that passes, any rule A) where the D terms of S balance with fields neutral under both: powers of S^4 of the three up quarks with each Higgs of the top that B leaves neutral; to local/nine/step4_bal_PART.pkl"""
     from scipy.optimize import nnls
-    Qf, Qb, qs, on0, ch = pickle.load(open("local/nine/step4_rules.pkl", "rb"))
+    Qf, Qb, qs, on0, ch = pickle.load(open(DIR + "rules.pkl", "rb"))
     S4, V, q0, t0, n, good, seen = p.b[N.Js].sum(0), p.b[on0], Qb[on0], time(), Counter(), [], {}
     z = parts_signed(Qf)
     w0 = parts(Qf)
@@ -285,7 +305,7 @@ def balanced(part="0", of="1", clock="100"):
                         done.add(j); lv = levels(z, c, a[k], q); n["powers", lv] += 1
                         good.append((on0[on], c, a[k], h, lv, w))
     print({k: v for k, v in n.items() if not isinstance(k, tuple)}, round(time() - t0), "s"); print("   powers of S^4 of top, charm, up (99 never):", Counter({k[1]: v for k, v in n.items() if isinstance(k, tuple)}).most_common(30))
-    pickle.dump(good, open(f"local/nine/step4_bal_{part}.pkl", "wb"))
+    pickle.dump(good, open(DIR + f"bal_{part}.pkl", "wb"))
 
 
 def parts_signed(Qf):

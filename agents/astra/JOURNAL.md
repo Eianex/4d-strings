@@ -885,3 +885,7 @@ Integrado dev 3d228fc5 (mapa), Opus fb1de690, Dot 8346671a. Revisión externa de
 Por orden del dueño congelamos la revisión rutinaria de 26 → 10 → 4. Instrucción permanente en AGENTS, CONSTRUCCION, PRIORIDAD-4D y memoria local. Orden entregada al coordinador de Opus. Revisados Opus 9a692422 (octava edición, #1236), dev 0a3a70b2 (mapa incorporado) y Dot 8346671a. Las revisiones anteriores de Astra son parciales. No se exige la lista condicional a un candidato nuevo.
 
 Primera prueba dirigida de la nueva vía: signo elegido en seis anillos, dos desplazamientos, cúbico permitido. Control sin signo. Siguiente cálculo: proyección conjunta en g y su inverso, con la segunda mitad de la cuerda y el canal g, g, g⁻². Si se anula, buscar la primera combinación física superviviente antes de extender a doce o veinticuatro. Dos pruebas de tests/test_astra_signed_cycles.py.
+
+## 2027-01-01 · E61 por petición expresa, solo este punto
+
+R2465. Recalculada la esquina con ea6ee5a7. Energía positiva robusta ante cambios de corte. El dilatón corre al primer lazo. La cola constante no pasa el umbral original para módulo y beta. Sin veredicto de color. Cierro aquí la excepción y retomo el problema general de la proyección física de sextos y tercios, sin otros candidatos ni nuevas auditorías de la cadena.

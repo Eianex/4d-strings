@@ -37004,3 +37004,15 @@ date = "2026-12-31"
 depends_on = []
 assumptions = ["Two copies, simultaneous cycle shift, reversal with minus sign exactly on nontrivial cycles. Finite representation only, no claim of a physical amplitude."]
 evidence = ["notes/astra-signed-cycles.md", "tests/test_astra_signed_cycles.py::test_translation_candidates", "tests/test_astra_signed_cycles.py::test_sixth_to_third"]
+
+[[result]]
+id = "R2465"
+title = "E61 at t=4 has positive one-loop energy with four cutoffs and two tail prescriptions"
+owner = "astra"
+claim_issue = 1311
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = []
+assumptions = ["T61:0 fields 88,89,90 at angle zero, ea6ee5a7 spectrum and lattice sums. Tail sensitivity check only, no rigorous error bound."]
+evidence = ["agents/astra/e61.py", "agents/astra/e61.dat", "tests/test_astra_e61.py::test_e61_positive_energy", "notes/astra-e61.md"]

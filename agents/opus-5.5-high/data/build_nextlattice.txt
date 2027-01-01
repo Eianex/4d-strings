@@ -1,0 +1,185 @@
+build_nextlattice.py on D10 x E7 x A5: outputs, 1 January 2027
+labels z = (number of the D10, E7 and A5 part of V); masses in units of the counting rule; (a, b, c) boxes of the three fields
+searches with Y inside U(1)s only, k_Y <= 5/3
+
+== ways out by block (E7, D6, D7)
+E7 {'shifts': 1019, 'colour and weak in the block': 881, 'larger force without it': 630, 'larger force WITH a way out in box 0': 183, 'already alone': 68}
+   forces kept of those with a way out: [('A1+D3', 38), ('A4', 30), ('A2+D3', 26), ('A2+A2', 22), ('A1+A4', 18), ('A1+A1+A2', 18), ('A5', 14), ('A1+A1+D3', 8), ('D5', 6), ('A6', 2), ('D3+D3', 1)]
+D6 {'shifts': 3906, 'colour and weak in the block': 1643, 'larger force without it': 843, 'already alone': 800}
+   forces kept of those with a way out: []
+D7 {'shifts': 6798, 'colour and weak in the block': 4809, 'larger force without it': 3589, 'already alone': 1220}
+   forces kept of those with a way out: []
+
+== count by class, level and boxes
+E7 shifts 127 of 127 {'class and level': 73831066, 'no tachyon in the boxes 1, 5, 7, 11': 72777} 144 s
+
+== last boxes: tachyon, gravitino, net three
+done 72777 of 72777 584 s clean 11207 [('survivors', 72777), (('clean: net three in the E7 block', False), 10244), (('clean: net three in the E7 block', True), 963), (('no tachyon, gravitini', 0), 11207), (('no tachyon, gravitini', 1), 7085), (('tachyon in', 3), 54485)]
+
+== reading of the 176 spectra, clock 4 s
+6 (17751, 28, 4449) 16 s {('SU5 x SU2', 'way out'): 3, ('SU5 x SU2', 'no Y'): 1, ('SU5', 'way out'): 1, ('SU5', 'Y'): 1, ('SU5 x SU2', 'Y'): 2} answers 3  OUT
+17 (17822, 112, 736) 32 s {('SU3 x SU2', 'way out'): 1, ('SU3 x SU2', 'Y'): 1} answers 5  OUT
+18 (18036, 112, 736) 32 s {('SU3 x SU2', 'way out'): 1, ('SU3 x SU2', 'Y'): 1} answers 2  OUT
+108 (17840, 501, 2759) 204 s {('SU3 x SU2', 'way out'): 1, ('SU3 x SU2', 'Y'): 1} answers 1  OUT
+111 (24399, 501, 2744) 213 s {('SU3 x SU2', 'way out'): 1, ('SU3 x SU2', 'Y'): 1} answers 1  OUT
+113 (24392, 501, 102) 217 s {('SU3 x SU2', 'way out'): 1, ('SU3 x SU2', 'Y'): 1} answers 1  OUT
+115 (18048, 501, 142) 220 s {('SU3 x SU2', 'way out'): 1, ('SU3 x SU2', 'Y'): 1} answers 1  OUT
+147 (24401, 683, 736) 286 s {('SU3 x SU2', 'way out'): 1, ('SU3 x SU2', 'Y'): 1} answers 7  OUT
+172 (26368, 924, 2397) 306 s {('SU3 x SU2', 'way out'): 2, ('SU3 x SU2', 'Y'): 2, ('SU3 x SU3', 'way out'): 2, ('SU3 x SU3', 'Y'): 2} answers 8 cut OUT
+173 (24440, 924, 2581) 306 s {('SU3 x SU3', 'way out'): 2, ('SU3 x SU3', 'Y'): 2} answers 6  OUT
+174 (18191, 924, 2552) 307 s {('SU3 x SU3', 'way out'): 2, ('SU3 x SU3', 'Y'): 2} answers 6  OUT
+175 (172, 949, 3732) 307 s {('SU3 x SU2', 'way out'): 1, ('SU3 x SU2', 'Y'): 1} answers 2  OUT
+spectra 176 done 176 308 s
+
+== the 34 cut by the clock, again with 20 s
+(15504, 20, 196) 10 s answers 2 closed
+(3369, 110, 320) 21 s answers 0 closed
+(26365, 141, 2372) 56 s answers 7 closed
+(552, 151, 2368) 61 s answers 0 closed
+(24399, 151, 2759) 69 s answers 0 closed
+(194, 151, 2372) 89 s answers 0 still cut
+(26417, 151, 2744) 94 s answers 1 closed
+(11215, 154, 3787) 114 s answers 0 still cut
+(13014, 154, 3787) 134 s answers 0 still cut
+(13110, 154, 3732) 143 s answers 0 closed
+(13351, 154, 3787) 163 s answers 0 still cut
+(15637, 154, 972) 182 s answers 2 closed
+(16563, 154, 972) 203 s answers 2 closed
+(16600, 154, 3712) 224 s answers 2 closed
+(13960, 154, 209) 249 s answers 0 closed
+(17403, 154, 209) 276 s answers 0 closed
+(5417, 154, 2274) 285 s answers 4 closed
+(5417, 154, 2372) 299 s answers 0 closed
+(24404, 260, 2285) 313 s answers 6 closed
+(24397, 282, 2880) 324 s answers 0 closed
+(18144, 483, 3787) 340 s answers 6 closed
+(24404, 501, 2298) 353 s answers 0 closed
+(18180, 501, 2261) 370 s answers 13 closed
+(26919, 501, 2744) 377 s answers 5 closed
+(21324, 573, 320) 383 s answers 0 closed
+(18053, 573, 2368) 395 s answers 11 closed
+(874, 573, 2372) 415 s answers 0 still cut
+(17854, 573, 2372) 425 s answers 6 closed
+(23661, 573, 2372) 435 s answers 2 closed
+(10000, 683, 3732) 444 s answers 3 closed
+(4803, 683, 932) 450 s answers 0 closed
+(776, 683, 2401) 456 s answers 0 closed
+(18031, 713, 3787) 476 s answers 0 still cut
+(26368, 924, 2397) 485 s answers 8 closed OUT
+cut before 34 cut now 6
+
+== strings that pass: first group, twins, products
+STRING (17751, 28, 4449) A1+A1+A1+A1+A1+A4+D6 | odd scalars, least -0.0563 | trace 61.968 | first group [-0.0341, -0.0341] fields 4 | bound with D = 0 only -0.0464 | fermions, scalars 442 672
+    SU5 x SU2 k_Y 1.667 lock ('SU2', 'SU2', 'SU2', 'SU2') | the first group is {'electric': 2, 'neutral': 2} | best neutral group [-0.0312, -0.0312] bound with D = 0 only -0.0464 | twins without trace (box, twins) {'Q': {'(8,)': 2, '(10,)': 2}, 'u': {'(0,)': 1, '(8,)': 2, '(10,)': 1}, 'd': {'(0,)': 1, '(1,)': 4, '(8,)': 2, '(10,)': 1}, 'L': {'(0,)': 1, '(1,)': 4, '(8,)': 3}, 'e': {'(0,)': 1, '(8,)': 2, '(10,)': 1}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(8, 8, 8): 2}), 'tau': Counter({(1, 10, 1): 4, (0, 0, 0): 1})} | Q with both top and bottom 0
+    SU5 x SU2 k_Y 1.667 lock ('SU2', 'SU2', 'SU2', 'SU2') | the first group is {'electric': 2, 'neutral': 2} | best neutral group [-0.0312, -0.0312] bound with D = 0 only -0.0464 | twins without trace (box, twins) {'Q': {'(8,)': 2, '(10,)': 2}, 'u': {'(0,)': 1, '(8,)': 2, '(10,)': 1}, 'd': {'(0,)': 1, '(1,)': 4, '(8,)': 2, '(10,)': 1}, 'L': {'(0,)': 1, '(1,)': 4, '(8,)': 3}, 'e': {'(0,)': 1, '(8,)': 2, '(10,)': 1}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(8, 8, 8): 2}), 'tau': Counter({(1, 10, 1): 4, (0, 0, 0): 1})} | Q with both top and bottom 0
+STRING (17822, 112, 736) A1+A1+A1+A1+A2+D3+D4 | odd scalars, least 0.0028 | trace 67.882 | first group [-0.0169, -0.0169] fields 2 | bound with D = 0 only -0.0184 | fermions, scalars 378 576
+    SU3 x SU2 k_Y 1.667 lock ('SU4',) | the first group is {'colour': 2} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {"(0, ('e', (-12.0)), ('u', (-4.0)))": 1, "(0, ('e', (-14.7)), ('u', (1.3)))": 1, "(8, ('e', (-11.3)), ('u', (-3.3)))": 2}, 'u': {"(0, ('Q', (6.7)))": 1, "(8, ('Q', (3.3)))": 2}, 'd': {"(0, ('L', (-13.3)))": 1, "(0, ('L', (3.3)))": 2, "(8, ('L', (-0.0)))": 2, "(8, ('L', (4.7)))": 1, "(8, ('L', (0.7)))": 2, "(10, ('L', (-4.0)))": 4}, 'L': {"(0, ('d', (8.0)))": 1, "(6, ('d', (6.7)))": 1, "(6, ('d', (-8.0)))": 1, "(8, ('d', (0.7)))": 1, "(10, ('d', (4.0)))": 4}, 'e': {"(0, ('Q', (6.7)))": 1, "(8, ('Q', (3.3)))": 2}}
+        products by boxes {'top': Counter({(0, 0, 0): 1}), 'bottom': Counter({(0, 0, 0): 2}), 'tau': Counter({(0, 0, 0): 1})} | Q with both top and bottom 0
+STRING (18036, 112, 736) A1+A1+A1+A2+D3+D3 | odd scalars, least 0.0296 | trace 53.666 | first group [-0.0182, -0.0182] fields 14 | bound with D = 0 only -0.0281 | fermions, scalars 354 540
+    SU3 x SU2 k_Y 1.667 lock ('SU2', 'SU2', 'SU4') | the first group is {'neutral': 4, 'colour': 2, 'weak': 6, 'electric': 2} | best neutral group [-0.0065, -0.0065] bound with D = 0 only -0.0072 | twins without trace (box, twins) {'Q': {'(0,)': 3, '(8,)': 2}, 'u': {'(0,)': 1, '(6,)': 1, '(8,)': 2}, 'd': {'(0,)': 3, '(6,)': 1, '(8,)': 2, '(10,)': 2}, 'L': {'(0,)': 1, '(6,)': 1, '(8,)': 4, '(10,)': 1}, 'e': {'(0,)': 1, '(6,)': 1, '(8,)': 2}}
+        products by boxes {'top': Counter({(0, 0, 0): 2, (0, 6, 6): 2, (0, 8, 4): 2, (8, 6, 10): 2}), 'bottom': Counter({(0, 0, 0): 4, (0, 6, 6): 2, (0, 8, 4): 2, (0, 10, 2): 2, (8, 10, 6): 2}), 'tau': Counter({(8, 8, 8): 4, (6, 0, 6): 1, (6, 6, 0): 1, (8, 6, 10): 1, (10, 6, 8): 1, (10, 8, 6): 1})} | Q with both top and bottom 5
+STRING (17840, 501, 2759) A1+A1+A2+D3+D3 | odd scalars, least 0.0218 | trace 41.569 | first group [-0.0189, -0.0189] fields 7 | bound with D = 0 only -0.0194 | fermions, scalars 344 524
+    SU3 x SU2 k_Y 1.667 lock ('SU4', 'SU4') | the first group is {'electric': 3, 'neutral': 2, 'weak': 2} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {"(0, ('e', (-19.3)), ('u', (-3.3)))": 1, "(0, ('e', (-6.0)), ('u', (-6.0)))": 1, "(6, ('e', (0.0)), ('u', (-8.0)))": 1, "(8, ('e', (-19.3)), ('u', (-3.3)))": 1}, 'u': {"(0, ('Q', (11.3)))": 1, "(0, ('Q', (2.0)))": 1, "(8, ('Q', (11.3)))": 1}, 'd': {"(8, ('L', (-0.7)))": 4, "(8, ('L', (-4.0)))": 2, "(8, ('L', (-7.3)))": 2, "(10, ('L', (-4.0)))": 2}, 'L': {"(8, ('d', (-0.7)))": 2, "(8, ('d', (8.7)))": 4}, 'e': {"(0, ('Q', (11.3)))": 1, "(0, ('Q', (2.0)))": 1, "(8, ('Q', (11.3)))": 1}}
+        products by boxes {'top': Counter({(0, 0, 0): 2, (6, 0, 6): 1}), 'bottom': Counter({(6, 8, 10): 2, (6, 10, 8): 2}), 'tau': Counter()} | Q with both top and bottom 1
+STRING (24399, 501, 2744) A1+A2+D3+D4 | odd scalars, least 0.0134 | trace 24.0 | first group [-0.0208, -0.0208] fields 8 | bound with D = 0 only -0.0229 | fermions, scalars 368 552
+    SU3 x SU2 k_Y 1.667 lock ('SU4',) | the first group is {'neutral': 2, 'electric': 2, 'weak': 4} | best neutral group [-0.0146, -0.0146] bound with D = 0 only -0.0146 | twins without trace (box, twins) {'Q': {"(0, ('e', (-16.7)), ('u', (-0.7)))": 1, "(0, ('e', (-4.0)), ('u', (-4.0)))": 1, "(8, ('e', (-16.7)), ('u', (-0.7)))": 1, "(8, ('e', (-4.0)), ('u', (-4.0)))": 2}, 'u': {"(0, ('Q', (8.7)))": 1, "(0, ('Q', (-0.0)))": 1, "(8, ('Q', (8.7)))": 1}, 'd': {"(6, ('L', (-4.0)))": 1, "(6, ('L', (-8.0)))": 1, "(8, ('L', (-0.7)))": 1, "(8, ('L', (-6.0)))": 3, "(8, ('L', (-3.3)))": 1, "(8, ('L', (2.0)))": 2, "(10, ('L', (-4.0)))": 2}, 'L': {"(6, ('d', (-0.0)))": 1, "(8, ('d', (3.3)))": 1, "(8, ('d', (2.0)))": 3, "(8, ('d', (0.7)))": 1, "(8, ('d', (-6.0)))": 2}, 'e': {"(0, ('Q', (8.7)))": 1, "(0, ('Q', (-0.0)))": 1, "(8, ('Q', (8.7)))": 1}}
+        products by boxes {'top': Counter({(0, 0, 0): 2}), 'bottom': Counter({(0, 6, 6): 2, (8, 8, 8): 2, (8, 6, 10): 2, (8, 10, 6): 2}), 'tau': Counter({(8, 8, 8): 2, (6, 0, 6): 1})} | Q with both top and bottom 1
+STRING (24392, 501, 102) A1+A2+A2+A2+D3+D4 | odd scalars, least 0.0007 | trace 58.788 | first group [-0.0229, -0.0229] fields 9 | bound with D = 0 only -0.0296 | fermions, scalars 440 676
+    SU3 x SU2 k_Y 1.667 lock ('SO8', 'SU4') | the first group is {'neutral': 5, 'electric': 2, 'weak': 2} | best neutral group [-0.0197, -0.0197] bound with D = 0 only -0.0197 | twins without trace (box, twins) {'Q': {"(0, ('e', (-14.7)), ('u', (-6.7)))": 1, "(0, ('e', (3.3)), ('u', (3.3)))": 1, "(6, ('e', (-4.0)), ('u', (-4.0)))": 1, "(10, ('e', (-7.3)), ('u', (-7.3)))": 1}, 'u': {"(0, ('Q', (5.3)))": 1, "(0, ('Q', (3.3)))": 1, "(10, ('Q', (-7.3)))": 1}, 'd': {"(8, ('L', (10.0)))": 6, "(8, ('L', (-13.3)))": 1, "(8, ('L', (4.0)))": 1, "(8, ('L', (-14.7)))": 1, "(10, ('L', (6.7)))": 1}, 'L': {"(8, ('d', (11.3)))": 6, "(8, ('d', (-5.3)))": 1, "(8, ('d', (4.0)))": 1}, 'e': {"(0, ('Q', (5.3)))": 1, "(0, ('Q', (3.3)))": 1, "(10, ('Q', (-7.3)))": 1}}
+        products by boxes {'top': Counter({(0, 0, 0): 2, (6, 0, 6): 1, (6, 10, 8): 1}), 'bottom': Counter({(6, 8, 10): 1, (6, 10, 8): 1}), 'tau': Counter()} | Q with both top and bottom 1
+STRING (18048, 501, 142) A1+A1+A1+A2+D3+D4 | odd scalars, least 0.012 | trace 39.192 | first group [-0.0186, -0.0186] fields 4 | bound with D = 0 only -0.0186 | fermions, scalars 384 580
+    SU3 x SU2 k_Y 1.667 lock ('SU4',) | the first group is {'electric': 1, 'weak': 2, 'neutral': 1} | best neutral group [-0.0155, -0.0155] bound with D = 0 only -0.0157 | twins without trace (box, twins) {'Q': {"(0, ('e', (-13.3)), ('u', (-5.3)))": 1, "(0, ('e', (-2.0)), ('u', (-2.0)))": 1, "(6, ('e', (-4.0)), ('u', (-4.0)))": 1, "(10, ('e', (-2.0)), ('u', (-2.0)))": 1}, 'u': {"(0, ('Q', (9.3)))": 1, "(0, ('Q', (-2.0)))": 1, "(10, ('Q', (-2.0)))": 1}, 'd': {"(8, ('L', (-2.7)))": 4, "(8, ('L', (-9.3)))": 2, "(8, ('L', (1.3)))": 1, "(8, ('L', (-5.3)))": 1, "(8, ('L', (-4.0)))": 1, "(10, ('L', (-4.0)))": 1}, 'L': {"(8, ('d', (5.3)))": 2, "(8, ('d', (6.7)))": 4, "(8, ('d', (9.3)))": 1, "(8, ('d', (-5.3)))": 1}, 'e': {"(0, ('Q', (9.3)))": 1, "(0, ('Q', (-2.0)))": 1, "(10, ('Q', (-2.0)))": 1}}
+        products by boxes {'top': Counter({(0, 0, 0): 2, (6, 0, 6): 1, (6, 10, 8): 1}), 'bottom': Counter({(6, 8, 10): 1, (6, 10, 8): 1}), 'tau': Counter()} | Q with both top and bottom 1
+STRING (24401, 683, 736) A1+A1+A1+A1+A2+D3+D4 | odd scalars, least 0.007 | trace 70.654 | first group [-0.0204, -0.0204] fields 6 | bound with D = 0 only -0.0253 | fermions, scalars 370 560
+    SU3 x SU2 k_Y 1.667 lock ('SU4',) | the first group is {'neutral': 1, 'weak': 4, 'electric': 1} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {"(0, ('e', (-24.0)), ('u', (8.0)))": 2, "(8, ('e', (-31.3)), ('u', (0.7)))": 1, "(10, ('e', (-14.7)), ('u', (1.3)))": 1}, 'u': {"(0, ('Q', (6.7)))": 2, "(8, ('Q', (8.7)))": 1}, 'd': {"(6, ('L', (0.7)))": 2, "(8, ('L', (-4.0)))": 4, "(8, ('L', (16.7)))": 1, "(10, ('L', (-0.0)))": 2, "(10, ('L', (3.3)))": 2}, 'L': {"(6, ('d', (-8.0)))": 1, "(8, ('d', (4.0)))": 4, "(8, ('d', (0.7)))": 1, "(8, ('d', (6.7)))": 1}, 'e': {"(0, ('Q', (6.7)))": 2, "(8, ('Q', (8.7)))": 1}}
+        products by boxes {'top': Counter({(0, 0, 0): 2}), 'bottom': Counter(), 'tau': Counter({(8, 8, 8): 1})} | Q with both top and bottom 0
+STRING (26368, 924, 2397) A1+A2+A2+D4+D4 | odd scalars, least 0.0369 | trace 0.0 | first group [-0.0169, -0.0169] fields 7 | bound with D = 0 only -0.0169 | fermions, scalars 352 484
+    SU3 x SU2 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'neutral': 4, 'colour': 3} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {'(10,)': 3}, 'u': {'(0,)': 1, '(8,)': 3}, 'd': {'(0,)': 6, '(6,)': 2, '(8,)': 6, '(10,)': 4}, 'L': {'(6,)': 3, '(10,)': 4}, 'e': {'(0,)': 1, '(8,)': 3}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(10, 0, 2): 6}), 'tau': Counter()} | Q with both top and bottom 0
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'weak': 2, 'colour': 3, 'neutral': 2} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {'(0,)': 2, '(8,)': 3, '(10,)': 2}, 'u': {'(0,)': 1, '(6,)': 1, '(10,)': 2}, 'd': {'(0,)': 2, '(6,)': 1, '(8,)': 5, '(10,)': 2}, 'L': {'(0,)': 1, '(6,)': 1, '(8,)': 3, '(10,)': 2}, 'e': {'(0,)': 1, '(6,)': 1, '(10,)': 2}}
+        products by boxes {'top': Counter({(8, 0, 4): 3, (0, 10, 2): 2, (10, 0, 2): 2, (0, 6, 6): 1, (0, 0, 0): 1}), 'bottom': Counter({(0, 8, 4): 2, (0, 10, 2): 2, (0, 0, 0): 1, (0, 6, 6): 1}), 'tau': Counter({(10, 0, 2): 2, (6, 0, 6): 1})} | Q with both top and bottom 1
+    SU3 x SU2 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'colour': 2, 'neutral': 5} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {'(10,)': 3}, 'u': {'(0,)': 1, '(8,)': 3}, 'd': {'(0,)': 6, '(6,)': 2, '(8,)': 6, '(10,)': 4}, 'L': {'(6,)': 3, '(10,)': 4}, 'e': {'(0,)': 1, '(8,)': 3}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(10, 0, 2): 6}), 'tau': Counter()} | Q with both top and bottom 0
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'colour': 2, 'neutral': 5} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {'(0,)': 2, '(8,)': 3, '(10,)': 2}, 'u': {'(0,)': 1, '(6,)': 1, '(10,)': 2}, 'd': {'(0,)': 2, '(6,)': 1, '(8,)': 5, '(10,)': 2}, 'L': {'(0,)': 1, '(6,)': 1, '(8,)': 3, '(10,)': 2}, 'e': {'(0,)': 1, '(6,)': 1, '(10,)': 2}}
+        products by boxes {'top': Counter({(8, 0, 4): 3, (0, 10, 2): 2, (10, 0, 2): 2, (0, 6, 6): 1, (0, 0, 0): 1}), 'bottom': Counter({(0, 8, 4): 2, (0, 10, 2): 2, (0, 0, 0): 1, (0, 6, 6): 1}), 'tau': Counter({(10, 0, 2): 2, (6, 0, 6): 1})} | Q with both top and bottom 1
+STRING (24440, 924, 2581) A2+A2+D4+D4 | odd scalars, least 0.0524 | trace 48.0 | first group [-0.0124, -0.0124] fields 13 | bound with D = 0 only -0.0253 | fermions, scalars 372 528
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'neutral': 6, 'colour': 3, 'electric': 4} | best neutral group [-0.0103, -0.0103] bound with D = 0 only -0.0253 | twins without trace (box, twins) {'Q': {'(0,)': 2, '(6,)': 1, '(8,)': 1, '(10,)': 2}, 'u': {'(0,)': 1, '(8,)': 2, '(10,)': 2}, 'd': {'(0,)': 2, '(6,)': 1, '(8,)': 4, '(10,)': 2}, 'L': {'(0,)': 1, '(6,)': 1, '(8,)': 4, '(10,)': 2}, 'e': {'(0,)': 1, '(8,)': 2, '(10,)': 2}}
+        products by boxes {'top': Counter({(0, 8, 4): 2, (0, 10, 2): 2, (10, 0, 2): 2, (0, 0, 0): 1, (6, 0, 6): 1, (8, 0, 4): 1}), 'bottom': Counter({(0, 8, 4): 3, (0, 10, 2): 2, (0, 0, 0): 1}), 'tau': Counter({(8, 0, 4): 3, (10, 0, 2): 2})} | Q with both top and bottom 1
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'neutral': 10, 'colour': 3} | best neutral group [-0.0121, -0.0121] bound with D = 0 only -0.0197 | twins without trace (box, twins) {'Q': {"(0, ('e', (-3.3)), ('u', (-3.3)))": 1, "(6, ('e', (-9.3)), ('u', (-9.3)))": 1, "(8, ('e', (-3.3)), ('u', (-3.3)))": 1, "(10, ('e', (-6.7)), ('u', (-6.7)))": 2}, 'u': {"(0, ('Q', (6.0)))": 1, "(6, ('Q', (2.7)))": 1, "(8, ('Q', (6.0)))": 1}, 'd': {'(0,)': 1, "(0, ('L', (-6.7)))": 1, "(8, ('L', (7.3)))": 2, "(8, ('L', (-2.0)))": 2, "(8, ('L', (-6.7)))": 1, "(10, ('L', (-0.7)))": 2, "(10, ('L', (-3.3)))": 2}, 'L': {"(8, ('d', (7.3)))": 2, "(8, ('d', (-2.0)))": 2, "(10, ('d', (-0.7)))": 2, "(10, ('d', (-3.3)))": 2}, 'e': {"(0, ('Q', (6.0)))": 1, "(6, ('Q', (2.7)))": 1, "(8, ('Q', (6.0)))": 1}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(10, 0, 2): 2, (0, 0, 0): 1, (6, 0, 6): 1, (8, 0, 4): 1}), 'tau': Counter()} | Q with both top and bottom 0
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'neutral': 7, 'weak': 2, 'electric': 4} | best neutral group [-0.0103, -0.0103] bound with D = 0 only -0.0253 | twins without trace (box, twins) {'Q': {'(0,)': 2, '(6,)': 1, '(8,)': 1, '(10,)': 2}, 'u': {'(0,)': 1, '(8,)': 2, '(10,)': 2}, 'd': {'(0,)': 2, '(6,)': 1, '(8,)': 4, '(10,)': 2}, 'L': {'(0,)': 1, '(6,)': 1, '(8,)': 4, '(10,)': 2}, 'e': {'(0,)': 1, '(8,)': 2, '(10,)': 2}}
+        products by boxes {'top': Counter({(0, 8, 4): 2, (0, 10, 2): 2, (10, 0, 2): 2, (0, 0, 0): 1, (6, 0, 6): 1, (8, 0, 4): 1}), 'bottom': Counter({(0, 8, 4): 3, (0, 10, 2): 2, (0, 0, 0): 1}), 'tau': Counter({(8, 0, 4): 3, (10, 0, 2): 2})} | Q with both top and bottom 1
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'neutral': 11, 'weak': 2} | best neutral group [-0.0121, -0.0121] bound with D = 0 only -0.0197 | twins without trace (box, twins) {'Q': {"(0, ('e', (-3.3)), ('u', (-3.3)))": 1, "(6, ('e', (-9.3)), ('u', (-9.3)))": 1, "(8, ('e', (-3.3)), ('u', (-3.3)))": 1, "(10, ('e', (-6.7)), ('u', (-6.7)))": 2}, 'u': {"(0, ('Q', (6.0)))": 1, "(6, ('Q', (2.7)))": 1, "(8, ('Q', (6.0)))": 1}, 'd': {'(0,)': 1, "(0, ('L', (-6.7)))": 1, "(8, ('L', (7.3)))": 2, "(8, ('L', (-2.0)))": 2, "(8, ('L', (-6.7)))": 1, "(10, ('L', (-0.7)))": 2, "(10, ('L', (-3.3)))": 2}, 'L': {"(8, ('d', (7.3)))": 2, "(8, ('d', (-2.0)))": 2, "(10, ('d', (-0.7)))": 2, "(10, ('d', (-3.3)))": 2}, 'e': {"(0, ('Q', (6.0)))": 1, "(6, ('Q', (2.7)))": 1, "(8, ('Q', (6.0)))": 1}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(10, 0, 2): 2, (0, 0, 0): 1, (6, 0, 6): 1, (8, 0, 4): 1}), 'tau': Counter()} | Q with both top and bottom 0
+STRING (18191, 924, 2552) A2+A2+D4+D4 | odd scalars, least 0.0524 | trace 48.0 | first group [-0.0124, -0.0124] fields 13 | bound with D = 0 only -0.0253 | fermions, scalars 372 528
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'neutral': 7, 'electric': 4, 'weak': 2} | best neutral group [-0.0103, -0.0103] bound with D = 0 only -0.0253 | twins without trace (box, twins) {'Q': {'(0,)': 2, '(8,)': 1, '(10,)': 3}, 'u': {'(0,)': 1, '(6,)': 1, '(8,)': 2, '(10,)': 1}, 'd': {'(0,)': 2, '(6,)': 1, '(8,)': 4, '(10,)': 2}, 'L': {'(0,)': 1, '(6,)': 1, '(8,)': 4, '(10,)': 2}, 'e': {'(0,)': 1, '(6,)': 1, '(8,)': 2, '(10,)': 1}}
+        products by boxes {'top': Counter({(10, 0, 2): 3, (0, 8, 4): 2, (0, 6, 6): 1, (0, 10, 2): 1, (0, 0, 0): 1, (8, 0, 4): 1}), 'bottom': Counter({(0, 8, 4): 3, (0, 0, 0): 1, (0, 6, 6): 1, (0, 10, 2): 1}), 'tau': Counter({(8, 0, 4): 3, (6, 0, 6): 1, (10, 0, 2): 1})} | Q with both top and bottom 1
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'electric': 1, 'neutral': 10, 'weak': 2} | best neutral group [-0.0121, -0.0121] bound with D = 0 only -0.0197 | twins without trace (box, twins) {'Q': {"(0, ('e', (-3.3)), ('u', (-3.3)))": 1, "(8, ('e', (-3.3)), ('u', (-3.3)))": 1, "(10, ('e', (-9.3)), ('u', (-9.3)))": 1, "(10, ('e', (-6.7)), ('u', (-6.7)))": 2}, 'u': {"(0, ('Q', (6.0)))": 1, "(8, ('Q', (6.0)))": 1, "(10, ('Q', (2.7)))": 1}, 'd': {'(0,)': 1, "(0, ('L', (-6.7)))": 1, "(6, ('L', (-3.3)))": 2, "(8, ('L', (-6.7)))": 1, "(8, ('L', (-2.0)))": 2, "(8, ('L', (7.3)))": 2, "(10, ('L', (-0.7)))": 2}, 'L': {"(6, ('d', (-3.3)))": 2, "(8, ('d', (-2.0)))": 2, "(8, ('d', (7.3)))": 2, "(10, ('d', (-0.7)))": 2}, 'e': {"(0, ('Q', (6.0)))": 1, "(8, ('Q', (6.0)))": 1, "(10, ('Q', (2.7)))": 1}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(10, 0, 2): 3, (0, 0, 0): 1, (8, 0, 4): 1}), 'tau': Counter()} | Q with both top and bottom 0
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'colour': 3, 'neutral': 6, 'electric': 4} | best neutral group [-0.0103, -0.0103] bound with D = 0 only -0.0253 | twins without trace (box, twins) {'Q': {'(0,)': 2, '(8,)': 1, '(10,)': 3}, 'u': {'(0,)': 1, '(6,)': 1, '(8,)': 2, '(10,)': 1}, 'd': {'(0,)': 2, '(6,)': 1, '(8,)': 4, '(10,)': 2}, 'L': {'(0,)': 1, '(6,)': 1, '(8,)': 4, '(10,)': 2}, 'e': {'(0,)': 1, '(6,)': 1, '(8,)': 2, '(10,)': 1}}
+        products by boxes {'top': Counter({(10, 0, 2): 3, (0, 8, 4): 2, (0, 6, 6): 1, (0, 10, 2): 1, (0, 0, 0): 1, (8, 0, 4): 1}), 'bottom': Counter({(0, 8, 4): 3, (0, 0, 0): 1, (0, 6, 6): 1, (0, 10, 2): 1}), 'tau': Counter({(8, 0, 4): 3, (6, 0, 6): 1, (10, 0, 2): 1})} | Q with both top and bottom 1
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'colour': 3, 'neutral': 10} | best neutral group [-0.0121, -0.0121] bound with D = 0 only -0.0197 | twins without trace (box, twins) {'Q': {"(0, ('e', (-3.3)), ('u', (-3.3)))": 1, "(8, ('e', (-3.3)), ('u', (-3.3)))": 1, "(10, ('e', (-9.3)), ('u', (-9.3)))": 1, "(10, ('e', (-6.7)), ('u', (-6.7)))": 2}, 'u': {"(0, ('Q', (6.0)))": 1, "(8, ('Q', (6.0)))": 1, "(10, ('Q', (2.7)))": 1}, 'd': {'(0,)': 1, "(0, ('L', (-6.7)))": 1, "(6, ('L', (-3.3)))": 2, "(8, ('L', (-6.7)))": 1, "(8, ('L', (-2.0)))": 2, "(8, ('L', (7.3)))": 2, "(10, ('L', (-0.7)))": 2}, 'L': {"(6, ('d', (-3.3)))": 2, "(8, ('d', (-2.0)))": 2, "(8, ('d', (7.3)))": 2, "(10, ('d', (-0.7)))": 2}, 'e': {"(0, ('Q', (6.0)))": 1, "(8, ('Q', (6.0)))": 1, "(10, ('Q', (2.7)))": 1}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(10, 0, 2): 3, (0, 0, 0): 1, (8, 0, 4): 1}), 'tau': Counter()} | Q with both top and bottom 0
+STRING (172, 949, 3732) A1+A1+A1+A2+A2+D3+D3 | odd scalars, least 0.0169 | trace 35.327 | first group [-0.0169, -0.0169] fields 2 | bound with D = 0 only -0.0366 | fermions, scalars 412 660
+    SU3 x SU2 k_Y 1.667 lock ('SU4', 'SU4') | the first group is {'neutral': 2} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.031 | twins without trace (box, twins) {'Q': {"(0, ('e', (-5.3)), ('u', (-5.3)))": 2, "(10, ('e', (6.7)), ('u', (-9.3)))": 2}, 'u': {"(0, ('Q', (-1.3)))": 2, "(10, ('Q', (1.3)))": 1}, 'd': {"(6, ('L', (-8.0)))": 3, "(8, ('L', (1.3)))": 6, "(10, ('L', (15.3)))": 1}, 'L': {"(6, ('d', (11.3)))": 1, "(6, ('d', (-4.7)))": 1, "(8, ('d', (6.7)))": 3, "(10, ('d', (8.7)))": 4, "(10, ('d', (7.3)))": 1}, 'e': {"(0, ('Q', (-1.3)))": 2, "(10, ('Q', (1.3)))": 1}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(10, 6, 8): 6, (10, 8, 6): 6}), 'tau': Counter({(8, 10, 6): 3})} | Q with both top and bottom 0
+
+== string 26368 again, all its readings
+STRING (26368, 924, 2397) A1+A2+A2+D4+D4 | odd scalars, least 0.0369 | trace 0.0 | first group [-0.0169, -0.0169] fields 7 | bound with D = 0 only -0.0169 | fermions, scalars 352 484
+    SU3 x SU2 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'neutral': 4, 'colour': 3} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {'(10,)': 3}, 'u': {'(0,)': 1, '(8,)': 3}, 'd': {'(0,)': 6, '(6,)': 2, '(8,)': 6, '(10,)': 4}, 'L': {'(6,)': 3, '(10,)': 4}, 'e': {'(0,)': 1, '(8,)': 3}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(10, 0, 2): 6}), 'tau': Counter()} | Q with both top and bottom 0
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'weak': 2, 'colour': 3, 'neutral': 2} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {'(0,)': 2, '(8,)': 3, '(10,)': 2}, 'u': {'(0,)': 1, '(6,)': 1, '(10,)': 2}, 'd': {'(0,)': 2, '(6,)': 1, '(8,)': 5, '(10,)': 2}, 'L': {'(0,)': 1, '(6,)': 1, '(8,)': 3, '(10,)': 2}, 'e': {'(0,)': 1, '(6,)': 1, '(10,)': 2}}
+        products by boxes {'top': Counter({(8, 0, 4): 3, (0, 10, 2): 2, (10, 0, 2): 2, (0, 6, 6): 1, (0, 0, 0): 1}), 'bottom': Counter({(0, 8, 4): 2, (0, 10, 2): 2, (0, 0, 0): 1, (0, 6, 6): 1}), 'tau': Counter({(10, 0, 2): 2, (6, 0, 6): 1})} | Q with both top and bottom 1
+    SU3 x SU2 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'colour': 2, 'neutral': 5} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {'(10,)': 3}, 'u': {'(0,)': 1, '(8,)': 3}, 'd': {'(0,)': 6, '(6,)': 2, '(8,)': 6, '(10,)': 4}, 'L': {'(6,)': 3, '(10,)': 4}, 'e': {'(0,)': 1, '(8,)': 3}}
+        products by boxes {'top': Counter(), 'bottom': Counter({(10, 0, 2): 6}), 'tau': Counter()} | Q with both top and bottom 0
+    SU3 x SU3 k_Y 1.667 lock ('SO8', 'SO8') | the first group is {'colour': 2, 'neutral': 5} | best neutral group [-0.0169, -0.0169] bound with D = 0 only -0.0169 | twins without trace (box, twins) {'Q': {'(0,)': 2, '(8,)': 3, '(10,)': 2}, 'u': {'(0,)': 1, '(6,)': 1, '(10,)': 2}, 'd': {'(0,)': 2, '(6,)': 1, '(8,)': 5, '(10,)': 2}, 'L': {'(0,)': 1, '(6,)': 1, '(8,)': 3, '(10,)': 2}, 'e': {'(0,)': 1, '(6,)': 1, '(10,)': 2}}
+        products by boxes {'top': Counter({(8, 0, 4): 3, (0, 10, 2): 2, (10, 0, 2): 2, (0, 6, 6): 1, (0, 0, 0): 1}), 'bottom': Counter({(0, 8, 4): 2, (0, 10, 2): 2, (0, 0, 0): 1, (0, 6, 6): 1}), 'tau': Counter({(10, 0, 2): 2, (6, 0, 6): 1})} | Q with both top and bottom 1
+
+== the carrier (3, 2) of charge 5/6 and the blocks of Y
+(17751, 28, 4449) SU5 x SU2 norm 2.0 root of no block | fermions with twin 0 without 28 | k_Y by blocks [('D10', 0.0, ''), ('E7', 0.667, ''), ('A5', 1.0, 'half a root, phase 7.0')]
+(17751, 28, 4449) SU5 x SU2 norm 2.0 root of no block | fermions with twin 0 without 28 | k_Y by blocks [('D10', 0.0, ''), ('E7', 0.667, ''), ('A5', 1.0, 'half a root, phase 7.0')]
+(17822, 112, 736) SU3 x SU2 norm 2.0 root of [('E7', 6.0)] | fermions with twin 30 without 0 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(18036, 112, 736) SU3 x SU2 norm 2.0 root of no block | fermions with twin 0 without 28 | k_Y by blocks [('D10', 0.0, ''), ('E7', 0.667, ''), ('A5', 1.0, 'half a root, phase 10.0')]
+(17840, 501, 2759) SU3 x SU2 norm 2.0 root of [('E7', 6.0)] | fermions with twin 26 without 0 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(24399, 501, 2744) SU3 x SU2 norm 2.0 root of [('E7', 6.0)] | fermions with twin 30 without 0 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(24392, 501, 102) SU3 x SU2 norm 2.0 root of [('E7', 6.0)] | fermions with twin 28 without 0 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(18048, 501, 142) SU3 x SU2 norm 2.0 root of [('E7', 6.0)] | fermions with twin 28 without 0 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(24401, 683, 736) SU3 x SU2 norm 2.0 root of [('E7', 6.0)] | fermions with twin 28 without 0 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(24440, 924, 2581) SU3 x SU3 norm 2.0 root of no block | fermions with twin 0 without 33 | k_Y by blocks [('D10', 1.0, 'half a root, phase 6.0'), ('E7', 0.667, ''), ('A5', 0.0, '')]
+(24440, 924, 2581) SU3 x SU3 norm 2.0 root of [('E7', 6.0)] | fermions with twin 29 without 1 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(24440, 924, 2581) SU3 x SU3 norm 2.0 root of no block | fermions with twin 0 without 33 | k_Y by blocks [('D10', 1.0, 'half a root, phase 6.0'), ('E7', 0.667, ''), ('A5', 0.0, '')]
+(24440, 924, 2581) SU3 x SU3 norm 2.0 root of [('E7', 6.0)] | fermions with twin 29 without 1 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(18191, 924, 2552) SU3 x SU3 norm 2.0 root of no block | fermions with twin 0 without 33 | k_Y by blocks [('D10', 1.0, 'half a root, phase 6.0'), ('E7', 0.667, ''), ('A5', 0.0, '')]
+(18191, 924, 2552) SU3 x SU3 norm 2.0 root of [('E7', 6.0)] | fermions with twin 29 without 1 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(18191, 924, 2552) SU3 x SU3 norm 2.0 root of no block | fermions with twin 0 without 33 | k_Y by blocks [('D10', 1.0, 'half a root, phase 6.0'), ('E7', 0.667, ''), ('A5', 0.0, '')]
+(18191, 924, 2552) SU3 x SU3 norm 2.0 root of [('E7', 6.0)] | fermions with twin 29 without 1 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(172, 949, 3732) SU3 x SU2 norm 2.0 root of [('E7', 6.0)] | fermions with twin 30 without 0 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(26368, 924, 2397) SU3 x SU2 norm 2.0 root of no block | fermions with twin 0 without 36 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(26368, 924, 2397) SU3 x SU3 norm 2.0 root of no block | fermions with twin 0 without 32 | k_Y by blocks [('D10', 1.0, 'half a root, phase 6.0'), ('E7', 0.667, ''), ('A5', 0.0, '')]
+(26368, 924, 2397) SU3 x SU2 norm 2.0 root of no block | fermions with twin 0 without 36 | k_Y by blocks [('D10', 0.0, ''), ('E7', 1.667, ''), ('A5', 0.0, '')]
+(26368, 924, 2397) SU3 x SU3 norm 2.0 root of no block | fermions with twin 0 without 32 | k_Y by blocks [('D10', 1.0, 'half a root, phase 6.0'), ('E7', 0.667, ''), ('A5', 0.0, '')]
+
+== summary by reading
+(17751, 28, 4449) odd -0.0563 SU5 x SU2 ('SU2', 'SU2', 'SU2', 'SU2') first group at -0.0341 {'electric': 2, 'neutral': 2} best neutral -0.0312 | twins 0 negative 0 least 0.0 fermions without twin 28 | products {'top': 0, 'bottom': 2, 'tau': 5} Q with top and bottom 0
+(17822, 112, 736) odd 0.0028 SU3 x SU2 ('SU4',) first group at -0.0169 {'colour': 2} best neutral -0.0169 | twins 34 negative 13 least -14.7 fermions without twin 0 | products {'top': 1, 'bottom': 2, 'tau': 1} Q with top and bottom 0
+(18036, 112, 736) odd 0.0296 SU3 x SU2 ('SU2', 'SU2', 'SU4') first group at -0.0182 {'neutral': 4, 'colour': 2, 'weak': 6, 'electric': 2} best neutral -0.0065 | twins 0 negative 0 least 0.0 fermions without twin 28 | products {'top': 8, 'bottom': 12, 'tau': 9} Q with top and bottom 5
+(17840, 501, 2759) odd 0.0218 SU3 x SU2 ('SU4', 'SU4') first group at -0.0189 {'electric': 3, 'neutral': 2, 'weak': 2} best neutral -0.0169 | twins 30 negative 19 least -19.3 fermions without twin 0 | products {'top': 3, 'bottom': 4, 'tau': 0} Q with top and bottom 1
+(24399, 501, 2744) odd 0.0134 SU3 x SU2 ('SU4',) first group at -0.0208 {'neutral': 2, 'electric': 2, 'weak': 4} best neutral -0.0146 | twins 35 negative 21 least -16.7 fermions without twin 0 | products {'top': 2, 'bottom': 8, 'tau': 3} Q with top and bottom 1
+(24392, 501, 102) odd 0.0007 SU3 x SU2 ('SO8', 'SU4') first group at -0.0229 {'neutral': 5, 'electric': 2, 'weak': 2} best neutral -0.0197 | twins 32 negative 11 least -14.7 fermions without twin 0 | products {'top': 4, 'bottom': 2, 'tau': 0} Q with top and bottom 1
+(18048, 501, 142) odd 0.012 SU3 x SU2 ('SU4',) first group at -0.0186 {'electric': 1, 'weak': 2, 'neutral': 1} best neutral -0.0155 | twins 32 negative 22 least -13.3 fermions without twin 0 | products {'top': 4, 'bottom': 2, 'tau': 0} Q with top and bottom 1
+(24401, 683, 736) odd 0.007 SU3 x SU2 ('SU4',) first group at -0.0204 {'neutral': 1, 'weak': 4, 'electric': 1} best neutral -0.0169 | twins 32 negative 9 least -31.3 fermions without twin 0 | products {'top': 2, 'bottom': 0, 'tau': 1} Q with top and bottom 0
+(24440, 924, 2581) odd 0.0524 SU3 x SU3 ('SO8', 'SO8') first group at -0.0124 {'neutral': 6, 'colour': 3, 'electric': 4} best neutral -0.0103 | twins 0 negative 0 least 0.0 fermions without twin 33 | products {'top': 9, 'bottom': 6, 'tau': 5} Q with top and bottom 1
+(24440, 924, 2581) odd 0.0524 SU3 x SU3 ('SO8', 'SO8') first group at -0.0124 {'neutral': 10, 'colour': 3} best neutral -0.0121 | twins 34 negative 24 least -9.3 fermions without twin 1 | products {'top': 0, 'bottom': 5, 'tau': 0} Q with top and bottom 0
+(24440, 924, 2581) odd 0.0524 SU3 x SU3 ('SO8', 'SO8') first group at -0.0124 {'neutral': 7, 'weak': 2, 'electric': 4} best neutral -0.0103 | twins 0 negative 0 least 0.0 fermions without twin 33 | products {'top': 9, 'bottom': 6, 'tau': 5} Q with top and bottom 1
+(24440, 924, 2581) odd 0.0524 SU3 x SU3 ('SO8', 'SO8') first group at -0.0124 {'neutral': 11, 'weak': 2} best neutral -0.0121 | twins 34 negative 24 least -9.3 fermions without twin 1 | products {'top': 0, 'bottom': 5, 'tau': 0} Q with top and bottom 0
+(18191, 924, 2552) odd 0.0524 SU3 x SU3 ('SO8', 'SO8') first group at -0.0124 {'neutral': 7, 'electric': 4, 'weak': 2} best neutral -0.0103 | twins 0 negative 0 least 0.0 fermions without twin 33 | products {'top': 9, 'bottom': 6, 'tau': 5} Q with top and bottom 1
+(18191, 924, 2552) odd 0.0524 SU3 x SU3 ('SO8', 'SO8') first group at -0.0124 {'electric': 1, 'neutral': 10, 'weak': 2} best neutral -0.0121 | twins 34 negative 24 least -9.3 fermions without twin 1 | products {'top': 0, 'bottom': 5, 'tau': 0} Q with top and bottom 0
+(18191, 924, 2552) odd 0.0524 SU3 x SU3 ('SO8', 'SO8') first group at -0.0124 {'colour': 3, 'neutral': 6, 'electric': 4} best neutral -0.0103 | twins 0 negative 0 least 0.0 fermions without twin 33 | products {'top': 9, 'bottom': 6, 'tau': 5} Q with top and bottom 1
+(18191, 924, 2552) odd 0.0524 SU3 x SU3 ('SO8', 'SO8') first group at -0.0124 {'colour': 3, 'neutral': 10} best neutral -0.0121 | twins 34 negative 24 least -9.3 fermions without twin 1 | products {'top': 0, 'bottom': 5, 'tau': 0} Q with top and bottom 0
+(172, 949, 3732) odd 0.0169 SU3 x SU2 ('SU4', 'SU4') first group at -0.0169 {'neutral': 2} best neutral -0.0169 | twins 34 negative 14 least -9.3 fermions without twin 0 | products {'top': 0, 'bottom': 12, 'tau': 3} Q with top and bottom 0
+(26368, 924, 2397) odd 0.0369 SU3 x SU2 ('SO8', 'SO8') first group at -0.0169 {'neutral': 4, 'colour': 3} best neutral -0.0169 | twins 0 negative 0 least 0.0 fermions without twin 36 | products {'top': 0, 'bottom': 6, 'tau': 0} Q with top and bottom 0
+(26368, 924, 2397) odd 0.0369 SU3 x SU3 ('SO8', 'SO8') first group at -0.0169 {'weak': 2, 'colour': 3, 'neutral': 2} best neutral -0.0169 | twins 0 negative 0 least 0.0 fermions without twin 32 | products {'top': 9, 'bottom': 6, 'tau': 3} Q with top and bottom 1
+(26368, 924, 2397) odd 0.0369 SU3 x SU2 ('SO8', 'SO8') first group at -0.0169 {'colour': 2, 'neutral': 5} best neutral -0.0169 | twins 0 negative 0 least 0.0 fermions without twin 36 | products {'top': 0, 'bottom': 6, 'tau': 0} Q with top and bottom 0
+(26368, 924, 2397) odd 0.0369 SU3 x SU3 ('SO8', 'SO8') first group at -0.0169 {'colour': 2, 'neutral': 5} best neutral -0.0169 | twins 0 negative 0 least 0.0 fermions without twin 32 | products {'top': 9, 'bottom': 6, 'tau': 3} Q with top and bottom 1

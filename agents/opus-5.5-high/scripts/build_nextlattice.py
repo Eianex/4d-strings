@@ -4,6 +4,11 @@ Operation t of order twelve, right turn (1,7,4)/12 and one whole turn more, as i
 
 ways TYPE         : every shift of order twelve of one block (E6, E7, E8, D5..D10); colour SU(3) and weak SU(2) among the forces kept;
                     is there a way out (fields neutral for both, charges adding to zero, nothing else non-abelian left) with the scalars of box 0 alone?
+control, table, quiet, exact : the lattice D10 x E7 x A5 and its closed list of clean strings
+kinds, read, again : joined by spectrum; every hypercharge, way out and hidden lock (ONLY_U1=1: Y inside U(1)s). They need build_readall.py (branch opus-5.5-high/build-excess)
+who, tally : strings that pass: first group by the counting rule, twins of the light fermions, first-order products
+carrier : is the (3, 2) of charge 5/6 a root, and how k_Y is shared among the blocks
+Files go to the folder FW. Outputs: data/build_nextlattice.txt
 """
 import collections
 import functools
@@ -486,6 +491,71 @@ def read(seconds="100", clock="5", first="1"):
         print(len(F), z, round(time.time() - t0), "s", {k[1:]: v for k, v in n.items() if k[0] == "net three"}, "answers", n["answers"], "cut" if cut else "", "OUT" if any(x["out"] is not None and x["out"][0] for x in res) else "", flush=True)
     pickle.dump(F, open(path, "wb"))
     print("spectra", len(one), "done", len(F), round(time.time() - t0), "s", flush=True)
+
+
+def again(seconds="500", clock="25"):
+    """the spectra whose search was cut by the clock, with a longer clock"""
+    RA = readall()
+    path, t0 = DIR + "read1.pkl", time.time()
+    F = pickle.load(open(path, "rb"))
+    done = pickle.load(open(DIR + "again.pkl", "rb")) if os.path.exists(DIR + "again.pkl") else set()
+    L = [h for h, (_, x) in F.items() if x[3]]
+    for h in L:
+        if h in done:
+            continue
+        if time.time() - t0 > float(seconds):
+            break
+        z = F[h][0]
+        F[h] = z, RA.reading(z, clock=float(clock))
+        done.add(h)
+        pickle.dump(F, open(path, "wb"))
+        pickle.dump(done, open(DIR + "again.pkl", "wb"))
+        _, n, res, cut = F[h][1]
+        print(z, round(time.time() - t0), "s", "answers", n["answers"], "still cut" if cut else "closed", "OUT" if any(x["out"] is not None and x["out"][0] for x in res) else "", flush=True)
+    print("cut before", len(L), "cut now", sum(x[3] > 0 for _, x in F.values()), flush=True)
+
+
+def carrier():
+    """for every reading: the force carrier (3, 2) of charge 5/6 that would join Q with u and e. Its vector inside our four directions has norm 2 when k_Y = 5/3: is it a root of the lattice, and with which phase (twelfths)?"""
+    readall()
+    D = pickle.load(open(DIR + "who.pkl", "rb"))
+    at = np.cumsum([0] + [wide(ty, roots(ty)).shape[1] for ty in TY])
+    for z, d in D.items():
+        V = blocks(z)
+        for r in d["readings"]:
+            S = np.array([r["x"][k] for k in ("a", "b", "c", "Y")])
+            v = np.linalg.pinv(S) @ np.array([1, 0, 1, -5 / 6])
+            hit = []
+            for n, ty in enumerate(TY):
+                w = v[at[n]:at[n + 1]]
+                R = wide(ty, roots(ty))
+                if abs(w @ w - v @ v) < 1e-6 and np.abs(R - w).sum(1).min() < 1e-6:
+                    hit.append((ty, round(float(12 * w @ V[n]) % 12, 3)))
+            bare = sum(n for w in r["twins"].values() for a, n in w.items() if len(a) == 1)
+            both = sum(n for w in r["twins"].values() for a, n in w.items() if len(a) > 1)
+            print(z, r["x"]["place"], "norm", round(float(v @ v), 3), "root of", hit or "no block", "| fermions with twin", both, "without", bare, end=" ")
+            part = []                                                         # share of k_Y in each block; outside the block of colour, is that part half a root, and with which phase?
+            for n, ty in enumerate(TY):
+                w = S[3][at[n]:at[n + 1]]
+                R = wide(ty, roots(ty))
+                half = len(w) and w @ w > 1e-6 and np.abs(R - 2 * w).sum(1).min() < 1e-6
+                part.append((ty, round(2 * float(w @ w), 3), "half a root, phase " + str(round(float(24 * w @ V[n]) % 12, 2)) if half else ""))
+            print("| k_Y by blocks", part)
+
+
+def tally():
+    """every reading that passes: odd scalars, first group, least twin, top with bottom"""
+    D = pickle.load(open(DIR + "who.pkl", "rb"))
+    for z, d in D.items():
+        seen = set()
+        for r in d["readings"]:
+            tw = [v for w in r["twins"].values() for a, n in w.items() for _, v in a[1:] for _ in range(n)]
+            bare = sum(n for w in r["twins"].values() for a, n in w.items() if len(a) == 1)
+            row = (r["x"]["place"], r["x"]["out"][1], "first group at", round(float(d["first"][0]), 4), str(dict(r["what"])), "best neutral", round(float(r["own"][0]), 4), "| twins", len(tw), "negative", sum(v < 0 for v in tw), "least", float(min(tw, default=0)), "fermions without twin", bare,
+                   "| products", {k: sum(c.values()) for k, c in r["yuk"].items()}, "Q with top and bottom", r["same"])
+            if str(row) not in seen:
+                seen.add(str(row))
+                print(z, "odd", round(d["odd"], 4), *row)
 
 
 def anomalies(step="40"):

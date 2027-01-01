@@ -1,3 +1,669 @@
+=== read1
+STRING 13:3 masses exact
+   origin | forces A1+A1+A1+A1+A1+A3+A7 | U(1) directions 21 | (colour in, weak in, exact factors, net (3,2)): {('A3', 'A7', False, 0): 1, ('A3', 'A1', False, 3): 2, ('A3', 'A1', False, 0): 1, ('A3', 'A1', False, 2): 1, ('A3', 'A1', False, -6): 1, ('A7', 'A3', False, 0): 1, ('A7', 'A1', False, 0): 3, ('A7', 'A4', False, -1): 1, ('A7', 'A1', False, 2): 1, ('A7', 'A1', False, -2): 1}
+       place ('A3', 'A1', False, 3) | Y: 0  | (k_Y, free directions, states off the grid, states): []
+       place ('A3', 'A1', False, 3) | Y: 1  | (k_Y, free directions, states off the grid, states): [(1.6667, 2, 160, 1176)]
+   first group -0.03708 bound -0.03708 [(107, 0.25, -0.1683), (222, 0.25, 0.0357), (242, 0.25, 0.0357), (248, 0.25, -0.0514)] | two fields of one multiplet: False
+   after | forces A1+A1+A1+A1+A1+A1+A1+A7 | U(1) directions 19 | (colour in, weak in, exact factors, net (3,2)): {('A7', 'A1', False, 0): 5, ('A7', 'A4', False, -1): 1, ('A7', 'A1', False, 2): 1, ('A7', 'A1', False, -2): 1}
+   after the lone lowest field 107 -0.1683 | forces A1+A1+A1+A1+A1+A3+A7 | U(1) directions 20 | (colour in, weak in, exact factors, net (3,2)): {('A3', 'A7', False, 0): 1, ('A3', 'A1', False, 3): 2, ('A3', 'A1', False, 0): 1, ('A3', 'A1', False, 2): 1, ('A3', 'A1', False, -6): 1, ('A7', 'A3', False, 0): 1, ('A7', 'A1', False, 0): 3, ('A7', 'A4', False, -1): 1, ('A7', 'A1', False, 2): 1, ('A7', 'A1', False, -2): 1}
+   38 s
+Traceback (most recent call last):
+  File "/home/ubuntu/.t3/worktrees/4d-strings/t3-38f014fb-752cdf8ce3e97b24/agents/opus-5.5-high/scripts/build_readafter.py", line 280, in <module>
+    globals()[sys.argv[1]](*sys.argv[2:])
+  File "/home/ubuntu/.t3/worktrees/4d-strings/t3-38f014fb-752cdf8ce3e97b24/agents/opus-5.5-high/scripts/build_readafter.py", line 266, in read
+    s, Q, m, N, src = load(nm)
+                      ^^^^^^^^
+  File "/home/ubuntu/.t3/worktrees/4d-strings/t3-38f014fb-752cdf8ce3e97b24/agents/opus-5.5-high/scripts/build_readafter.py", line 244, in load
+    i = int(row.split()[1])
+        ^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'scalars'
+=== read2
+STRING 12:73 masses exact
+   origin | forces A1+A1+A1+A1+A1+A2+A2+A7 | U(1) directions 21 | (colour in, weak in, exact factors, net (3,2)): {('A7', 'A1', False, 0): 4, ('A7', 'A1', False, -2): 1, ('A7', 'A2', False, 0): 2, ('A7', 'A4', False, 1): 1, ('A2', 'A7', False, 0): 2, ('A2', 'A1', True, 0): 8, ('A2', 'A2', False, -3): 2, ('A2', 'A1', True, 8): 2}
+       place ('A2', 'A2', False, -3) | Y: 1  | (k_Y, free directions, states off the grid, states): [(1.6667, 0, 96, 1140)]
+   first group -0.03789 bound -0.0408 [(183, 0.275, -0.0994), (229, 0.1, -0.0322), (282, 0.025, 0.0016), (353, 0.025, 0.0016), (391, 0.025, -0.0353), (400, 0.1, 0.0016), (442, 0.075, -0.0164), (451, 0.05, -0.0164), (462, 0.025, -0.0022), (473, 0.15, -0.0153), (478, 0.15, -0.0153)] | two fields of one multiplet: True
+   after | forces A1+A1+A1+A1+A7 | U(1) directions 11 | (colour in, weak in, exact factors, net (3,2)): {('A7', 'A1', False, 0): 3, ('A7', 'A1', False, -2): 1, ('A7', 'A4', False, 1): 1}
+   first group without our old colour -0.03507 bound -0.03507 [(129, 0.063, -0.0153), (183, 0.25, -0.0994), (215, 0.031, -0.0322), (229, 0.094, -0.0322), (240, 0.062, -0.0322), (293, 0.062, 0.0152), (294, 0.062, 0.0152), (354, 0.031, -0.0056), (355, 0.031, -0.0056), (472, 0.125, -0.0153), (473, 0.188, -0.0153)] | two fields of one multiplet: True
+   after | forces A1+A2+A7 | U(1) directions 11 | (colour in, weak in, exact factors, net (3,2)): {('A7', 'A1', False, 0): 1, ('A7', 'A2', False, 0): 1, ('A7', 'A4', False, 1): 1, ('A2', 'A7', False, 0): 1, ('A2', 'A1', True, 0): 1}
+   after the lone lowest field 174 -0.0994 | forces A1+A1+A1+A1+A1+A1+A2+A7 | U(1) directions 20 | (colour in, weak in, exact factors, net (3,2)): {('A7', 'A1', False, 0): 5, ('A7', 'A1', False, -2): 1, ('A7', 'A2', False, 0): 1, ('A7', 'A4', False, 1): 1, ('A2', 'A7', False, 0): 1, ('A2', 'A1', True, 0): 4, ('A2', 'A1', True, 8): 1, ('A2', 'A1', True, -3): 1}
+       place ('A2', 'A1', True, -3) | Y: 0  | (k_Y, free directions, states off the grid, states): []
+   56 s
+STRING 12:112 masses rule
+   origin | forces A1+A1+A1+A1+A2+A2+A2+A7 | U(1) directions 21 | (colour in, weak in, exact factors, net (3,2)): {('A2', 'A2', False, 2): 1, ('A2', 'A2', False, -3): 1, ('A2', 'A7', False, 0): 3, ('A2', 'A1', True, 0): 6, ('A2', 'A1', True, 6): 1, ('A2', 'A2', False, -2): 3, ('A2', 'A1', True, 4): 3, ('A2', 'A1', True, -12): 1, ('A2', 'A2', False, 3): 1, ('A2', 'A1', True, -6): 1, ('A7', 'A2', False, 0): 3, ('A7', 'A1', False, 0): 3, ('A7', 'A4', False, 1): 1, ('A7', 'A1', False, -2): 1}
+       place ('A2', 'A2', False, -3) | Y: 1  | (k_Y, free directions, states off the grid, states): [(1.6667, 0, 96, 1104)]
+       place ('A2', 'A2', False, 3) | Y: 1  | (k_Y, free directions, states off the grid, states): [(1.6667, 0, 96, 1104)]
+   first group -0.03377 bound -0.03377 [(456, 0.5, -0.0338), (469, 0.5, -0.0338)] | two fields of one multiplet: True
+   after | forces A1+A1+A1+A1+A2+A2+A2+A7 | U(1) directions 20 | (colour in, weak in, exact factors, net (3,2)): {('A2', 'A2', False, 2): 1, ('A2', 'A2', False, -3): 1, ('A2', 'A7', False, 0): 3, ('A2', 'A1', True, 0): 6, ('A2', 'A1', True, 6): 1, ('A2', 'A2', False, -2): 3, ('A2', 'A1', True, 4): 3, ('A2', 'A1', True, -12): 1, ('A2', 'A2', False, 3): 1, ('A2', 'A1', True, -6): 1, ('A7', 'A2', False, 0): 3, ('A7', 'A1', False, 0): 3, ('A7', 'A4', False, 1): 1, ('A7', 'A1', False, -2): 1}
+       place ('A2', 'A2', False, -3) | Y: 0  | (k_Y, free directions, states off the grid, states): []
+       place ('A2', 'A2', False, 3) | Y: 0  | (k_Y, free directions, states off the grid, states): []
+   first group without our old colour -0.03377 bound -0.03377 [(456, 0.5, -0.0338), (469, 0.5, -0.0338)] | two fields of one multiplet: True
+   after the lone lowest field 456 -0.0338 | forces A1+A1+A1+A1+A2+A2+A2+A7 | U(1) directions 20 | (colour in, weak in, exact factors, net (3,2)): {('A2', 'A2', False, 2): 1, ('A2', 'A2', False, -3): 1, ('A2', 'A7', False, 0): 3, ('A2', 'A1', True, 0): 6, ('A2', 'A1', True, 6): 1, ('A2', 'A2', False, -2): 3, ('A2', 'A1', True, 4): 3, ('A2', 'A1', True, -12): 1, ('A2', 'A2', False, 3): 1, ('A2', 'A1', True, -6): 1, ('A7', 'A2', False, 0): 3, ('A7', 'A1', False, 0): 3, ('A7', 'A4', False, 1): 1, ('A7', 'A1', False, -2): 1}
+   2 s
+=== read3
+STRING six:12 masses rule
+   origin | forces A1+A1+A1+A1+A1+A1+A2+A3+A3 | U(1) directions 21 | (colour in, weak in, exact factors, net (3,2)): {('A3', 'A1', False, -3): 2, ('A3', 'A1', False, 3): 2, ('A3', 'A2', False, 0): 2, ('A3', 'A1', False, 0): 8, ('A3', 'A3', False, 0): 2, ('A2', 'A3', False, 0): 2, ('A2', 'A1', True, 0): 4, ('A2', 'A1', True, -3): 1, ('A2', 'A1', True, 4): 1}
+       place ('A3', 'A1', False, -3) | Y: 0  | (k_Y, free directions, states off the grid, states): []
+       place ('A3', 'A1', False, 3) | Y: 0  | (k_Y, free directions, states off the grid, states): []
+       place ('A2', 'A1', True, -3) | Y: 1  | (k_Y, free directions, states off the grid, states): [(3.6667, 0, 144, 1140)]
+       place ('A3', 'A1', False, -3) | Y: 1  | (k_Y, free directions, states off the grid, states): [(2.3333, 0, 672, 1140)]
+   first group -0.02533 bound -0.02533 [(107, 0.125, -0.0127), (170, 0.125, 0.038), (287, 0.125, -0.038), (292, 0.125, -0.038), (339, 0.125, -0.038), (371, 0.125, -0.038), (404, 0.125, -0.0887), (430, 0.125, 0.0127)] | two fields of one multiplet: True
+   after | forces A1+A1+A3+A3 | U(1) directions 14 | (colour in, weak in, exact factors, net (3,2)): {('A3', 'A1', False, 0): 4, ('A3', 'A3', False, 0): 2}
+   first group without our old colour -0.01689 bound -0.01689 [(332, 0.167, 0.0507), (369, 0.167, -0.038), (370, 0.167, -0.038), (415, 0.167, -0.0887), (427, 0.167, 0.0), (430, 0.167, 0.0127)] | two fields of one multiplet: True
+   after | forces A1+A1+A2+A3+A3 | U(1) directions 16 | (colour in, weak in, exact factors, net (3,2)): {('A3', 'A1', False, -3): 1, ('A3', 'A1', False, 3): 1, ('A3', 'A2', False, 0): 2, ('A3', 'A3', False, 0): 2, ('A2', 'A3', False, 0): 2, ('A2', 'A1', True, 0): 2, ('A3', 'A1', False, 0): 2}
+       place ('A3', 'A1', False, -3) | Y: 17  | (k_Y, free directions, states off the grid, states): [(1.9524, 2, 530, 1140), (1.9524, 2, 646, 1140), (2.1667, 1, 562, 1140), (2.3333, 1, 396, 1140), (3.1867, 1, 646, 1140), (3.3333, 2, 570, 1140), (3.6667, 1, 304, 1140), (3.6667, 2, 304, 1140)]
+       place ('A3', 'A1', False, 3) | Y: 19  | (k_Y, free directions, states off the grid, states): [(1.9524, 2, 646, 1140), (1.9524, 2, 650, 1140), (2.1667, 1, 562, 1140), (2.3333, 1, 556, 1140), (3.1867, 1, 646, 1140), (3.3333, 2, 490, 1140), (3.6667, 1, 144, 1140), (3.6667, 2, 144, 1140)]
+   after the lone lowest field 404 -0.0887 | forces A1+A1+A1+A1+A1+A1+A2+A3+A3 | U(1) directions 20 | (colour in, weak in, exact factors, net (3,2)): {('A3', 'A1', False, -3): 2, ('A3', 'A1', False, 3): 2, ('A3', 'A2', False, 0): 2, ('A3', 'A1', False, 0): 8, ('A3', 'A3', False, 0): 2, ('A2', 'A3', False, 0): 2, ('A2', 'A1', True, 0): 4, ('A2', 'A1', True, -3): 1, ('A2', 'A1', True, 4): 1}
+       place ('A3', 'A1', False, -3) | Y: 2  | (k_Y, free directions, states off the grid, states): [(4.4667, 1, 552, 1140), (4.9167, 0, 552, 1140)]
+       place ('A3', 'A1', False, 3) | Y: 1  | (k_Y, free directions, states off the grid, states): [(2.6667, 0, 544, 1140)]
+       place ('A2', 'A1', True, -3) | Y: 2  | (k_Y, free directions, states off the grid, states): [(3.6667, 0, 144, 1140)]
+       place ('A3', 'A1', False, -3) | Y: 2  | (k_Y, free directions, states off the grid, states): [(2.6667, 0, 544, 1140), (4.3333, 0, 252, 1140)]
+       place ('A3', 'A1', False, 3) | Y: 4  | (k_Y, free directions, states off the grid, states): [(2.3333, 0, 672, 1140), (4.3333, 0, 412, 1140), (4.5556, 0, 552, 1140), (4.9167, 0, 552, 1140)]
+   122 s
+=== twin
+STRING 12:73 masses exact | SU(3) blocks 2 | negative fields 128
+   spares SU(3) number 0: -0.03507 bound -0.03507 | [(129, 0.0625, -0.0153), (183, 0.25, -0.0994), (215, 0.0313, -0.0322), (229, 0.0937, -0.0322), (240, 0.0625, -0.0322), (293, 0.0625, 0.0152), (294, 0.0625, 0.0152), (354, 0.0313, -0.0056), (355, 0.0313, -0.0056), (472, 0.125, -0.0153), (473, 0.1875, -0.0153)]
+      forces left by roots A1+A2+A7 | generators left by block (74, 'A7:63/63 A1:3/3 A1:0/3 A1:0/3 A1:0/3 A2:8/8 A2:0/8 A1:0/3') | all blocks at once (found, by roots) (78, 76)
+   spares SU(3) number 1: -0.03507 bound -0.03507 | [(136, 0.0625, -0.0153), (185, 0.25, -0.0994), (214, 0.0938, -0.0322), (227, 0.0625, -0.0322), (242, 0.0312, -0.0322), (330, 0.0625, 0.0152), (331, 0.0625, 0.0152), (396, 0.0313, -0.0056), (397, 0.0313, -0.0056), (471, 0.1875, -0.0153), (477, 0.125, -0.0153)]
+      forces left by roots A1+A2+A7 | generators left by block (74, 'A7:63/63 A1:0/3 A1:0/3 A1:0/3 A1:3/3 A2:0/8 A2:8/8 A1:0/3') | all blocks at once (found, by roots) (78, 76)
+   own brake 0.0 | between the two groups as written: products of three 0.0859 roots 0.0
+   fields charged under both SU(3): 45 with negative mass^2 27
+   free choice: -0.03789 bound -0.04080 | weight on fields charged under SU(3) 0 only, 1 only, both, none: [0.075, 0.775, 0.125, 0.025]
+      forces left by roots A1+A1+A1+A1+A7 | generators left by block (75, 'A7:63/63 A1:3/3 A1:3/3 A1:3/3 A1:3/3 A2:0/8 A2:0/8 A1:0/3') | all blocks at once (found, by roots) (76, 76)
+=== exact104_first
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 56 scalars covered 612 points 5100
+213 (1, 0, 0) 1 | p.t -12.0 helicity 1.0 | main 71.51 contact -336.58 | m^2 / g^2 M_s^2 0.02126 | 34 s
+214 (1, 0, 0) A1@1:2 | p.t 12.0 helicity 1.0 | main 342.49 contact -91.42 | m^2 / g^2 M_s^2 -0.02014 | 58 s
+218 (1, 0, 0) A1@1:2 A1@3:2 | p.t 12.0 helicity 1.0 | main 200.72 contact 259.53 | m^2 / g^2 M_s^2 -0.03691 | 78 s
+=== exact104
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 56 scalars covered 612 points 5100
+213 (1, 0, 0) 1 | p.t -12.0 helicity 1.0 | main 71.51 contact -336.58 | m^2 / g^2 M_s^2 0.02126 | 36 s
+214 (1, 0, 0) A1@1:2 | p.t 12.0 helicity 1.0 | main 342.49 contact -91.42 | m^2 / g^2 M_s^2 -0.02014 | 54 s
+218 (1, 0, 0) A1@1:2 A1@3:2 | p.t 12.0 helicity 1.0 | main 200.72 contact 259.53 | m^2 / g^2 M_s^2 -0.03691 | 73 s
+323 (2, 0, 0) A1@1:2 A1@3:2 | p.t 6.0 helicity 1.0 | main 355.95 contact -103.91 | m^2 / g^2 M_s^2 -0.02021 | 111 s
+325 (2, 0, 0) 1 | p.t -6.0 helicity 1.0 | main 70.62 contact 302.21 | m^2 / g^2 M_s^2 -0.0299 | 127 s
+326 (2, 0, 0) A1@1:2 | p.t -30.0 helicity 1.0 | main 449.17 contact 21.74 | m^2 / g^2 M_s^2 -0.03777 | 145 s
+351 (2, 0, 0) A1@1:2 | p.t -8.0 helicity 1.0 | main 357.67 contact -381.81 | m^2 / g^2 M_s^2 0.00194 | 178 s
+354 (2, 0, 0) A1@3:2 | p.t -8.0 helicity 1.0 | main -75.17 contact -66.0 | m^2 / g^2 M_s^2 0.01132 | 189 s
+306 (2, 0, 0) 1 | p.t 16.0 helicity 1.0 | main 757.87 contact 189.96 | m^2 / g^2 M_s^2 -0.07602 | 225 s
+307 (2, 0, 0) A1@1:2 | p.t -8.0 helicity 1.0 | main 374.99 contact 39.67 | m^2 / g^2 M_s^2 -0.03326 | 238 s
+342 (2, 0, 0) A1@3:2 | p.t -14.0 helicity 1.0 | main 235.94 contact -23.36 | m^2 / g^2 M_s^2 -0.01705 | 270 s
+343 (2, 0, 0) 1 | p.t 10.0 helicity 1.0 | main 440.88 contact 192.61 | m^2 / g^2 M_s^2 -0.05081 | 282 s
+344 (2, 0, 0) A1@1:2 | p.t -14.0 helicity 1.0 | main 62.31 contact -158.56 | m^2 / g^2 M_s^2 0.00772 | 295 s
+369 (3, 0, 0) A2@1:3 | p.t 12.0 helicity -1.0 | main 913.87 contact -473.89 | m^2 / g^2 M_s^2 -0.03529 | 329 s
+370 (3, 0, 0) 1 | p.t 12.0 helicity -1.0 | main 913.87 contact 789.42 | m^2 / g^2 M_s^2 -0.13661 | 359 s
+373 (3, 0, 0) 1 | p.t -12.0 helicity -1.0 | main 913.87 contact -789.71 | m^2 / g^2 M_s^2 -0.00996 | 402 s
+376 (3, 0, 0) A2@1:3 | p.t -12.0 helicity -1.0 | main 913.87 contact 473.59 | m^2 / g^2 M_s^2 -0.11128 | 445 s
+377 (3, 0, 0) 1 | p.t 12.0 helicity -1.0 | main 623.25 contact 473.59 | m^2 / g^2 M_s^2 -0.08797 | 485 s
+378 (3, 0, 0) 1 | p.t -12.0 helicity -1.0 | main 226.5 contact 157.74 | m^2 / g^2 M_s^2 -0.03082 | 682 s
+379 (3, 0, 0) 1 | p.t 12.0 helicity -1.0 | main 226.5 contact -158.08 | m^2 / g^2 M_s^2 -0.00549 | 712 s
+380 (3, 0, 0) 1 | p.t -12.0 helicity -1.0 | main 623.25 contact -473.9 | m^2 / g^2 M_s^2 -0.01198 | 763 s
+330 (2, 0, 0) A1@1:2 A1@3:2 | p.t 6.0 helicity 1.0 | main 355.95 contact -103.91 | m^2 / g^2 M_s^2 -0.02021 | 972 s
+=== w3
+exact 38 of 194
+free -0.07328 bound -0.07328 [(382, '1,1,-1.0', '', 0.5, -0.01, 'ex'), (385, '1,1,1.0', '', 0.5, -0.1366, 'ex')] | left ('A1+A1+A1+A1+A2+A7', 20, 1, [])
+neutral only -0.04997 bound -0.04997 [(389, '1,1,0.0', '', 0.5, -0.012, 'ex'), (392, '1,1,0.0', '', 0.5, -0.088, 'ex')] | left ('A1+A1+A1+A1+A2+A7', 20, 1, [('A2', 'A1', True, [(1.6667, 0, 208, 972)])])
+exact 38
+neutral only, those not computed lowered by 0.012 -0.04997 bound -0.04997 [(389, '1,1,0.0', '', 0.5, -0.012, 'ex'), (392, '1,1,0.0', '', 0.5, -0.088, 'ex')] | left ('A1+A1+A1+A1+A2+A7', 20, 1, [('A2', 'A1', True, [(1.6667, 0, 208, 972)])])
+neutral only, those not computed lowered by 0.03 -0.05269 bound -0.05269 [(124, '1,1,0.0', '', 0.25, -0.0596, 'rule'), (212, '1,1,0.0', '', 0.25, -0.0441, 'rule'), (347, '1,1,0.0', '', 0.25, -0.0476, 'rule'), (393, '1,1,0.0', '', 0.25, -0.0596, 'rule')] | left ('A1+A1+A1+A2+A7', 18, 1, [('A2', 'A1', True, [(1.6667, 0, 208, 972)])])
+neutral only, those not computed lowered by 0.05 -0.07269 bound -0.07269 [(124, '1,1,0.0', '', 0.25, -0.0796, 'rule'), (208, '1,1,0.0', '', 0.25, -0.0641, 'rule'), (346, '1,1,0.0', '', 0.25, -0.0676, 'rule'), (393, '1,1,0.0', '', 0.25, -0.0796, 'rule')] | left ('A1+A1+A1+A2+A7', 18, 1, [('A2', 'A1', True, [(1.6667, 0, 208, 972)])])
+=== exact112_a
+112:0  230 box 2 | exact -0.027083 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 113 s
+112:0  295 box 4 | exact 0.003187 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 332 s
+112:0  337 box 4 | exact -0.025062 rule -0.01689 | p . sum p of fermions 64.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 446 s
+=== exact112_b
+112:0  456 box 6 | exact -0.015175 rule -0.03377 | p . sum p of fermions -0.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 91 s
+112:0  469 box 6 | exact -0.015175 rule -0.03377 | p . sum p of fermions 0.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 106 s
+112:0  453 box 6 | exact -0.017934 rule -0.0 | p . sum p of fermions -0.0 | pole 3e+00 grid 8 16 5 3 8 6 2.8 2e-3 | 41 s
+=== w112
+exact 6 multiplets with them or a copy 19 of 50
+free -0.01793 bound -0.01793 [(457, 0.5, -0.0179, 'ex'), (468, 0.5, -0.0179, 'ex')] | left A1+A1+A1+A1+A1+A1+A2+A7 20 0 []
+lone 230 -0.027083 A1+A1+A1+A1+A1+A2+A2+A7 1 [('A2', 'A1', True, [(1.6667, 3, 96), (2.6667, 3, 236)])]
+origin [('A2', 'A2', True, [(1.6667, 3, 96), (2.6667, 3, 236), (2.6667, 3, 332)]), ('A2', 'A2', True, [(1.6667, 3, 96), (2.6667, 3, 236), (2.6667, 3, 332)])]
+=== d112
+exact 6 multiplets with them or a copy 19 of 50
+lone 230 blocks left with it; masses of the coloured pair after it:
+  size of phi^2 0.0271 | still negative: [(-0.0361, 239), (-0.0361, 240), (-0.0361, 241), (-0.0361, 245), (-0.0361, 246), (-0.0361, 247), (-0.0271, 233), (-0.0271, 234), (-0.0271, 235), (-0.0251, 280), (-0.0251, 281), (-0.0251, 282), (-0.0226, 237), (-0.0226, 238)]
+cap 0.05 seed 0 steps 180 V -0.00092 sum 0.051 [(230, 0.002), (231, 0.003), (233, 0.003), (235, 0.001), (236, 0.001), (237, 0.003), (238, 0.002), (241, 0.003), (244, 0.001), (245, 0.002), (246, 0.002), (247, 0.002), (280, 0.001), (338, 0.001), (339, 0.001), (371, 0.002), (372, 0.001)] | left A1+A1+A1+A1+A7 12 0 []
+cap 0.05 seed 1 steps 186 V -0.00093 sum 0.05 [(231, 0.001), (232, 0.002), (233, 0.002), (234, 0.002), (235, 0.002), (236, 0.003), (237, 0.002), (238, 0.001), (239, 0.002), (240, 0.001), (243, 0.001), (244, 0.001), (246, 0.002), (247, 0.003), (280, 0.002), (281, 0.002), (282, 0.002), (337, 0.002), (338, 0.001), (370, 0.001), (372, 0.002)] | left A1+A1+A1+A1+A7 12 0 []
+cap 0.05 seed 2 steps 173 V -0.000945 sum 0.051 [(230, 0.003), (231, 0.002), (233, 0.003), (234, 0.002), (237, 0.002), (238, 0.001), (239, 0.001), (240, 0.002), (241, 0.002), (242, 0.002), (243, 0.002), (244, 0.001), (245, 0.002), (246, 0.001), (247, 0.002), (281, 0.002), (282, 0.001), (337, 0.002), (339, 0.001), (370, 0.002), (371, 0.002)] | left A1+A1+A1+A1+A7 12 0 []
+cap 0.05 seed 3 steps 175 V -0.000931 sum 0.05 [(231, 0.002), (232, 0.003), (233, 0.001), (234, 0.002), (235, 0.003), (236, 0.002), (237, 0.002), (238, 0.002), (239, 0.002), (241, 0.001), (242, 0.001), (244, 0.002), (246, 0.002), (247, 0.002), (337, 0.001), (338, 0.001), (339, 0.002), (370, 0.001), (371, 0.002)] | left A1+A1+A1+A1+A7 12 0 []
+cap 0.2 seed 0 steps 558 V -0.002614 sum 0.2 [(231, 0.024), (233, 0.03), (237, 0.013), (241, 0.031), (242, 0.005), (244, 0.02), (246, 0.006), (247, 0.007), (460, 0.005), (465, 0.005)] | left A1+A1+A1+A1+A2+A7 13 0 []
+cap 0.2 seed 1 steps 617 V -0.00262 sum 0.2 [(232, 0.023), (233, 0.015), (236, 0.032), (239, 0.013), (240, 0.008), (243, 0.006), (244, 0.009), (247, 0.036)] | left A1+A1+A1+A1+A2+A7 14 0 []
+cap 0.2 seed 2 steps 608 V -0.002524 sum 0.2 [(230, 0.029), (233, 0.031), (237, 0.012), (238, 0.01), (240, 0.01), (241, 0.011), (243, 0.016), (247, 0.017), (454, 0.004)] | left A1+A1+A1+A1+A2+A7 14 0 []
+cap 0.2 seed 3 steps 621 V -0.002595 sum 0.2 [(232, 0.029), (235, 0.018), (236, 0.017), (237, 0.005), (239, 0.031), (242, 0.006), (244, 0.011), (246, 0.024)] | left A1+A1+A1+A1+A2+A7 14 0 []
+cap 0.4 seed 0 steps 708 V -0.004946 sum 0.401 [(231, 0.051), (233, 0.048), (237, 0.023), (241, 0.063), (244, 0.045), (296, 0.016), (310, 0.016), (353, 0.014), (365, 0.008), (460, 0.016), (465, 0.017)] | left A1+A1+A1+A2+A7 13 0 []
+cap 0.4 seed 1 steps 778 V -0.004714 sum 0.401 [(232, 0.048), (233, 0.032), (236, 0.069), (239, 0.013), (240, 0.009), (243, 0.012), (247, 0.079), (308, 0.009), (322, 0.009), (335, 0.009), (355, 0.012), (368, 0.011)] | left A1+A1+A1+A2+A7 12 0 []
+cap 0.4 seed 2 steps 783 V -0.004673 sum 0.4 [(230, 0.06), (233, 0.064), (237, 0.013), (238, 0.014), (240, 0.022), (243, 0.045), (247, 0.038), (296, 0.018), (299, 0.014), (312, 0.014), (335, 0.01)] | left A1+A1+A1+A2+A7 12 0 []
+cap 0.4 seed 3 steps 785 V -0.004726 sum 0.4 [(232, 0.071), (235, 0.037), (236, 0.038), (239, 0.053), (244, 0.014), (246, 0.054), (300, 0.011), (311, 0.009), (336, 0.01), (369, 0.011)] | left A1+A1+A1+A2+A7 13 0 []
+=== down112
+STRING 12:112 rule first -0.03377 bound -0.03377 [(456, 0.5, -0.0338), (469, 0.5, -0.0338)] | forces A1+A1+A1+A1+A2+A2+A2+A7 | generators (found, by roots) (103, 103)
+   division scalars 64 | least sum u c along the group -0.0 | how many negative 0 | one-loop mass^2 of the least 0.0422 | most negative one-loop mass^2 of all 0.0422
+   second group, by the masses of the origin and among the 260 fields still without tree mass: 0.0 bound -0.0 [(449, 0.0), (476, 0.0)] | forces A2+A2+A2+A7 U(1) 19 sites with total three 2 with Y [('A2', 'A2', True, [(3.0, 2, 258, 1104)]), ('A2', 'A2', True, [(3.0, 2, 258, 1104)])]
+   place ('A2', 'A2') off the grid and not under SU(8): 236 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (2.6667, 3, 236, 1104) | sin^2 0.2727 | neutral fields 51 that can enter a sum zero 45 of negative mass^2 at the origin 14 | with all of them on: colour in A2 weak in A1 | forces A1+A1+A1+A1+A1+A2
+   44 s
+=== light112
+STRING 12:112 rule on [(456, ('1', 1, 0.0)), (469, ('1', 1, 0.0))] | fermions 444 with mass from the group 76
+   fermions by kind (colour, weak dimension, Y'): (copies before, copies without mass)
+      ('', '1', 1, -0.5) (42.0, 42.0)
+      ('', '1', 1, -1.0) (5.0, 3.0)
+      ('', '1', 1, 0.0) (49.0, 43.0)
+      ('', '1', 1, 0.5) (42.0, 42.0)
+      ('', '1', 1, 1.0) (8.0, 6.0)
+      ('', '1', 2, -0.5) (12.0, 9.0)
+      ('', '1', 2, 0.5) (9.0, 6.0)
+      ('', '3', 1, -0.333) (6.0, 3.0)
+      ('', '3', 1, 0.667) (5.0, 3.0)
+      ('', '3', 2, 0.167) (5.0, 3.0)
+      ('', '3b', 1, -0.667) (8.0, 6.0)
+      ('', '3b', 1, 0.333) (9.0, 6.0)
+      ('', '3b', 2, -0.167) (2.0, 0.0)
+      ('SU(8)', '1', 1, -1.0) (8.0, 8.0)
+      ('SU(8)', '1', 1, 0.0) (114.0, 114.0)
+      ('SU(8)', '1', 1, 1.0) (8.0, 8.0)
+   ordinary scalars by kind: least mass^2, and least among those the group leaves alone
+      ('1', 1, 0.0) copies 63.0 | least -0.0338 | flat 57.0 -0.0338 | negative 11.0 under SU(8) 28.0
+      ('1', 2, -0.5) copies 9.0 | least -0.0253 | flat 6.0 0.0084 | negative 0.0 under SU(8) 0.0
+      ('3b', 1, 0.333) copies 7.0 | least -0.0253 | flat 4.0 0.0 | negative 0.0 under SU(8) 0.0
+      ('3', 1, -0.333) copies 10.0 | least -0.0 | flat 7.0 -0.0 | negative 1.0 under SU(8) 0.0
+      ('3', 2, -0.833) copies 1.0 | least -0.0 | flat 1.0 -0.0 | negative 1.0 under SU(8) 0.0
+      ('1', 1, -0.5) copies 38.0 | least 0.0 | flat 38.0 0.0 | negative 0.0 under SU(8) 0.0
+      ('1', 1, 0.5) copies 38.0 | least 0.0 | flat 38.0 0.0 | negative 0.0 under SU(8) 0.0
+      ('3b', 2, 0.833) copies 1.0 | least 0.0 | flat 1.0 0.0 | negative 0.0 under SU(8) 0.0
+      ('3', 1, 0.667) copies 6.0 | least 0.0084 | flat 6.0 0.0084 | negative 0.0 under SU(8) 0.0
+      ('1', 1, -1.0) copies 6.0 | least 0.0084 | flat 6.0 0.0084 | negative 0.0 under SU(8) 0.0
+      ('1', 2, 0.5) copies 12.0 | least 0.0084 | flat 9.0 0.0084 | negative 0.0 under SU(8) 0.0
+      ('3b', 1, -0.667) copies 3.0 | least 0.0169 | flat 3.0 0.0169 | negative 0.0 under SU(8) 0.0
+      ('1', 1, 1.0) copies 3.0 | least 0.0169 | flat 3.0 0.0169 | negative 0.0 under SU(8) 0.0
+      ('3b', 2, -0.167) copies 3.0 | least 0.0169 | flat 3.0 0.0169 | negative 0.0 under SU(8) 0.0
+   products Q u H: [(236, ('1', 2, -0.5), -0.0253, '', 3), (237, ('1', 2, -0.5), -0.0253, '', 3), (242, ('1', 2, -0.5), -0.0253, '', 3), (243, ('1', 2, -0.5), -0.0253, '', 3), (230, ('1', 2, -0.5), -0.0253, '', 3), (231, ('1', 2, -0.5), -0.0253, '', 3), (515, ('1', 2, -0.5), 0.0084, 'flat', 3), (516, ('1', 2, -0.5), 0.0084, 'flat', 3), (593, ('1', 2, -0.5), 0.0084, 'flat', 3), (594, ('1', 2, -0.5), 0.0084, 'flat', 3), (560, ('1', 2, -0.5), 0.0084, 'flat', 3), (561, ('1', 2, -0.5), 0.0084, 'flat', 3), (7, ('1', 2, -0.5), 0.0084, 'flat', 3), (9, ('1', 2, -0.5), 0.0084, 'flat', 3), (11, ('1', 2, -0.5), 0.0084, 'flat', 3), (8, ('1', 2, -0.5), 0.0084, 'flat', 3)]
+=== grid112
+STRING 12:112 rule place ('A2', 'A2') k_Y 2.6667 | Y . root of every SU(2): [0.0, -0.0, 0.0, -1.0] | free SU(2) 3 of 3 directions
+     T3 added (0, 0, 0) k_Y 2.6667 sin^2 0.2727 | off the grid (fermions, scalars) [84, 152] not under SU(8) [84, 152]
+     T3 added (0, 0, 1) k_Y 3.6667 sin^2 0.2143 | off the grid (fermions, scalars) [80, 96] not under SU(8) [80, 96]
+     T3 added (0, 1, 0) k_Y 3.6667 sin^2 0.2143 | off the grid (fermions, scalars) [80, 96] not under SU(8) [80, 96]
+     T3 added (0, 1, 1) k_Y 4.6667 sin^2 0.1765 | off the grid (fermions, scalars) [52, 88] not under SU(8) [52, 88]
+     T3 added (1, 0, 0) k_Y 3.6667 sin^2 0.2143 | off the grid (fermions, scalars) [80, 96] not under SU(8) [80, 96]
+     T3 added (1, 0, 1) k_Y 4.6667 sin^2 0.1765 | off the grid (fermions, scalars) [52, 88] not under SU(8) [52, 88]
+     T3 added (1, 1, 0) k_Y 4.6667 sin^2 0.1765 | off the grid (fermions, scalars) [52, 88] not under SU(8) [52, 88]
+     T3 added (1, 1, 1) k_Y 5.6667 sin^2 0.15 | off the grid (fermions, scalars) [0, 0] not under SU(8) [0, 0]
+STRING 12:112 rule place ('A2', 'A2') k_Y 2.6667 | Y . root of every SU(2): [0.0, 0.0, 0.0, 1.0] | free SU(2) 3 of 3 directions
+STRING 12:112 rule place ('A2', 'A2') k_Y 2.6667 | Y . root of every SU(2): [-0.0, 0.0, 0.0, 1.0] | free SU(2) 3 of 3 directions
+STRING 12:112 rule place ('A2', 'A2') k_Y 2.6667 | Y . root of every SU(2): [0.0, 0.0, -0.0, -1.0] | free SU(2) 3 of 3 directions
+=== loose
+STRING 10:4 exact first -0.07328 bound -0.07328 [(382, -0.01), (385, -0.1366)]
+   origin A1+A1+A1+A1+A2+A7 | sites with total three 1 | [(('A2', 'A1'), 'cut', [(1.6667, 1, 208), (1.6667, 2, 208), (1.6667, 3, 208)])]
+   after A1+A1+A1+A1+A2+A7 | sites with total three 1 | []
+   lone A1+A1+A1+A1+A2+A7 | sites with total three 1 | []
+STRING 13:3 exact first -0.03708 bound -0.03708 [(107, -0.1683), (222, 0.0357), (242, 0.0357), (248, -0.0514)]
+   origin A1+A1+A1+A1+A1+A3+A7 | sites with total three 2 | [(('A3', 'A1'), 'complete', [(2.6667, 3, 268), (2.6667, 3, 364), (3.6667, 2, 348), (4.6667, 1, 140), (4.6667, 1, 300)]), (('A3', 'A1'), 'complete', [(1.6667, 3, 160), (2.6667, 3, 268)])]
+   after A1+A1+A1+A1+A1+A1+A1+A7 | sites with total three 0 | []
+   lone A1+A1+A1+A1+A1+A3+A7 | sites with total three 2 | [(('A3', 'A1'), 'complete', [(2.6667, 3, 268), (3.6667, 2, 348), (4.6667, 1, 140), (4.6667, 1, 300)]), (('A3', 'A1'), 'complete', [(2.6667, 3, 268)])]
+=== again
+0:0 -0.0528 A3+A4+A7 | generators (found, by roots) (107, 107) | own [('A4', 'A1', '', [(1.6667, 0), (1.6667, 160)])] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 160), (1.8889, 386), (3.6667, 192)]), ('A5', 'A1', '', [(1.6667, 160), (3.6667, 192)])] | dealt -0.0788 [] 12 s
+9:0 -0.0391 A2+A3+A7 | generators (found, by roots) (93, 93) | own [] | lone [('A3', 'A1', '', [(1.6667, 160), (1.6667, 564), (3.6667, 356), (4.3333, 246), (4.6667, 436)]), ('A3', 'A1', '', [(1.6667, 160), (1.6667, 564), (3.6667, 356), (4.3333, 246), (4.6667, 532)])] | dealt -0.0477 [] 16 s
+13:0 -0.0211 A1+A1+A1+A3+A7 | generators (found, by roots) (93, 93) | own [('A3', 'A1', '', [(1.6667, 288), (4.6667, 156)])] | lone [] | dealt -0.0338 [('A3', 'A1', '', [(2.6667, 284), (2.6667, 508), (3.0, 318)]), ('A3', 'A1', '', [(1.6667, 288), (2.6667, 284), (4.6667, 508)])] 20 s
+4:1 -0.0145 A1+A1+A1+A1+A1+A1+A1+A1+A1+A5 | generators (found, by roots) (80, 64) | own [('A5', 'A2', '', [(1.6667, 0), (1.6667, 96)]), ('A5', 'A1', '', [(1.6667, 96)])] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 96)]), ('A5', 'A1', '', [(1.6667, 96)])] | dealt -0.0221 [] 22 s
+13:1 -0.0239 A1+A1+A3+A7 | generators (found, by roots) (89, 89) | own [] | lone [] | dealt -0.0296 [] 24 s
+0:2 -0.0204 A3+A3+A7 | generators (found, by roots) (97, 95) | own [] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 96)]), ('A5', 'A1', '', [(1.6667, 96)])] | dealt -0.0872 [] 27 s
+4:2 -0.0074 A1+A2+A5+A7 | generators (found, by roots) (113, 113) | own [('A5', 'A2', '', [(1.6667, 0), (1.6667, 128), (2.1111, 400)]), ('A5', 'A1', '', [(1.6667, 128)])] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 128), (2.1111, 400)]), ('A5', 'A1', '', [(1.6667, 128)])] | dealt -0.0125 [('A5', 'A2', '', [(1.6667, 0), (1.6667, 128)]), ('A5', 'A1', '', [(1.6667, 128)])] 28 s
+13:2 -0.0158 A1+A1+A1+A3+A7 | generators (found, by roots) (93, 93) | own [('A3', 'A1', '', [(1.6667, 192)])] | lone [('A3', 'A1', '', [(1.6667, 192), (3.6667, 476), (3.8889, 482), (4.6667, 208)])] | dealt -0.0147 [] 33 s
+0:3 -0.0232 A3+A3+A7 | generators (found, by roots) (97, 95) | own [] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 96), (1.8889, 302), (3.6667, 192)]), ('A5', 'A1', '', [(1.6667, 96), (3.6667, 192)])] | dealt -0.1154 [] 36 s
+1:0 -0.0109 A1+A1+A1+A1+A1+A1+A1+A1+A1+A5 | generators (found, by roots) (80, 64) | own [('A5', 'A2', '', [(1.6667, 0), (1.6667, 288)]), ('A5', 'A1', '', [(1.6667, 288)])] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 288)]), ('A5', 'A1', '', [(1.6667, 288)])] | dealt -0.0561 [] 40 s
+2:0 -0.0317 A1+A4+A7 | generators (found, by roots) (97, 97) | own [('A4', 'A1', '', [(1.6667, 0), (1.6667, 288), (3.6667, 448)])] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 288), (3.6667, 448)]), ('A5', 'A1', '', [(1.6667, 288), (3.6667, 448)])] | dealt -0.0486 [('A5', 'A2', '', [(1.6667, 0), (1.6667, 288)]), ('A5', 'A1', '', [(1.6667, 288)])] 47 s
+3:0 -0.0296 A1+A2+A5+A7 | generators (found, by roots) (113, 113) | own [('A5', 'A2', '', [(1.6667, 0), (1.6667, 160)]), ('A5', 'A1', '', [(1.6667, 160)])] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 160), (4.3333, 282)]), ('A5', 'A1', '', [(1.6667, 160), (4.3333, 282)])] | dealt -0.0735 [('A5', 'A2', '', [(1.6667, 0), (1.6667, 160)]), ('A5', 'A1', '', [(1.6667, 160)])] 52 s
+5:0 -0.0253 A1+A1+A2+A3+A7 | generators (found, by roots) (97, 97) | own [] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 288)]), ('A5', 'A1', '', [(1.6667, 288)])] | dealt -0.0665 [('A5', 'A2', '', [(1.6667, 0), (1.6667, 288)]), ('A5', 'A1', '', [(1.6667, 288)])] 57 s
+6:0 -0.0084 A1+A1+A1+A1+A1+A3+A7 | generators (found, by roots) (107, 95) | own [] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 160)]), ('A5', 'A1', '', [(1.6667, 160)])] | dealt -0.0331 [('A5', 'A2', '', [(1.6667, 0), (1.6667, 160), (2.1111, 338)]), ('A5', 'A1', '', [(1.6667, 160)])] 61 s
+7:0 -0.0338 A1+A1+A3+A5+A7 | generators (found, by roots) (121, 121) | own [('A5', 'A2', '', [(1.6667, 0), (1.6667, 288)]), ('A5', 'A1', '', [(1.6667, 288)])] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 288)]), ('A5', 'A1', '', [(1.6667, 288)])] | dealt -0.0685 [] 64 s
+8:0 -0.0528 A3+A3+A7 | generators (found, by roots) (99, 99) | own [] | lone [] | dealt -0.0783 [] 67 s
+11:0 -0.0169 A1+A1+A1+A1+A7 | generators (found, by roots) (84, 84) | own [] | lone [('A3', 'A1', '', [(1.6667, 160), (1.6667, 528), (1.6667, 564), (2.4167, 494), (2.4167, 642)]), ('A3', 'A1', '', [(1.6667, 160), (1.6667, 432), (1.6667, 564), (2.4167, 514), (2.4167, 654)])] | dealt -0.019 [] 74 s
+12:0 -0.038 A1+A1+A1+A2+A3+A7 | generators (found, by roots) (101, 99) | own [] | lone [('A3', 'A1', '', [(2.6667, 252), (2.6667, 412)]), ('A3', 'A1', '', [(1.6667, 224), (2.6667, 252)])] | dealt -0.0539 [] 77 s
+14:0 -0.0428 A1+A1+A1+A2+A7 | generators (found, by roots) (84, 84) | own [] | lone [('A3', 'A1', '', [(1.6667, 160)]), ('A3', 'A1', '', [(1.6667, 160)])] | dealt -0.0475 [] 82 s
+15:0 -0.0521 A3+A3+A7 | generators (found, by roots) (94, 94) | own [] | lone [] | dealt -0.0418 [] 86 s
+16:0 -0.0391 A2+A4+A7 | generators (found, by roots) (101, 101) | own [('A4', 'A1', '', [(1.6667, 0), (1.6667, 160), (4.3333, 258)])] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 160), (4.3333, 258)]), ('A5', 'A1', '', [(1.6667, 160), (4.3333, 258)])] | dealt -0.0627 [('A5', 'A2', '', [(1.6667, 0), (1.6667, 160)]), ('A5', 'A1', '', [(1.6667, 160)])] 89 s
+18:0 -0.0243 A1+A1+A3+A7 | generators (found, by roots) (89, 89) | own [] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 160), (4.6667, 172)]), ('A5', 'A1', '', [(1.6667, 160), (4.6667, 172)])] | dealt -0.0442 [] 96 s
+19:0 -0.0317 A3+A3+A7 | generators (found, by roots) (99, 99) | own [] | lone [('A4', 'A1', '', [(1.6667, 0), (1.6667, 160), (1.8889, 382), (3.6667, 192)])] | dealt -0.0383 [] 100 s
+3:1 -0.0101 A2+A4+A7 | generators (found, by roots) (100, 100) | own [('A4', 'A1', '', [(1.6667, 0), (1.6667, 96)]), ('A7', 'A4', '', [(1.6667, 0)])] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 96), (1.963, 424), (4.3333, 282)]), ('A5', 'A1', '', [(1.6667, 96), (4.3333, 282)]), ('A7', 'A4', 'cut', [(1.4928, 750), (1.5833, 744), (1.6667, 0), (2.6667, 220), (3.4444, 736)])] | dealt -0.0389 [('A5', 'A2', '', [(1.6667, 0), (1.6667, 96)]), ('A5', 'A1', '', [(1.6667, 96)])] 109 s
+6:1 -0.0084 A1+A1+A1+A1+A1+A3+A7 | generators (found, by roots) (103, 95) | own [] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 96)]), ('A5', 'A1', '', [(1.6667, 96)])] | dealt -0.0303 [] 112 s
+10:1 -0.0264 A1+A1+A1+A3+A7 | generators (found, by roots) (93, 93) | own [('A3', 'A1', '', [(1.6667, 96)]), ('A3', 'A1', '', [(1.6667, 96)])] | lone [('A3', 'A1', '', [(1.6667, 96)]), ('A3', 'A1', '', [(1.6667, 96)])] | dealt -0.0303 [('A3', 'A1', '', [(1.6667, 96)]), ('A3', 'A1', '', [(1.6667, 96)])] 119 s
+11:1 -0.0422 A1+A3+A7 | generators (found, by roots) (88, 85) | own [] | lone [('A3', 'A1', '', [(1.6667, 128)]), ('A3', 'A1', 'cut', [(1.6667, 128)])] | dealt -0.0475 [] 125 s
+12:1 -0.0296 A1+A1+A1+A1+A1+A1+A1+A7 | generators (found, by roots) (89, 89) | own [] | lone [('A3', 'A1', '', [(2.6667, 268), (2.6667, 332), (3.6667, 208)]), ('A3', 'A1', '', [(1.6667, 128), (2.6667, 268)])] | dealt -0.0633 [] 129 s
+14:1 -0.0225 A1+A1+A1+A3+A7 | generators (found, by roots) (94, 92) | own [] | lone [] | dealt -0.0142 [] 132 s
+15:1 -0.0439 A1+A1+A3+A7 | generators (found, by roots) (90, 88) | own [] | lone [] | dealt -0.0488 [] 133 s
+2:2 -0.0338 A1+A3+A7 | generators (found, by roots) (89, 89) | own [] | lone [('A3', 'A1', '', [(1.6667, 96), (3.6667, 384)]), ('A3', 'A1', '', [(1.6667, 96), (3.6667, 384)])] | dealt -0.0464 [('A3', 'A1', '', [(1.6667, 96)]), ('A3', 'A1', '', [(1.6667, 96)])] 137 s
+6:2 -0.0033 A1+A1+A1+A1+A1+A7 | generators (found, by roots) (91, 81) | own [] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 128), (2.1111, 400)]), ('A5', 'A1', '', [(1.6667, 128)])] | dealt -0.0124 [] 140 s
+7:2 -0.0422 A1+A3+A7 | generators (found, by roots) (87, 85) | own [] | lone [('A3', 'A1', 'cut', [(1.6667, 128)]), ('A3', 'A1', '', [(1.6667, 128)])] | dealt -0.0418 [] 150 s
+11:2 -0.019 A1+A1+A1+A3+A7 | generators (found, by roots) (93, 93) | own [('A3', 'A1', '', [(1.6667, 96), (3.6667, 384)]), ('A3', 'A1', '', [(1.6667, 96), (3.6667, 384)])] | lone [('A3', 'A1', '', [(1.6667, 96), (3.6667, 384)]), ('A3', 'A1', '', [(1.6667, 96), (3.6667, 384)])] | dealt -0.0296 [] 155 s
+15:2 -0.0633 A1+A1+A1+A1+A3+A7 | generators (found, by roots) (95, 95) | own [('A3', 'A1', '', [(1.6667, 288)]), ('A3', 'A1', '', [(1.6667, 288)]), ('A7', 'A1', '', [(1.6667, 320), (2.6667, 248), (3.6667, 176), (4.6667, 72)]), ('A7', 'A1', '', [(1.6667, 320), (2.6667, 248), (3.6667, 176), (4.6667, 72)])] | lone [('A3', 'A1', '', [(1.6667, 288)]), ('A3', 'A1', '', [(1.6667, 288)]), ('A7', 'A1', '', [(1.6667, 320), (2.6667, 248), (3.6667, 176), (4.6667, 72)]), ('A7', 'A1', '', [(1.6667, 320), (2.6667, 248), (3.6667, 176), (4.6667, 72)])] | dealt -0.07 [('A3', 'A1', '', [(1.6667, 288)]), ('A3', 'A1', '', [(1.6667, 288)]), ('A7', 'A1', '', [(1.6667, 320), (2.6667, 248), (3.6667, 176), (4.6667, 72)]), ('A7', 'A1', '', [(1.6667, 320), (2.6667, 248), (3.6667, 176), (4.6667, 72)])] 166 s
+13:3 -0.0304 A1+A1+A1+A3+A7 | generators (found, by roots) (90, 90) | own [('A3', 'A1', '', [(2.6667, 268), (2.6667, 364)]), ('A3', 'A1', '', [(1.6667, 160), (2.6667, 268)])] | lone [('A3', 'A1', '', [(2.6667, 268), (3.6667, 348), (4.6667, 140), (4.6667, 300)]), ('A3', 'A1', '', [(2.6667, 268)])] | dealt -0.0528 [] 175 s
+15:3 -0.0464 A1+A1+A3+A7 | generators (found, by roots) (91, 91) | own [] | lone [] | dealt -0.0369 [('A3', 'A1', '', [(1.6667, 224)]), ('A3', 'A1', '', [(1.6667, 224)])] 177 s
+10:4 -0.0422 A1+A1+A1+A1+A2+A7 | generators (found, by roots) (91, 91) | own [('A2', 'A1', '', [(1.6667, 208)])] | lone [] | dealt -0.0509 [] 191 s
+13:4 -0.0169 A1+A1+A1+A1+A2+A7 | generators (found, by roots) (91, 91) | own [('A2', 'A1', '', [(2.6667, 380)])] | lone [('A3', 'A1', '', [(2.6667, 380), (2.6667, 540)]), ('A3', 'A1', '', [(1.6667, 288), (2.6667, 380)])] | dealt -0.0514 [('A3', 'A1', '', [(1.6667, 288)])] 197 s
+19:5 -0.0443 A1+A1+A3+A3+A7 | generators (found, by roots) (103, 103) | own [('A3', 'A1', '', [(1.6667, 96)]), ('A3', 'A1', '', [(1.6667, 96)])] | lone [('A3', 'A1', '', [(1.6667, 96)]), ('A3', 'A1', '', [(1.6667, 96)])] | dealt -0.0447 [] 198 s
+7:6 -0.0591 A1+A1+A1+A3+A3+A7 | generators (found, by roots) (105, 105) | own [('A3', 'A1', '', [(1.6667, 288)]), ('A3', 'A1', '', [(1.6667, 288)])] | lone [('A3', 'A1', '', [(1.6667, 288)]), ('A3', 'A1', '', [(1.6667, 288)])] | dealt -0.0633 [] 201 s
+11:6 -0.0225 A1+A1+A1+A1+A1+A1+A1+A1+A1 | generators (found, by roots) (46, 30) | own [] | lone [('A3', 'A1', '', [(1.6667, 96), (1.6667, 464), (1.6667, 500), (2.4167, 486), (2.4167, 586)]), ('A3', 'A1', '', [(1.6667, 96), (1.6667, 432), (1.6667, 500), (2.4167, 522), (2.4167, 582)])] | dealt -0.0464 [('A3', 'A1', '', [(1.6667, 96), (1.6667, 464), (1.6667, 500), (2.4167, 576), (2.6667, 496)]), ('A3', 'A1', '', [(1.6667, 96), (1.6667, 432), (1.6667, 500), (2.4167, 576), (3.4167, 576)])] 215 s
+19:6 -0.0485 A3+A3+A7 | generators (found, by roots) (97, 97) | own [] | lone [('A3', 'A1', '', [(1.6667, 160), (3.6667, 128)]), ('A3', 'A1', '', [(1.6667, 160)])] | dealt -0.0598 [] 216 s
+1:7 -0.0401 A1+A1+A1+A3+A7 | generators (found, by roots) (93, 93) | own [('A3', 'A1', '', [(1.6667, 128)]), ('A3', 'A1', '', [(1.6667, 128)])] | lone [('A3', 'A1', '', [(1.6667, 128)]), ('A3', 'A1', '', [(1.6667, 128)])] | dealt -0.0453 [('A3', 'A1', '', [(1.6667, 128)]), ('A3', 'A1', '', [(1.6667, 128)])] 225 s
+1:8 -0.022 A1+A1+A1+A3+A7 | generators (found, by roots) (94, 90) | own [] | lone [('A3', 'A1', 'cut', [(1.6667, 160)]), ('A3', 'A1', 'cut', [(1.6667, 160)])] | dealt -0.0317 [] 249 s
+5:8 -0.038 A1+A1+A1+A3+A7 | generators (found, by roots) (93, 93) | own [] | lone [('A3', 'A1', '', [(1.6667, 96)]), ('A3', 'A1', '', [(1.6667, 96)])] | dealt -0.044 [] 254 s
+10:8 -0.0438 A1+A1+A1+A1+A7 | generators (found, by roots) (83, 77) | own [] | lone [('A3', 'A1', '', [(1.6667, 128)]), ('A3', 'A1', 'cut', [(1.6667, 128)])] | dealt -0.0594 [] 267 s
+14:8 -0.0507 A1+A1+A1+A1+A1+A1+A1+A1+A7 | generators (found, by roots) (91, 91) | own [] | lone [('A3', 'A1', '', [(1.6667, 96)]), ('A3', 'A1', '', [(1.6667, 96)])] | dealt -0.0597 [('A3', 'A1', '', [(1.6667, 96)]), ('A3', 'A1', '', [(1.6667, 96)])] 269 s
+1:9 -0.0394 A1+A1+A1+A3+A7 | generators (found, by roots) (95, 91) | own [] | lone [('A3', 'A1', '', [(1.6667, 288)]), ('A3', 'A1', '', [(1.6667, 288)])] | dealt -0.0503 [] 272 s
+14:9 -0.045 A1+A1+A3+A7 | generators (found, by roots) (93, 89) | own [] | lone [('A3', 'A1', '', [(1.6667, 160), (4.6667, 332)]), ('A3', 'A1', '', [(1.6667, 160), (4.6667, 332)])] | dealt -0.0711 [] 275 s
+6:10 -0.045 A3+A3+A7 | generators (found, by roots) (100, 100) | own [] | lone [('A3', 'A1', '', [(1.6667, 352)]), ('A3', 'A1', '', [(1.6667, 352)])] | dealt -0.0301 [('A3', 'A1', '', [(2.6667, 288)])] 286 s
+13:10 -0.0116 A1+A7 | generators (found, by roots) (68, 68) | own [] | lone [('A3', 'A1', '', [(2.6667, 412), (2.6667, 444), (4.6667, 156)]), ('A3', 'A1', '', [(1.6667, 224), (2.6667, 412), (3.6667, 352), (4.6667, 156)])] | dealt -0.0324 [] 293 s
+13:11 -0.0285 A1+A1+A3+A7 | generators (found, by roots) (91, 91) | own [('A3', 'A1', '', [(2.6667, 372)])] | lone [('A3', 'A1', '', [(2.6667, 372), (2.6667, 468)]), ('A3', 'A1', '', [(1.6667, 160), (2.6667, 372)])] | dealt -0.0443 [('A3', 'A1', '', [(1.6667, 160), (3.6667, 256)])] 296 s
+13:12 -0.038 A1+A1+A1+A2+A7 | generators (found, by roots) (89, 89) | own [('A2', 'A1', '', [(2.6667, 624)])] | lone [('A2', 'A1', '', [(2.6667, 624)])] | dealt -0.0318 [('A3', 'A1', '', [(1.6667, 320)])] 299 s
+19:12 -0.0084 A1+A1+A1+A1+A3+A7 | generators (found, by roots) (103, 93) | own [] | lone [('A5', 'A2', '', [(1.6667, 0), (1.6667, 96)]), ('A5', 'A1', '', [(1.6667, 96)])] | dealt -0.0203 [] 300 s
+15:13 -0.0032 A1+A1+A1+A7 | generators (found, by roots) (83, 77) | own [] | lone [('A3', 'A1', '', [(1.6667, 160)]), ('A3', 'A1', '', [(1.6667, 160)])] | dealt -0.0239 [] 303 s
+looked 56 | a charge after own group 22 after the lone field 48 both 20 | after a dealt group that falls 19 of 56 | own groups with mixed forces 19 | searches cut 6
+=== drag
+STRING 0:0 rule -0.05277 | division scalars 128 pulled down 96
+   place ('A4', 'A1') k_Y 1.6667 | pulled: {'SU(8) (1,1) -0.5': (48, -0.785), 'SU(8) (1,1) 0.5': (48, -0.785)}
+   place ('A4', 'A1') k_Y 1.6667 | pulled: {'SU(8) (1,1) 0.0': (96, -0.785)}
+STRING 7:0 rule -0.03377 | division scalars 256 pulled down 96
+   place ('A5', 'A2') k_Y 1.6667 | pulled: {'SU(8) (3b,1) 0.333': (24, -0.25), 'SU(8) (1,2) -0.5': (16, -0.25), 'SU(8) (1,1) 0.0': (16, -0.25), 'SU(8) (3,1) -0.333': (24, -0.25), 'SU(8) (1,2) 0.5': (16, -0.25)}
+   place ('A5', 'A1') k_Y 1.6667 | pulled: {'SU(8) (3,1) 0.167': (24, -0.25), 'SU(8) (1,1) 0.5': (24, -0.25), 'SU(8) (1,1) -0.5': (24, -0.25), 'SU(8) (3b,1) -0.167': (24, -0.25)}
+   place ('A5', 'A1') k_Y 1.6667 | pulled: {'SU(8) (3,1) 0.167': (24, -0.25), 'SU(8) (1,1) -0.5': (24, -0.25), 'SU(8) (1,1) 0.5': (24, -0.25), 'SU(8) (3b,1) -0.167': (24, -0.25)}
+STRING 2:0 rule -0.03166 | division scalars 256 pulled down 176
+   place ('A4', 'A1') k_Y 1.6667 | pulled: {'SU(8) (1,1) 0.0': (96, -0.507), 'SU(8) (1,2) 0.5': (16, -0.049), 'SU(8) (3,1) -0.333': (24, -0.049), 'SU(8) (1,2) -0.5': (16, -0.049), 'SU(8) (3b,1) 0.333': (24, -0.049)}
+   place ('A4', 'A1') k_Y 1.6667 | pulled: {'SU(8) (1,1) -0.5': (48, -0.507), 'SU(8) (1,1) 0.5': (48, -0.507), 'SU(8) (1,2) 0.0': (32, -0.049), 'SU(8) (3,1) 0.167': (24, -0.049), 'SU(8) (3b,1) -0.167': (24, -0.049)}
+STRING 3:0 rule -0.02955 | division scalars 128 pulled down 128
+   place ('A5', 'A2') k_Y 1.6667 | pulled: {'SU(8) (1,1) 0.0': (128, -0.338)}
+   place ('A5', 'A1') k_Y 1.6667 | pulled: {'SU(8) (1,2) 0.0': (128, -0.338)}
+STRING 13:0 rule -0.02111 | division scalars 256 pulled down 96
+   place ('A3', 'A1') k_Y 4.6667 | pulled: {'SU(8) (1,1) 0.0': (96, -0.659)}
+STRING 4:1 rule -0.01447 | division scalars 128 pulled down 0
+   place ('A5', 'A2') k_Y 1.6667 | pulled: {}
+   place ('A5', 'A1') k_Y 1.6667 | pulled: {}
+STRING 1:0 rule -0.01086 | division scalars 256 pulled down 64
+   place ('A5', 'A2') k_Y 1.6667 | pulled: {'SU(8) (1,1) 0.0': (64, -0.383)}
+   place ('A5', 'A1') k_Y 1.6667 | pulled: {'SU(8) (1,2) 0.0': (64, -0.383)}
+STRING 3:1 rule -0.01013 | division scalars 344 pulled down 0
+   place ('A4', 'A1') k_Y 1.6667 | pulled: {}
+   place ('A7', 'A4') k_Y 1.6667 | pulled: {}
+STRING 4:2 rule -0.00739 | division scalars 216 pulled down 60
+   place ('A5', 'A2') k_Y 1.6667 | pulled: {'(1,1) 0.0': (28, -0.332), 'SU(8) (1,1) 0.0': (32, -0.25)}
+   place ('A5', 'A1') k_Y 1.6667 | pulled: {'(1,1) 0.0': (28, -0.332), 'SU(8) (1,2) 0.0': (32, -0.25)}
+=== drag2
+STRING 15:2 rule -0.06333 | division scalars 128 pulled down 48
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'(1,1) 0.0': (48, -0.414)}
+   place ('A7', 'A1') k_Y 1.6667 | pulled: {'(1,1) 0.0': (48, -0.414)}
+   place ('A7', 'A1') k_Y 2.6667 | pulled: {'(1,1) 0.0': (48, -0.414)}
+   place ('A7', 'A1') k_Y 3.6667 | pulled: {'(1,1) 0.0': (48, -0.414)}
+   place ('A7', 'A1') k_Y 4.6667 | pulled: {'(1,1) 0.0': (48, -0.414)}
+STRING 7:6 rule -0.0591 | division scalars 320 pulled down 112
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'(1,1) 0.0': (48, -0.67), '(3,2) 0.167': (24, -0.379), '(1,2) -0.5': (8, -0.379), '(3b,2) -0.167': (24, -0.379), '(1,2) 0.5': (8, -0.379)}
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'(1,1) 0.0': (56, -0.67), '(3b,1) -0.667': (12, -0.379), '(3b,1) 0.333': (12, -0.379), '(1,1) 1.0': (4, -0.379), '(3,1) 0.667': (12, -0.379), '(3,1) -0.333': (12, -0.379), '(1,1) -1.0': (4, -0.379)}
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'(1,1) 0.0': (56, -0.67), '(3b,1) 0.333': (12, -0.379), '(3b,1) -0.667': (12, -0.379), '(1,1) 1.0': (4, -0.379), '(3,1) -0.333': (12, -0.379), '(3,1) 0.667': (12, -0.379), '(1,1) -1.0': (4, -0.379)}
+STRING 19:5 rule -0.04433 | division scalars 128 pulled down 64
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'(1,1) 0.0': (64, -0.377)}
+STRING 10:1 rule -0.02639 | division scalars 64 pulled down 52
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'(1,2) 0.5': (16, -0.381), '(1,2) -0.5': (16, -0.381), '(1,1) 0.0': (20, -0.369)}
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'(1,2) -0.5': (16, -0.381), '(1,2) 0.5': (16, -0.381), '(1,1) 0.0': (20, -0.369)}
+STRING 11:2 rule -0.019 | division scalars 80 pulled down 52
+   place ('A3', 'A1') k_Y 3.6667 | pulled: {'(1,1) 0.0': (16, -0.338), '(1,1) -0.5': (6, -0.256), '(1,1) 0.5': (6, -0.256), '(1,1) 1.0': (4, -0.09), '(1,1) -1.0': (4, -0.09), '(1,2) -0.5': (8, -0.088), '(1,2) 0.5': (8, -0.088)}
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'(1,1) 0.0': (36, -0.338), '(1,2) -0.5': (8, -0.088), '(1,2) 0.5': (8, -0.088)}
+   place ('A3', 'A1') k_Y 3.6667 | pulled: {'(1,1) 0.0': (16, -0.338), '(1,1) -0.5': (6, -0.256), '(1,1) 0.5': (6, -0.256), '(1,1) 1.0': (4, -0.09), '(1,1) -1.0': (4, -0.09), '(1,2) 0.5': (8, -0.088), '(1,2) -0.5': (8, -0.088)}
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'(1,1) 0.0': (36, -0.338), '(1,2) 0.5': (8, -0.088), '(1,2) -0.5': (8, -0.088)}
+STRING 13:4 rule -0.01689 | division scalars 288 pulled down 0
+   place ('A2', 'A1') k_Y 2.6667 | pulled: {}
+STRING 13:2 rule -0.01583 | division scalars 240 pulled down 100
+   place ('A3', 'A1') k_Y 1.6667 | pulled: {'SU(8) (1,1) 0.5': (32, -0.669), 'SU(8) (1,1) -0.5': (32, -0.669), '(1,1) 0.0': (16, -0.38), '(3b,1) 0.333': (6, -0.38), '(1,2) -0.5': (4, -0.38), '(1,2) 0.5': (4, -0.38), '(3,1) -0.333': (6, -0.38)}
+STRING 13:3 exact -0.03708 | division scalars 224 pulled down 0
+=== down
+STRING 0:0 rule first -0.05277 bound -0.05277 [(163, 0.25, -0.0478), (317, 0.25, -0.0028), (455, 0.25, -0.0647), (547, 0.25, -0.0957)] | forces A3+A4+A7 | generators (found, by roots) (107, 107)
+   division scalars 128 | least sum u c along the group -0.785 | how many negative 96 | one-loop mass^2 of the least 0.0584 | most negative one-loop mass^2 of all 0.0584
+   second group, by the masses of the origin and among the 304 fields still without tree mass: -0.05277 bound -0.05277 [(202, -0.0478), (336, -0.0028), (460, -0.0647), (542, -0.0957)] | forces A3+A3+A7 U(1) 16 sites with total three 0 with Y []
+   place ('A4', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 0, 160, 1272) | sin^2 0.375 | neutral fields 203 that can enter a sum zero 202 of negative mass^2 at the origin 53 | with all of them on: colour in A4 weak in A4 | forces A4
+   place ('A4', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 0, 1272) | sin^2 0.375 | neutral fields 207 that can enter a sum zero 207 of negative mass^2 at the origin 57 | with all of them on: colour in A4 weak in A4 | forces A4
+   95 s
+STRING 7:0 rule first -0.03377 bound -0.03377 [(203, 0.25, -0.0816), (204, 0.25, -0.0816), (468, 0.25, 0.0141), (469, 0.25, 0.0141)] | forces A1+A1+A3+A5+A7 | generators (found, by roots) (121, 121)
+   division scalars 256 | least sum u c along the group -0.25 | how many negative 96 | one-loop mass^2 of the least 0.0943 | most negative one-loop mass^2 of all 0.0858
+   second group, by the masses of the origin and among the 282 fields still without tree mass: -0.01689 bound -0.01689 [(150, -0.0169), (372, 0.0141), (436, 0.0141), (482, -0.0788)] | forces A1+A1+A1+A1+A1+A3+A7 U(1) 15 sites with total three 0 with Y []
+   place ('A5', 'A2') off the grid and not under SU(8): 0 | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 0, 1224) | sin^2 0.375 | neutral fields 150 that can enter a sum zero 144 of negative mass^2 at the origin 10 | with all of them on: colour in A5 weak in A5 | forces A1+A5
+   place ('A5', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 0, 288, 1224) | sin^2 0.375 | neutral fields 159 that can enter a sum zero 159 of negative mass^2 at the origin 17 | with all of them on: colour in A2 weak in A1 | forces A1+A2
+   place ('A5', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 288, 1224) | sin^2 0.375 | neutral fields 152 that can enter a sum zero 152 of negative mass^2 at the origin 14 | with all of them on: colour in A3 weak in A1 | forces A1+A1+A3
+   place ('A5', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 0, 288, 1224) | sin^2 0.375 | neutral fields 158 that can enter a sum zero 158 of negative mass^2 at the origin 16 | with all of them on: colour in A2 weak in A1 | forces A1+A2
+   15 s
+STRING 2:0 rule first -0.03166 bound -0.03166 [(201, 0.25, -0.007), (237, 0.25, -0.0929), (420, 0.25, -0.0211), (496, 0.25, -0.0056)] | forces A1+A4+A7 | generators (found, by roots) (97, 97)
+   division scalars 256 | least sum u c along the group -0.5072 | how many negative 176 | one-loop mass^2 of the least 0.1154 | most negative one-loop mass^2 of all 0.1154
+   second group, by the masses of the origin and among the 238 fields still without tree mass: -0.00633 bound -0.00633 [(177, -0.007), (204, -0.007), (503, -0.0056), (518, -0.0056)] | forces A1+A3+A7 U(1) 15 sites with total three 0 with Y []
+   place ('A4', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 0, 1240) | sin^2 0.375 | neutral fields 163 that can enter a sum zero 163 of negative mass^2 at the origin 26 | with all of them on: colour in A4 weak in A4 | forces A4
+   place ('A4', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (1.6667, 1, 288, 1240) | sin^2 0.375 | neutral fields 90 that can enter a sum zero 90 of negative mass^2 at the origin 18 | with all of them on: colour in A4 weak in A4 | forces A4
+   17 s
+STRING 3:0 rule first -0.02955 bound -0.02955 [(191, 0.25, -0.0816), (242, 0.25, 0.0338), (456, 0.25, 0.0169), (564, 0.25, -0.0872)] | forces A1+A2+A5+A7 | generators (found, by roots) (113, 113)
+   division scalars 128 | least sum u c along the group -0.3378 | how many negative 128 | one-loop mass^2 of the least 0.0584 | most negative one-loop mass^2 of all 0.0584
+   second group, by the masses of the origin and among the 318 fields still without tree mass: -0.02238 bound -0.02238 [(124, -0.0225), (226, -0.0816), (274, 0.0338), (281, 0.0338), (397, 0.0296), (411, 0.0296), (427, -0.0422), (433, 0.0169), (449, -0.0549)] | forces A2+A3+A7 U(1) 13 sites with total three 0 with Y []
+   place ('A5', 'A2') off the grid and not under SU(8): 0 | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 0, 1304) | sin^2 0.375 | neutral fields 201 that can enter a sum zero 201 of negative mass^2 at the origin 21 | with all of them on: colour in A4 weak in A4 | forces A4
+   place ('A5', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 0, 160, 1304) | sin^2 0.375 | neutral fields 219 that can enter a sum zero 219 of negative mass^2 at the origin 22 | with all of them on: colour in A2 weak in A1 | forces A1+A2
+   place ('A5', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 0, 160, 1304) | sin^2 0.375 | neutral fields 201 that can enter a sum zero 201 of negative mass^2 at the origin 17 | with all of them on: colour in A2 weak in A1 | forces A1+A2
+   26 s
+STRING 13:0 rule first -0.02111 bound -0.02111 [(210, 0.25, -0.0422), (241, 0.25, -0.0422), (358, 0.25, -0.0), (373, 0.25, -0.0)] | forces A1+A1+A1+A3+A7 | generators (found, by roots) (93, 93)
+   division scalars 256 | least sum u c along the group -0.6594 | how many negative 96 | one-loop mass^2 of the least 0.0718 | most negative one-loop mass^2 of all 0.0549
+   second group, by the masses of the origin and among the 294 fields still without tree mass: -0.01801 bound -0.01801 [(152, -0.0507), (154, -0.0507), (224, -0.0422), (227, -0.0422), (371, -0.0), (390, -0.0), (440, 0.0169), (520, 0.0169), (523, 0.0169), (528, -0.0169), (531, -0.0169), (535, -0.0169)] | forces A1+A1+A7 U(1) 10 sites with total three 0 with Y []
+   place ('A3', 'A1') off the grid and not under SU(8): 156 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (4.6667, 0, 156, 1320) | sin^2 0.1765 | neutral fields 73 that can enter a sum zero 45 of negative mass^2 at the origin 19 | with all of them on: colour in A2 weak in A1 | forces A1+A1+A2+A7
+   9 s
+STRING 4:1 rule first -0.01447 bound -0.01447 [(78, 0.143, -0.0042), (79, 0.143, -0.0042), (90, 0.143, -0.0042), (93, 0.143, -0.0042), (238, 0.143, -0.0281), (254, 0.143, -0.0281), (278, 0.143, -0.0281)] | forces A1+A1+A1+A1+A1+A1+A1+A1+A1+A5 | generators (found, by roots) (80, 64)
+   division scalars 128 | least sum u c along the group -0.0 | how many negative 0 | one-loop mass^2 of the least 0.0394 | most negative one-loop mass^2 of all -0.0
+   second group, by the masses of the origin and among the 129 fields still without tree mass: 0.00099 bound 0.00099 [(128, 0.0169), (155, -0.0141), (157, -0.0141), (165, -0.0141), (166, -0.0141), (174, -0.0141), (175, -0.0141), (229, 0.0141), (237, 0.0141), (256, 0.0141), (264, 0.0141), (270, 0.0141), (282, 0.0141)] | forces A1+A1+A1+A1+A1 U(1) 6 sites with total three 0 with Y []
+   place ('A5', 'A2') off the grid and not under SU(8): no SU(8) | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 0, 904) | sin^2 0.375 | neutral fields 91 that can enter a sum zero 85 of negative mass^2 at the origin 73 | with all of them on: colour in A5 weak in A5 | forces A1+A5
+   place ('A5', 'A1') off the grid and not under SU(8): no SU(8) | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 96, 904) | sin^2 0.375 | neutral fields 89 that can enter a sum zero 85 of negative mass^2 at the origin 73 | with all of them on: colour in A5 weak in A1 | forces A1+A5
+   place ('A5', 'A1') off the grid and not under SU(8): no SU(8) | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 96, 904) | sin^2 0.375 | neutral fields 91 that can enter a sum zero 85 of negative mass^2 at the origin 73 | with all of them on: colour in A5 weak in A1 | forces A1+A5
+   6 s
+STRING 1:0 rule first -0.01086 bound -0.01086 [(128, 0.143, 0.0239), (138, 0.143, 0.0239), (145, 0.143, 0.0239), (147, 0.143, 0.0239), (417, 0.143, -0.0549), (446, 0.143, -0.0549), (500, 0.143, -0.0619)] | forces A1+A1+A1+A1+A1+A1+A1+A1+A1+A5 | generators (found, by roots) (80, 64)
+   division scalars 256 | least sum u c along the group -0.3827 | how many negative 64 | one-loop mass^2 of the least 0.0858 | most negative one-loop mass^2 of all 0.0858
+   second group, by the masses of the origin and among the 245 fields still without tree mass: -0.00633 bound -0.00633 [(174, -0.0014), (195, -0.0014), (196, -0.0014), (221, -0.0014), (223, -0.0014), (224, -0.0014), (258, -0.0478), (261, -0.0478), (401, 0.0253), (472, 0.0253)] | forces A1+A1+A1+A1+A1+A1+A1 U(1) 7 sites with total three 0 with Y []
+   place ('A5', 'A2') off the grid and not under SU(8): no SU(8) | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 0, 1256) | sin^2 0.375 | neutral fields 163 that can enter a sum zero 157 of negative mass^2 at the origin 19 | with all of them on: colour in A5 weak in A5 | forces A1+A5
+   place ('A5', 'A1') off the grid and not under SU(8): no SU(8) | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 0, 288, 1256) | sin^2 0.375 | neutral fields 171 that can enter a sum zero 171 of negative mass^2 at the origin 27 | with all of them on: colour in A2 weak in A1 | forces A1+A2
+   place ('A5', 'A1') off the grid and not under SU(8): no SU(8) | U(1) left with all on: 0 | Y (k_Y, free, off the grid, states) (1.6667, 0, 288, 1256) | sin^2 0.375 | neutral fields 164 that can enter a sum zero 164 of negative mass^2 at the origin 23 | with all of them on: colour in A3 weak in A1 | forces A1+A1+A3
+   10 s
+STRING 4:2 rule first -0.00739 bound -0.00739 [(102, 0.25, 0.0063), (104, 0.25, 0.0063), (300, 0.25, -0.0211), (302, 0.25, -0.0211)] | forces A1+A2+A5+A7 | generators (found, by roots) (113, 113)
+   division scalars 216 | least sum u c along the group -0.3315 | how many negative 60 | one-loop mass^2 of the least 0.0014 | most negative one-loop mass^2 of all -0.0464
+   second group, by the masses of the origin and among the 154 fields still without tree mass: -0.00211 bound -0.00211 [(106, 0.0063), (108, 0.0063), (147, 0.0239), (150, 0.0239), (220, -0.0366)] | forces A1+A1+A5+A7 U(1) 17 sites with total three 2 with Y [('A5', 'A2', True, [(1.6667, 1, 0, 968)]), ('A5', 'A1', True, [(1.6667, 1, 128, 968)])]
+   place ('A5', 'A2') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 1, 0, 968) | sin^2 0.375 | neutral fields 50 that can enter a sum zero 35 of negative mass^2 at the origin 5 | with all of them on: colour in A5 weak in A5 | forces A1+A5+A7
+   place ('A5', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 1, 128, 968) | sin^2 0.375 | neutral fields 68 that can enter a sum zero 65 of negative mass^2 at the origin 11 | with all of them on: colour in A5 weak in A1 | forces A1+A5+A7
+   place ('A5', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 1, 128, 968) | sin^2 0.375 | neutral fields 50 that can enter a sum zero 35 of negative mass^2 at the origin 5 | with all of them on: colour in A5 weak in A1 | forces A1+A5+A7
+   4 s
+=== down2
+STRING 15:2 rule first -0.06333 bound -0.06333 [(39, 0.25, -0.0844), (145, 0.25, -0.0225), (181, 0.25, -0.0844), (218, 0.25, -0.0619)] | forces A1+A1+A1+A1+A3+A7 | generators (found, by roots) (95, 95)
+   division scalars 128 | least sum u c along the group -0.4144 | how many negative 48 | one-loop mass^2 of the least 0.0232 | most negative one-loop mass^2 of all 0.0232
+   second group, by the masses of the origin and among the 136 fields still without tree mass: -0.06333 bound -0.06333 [(49, -0.0844), (144, -0.0225), (180, -0.0844), (219, -0.0619)] | forces A1+A1+A1+A1+A3+A7 U(1) 16 sites with total three 4 with Y [('A3', 'A1', True, [(1.6667, 2, 288, 984)]), ('A3', 'A1', True, [(1.6667, 2, 288, 984)]), ('A7', 'A1', True, [(1.6667, 2, 320, 984), (1.6667, 3, 320, 984), (1.6667, 4, 320, 984), (2.6667, 2, 248, 984), (2.6667, 3, 248, 984), (3.6667, 2, 176, 984), (4.6667, 2, 72, 984), (4.6667, 3, 72, 984)]), ('A7', 'A1', True, [(1.6667, 2, 320, 984), (1.6667, 3, 320, 984), (1.6667, 4, 320, 984), (2.6667, 2, 248, 984), (2.6667, 3, 248, 984), (3.6667, 2, 176, 984), (4.6667, 2, 72, 984), (4.6667, 3, 72, 984)])]
+   place ('A3', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 1, 288, 984) | sin^2 0.375 | neutral fields 52 that can enter a sum zero 52 of negative mass^2 at the origin 12 | with all of them on: colour in A3 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A3', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 2, 288, 984) | sin^2 0.375 | neutral fields 52 that can enter a sum zero 52 of negative mass^2 at the origin 12 | with all of them on: colour in A3 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A3', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (1.6667, 2, 288, 984) | sin^2 0.375 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A3 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 176 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (1.6667, 3, 320, 984) | sin^2 0.375 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 176 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (1.6667, 4, 320, 984) | sin^2 0.375 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 176 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (2.6667, 3, 248, 984) | sin^2 0.2727 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 176 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (2.6667, 4, 248, 984) | sin^2 0.2727 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 176 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (3.6667, 3, 176, 984) | sin^2 0.2143 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 176 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (1.6667, 5, 320, 984) | sin^2 0.375 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (4.6667, 1, 72, 984) | sin^2 0.1765 | neutral fields 55 that can enter a sum zero 52 of negative mass^2 at the origin 12 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (4.6667, 2, 72, 984) | sin^2 0.1765 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (4.6667, 2, 72, 984) | sin^2 0.1765 | neutral fields 55 that can enter a sum zero 52 of negative mass^2 at the origin 12 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (4.6667, 3, 72, 984) | sin^2 0.1765 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 0 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (4.6667, 3, 72, 984) | sin^2 0.1765 | neutral fields 55 that can enter a sum zero 52 of negative mass^2 at the origin 12 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 176 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 3, 320, 984) | sin^2 0.375 | neutral fields 52 that can enter a sum zero 52 of negative mass^2 at the origin 12 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 176 | U(1) left with all on: 1 | Y (k_Y, free, off the grid, states) (1.6667, 2, 320, 984) | sin^2 0.375 | neutral fields 52 that can enter a sum zero 52 of negative mass^2 at the origin 12 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+   place ('A7', 'A1') off the grid and not under SU(8): 176 | U(1) left with all on: 2 | Y (k_Y, free, off the grid, states) (1.6667, 2, 320, 984) | sin^2 0.375 | neutral fields 30 that can enter a sum zero 30 of negative mass^2 at the origin 10 | with all of them on: colour in A7 weak in A1 | forces A1+A1+A1+A1+A3+A7
+=== light152
+STRING 15:2 rule on [(39, ('1', 1, 0.0)), (145, ('1', 1, 0.0)), (181, ('1', 1, 0.0)), (218, ('1', 1, 0.0))] | fermions 560 with mass from the group 152
+   fermions by kind (colour, weak dimension, Y'): (copies before, copies without mass)
+      ('', '1', 1, -1.0) (2.0, 2.0)
+      ('', '1', 1, 0.0) (75.0, 67.0)
+      ('', '1', 1, 1.0) (5.0, 5.0)
+      ('', '1', 2, -0.5) (5.0, 3.0)
+      ('', '1', 2, 0.5) (2.0, 0.0)
+      ('', '3', 1, -0.333) (28.0, 20.0)
+      ('', '3', 1, 0.667) (2.0, 2.0)
+      ('', '3', 2, 0.167) (5.0, 3.0)
+      ('', '3b', 1, -0.667) (5.0, 5.0)
+      ('', '3b', 1, 0.333) (31.0, 23.0)
+      ('', '3b', 2, -0.167) (2.0, 0.0)
+      ('SU(8)', '1', 1, -0.5) (56.0, 24.0)
+      ('SU(8)', '1', 1, 0.5) (56.0, 24.0)
+      ('SU(8)', '1', 2, 0.0) (56.0, 56.0)
+   ordinary scalars by kind: least mass^2, and least among those the group leaves alone
+      ('1', 1, 0.0) copies 84.0 | least -0.0844 | flat 76.0 -0.0844 | negative 12.0 under SU(8) 0.0
+      ('1', 2, -0.5) copies 8.0 | least -0.076 | flat 8.0 -0.076 | negative 4.0 under SU(8) 0.0
+      ('1', 2, 0.5) copies 8.0 | least -0.076 | flat 8.0 -0.076 | negative 4.0 under SU(8) 0.0
+      ('1', 1, 0.5) copies 8.0 | least 0.0521 | flat 8.0 0.0521 | negative 0.0 under SU(8) 8.0
+      ('1', 1, -0.5) copies 8.0 | least 0.0521 | flat 8.0 0.0521 | negative 0.0 under SU(8) 8.0
+      ('1', 2, 0.0) copies 8.0 | least 0.0521 | flat 8.0 0.0521 | negative 0.0 under SU(8) 8.0
+   products Q u H: [(28, ('1', 2, -0.5), -0.076, 'flat', 6), (29, ('1', 2, -0.5), -0.076, 'flat', 6), (189, ('1', 2, -0.5), -0.076, 'flat', 6), (190, ('1', 2, -0.5), -0.076, 'flat', 6)]
+=== exact152
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+multiplets 10 scalars covered 424 points 5100
+220 (2, 0, 0) D3@3:6 | p.t 96.0 helicity 1.0 | main 822.19 contact -38.95 | m^2 / g^2 M_s^2 -0.06282 | 112 s
+146 (2, 0, 0) D3@3:6 | p.t 80.0 helicity 1.0 | main 682.6 contact -750.2 | m^2 / g^2 M_s^2 0.00542 | 376 s
+181 (2, 0, 0) 1 | p.t -88.0 helicity 1.0 | main 1148.08 contact 356.15 | m^2 / g^2 M_s^2 -0.12064 | 461 s
+1 (0, 0, 0) 1 | p.t 88.0 helicity -1.0 | main 1147.94 contact 355.2 | m^2 / g^2 M_s^2 -0.12056 | 550 s
+10 (0, 0, 0) 1 | p.t 88.0 helicity -1.0 | main 1147.94 contact 355.44 | m^2 / g^2 M_s^2 -0.12058 | 610 s
+19 (0, 0, 0) A1@1:2 A1@1:2 | p.t 88.0 helicity -1.0 | main 1032.0 contact 236.77 | m^2 / g^2 M_s^2 -0.10176 | 665 s
+56 (1, 0, 0) 1 | p.t -32.0 helicity 1.0 | main 210.97 contact 84.5 | m^2 / g^2 M_s^2 -0.0237 | 764 s
+=== w152
+rule Y.roots of SU(2)s [-0.0, 1.0]
+48 1 -0.0844  [('1', 1, 0.0)]
+49 1 -0.0844  [('1', 1, 0.0)]
+171 1 -0.0844  [('1', 1, 0.0)]
+172 1 -0.0844  [('1', 1, 0.0)]
+180 1 -0.0844  [('1', 1, 0.0)]
+181 1 -0.0844 ON [('1', 1, 0.0)]
+39 1 -0.0844 ON [('1', 1, 0.0)]
+40 1 -0.0844  [('1', 1, 0.0)]
+28 4 -0.076  [('1', 2, -0.5), ('1', 2, 0.5)]
+189 4 -0.076  [('1', 2, -0.5), ('1', 2, 0.5)]
+216 6 -0.0619 ON [('1', 1, 0.0)]
+142 6 -0.0225 ON [('1', 1, 0.0)]
+203 4 -0.007  [('1', 2, -0.5), ('1', 2, 0.5)]
+196 4 -0.007  [('1', 2, -0.5), ('1', 2, 0.5)]
+56 1 0.0056  [('1', 1, 0.0)]
+57 1 0.0056  [('1', 1, 0.0)]
+58 1 0.0056  [('1', 1, 0.0)]
+59 1 0.0056  [('1', 1, 0.0)]
+210 1 0.0056  [('1', 1, 0.0)]
+211 1 0.0056  [('1', 1, 0.0)]
+186 6 0.0084  [('1', 1, 0.0)]
+32 6 0.0084  [('1', 1, 0.0)]
+207 1 0.0099  [('1', 1, 0.0)]
+208 1 0.0099  [('1', 1, 0.0)]
+200 1 0.0099  [('1', 1, 0.0)]
+division scalars neutral and charged under SU(4): 4 [0.0387]
+ord same 0
+ASK 48,49,171,172,180,181,39,40,28,189,216,142,203,196,56,57,58,59,210,211,186,32,207,208,200,201,148,149 28 of 54
+CHARGED OR COLOURED
+(62, 16, 0.0521, [('1', 1, -0.5), ('1', 1, 0.5)])
+=== h152b
+220 exact -0.0628 rule -0.0619 copies with the same labels 1
+146 exact 0.0054 rule -0.0225 copies with the same labels 1
+181 exact -0.1206 rule -0.0844 copies with the same labels 8
+1 exact -0.1206 rule -0.0844 copies with the same labels 8
+10 exact -0.1206 rule -0.0844 copies with the same labels 8
+19 exact -0.1018 rule -0.076 copies with the same labels 2
+56 exact -0.0237 rule 0.0056 copies with the same labels 4
+origin ('A1+A1+A3+A3+A7', 21, 4) ordinary multiplets 54 with exact or a copy 16
+free -0.07464 bound -0.07464 [(39, 0.25, -0.1206, ''), (143, 0.25, 0.0054, ''), (181, 0.25, -0.1206, ''), (220, 0.25, -0.0628, '')] | left A1+A1+A1+A1+A3+A7 [('A3', [1.6667]), ('A3', [1.6667]), ('A7', [1.6667, 2.6667, 3.6667, 4.6667]), ('A7', [1.6667, 2.6667, 3.6667, 4.6667])]
+with a Higgs -0.07087 bound -0.07087 [(39, 0.1, -0.1206, ''), (49, 0.15, -0.1206, ''), (142, 0.25, 0.0054, ''), (180, 0.05, -0.1206, ''), (189, 0.1, -0.1018, 'H'), (191, 0.1, -0.1018, 'H'), (221, 0.25, -0.0628, '')] | left A1+A1+A3+A7 []
+second -0.07464 bound -0.07464 [(40, 0.25, -0.1206, ''), (146, 0.25, 0.0054, ''), (180, 0.25, -0.1206, ''), (217, 0.25, -0.0628, '')] | left A1+A1+A1+A1+A3+A7 [('A3', [1.6667]), ('A3', [1.6667]), ('A7', [1.6667, 2.6667, 3.6667, 4.6667]), ('A7', [1.6667, 2.6667, 3.6667, 4.6667])]
+third -0.03918 bound -0.03918 [(49, 0.25, -0.1206, ''), (154, 0.25, 0.0197, ''), (171, 0.25, -0.1206, ''), (202, 0.25, 0.0647, '')] | left A1+A1+A3+A3+A7 [('A3', [1.6667]), ('A3', [1.6667]), ('A7', [1.6667, 2.6667, 3.6667, 4.6667]), ('A7', [1.6667, 2.6667, 3.6667, 4.6667])]
+Higgs still without tree mass after two groups 16 of 16
+lone 39 -0.1206 [('A3', [1.6667]), ('A3', [1.6667]), ('A7', [1.6667, 2.6667, 3.6667, 4.6667]), ('A7', [1.6667, 2.6667, 3.6667, 4.6667])]
+division masses (rule), SU(4) charge [(0.0232, False), (0.0387, True)]
+division under SU(4): K along first group [0.123, 0.127] others [-0.414, -0.086, -0.083, 0.083]
+=== source of the small program w3.py (kept here; it reads the exact masses printed above)
+import sys; sys.path.insert(0,'agents/opus-5.5-high/scripts')
+import numpy as np, build_readafter as B, build_onetest as O
+s,Q,m,N,src=B.load("10:4")
+r,comp=O.rule_masses(s,Q)
+done={i for z in __import__("pickle").load(open("local/loop20/masses_10_4_8_0.pkl","rb")) for i in z["members"]+z["conj"]}
+got,g,d=B.places(s); a,b,c,pl=next(x[4] for x in got if x[4] is not None and x[4][3].sol)
+k=B.charges(Q.p,a,b,c,pl.sol[0][0],pl.total)
+print("exact",len(set(N)&done),"of",len(N))
+P,bad=Q.p[N],(Q.N[np.ix_(N,N)]>0)|Q.root[np.ix_(N,N)]
+neu=np.array([k[i][:2]==('1',1) and abs(k[i][2])<1e-3 for i in N]);
+ck=np.array([str(k[i][0])+","+str(k[i][1])+","+str(k[i][2]) for i in N])
+big=next(X for X in B.simple(np.array(s.roots)) if B.name(X)=="A7"); hid=np.abs(P@big.T).max(1)>1e-6
+def go(t,**kw):
+    v,lo,u=B.first(P,m[N],bad,limit=20,**kw); on=np.flatnonzero(u>1e-6)
+    print(t,round(v,5),"bound",round(lo,5),[(int(N[i]),ck[i],"8" if hid[i] else "",round(float(u[i]),3),round(float(m[N[i]]),4),"ex" if N[i] in done else "rule") for i in on],"| left",B.brief(s,P[on])[:4],flush=True)
+go("free"); go("neutral only",free=neu)
+ex=np.array([int(x) in done for x in N]); print("exact",ex.sum())
+for lo_ in (.012,.03,.05):
+    m2=m.copy(); m[N]=np.where(ex,m2[N],m2[N]-lo_)
+    go(f"neutral only, those not computed lowered by {lo_}",free=neu); m=m2
+=== source of the small program w112.py (kept here; it reads the exact masses printed above)
+import sys; sys.path.insert(0,'agents/opus-5.5-high/scripts'); sys.argv=["x","su2"]
+import glob, numpy as np, build_readafter as B, build_onetest as O
+s,Q,m,N,src=B.load("12:112")
+r,comp=O.rule_masses(s,Q); m=r.copy()
+cp=np.array([min(comp[i],comp[Q.conj[i]]) for i in range(len(m))])
+size={c:int((cp==c).sum()) for c in set(cp)}
+ex={}
+for f in glob.glob("local/readafter/exact112_[ab].txt"):
+    for l in open(f):
+        if "| exact" in l: ex[int(l.split()[1])]=float(l.split("| exact")[1].split()[0])
+known=set()
+for i,v in ex.items():
+    for c in size:
+        k=np.flatnonzero(cp==c)[0]
+        if c not in known and size[c]==size[cp[i]] and abs(r[k]-r[i])<2e-5 and (Q.hand[k]!=0)==(Q.hand[i]!=0) and sorted(np.round(np.abs(Q.p[cp==c]@s.out["f"][0].sum(0)),3))==sorted(np.round(np.abs(Q.p[cp==cp[i]]@s.out["f"][0].sum(0)),3)): m[cp==c]=v; known.add(c)   # copies with the same rule value, size and p.t
+    known.add(cp[i]); m[cp==cp[i]]=v
+print("exact",len(ex),"multiplets with them or a copy",len(known),"of",len({cp[i] for i in N}))
+P,bad=Q.p[N],(Q.N[np.ix_(N,N)]>0)|Q.root[np.ix_(N,N)]
+def go(t,**kw):
+    v,lo,u=B.first(P,m[N],bad,limit=25,**kw); on=np.flatnonzero(u>1e-6)
+    b=B.brief(s,P[on])
+    print(t,round(v,5),"bound",round(lo,5),[(int(N[i]),round(float(u[i]),3),round(float(m[N[i]]),4),"ex" if cp[N[i]] in known else "rule") for i in on],"| left",b[0],b[1],b[2],[(x[0],x[1],x[2],sorted({z[:3] for z in x[3]})[:4]) for x in b[3]],flush=True)
+if __name__=="__main__":
+    go("free")
+    i=int(np.argmin(m[N])); b=B.brief(s,P[[i]]); print("lone",N[i],m[N[i]],b[0],b[2],[(x[0],x[1],x[2],sorted({z[:3] for z in x[3]})[:4]) for x in b[3]])
+    print("origin",[(x[0],x[1],x[2],sorted({z[:3] for z in x[3]})[:6]) for x in B.brief(s)[3]])
+=== source of the small program d112.py (kept here; it reads the exact masses printed above)
+import sys; sys.path.insert(0,'local/readafter')
+from w112 import *
+import scipy.optimize as so
+n=len(N); A=P@P.T/4+bad/2.
+def V(u): return m[N]@u+u@A@u
+def G(u): return m[N]+2*A@u
+ck=lambda i:str(tuple(np.round(Q.p[N[i]]@Q.s.out["f"][0].sum(0),1).reshape(1)))
+i0=int(np.argmin(m[N])); print("lone",N[i0],"blocks left with it; masses of the coloured pair after it:")
+u=np.zeros(n); u[i0]=-m[N[i0]]/(2*A[i0,i0]); g=G(u)
+print("  size of phi^2",round(u[i0],4),"| still negative:",sorted([(round(float(g[j]),4),int(N[j])) for j in range(n) if g[j]<-1e-4 and j!=i0])[:14])
+for cap in (.05,.2,.4):
+  for seed in (0,1,2,3):
+    rng=np.random.default_rng(seed); u=rng.uniform(0,1e-4,n); dt=.2
+    for st in range(60000):                                           # steepest flow of the fields themselves: du/dt = -2 u dV/du
+        g=G(u); u=u*np.exp(np.clip(-dt*4*g,-.5,.5)); u=np.maximum(u,1e-12)
+        if u.sum()>cap: break
+    on=np.flatnonzero(u>.02*u.sum()); b=B.brief(s,P[on])
+    print("cap",cap,"seed",seed,"steps",st,"V",round(float(V(u)),6),"sum",round(float(u.sum()),3),[(int(N[i]),round(float(u[i]),3)) for i in on],"| left",b[0],b[1],b[2],[(x[0],x[1],sorted({z[:3] for z in x[3]})[:3]) for x in b[3]],flush=True)
+=== source of the small program w152.py (kept here; it reads the exact masses printed above)
+import sys; sys.path.insert(0,'agents/opus-5.5-high/scripts'); sys.argv=["x","su2"]
+import numpy as np, build_readafter as B, build_onetest as O
+nm="15:2"; s,Q,m,N,src=B.load(nm)
+r,comp=O.rule_masses(s,Q); P=Q.p[N]; bad=(Q.N[np.ix_(N,N)]>0)|Q.root[np.ix_(N,N)]
+v,lo,u=B.first(P,m[N],bad); on=np.flatnonzero(u>1e-6)
+got=[x[4] for x in B.places(s,P[on])[0] if x[4] is not None and x[4][3].sol and x[0]=="A3"]
+a,b,c,pl=got[0]; y=pl.sol[0][0]; k=B.charges(Q.p,a,b,c,y,pl.total)
+H=s.roots; A3=next(X for X in B.simple(np.array(H)) if np.abs(X-a).max(1).min()<1e-6)
+print(src,"Y.roots of SU(2)s",[round(float(y@X[0]),2) for X in B.simple(np.array(H)) if len(X)==2])
+S={}
+for i in np.flatnonzero(Q.hand==6): S.setdefault(min(comp[i],comp[Q.conj[i]]),[]).append(int(i))
+ask=[]
+for c_,w in sorted(S.items(),key=lambda z:r[z[1][0]]):
+    ks=sorted({(str(k[i][0]),k[i][1],k[i][2]) for i in w})
+    if r[w[0]]<.012: ask.append(w[0])
+    if len(ask)<26 and r[w[0]]<.012: print(w[0],len(w),round(float(r[w[0]]),4),"ON" if set(w)&set(N[on]) else "",ks[:5])
+z=np.flatnonzero(Q.hand==0); neu=[i for i in z if k[i][:2]==('1',1) and abs(k[i][2])<1e-3 and np.abs(Q.p[i]@A3.T).max()>1e-6]
+print("division scalars neutral and charged under SU(4):",len(neu),sorted({round(float(r[i]),4) for i in neu})[:5]); print("ord same",len([i for i in N if k[i][:2]==('1',1) and abs(k[i][2])<1e-3 and np.abs(Q.p[i]@A3.T).max()>1e-6]))
+print("ASK",",".join(map(str,ask)),len(ask),"of",len(S))
+print("CHARGED OR COLOURED")
+q=[(w[0],len(w),round(float(r[w[0]]),4),sorted({(str(k[i][0]),k[i][1],k[i][2]) for i in w})) for c_,w in sorted(S.items(),key=lambda z:r[z[1][0]]) if any(k[i][0]!="1" or (k[i][1]==1 and abs(k[i][2])>.01) for i in w)]
+for x in q[:14]: print(x)
+=== source of the small program h152.py (kept here; it reads the exact masses printed above)
+import sys; sys.path.insert(0,'agents/opus-5.5-high/scripts'); sys.argv=["x","su2"]
+import glob,pickle,numpy as np, build_readafter as B, build_onetest as O
+s,Q,m,N,src=B.load("15:2")
+r,comp=O.rule_masses(s,Q); P=Q.p[N]; bad=(Q.N[np.ix_(N,N)]>0)|Q.root[np.ix_(N,N)]
+t=s.out["f"][0].sum(0); cp=np.array([min(comp[i],comp[Q.conj[i]]) for i in range(len(r))])
+m=r.copy(); done=set()
+try:
+    L=pickle.load(open("local/loop20/masses_15_2_8_0.pkl","rb"))
+except FileNotFoundError: L=[]
+pt=lambda c:round(abs(float(Q.p[cp==c][0]@t)),2)
+for z in L:
+    c0=cp[z["members"][0]]
+    for c in set(cp):
+        k=np.flatnonzero(cp==c)
+        if len(k)==(cp==c0).sum() and abs(r[k[0]]-r[z["i"]])<2e-5 and pt(c)==pt(c0) and abs(Q.hand[k[0]])==abs(Q.hand[z["i"]]): m[k]=z["m2"]; done.add(c)
+    print(z["i"],"exact",round(z["m2"],4),"rule",round(float(r[z["i"]]),4),"copies with the same labels",len([c for c in done if abs(r[np.flatnonzero(cp==c)[0]]-r[z["i"]])<2e-5]))
+print("origin",B.brief(s)[:3],"ordinary multiplets",len({cp[i] for i in N}),"with exact or a copy",len({cp[i] for i in N}&done))
+weak=[X for X in B.simple(np.array(s.roots)) if len(X)==2 and np.abs(P[np.flatnonzero(np.isin(N,(28,29,30,31)))]@X[0]).max()>.5]
+isH=np.array([any(abs(p@X[0])>.5 for X in weak) for p in P])&(m[N]<0)
+def go(t_,**k):
+    g=B.first(P,m[N],bad,limit=30,**k); on=np.flatnonzero(g[2]>1e-6); b=B.brief(s,P[on])
+    print(t_,round(g[0],5),"bound",round(g[1],5),[(int(N[i]),round(float(g[2][i]),3),round(float(m[N[i]]),4),"H" if isH[i] else "") for i in on],"| left",b[0],[(x[0],sorted({w[0] for w in x[3]})) for x in b[3]],flush=True); return on
+on=go("free"); go("with a Higgs",need=isH);
+fl=bad[:,on].sum(1)==0; fl[on]=False
+on2=go("second",free=fl); fl2=fl&(bad[:,on2].sum(1)==0); fl2[on2]=False
+on3=go("third",free=fl2); print("Higgs still without tree mass after two groups",int((isH&fl2).sum()),"of",int(isH.sum()))
+i=int(np.argmin(m[N])); print("lone",int(N[i]),round(float(m[N[i]]),4),[(x[0],sorted({w[0] for w in x[3]})) for x in B.brief(s,P[[i]])[3]])
+z=np.flatnonzero(Q.hand==0); a=next(X for X in B.simple(np.array(s.roots)) if B.name(X)=="A3")
+mz=sorted({(round(float(r[i]),4),bool(np.abs(Q.p[i]@a.T).max()>1e-6)) for i in z}); print("division masses (rule), SU(4) charge",mz)
+K=sum(w*Q.contact(N[i],z) for i,w in zip(on,np.full(len(on),1/len(on)))); four=np.abs(Q.p[z]@a.T).max(1)>1e-6
+print("division under SU(4): K along first group",sorted(set(np.round(K[four],3).tolist()))[:6],"others",sorted(set(np.round(K[~four],3).tolist()))[:6])
+=== source of the small program mix73.py (kept here; it reads the exact masses printed above)
+import sys; sys.path.insert(0,'agents/opus-5.5-high/scripts')
+import numpy as np, build_readafter as B
+s,Q,m,N,src=B.load("12:73")
+P,bad=Q.p[N],(Q.N[np.ix_(N,N)]>0)|Q.root[np.ix_(N,N)]
+A=[X for X in B.simple(np.array(s.roots)) if B.name(X)=="A2"]
+v,lo,u=B.first(P,m[N],bad,free=np.abs(P@A[0].T).max(1)<1e-6)
+on=N[np.flatnonzero(u>1e-6)];u=u[u>1e-6]
+H=np.array(s.roots);blk=B.simple(H)
+key=lambda w,r:tuple(w.tolist())+tuple(r.tolist())
+T={}
+for h in H:
+    w=np.round(72*h).astype(int)
+    t={(Q.at.get(key(Q.w[i]+w,Q.r[i]))):a for a,i in enumerate(on)}
+    t.pop(None,None)
+    T[tuple(w)]=t
+ks=list(T)
+bi=lambda w:next(j for j,X in enumerate(blk) if np.abs(X*72-np.array(w)).max(1).min()<.01)
+print("on",[(int(i),round(float(x),4)) for i,x in zip(on,u)])
+for i in range(len(ks)):
+    if not T[ks[i]]: continue
+    for j in range(i+1,len(ks)):
+        if set(T[ks[i]])==set(T[ks[j]]):
+            c=(np.array(ks[i])+np.array(ks[j]))/72; d=(np.array(ks[i])-np.array(ks[j]))/72
+            print(B.name(blk[bi(ks[i])]),bi(ks[i]),B.name(blk[bi(ks[j])]),bi(ks[j]),{k:(a,T[ks[j]][k]) for k,a in T[ks[i]].items()},"|sum on",np.abs(Q.p[on]@c).max().round(3),"|dif on",np.abs(Q.p[on]@d).max().round(3))
+half=np.random.default_rng(1).normal(size=H.shape[1]); hp=[h for h in H if h@half>0 and np.abs(Q.p[on]@h).max()>1e-6]
+L=B.span(s.out["f"][0],H,s.out["s"][0])
+cnt=B.C()
+for tr in range(40):
+    rng=np.random.default_rng(tr); rows=[]; lab=[]
+    for h in hp:
+        w=np.round(72*h).astype(int)
+        mv=[(Q.at.get(key(Q.w[i]+g*w,Q.r[i])),g,a) for a,i in enumerate(on) for g in(1,-1)]
+        e=rng.choice([-1,1],len(mv))
+        for ph in(1,1j):
+            d=np.zeros(len(Q.p),complex)
+            for (j,g,a),x in zip(mv,e):
+                if j is not None: d[j]+=x*np.sqrt(u[a])*(ph if g>0 else -np.conj(ph))
+            rows.append(d); lab.append((tuple(w),ph))
+    M=np.array(rows); M=np.c_[M.real,M.imag]
+    U,S,_=np.linalg.svd(M); k=(S>1e-6).sum(); cnt[len(M)-k]+=1
+    if len(M)-k==2 and cnt[2]==1:
+        for v in U[:,k:].T:
+            print("null",[(B.name(blk[bi(lab[i][0])])+"#"+str(bi(lab[i][0])),round(v[i],3),str(lab[i][1]),np.round(Q.p[on]@np.array(lab[i][0])/72,2).tolist()) for i in np.flatnonzero(abs(v)>1e-4)])
+print(cnt)
+pick=[next(h for h in H if bi(np.round(72*h))==x) for x in (2,3,4)]
+e={i:np.round(Q.p[on]@h,3)+0. for i,h in zip((2,3,4),pick)}
+import itertools
+hh=next(pick[0]+x*pick[1]+y*pick[2] for x,y in itertools.product((1,-1),repeat=2) if np.abs(Q.p[on]@(pick[0]+x*pick[1]+y*pick[2])).max()<1e-6)
+f=s.out["f"][0]; t=f.sum(0)
+Hl=H[np.abs(H@Q.p[on].T).max(1)<1e-6]
+L0=B.less(L,np.vstack([t[None],Q.p[on],hh[None]]))
+X=next(x for x in B.simple(Hl) if B.name(x)=="A2"); a=X[0]; b=next(x for x in X if abs(x@a+1)<1e-6)
+print("c^2",hh@hh,"2T3 values",B.C(np.round(f@hh).astype(int).tolist()))
+n=np.round(f@np.array([a,b,hh]).T).astype(int)
+print("colour x mixed",sorted(B.C(map(tuple,n[(n>=0).all(1)].tolist())).items()))
+B.KMAX=30.
+hid=[x for x in B.simple(Hl) if B.name(x)!="A2"]
+for what,hd in(("Y apart from other forces",hid),("Y free",[])):
+    LL=B.less(L0,np.vstack([np.array([a,b,hh]),*hd]))
+    PP=B.Places(f,a,b,hh,LL)
+    print(what,"total (3,2)",PP.total,"dims",len(LL),getattr(PP,"full",None),[(round(2*float(y@y),4),len(z)) for y,z in getattr(PP,"sol",[])])
 
 === 1 Jan, after the notice of build-exact24: known charge (control), negatives again (sure)
     16:14 origin k_Y 1.667 total 3.0 complete False

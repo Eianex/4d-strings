@@ -956,3 +956,12 @@
 ~trasparejan|trasnuevelimpio|su pareja pesa sola
 ~d20sp8|trasn30|el campo S junta las fuerzas
 ~trascargafam|d20p28|el filtro que lo encuentra
+~traspasotres|trasn30|de ahí viene su regla de tres
+~traspasotres|d20p28|ahí también ata carga y color
+~trasresto|trasonce0|el ejemplo de resto 0
+~trasseisolos|trasmediamasa|la dirección con media negativa
+~trasempuje|trasseisolos|de ahí sale el empujón
+~trasocultag|traspositiva|por qué hace falta
+~trasordenseis|trasresto|la parte de tres no es una carga nueva
+~trasveral|trashiggsmitad|por qué falla el tau
+~trasparejan|trascolor46|los conjuntos que pasaban el filtro

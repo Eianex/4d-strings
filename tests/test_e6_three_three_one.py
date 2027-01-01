@@ -13347,3 +13347,185 @@ def test_r18226_r18354_integration_118() -> None:
     assert 50 < 0.2 / 3.5e-3 < 0.6 / 3.5e-3 < 172 and 7 <= 1.4e-2 / 2e-3 < 1.4e-2 / 4e-4 <= 35.1
     lives = re.findall(r"through SU\(4\): about (\S+) years", nine)
     assert len(lives) == 4 and min(map(float, lives)) == 2e37
+
+
+def test_r18335_r18419_integration_119() -> None:
+    """Integration 119: the order-three step, N30 with real sizes, six fields on, flipped SU(5)."""
+    import re
+    from fractions import Fraction
+    from math import exp, log, pi, sqrt
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    phi, six, n30, hold, three = (
+        (data / f"build_{name}.txt").read_text(encoding="utf-8")
+        for name in ("phi4", "onesix", "n30", "hold", "tristep")
+    )
+
+    def part(whole: str, first: str, last: str | None = None) -> str:
+        start = whole.index(first)
+        return whole[start : whole.index(last, start + 1) if last else None]
+
+    # R18414: charge + colour / 3 in the string with the step (by hand) and without it (stored)
+    for charge, colour in (
+        (Fraction(2, 3), 1),
+        (Fraction(-1, 3), 1),
+        (Fraction(-1), 0),
+        (Fraction(0), 0),
+    ):
+        assert (charge + Fraction(colour, 3)).denominator == 1
+    chiral = part(three, "== chiral", "== light")
+    laws = re.findall(r"\(\((\d), ([\d.]+)\), (\d+)\)", chiral)
+    assert sum(int(n) for *_, n in laws) == 338 and len(laws) == 3
+    assert all(
+        abs((float(x) + int(k) / 3) % 1) < 2e-3 or abs((float(x) + int(k) / 3) % 1 - 1) < 2e-3
+        for k, x, _ in laws
+    )
+    free = part(part(three, "== vacuum"), "without it").splitlines()[1]
+    count = {float(q): int(n) for q, n in re.findall(r"\((-?[\d.]+), (\d+)\)", free)}
+    assert sum(n for q, n in count.items() if abs(q - round(q)) > 0.1) == 136
+    kept = part(three, "with the step | roots").splitlines()[1]
+    assert all(float(q).is_integer() for q, _ in re.findall(r"\((-?[\d.]+), (\d+)\)", kept))
+    other = re.findall(r"\(\((\d), ([\d.]+)\), (\d+)\)", part(three, "== p28", "== door_f"))
+    assert sum(int(n) for *_, n in other) == 322
+    # R18410, R18411, R18416, R18417: remainders
+    assert "N30 fields 30 rules left 1 | class 4" in three and "(0, 1): (0, (0, 1))" in three
+    assert (4 + 2) % 6 == 0 and (2 + 2 + 2) % 6 == 0
+    under = {k: int(n) for n, k in re.findall(r"^ +(\d+) \('miss under 1', \((\d),\)", three, re.M)}
+    assert under == {"0": 26, "2": 33, "4": 30} and sum(under.values()) == 89
+    for string, rules in (("9", 24), ("10", 36), ("11", 24)):
+        piece = part(three, f"== both_{string}\n").split("\n== ")[0]
+        assert f"of the kind of N30: {rules}" in piece
+        nets = re.findall(r"^ +(\d+) net .*?step \((\d),.*thirds (\w+)", piece, re.M)
+        assert sum(int(n) for n, *_ in nets) == rules and {(q, t) for _, q, t in nets} == {
+            ("0", "True")
+        }
+    # R18412, R18413, R18418
+    first = part(three, "== without", "N30 | class 0 | T^2 14.0")
+    assert (
+        "tachyon, gravitini without the step: (None, 0)" in first and "also in X: 30 of 30" in first
+    )
+    assert "net {'Q': 0, 'u': 0, 'd': 3, 'L': 0, 'e': 3}" in first
+    assert "order 3: open, fields 53" in three and "order 4: CLOCK" in three
+
+    # R18356 to R18366: one step of order six, flipped SU(5)
+    classes = dict(re.findall(r"^(1\d_\w+) fields \d+ \|? ?class \(3u\)\^2 mod 6: (\d)", six, re.M))
+    assert {k for k, v in classes.items() if v == "0"} == {"11_E11", "11_E46"} and len(classes) == 7
+    assert six.count("class 0: 9841") >= 2 and 29524 // 3 == 9841
+    hunt = part(six, "string 10 0 seed 7 rules 100 240").split("\n### ")[0]
+    assert (
+        "140 strings" in hunt
+        and 7 + 31 == 38
+        and "7 ('three families'" in hunt
+        and "31 ('three families'" in hunt
+    )
+    flip = part(six, "### flip10", "### door10")
+    assert "240 strings" in flip and "42 no tachyon, no superpartners" in flip and 240 + 768 == 1008
+    pairs = re.findall(
+        r"^S \d+ \{'Q': \((\d), (\d)\), 'u': \((\d), (\d)\)",
+        part(six, "### pr2", "### order6"),
+        re.M,
+    )
+    assert len(pairs) == 13
+    assert all(int(a) - int(b) == 3 == int(c) - int(d) for a, b, c, d in pairs)
+    tens = part(six, "### f5b", "### f5c")
+    for n, miss in ((0, "6.33"), (1, "2.02"), (2, "0.01")):
+        assert f"({n}, 0, 0) miss {miss}" in tens
+    shut = part(
+        six,
+        "### apart: string",
+        "products with 1, 2, 3, 4 fields [0, 39",
+    )
+    assert re.findall(r"^string S (\d+) .*\n.*infeasible", shut, re.M) == [
+        "2",
+        "4",
+        "5",
+        "7",
+        "11",
+        "12",
+    ]
+    assert "fields on 76 " in shut
+
+    # R18370 to R18375: N30 with real sizes
+    low = [float(x) for x in re.findall(r"zeros 24 \| miss \[(.*?)\]", n30)[0].split(", ")]
+    high = [float(x) for x in re.findall(r"zeros 12 \| miss \[(.*?)\]", n30)[0].split(", ")]
+    made = [float(x) for x in re.findall(r"zeros 6 \| miss \[(.*?)\]", n30)[0].split(", ")]
+    assert sum(x <= 0.5 for x in low) == 15 and len(low) == 24 and sum(x < 0.5 for x in high) == 12
+    assert round((low[11] + low[12]) / 2, 2) == 0.42 and round((made[2] + made[3]) / 2, 2) == 1.27
+    runs = part(n30, "== run: one line", "== show")
+    ratios = [float(c) / float(t) for t, c in re.findall(r" up (\S+) (\S+) ", runs)]
+    assert len(ratios) >= 35 and min(ratios) >= 0.029
+    assert re.findall(r"all three (\d+)", n30) and set(re.findall(r"all three (\d+)", n30)) == {"0"}
+    taus = [float(x) for x in re.findall(r"conj/field 1\.0: tau/top +(\S+)", n30)]
+    assert len(taus) == 3 and min(taus) >= 0.88 and max(taus) <= 1
+    ties = part(n30, "== swap")
+    for row in re.findall(r"^zero \d+ .*?: (\S+) \| (\S+) \| (\S+)$", ties, re.M):
+        top, _, cousin = map(float, row)
+        assert 1e4 <= top <= 6e5 and top > cousin
+    same = re.findall(r"^common 0\.8 37 .*?: (\S+) \| \S+ \| (\S+)$", ties, re.M)
+    assert all(float(a) < float(b) for a, b in same) and len(same) == 3
+    assert "(99, 450, 669): 15, (450, 669): 9, (99,): 6, (): 3" in n30
+
+    # R18390 to R18402: what can hold g, and the six fields
+    u, c0 = 0.37, 0.0247
+    b = 11 / 3 * 8
+    size = exp(-32 * pi**2 / (b * u))
+    need = c0 / (size * (1 + 32 * pi**2 / b / (2 * u)))
+    assert 6e9 < need < 8e9 and abs(11 / 3 * 8 - 2 / 3 * 15 - 14 / 6 - 17) < 1e-9
+    assert "b of SU(8) with all matter = 17.0" in hold and "with no charge at all: 0" in hold
+    c1 = 2 * c0 / (3 * u)
+
+    def value(y: float) -> float:
+        return y**2 * (-c0 + c1 * y)
+
+    assert (
+        abs(c1 - 0.0445) < 1e-4
+        and value(u) < min(value(u - 0.01), value(u + 0.01))
+        and value(u) < 0
+    )
+    c2, t = 0.0334, 0.00457
+    assert abs(t - c0 * u + c2 * u**2) < 2e-5 and abs(c0**2 / (4 * t) - c2) < 1e-4
+    masses = [0.05943, 0.0099, -0.01495, 0.04202, -0.02408, -0.0933]
+    assert str(masses) in hold and round(sum(masses) / 6, 4) == -0.0035
+    assert re.findall(r"^n = (\d) \| zero total charge: (\d)", hold, re.M)[:4] == [
+        ("3", "0"),
+        ("4", "0"),
+        ("5", "0"),
+        ("6", "8"),
+    ]
+    a = (0.0023 * u / 5) ** (1 / 8)
+    assert abs(a / sqrt(u) - 0.55) < 0.02
+    assert "cosine +0.949" in hold and "cosine +0.930" in hold
+    assert "fields on 10 {" in part(hold, "wall 0.3")
+
+    # R18335 to R18341: fourth order and the division scalars
+    stop = part(phi, "== stop", "== coloured N30")
+    assert "B 3.33 S / B -1.32" in stop
+    brakes = re.findall(r"^lambda 1 \| .*$", stop, re.M)[0]
+    found = [float(x) for x in re.findall(r"\(\S+, [\d.]+, ([\d.]+), ", brakes)]
+    assert found == [0.55, 0.74, 0.67, 0.66, 0.58]
+    worst = part(phi, "== hold_cross", "== hold_coloured")
+    k = float(re.findall(r"eights .*?\| k \[(-[\d.]+),", worst)[0])
+    assert round(0.088 / -k, 2) == 0.36 and round(sqrt(0.088 / -k / 6), 2) == 0.24
+    good = re.findall(
+        r"least k of the eights \[([\d.]+),", part(phi, "== n30_safe", "== n30_coloured")
+    )
+    assert max(map(float, good)) > 0.01
+    even, alone = part(phi, "== coloured N30 even"), part(phi, "== hold_coloured", "== stop")
+    assert "(0.0062, 99)" in even and "(-0.027, 446)" in even
+    assert "(0.0369, 99)" in alone and "(-0.028, 446)" in alone
+    assert round(-0.019 + 0.0034 - 0.0025, 3) == -0.018
+    assert "x from 0.095 to 0.274 | MISS 0.11" in phi
+
+    # the 35 scalars of 10:0 without S: two programs, nothing differs by more than 0.3
+    loop, nu = (
+        (data / f"build_{name}.txt").read_text(encoding="utf-8") for name in ("loop20", "nu20")
+    )
+    for x in ("0.3", "0.6"):
+        one = re.findall(rf"on 35 breakers 5 x {x} MISS .*?1/alpha \[(.*?)\]", loop)[0]
+        two = re.findall(rf"^x {x} without S: miss .*?\[(.*?)\]", nu, re.M)[0]
+        gap = [
+            abs(float(p) - float(q)) for p, q in zip(one.split(", "), two.split(", "), strict=True)
+        ]
+        assert max(gap) < 0.31
+    assert round(2 / 3 * log(2e10 / 5e9) / (2 * pi), 2) == 0.15

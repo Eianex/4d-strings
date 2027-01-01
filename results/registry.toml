@@ -102913,7 +102913,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R18163"]
 claim_issue = 606
-assumptions = ["2026-12-31, integration 117: closed only WITH superpartners (R18251); divided by W (-1)^F the same lattice gives another string, OPEN, with a miss of 1.28 (R18263, R18268)", "a clean example, CLOSED as our universe by R18170 and R18250", "one left lattice, turn (1,2,3)/6, one string without a line for each class; masses M x^n with one size x (heuristic); D = 0 in the Cartan charges only; F = 0 NOT solved; confinement of SU(8) assumed", "no measured number is reproduced", "in integration 116 run again, same output as stored: vacuum, parity, facts, anomaly, stop and held of (8,5,4); not run: lines, rules, relax, off, the other places", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 117: closed only WITH superpartners (R18251); divided by W (-1)^F the same lattice gives another string, SET ASIDE: the forces miss by 5.1 (R18263, R18301)", "a clean example, CLOSED as our universe by R18170 and R18250", "one left lattice, turn (1,2,3)/6, one string without a line for each class; masses M x^n with one size x (heuristic); D = 0 in the Cartan charges only; F = 0 NOT solved; confinement of SU(8) assumed", "no measured number is reproduced", "in integration 116 run again, same output as stored: vacuum, parity, facts, anomaly, stop and held of (8,5,4); not run: lines, rules, relax, off, the other places", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18081_r18262_integration_116", "agents/opus-5.5-high/reports/build-six2.md", "agents/opus-5.5-high/scripts/build_six2.py", "agents/opus-5.5-high/data/build_six2.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -103673,7 +103673,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R18221"]
 claim_issue = 606
-assumptions = ["WARNING: computed with conjugate scalars allowed at tree level, a rule that build-loop20 corrects (R18238); NOT redone", "that S and the other scalars are on is IMPOSED; D = 0 checked, not the rest of the potential", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: clean, point with S = 0.01, scale, rule; not run: forces of the 375 points, nus, dial", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["NOT CHECKED (build-copy23, R18302): the scalar S is born with the step and has no hand; its D = 0 was imposed without knowing its hidden sign, so a point with S on has to be redone if the sign is the other one", "WARNING: computed with conjugate scalars allowed at tree level, a rule that build-loop20 corrects (R18238); NOT redone", "that S and the other scalars are on is IMPOSED; D = 0 checked, not the rest of the potential", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: clean, point with S = 0.01, scale, rule; not run: forces of the 375 points, nus, dial", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-end8.md", "agents/opus-5.5-high/scripts/build_end8.py", "agents/opus-5.5-high/data/build_end8.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -103685,7 +103685,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R18221", "R18238"]
 claim_issue = 606
-assumptions = ["CORRECTED: the report gives 0.54 and M_R = 2.8e12 GeV with S on, with conjugates at tree level; the miss with S on and the good rule is being redone", "the 48 scalars of build-nolock had 23 pairs not checked off the diagonal", "that S and the other scalars are on is IMPOSED; D = 0 checked, not the rest of the potential", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: clean, point with S = 0.01, scale, rule; not run: forces of the 375 points, nus, dial", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["NOT CHECKED (build-copy23, R18302): the scalar S is born with the step and has no hand; its D = 0 was imposed without knowing its hidden sign, so a point with S on has to be redone if the sign is the other one", "CORRECTED: the report gives 0.54 and M_R = 2.8e12 GeV with S on, with conjugates at tree level; the miss with S on and the good rule is being redone", "the 48 scalars of build-nolock had 23 pairs not checked off the diagonal", "that S and the other scalars are on is IMPOSED; D = 0 checked, not the rest of the potential", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: clean, point with S = 0.01, scale, rule; not run: forces of the 375 points, nus, dial", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-end8.md", "agents/opus-5.5-high/scripts/build_end8.py", "agents/opus-5.5-high/data/build_end8.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -103697,7 +103697,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R18221"]
 claim_issue = 606
-assumptions = ["S is free, so it is not a prediction; the second neutrino comes at 1e-6 eV where 0.009 is needed: FAILS; at x = 0.3 the window almost closes; exponent of x in the terms with S^4 assumed", "WARNING: computed with conjugate scalars allowed at tree level, a rule that build-loop20 corrects (R18238); NOT redone", "that S and the other scalars are on is IMPOSED; D = 0 checked, not the rest of the potential", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: clean, point with S = 0.01, scale, rule; not run: forces of the 375 points, nus, dial", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["NOT CHECKED (build-copy23, R18302): the scalar S is born with the step and has no hand; its D = 0 was imposed without knowing its hidden sign, so a point with S on has to be redone if the sign is the other one", "S is free, so it is not a prediction; the second neutrino comes at 1e-6 eV where 0.009 is needed: FAILS; at x = 0.3 the window almost closes; exponent of x in the terms with S^4 assumed", "WARNING: computed with conjugate scalars allowed at tree level, a rule that build-loop20 corrects (R18238); NOT redone", "that S and the other scalars are on is IMPOSED; D = 0 checked, not the rest of the potential", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: clean, point with S = 0.01, scale, rule; not run: forces of the 375 points, nus, dial", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-end8.md", "agents/opus-5.5-high/scripts/build_end8.py", "agents/opus-5.5-high/data/build_end8.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -103971,7 +103971,8 @@ id = "R18267"
 title = "In (8,5,4) a point with D = 0 exists with the 28 on, only our forces, Sp(8) and SO(8), and an exact charge whose boson weighs with the axion"
 owner = "opus-5.5-high"
 status = "numerical"
-state = "active"
+state = "retracted"
+reason = "Withdrawn by build-copy23 (R18300): the 28 gives mass to one of the four pairs of half charges, not three, because an exact charge modulo four was not counted."
 date = "2026-12-31"
 depends_on = ["R18265"]
 claim_issue = 606
@@ -103983,7 +103984,8 @@ id = "R18268"
 title = "The condensate of SO(8) gives about 1e6 GeV to the six pairs protected by that charge; the forces miss by 1.28"
 owner = "opus-5.5-high"
 status = "heuristic"
-state = "active"
+state = "retracted"
+reason = "Withdrawn by build-copy23 (R18301): with every exact charge the forces of that point miss by 5.1, not 1.28."
 date = "2026-12-31"
 depends_on = ["R18267"]
 claim_issue = 606
@@ -104121,3 +104123,75 @@ depends_on = ["R18278"]
 claim_issue = 606
 assumptions = ["the fit of the forces pushes them to the floor of 1.5 TeV put by hand; part of the range is already excluded", "numbers of order one drawn at random, not computed; one-loop factor 0.0023 estimated; D = 0 only on the diagonal", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: hand btau and life, charge P42, real P42 with x = 0.3 and 0.6; not run: truth, who, light, decay, redo, sift", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-fam20.md", "agents/opus-5.5-high/scripts/build_fam20.py", "agents/opus-5.5-high/scripts/build_fam20_hand.py", "agents/opus-5.5-high/data/build_fam20.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18300"
+title = "With the 28 of (8,5,4) on, an exact charge modulo four, 2c + n, is left: two eights can pair only if they come from different sectors of the step"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18265"]
+claim_issue = 606
+assumptions = ["n counts indices of SU(8), c = 1 for a field born with the step; WITHDRAWS R18267 and R18268", "holds at any order", "one loop in the forces, no string thresholds; condensate of SO(8) with constant one; F terms NOT looked at", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: parity 23, hand 13, hand 23, redo 13 with the hidden hands, rules 13 of order 1, 2 and 3; not run: control, flat, hand 14 and 1, on28, tree, redo of copies 1, 14 and 23", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-copy23.md", "agents/opus-5.5-high/scripts/build_copy23.py", "agents/opus-5.5-high/scripts/build_copy23_flat.py", "agents/opus-5.5-high/data/build_copy23.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18301"
+title = "With every exact charge, the point of copy 23 of (8,5,4) leaves three of four pairs of half charges light, and its forces miss by 5.1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18300"]
+claim_issue = 606
+assumptions = ["with the constant of the condensate from 0.001 to 100 the miss goes from 3.7 to 6.0; with all half charges heavy it would be 1.96", "one loop in the forces, no string thresholds; condensate of SO(8) with constant one; F terms NOT looked at", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: parity 23, hand 13, hand 23, redo 13 with the hidden hands, rules 13 of order 1, 2 and 3; not run: control, flat, hand 14 and 1, on28, tree, redo of copies 1, 14 and 23", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-copy23.md", "agents/opus-5.5-high/scripts/build_copy23.py", "agents/opus-5.5-high/scripts/build_copy23_flat.py", "agents/opus-5.5-high/data/build_copy23.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18302"
+title = "In copies 13 and 14 of (8,5,4) every scalar without hand has a hidden hand h = +1 or -1: the contact of four scalars is -h_i h_j (p_i.p_j)/2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18265"]
+claim_issue = 606
+assumptions = ["copy 13: 481 064 pairs agree of 481 064 that tell the sign; pairs with whole R_i.R_j do not tell it", "in copies 23 and 1 the sign depends on the partner: the potential is not a square and its minima were not looked for", "NOT applied yet to D20, whose S also has no hand", "one loop in the forces, no string thresholds; condensate of SO(8) with constant one; F terms NOT looked at", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: parity 23, hand 13, hand 23, redo 13 with the hidden hands, rules 13 of order 1, 2 and 3; not run: control, flat, hand 14 and 1, on28, tree, redo of copies 1, 14 and 23", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-copy23.md", "agents/opus-5.5-high/scripts/build_copy23.py", "agents/opus-5.5-high/scripts/build_copy23_flat.py", "agents/opus-5.5-high/data/build_copy23.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18303"
+title = "With the hidden hands, no exact charge u of copies 13 and 14 lives with the 28 on and D = 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18302"]
+claim_issue = 606
+assumptions = ["16 693 charges u looked at, those of the search of build-one4; the points at 0.96 to 1.4 had D different from zero", "one loop in the forces, no string thresholds; condensate of SO(8) with constant one; F terms NOT looked at", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: parity 23, hand 13, hand 23, redo 13 with the hidden hands, rules 13 of order 1, 2 and 3; not run: control, flat, hand 14 and 1, on28, tree, redo of copies 1, 14 and 23", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-copy23.md", "agents/opus-5.5-high/scripts/build_copy23.py", "agents/opus-5.5-high/scripts/build_copy23_flat.py", "agents/opus-5.5-high/data/build_copy23.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18304"
+title = "Copy 13 has a point with D = 0 where all weighs but three families, and the forces miss by 6.7"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18302"]
+claim_issue = 606
+assumptions = ["37 neutral scalars and the 28 on, by choice; masses at any order, no size imposed", "rules of signs or thirds: 1023 and 1093, the best miss is 2.8", "one loop in the forces, no string thresholds; condensate of SO(8) with constant one; F terms NOT looked at", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: parity 23, hand 13, hand 23, redo 13 with the hidden hands, rules 13 of order 1, 2 and 3; not run: control, flat, hand 14 and 1, on28, tree, redo of copies 1, 14 and 23", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-copy23.md", "agents/opus-5.5-high/scripts/build_copy23.py", "agents/opus-5.5-high/scripts/build_copy23_flat.py", "agents/opus-5.5-high/data/build_copy23.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18305"
+title = "In the 108 strings with this step the lock of the half charge and a force of the right hand do not live together"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18263"]
+claim_issue = 606
+assumptions = ["by hand, section 5 of the report; the whole SO(10) in its flipped form is not examined", "one loop in the forces, no string thresholds; condensate of SO(8) with constant one; F terms NOT looked at", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: parity 23, hand 13, hand 23, redo 13 with the hidden hands, rules 13 of order 1, 2 and 3; not run: control, flat, hand 14 and 1, on28, tree, redo of copies 1, 14 and 23", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-copy23.md", "agents/opus-5.5-high/scripts/build_copy23.py", "agents/opus-5.5-high/scripts/build_copy23_flat.py", "agents/opus-5.5-high/data/build_copy23.txt", "notes/e6-transposition-331.md"]

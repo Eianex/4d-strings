@@ -13193,7 +13193,7 @@ def test_r18192_r18279_integration_117() -> None:
     assert "numbers with the light Qbar wanted and every ubar, ebar heavy: 78732" in anti
     assert "[(0.66, (2, 0, 1, 0, 0)" in anti and "[(1.57, (2, 0, 2, 1, 1)" in anti
 
-    # R18263 to R18268
+    # R18263 to R18266; the stored 1.28 of R18267 and R18268 is WITHDRAWN, see below
     one4 = text("build_one4.txt")
     lines = [ln for ln in one4.splitlines() if "closing d" in ln]
     assert sum(int(re.findall(r"'strings': (\d+)", ln)[0]) for ln in lines) == 54432
@@ -13207,3 +13207,20 @@ def test_r18192_r18279_integration_117() -> None:
     strong = big * exp(-2 * pi * 27.8 / (22 - 2 / 3 * 4))
     assert 5.5e13 < strong < 7e13 and 8e5 < strong**3 / big**2 < 1.2e6
     assert round((28.8 - 26.3) / 2, 2) == 1.25  # rounded values; the program prints 1.28
+
+    # R18300, R18301: with the 28 on, 2c + n modulo four is exact; n = 1 for an eight
+    assert all(((2 * (c + d) + 2) % 4 == 0) == ((c + d) % 2 == 1) for c in (0, 1) for d in (0, 1))
+    copy23 = text("build_copy23.txt")
+    assert copy23.count("pairs that can weigh 1 of 4") == 2
+    assert "(1, 5.09, '2e+06', '9e+13', [19.3, 25.8, 29.5])" in copy23
+    assert round((29.5 - 19.3) / 2, 1) == 5.1
+
+    # R18302 to R18304
+    assert "hand 0 Counter({-1: 226, 1: 226}) | check of all pairs" in copy23
+    assert copy23.count("{'pairs agree': 481064}") == 2
+    hidden = [ln for ln in copy23.splitlines() if "hidden hands {'charges u'" in ln]
+    for num in ("13", "14"):
+        found = [ln for ln in hidden if f"copy {num} " in ln]
+        assert found and all("'charges u': 16693" in ln and "'judged'" not in ln for ln in found)
+    assert "order 1 ((0, 0, 0, 0, 0), 0, 0, 0) 1/alpha [35.4 47.9 48.8] 6.73" in copy23
+    assert 6.6 < (48.8 - 35.4) / 2 < 6.8

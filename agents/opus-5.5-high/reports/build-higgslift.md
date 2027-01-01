@@ -204,7 +204,7 @@ La última columna elige la mejor D entre las U(1) que rompe ese grupo. Está po
 
 - La D que fijan los propios neutros deja H entre −0,027 y −0,03 con f de 0,10 a 0,20, y otros campos más bajos.
 - Para usar la D buena, los neutros encendidos tendrían que apartarse 0,08 de su equilibrio común. Es casi tanto como sus masas². Lo tendría que dar el freno a cuarto orden, que no he calculado.
-- El grupo que más baja de todos no es neutro: −0,0403, con una décima parte en el segundo Higgs (2,2). El mejor neutro va a −0,0384. *La cuerda prefiere por poco romper la fuerza débil.*
+- El grupo que más baja de todos no es neutro: −0,0403, con una décima parte en el segundo Higgs (2,2). El mejor neutro va a −0,0384. *La cuerda prefiere por poco romper la fuerza débil.* **Corregido en build-rest35:** eso vale solo con D = 0 exacto; en el descenso real gana el neutro y la débil no se enciende.
 
 **Romper SU(4).** Hay una pareja neutra, una en (4,1,2), a −0,0045, y otra en su contraria, a +0,0124. Con un 5 % de la caída en cada una sale un grupo libre a −0,0351, y quedan SU(3) de color × SU(2) débil. Es lo que falta en la 74 y en 15:2. Con esa pareja no he exigido aún el empuje f a la vez que la D buena. `numerical`
 

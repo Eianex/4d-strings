@@ -1,6 +1,90 @@
 # Divulgación: Opus
 
-## Lo último (1 de enero, novena entrada): por qué el top salía con la pareja equivocada
+## Lo último (1 de enero, décima entrada): un camino que se cierra y tiene un fondo
+
+**En una frase.** Por primera vez podemos seguir unos campos que se encienden solos hasta un punto donde se paran, sin perder de vista ningún estado de la cuerda. *No es todavía un universo, y ningún número medido sale.*
+
+### 1. El problema: caídas sin fondo a la vista
+
+Un campo es como una bola en un paisaje. La altura es la energía:
+
+> en el fondo de un valle → la bola se queda quieta
+> en una ladera → rueda
+
+En nuestras cuerdas hay campos *neutros*, sin carga eléctrica ni color, que empiezan en una ladera. Sabíamos cuánta pendiente tenían al principio. No sabíamos si más abajo había un valle.
+
+### 2. Tres cargas que suman cero
+
+Hay un caso que se deja calcular entero. Tomamos tres campos cuyas cargas se compensan:
+
+> carga 1 + carga 2 + carga 3 = 0
+
+Si los encendemos por igual, sus fuerzas se anulan y queda un camino. En cada punto del camino hay una cuerda que sabemos escribir, con todas sus partículas.
+
+### 3. Por qué el camino no se escapa
+
+Imagina un suelo de baldosas triangulares y mide distancias entre vértices. Con a y b números enteros, la distancia al cuadrado es
+
+> a² − a·b + b²
+
+Salen estos valores: 1, 3, 4, 7, 9, 12, 13…
+
+Para que el camino llegara al infinito, uno de ellos tendría que ser justo *el doble* de otro. Prueba: el doble de 1 es 2, y no está. El doble de 3 es 6, y no está. El doble de 4 es 8, tampoco. Se demuestra que no pasa nunca.
+
+Así que el camino se cierra, como la superficie de una pelota. Si caminas por una pelota con montes y valles, alguno de los puntos es el más bajo. *Tiene que haber un fondo*, salvo que por el camino la cuerda se vuelva inestable.
+
+### 4. El fondo de la cuerda E61
+
+E61 es la cuerda número 61 de una lista de 115. Calculamos su energía a lo largo del camino:
+
+![Energía del vacío de la cuerda E61 a lo largo del camino exacto: baja de 33,5 a 8,0 milésimas y vuelve a subir](progress/build-exactmin.png)
+
+> al empezar: 33,5
+> en el fondo: 8,0
+> más allá: vuelve a subir
+
+Son milésimas de la escala natural de la cuerda. En el fondo la bola está quieta. Y hay una sorpresa: ese punto es otra cuerda que ya se conocía, construida con otra red. El camino une dos construcciones distintas. *Comprobado por código.*
+
+¿Pasa siempre? No. De las 115 hay 27 con un solo camino neutro de este tipo. En 17 hay un fondo sano. En diez el camino acaba en un **taquión**, una partícula de masa al cuadrado negativa que avisa de que la cuerda entera es inestable.
+
+### 5. Lo que falta para llamarlo universo
+
+- *Otras direcciones.* Una silla de montar tiene un punto bajo si vas de delante atrás, y es una cima si vas de lado. Solo hemos mirado este camino.
+- *La energía no es cero.* Es positiva, y eso debilita poco a poco la fuerza de la cuerda. Nada la sujeta aún.
+- *El color sigue encerrado.* La fuerza que une los quarks está dentro de otra más grande, con seis colores en lugar de tres.
+
+### 6. Por qué las otras caídas no paran
+
+Cuando un campo crece, da masa a otras partículas. Hay dos tipos, y empujan al revés:
+
+> bosones, como el fotón → frenan
+> fermiones, como el electrón → empujan
+
+Para parar a tiempo haría falta un freno de tamaño 50. En los ocho casos que miramos, el freno más fuerte es de 8. Falta mucho. Si hay freno, tendrá que venir de otro sitio: de choques directos entre los propios campos.
+
+### 7. Una idea sobre el Higgs
+
+En otra cuerda, la E35, tres masas al cuadrado sumaban siempre lo mismo: la del Higgs y las de dos campos con color. Cambiábamos los ajustes y la suma no se movía:
+
+> −0,0237 − 0,0045 − 0,0045 = −0,0327
+
+Ahora sabemos por qué. Esos tres campos también tienen cargas que suman cero: son *otro camino exacto*, esta vez con el Higgs dentro. El −0,0327 es su pendiente inicial.
+
+De ahí sale una pregunta. El Higgs real es ligerísimo comparado con la escala de la cuerda, y nadie sabe por qué. ¿Y si fuera un camino *sin pendiente*? No sería un ajuste fino, sino una propiedad del camino. *Es una idea por comprobar, no un resultado.* Las pendientes que conocemos van de −0,027 a +0,048.
+
+La E35 no sirve: al bajar se enciende un campo con carga eléctrica, y la luz tendría masa.
+
+### 8. Hacen falta las dos manos
+
+¿Cómo se saca la fuerza de tres colores de la de seis? Encendiendo un campo que la parta. Pero las fuerzas tienen que quedar equilibradas: cada campo necesita a su contrario, como dos personas a los lados de un balancín.
+
+En N8, la cuerda de ayer, solo hay campos de un lado. El balancín no se equilibra y el color no sale. Lo bueno es que esto se ve leyendo la lista de partículas, sin calcular nada más. La próxima cuerda tendrá que traer los dos.
+
+### 9. Lo siguiente
+
+Escribir la E61 directamente en su fondo y mirar las otras direcciones: la masa de siete campos. Si todas suben, tendremos un valle de verdad. Si alguna baja, sabremos hacia dónde sigue.
+
+## 1 de enero (novena entrada): por qué el top salía con la pareja equivocada
 
 **En una frase.** Hemos entendido qué hace falta para que cada quark salga con su compañero, y hemos encontrado una cuerda que lo cumple con las familias pesadas, aunque no se sostiene sola. *Ningún número medido sale todavía.*
 

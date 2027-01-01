@@ -4,6 +4,57 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (octava entrada) · Ocho cuerdas con tres planos distintos y solo nuestras fuerzas
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Nos faltaba juntar dos virtudes que hasta hoy vivían en cuerdas distintas: que los tres planos ocultos giren de manera diferente, para que el top no tenga un gemelo, y que a la vista queden solo nuestras tres fuerzas.
+
+> **Lo mejor de hoy.** Ya están juntas. Una sola operación da las dos cosas, y la lista está completa: 8 cuerdas.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido, ningún vacío está resuelto y nada es candidato.**
+
+### Lo nuevo, por pasos
+
+**1. La lista, sin sorteo** (R18555 a R18557; *comprobado por código*).
+
+1. Giramos los planos 1/12, 7/12 y 4/12 de vuelta, en una red cuyos bloques son más pequeños.
+2. Se recorren todas las maneras que cierran: 338 656 374.
+3. Quitamos las inestables y las que aún tienen supersimetría: 9 402.
+4. Pedimos tres familias: 80. Son 8 cuerdas distintas, escritas de varias formas.
+
+En todas quedan color, fuerza débil e hipercarga, sin la fuerza «derecha» que otras cuerdas traían de regalo. Tampoco hay espejo entre color y débil.
+
+**2. N24, la que usamos para trabajar** (R18558, R18603, R18604). Es la mejor de esas 8.
+
+- *Un solo top, y une los tres planos:* el quark Q del plano 3, el u del plano 1 y el Higgs del plano 2.
+- Quedan ligeros *exactamente* 3 Q, 3 u y 3 electrones, a primer orden.
+- *Lo que sobra:* 4 parejas de quarks d y 5 de leptones.
+- Las fuerzas se juntan, pero *eligiendo dos masas*.
+
+Dos cosas pueden hundirla. Una: quién se enciende primero. Según la regla aproximada van delante dos Higgs, −0,0169 contra −0,0106 de los neutros, y el error es 0,0085. *Sin decidir.* Otra: el strange y el muon podrían salir tan pesados como el bottom y el tau.
+
+**3. Lo que protege también encierra** (R18660 a R18662). En la 4:1 el color nunca se rompía. Ya sabemos por qué: está metido en una fuerza mayor, SU(6). Pero los campos neutros que la notan tiran todos hacia el mismo lado, así que no pueden romperla sin gastar energía. *Nunca saldría nuestro color.* La 4:1 queda apartada. De 80 cuerdas miradas, 14 parecían seguras, y las 14 tienen ese problema.
+
+**4. Dejarla caer y mirar después** (R18629, R18640 a R18646). Era una idea de la coordinación: soltar la cuerda y buscar nuestras fuerzas en lo que quede. *Falla en cuatro:* 13:3, 73, 112 y 10:4. Funciona en la 15:2, escogida entre 61, que no tiene ningún escalar ordinario con color.
+
+¿Es una preferencia de la naturaleza? No. De 56 cuerdas, 22 conservan una carga como la nuestra. Con las masas repartidas al azar, 19. **La caída no busca nuestras fuerzas.**
+
+**5. La cuerda 70** (R18634 a R18636). Es de otra lista, la de 115. Hemos calculado seis cuerdas enteras con masas exactas, de 150 sitios ordenados con la regla, y pasa una. Es la primera de orden doce en la que se encienden primero campos neutros: −0,046 contra −0,031 del mejor rival cargado. *Su precio:* lleva fuerza derecha y su color está dentro de una SU(6), la trampa del punto 3.
+
+**6. La ley del espejo** (R18632, R18633; *deducida a mano, y cumplida en 186 sitios de 186*). Color y fuerza débil se pueden intercambiar solo si la fuerza que los contenía se parte en dos mitades iguales. 3 + 3 tiene espejo; 4 + 2, no.
+
+### Lo que corregimos
+
+- **Dos programas de masas tenían una malla demasiado gruesa.** En la 42 el error llegaba a 0,06 y cambiaba el veredicto. Hay 24 registros con el aviso «malla sin comprobar», y cinco más por un campo de la 73. *No los hemos recalculado.*
+- **El espejo no bastaba para descartar el origen de la 73.** Sigue descartado por otra razón: lo primero que se enciende rompe la fuerza débil.
+- **La 112** no enciende primero electricidad, sino un campo con color y fuerza débil.
+- **Nuestra lista de sitios para las fuerzas no era completa:** hay otros con la hipercarga repartida de otra manera.
+
+**Cuánto hemos elegido.** La red, el giro, las cuatro dimensiones, el sitio de las fuerzas y los filtros, y en N24 dos masas. Reproducido: ningún número medido.
+
+**Cómo quedan.** *Abiertas:* N24, 70, 15:2, 6:1 y 17:20. *En reserva:* 1:0, sin nada cargado negativo, pero empatada en el orden. *Apartada:* 4:1. *Cerrados en el origen:* los 35 sitios de la lista de 115 sin fuerza derecha; en 34 lo dice la regla y en la 81 las masas exactas.
+
+**Qué viene.** En marcha, sin conclusiones: `build-exact24`, las masas exactas de N24; `build-vac24`, sus direcciones de equilibrio; y `build-fallen`, la 15:2 después de caer.
+
 ## 1 de enero de 2027 (séptima entrada) · El top y sus gemelos: se compensan, pero el Higgs sigue sin protección
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. En la entrada anterior había cuerdas donde una sola operación gira los planos ocultos y fija las cargas. Hoy sabemos qué hace esa operación con el Higgs, con el protón y con el color.

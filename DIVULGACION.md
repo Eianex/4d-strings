@@ -1,6 +1,125 @@
 # Divulgación: Opus
 
-## Lo último (1 de enero, séptima entrada): el top tiene gemelos, y el Higgs sigue sin protección
+## Lo último (1 de enero, octava entrada): ocho cuerdas con tres planos distintos y solo nuestras fuerzas
+
+**En una frase.** Hemos juntado en una misma cuerda dos cosas que antes salían por separado, y hemos aprendido que una protección demasiado buena también es una cárcel. *Ningún número medido sale todavía.*
+
+### 1. Las dos cosas que queríamos juntar
+
+En la naturaleza hay tres fuerzas que notan los quarks y los electrones, además de la gravedad. El **color** une los quarks dentro del protón. La **fuerza débil** hace posible la radiactividad. La **hipercarga**, mezclada con la débil, da la electricidad.
+
+Una supercuerda vive en diez dimensiones. Vemos cuatro, y quedan seis enrolladas, que son tres **planos**:
+
+> 10 − 4 = 6
+> 6 ÷ 2 = 3 planos
+
+Construimos una cuerda girando esos planos. Queremos:
+
+> primera cosa: que cada plano gire distinto
+> segunda cosa: que solo se vean nuestras tres fuerzas
+
+¿Por qué la primera? Si dos planos giran igual, nada los distingue, y el quark **top** sale con un gemelo igual de pesado. En el mundo real el top está solo. ¿Por qué la segunda? Porque nadie ha visto más fuerzas que esas.
+
+Teníamos cuerdas con la primera y cuerdas con la segunda. *Hoy tenemos 8 con las dos.*
+
+### 2. Cómo se hace la lista
+
+Los giros son doceavos de vuelta, como las horas de un reloj:
+
+> plano 1: 1 hora
+> plano 2: 7 horas
+> plano 3: 4 horas
+> 1 + 7 + 4 = 12, una vuelta
+
+Falta elegir cómo actúa la misma operación sobre las cargas. Hay 338 656 374 maneras que encajan. Las miramos todas, sin sortear, y vamos quitando:
+
+> estables y sin supersimetría: 9 402
+> con tres familias de partículas: 80
+> distintas de verdad: 8
+
+Lo bonito es que no pedimos todo. Pedimos que de cierto bloque quedaran solo el color y la débil. Que no aparezca otra fuerza gemela de la débil, para las partículas que giran a derechas, *sale solo*.
+
+### 3. La cuerda N24
+
+Es la que mejor pinta tiene de las 8. Le hemos puesto N de «nueva», porque otra lista tiene también una 24. Una partícula pesa cuando choca con el **Higgs**. En N24, a primera vista, hay un único choque que da masa a un quark de tipo up:
+
+> quark izquierdo del plano 3
+> quark derecho del plano 1
+> Higgs del plano 2
+
+*Uno de cada plano, y ninguno más.* Ese es el top.
+
+Contemos la materia ligera. Nuestro mundo tiene tres quarks izquierdos dobles, tres up derechos y tres electrones derechos, contando sus copias pesadas. En N24:
+
+> dobles: 3
+> up derechos: 3
+> electrones derechos: 3
+
+Justo lo que hace falta. Pero de otros sobra:
+
+> quarks down derechos: 7, y hacen falta 3 → sobran 4, cada uno con su contrario
+> leptones dobles: 8, y hacen falta 3 → sobran 5, cada uno con su contrario
+
+Un sobrante con su contrario puede hacerse muy pesado y desaparecer de la vista. Está por ver. También hemos *elegido* dos masas para que las fuerzas se junten, así que eso no cuenta como acierto.
+
+### 4. Qué puede hundirla
+
+Un campo con masa al cuadrado negativa no se queda en cero: **se enciende**, como una bola en la punta de un lápiz, que cae. El que más baja va primero. Si lleva color o electricidad, rompe nuestras fuerzas. Necesitamos que vaya primero uno **neutro**.
+
+En N24, con una regla aproximada:
+
+> campos neutros: −0,0106
+> dos Higgs: −0,0169
+> diferencia: 0,0063
+> error de la regla: 0,0085
+
+El error es mayor que la diferencia. *No lo sabemos.* Ahora se hace la cuenta exacta. Hay otro peligro: el quark strange y el muon podrían salir tan pesados como el bottom y el tau, y en la naturaleza pesan mucho menos.
+
+### 5. La caja fuerte
+
+Teníamos una cuerda, la 4:1, donde el color nunca corría peligro. Ya sabemos por qué. El color, que mezcla 3 cosas, estaba dentro de una fuerza mayor que mezcla 6:
+
+> 6 = 3 + 3
+
+Una fuerza mayor empuja más, y mantiene apagados los campos que la notan. Pero en nuestro mundo hay una fuerza de 3, no de 6. Alguien tendría que partirla. Para partirla sin gastar energía hacen falta campos que tiren en sentidos opuestos, como en una cuerda con dos equipos. En la 4:1 todos tiran hacia el mismo lado.
+
+*Lo que protege el color es lo mismo que lo encierra.* Miramos 80 cuerdas y 14 parecían seguras. Las 14 tenían el color en una caja así, y ninguna se abría del todo.
+
+### 6. Una buena idea que falla
+
+Hasta ahora decidíamos dónde estaban nuestras fuerzas y luego la cuerda caía y las rompía. ¿Y si la dejamos caer primero, y buscamos después?
+
+La probamos en cuatro cuerdas importantes y falló en las cuatro. Después miramos otras 61, y en una de ellas, la 15:2, funcionó: al caer conserva color, fuerza débil, electricidad y tres familias. El motivo es sencillo. *No tiene ningún campo corriente con color que encender.* Todavía le sobra una fuerza y le falta algo que sujete el Higgs.
+
+Podría parecer que la naturaleza, al caer, prefiere nuestras fuerzas. Hicimos la prueba. Barajamos las masas como cartas, las repartimos al azar y miramos otra vez:
+
+> cuerdas que caen: 56
+> conservan una carga como la nuestra, con sus masas: 22
+> con las masas barajadas: 19
+
+Casi lo mismo. *La caída no busca nuestras fuerzas.* Hay que decirlo aunque nos hubiera gustado lo contrario.
+
+### 7. La 70, y cuándo hay espejo
+
+La cuerda 70 es de otra lista, de 115. Hicimos la cuenta exacta en seis de esas cuerdas, y solo ella pasó: se encienden primero campos neutros, −0,046 contra −0,031 del mejor rival con carga. Su precio es que tiene una fuerza de más, y su color está en una caja como la de antes.
+
+La otra vez contamos que en la cuerda 73 el color y la débil se podían intercambiar, como en un espejo. Ahora sabemos la regla. Las dos nacen dentro de una fuerza mayor que se parte en trozos:
+
+> 6 = 3 + 3 → trozos iguales, hay espejo
+> 8 = 4 + 4 → trozos iguales, hay espejo
+> 6 = 4 + 2 → trozos distintos, no hay espejo
+
+Se deduce a mano, y se cumple en los 186 casos que hemos mirado. En las 8 cuerdas nuevas no hay espejo.
+
+### 8. Lo que corregimos
+
+Una masa exacta es una suma sobre muchos puntos, como medir un terreno con una cuadrícula. Si los cuadros son grandes, sale mal. En una cuerda, la 42, eso nos daba un resultado falso. Hemos puesto un aviso en los cálculos antiguos hechos con cuadros grandes, y *aún no los hemos repetido*.
+
+También dijimos que el espejo bastaba para descartar el punto de partida de la 73. No basta: un espejo solo cambia los nombres. Sigue descartado, porque lo primero que se enciende allí rompe la fuerza débil.
+
+Lo siguiente es la cuenta exacta de N24. Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
+
+## 1 de enero (séptima entrada): el top tiene gemelos, y el Higgs sigue sin protección
 
 **En una frase.** En nuestras cuerdas, lo que el quark top le hace al Higgs lo deshacen unas partículas gemelas; eso no basta para explicar un Higgs ligero, pero nos dice qué pedirle a la próxima cuerda. *Ningún número medido sale todavía.*
 

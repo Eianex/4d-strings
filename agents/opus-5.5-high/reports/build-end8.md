@@ -2,6 +2,8 @@
 **Qué predicción cambia:** no hay partículas ligeras cargadas del final malo de SU(8). Las medias cargas atadas pesan de 3 · 10¹⁴ a 2 · 10¹⁵ GeV. M_R sale entre 1,7 y 3,6 · 10¹² GeV. El neutrino mayor pasa de 0,001 eV a la zona de 0,05 eV; el segundo sigue siendo demasiado ligero.
 **Qué es nuevo y qué es comprobación:** nuevo, que *un solo valor, S, decide el final de la fuerza oculta y también sube el neutrino mayor*. Nuevo también, que S tan grande como los otros campos mata la cuerda por los neutrinos. Comprobación: anomalías de los dos finales, y las fuerzas de build-nolock (0,12 allí, 0,10 aquí con S casi apagado).
 
+> **Corregido por build-nu20 (1 de enero de 2027).** Las fuerzas y los neutrinos de este informe usan campos conjugados a nivel árbol, que la cuerda no permite. El fallo 0,54 pasa a 0,87 y el neutrino mayor no sale en 0,05 eV. Siguen valiendo S, Sp(8), el candado y D = 0.
+
 > **Corregido el 1 de enero de 2027 (integración 117).** Las masas de este informe dejan entrar conjugados a nivel árbol. Con la regla buena y sin S, el punto de 31 campos falla por 0,73 (x = 0,3) y 0,76 (x = 0,6), no 0,54 (R18239). Con S encendido no está rehecho, y tampoco los neutrinos.
 
 # build-end8: cómo acaba la fuerza oculta de D20

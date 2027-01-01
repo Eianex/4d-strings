@@ -1,0 +1,710 @@
+# build_nu20.py outputs (31 December 2026 - 1 January 2027). Program: agents/opus-5.5-high/scripts/build_nu20.py
+
+## run, 35 fields (D = 0 in all directions, part of the 42), no neutrinos and five sets
+point local/nolock/nu20_clean42.pkl large 35 | antieights: S x^ [3.0, 3.0, 3.0, 3.0] | push of the scalars [2.0, 3.63, 1.89]
+x 0.3 without S: miss 0.02 MR 2.3e+13 [31.0, 31.0, 31.0] {'d': ['3e+07', '3e+07', '1e+09', '1e+09', '1e+09', '1e+09', '2e+13', '2e+17', '2e+17'], 'L': ['2e+10', '2e+12', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['5e+12', '1e+14'], 'u': ['2e+17', '2e+17'], 'e': ['2e+17', '2e+17']}
+  S 0.003 miss 0.14 MR 1.3e+13 [30.3, 30.5, 30.6] eights 4e+13 masses {'d': ['9e+06', '9e+06', '3e+08', '3e+08', '3e+08', '3e+08', '1e+13', '2e+17', '2e+17'], 'L': ['9e+09', '1e+12', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['2e+12', '1e+14'], 'u': ['2e+17', '2e+17'], 'e': ['2e+17', '2e+17']}
+      Higgs 246: sets 5 top 1.02 second quark 0.0 neutrinos eV, median 7.3e+08 9.5e-04 6.9e-12 | least 4e+08 9e-05 4e-13 | largest 1e+09 3e-03 6e-11
+      Higgs 254: sets 5 top 0.83 second quark 0.0 neutrinos eV, median 1.0e+09 1.5e-03 2.6e-10 | least 5e+08 1e-05 5e-12 | largest 4e+09 1e-02 9e-10
+      Higgs mix: sets 5 top 0.95 second quark 0.0 neutrinos eV, median 9.3e+08 2.1e-03 1.9e-10 | least 4e+08 2e-05 2e-11 | largest 3e+09 6e-03 2e-09
+  S 0.01 miss 0.02 MR 1.9e+13 [30.8, 30.8, 30.8] eights 1e+14 masses {'d': ['2e+07', '2e+07', '7e+08', '7e+08', '7e+08', '7e+08', '2e+13', '2e+17', '2e+17'], 'L': ['1e+10', '2e+12', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['3e+12', '1e+14'], 'u': ['2e+17', '2e+17'], 'e': ['2e+17', '2e+17']}
+      Higgs 246: sets 5 top 1.02 second quark 0.0 neutrinos eV, median 3.5e+08 9.5e-04 7.0e-12 | least 2e+08 9e-05 1e-12 | largest 5e+08 3e-03 6e-11
+      Higgs 254: sets 5 top 0.83 second quark 0.0 neutrinos eV, median 4.8e+08 1.5e-03 2.6e-10 | least 2e+08 1e-05 1e-11 | largest 2e+09 1e-02 1e-09
+      Higgs mix: sets 5 top 0.95 second quark 0.0 neutrinos eV, median 4.5e+08 2.1e-03 2.4e-10 | least 2e+08 2e-05 3e-11 | largest 1e+09 6e-03 2e-09
+  S 0.03 miss 0.16 MR 2.8e+13 [31.3, 31.2, 30.9] eights 4e+14 masses {'d': ['4e+07', '4e+07', '2e+09', '2e+09', '2e+09', '2e+09', '3e+13', '2e+17', '2e+17'], 'L': ['2e+10', '2e+12', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['7e+12', '1e+14'], 'u': ['2e+17', '2e+17'], 'e': ['2e+17', '2e+17']}
+      Higgs 246: sets 5 top 1.02 second quark 0.0 neutrinos eV, median 1.7e+08 9.5e-04 1.8e-11 | least 1e+08 9e-05 1e-11 | largest 3e+08 3e-03 6e-11
+      Higgs 254: sets 5 top 0.83 second quark 0.0 neutrinos eV, median 2.3e+08 1.5e-03 2.8e-10 | least 1e+08 1e-05 2e-11 | largest 1e+09 1e-02 2e-09
+      Higgs mix: sets 5 top 0.95 second quark 0.0 neutrinos eV, median 2.1e+08 2.1e-03 2.5e-10 | least 1e+08 2e-05 5e-11 | largest 6e+08 6e-03 2e-09
+x 0.6 without S: miss 0.15 MR 3.3e+13 [32.5, 32.4, 32.2] {'d': ['5e+08', '5e+08', '2e+09', '2e+09', '2e+09', '2e+09', '3e+13', '3e+17', '3e+17'], 'L': ['5e+10', '1e+13', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'Q': ['3e+12', '4e+14'], 'u': ['3e+17', '3e+17'], 'e': ['3e+17', '3e+17']}
+  S 0.003 miss 0.11 MR 3.3e+13 [32.5, 32.4, 32.6] eights 3e+14 masses {'d': ['5e+08', '5e+08', '2e+09', '2e+09', '2e+09', '2e+09', '3e+13', '3e+17', '3e+17'], 'L': ['5e+10', '1e+13', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'Q': ['3e+12', '4e+14'], 'u': ['3e+17', '3e+17'], 'e': ['3e+17', '3e+17']}
+      Higgs 246: sets 5 top 1.00 second quark 0.0 neutrinos eV, median 1.5e+07 1.3e-03 4.0e-10 | least 4e+06 1e-05 2e-11 | largest 5e+08 2e-02 6e-10
+      Higgs 254: sets 5 top 0.80 second quark 0.0 neutrinos eV, median 1.5e+07 3.7e-03 9.6e-11 | least 8e+06 1e-05 2e-11 | largest 6e+08 9e-03 2e-10
+      Higgs mix: sets 5 top 0.94 second quark 0.0 neutrinos eV, median 2.5e+07 2.5e-03 1.0e-10 | least 4e+06 7e-08 1e-11 | largest 6e+08 1e-02 1e-09
+  S 0.01 miss 0.13 MR 4.8e+13 [33.0, 32.7, 32.8] eights 1e+15 masses {'d': ['1e+09', '1e+09', '5e+09', '5e+09', '5e+09', '5e+09', '5e+13', '3e+17', '3e+17'], 'L': ['7e+10', '2e+13', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'Q': ['5e+12', '4e+14'], 'u': ['3e+17', '3e+17'], 'e': ['3e+17', '3e+17']}
+      Higgs 246: sets 5 top 1.00 second quark 0.0 neutrinos eV, median 7.2e+06 1.3e-03 3.9e-10 | least 2e+06 1e-05 2e-11 | largest 2e+08 2e-02 6e-10
+      Higgs 254: sets 5 top 0.80 second quark 0.0 neutrinos eV, median 7.3e+06 3.7e-03 9.8e-11 | least 4e+06 1e-05 2e-12 | largest 2e+08 9e-03 2e-10
+      Higgs mix: sets 5 top 0.94 second quark 0.0 neutrinos eV, median 1.2e+07 2.5e-03 1.1e-10 | least 2e+06 1e-07 1e-11 | largest 2e+08 1e-02 8e-10
+  S 0.03 miss 0.23 MR 5.8e+13 [33.2, 32.9, 33.4] eights 3e+15 masses {'d': ['1e+09', '1e+09', '7e+09', '7e+09', '7e+09', '7e+09', '6e+13', '3e+17', '3e+17'], 'L': ['8e+10', '2e+13', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'Q': ['8e+12', '4e+14'], 'u': ['3e+17', '3e+17'], 'e': ['3e+17', '3e+17']}
+      Higgs 246: sets 5 top 1.00 second quark 0.0 neutrinos eV, median 5.0e+06 1.3e-03 3.9e-10 | least 1e+06 1e-05 2e-11 | largest 8e+07 2e-02 6e-10
+      Higgs 254: sets 5 top 0.80 second quark 0.0 neutrinos eV, median 5.1e+06 3.7e-03 1.0e-10 | least 3e+06 1e-05 1e-11 | largest 9e+07 9e-03 2e-10
+      Higgs mix: sets 5 top 0.94 second quark 0.0 neutrinos eV, median 8.3e+06 2.5e-03 1.1e-10 | least 1e+06 1e-07 1e-11 | largest 1e+08 1e-02 7e-10
+
+## survey, grid of 30 (x, S), 35 fields
+point local/nolock/nu20_clean42.pkl large 35 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 124, 1.1: 4, 2.0: 2, 2.1: 1}
+   x 0.17 S 0.001 miss 0.21 MR 6.3e+12 | eV 246: 1e+10 2e-04; 254: 2e+10 1e-02; mix: 2e+10 5e-03
+   x 0.17 S 0.003 miss 0.21 MR 6.3e+12 | eV 246: 1e+10 2e-04; 254: 2e+10 1e-02; mix: 2e+10 5e-03
+   x 0.17 S 0.01 miss 0.13 MR 9.1e+12 | eV 246: 5e+09 2e-04; 254: 8e+09 1e-02; mix: 7e+09 5e-03
+   x 0.17 S 0.03 miss 0.18 MR 1.3e+13 | eV 246: 3e+09 2e-04; 254: 4e+09 1e-02; mix: 4e+09 5e-03
+   x 0.17 S 0.1 miss 0.08 MR 1.6e+13 | eV 246: 2e+09 2e-04; 254: 3e+09 1e-02; mix: 2e+09 5e-03
+   x 0.3 S 0.001 miss 0.13 MR 1.1e+13 | eV 246: 7e+08 7e-04; 254: 1e+09 1e-03; mix: 1e+09 4e-05
+   x 0.3 S 0.003 miss 0.14 MR 1.3e+13 | eV 246: 5e+08 7e-04; 254: 9e+08 1e-03; mix: 8e+08 4e-05
+   x 0.3 S 0.01 miss 0.02 MR 1.9e+13 | eV 246: 2e+08 7e-04; 254: 4e+08 1e-03; mix: 4e+08 4e-05
+   x 0.3 S 0.03 miss 0.16 MR 2.8e+13 | eV 246: 1e+08 7e-04; 254: 2e+08 1e-03; mix: 2e+08 4e-05
+   x 0.3 S 0.1 miss 0.12 MR 3.3e+13 | eV 246: 8e+07 7e-04; 254: 1e+08 1e-03; mix: 1e+08 4e-05
+   x 0.45 S 0.001 miss 0.12 MR 1.9e+13 | eV 246: 8e+07 2e-04; 254: 1e+08 2e-03; mix: 1e+08 6e-04
+   x 0.45 S 0.003 miss 0.07 MR 2.3e+13 | eV 246: 5e+07 2e-04; 254: 8e+07 2e-03; mix: 8e+07 6e-04
+   x 0.45 S 0.01 miss 0.07 MR 3.3e+13 | eV 246: 3e+07 2e-04; 254: 4e+07 2e-03; mix: 4e+07 6e-04
+   x 0.45 S 0.03 miss 0.19 MR 4.0e+13 | eV 246: 2e+07 2e-04; 254: 3e+07 2e-03; mix: 3e+07 6e-04
+   x 0.45 S 0.1 miss 0.18 MR 5.8e+13 | eV 246: 8e+06 2e-04; 254: 1e+07 2e-03; mix: 1e+07 6e-04
+   x 0.6 S 0.001 miss 0.10 MR 2.8e+13 | eV 246: 2e+07 2e-03; 254: 1e+07 4e-03; mix: 3e+07 2e-03
+   x 0.6 S 0.003 miss 0.11 MR 3.3e+13 | eV 246: 1e+07 2e-03; 254: 1e+07 4e-03; mix: 2e+07 2e-03
+   x 0.6 S 0.01 miss 0.13 MR 4.8e+13 | eV 246: 7e+06 2e-03; 254: 5e+06 4e-03; mix: 1e+07 2e-03
+   x 0.6 S 0.03 miss 0.23 MR 5.8e+13 | eV 246: 5e+06 2e-03; 254: 3e+06 4e-03; mix: 7e+06 2e-03
+   x 0.6 S 0.1 miss 0.24 MR 8.3e+13 | eV 246: 2e+06 2e-03; 254: 2e+06 4e-03; mix: 3e+06 2e-03
+   x 0.8 S 0.001 miss 0.11 MR 4.0e+13 | eV 246: 1e+07 7e-05; 254: 5e+06 8e-05; mix: 1e+07 1e-05
+   x 0.8 S 0.003 miss 0.15 MR 4.8e+13 | eV 246: 8e+06 7e-05; 254: 4e+06 8e-05; mix: 8e+06 1e-05
+   x 0.8 S 0.01 miss 0.19 MR 6.9e+13 | eV 246: 4e+06 7e-05; 254: 2e+06 8e-05; mix: 4e+06 1e-05
+   x 0.8 S 0.03 miss 0.27 MR 1.0e+14 | eV 246: 2e+06 7e-05; 254: 9e+05 8e-05; mix: 2e+06 1e-05
+   x 0.8 S 0.1 miss 0.30 MR 1.2e+14 | eV 246: 1e+06 7e-05; 254: 6e+05 8e-05; mix: 1e+06 1e-05
+   x 1.0 S 0.001 miss 0.16 MR 4.8e+13 | eV 246: 5e+07 3e-02; 254: 7e+07 3e-03; mix: 1e+08 1e-02
+   x 1.0 S 0.003 miss 0.17 MR 6.9e+13 | eV 246: 2e+07 3e-02; 254: 3e+07 3e-03; mix: 5e+07 1e-02
+   x 1.0 S 0.01 miss 0.25 MR 1.0e+14 | eV 246: 1e+07 4e-02; 254: 2e+07 4e-03; mix: 2e+07 1e-02
+   x 1.0 S 0.03 miss 0.28 MR 1.2e+14 | eV 246: 8e+06 4e-02; 254: 1e+07 4e-03; mix: 2e+07 1e-02
+   x 1.0 S 0.1 miss 0.36 MR 1.7e+14 | eV 246: 4e+06 5e-02; 254: 5e+06 5e-03; mix: 8e+06 2e-02
+
+## survey, points of build-end8 (s..), build-loop20 and the 48
+point local/nolock/nu20_s44_0.44.pkl large 44 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 114, 1.0: 12, 2.1: 5}
+   x 0.3 S 0.003 miss 0.11 MR 1.6e+11 | eV 246: 4e+29 4e+17; 254: 1e+12 5e-04; mix: 2e+29 2e+17
+   x 0.3 S 0.03 miss 0.17 MR 3.3e+11 | eV 246: 2e+28 2e+16; 254: 2e+11 5e-04; mix: 1e+28 1e+16
+   x 0.3 S 0.3 miss 0.26 MR 8.3e+11 | eV 246: 5e+26 5e+14; 254: 4e+10 5e-04; mix: 2e+26 3e+14
+   x 0.6 S 0.003 miss 0.13 MR 6.9e+11 | eV 246: 1e+27 3e+15; 254: 1e+10 3e-04; mix: 7e+26 1e+15
+   x 0.6 S 0.03 miss 0.21 MR 1.7e+12 | eV 246: 3e+25 7e+13; 254: 2e+09 3e-04; mix: 2e+25 4e+13
+   x 0.6 S 0.3 miss 0.28 MR 3.6e+12 | eV 246: 2e+24 4e+12; 254: 4e+08 3e-04; mix: 9e+23 2e+12
+point local/nolock/nu20_s48_0.55.pkl large 48 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   x 0.3 S 0.003 miss 3.96 MR 2.8e+11
+   x 0.3 S 0.03 miss 3.08 MR 2.8e+11
+   x 0.3 S 0.3 miss 2.92 MR 6.9e+11
+   x 0.6 S 0.003 miss 3.14 MR 6.9e+11
+   x 0.6 S 0.03 miss 3.01 MR 1.4e+12
+   x 0.6 S 0.3 miss 2.86 MR 3.6e+12
+point local/nolock/nu20_s42_0.72.pkl large 42 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   x 0.3 S 0.003 miss 6.18 MR 4.8e+11
+   x 0.3 S 0.03 miss 5.20 MR 4.8e+11
+   x 0.3 S 0.3 miss 4.22 MR 4.8e+11
+   x 0.6 S 0.003 miss 3.52 MR 1.1e+11
+   x 0.6 S 0.03 miss 2.54 MR 1.1e+11
+   x 0.6 S 0.3 miss 1.57 MR 1.1e+11
+point local/nolock/nu20_s42_0.87.pkl large 42 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 124, 1.1: 4, 2.0: 2, 2.1: 1}
+   x 0.3 S 0.003 miss 0.14 MR 1.3e+13 | eV 246: 6e+08 2e-03; 254: 7e+08 2e-03; mix: 7e+08 1e-03
+   x 0.3 S 0.03 miss 0.16 MR 2.8e+13 | eV 246: 1e+08 2e-03; 254: 2e+08 2e-03; mix: 1e+08 1e-03
+   x 0.3 S 0.3 miss 0.17 MR 4.8e+13 | eV 246: 5e+07 2e-03; 254: 5e+07 2e-03; mix: 5e+07 1e-03
+   x 0.6 S 0.003 miss 0.11 MR 3.3e+13 | eV 246: 3e+07 2e-04; 254: 3e+07 4e-03; mix: 3e+07 3e-03
+   x 0.6 S 0.03 miss 0.23 MR 5.8e+13 | eV 246: 8e+06 2e-04; 254: 9e+06 4e-03; mix: 1e+07 2e-03
+   x 0.6 S 0.3 miss 0.31 MR 1.2e+14 | eV 246: 2e+06 2e-04; 254: 2e+06 4e-03; mix: 2e+06 1e-03
+point local/nolock/nu20_s39_0.87.pkl large 39 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 124, 1.1: 4, 2.0: 2, 2.1: 1}
+   x 0.3 S 0.003 miss 0.14 MR 1.3e+13 | eV 246: 4e+08 1e-03; 254: 4e+08 5e-04; mix: 4e+08 4e-04
+   x 0.3 S 0.03 miss 0.16 MR 2.8e+13 | eV 246: 9e+07 1e-03; 254: 1e+08 5e-04; mix: 9e+07 4e-04
+   x 0.3 S 0.3 miss 0.17 MR 4.8e+13 | eV 246: 3e+07 1e-03; 254: 3e+07 5e-04; mix: 3e+07 4e-04
+   x 0.6 S 0.003 miss 0.11 MR 3.3e+13 | eV 246: 1e+07 1e-03; 254: 1e+07 2e-04; mix: 2e+07 6e-04
+   x 0.6 S 0.03 miss 0.23 MR 5.8e+13 | eV 246: 5e+06 1e-03; 254: 3e+06 2e-04; mix: 7e+06 6e-04
+   x 0.6 S 0.3 miss 0.31 MR 1.2e+14 | eV 246: 1e+06 1e-03; 254: 8e+05 2e-04; mix: 2e+06 6e-04
+point local/loop20/point_10_0_0_3_0_46_0.82.pkl large 46 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 117, 0.01: 8, 1.0: 6}
+   x 0.3 S 0.003 miss 0.92 MR 1.3e+13 | eV 246: 6e+00 5e-05; 254: 9e-01 3e-05; mix: 7e+00 6e-05
+   x 0.3 S 0.03 miss 1.10 MR 2.3e+13
+   x 0.3 S 0.3 miss 2.49 MR 4.8e+13
+   x 0.6 S 0.003 miss 0.84 MR 3.3e+13 | eV 246: 1e+00 2e-04; 254: 4e+01 2e-05; mix: 2e+01 8e-05
+   x 0.6 S 0.03 miss 1.15 MR 6.9e+13
+   x 0.6 S 0.3 miss 2.81 MR 1.2e+14
+point local/loop20/point_10_0_0_3_0_40_0.86.pkl large 40 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 112, 0.01: 2, 0.11: 11, 1.0: 6}
+   x 0.3 S 0.003 miss 1.00 MR 1.6e+11 | eV 246: 4e+11 9e-10; 254: 5e+10 2e-07; mix: 2e+11 1e-07
+   x 0.3 S 0.03 miss 1.95 MR 1.0e+12
+   x 0.3 S 0.3 miss 3.58 MR 7.6e+12
+   x 0.6 S 0.003 miss 0.74 MR 5.8e+11 | eV 254: 3e+10 5e-08; 246: 9e+09 2e-09; mix: 2e+10 2e-08
+   x 0.6 S 0.03 miss 1.69 MR 3.6e+12
+   x 0.6 S 0.3 miss 3.34 MR 2.3e+13
+point local/nolock/point_10_0_0_3_0_48_0.12.pkl large 48 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   x 0.3 S 0.003 miss 1.03 MR 1.6e+11
+   x 0.3 S 0.03 miss 1.62 MR 8.3e+11
+   x 0.3 S 0.3 miss 3.02 MR 5.2e+12
+   neutral fermions by (breakers, loops, S^4): {0.0: 112, 0.01: 4, 0.11: 9, 1.0: 2, 1.1: 4}
+   x 0.6 S 0.003 miss 0.88 MR 4.0e+11 | eV 246: 3e+00 8e-05; 254: 4e+00 3e-04; mix: 2e+00 2e-04
+   x 0.6 S 0.03 miss 1.37 MR 3.0e+12
+   x 0.6 S 0.3 miss 2.78 MR 1.9e+13
+
+## protected: exact charges, 2003 points of the 53 kinds with bound under 2
+local/loop20/every_10_0_0_3_0.pkl points 7483 kinds 53 points in them 2003
+  kind (0, 0, 1, 2, 0, 0, 1, 6) bound 0.03 | neutrals without mass: large 17 with S^4 3 with one breaker 5 | points 8 large scalars 32 to 32
+  kind (0, 0, 1, 2, 0, 0, 1, 6) bound 0.03 | neutrals without mass: large 19 with S^4 3 with one breaker 7 | points 4 large scalars 48 to 48
+  kind (0, 0, 1, 2, 0, 0, 1, 6) bound 0.03 | neutrals without mass: large 29 with S^4 5 with one breaker 17 | points 16 large scalars 40 to 40
+  kind (0, 0, 1, 3, 0, 0, 1, 6) bound 0.03 | neutrals without mass: large 5 with S^4 5 with one breaker 1 | points 8 large scalars 40 to 40
+  kind (0, 0, 1, 3, 0, 0, 1, 6) bound 0.03 | neutrals without mass: large 23 with S^4 23 with one breaker 11 | points 4 large scalars 43 to 43
+  kind (0, 0, 1, 3, 0, 0, 1, 7) bound 0.05 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 4 large scalars 43 to 43
+  kind (0, 0, 1, 3, 0, 0, 1, 7) bound 0.05 | neutrals without mass: large 17 with S^4 3 with one breaker 9 | points 8 large scalars 40 to 40
+  kind (0, 0, 1, 7, 0, 0, 1, 6) bound 0.07 | neutrals without mass: large 51 with S^4 3 with one breaker 39 | points 2 large scalars 45 to 45
+  kind (0, 0, 0, 1, 0, 0, 1, 7) bound 0.07 | neutrals without mass: large 7 with S^4 7 with one breaker 1 | points 24 large scalars 39 to 42
+  kind (0, 0, 0, 1, 0, 0, 1, 5) bound 0.07 | neutrals without mass: large 9 with S^4 9 with one breaker 1 | points 24 large scalars 41 to 41
+  kind (0, 0, 0, 1, 0, 0, 1, 5) bound 0.07 | neutrals without mass: large 17 with S^4 17 with one breaker 11 | points 4 large scalars 46 to 46
+  kind (0, 0, 0, 1, 0, 0, 1, 6) bound 0.07 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 4 large scalars 39 to 39
+  kind (0, 0, 0, 1, 0, 0, 1, 6) bound 0.07 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 8 large scalars 46 to 46
+  kind (0, 0, 0, 1, 0, 0, 1, 6) bound 0.07 | neutrals without mass: large 11 with S^4 3 with one breaker 1 | points 16 large scalars 43 to 43
+  kind (0, 0, 0, 1, 0, 0, 1, 6) bound 0.07 | neutrals without mass: large 19 with S^4 3 with one breaker 9 | points 8 large scalars 40 to 40
+  kind (0, 0, 0, 1, 0, 0, 1, 6) bound 0.07 | neutrals without mass: large 19 with S^4 3 with one breaker 11 | points 4 large scalars 36 to 36
+  kind (0, 0, 1, 2, 0, 0, 1, 4) bound 0.07 | neutrals without mass: large 9 with S^4 9 with one breaker 1 | points 36 large scalars 36 to 48
+  kind (0, 0, 1, 3, 0, 0, 1, 4) bound 0.07 | neutrals without mass: large 11 with S^4 3 with one breaker 5 | points 4 large scalars 47 to 47
+  kind (0, 0, 1, 2, 0, 0, 1, 4) bound 0.07 | neutrals without mass: large 11 with S^4 11 with one breaker 3 | points 16 large scalars 44 to 44
+  kind (0, 0, 1, 3, 0, 0, 1, 4) bound 0.07 | neutrals without mass: large 15 with S^4 3 with one breaker 3 | points 14 large scalars 41 to 49
+  kind (0, 0, 1, 3, 0, 0, 1, 4) bound 0.07 | neutrals without mass: large 17 with S^4 17 with one breaker 9 | points 2 large scalars 26 to 26
+  kind (0, 0, 1, 3, 0, 0, 1, 4) bound 0.07 | neutrals without mass: large 21 with S^4 3 with one breaker 9 | points 4 large scalars 43 to 43
+  kind (0, 0, 1, 3, 0, 0, 1, 4) bound 0.07 | neutrals without mass: large 27 with S^4 21 with one breaker 15 | points 8 large scalars 32 to 32
+  kind (0, 0, 1, 2, 0, 0, 1, 4) bound 0.07 | neutrals without mass: large 29 with S^4 19 with one breaker 17 | points 8 large scalars 30 to 30
+  kind (0, 0, 0, 2, 0, 0, 1, 5) bound 0.08 | neutrals without mass: large 5 with S^4 5 with one breaker 1 | points 4 large scalars 40 to 40
+  kind (0, 0, 1, 2, 0, 0, 1, 7) bound 0.09 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 4 large scalars 46 to 46
+  kind (0, 0, 1, 2, 0, 0, 1, 7) bound 0.09 | neutrals without mass: large 49 with S^4 23 with one breaker 41 | points 8 large scalars 27 to 27
+  kind (0, 0, 1, 2, 0, 0, 1, 5) bound 0.11 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 16 large scalars 37 to 37
+  kind (0, 0, 1, 2, 0, 0, 1, 5) bound 0.11 | neutrals without mass: large 17 with S^4 3 with one breaker 7 | points 8 large scalars 40 to 40
+  kind (0, 0, 1, 4, 0, 0, 1, 6) bound 0.11 | neutrals without mass: large 11 with S^4 3 with one breaker 1 | points 16 large scalars 39 to 39
+  kind (0, 0, 1, 4, 0, 0, 1, 6) bound 0.11 | neutrals without mass: large 15 with S^4 3 with one breaker 3 | points 8 large scalars 42 to 42
+  kind (0, 0, 1, 6, 0, 0, 1, 6) bound 0.11 | neutrals without mass: large 17 with S^4 17 with one breaker 5 | points 8 large scalars 38 to 40
+  kind (0, 0, 1, 6, 0, 0, 1, 6) bound 0.11 | neutrals without mass: large 21 with S^4 21 with one breaker 9 | points 2 large scalars 43 to 43
+  kind (0, 0, 1, 4, 0, 0, 1, 5) bound 0.11 | neutrals without mass: large 17 with S^4 3 with one breaker 9 | points 16 large scalars 33 to 33
+  kind (0, 0, 0, 0, 0, 0, 0, 3) bound 0.12 | neutrals without mass: large 7 with S^4 7 with one breaker 3 | points 38 large scalars 32 to 44
+  kind (0, 0, 0, 4, 0, 0, 1, 7) bound 0.12 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 4 large scalars 45 to 45
+  kind (0, 0, 0, 3, 0, 0, 1, 7) bound 0.14 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 4 large scalars 45 to 45
+  kind (0, 0, 0, 2, 0, 0, 0, 4) bound 0.16 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 4 large scalars 36 to 36
+  kind (0, 0, 0, 1, 0, 0, 0, 4) bound 0.16 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 8 large scalars 38 to 38
+  kind (0, 0, 0, 2, 0, 0, 0, 4) bound 0.16 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 8 large scalars 42 to 42
+  kind (0, 0, 0, 1, 0, 0, 0, 4) bound 0.16 | neutrals without mass: large 15 with S^4 3 with one breaker 5 | points 8 large scalars 40 to 40
+  kind (0, 0, 0, 1, 0, 0, 0, 4) bound 0.16 | neutrals without mass: large 17 with S^4 3 with one breaker 9 | points 8 large scalars 43 to 43
+  kind (0, 0, 0, 1, 0, 0, 0, 4) bound 0.16 | neutrals without mass: large 21 with S^4 3 with one breaker 11 | points 4 large scalars 40 to 40
+  kind (0, 0, 0, 2, 0, 0, 0, 4) bound 0.16 | neutrals without mass: large 23 with S^4 3 with one breaker 15 | points 16 large scalars 40 to 40
+  kind (0, 0, 1, 2, 0, 0, 0, 4) bound 0.17 | neutrals without mass: large 9 with S^4 9 with one breaker 1 | points 24 large scalars 36 to 36
+  kind (0, 0, 1, 4, 0, 0, 0, 4) bound 0.17 | neutrals without mass: large 15 with S^4 15 with one breaker 7 | points 16 large scalars 40 to 40
+  kind (0, 0, 1, 3, 0, 0, 0, 4) bound 0.17 | neutrals without mass: large 27 with S^4 3 with one breaker 17 | points 4 large scalars 40 to 40
+  kind (0, 0, 0, 4, 0, 0, 0, 5) bound 0.17 | neutrals without mass: large 7 with S^4 7 with one breaker 1 | points 12 large scalars 41 to 49
+  kind (0, 0, 0, 4, 0, 0, 0, 5) bound 0.17 | neutrals without mass: large 9 with S^4 9 with one breaker 1 | points 2 large scalars 37 to 37
+  kind (0, 0, 0, 4, 0, 0, 0, 5) bound 0.17 | neutrals without mass: large 27 with S^4 27 with one breaker 19 | points 4 large scalars 44 to 44
+  kind (0, 0, 0, 4, 0, 0, 0, 5) bound 0.17 | neutrals without mass: large 35 with S^4 35 with one breaker 29 | points 2 large scalars 39 to 39
+  kind (0, 0, 0, 2, 0, 0, 1, 6) bound 0.18 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 8 large scalars 43 to 43
+  kind (0, 0, 0, 2, 0, 0, 1, 6) bound 0.18 | neutrals without mass: large 11 with S^4 3 with one breaker 1 | points 16 large scalars 43 to 43
+  kind (0, 0, 0, 2, 0, 0, 1, 6) bound 0.18 | neutrals without mass: large 25 with S^4 3 with one breaker 15 | points 4 large scalars 42 to 42
+  kind (0, 0, 1, 2, 0, 0, 0, 3) bound 0.18 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 12 large scalars 34 to 44
+  kind (0, 0, 1, 2, 0, 0, 0, 3) bound 0.18 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 16 large scalars 43 to 43
+  kind (0, 0, 1, 2, 0, 0, 0, 3) bound 0.18 | neutrals without mass: large 11 with S^4 3 with one breaker 3 | points 16 large scalars 33 to 33
+  kind (0, 0, 1, 2, 0, 0, 0, 3) bound 0.18 | neutrals without mass: large 13 with S^4 3 with one breaker 1 | points 8 large scalars 42 to 42
+  kind (0, 0, 1, 2, 0, 0, 0, 3) bound 0.18 | neutrals without mass: large 13 with S^4 3 with one breaker 3 | points 20 large scalars 41 to 46
+  kind (0, 0, 1, 2, 0, 0, 0, 3) bound 0.18 | neutrals without mass: large 13 with S^4 3 with one breaker 5 | points 16 large scalars 39 to 39
+  kind (0, 0, 1, 2, 0, 0, 0, 3) bound 0.18 | neutrals without mass: large 15 with S^4 3 with one breaker 3 | points 8 large scalars 37 to 37
+  kind (0, 0, 1, 3, 0, 0, 0, 5) bound 0.19 | neutrals without mass: large 11 with S^4 3 with one breaker 3 | points 4 large scalars 40 to 40
+  kind (0, 0, 1, 3, 0, 0, 0, 5) bound 0.19 | neutrals without mass: large 17 with S^4 3 with one breaker 5 | points 2 large scalars 42 to 42
+  kind (0, 0, 1, 3, 0, 0, 0, 5) bound 0.19 | neutrals without mass: large 17 with S^4 3 with one breaker 9 | points 2 large scalars 38 to 38
+  kind (0, 0, 1, 3, 0, 0, 0, 5) bound 0.19 | neutrals without mass: large 23 with S^4 3 with one breaker 11 | points 8 large scalars 40 to 40
+  kind (0, 0, 1, 2, 0, 0, 1, 3) bound 0.21 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 8 large scalars 46 to 46
+  kind (0, 0, 1, 2, 0, 0, 1, 3) bound 0.21 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 16 large scalars 43 to 43
+  kind (0, 0, 1, 2, 0, 0, 1, 3) bound 0.21 | neutrals without mass: large 13 with S^4 3 with one breaker 1 | points 16 large scalars 41 to 41
+  kind (0, 0, 1, 2, 0, 0, 1, 3) bound 0.21 | neutrals without mass: large 17 with S^4 3 with one breaker 5 | points 12 large scalars 43 to 44
+  kind (0, 0, 1, 2, 0, 0, 1, 3) bound 0.21 | neutrals without mass: large 19 with S^4 3 with one breaker 7 | points 8 large scalars 47 to 47
+  kind (0, 0, 1, 2, 0, 0, 1, 3) bound 0.21 | neutrals without mass: large 25 with S^4 3 with one breaker 13 | points 4 large scalars 46 to 46
+  kind (0, 0, 0, 3, 0, 0, 1, 6) bound 0.22 | neutrals without mass: large 7 with S^4 7 with one breaker 1 | points 8 large scalars 46 to 46
+  kind (0, 0, 0, 3, 0, 0, 1, 6) bound 0.22 | neutrals without mass: large 37 with S^4 37 with one breaker 27 | points 8 large scalars 41 to 41
+  kind (0, 0, 0, 1, 0, 0, 0, 5) bound 0.23 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 8 large scalars 41 to 41
+  kind (0, 0, 0, 1, 0, 0, 0, 5) bound 0.23 | neutrals without mass: large 11 with S^4 3 with one breaker 3 | points 16 large scalars 41 to 41
+  kind (0, 0, 0, 1, 0, 0, 0, 5) bound 0.23 | neutrals without mass: large 17 with S^4 3 with one breaker 9 | points 4 large scalars 45 to 45
+  kind (0, 0, 0, 1, 0, 0, 0, 5) bound 0.23 | neutrals without mass: large 21 with S^4 3 with one breaker 13 | points 4 large scalars 37 to 37
+  kind (0, 0, 1, 4, 0, 0, 1, 4) bound 0.26 | neutrals without mass: large 13 with S^4 13 with one breaker 1 | points 16 large scalars 40 to 40
+  kind (0, 0, 1, 2, 0, 0, 0, 5) bound 0.26 | neutrals without mass: large 17 with S^4 17 with one breaker 7 | points 8 large scalars 42 to 42
+  kind (0, 0, 1, 3, 0, 0, 0, 3) bound 0.27 | neutrals without mass: large 5 with S^4 5 with one breaker 1 | points 14 large scalars 38 to 46
+  kind (0, 0, 1, 3, 0, 0, 0, 3) bound 0.27 | neutrals without mass: large 9 with S^4 9 with one breaker 1 | points 2 large scalars 41 to 41
+  kind (0, 0, 1, 3, 0, 0, 0, 3) bound 0.27 | neutrals without mass: large 11 with S^4 11 with one breaker 3 | points 12 large scalars 38 to 42
+  kind (0, 0, 1, 3, 0, 0, 0, 3) bound 0.27 | neutrals without mass: large 15 with S^4 15 with one breaker 5 | points 4 large scalars 44 to 44
+  kind (0, 0, 1, 3, 0, 0, 0, 3) bound 0.27 | neutrals without mass: large 21 with S^4 21 with one breaker 13 | points 8 large scalars 39 to 39
+  kind (0, 0, 1, 3, 0, 0, 0, 3) bound 0.27 | neutrals without mass: large 23 with S^4 23 with one breaker 15 | points 10 large scalars 36 to 46
+  kind (0, 0, 1, 3, 0, 0, 0, 3) bound 0.27 | neutrals without mass: large 33 with S^4 33 with one breaker 23 | points 8 large scalars 41 to 41
+  kind (0, 0, 0, 3, 0, 0, 0, 5) bound 0.3 | neutrals without mass: large 13 with S^4 3 with one breaker 3 | points 8 large scalars 41 to 41
+  kind (0, 0, 0, 3, 0, 0, 0, 5) bound 0.3 | neutrals without mass: large 31 with S^4 3 with one breaker 21 | points 4 large scalars 35 to 35
+  kind (0, 0, 0, 4, 0, 0, 1, 6) bound 0.31 | neutrals without mass: large 11 with S^4 3 with one breaker 1 | points 4 large scalars 46 to 46
+  kind (0, 0, 0, 4, 0, 0, 1, 6) bound 0.31 | neutrals without mass: large 15 with S^4 3 with one breaker 5 | points 2 large scalars 41 to 41
+  kind (0, 0, 0, 3, 0, 0, 1, 5) bound 0.63 | neutrals without mass: large 15 with S^4 3 with one breaker 7 | points 2 large scalars 38 to 38
+  kind (0, 0, 0, 5, 0, 0, 1, 6) bound 0.63 | neutrals without mass: large 21 with S^4 3 with one breaker 11 | points 4 large scalars 40 to 40
+  kind (0, 0, 0, 5, 0, 0, 1, 6) bound 0.63 | neutrals without mass: large 41 with S^4 3 with one breaker 31 | points 2 large scalars 47 to 47
+  kind (0, 0, 0, 1, 0, 0, 1, 4) bound 0.64 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 16 large scalars 42 to 42
+  kind (0, 0, 0, 1, 0, 0, 1, 4) bound 0.64 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 12 large scalars 44 to 48
+  kind (0, 0, 0, 1, 0, 0, 1, 4) bound 0.64 | neutrals without mass: large 11 with S^4 3 with one breaker 1 | points 8 large scalars 38 to 38
+  kind (0, 0, 0, 1, 0, 0, 1, 4) bound 0.64 | neutrals without mass: large 15 with S^4 3 with one breaker 5 | points 4 large scalars 40 to 40
+  kind (0, 0, 0, 1, 0, 0, 1, 4) bound 0.64 | neutrals without mass: large 27 with S^4 3 with one breaker 17 | points 8 large scalars 42 to 42
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 58 large scalars 36 to 44
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 5 with S^4 3 with one breaker 5 | points 8 large scalars 32 to 32
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 32 large scalars 40 to 44
+  kind (0, 0, 0, 3, 0, 0, 0, 4) bound 0.67 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 16 large scalars 40 to 40
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 7 with S^4 3 with one breaker 5 | points 14 large scalars 37 to 47
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 16 large scalars 41 to 41
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 11 with S^4 3 with one breaker 3 | points 12 large scalars 37 to 42
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 11 with S^4 3 with one breaker 9 | points 12 large scalars 43 to 43
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 13 with S^4 3 with one breaker 5 | points 8 large scalars 38 to 38
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 13 with S^4 3 with one breaker 7 | points 4 large scalars 40 to 40
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 17 with S^4 3 with one breaker 9 | points 12 large scalars 45 to 47
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 19 with S^4 3 with one breaker 11 | points 16 large scalars 44 to 44
+  kind (0, 0, 0, 1, 0, 0, 0, 3) bound 0.67 | neutrals without mass: large 43 with S^4 3 with one breaker 35 | points 4 large scalars 24 to 24
+  kind (0, 0, 1, 3, 0, 0, 1, 3) bound 0.7 | neutrals without mass: large 9 with S^4 9 with one breaker 1 | points 2 large scalars 45 to 45
+  kind (0, 0, 1, 3, 0, 0, 1, 3) bound 0.7 | neutrals without mass: large 11 with S^4 11 with one breaker 1 | points 8 large scalars 40 to 42
+  kind (0, 0, 1, 3, 0, 0, 1, 3) bound 0.7 | neutrals without mass: large 17 with S^4 17 with one breaker 5 | points 14 large scalars 37 to 40
+  kind (0, 0, 1, 3, 0, 0, 1, 3) bound 0.7 | neutrals without mass: large 21 with S^4 17 with one breaker 9 | points 2 large scalars 35 to 35
+  kind (0, 0, 1, 3, 0, 0, 1, 3) bound 0.7 | neutrals without mass: large 21 with S^4 21 with one breaker 9 | points 10 large scalars 29 to 41
+  kind (0, 0, 1, 3, 0, 0, 1, 3) bound 0.7 | neutrals without mass: large 27 with S^4 27 with one breaker 15 | points 4 large scalars 44 to 44
+  kind (0, 0, 1, 3, 0, 0, 1, 3) bound 0.7 | neutrals without mass: large 39 with S^4 39 with one breaker 27 | points 1 large scalars 45 to 45
+  kind (0, 0, 1, 2, 0, 0, 0, 2) bound 1.09 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 16 large scalars 45 to 45
+  kind (0, 0, 1, 2, 0, 0, 0, 2) bound 1.09 | neutrals without mass: large 11 with S^4 3 with one breaker 1 | points 8 large scalars 41 to 41
+  kind (0, 0, 1, 2, 0, 0, 0, 2) bound 1.09 | neutrals without mass: large 17 with S^4 3 with one breaker 5 | points 16 large scalars 41 to 41
+  kind (0, 0, 1, 2, 0, 0, 0, 2) bound 1.09 | neutrals without mass: large 17 with S^4 5 with one breaker 7 | points 8 large scalars 32 to 32
+  kind (0, 0, 1, 2, 0, 0, 0, 2) bound 1.09 | neutrals without mass: large 19 with S^4 3 with one breaker 7 | points 16 large scalars 45 to 45
+  kind (0, 0, 1, 2, 0, 0, 0, 2) bound 1.09 | neutrals without mass: large 25 with S^4 3 with one breaker 15 | points 4 large scalars 52 to 52
+  kind (0, 0, 0, 4, 0, 0, 1, 5) bound 1.23 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 2 large scalars 42 to 42
+  kind (0, 0, 0, 4, 0, 0, 1, 5) bound 1.23 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 4 large scalars 39 to 39
+  kind (0, 0, 0, 4, 0, 0, 1, 5) bound 1.23 | neutrals without mass: large 15 with S^4 3 with one breaker 7 | points 4 large scalars 43 to 43
+  kind (0, 0, 0, 2, 0, 0, 1, 4) bound 1.23 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 16 large scalars 43 to 43
+  kind (0, 0, 0, 2, 0, 0, 1, 4) bound 1.23 | neutrals without mass: large 11 with S^4 3 with one breaker 1 | points 8 large scalars 43 to 43
+  kind (0, 0, 0, 2, 0, 0, 1, 4) bound 1.23 | neutrals without mass: large 15 with S^4 3 with one breaker 5 | points 4 large scalars 47 to 47
+  kind (0, 0, 0, 2, 0, 0, 1, 4) bound 1.23 | neutrals without mass: large 17 with S^4 3 with one breaker 7 | points 16 large scalars 40 to 40
+  kind (0, 0, 0, 2, 0, 0, 1, 4) bound 1.23 | neutrals without mass: large 19 with S^4 3 with one breaker 9 | points 8 large scalars 38 to 38
+  kind (0, 0, 0, 2, 0, 0, 1, 4) bound 1.23 | neutrals without mass: large 19 with S^4 3 with one breaker 11 | points 8 large scalars 34 to 34
+  kind (0, 0, 0, 2, 0, 0, 1, 4) bound 1.23 | neutrals without mass: large 21 with S^4 3 with one breaker 11 | points 8 large scalars 39 to 39
+  kind (0, 0, 1, 4, 0, 0, 0, 3) bound 1.29 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 28 large scalars 33 to 44
+  kind (0, 0, 1, 4, 0, 0, 0, 3) bound 1.29 | neutrals without mass: large 19 with S^4 3 with one breaker 7 | points 4 large scalars 40 to 40
+  kind (0, 0, 1, 4, 0, 0, 0, 3) bound 1.29 | neutrals without mass: large 19 with S^4 3 with one breaker 9 | points 8 large scalars 44 to 44
+  kind (0, 0, 1, 4, 0, 0, 0, 3) bound 1.29 | neutrals without mass: large 31 with S^4 3 with one breaker 23 | points 8 large scalars 42 to 42
+  kind (0, 0, 0, 4, 0, 0, 0, 4) bound 1.39 | neutrals without mass: large 11 with S^4 11 with one breaker 5 | points 16 large scalars 42 to 52
+  kind (0, 0, 0, 2, 0, 0, 0, 3) bound 1.42 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 16 large scalars 42 to 42
+  kind (0, 0, 0, 2, 0, 0, 0, 3) bound 1.42 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 8 large scalars 45 to 45
+  kind (0, 0, 0, 2, 0, 0, 0, 3) bound 1.42 | neutrals without mass: large 11 with S^4 3 with one breaker 5 | points 32 large scalars 37 to 43
+  kind (0, 0, 0, 2, 0, 0, 0, 3) bound 1.42 | neutrals without mass: large 13 with S^4 3 with one breaker 5 | points 4 large scalars 48 to 48
+  kind (0, 0, 0, 2, 0, 0, 0, 3) bound 1.42 | neutrals without mass: large 21 with S^4 3 with one breaker 13 | points 8 large scalars 43 to 43
+  kind (0, 0, 0, 2, 0, 0, 0, 3) bound 1.42 | neutrals without mass: large 23 with S^4 3 with one breaker 17 | points 16 large scalars 37 to 37
+  kind (0, 0, 0, 2, 0, 0, 0, 3) bound 1.42 | neutrals without mass: large 35 with S^4 3 with one breaker 29 | points 4 large scalars 41 to 41
+  kind (0, 0, 0, 0, 0, 0, 0, 2) bound 1.45 | neutrals without mass: large 3 with S^4 3 with one breaker 1 | points 56 large scalars 38 to 48
+  kind (0, 0, 0, 0, 0, 0, 0, 2) bound 1.45 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 80 large scalars 30 to 47
+  kind (0, 0, 0, 0, 0, 0, 0, 2) bound 1.45 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 24 large scalars 41 to 41
+  kind (0, 0, 0, 0, 0, 0, 0, 2) bound 1.45 | neutrals without mass: large 9 with S^4 3 with one breaker 3 | points 32 large scalars 37 to 37
+  kind (0, 0, 0, 0, 0, 0, 0, 2) bound 1.45 | neutrals without mass: large 13 with S^4 3 with one breaker 5 | points 24 large scalars 30 to 48
+  kind (0, 0, 0, 0, 0, 0, 0, 2) bound 1.45 | neutrals without mass: large 19 with S^4 3 with one breaker 11 | points 4 large scalars 34 to 34
+  kind (0, 0, 0, 0, 0, 0, 0, 2) bound 1.45 | neutrals without mass: large 19 with S^4 3 with one breaker 13 | points 4 large scalars 44 to 44
+  kind (0, 0, 1, 4, 0, 0, 1, 3) bound 1.54 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 20 large scalars 40 to 41
+  kind (0, 0, 1, 4, 0, 0, 1, 3) bound 1.54 | neutrals without mass: large 11 with S^4 3 with one breaker 1 | points 16 large scalars 37 to 38
+  kind (0, 0, 1, 6, 0, 0, 1, 4) bound 1.54 | neutrals without mass: large 15 with S^4 3 with one breaker 3 | points 8 large scalars 37 to 37
+  kind (0, 0, 1, 4, 0, 0, 1, 3) bound 1.54 | neutrals without mass: large 15 with S^4 3 with one breaker 3 | points 8 large scalars 43 to 43
+  kind (0, 0, 1, 6, 0, 0, 1, 4) bound 1.54 | neutrals without mass: large 21 with S^4 3 with one breaker 9 | points 4 large scalars 37 to 37
+  kind (0, 0, 1, 4, 0, 0, 1, 3) bound 1.54 | neutrals without mass: large 31 with S^4 3 with one breaker 19 | points 8 large scalars 44 to 44
+  kind (0, 0, 1, 2, 0, 0, 1, 2) bound 1.57 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 16 large scalars 43 to 43
+  kind (0, 0, 1, 2, 0, 0, 1, 2) bound 1.57 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 8 large scalars 46 to 46
+  kind (0, 0, 1, 2, 0, 0, 1, 2) bound 1.57 | neutrals without mass: large 9 with S^4 9 with one breaker 1 | points 20 large scalars 42 to 48
+  kind (0, 0, 1, 2, 0, 0, 1, 2) bound 1.57 | neutrals without mass: large 11 with S^4 11 with one breaker 3 | points 16 large scalars 35 to 35
+  kind (0, 0, 1, 2, 0, 0, 1, 2) bound 1.57 | neutrals without mass: large 13 with S^4 13 with one breaker 1 | points 44 large scalars 40 to 50
+  kind (0, 0, 1, 2, 0, 0, 1, 2) bound 1.57 | neutrals without mass: large 21 with S^4 21 with one breaker 9 | points 8 large scalars 38 to 38
+  kind (0, 0, 1, 2, 0, 0, 1, 2) bound 1.57 | neutrals without mass: large 23 with S^4 23 with one breaker 11 | points 20 large scalars 37 to 39
+  kind (0, 0, 0, 3, 0, 0, 1, 4) bound 1.83 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 8 large scalars 48 to 48
+  kind (0, 0, 0, 3, 0, 0, 1, 4) bound 1.83 | neutrals without mass: large 13 with S^4 3 with one breaker 7 | points 8 large scalars 47 to 47
+  kind (0, 0, 0, 3, 0, 0, 1, 4) bound 1.83 | neutrals without mass: large 19 with S^4 3 with one breaker 9 | points 4 large scalars 42 to 42
+  kind (0, 0, 0, 3, 0, 0, 1, 4) bound 1.83 | neutrals without mass: large 29 with S^4 3 with one breaker 19 | points 16 large scalars 42 to 42
+  kind (0, 0, 0, 1, 0, 0, 1, 3) bound 1.89 | neutrals without mass: large 5 with S^4 3 with one breaker 1 | points 16 large scalars 40 to 44
+  kind (0, 0, 0, 1, 0, 0, 1, 3) bound 1.89 | neutrals without mass: large 7 with S^4 3 with one breaker 1 | points 16 large scalars 44 to 44
+  kind (0, 0, 0, 1, 0, 0, 1, 3) bound 1.89 | neutrals without mass: large 9 with S^4 3 with one breaker 1 | points 8 large scalars 39 to 39
+  kind (0, 0, 0, 1, 0, 0, 1, 3) bound 1.89 | neutrals without mass: large 11 with S^4 3 with one breaker 1 | points 16 large scalars 39 to 45
+  kind (0, 0, 0, 1, 0, 0, 1, 3) bound 1.89 | neutrals without mass: large 13 with S^4 3 with one breaker 3 | points 20 large scalars 40 to 46
+  kind (0, 0, 0, 1, 0, 0, 1, 3) bound 1.89 | neutrals without mass: large 17 with S^4 3 with one breaker 7 | points 14 large scalars 35 to 43
+  kind (0, 0, 0, 1, 0, 0, 1, 3) bound 1.89 | neutrals without mass: large 27 with S^4 3 with one breaker 17 | points 4 large scalars 37 to 37
+different lattices 2003 {} 483 s
+
+## quick: forces of the 241 representatives (kind, neutral class, fields; miss and M_R)
+points to do 103 of 241
+(0, 0, 1, 3, 0, 0, 1, 6) (5, 5, 1) 40  | x 0.3 S 0.003: 1.25 2e+11 | x 0.3 S 0.01: 1.24 2e+11 | x 0.6 S 0.003: 1.18 7e+11 | x 0.6 S 0.01: 1.18 1e+12
+(0, 0, 1, 3, 0, 0, 1, 7) (5, 3, 1) 43  | x 0.3 S 0.003: 6.18 6e+12 | x 0.3 S 0.01: 5.49 6e+12 | x 0.6 S 0.003: 4.27 6e+12 | x 0.6 S 0.01: 1.48 6e+11
+(0, 0, 0, 1, 0, 0, 1, 5) (9, 9, 1) 41  | x 0.3 S 0.003: 1.72 1e+13 | x 0.3 S 0.01: 1.68 2e+13 | x 0.6 S 0.003: 1.81 3e+13 | x 0.6 S 0.01: 1.74 5e+13
+(0, 0, 0, 1, 0, 0, 1, 7) (7, 7, 1) 39  | x 0.3 S 0.003: 0.14 1e+13 | x 0.3 S 0.01: 0.02 2e+13 | x 0.6 S 0.003: 0.11 3e+13 | x 0.6 S 0.01: 0.13 5e+13
+(0, 0, 0, 1, 0, 0, 1, 7) (7, 7, 1) 42  | x 0.3 S 0.003: 0.14 1e+13 | x 0.3 S 0.01: 0.02 2e+13 | x 0.6 S 0.003: 0.11 3e+13 | x 0.6 S 0.01: 0.13 5e+13
+(0, 0, 0, 1, 0, 0, 1, 6) (11, 3, 1) 43  | x 0.3 S 0.003: 0.92 1e+13 | x 0.3 S 0.01: 0.92 2e+13 | x 0.6 S 0.003: 0.84 3e+13 | x 0.6 S 0.01: 0.83 5e+13
+(0, 0, 0, 1, 0, 0, 1, 6) (9, 3, 1) 46  | x 0.3 S 0.003: 0.92 1e+13 | x 0.3 S 0.01: 0.92 2e+13 | x 0.6 S 0.003: 0.84 3e+13 | x 0.6 S 0.01: 0.83 5e+13
+(0, 0, 0, 1, 0, 0, 1, 6) (7, 3, 1) 39  | x 0.3 S 0.003: 1.18 1e+13 | x 0.3 S 0.01: 1.18 2e+13 | x 0.6 S 0.003: 0.95 3e+13 | x 0.6 S 0.01: 0.94 5e+13
+(0, 0, 1, 2, 0, 0, 1, 4) (9, 9, 1) 48  | x 0.3 S 0.003: 3.96 3e+11 | x 0.3 S 0.01: 3.45 3e+11 | x 0.6 S 0.003: 3.14 7e+11 | x 0.6 S 0.01: 3.08 1e+12
+(0, 0, 1, 2, 0, 0, 1, 4) (9, 9, 1) 36  | x 0.3 S 0.003: 3.83 3e+11 | x 0.3 S 0.01: 3.32 3e+11 | x 0.6 S 0.003: 3.09 7e+11 | x 0.6 S 0.01: 3.02 1e+12
+(0, 0, 1, 2, 0, 0, 1, 4) (9, 9, 1) 40  | x 0.3 S 0.003: 4.68 5e+11 | x 0.3 S 0.01: 4.17 5e+11 | x 0.6 S 0.003: 3.12 6e+11 | x 0.6 S 0.01: 3.06 8e+11
+(0, 0, 1, 2, 0, 0, 1, 4) (9, 9, 1) 46  | x 0.3 S 0.003: 3.12 2e+11 | x 0.3 S 0.01: 3.05 2e+11 | x 0.6 S 0.003: 3.30 7e+11 | x 0.6 S 0.01: 3.21 1e+12
+(0, 0, 0, 2, 0, 0, 1, 5) (5, 5, 1) 40  | x 0.3 S 0.003: 0.48 9e+12 | x 0.3 S 0.01: 0.48 1e+13 | x 0.6 S 0.003: 0.74 3e+13 | x 0.6 S 0.01: 0.72 4e+13
+(0, 0, 1, 2, 0, 0, 1, 7) (9, 3, 1) 46  | x 0.3 S 0.003: 1.76 5e+11 | x 0.3 S 0.01: 0.31 3e+11 | x 0.6 S 0.003: 0.72 6e+11 | x 0.6 S 0.01: 0.16 1e+12
+(0, 0, 1, 2, 0, 0, 1, 5) (9, 3, 1) 37  | x 0.3 S 0.003: 1.00 2e+11 | x 0.3 S 0.01: 1.50 5e+11 | x 0.6 S 0.003: 0.76 6e+11 | x 0.6 S 0.01: 1.22 1e+12
+(0, 0, 1, 4, 0, 0, 1, 6) (11, 3, 1) 39  | x 0.3 S 0.003: 3.20 2e+11 | x 0.3 S 0.01: 3.24 3e+11 | x 0.6 S 0.003: 2.95 7e+11 | x 0.6 S 0.01: 2.93 1e+12
+(0, 0, 0, 4, 0, 0, 1, 7) (9, 3, 1) 45  | x 0.3 S 0.003: 2.12 1e+13 | x 0.3 S 0.01: 2.10 2e+13 | x 0.6 S 0.003: 1.81 3e+13 | x 0.6 S 0.01: 1.78 5e+13
+(0, 0, 0, 3, 0, 0, 1, 7) (7, 3, 1) 45  | x 0.3 S 0.003: 5.58 1e+13 | x 0.3 S 0.01: 5.15 7e+11 | x 0.6 S 0.003: 5.08 3e+13 | x 0.6 S 0.01: 4.64 3e+12
+(0, 0, 0, 2, 0, 0, 0, 4) (7, 3, 1) 42  | x 0.3 S 0.003: 4.49 3e+12 | x 0.3 S 0.01: 4.18 3e+12 | x 0.6 S 0.003: 3.95 4e+12 | x 0.6 S 0.01: 4.00 6e+12
+(0, 0, 0, 2, 0, 0, 0, 4) (5, 3, 1) 36  | x 0.3 S 0.003: 4.49 3e+12 | x 0.3 S 0.01: 4.18 3e+12 | x 0.6 S 0.003: 3.95 4e+12 | x 0.6 S 0.01: 4.00 6e+12
+(0, 0, 0, 1, 0, 0, 0, 4) (5, 3, 1) 38  | x 0.3 S 0.003: 0.56 3e+12 | x 0.3 S 0.01: 0.82 6e+12 | x 0.6 S 0.003: 0.53 4e+12 | x 0.6 S 0.01: 0.92 9e+12
+(0, 0, 1, 2, 0, 0, 0, 4) (9, 9, 1) 36  | x 0.3 S 0.003: 6.35 3e+12 | x 0.3 S 0.01: 5.84 3e+12 | x 0.6 S 0.003: 4.36 1e+12 | x 0.6 S 0.01: 3.85 1e+12
+(0, 0, 0, 4, 0, 0, 0, 5) (7, 7, 1) 49  | x 0.3 S 0.003: 5.96 3e+12 | x 0.3 S 0.01: 5.71 4e+12 | x 0.6 S 0.003: 5.24 4e+12 | x 0.6 S 0.01: 5.14 8e+12
+(0, 0, 0, 4, 0, 0, 0, 5) (9, 9, 1) 37  | x 0.3 S 0.003: 5.81 3e+12 | x 0.3 S 0.01: 5.74 4e+12 | x 0.6 S 0.003: 5.24 5e+12 | x 0.6 S 0.01: 5.17 8e+12
+(0, 0, 0, 4, 0, 0, 0, 5) (7, 7, 1) 41  | x 0.3 S 0.003: 5.39 3e+12 | x 0.3 S 0.01: 5.14 4e+12 | x 0.6 S 0.003: 5.00 4e+12 | x 0.6 S 0.01: 4.90 8e+12
+(0, 0, 0, 2, 0, 0, 1, 6) (11, 3, 1) 43  | x 0.3 S 0.003: 2.79 9e+12 | x 0.3 S 0.01: 2.77 1e+13 | x 0.6 S 0.003: 2.65 3e+13 | x 0.6 S 0.01: 2.62 4e+13
+(0, 0, 0, 2, 0, 0, 1, 6) (9, 3, 1) 43  | x 0.3 S 0.003: 2.73 9e+12 | x 0.3 S 0.01: 2.71 1e+13 | x 0.6 S 0.003: 2.62 3e+13 | x 0.6 S 0.01: 2.60 4e+13
+(0, 0, 1, 2, 0, 0, 0, 3) (13, 3, 1) 42  | x 0.3 S 0.003: 6.69 5e+11 | x 0.3 S 0.01: 3.26 1e+10 | x 0.6 S 0.003: 2.98 1e+10 | x 0.6 S 0.01: 3.20 4e+10
+(0, 0, 1, 2, 0, 0, 0, 3) (9, 3, 1) 43  | x 0.3 S 0.003: 7.08 4e+12 | x 0.3 S 0.01: 2.34 4e+10 | x 0.6 S 0.003: 2.12 4e+10 | x 0.6 S 0.01: 2.57 2e+11
+(0, 0, 1, 2, 0, 0, 0, 3) (7, 3, 1) 44  | x 0.3 S 0.003: 7.03 4e+12 | x 0.3 S 0.01: 2.46 4e+10 | x 0.6 S 0.003: 2.18 4e+10 | x 0.6 S 0.01: 2.62 2e+11
+(0, 0, 1, 2, 0, 0, 0, 3) (7, 3, 1) 34  | x 0.3 S 0.003: 6.50 5e+11 | x 0.3 S 0.01: 3.02 2e+10 | x 0.6 S 0.003: 2.52 1e+10 | x 0.6 S 0.01: 2.70 5e+10
+(0, 0, 1, 2, 0, 0, 1, 3) (7, 3, 1) 46  | x 0.3 S 0.003: 3.72 2e+11 | x 0.3 S 0.01: 3.63 3e+11 | x 0.6 S 0.003: 3.56 7e+11 | x 0.6 S 0.01: 3.46 1e+12
+(0, 0, 1, 2, 0, 0, 1, 3) (9, 3, 1) 43  | x 0.3 S 0.003: 3.72 2e+11 | x 0.3 S 0.01: 3.63 3e+11 | x 0.6 S 0.003: 3.56 7e+11 | x 0.6 S 0.01: 3.46 1e+12
+(0, 0, 1, 2, 0, 0, 1, 3) (13, 3, 1) 41  | x 0.3 S 0.003: 5.43 3e+11 | x 0.3 S 0.01: 5.38 7e+11 | x 0.6 S 0.003: 5.22 1e+12 | x 0.6 S 0.01: 5.15 3e+12
+(0, 0, 0, 3, 0, 0, 1, 6) (7, 7, 1) 46  | x 0.3 S 0.003: 3.71 1e+13 | x 0.3 S 0.01: 3.67 2e+13 | x 0.6 S 0.003: 3.31 3e+13 | x 0.6 S 0.01: 3.26 5e+13
+(0, 0, 0, 1, 0, 0, 0, 5) (5, 3, 1) 41  | x 0.3 S 0.003: 1.90 5e+11 | x 0.3 S 0.01: 1.92 8e+11 | x 0.6 S 0.003: 1.64 1e+12 | x 0.6 S 0.01: 1.66 2e+12
+(0, 0, 1, 4, 0, 0, 1, 4) (13, 13, 1) 40  | x 0.3 S 0.003: 5.61 2e+11 | x 0.3 S 0.01: 5.49 2e+11 | x 0.6 S 0.003: 5.30 7e+11 | x 0.6 S 0.01: 5.14 1e+12
+(0, 0, 1, 3, 0, 0, 0, 3) (5, 5, 1) 46  | x 0.3 S 0.003: 7.74 2e+12 | x 0.3 S 0.01: 7.23 2e+12 | x 0.6 S 0.003: 6.50 2e+12 | x 0.6 S 0.01: 5.99 2e+12
+(0, 0, 1, 3, 0, 0, 0, 3) (5, 5, 1) 39  | x 0.3 S 0.003: 7.42 2e+12 | x 0.3 S 0.01: 6.91 2e+12 | x 0.6 S 0.003: 6.27 1e+12 | x 0.6 S 0.01: 5.76 1e+12
+(0, 0, 1, 3, 0, 0, 0, 3) (9, 9, 1) 41  | x 0.3 S 0.003: 10.39 2e+12 | x 0.3 S 0.01: 9.88 2e+12 | x 0.6 S 0.003: 8.87 8e+11 | x 0.6 S 0.01: 8.36 8e+11
+(0, 0, 1, 3, 0, 0, 0, 3) (5, 5, 1) 38  | x 0.3 S 0.003: 8.06 3e+12 | x 0.3 S 0.01: 7.55 3e+12 | x 0.6 S 0.003: 6.46 1e+12 | x 0.6 S 0.01: 5.95 1e+12
+(0, 0, 0, 4, 0, 0, 1, 6) (11, 3, 1) 46  | x 0.3 S 0.003: 4.79 1e+13 | x 0.3 S 0.01: 4.73 2e+13 | x 0.6 S 0.003: 4.41 3e+13 | x 0.6 S 0.01: 4.34 5e+13
+(0, 0, 0, 1, 0, 0, 1, 4) (11, 3, 1) 38  | x 0.3 S 0.003: 3.10 1e+13 | x 0.3 S 0.01: 3.02 2e+13 | x 0.6 S 0.003: 3.04 3e+13 | x 0.6 S 0.01: 2.96 5e+13
+(0, 0, 0, 1, 0, 0, 1, 4) (5, 3, 1) 42  | x 0.3 S 0.003: 3.36 1e+13 | x 0.3 S 0.01: 3.28 2e+13 | x 0.6 S 0.003: 3.33 3e+13 | x 0.6 S 0.01: 3.25 5e+13
+(0, 0, 0, 1, 0, 0, 1, 4) (9, 3, 1) 48  | x 0.3 S 0.003: 3.23 1e+13 | x 0.3 S 0.01: 3.15 2e+13 | x 0.6 S 0.003: 3.28 3e+13 | x 0.6 S 0.01: 3.20 5e+13
+(0, 0, 0, 1, 0, 0, 1, 4) (9, 3, 1) 44  | x 0.3 S 0.003: 3.49 1e+13 | x 0.3 S 0.01: 3.41 2e+13 | x 0.6 S 0.003: 3.57 3e+13 | x 0.6 S 0.01: 3.49 5e+13
+(0, 0, 0, 1, 0, 0, 0, 3) (5, 3, 1) 39  | x 0.3 S 0.003: 2.83 2e+12 | x 0.3 S 0.01: 2.81 4e+12 | x 0.6 S 0.003: 2.74 4e+12 | x 0.6 S 0.01: 2.83 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (5, 3, 1) 36  | x 0.3 S 0.003: 2.87 3e+12 | x 0.3 S 0.01: 2.85 4e+12 | x 0.6 S 0.003: 2.76 5e+12 | x 0.6 S 0.01: 2.89 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (5, 3, 1) 38  | x 0.3 S 0.003: 2.19 3e+12 | x 0.3 S 0.01: 2.26 4e+12 | x 0.6 S 0.003: 1.99 4e+12 | x 0.6 S 0.01: 2.27 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (7, 3, 1) 42  | x 0.3 S 0.003: 2.87 3e+12 | x 0.3 S 0.01: 2.85 4e+12 | x 0.6 S 0.003: 2.76 5e+12 | x 0.6 S 0.01: 2.89 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (7, 3, 1) 40  | x 0.3 S 0.003: 2.36 3e+12 | x 0.3 S 0.01: 2.53 4e+12 | x 0.6 S 0.003: 2.27 5e+12 | x 0.6 S 0.01: 2.59 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (7, 3, 1) 44  | x 0.3 S 0.003: 2.93 3e+12 | x 0.3 S 0.01: 2.91 4e+12 | x 0.6 S 0.003: 2.78 5e+12 | x 0.6 S 0.01: 2.89 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (9, 3, 1) 41  | x 0.3 S 0.003: 2.43 4e+12 | x 0.3 S 0.01: 2.33 4e+12 | x 0.6 S 0.003: 1.95 5e+12 | x 0.6 S 0.01: 2.33 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (5, 3, 1) 44  | x 0.3 S 0.003: 2.13 3e+12 | x 0.3 S 0.01: 2.13 4e+12 | x 0.6 S 0.003: 1.94 4e+12 | x 0.6 S 0.01: 2.22 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (5, 3, 1) 37  | x 0.3 S 0.003: light pair | x 0.3 S 0.01: 4.05 3e+12 | x 0.6 S 0.003: 3.33 4e+12 | x 0.6 S 0.01: 3.47 6e+12
+(0, 0, 0, 3, 0, 0, 0, 4) (7, 3, 1) 40  | x 0.3 S 0.003: 5.15 3e+12 | x 0.3 S 0.01: 5.06 4e+12 | x 0.6 S 0.003: 4.76 4e+12 | x 0.6 S 0.01: 4.63 8e+12
+(0, 0, 1, 3, 0, 0, 1, 3) (11, 11, 1) 42  | x 0.3 S 0.003: 6.26 3e+11 | x 0.3 S 0.01: 5.75 3e+11 | x 0.6 S 0.003: 5.27 7e+11 | x 0.6 S 0.01: 5.17 1e+12
+(0, 0, 1, 3, 0, 0, 1, 3) (9, 9, 1) 45  | x 0.3 S 0.003: 6.91 5e+11 | x 0.3 S 0.01: 6.40 5e+11 | x 0.6 S 0.003: 5.29 6e+11 | x 0.6 S 0.01: 5.14 1e+12
+(0, 0, 1, 3, 0, 0, 1, 3) (11, 11, 1) 40  | x 0.3 S 0.003: 5.61 2e+11 | x 0.3 S 0.01: 5.49 2e+11 | x 0.6 S 0.003: 5.30 7e+11 | x 0.6 S 0.01: 5.14 1e+12
+(0, 0, 1, 2, 0, 0, 0, 2) (9, 3, 1) 45  | x 0.3 S 0.003: 5.10 1e+10 | x 0.3 S 0.01: 4.80 3e+10 | x 0.6 S 0.003: 4.65 1e+10 | x 0.6 S 0.01: 4.57 6e+10
+(0, 0, 1, 2, 0, 0, 0, 2) (11, 3, 1) 41  | x 0.3 S 0.003: 5.03 1e+10 | x 0.3 S 0.01: 4.54 2e+10 | x 0.6 S 0.003: 4.33 1e+10 | x 0.6 S 0.01: 4.29 5e+10
+(0, 0, 0, 4, 0, 0, 1, 5) (5, 3, 1) 42  | x 0.3 S 0.003: 7.37 1e+13 | x 0.3 S 0.01: 7.19 2e+13 | x 0.6 S 0.003: 6.77 3e+13 | x 0.6 S 0.01: 6.59 5e+13
+(0, 0, 0, 4, 0, 0, 1, 5) (9, 3, 1) 39  | x 0.3 S 0.003: 7.37 1e+13 | x 0.3 S 0.01: 7.19 2e+13 | x 0.6 S 0.003: 6.77 3e+13 | x 0.6 S 0.01: 6.59 5e+13
+(0, 0, 0, 2, 0, 0, 1, 4) (5, 3, 1) 43  | x 0.3 S 0.003: 4.53 9e+12 | x 0.3 S 0.01: 4.43 1e+13 | x 0.6 S 0.003: 4.30 3e+13 | x 0.6 S 0.01: 4.20 4e+13
+(0, 0, 0, 2, 0, 0, 1, 4) (11, 3, 1) 43  | x 0.3 S 0.003: 4.53 9e+12 | x 0.3 S 0.01: 4.43 1e+13 | x 0.6 S 0.003: 4.30 3e+13 | x 0.6 S 0.01: 4.20 4e+13
+(0, 0, 1, 4, 0, 0, 0, 3) (7, 3, 1) 39  | x 0.3 S 0.003: 5.92 1e+10 | x 0.3 S 0.01: 5.63 5e+10 | x 0.6 S 0.003: 5.47 4e+10 | x 0.6 S 0.01: 5.19 2e+11
+(0, 0, 1, 4, 0, 0, 0, 3) (7, 3, 1) 33  | x 0.3 S 0.003: 6.01 1e+10 | x 0.3 S 0.01: 5.46 3e+10 | x 0.6 S 0.003: 5.38 1e+10 | x 0.6 S 0.01: 5.04 6e+10
+(0, 0, 1, 4, 0, 0, 0, 3) (7, 3, 1) 44  | x 0.3 S 0.003: 5.75 1e+10 | x 0.3 S 0.01: 4.79 2e+10 | x 0.6 S 0.003: 4.91 1e+10 | x 0.6 S 0.01: 4.57 5e+10
+(0, 0, 0, 2, 0, 0, 0, 3) (5, 3, 1) 42  | x 0.3 S 0.003: 4.84 2e+12 | x 0.3 S 0.01: 4.72 3e+12 | x 0.6 S 0.003: 4.60 4e+12 | x 0.6 S 0.01: 4.51 6e+12
+(0, 0, 0, 2, 0, 0, 0, 3) (7, 3, 1) 45  | x 0.3 S 0.003: 4.75 1e+12 | x 0.3 S 0.01: 4.64 3e+12 | x 0.6 S 0.003: 4.58 4e+12 | x 0.6 S 0.01: 4.47 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (3, 3, 1) 44  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (7, 3, 1) 30  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (3, 3, 1) 40  | x 0.3 S 0.003: 4.33 1e+12 | x 0.3 S 0.01: 4.25 3e+12 | x 0.6 S 0.003: 4.06 4e+12 | x 0.6 S 0.01: 3.98 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (3, 3, 1) 48  | x 0.3 S 0.003: 4.21 1e+12 | x 0.3 S 0.01: 4.12 3e+12 | x 0.6 S 0.003: 4.01 4e+12 | x 0.6 S 0.01: 3.92 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (7, 3, 1) 41  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (3, 3, 1) 38  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (7, 3, 1) 37  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (7, 3, 1) 43  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (7, 3, 1) 47  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (9, 3, 1) 41  | x 0.3 S 0.003: 4.21 1e+12 | x 0.3 S 0.01: 4.12 3e+12 | x 0.6 S 0.003: 4.01 4e+12 | x 0.6 S 0.01: 3.92 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (7, 3, 1) 35  | x 0.3 S 0.003: 4.21 1e+12 | x 0.3 S 0.01: 4.12 3e+12 | x 0.6 S 0.003: 4.01 4e+12 | x 0.6 S 0.01: 3.92 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (7, 3, 1) 31  | x 0.3 S 0.003: 4.33 1e+12 | x 0.3 S 0.01: 4.25 3e+12 | x 0.6 S 0.003: 4.06 4e+12 | x 0.6 S 0.01: 3.98 6e+12
+(0, 0, 1, 4, 0, 0, 1, 3) (11, 3, 1) 38  | x 0.3 S 0.003: 6.36 2e+11 | x 0.3 S 0.01: 6.17 5e+11 | x 0.6 S 0.003: 5.80 7e+11 | x 0.6 S 0.01: 5.61 1e+12
+(0, 0, 1, 4, 0, 0, 1, 3) (7, 3, 1) 41  | x 0.3 S 0.003: 6.36 2e+11 | x 0.3 S 0.01: 6.17 5e+11 | x 0.6 S 0.003: 5.80 7e+11 | x 0.6 S 0.01: 5.61 1e+12
+(0, 0, 1, 4, 0, 0, 1, 3) (11, 3, 1) 37  | x 0.3 S 0.003: 6.62 2e+11 | x 0.3 S 0.01: 6.43 5e+11 | x 0.6 S 0.003: 6.07 7e+11 | x 0.6 S 0.01: 5.90 1e+12
+(0, 0, 1, 4, 0, 0, 1, 3) (7, 3, 1) 40  | x 0.3 S 0.003: 6.57 3e+11 | x 0.3 S 0.01: 6.42 7e+11 | x 0.6 S 0.003: 6.08 1e+12 | x 0.6 S 0.01: 5.89 3e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (13, 13, 1) 46  | x 0.3 S 0.003: 6.91 5e+11 | x 0.3 S 0.01: 6.40 5e+11 | x 0.6 S 0.003: 5.29 6e+11 | x 0.6 S 0.01: 5.14 1e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (9, 9, 1) 48  | x 0.3 S 0.003: 5.54 2e+11 | x 0.3 S 0.01: 5.43 2e+11 | x 0.6 S 0.003: 5.46 7e+11 | x 0.6 S 0.01: 5.30 1e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (9, 9, 1) 42  | x 0.3 S 0.003: 6.47 5e+11 | x 0.3 S 0.01: 5.96 5e+11 | x 0.6 S 0.003: 4.92 5e+11 | x 0.6 S 0.01: 4.77 8e+11
+(0, 0, 1, 2, 0, 0, 1, 2) (7, 3, 1) 43  | x 0.3 S 0.003: 7.17 3e+12 | x 0.3 S 0.01: 4.61 7e+11 | x 0.6 S 0.003: 4.31 1e+12 | x 0.6 S 0.01: 4.38 3e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (9, 3, 1) 46  | x 0.3 S 0.003: 7.30 3e+12 | x 0.3 S 0.01: 4.61 3e+11 | x 0.6 S 0.003: 4.33 6e+11 | x 0.6 S 0.01: 4.42 1e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (13, 13, 1) 44  | x 0.3 S 0.003: 6.07 3e+11 | x 0.3 S 0.01: 5.56 3e+11 | x 0.6 S 0.003: 5.19 7e+11 | x 0.6 S 0.01: 5.09 1e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (13, 13, 1) 40  | x 0.3 S 0.003: 6.92 5e+11 | x 0.3 S 0.01: 6.41 5e+11 | x 0.6 S 0.003: 5.27 6e+11 | x 0.6 S 0.01: 5.16 8e+11
+(0, 0, 1, 2, 0, 0, 1, 2) (9, 9, 1) 46  | x 0.3 S 0.003: 6.26 3e+11 | x 0.3 S 0.01: 5.75 3e+11 | x 0.6 S 0.003: 5.46 7e+11 | x 0.6 S 0.01: 5.35 1e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (13, 13, 1) 50  | x 0.3 S 0.003: 5.41 2e+11 | x 0.3 S 0.01: 5.30 2e+11 | x 0.6 S 0.003: 5.22 7e+11 | x 0.6 S 0.01: 5.06 1e+12
+(0, 0, 0, 3, 0, 0, 1, 4) (7, 3, 1) 48  | x 0.3 S 0.003: 6.02 1e+13 | x 0.3 S 0.01: 5.90 2e+13 | x 0.6 S 0.003: 5.75 3e+13 | x 0.6 S 0.01: 5.63 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (9, 3, 1) 39  | x 0.3 S 0.003: 4.41 1e+13 | x 0.3 S 0.01: 4.29 2e+13 | x 0.6 S 0.003: 4.33 3e+13 | x 0.6 S 0.01: 4.21 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (5, 3, 1) 40  | x 0.3 S 0.003: 4.41 1e+13 | x 0.3 S 0.01: 4.29 2e+13 | x 0.6 S 0.003: 4.33 3e+13 | x 0.6 S 0.01: 4.21 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (7, 3, 1) 44  | x 0.3 S 0.003: 4.99 1e+13 | x 0.3 S 0.01: 4.87 2e+13 | x 0.6 S 0.003: 4.76 3e+13 | x 0.6 S 0.01: 4.64 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (5, 3, 1) 44  | x 0.3 S 0.003: 4.99 1e+13 | x 0.3 S 0.01: 4.87 2e+13 | x 0.6 S 0.003: 4.76 3e+13 | x 0.6 S 0.01: 4.64 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (11, 3, 1) 42  | x 0.3 S 0.003: 4.41 1e+13 | x 0.3 S 0.01: 4.29 2e+13 | x 0.6 S 0.003: 4.33 3e+13 | x 0.6 S 0.01: 4.21 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (11, 3, 1) 45  | x 0.3 S 0.003: 4.41 1e+13 | x 0.3 S 0.01: 4.29 2e+13 | x 0.6 S 0.003: 4.33 3e+13 | x 0.6 S 0.01: 4.21 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (11, 3, 1) 39  | x 0.3 S 0.003: 5.18 1e+13 | x 0.3 S 0.01: 5.06 2e+13 | x 0.6 S 0.003: 4.84 3e+13 | x 0.6 S 0.01: 4.72 5e+13
+points to do 138 of 241
+(0, 0, 1, 2, 0, 0, 1, 6) (29, 5, 17) 40  | x 0.3 S 0.003: 1.99 3e+11 | x 0.3 S 0.01: 1.26 3e+11 | x 0.6 S 0.003: 0.90 3e+11 | x 0.6 S 0.01: 0.99 1e+12
+(0, 0, 1, 2, 0, 0, 1, 6) (17, 3, 5) 32  | x 0.3 S 0.003: 1.22 2e+11 | x 0.3 S 0.01: 1.48 3e+11 | x 0.6 S 0.003: 1.16 7e+11 | x 0.6 S 0.01: 1.24 1e+12
+(0, 0, 1, 2, 0, 0, 1, 6) (19, 3, 7) 48  | x 0.3 S 0.003: 1.03 2e+11 | x 0.3 S 0.01: 1.18 3e+11 | x 0.6 S 0.003: 0.88 4e+11 | x 0.6 S 0.01: 0.94 1e+12
+(0, 0, 1, 3, 0, 0, 1, 6) (23, 23, 11) 43  | x 0.3 S 0.003: 1.25 2e+11 | x 0.3 S 0.01: 1.24 2e+11 | x 0.6 S 0.003: 1.18 7e+11 | x 0.6 S 0.01: 1.18 1e+12
+(0, 0, 1, 3, 0, 0, 1, 7) (17, 3, 9) 40  | x 0.3 S 0.003: 6.18 6e+12 | x 0.3 S 0.01: 5.49 6e+12 | x 0.6 S 0.003: 4.27 6e+12 | x 0.6 S 0.01: 1.48 6e+11
+(0, 0, 1, 7, 0, 0, 1, 6) (51, 3, 39) 45  | x 0.3 S 0.003: 8.52 5e+11 | x 0.3 S 0.01: 7.16 3e+11 | x 0.6 S 0.003: 6.84 5e+11 | x 0.6 S 0.01: 6.62 1e+12
+(0, 0, 0, 1, 0, 0, 1, 5) (17, 17, 11) 46  | x 0.3 S 0.003: 1.72 1e+13 | x 0.3 S 0.01: 1.68 2e+13 | x 0.6 S 0.003: 1.81 3e+13 | x 0.6 S 0.01: 1.74 5e+13
+(0, 0, 0, 1, 0, 0, 1, 6) (19, 3, 11) 36  | x 0.3 S 0.003: 1.23 6e+12 | x 0.3 S 0.01: 1.25 9e+12 | x 0.6 S 0.003: 1.06 2e+13 | x 0.6 S 0.01: 1.07 3e+13
+(0, 0, 0, 1, 0, 0, 1, 6) (19, 3, 9) 40  | x 0.3 S 0.003: 1.23 6e+12 | x 0.3 S 0.01: 1.25 9e+12 | x 0.6 S 0.003: 1.06 2e+13 | x 0.6 S 0.01: 1.07 3e+13
+(0, 0, 1, 2, 0, 0, 1, 4) (29, 19, 17) 30  | x 0.3 S 0.003: 1.14 3e+11 | x 0.3 S 0.01: 0.70 3e+11 | x 0.6 S 0.003: 0.64 1e+12 | x 0.6 S 0.01: 0.56 1e+12
+(0, 0, 1, 2, 0, 0, 1, 4) (11, 11, 3) 44  | x 0.3 S 0.003: 0.11 2e+11 | x 0.3 S 0.01: 0.14 2e+11 | x 0.6 S 0.003: 0.13 7e+11 | x 0.6 S 0.01: 0.18 1e+12
+(0, 0, 1, 3, 0, 0, 1, 4) (15, 3, 3) 41  | x 0.3 S 0.003: 4.39 2e+11 | x 0.3 S 0.01: 4.32 5e+11 | x 0.6 S 0.003: 4.36 7e+11 | x 0.6 S 0.01: 4.28 1e+12
+(0, 0, 1, 3, 0, 0, 1, 4) (21, 3, 9) 43  | x 0.3 S 0.003: 4.39 2e+11 | x 0.3 S 0.01: 4.32 5e+11 | x 0.6 S 0.003: 4.18 7e+11 | x 0.6 S 0.01: 4.09 1e+12
+(0, 0, 1, 3, 0, 0, 1, 4) (15, 3, 3) 47  | x 0.3 S 0.003: 4.52 2e+11 | x 0.3 S 0.01: 4.45 5e+11 | x 0.6 S 0.003: 4.45 7e+11 | x 0.6 S 0.01: 4.33 1e+12
+(0, 0, 1, 3, 0, 0, 1, 4) (27, 21, 15) 32  | x 0.3 S 0.003: 2.94 2e+11 | x 0.3 S 0.01: 2.60 2e+11 | x 0.6 S 0.003: 2.63 6e+11 | x 0.6 S 0.01: 2.62 1e+12
+(0, 0, 1, 3, 0, 0, 1, 4) (11, 3, 5) 47  | x 0.3 S 0.003: 1.17 2e+11 | x 0.3 S 0.01: 1.78 5e+11 | x 0.6 S 0.003: 1.21 6e+11 | x 0.6 S 0.01: 1.88 1e+12
+(0, 0, 1, 3, 0, 0, 1, 4) (15, 3, 3) 49  | x 0.3 S 0.003: 4.46 2e+11 | x 0.3 S 0.01: 4.39 5e+11 | x 0.6 S 0.003: 4.58 7e+11 | x 0.6 S 0.01: 4.49 1e+12
+(0, 0, 1, 3, 0, 0, 1, 4) (17, 17, 9) 26  | x 0.3 S 0.003: 3.78 3e+11 | x 0.3 S 0.01: 3.35 3e+11 | x 0.6 S 0.003: 2.54 5e+11 | x 0.6 S 0.01: 2.57 8e+11
+(0, 0, 1, 2, 0, 0, 1, 7) (49, 23, 41) 27  | x 0.3 S 0.003: 2.26 5e+11 | x 0.3 S 0.01: 1.75 5e+11 | x 0.6 S 0.003: 0.81 1e+12 | x 0.6 S 0.01: 0.53 1e+12
+(0, 0, 1, 2, 0, 0, 1, 5) (17, 3, 7) 40  | x 0.3 S 0.003: 1.00 2e+11 | x 0.3 S 0.01: 1.50 5e+11 | x 0.6 S 0.003: 0.74 6e+11 | x 0.6 S 0.01: 1.22 1e+12
+(0, 0, 1, 6, 0, 0, 1, 6) (17, 17, 5) 40  | x 0.3 S 0.003: 5.92 2e+11 | x 0.3 S 0.01: 5.41 2e+11 | x 0.6 S 0.003: 5.27 6e+11 | x 0.6 S 0.01: 5.11 1e+12
+(0, 0, 1, 6, 0, 0, 1, 6) (21, 21, 9) 43  | x 0.3 S 0.003: 5.86 2e+11 | x 0.3 S 0.01: 5.35 2e+11 | x 0.6 S 0.003: 5.24 6e+11 | x 0.6 S 0.01: 5.09 1e+12
+(0, 0, 1, 6, 0, 0, 1, 6) (17, 17, 5) 38  | x 0.3 S 0.003: 6.51 3e+11 | x 0.3 S 0.01: 6.00 3e+11 | x 0.6 S 0.003: 5.22 6e+11 | x 0.6 S 0.01: 5.11 8e+11
+(0, 0, 1, 4, 0, 0, 1, 6) (15, 3, 3) 42  | x 0.3 S 0.003: 3.20 2e+11 | x 0.3 S 0.01: 3.24 3e+11 | x 0.6 S 0.003: 2.95 7e+11 | x 0.6 S 0.01: 2.93 1e+12
+(0, 0, 1, 4, 0, 0, 1, 5) (17, 3, 9) 33  | x 0.3 S 0.003: 7.87 4e+12 | x 0.3 S 0.01: 5.38 7e+11 | x 0.6 S 0.003: 6.47 5e+12 | x 0.6 S 0.01: 4.93 3e+12
+(0, 0, 0, 0, 0, 0, 0, 3) (7, 7, 3) 34  | x 0.3 S 0.003: light pair | x 0.3 S 0.01: light pair | x 0.6 S 0.003: light pair | x 0.6 S 0.01: light pair
+(0, 0, 0, 0, 0, 0, 0, 3) (7, 7, 3) 44  | x 0.3 S 0.003: light pair | x 0.3 S 0.01: light pair | x 0.6 S 0.003: light pair | x 0.6 S 0.01: light pair
+(0, 0, 0, 0, 0, 0, 0, 3) (7, 7, 3) 40  | x 0.3 S 0.003: light pair | x 0.3 S 0.01: light pair | x 0.6 S 0.003: light pair | x 0.6 S 0.01: light pair
+(0, 0, 0, 0, 0, 0, 0, 3) (7, 7, 3) 32  | x 0.3 S 0.003: light pair | x 0.3 S 0.01: light pair | x 0.6 S 0.003: light pair | x 0.6 S 0.01: light pair
+(0, 0, 0, 2, 0, 0, 0, 4) (23, 3, 15) 40  | x 0.3 S 0.003: 4.55 3e+12 | x 0.3 S 0.01: 4.06 3e+12 | x 0.6 S 0.003: 3.90 4e+12 | x 0.6 S 0.01: 3.90 6e+12
+(0, 0, 0, 1, 0, 0, 0, 4) (17, 3, 9) 43  | x 0.3 S 0.003: 0.53 3e+12 | x 0.3 S 0.01: 0.70 4e+12 | x 0.6 S 0.003: 0.43 4e+12 | x 0.6 S 0.01: 0.87 8e+12
+(0, 0, 0, 1, 0, 0, 0, 4) (15, 3, 5) 40  | x 0.3 S 0.003: 0.56 3e+12 | x 0.3 S 0.01: 0.82 6e+12 | x 0.6 S 0.003: 0.53 4e+12 | x 0.6 S 0.01: 0.92 9e+12
+(0, 0, 0, 1, 0, 0, 0, 4) (21, 3, 11) 40  | x 0.3 S 0.003: 0.53 3e+12 | x 0.3 S 0.01: 0.70 4e+12 | x 0.6 S 0.003: 0.43 4e+12 | x 0.6 S 0.01: 0.87 8e+12
+(0, 0, 1, 4, 0, 0, 0, 4) (15, 15, 7) 40  | x 0.3 S 0.003: 10.48 3e+12 | x 0.3 S 0.01: 9.97 3e+12 | x 0.6 S 0.003: 8.70 1e+12 | x 0.6 S 0.01: 8.19 1e+12
+(0, 0, 1, 3, 0, 0, 0, 4) (27, 3, 17) 40  | x 0.3 S 0.003: 3.09 1e+10 | x 0.3 S 0.01: 2.85 2e+10 | x 0.6 S 0.003: 2.43 1e+10 | x 0.6 S 0.01: 2.65 5e+10
+(0, 0, 0, 4, 0, 0, 0, 5) (35, 35, 29) 39  | x 0.3 S 0.003: 5.36 3e+12 | x 0.3 S 0.01: 5.28 4e+12 | x 0.6 S 0.003: 5.05 5e+12 | x 0.6 S 0.01: 4.98 8e+12
+(0, 0, 0, 4, 0, 0, 0, 5) (27, 27, 19) 44  | x 0.3 S 0.003: 5.23 3e+12 | x 0.3 S 0.01: 5.17 4e+12 | x 0.6 S 0.003: 4.99 5e+12 | x 0.6 S 0.01: 4.93 8e+12
+(0, 0, 0, 2, 0, 0, 1, 6) (25, 3, 15) 42  | x 0.3 S 0.003: 3.76 9e+12 | x 0.3 S 0.01: 3.73 1e+13 | x 0.6 S 0.003: 3.42 3e+13 | x 0.6 S 0.01: 3.40 4e+13
+(0, 0, 1, 2, 0, 0, 0, 3) (13, 3, 5) 39  | x 0.3 S 0.003: 6.75 5e+11 | x 0.3 S 0.01: 3.28 2e+10 | x 0.6 S 0.003: 3.00 1e+10 | x 0.6 S 0.01: 3.18 5e+10
+(0, 0, 1, 2, 0, 0, 0, 3) (13, 3, 3) 41  | x 0.3 S 0.003: 7.03 4e+12 | x 0.3 S 0.01: 2.62 4e+10 | x 0.6 S 0.003: 2.06 2e+10 | x 0.6 S 0.01: 2.47 6e+10
+(0, 0, 1, 2, 0, 0, 0, 3) (11, 3, 3) 33  | x 0.3 S 0.003: 7.65 5e+11 | x 0.3 S 0.01: 3.61 1e+10 | x 0.6 S 0.003: 3.10 1e+10 | x 0.6 S 0.01: 3.32 4e+10
+(0, 0, 1, 2, 0, 0, 0, 3) (15, 3, 3) 37  | x 0.3 S 0.003: 7.07 5e+11 | x 0.3 S 0.01: 3.39 1e+10 | x 0.6 S 0.003: 3.03 1e+10 | x 0.6 S 0.01: 3.25 4e+10
+(0, 0, 1, 2, 0, 0, 0, 3) (13, 3, 3) 46  | x 0.3 S 0.003: 1.59 1e+10 | x 0.3 S 0.01: 1.74 3e+10 | x 0.6 S 0.003: 1.52 1e+10 | x 0.6 S 0.01: 1.88 6e+10
+(0, 0, 1, 3, 0, 0, 0, 5) (11, 3, 3) 40  | x 0.3 S 0.003: 5.78 3e+11 | x 0.3 S 0.01: 2.50 2e+10 | x 0.6 S 0.003: 1.94 1e+10 | x 0.6 S 0.01: 2.20 5e+10
+(0, 0, 1, 3, 0, 0, 0, 5) (23, 3, 11) 40  | x 0.3 S 0.003: 2.26 1e+10 | x 0.3 S 0.01: 2.53 4e+10 | x 0.6 S 0.003: 2.02 4e+10 | x 0.6 S 0.01: 2.30 2e+11
+(0, 0, 1, 3, 0, 0, 0, 5) (17, 3, 9) 38  | x 0.3 S 0.003: 2.34 1e+10 | x 0.3 S 0.01: 2.63 5e+10 | x 0.6 S 0.003: 2.06 4e+10 | x 0.6 S 0.01: 2.33 2e+11
+(0, 0, 1, 3, 0, 0, 0, 5) (17, 3, 5) 42  | x 0.3 S 0.003: 2.26 1e+10 | x 0.3 S 0.01: 2.53 4e+10 | x 0.6 S 0.003: 2.02 4e+10 | x 0.6 S 0.01: 2.30 2e+11
+(0, 0, 1, 2, 0, 0, 1, 3) (17, 3, 5) 44  | x 0.3 S 0.003: 5.43 3e+11 | x 0.3 S 0.01: 5.38 7e+11 | x 0.6 S 0.003: 5.22 1e+12 | x 0.6 S 0.01: 5.15 3e+12
+(0, 0, 1, 2, 0, 0, 1, 3) (17, 3, 5) 43  | x 0.3 S 0.003: 6.02 2e+11 | x 0.3 S 0.01: 5.89 5e+11 | x 0.6 S 0.003: 5.80 7e+11 | x 0.6 S 0.01: 5.68 1e+12
+(0, 0, 1, 2, 0, 0, 1, 3) (19, 3, 7) 47  | x 0.3 S 0.003: 6.02 2e+11 | x 0.3 S 0.01: 5.89 5e+11 | x 0.6 S 0.003: 5.80 7e+11 | x 0.6 S 0.01: 5.68 1e+12
+(0, 0, 1, 2, 0, 0, 1, 3) (25, 3, 13) 46  | x 0.3 S 0.003: 5.09 2e+11 | x 0.3 S 0.01: 5.02 5e+11 | x 0.6 S 0.003: 4.86 6e+11 | x 0.6 S 0.01: 4.76 1e+12
+(0, 0, 0, 3, 0, 0, 1, 6) (37, 37, 27) 41  | x 0.3 S 0.003: 3.45 1e+13 | x 0.3 S 0.01: 3.41 2e+13 | x 0.6 S 0.003: 3.01 3e+13 | x 0.6 S 0.01: 2.97 5e+13
+(0, 0, 0, 1, 0, 0, 0, 5) (11, 3, 3) 41  | x 0.3 S 0.003: 2.04 6e+11 | x 0.3 S 0.01: 2.05 8e+11 | x 0.6 S 0.003: 1.70 1e+12 | x 0.6 S 0.01: 1.72 2e+12
+(0, 0, 0, 1, 0, 0, 0, 5) (17, 3, 9) 45  | x 0.3 S 0.003: 2.04 6e+11 | x 0.3 S 0.01: 2.05 8e+11 | x 0.6 S 0.003: 1.70 1e+12 | x 0.6 S 0.01: 1.72 2e+12
+(0, 0, 0, 1, 0, 0, 0, 5) (21, 3, 13) 37  | x 0.3 S 0.003: 2.41 4e+11 | x 0.3 S 0.01: 2.42 6e+11 | x 0.6 S 0.003: 2.04 1e+12 | x 0.6 S 0.01: 2.05 1e+12
+(0, 0, 1, 2, 0, 0, 0, 5) (17, 17, 7) 42  | x 0.3 S 0.003: 6.18 5e+11 | x 0.3 S 0.01: 5.67 5e+11 | x 0.6 S 0.003: 3.52 1e+11 | x 0.6 S 0.01: 3.01 1e+11
+(0, 0, 1, 3, 0, 0, 0, 3) (23, 23, 15) 36  | x 0.3 S 0.003: 7.42 2e+12 | x 0.3 S 0.01: 6.91 2e+12 | x 0.6 S 0.003: 6.36 2e+12 | x 0.6 S 0.01: 5.85 2e+12
+(0, 0, 1, 3, 0, 0, 0, 3) (11, 11, 3) 38  | x 0.3 S 0.003: 10.55 3e+12 | x 0.3 S 0.01: 10.04 3e+12 | x 0.6 S 0.003: 8.91 1e+12 | x 0.6 S 0.01: 8.40 1e+12
+(0, 0, 1, 3, 0, 0, 0, 3) (23, 23, 15) 46  | x 0.3 S 0.003: 7.74 2e+12 | x 0.3 S 0.01: 7.23 2e+12 | x 0.6 S 0.003: 6.41 1e+12 | x 0.6 S 0.01: 5.90 1e+12
+(0, 0, 1, 3, 0, 0, 0, 3) (11, 11, 3) 42  | x 0.3 S 0.003: 10.00 2e+12 | x 0.3 S 0.01: 9.49 2e+12 | x 0.6 S 0.003: 8.34 8e+11 | x 0.6 S 0.01: 7.83 8e+11
+(0, 0, 1, 3, 0, 0, 0, 3) (15, 15, 5) 44  | x 0.3 S 0.003: 7.30 1e+12 | x 0.3 S 0.01: 6.79 1e+12 | x 0.6 S 0.003: 6.30 1e+12 | x 0.6 S 0.01: 5.79 1e+12
+(0, 0, 1, 3, 0, 0, 0, 3) (33, 33, 23) 41  | x 0.3 S 0.003: 7.62 2e+12 | x 0.3 S 0.01: 7.11 2e+12 | x 0.6 S 0.003: 6.44 2e+12 | x 0.6 S 0.01: 5.93 2e+12
+(0, 0, 1, 3, 0, 0, 0, 3) (21, 21, 13) 39  | x 0.3 S 0.003: 10.10 3e+12 | x 0.3 S 0.01: 9.59 3e+12 | x 0.6 S 0.003: 8.35 1e+12 | x 0.6 S 0.01: 7.84 1e+12
+(0, 0, 0, 3, 0, 0, 0, 5) (31, 3, 21) 35  | x 0.3 S 0.003: 3.35 2e+12 | x 0.3 S 0.01: 3.40 3e+12 | x 0.6 S 0.003: 2.96 4e+12 | x 0.6 S 0.01: 3.16 6e+12
+(0, 0, 0, 3, 0, 0, 0, 5) (13, 3, 3) 41  | x 0.3 S 0.003: 3.35 2e+12 | x 0.3 S 0.01: 3.40 3e+12 | x 0.6 S 0.003: 2.96 4e+12 | x 0.6 S 0.01: 3.16 6e+12
+(0, 0, 0, 4, 0, 0, 1, 6) (15, 3, 5) 41  | x 0.3 S 0.003: 4.59 1e+13 | x 0.3 S 0.01: 4.53 2e+13 | x 0.6 S 0.003: 4.14 3e+13 | x 0.6 S 0.01: 4.08 5e+13
+(0, 0, 0, 3, 0, 0, 1, 5) (15, 3, 7) 38  | x 0.3 S 0.003: 2.45 1e+13 | x 0.3 S 0.01: 2.43 2e+13 | x 0.6 S 0.003: 2.37 3e+13 | x 0.6 S 0.01: 2.32 5e+13
+(0, 0, 0, 5, 0, 0, 1, 6) (21, 3, 11) 40  | x 0.3 S 0.003: 5.11 9e+12 | x 0.3 S 0.01: 4.99 1e+13 | x 0.6 S 0.003: 4.82 3e+13 | x 0.6 S 0.01: 4.70 4e+13
+(0, 0, 0, 5, 0, 0, 1, 6) (41, 3, 31) 47  | x 0.3 S 0.003: 5.37 9e+12 | x 0.3 S 0.01: 5.25 1e+13 | x 0.6 S 0.003: 5.11 3e+13 | x 0.6 S 0.01: 4.99 4e+13
+(0, 0, 0, 1, 0, 0, 1, 4) (27, 3, 17) 42  | x 0.3 S 0.003: 1.63 1e+13 | x 0.3 S 0.01: 1.63 2e+13 | x 0.6 S 0.003: 1.51 3e+13 | x 0.6 S 0.01: 1.50 5e+13
+(0, 0, 0, 1, 0, 0, 1, 4) (15, 3, 5) 40  | x 0.3 S 0.003: 3.36 1e+13 | x 0.3 S 0.01: 3.28 2e+13 | x 0.6 S 0.003: 3.33 3e+13 | x 0.6 S 0.01: 3.25 5e+13
+(0, 0, 0, 1, 0, 0, 0, 3) (5, 3, 5) 32  | x 0.3 S 0.003: light pair | x 0.3 S 0.01: 2.18 3e+12 | x 0.6 S 0.003: 1.86 4e+12 | x 0.6 S 0.01: 2.27 6e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (11, 3, 9) 43  | x 0.3 S 0.003: 10.43 6e+16 | x 0.3 S 0.01: 4.40 3e+12 | x 0.6 S 0.003: 4.11 4e+12 | x 0.6 S 0.01: 4.05 6e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (7, 3, 5) 39  | x 0.3 S 0.003: light pair | x 0.3 S 0.01: 3.28 3e+12 | x 0.6 S 0.003: 3.00 4e+12 | x 0.6 S 0.01: 3.14 6e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (19, 3, 11) 44  | x 0.3 S 0.003: 2.76 2e+12 | x 0.3 S 0.01: 2.75 4e+12 | x 0.6 S 0.003: 2.71 4e+12 | x 0.6 S 0.01: 2.83 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (7, 3, 5) 47  | x 0.3 S 0.003: light pair | x 0.3 S 0.01: 3.28 3e+12 | x 0.6 S 0.003: 3.00 4e+12 | x 0.6 S 0.01: 3.14 6e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (13, 3, 7) 40  | x 0.3 S 0.003: 2.16 3e+12 | x 0.3 S 0.01: 2.29 4e+12 | x 0.6 S 0.003: 1.98 5e+12 | x 0.6 S 0.01: 2.30 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (17, 3, 9) 45  | x 0.3 S 0.003: 2.13 3e+12 | x 0.3 S 0.01: 2.13 4e+12 | x 0.6 S 0.003: 1.94 4e+12 | x 0.6 S 0.01: 2.22 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (11, 3, 3) 42  | x 0.3 S 0.003: 2.43 4e+12 | x 0.3 S 0.01: 2.33 4e+12 | x 0.6 S 0.003: 1.98 5e+12 | x 0.6 S 0.01: 2.33 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (17, 3, 9) 47  | x 0.3 S 0.003: 1.93 2e+12 | x 0.3 S 0.01: 1.94 4e+12 | x 0.6 S 0.003: 1.99 4e+12 | x 0.6 S 0.01: 2.14 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (7, 3, 5) 37  | x 0.3 S 0.003: 10.43 6e+16 | x 0.3 S 0.01: 4.40 3e+12 | x 0.6 S 0.003: 4.11 4e+12 | x 0.6 S 0.01: 4.05 6e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (11, 3, 3) 37  | x 0.3 S 0.003: 2.42 3e+12 | x 0.3 S 0.01: 2.66 4e+12 | x 0.6 S 0.003: 2.33 5e+12 | x 0.6 S 0.01: 2.65 8e+12
+(0, 0, 0, 1, 0, 0, 0, 3) (43, 3, 35) 24  | x 0.3 S 0.003: 7.64 5e+14 | x 0.3 S 0.01: 7.64 5e+14 | x 0.6 S 0.003: 8.04 5e+14 | x 0.6 S 0.01: 6.65 2e+14
+(0, 0, 0, 1, 0, 0, 0, 3) (13, 3, 5) 38  | x 0.3 S 0.003: 3.21 6e+12 | x 0.3 S 0.01: 3.18 9e+12 | x 0.6 S 0.003: 3.23 1e+13 | x 0.6 S 0.01: 3.21 2e+13
+(0, 0, 1, 3, 0, 0, 1, 3) (17, 17, 5) 37  | x 0.3 S 0.003: 5.35 2e+11 | x 0.3 S 0.01: 5.24 2e+11 | x 0.6 S 0.003: 5.19 7e+11 | x 0.6 S 0.01: 5.03 1e+12
+(0, 0, 1, 3, 0, 0, 1, 3) (17, 17, 5) 40  | x 0.3 S 0.003: 5.35 2e+11 | x 0.3 S 0.01: 5.24 2e+11 | x 0.6 S 0.003: 5.19 7e+11 | x 0.6 S 0.01: 5.03 1e+12
+(0, 0, 1, 3, 0, 0, 1, 3) (39, 39, 27) 45  | x 0.3 S 0.003: 7.27 5e+11 | x 0.3 S 0.01: 6.76 5e+11 | x 0.6 S 0.003: 6.17 5e+11 | x 0.6 S 0.01: 5.73 5e+11
+(0, 0, 1, 3, 0, 0, 1, 3) (27, 27, 15) 44  | x 0.3 S 0.003: 6.66 5e+11 | x 0.3 S 0.01: 6.15 5e+11 | x 0.6 S 0.003: 5.19 6e+11 | x 0.6 S 0.01: 5.03 1e+12
+(0, 0, 1, 3, 0, 0, 1, 3) (21, 21, 9) 41  | x 0.3 S 0.003: 6.57 3e+11 | x 0.3 S 0.01: 6.06 3e+11 | x 0.6 S 0.003: 5.61 7e+11 | x 0.6 S 0.01: 5.49 1e+12
+(0, 0, 1, 3, 0, 0, 1, 3) (21, 21, 9) 29  | x 0.3 S 0.003: 7.09 3e+11 | x 0.3 S 0.01: 6.57 3e+11 | x 0.6 S 0.003: 5.68 6e+11 | x 0.6 S 0.01: 5.55 8e+11
+(0, 0, 1, 3, 0, 0, 1, 3) (21, 17, 9) 35  | x 0.3 S 0.003: 5.27 3e+12 | x 0.3 S 0.01: 4.76 3e+12 | x 0.6 S 0.003: 2.12 1e+12 | x 0.6 S 0.01: 1.75 1e+12
+(0, 0, 1, 2, 0, 0, 0, 2) (17, 3, 5) 41  | x 0.3 S 0.003: 4.90 1e+10 | x 0.3 S 0.01: 4.80 4e+10 | x 0.6 S 0.003: 4.69 4e+10 | x 0.6 S 0.01: 4.62 1e+11
+(0, 0, 1, 2, 0, 0, 0, 2) (19, 3, 7) 45  | x 0.3 S 0.003: 5.91 1e+10 | x 0.3 S 0.01: 5.38 2e+10 | x 0.6 S 0.003: 5.22 1e+10 | x 0.6 S 0.01: 5.12 5e+10
+(0, 0, 1, 2, 0, 0, 0, 2) (25, 3, 15) 52  | x 0.3 S 0.003: 5.98 1e+10 | x 0.3 S 0.01: 5.62 3e+10 | x 0.6 S 0.003: 5.54 1e+10 | x 0.6 S 0.01: 5.39 6e+10
+(0, 0, 1, 2, 0, 0, 0, 2) (17, 5, 7) 32  | x 0.3 S 0.003: 8.99 3e+11 | x 0.3 S 0.01: 8.48 3e+11 | x 0.6 S 0.003: 7.16 6e+10 | x 0.6 S 0.01: 6.65 6e+10
+(0, 0, 0, 4, 0, 0, 1, 5) (15, 3, 7) 43  | x 0.3 S 0.003: 7.14 1e+13 | x 0.3 S 0.01: 7.19 2e+13 | x 0.6 S 0.003: 6.61 3e+13 | x 0.6 S 0.01: 6.59 5e+13
+(0, 0, 0, 2, 0, 0, 1, 4) (19, 3, 11) 34  | x 0.3 S 0.003: 1.66 4e+12 | x 0.3 S 0.01: 1.68 5e+12 | x 0.6 S 0.003: 1.42 1e+13 | x 0.6 S 0.01: 1.43 2e+13
+(0, 0, 0, 2, 0, 0, 1, 4) (17, 3, 7) 40  | x 0.3 S 0.003: 4.40 9e+12 | x 0.3 S 0.01: 4.30 1e+13 | x 0.6 S 0.003: 4.24 3e+13 | x 0.6 S 0.01: 4.14 4e+13
+(0, 0, 0, 2, 0, 0, 1, 4) (19, 3, 9) 38  | x 0.3 S 0.003: 1.66 4e+12 | x 0.3 S 0.01: 1.68 5e+12 | x 0.6 S 0.003: 1.42 1e+13 | x 0.6 S 0.01: 1.43 2e+13
+(0, 0, 0, 2, 0, 0, 1, 4) (15, 3, 5) 47  | x 0.3 S 0.003: 3.25 9e+12 | x 0.3 S 0.01: 3.15 1e+13 | x 0.6 S 0.003: 3.20 3e+13 | x 0.6 S 0.01: 3.10 4e+13
+(0, 0, 0, 2, 0, 0, 1, 4) (21, 3, 11) 39  | x 0.3 S 0.003: 4.98 9e+12 | x 0.3 S 0.01: 4.88 1e+13 | x 0.6 S 0.003: 4.49 3e+13 | x 0.6 S 0.01: 4.39 4e+13
+(0, 0, 1, 4, 0, 0, 0, 3) (19, 3, 9) 44  | x 0.3 S 0.003: 10.93 3e+12 | x 0.3 S 0.01: 5.83 2e+10 | x 0.6 S 0.003: 5.70 1e+10 | x 0.6 S 0.01: 5.41 5e+10
+(0, 0, 1, 4, 0, 0, 0, 3) (31, 3, 23) 42  | x 0.3 S 0.003: 7.16 1e+10 | x 0.3 S 0.01: 6.20 2e+10 | x 0.6 S 0.003: 6.06 1e+10 | x 0.6 S 0.01: 5.73 5e+10
+(0, 0, 1, 4, 0, 0, 0, 3) (19, 3, 7) 40  | x 0.3 S 0.003: 6.00 2e+10 | x 0.3 S 0.01: 5.69 8e+10 | x 0.6 S 0.003: 5.50 4e+10 | x 0.6 S 0.01: 5.21 2e+11
+(0, 0, 0, 4, 0, 0, 0, 4) (11, 11, 5) 42  | x 0.3 S 0.003: 6.08 3e+12 | x 0.3 S 0.01: 5.61 3e+12 | x 0.6 S 0.003: 5.32 4e+12 | x 0.6 S 0.01: 5.22 6e+12
+(0, 0, 0, 4, 0, 0, 0, 4) (11, 11, 5) 52  | x 0.3 S 0.003: 5.95 3e+12 | x 0.3 S 0.01: 5.48 3e+12 | x 0.6 S 0.003: 5.27 4e+12 | x 0.6 S 0.01: 5.17 6e+12
+(0, 0, 0, 4, 0, 0, 0, 4) (11, 11, 5) 46  | x 0.3 S 0.003: 5.95 3e+12 | x 0.3 S 0.01: 5.48 3e+12 | x 0.6 S 0.003: 5.27 4e+12 | x 0.6 S 0.01: 5.17 6e+12
+(0, 0, 0, 2, 0, 0, 0, 3) (11, 3, 5) 43  | x 0.3 S 0.003: 4.75 1e+12 | x 0.3 S 0.01: 4.64 3e+12 | x 0.6 S 0.003: 4.58 4e+12 | x 0.6 S 0.01: 4.47 6e+12
+(0, 0, 0, 2, 0, 0, 0, 3) (21, 3, 13) 43  | x 0.3 S 0.003: 6.98 1e+12 | x 0.3 S 0.01: 6.42 2e+12 | x 0.6 S 0.003: 6.63 4e+12 | x 0.6 S 0.01: 6.07 5e+12
+(0, 0, 0, 2, 0, 0, 0, 3) (23, 3, 17) 37  | x 0.3 S 0.003: 4.71 2e+12 | x 0.3 S 0.01: 4.59 3e+12 | x 0.6 S 0.003: 4.54 4e+12 | x 0.6 S 0.01: 4.46 6e+12
+(0, 0, 0, 2, 0, 0, 0, 3) (11, 3, 5) 37  | x 0.3 S 0.003: 4.71 2e+12 | x 0.3 S 0.01: 4.59 3e+12 | x 0.6 S 0.003: 4.54 4e+12 | x 0.6 S 0.01: 4.46 6e+12
+(0, 0, 0, 2, 0, 0, 0, 3) (13, 3, 5) 48  | x 0.3 S 0.003: 6.47 1e+12 | x 0.3 S 0.01: 5.91 2e+12 | x 0.6 S 0.003: 6.42 4e+12 | x 0.6 S 0.01: 5.85 5e+12
+(0, 0, 0, 2, 0, 0, 0, 3) (11, 3, 5) 42  | x 0.3 S 0.003: 4.77 3e+12 | x 0.3 S 0.01: 4.67 4e+12 | x 0.6 S 0.003: 4.60 4e+12 | x 0.6 S 0.01: 4.47 8e+12
+(0, 0, 0, 2, 0, 0, 0, 3) (35, 3, 29) 41  | x 0.3 S 0.003: 5.87 2e+12 | x 0.3 S 0.01: 5.74 3e+12 | x 0.6 S 0.003: 5.59 4e+12 | x 0.6 S 0.01: 5.50 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (19, 3, 13) 44  | x 0.3 S 0.003: 3.35 1e+13 | x 0.3 S 0.01: 3.61 2e+13 | x 0.6 S 0.003: 1.83 4e+12 | x 0.6 S 0.01: 2.09 9e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (9, 3, 3) 37  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (13, 3, 5) 30  | x 0.3 S 0.003: 4.09 1e+12 | x 0.3 S 0.01: 4.01 1e+12 | x 0.6 S 0.003: 3.96 3e+12 | x 0.6 S 0.01: 3.89 5e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (13, 3, 5) 44  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (13, 3, 5) 48  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (13, 3, 5) 46  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 0, 0, 0, 0, 0, 2) (19, 3, 11) 34  | x 0.3 S 0.003: 4.27 1e+12 | x 0.3 S 0.01: 4.19 3e+12 | x 0.6 S 0.003: 4.04 4e+12 | x 0.6 S 0.01: 3.95 6e+12
+(0, 0, 1, 6, 0, 0, 1, 4) (21, 3, 9) 37  | x 0.3 S 0.003: 8.51 2e+11 | x 0.3 S 0.01: 8.17 6e+11 | x 0.6 S 0.003: 8.20 1e+12 | x 0.6 S 0.01: 7.81 3e+12
+(0, 0, 1, 6, 0, 0, 1, 4) (15, 3, 3) 37  | x 0.3 S 0.003: 9.42 2e+11 | x 0.3 S 0.01: 8.85 2e+11 | x 0.6 S 0.003: 8.68 6e+11 | x 0.6 S 0.01: 8.44 1e+12
+(0, 0, 1, 4, 0, 0, 1, 3) (31, 3, 19) 44  | x 0.3 S 0.003: 6.62 2e+11 | x 0.3 S 0.01: 6.43 5e+11 | x 0.6 S 0.003: 6.07 7e+11 | x 0.6 S 0.01: 5.90 1e+12
+(0, 0, 1, 4, 0, 0, 1, 3) (15, 3, 3) 43  | x 0.3 S 0.003: 6.57 3e+11 | x 0.3 S 0.01: 6.42 7e+11 | x 0.6 S 0.003: 6.08 1e+12 | x 0.6 S 0.01: 5.89 3e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (23, 23, 11) 37  | x 0.3 S 0.003: 6.32 3e+11 | x 0.3 S 0.01: 5.81 3e+11 | x 0.6 S 0.003: 5.14 6e+11 | x 0.6 S 0.01: 5.03 8e+11
+(0, 0, 1, 2, 0, 0, 1, 2) (21, 21, 9) 38  | x 0.3 S 0.003: 6.20 3e+11 | x 0.3 S 0.01: 5.68 3e+11 | x 0.6 S 0.003: 5.24 7e+11 | x 0.6 S 0.01: 5.14 1e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (11, 11, 3) 35  | x 0.3 S 0.003: 5.07 2e+11 | x 0.3 S 0.01: 4.56 2e+11 | x 0.6 S 0.003: 4.51 6e+11 | x 0.6 S 0.01: 4.39 1e+12
+(0, 0, 1, 2, 0, 0, 1, 2) (23, 23, 11) 39  | x 0.3 S 0.003: 5.80 2e+11 | x 0.3 S 0.01: 5.29 2e+11 | x 0.6 S 0.003: 5.21 6e+11 | x 0.6 S 0.01: 5.06 1e+12
+(0, 0, 0, 3, 0, 0, 1, 4) (29, 3, 19) 42  | x 0.3 S 0.003: 3.68 1e+13 | x 0.3 S 0.01: 3.68 2e+13 | x 0.6 S 0.003: 3.30 3e+13 | x 0.6 S 0.01: 3.30 5e+13
+(0, 0, 0, 3, 0, 0, 1, 4) (13, 3, 7) 47  | x 0.3 S 0.003: 3.68 1e+13 | x 0.3 S 0.01: 3.68 2e+13 | x 0.6 S 0.003: 3.30 3e+13 | x 0.6 S 0.01: 3.30 5e+13
+(0, 0, 0, 3, 0, 0, 1, 4) (19, 3, 9) 42  | x 0.3 S 0.003: 5.76 1e+13 | x 0.3 S 0.01: 5.64 2e+13 | x 0.6 S 0.003: 5.64 3e+13 | x 0.6 S 0.01: 5.52 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (17, 3, 7) 35  | x 0.3 S 0.003: 4.34 9e+12 | x 0.3 S 0.01: 4.24 1e+13 | x 0.6 S 0.003: 4.28 3e+13 | x 0.6 S 0.01: 4.16 4e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (27, 3, 17) 37  | x 0.3 S 0.003: 4.99 1e+13 | x 0.3 S 0.01: 4.87 2e+13 | x 0.6 S 0.003: 4.76 3e+13 | x 0.6 S 0.01: 4.64 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (13, 3, 3) 40  | x 0.3 S 0.003: 4.41 1e+13 | x 0.3 S 0.01: 4.29 2e+13 | x 0.6 S 0.003: 4.33 3e+13 | x 0.6 S 0.01: 4.21 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (17, 3, 7) 43  | x 0.3 S 0.003: 4.99 1e+13 | x 0.3 S 0.01: 4.87 2e+13 | x 0.6 S 0.003: 4.76 3e+13 | x 0.6 S 0.01: 4.64 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (13, 3, 3) 46  | x 0.3 S 0.003: 4.99 1e+13 | x 0.3 S 0.01: 4.87 2e+13 | x 0.6 S 0.003: 4.76 3e+13 | x 0.6 S 0.01: 4.64 5e+13
+(0, 0, 0, 1, 0, 0, 1, 3) (17, 3, 7) 37  | x 0.3 S 0.003: 5.35 1e+13 | x 0.3 S 0.01: 5.22 2e+13 | x 0.6 S 0.003: 5.00 3e+13 | x 0.6 S 0.01: 4.86 5e+13
+
+## survey of those under 0.6
+point local/nolock/nu20_r0_0_1_2_0_0_1_7_9_3_46.pkl large 46 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   x 0.3 S 0.003 miss 1.76 MR 4.8e+11
+   neutral fermions by (breakers, loops, S^4): {0.0: 121, 0.01: 2, 0.11: 2, 1.0: 6}
+   x 0.3 S 0.01 miss 0.31 MR 3.3e+11 | eV 254: 3e+09 7e-12; 246: 2e+09 4e-11; mix: 2e+09 5e-12
+   x 0.3 S 0.03 miss 0.46 MR 8.3e+11 | eV 254: 6e+07 4e-12; 246: 3e+07 2e-10; mix: 3e+07 1e-10
+   x 0.6 S 0.003 miss 0.72 MR 5.8e+11 | eV 246: 6e+09 7e-11; 254: 1e+10 1e-10; mix: 8e+09 3e-10
+   x 0.6 S 0.01 miss 0.16 MR 1.2e+12 | eV 254: 2e+09 4e-12; 246: 3e+09 3e-14; mix: 3e+09 1e-10
+   x 0.6 S 0.03 miss 0.73 MR 3.0e+12 | eV 254: 1e+07 3e-13; 246: 3e+06 5e-12; mix: 5e+06 1e-12
+point local/nolock/nu20_r0_0_0_2_0_0_1_5_5_5_40.pkl large 40 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 124, 1.0: 6, 2.1: 1}
+   x 0.3 S 0.003 miss 0.48 MR 9.1e+12 | eV 254: 1e+05 1e+00; 246: 1e+05 8e-02; mix: 1e+05 2e-03
+   x 0.3 S 0.01 miss 0.48 MR 1.3e+13 | eV 254: 5e+04 6e-01; 246: 5e+04 4e-02; mix: 5e+04 5e-03
+   x 0.3 S 0.03 miss 0.48 MR 1.6e+13 | eV 254: 4e+04 4e-01; 246: 3e+04 3e-02; mix: 4e+04 6e-03
+   x 0.6 S 0.003 miss 0.74 MR 2.8e+13 | eV 246: 7e+03 1e+02; 254: 2e+04 7e+01; mix: 8e+03 1e+01
+   x 0.6 S 0.01 miss 0.72 MR 4.0e+13 | eV 246: 3e+03 6e+01; 254: 1e+04 4e+01; mix: 4e+03 7e+00
+   x 0.6 S 0.03 miss 0.69 MR 5.8e+13 | eV 246: 2e+03 3e+01; 254: 6e+03 2e+01; mix: 2e+03 3e+00
+point local/nolock/nu20_r0_0_0_1_0_0_0_4_5_3_38.pkl large 38 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 121, 0.01: 4, 1.0: 6}
+   x 0.3 S 0.003 miss 0.56 MR 3.0e+12 | eV 246: 1e+09 4e+05; 254: 3e+08 4e+07; mix: 2e+09 3e+07
+   x 0.3 S 0.01 miss 0.82 MR 6.3e+12 | eV 246: 2e+08 1e+05; 254: 8e+07 9e+06; mix: 4e+08 7e+06
+   x 0.3 S 0.03 miss 1.40 MR 9.1e+12
+   x 0.6 S 0.003 miss 0.53 MR 3.6e+12 | eV 246: 1e+09 7e+05; 254: 1e+09 1e+08; mix: 4e+09 1e+08
+   x 0.6 S 0.01 miss 0.92 MR 9.1e+12 | eV 246: 2e+08 1e+05; 254: 2e+08 2e+07; mix: 6e+08 2e+07
+   x 0.6 S 0.03 miss 1.52 MR 1.3e+13
+point local/nolock/nu20_r0_0_0_1_0_0_0_4_17_3_43.pkl large 43 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 114, 0.01: 11, 1.0: 4, 1.01: 2}
+   x 0.3 S 0.003 miss 0.53 MR 3.0e+12 | eV 246: 8e+07 5e-02; 254: 7e+07 1e-01; mix: 2e+08 8e-02
+   x 0.3 S 0.01 miss 0.70 MR 3.6e+12 | eV 246: 6e+06 2e+00; 254: 4e+06 3e+00; mix: 1e+06 2e+00
+   x 0.3 S 0.03 miss 1.30 MR 5.2e+12
+   x 0.6 S 0.003 miss 0.43 MR 3.6e+12 | eV 246: 9e+06 1e+00; 254: 2e+07 1e-01; mix: 3e+07 3e-01
+   x 0.6 S 0.01 miss 0.87 MR 7.6e+12 | eV 246: 2e+05 3e+01; 254: 1e+05 3e+00; mix: 2e+05 6e+00
+   x 0.6 S 0.03 miss 1.46 MR 1.1e+13
+point local/nolock/nu20_r0_0_0_1_0_0_0_4_21_3_40.pkl large 40 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 108, 0.01: 12, 0.11: 5, 1.0: 4, 1.1: 2}
+   x 0.3 S 0.003 miss 0.53 MR 3.0e+12 | eV 246: 2e+09 2e-02
+   x 0.3 S 0.01 miss 0.70 MR 3.6e+12 | eV 246: 5e+07 1e-01
+   x 0.3 S 0.03 miss 1.30 MR 5.2e+12
+   x 0.6 S 0.003 miss 0.43 MR 3.6e+12 | eV 246: 4e+08 2e-01; 254: 2e+08 2e-02; mix: 3e+08 1e-01
+   x 0.6 S 0.01 miss 0.87 MR 7.6e+12 | eV 246: 4e+06 6e-02; 254: 6e+06 5e-02; mix: 5e+06 1e-02
+   x 0.6 S 0.03 miss 1.46 MR 1.1e+13
+point local/nolock/nu20_r0_0_1_2_0_0_1_7_49_23_27.pkl large 27 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   x 0.3 S 0.003 miss 2.26 MR 4.8e+11
+   x 0.3 S 0.01 miss 1.75 MR 4.8e+11
+   x 0.3 S 0.03 miss 1.90 MR 8.3e+11
+   neutral fermions by (breakers, loops, S^4): {0.0: 50, 0.01: 8, 0.11: 49, 1.01: 2, 1.11: 8, 2.0: 8, 2.1: 4, 2.11: 2}
+   x 0.6 S 0.003 miss 0.81 MR 1.0e+12 | eV 
+   x 0.6 S 0.01 miss 0.53 MR 1.2e+12 | eV 
+   x 0.6 S 0.03 miss 0.37 MR 1.7e+12 | eV 
+point local/nolock/nu20_r0_0_1_2_0_0_1_4_29_19_30.pkl large 30 antieights S x^ [3.0, 3.0, 3.0, 3.0]
+   x 0.3 S 0.003 miss 1.14 MR 2.8e+11
+   neutral fermions by (breakers, loops, S^4): {0.0: 102, 0.11: 10, 1.0: 2, 1.1: 8, 2.0: 9}
+   x 0.3 S 0.01 miss 0.70 MR 2.8e+11 | eV 
+   x 0.3 S 0.03 miss 0.32 MR 2.8e+11 | eV 
+   x 0.6 S 0.003 miss 0.64 MR 1.0e+12 | eV 
+   x 0.6 S 0.01 miss 0.56 MR 1.4e+12 | eV 
+   x 0.6 S 0.03 miss 0.19 MR 1.7e+12 | eV 
+
+## D20=9 survey (string 9:0)
+point local/loop20/point_9_0_0_1_0_45_0.11.pkl large 45 antieights S x^ [1.0, 1.0, 1.0, 1.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 123, 1.0: 2, 1.1: 4, 2.0: 2}
+   x 0.3 S 0.003 miss 0.14 MR 1.9e+13 | eV 246: 1e+08 2e-02; 526: 6e+06 1e-03; mix: 8e+07 2e-02
+   x 0.3 S 0.03 miss 0.17 MR 3.3e+13 | eV 246: 5e+07 2e-02; 526: 2e+06 1e-03; mix: 3e+07 2e-02
+   x 0.6 S 0.003 miss 0.06 MR 4.0e+13 | eV 246: 8e+05 3e-04; 526: 5e+05 1e-04; mix: 8e+05 2e-04; 170: 5e+05 2e-05; 196: 8e+04 7e-04
+   x 0.6 S 0.03 miss 0.13 MR 6.9e+13 | eV 246: 3e+05 3e-04; 526: 2e+05 1e-04; mix: 3e+05 2e-04; 170: 2e+05 2e-05; 196: 3e+04 7e-04
+point local/loop20/point_9_0_0_1_0_35_0.10.pkl large 35 antieights S x^ [4.0, 4.0, 4.0, 4.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 121, 0.1: 2, 1.0: 2, 1.1: 4, 2.0: 2}
+   x 0.3 S 0.003 miss 0.32 MR 7.6e+12 | eV 246: 8e+08 1e+00; 526: 1e+08 1e-01; mix: 1e+09 6e-01
+   x 0.3 S 0.03 miss 0.21 MR 1.3e+13 | eV 246: 3e+08 1e+00; 526: 4e+07 1e-01; mix: 3e+08 6e-01
+   x 0.6 S 0.003 miss 0.14 MR 2.8e+13 | eV 246: 9e+06 2e-02; 526: 3e+05 8e-04; mix: 6e+06 4e-03; 170: 1e+07 5e-02; 196: 6e+06 3e-01
+   x 0.6 S 0.03 miss 0.03 MR 4.8e+13 | eV 246: 3e+06 2e-02; 526: 9e+04 8e-04; mix: 2e+06 4e-03; 170: 4e+06 5e-02; 196: 2e+06 3e-01
+point local/loop20/point_9_0_0_1_0_30_0.05.pkl large 30 antieights S x^ [1.0, 1.0, 1.0, 1.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 121, 0.1: 2, 1.0: 2, 1.1: 4, 2.0: 2}
+   x 0.3 S 0.003 miss 0.14 MR 1.9e+13 | eV 246: 1e+08 6e-01; 526: 6e+06 8e-02; mix: 8e+07 7e-01
+   x 0.3 S 0.03 miss 0.17 MR 3.3e+13 | eV 246: 5e+07 6e-01; 526: 2e+06 8e-02; mix: 3e+07 7e-01
+   x 0.6 S 0.003 miss 0.06 MR 4.0e+13 | eV 246: 7e+04 3e-01; 526: 1e+05 6e-01; mix: 8e+04 3e-01; 170: 4e+04 1e-02; 196: 7e+03 2e-03
+   x 0.6 S 0.03 miss 0.13 MR 6.9e+13 | eV 246: 4e+04 3e-01; 526: 4e+04 6e-01; mix: 4e+04 3e-01; 170: 2e+04 7e-03; 196: 4e+03 2e-03
+point local/loop20/point_9_0_0_1_0_28_0.17.pkl large 28 antieights S x^ [1.0, 1.0, 1.0, 1.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 117, 0.01: 8, 1.0: 6}
+   x 0.3 S 0.003 miss 1.00 MR 1.6e+13 | eV 246: 6e-02 7e-06; 526: 3e+00 5e-09; mix: 6e-01 4e-06
+   x 0.3 S 0.03 miss 0.99 MR 3.3e+13 | eV 246: 7e-01 8e-06; 526: 2e+00 5e-09; mix: 2e-01 4e-06
+   x 0.6 S 0.003 miss 0.77 MR 3.3e+13 | eV 246: 3e+00 4e-05; 526: 3e+01 1e-07; mix: 6e+00 2e-05
+   x 0.6 S 0.03 miss 0.85 MR 6.9e+13 | eV 246: 3e+00 4e-05; 526: 3e+01 9e-08; mix: 6e+00 2e-05
+point local/loop20/point_9_0_0_3_0_54_0.08.pkl large 54 antieights S x^ [1.0, 1.0, 1.0, 1.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 117, 0.01: 8, 1.0: 6}
+   x 0.3 S 0.003 miss 1.00 MR 1.6e+13 | eV 246: 1e-01 8e-04; 526: 3e-01 2e-06; mix: 3e-02 3e-04
+   x 0.3 S 0.03 miss 0.99 MR 3.3e+13 | eV 246: 2e+00 3e-04; 526: 3e+00 1e-06; mix: 5e-01 1e-04
+   x 0.6 S 0.003 miss 0.77 MR 3.3e+13 | eV 246: 3e+00 3e-04; 526: 1e+01 4e-06; mix: 3e+00 1e-04
+   x 0.6 S 0.03 miss 0.85 MR 6.9e+13 | eV 246: 3e+00 3e-04; 526: 1e+01 3e-06; mix: 4e+00 1e-04
+point local/loop20/point_9_0_0_3_0_50_0.37.pkl large 50 antieights S x^ [1.0, 1.0, 1.0, 1.0]
+   neutral fermions by (breakers, loops, S^4): {0.0: 109, 0.01: 16, 1.0: 6}
+   x 0.3 S 0.003 miss 0.88 MR 1.7e+12 | eV 170: 1e+07 6e-04; 196: 1e+07 6e-05; mix: 1e+07 3e-04
+   x 0.3 S 0.03 miss 1.08 MR 6.3e+12
+   x 0.6 S 0.003 miss 0.45 MR 3.6e+12 | eV 170: 2e+06 6e-04; 196: 6e+05 1e-03; mix: 9e+05 5e-04
+   x 0.6 S 0.03 miss 0.64 MR 1.3e+13 | eV 170: 6e+04 2e-04; 196: 9e+03 7e-04; mix: 5e+04 2e-04
+
+## D20=9 run
+point local/loop20/point_9_0_0_3_0_54_0.08.pkl large 54 | antieights: S x^ [1.0, 1.0, 1.0, 1.0] | push of the scalars [2.3, 3.57, 1.99]
+x 0.3 without S: miss 1.00 MR 1.6e+13 [32.1, 30.1, 30.1] {'d': ['5e+07', '5e+08', '6e+09', '1e+10', '1e+10', '3e+12', '2e+13', '1e+16', '2e+17'], 'L': ['1e+12', '5e+12', '1e+15', '1e+16', '4e+16', '4e+16', '4e+16', '5e+16'], 'Q': ['2e+12', '1e+14'], 'u': ['1e+16', '2e+17'], 'e': ['1e+16', '2e+17']}
+  S 0.001 miss 1.00 MR 1.3e+13 [31.9, 29.9, 30.0] eights 2e+14 masses {'d': ['3e+07', '3e+08', '4e+09', '9e+09', '9e+09', '3e+12', '1e+13', '1e+16', '2e+17'], 'L': ['1e+12', '4e+12', '1e+15', '1e+16', '4e+16', '4e+16', '4e+16', '5e+16'], 'Q': ['2e+12', '1e+14'], 'u': ['1e+16', '2e+17'], 'e': ['1e+16', '2e+17']}
+      Higgs 246: sets 6 top 0.66 second quark 0.0 neutrinos eV, median 1.2e-01 3.5e-04 1.7e-05 | least 8e-02 1e-04 5e-07 | largest 1e+01 5e-03 3e-05
+      Higgs 526: sets 6 top 0.88 second quark 0.0 neutrinos eV, median 7.2e-01 4.4e-07 3.7e-08 | least 5e-02 4e-08 3e-10 | largest 5e+00 4e-06 1e-07
+      Higgs mix: sets 6 top 0.80 second quark 0.0 neutrinos eV, median 9.4e-01 1.8e-04 8.1e-06 | least 3e-03 7e-05 2e-07 | largest 6e+00 2e-03 2e-05
+  S 0.003 miss 1.00 MR 1.6e+13 [32.1, 30.1, 30.5] eights 4e+14 masses {'d': ['5e+07', '5e+08', '6e+09', '1e+10', '1e+10', '3e+12', '2e+13', '1e+16', '2e+17'], 'L': ['1e+12', '5e+12', '1e+15', '1e+16', '4e+16', '4e+16', '4e+16', '5e+16'], 'Q': ['2e+12', '1e+14'], 'u': ['1e+16', '2e+17'], 'e': ['1e+16', '2e+17']}
+      Higgs 246: sets 6 top 0.66 second quark 0.0 neutrinos eV, median 1.2e-01 3.5e-04 1.7e-05 | least 8e-02 1e-04 5e-07 | largest 1e+01 5e-03 3e-05
+      Higgs 526: sets 6 top 0.88 second quark 0.0 neutrinos eV, median 7.2e-01 4.4e-07 3.7e-08 | least 5e-02 4e-08 3e-10 | largest 5e+00 4e-06 1e-07
+      Higgs mix: sets 6 top 0.80 second quark 0.0 neutrinos eV, median 9.4e-01 1.8e-04 8.1e-06 | least 3e-03 7e-05 2e-07 | largest 6e+00 2e-03 2e-05
+  S 0.01 miss 0.99 MR 2.3e+13 [32.4, 30.4, 30.7] eights 2e+15 masses {'d': ['9e+07', '1e+09', '1e+10', '2e+10', '2e+10', '3e+12', '2e+13', '1e+16', '2e+17'], 'L': ['2e+12', '7e+12', '1e+15', '1e+16', '4e+16', '4e+16', '4e+16', '5e+16'], 'Q': ['5e+12', '1e+14'], 'u': ['1e+16', '2e+17'], 'e': ['1e+16', '2e+17']}
+      Higgs 246: sets 6 top 0.66 second quark 0.0 neutrinos eV, median 1.3e-01 3.3e-04 1.7e-05 | least 2e-02 1e-04 5e-07 | largest 1e+01 4e-03 3e-05
+      Higgs 526: sets 6 top 0.88 second quark 0.0 neutrinos eV, median 7.6e-01 4.5e-07 3.6e-08 | least 9e-03 4e-08 3e-10 | largest 5e+00 2e-05 1e-07
+      Higgs mix: sets 6 top 0.80 second quark 0.0 neutrinos eV, median 9.9e-01 1.7e-04 8.0e-06 | least 2e-03 7e-05 2e-07 | largest 6e+00 2e-03 2e-05
+x 0.45 without S: miss 0.86 MR 1.9e+13 [33.1, 31.3, 31.6] {'d': ['1e+08', '7e+08', '4e+09', '2e+10', '2e+10', '2e+13', '2e+13', '5e+16', '2e+17'], 'L': ['4e+12', '9e+12', '9e+15', '5e+16', '1e+17', '1e+17', '1e+17', '1e+17'], 'Q': ['2e+12', '2e+14'], 'u': ['5e+16', '2e+17'], 'e': ['5e+16', '2e+17']}
+  S 0.001 miss 0.86 MR 1.9e+13 [33.1, 31.3, 31.6] eights 2e+14 masses {'d': ['1e+08', '7e+08', '4e+09', '2e+10', '2e+10', '2e+13', '2e+13', '5e+16', '2e+17'], 'L': ['4e+12', '9e+12', '9e+15', '5e+16', '1e+17', '1e+17', '1e+17', '1e+17'], 'Q': ['2e+12', '2e+14'], 'u': ['5e+16', '2e+17'], 'e': ['5e+16', '2e+17']}
+      Higgs 246: sets 6 top 0.64 second quark 0.0 neutrinos eV, median 1.0e+00 1.2e-04 2.7e-05 | least 8e-02 2e-05 2e-06 | largest 1e+01 1e-02 9e-05
+      Higgs 526: sets 6 top 0.87 second quark 0.0 neutrinos eV, median 3.1e+00 6.7e-06 8.5e-08 | least 4e-02 2e-07 2e-09 | largest 2e+01 4e-04 1e-06
+      Higgs mix: sets 6 top 0.79 second quark 0.0 neutrinos eV, median 1.5e+00 3.8e-05 1.4e-05 | least 4e-03 1e-05 6e-07 | largest 9e+00 4e-03 4e-05
+  S 0.003 miss 0.86 MR 2.8e+13 [33.4, 31.7, 31.7] eights 7e+14 masses {'d': ['3e+08', '2e+09', '7e+09', '3e+10', '3e+10', '2e+13', '3e+13', '5e+16', '2e+17'], 'L': ['6e+12', '1e+13', '9e+15', '5e+16', '1e+17', '1e+17', '1e+17', '1e+17'], 'Q': ['3e+12', '2e+14'], 'u': ['5e+16', '2e+17'], 'e': ['5e+16', '2e+17']}
+      Higgs 246: sets 6 top 0.64 second quark 0.0 neutrinos eV, median 1.0e+00 1.2e-04 2.7e-05 | least 8e-02 2e-05 2e-06 | largest 1e+01 1e-02 9e-05
+      Higgs 526: sets 6 top 0.87 second quark 0.0 neutrinos eV, median 3.1e+00 6.7e-06 8.5e-08 | least 4e-02 2e-07 2e-09 | largest 2e+01 4e-04 1e-06
+      Higgs mix: sets 6 top 0.79 second quark 0.0 neutrinos eV, median 1.5e+00 3.8e-05 1.4e-05 | least 4e-03 1e-05 6e-07 | largest 9e+00 4e-03 4e-05
+  S 0.01 miss 0.86 MR 3.3e+13 [33.5, 31.8, 32.3] eights 2e+15 masses {'d': ['4e+08', '2e+09', '1e+10', '3e+10', '3e+10', '2e+13', '3e+13', '5e+16', '2e+17'], 'L': ['7e+12', '1e+13', '9e+15', '5e+16', '1e+17', '1e+17', '1e+17', '1e+17'], 'Q': ['5e+12', '2e+14'], 'u': ['5e+16', '2e+17'], 'e': ['5e+16', '2e+17']}
+      Higgs 246: sets 6 top 0.64 second quark 0.0 neutrinos eV, median 1.0e+00 1.1e-04 2.7e-05 | least 7e-02 2e-05 2e-06 | largest 1e+01 1e-02 9e-05
+      Higgs 526: sets 6 top 0.87 second quark 0.0 neutrinos eV, median 3.1e+00 6.7e-06 8.5e-08 | least 3e-02 2e-07 2e-09 | largest 2e+01 4e-04 1e-06
+      Higgs mix: sets 6 top 0.79 second quark 0.0 neutrinos eV, median 1.5e+00 3.8e-05 1.4e-05 | least 4e-03 1e-05 6e-07 | largest 9e+00 4e-03 4e-05
+x 0.6 without S: miss 0.77 MR 2.3e+13 [33.8, 32.3, 32.5] {'d': ['4e+08', '1e+09', '3e+09', '3e+10', '3e+10', '2e+13', '9e+13', '1e+17', '3e+17'], 'L': ['8e+12', '1e+13', '4e+16', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['1e+12', '4e+14'], 'u': ['1e+17', '3e+17'], 'e': ['1e+17', '3e+17']}
+  S 0.001 miss 0.77 MR 2.8e+13 [34.0, 32.4, 32.5] eights 3e+14 masses {'d': ['5e+08', '2e+09', '4e+09', '4e+10', '4e+10', '3e+13', '9e+13', '1e+17', '3e+17'], 'L': ['1e+13', '2e+13', '4e+16', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['2e+12', '4e+14'], 'u': ['1e+17', '3e+17'], 'e': ['1e+17', '3e+17']}
+      Higgs 246: sets 6 top 0.62 second quark 0.0 neutrinos eV, median 3.9e+00 2.0e-04 4.0e-05 | least 7e-01 4e-05 5e-06 | largest 3e+02 1e-03 2e-04
+      Higgs 526: sets 6 top 0.84 second quark 0.0 neutrinos eV, median 1.0e+01 1.4e-05 1.0e-06 | least 6e-01 3e-06 4e-07 | largest 3e+02 8e-05 2e-06
+      Higgs mix: sets 6 top 0.77 second quark 0.0 neutrinos eV, median 4.2e+00 1.0e-04 1.7e-05 | least 5e-02 1e-05 3e-06 | largest 7e+00 4e-04 9e-05
+  S 0.003 miss 0.77 MR 3.3e+13 [34.1, 32.6, 33.1] eights 9e+14 masses {'d': ['8e+08', '2e+09', '6e+09', '5e+10', '5e+10', '3e+13', '9e+13', '1e+17', '3e+17'], 'L': ['1e+13', '2e+13', '4e+16', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['3e+12', '4e+14'], 'u': ['1e+17', '3e+17'], 'e': ['1e+17', '3e+17']}
+      Higgs 246: sets 6 top 0.62 second quark 0.0 neutrinos eV, median 3.9e+00 2.0e-04 4.0e-05 | least 7e-01 4e-05 5e-06 | largest 3e+02 1e-03 2e-04
+      Higgs 526: sets 6 top 0.84 second quark 0.0 neutrinos eV, median 1.0e+01 1.4e-05 1.0e-06 | least 6e-01 3e-06 4e-07 | largest 3e+02 8e-05 2e-06
+      Higgs mix: sets 6 top 0.77 second quark 0.0 neutrinos eV, median 4.2e+00 1.0e-04 1.7e-05 | least 5e-02 1e-05 3e-06 | largest 7e+00 4e-04 9e-05
+  S 0.01 miss 0.76 MR 4.8e+13 [34.4, 32.9, 33.3] eights 3e+15 masses {'d': ['2e+09', '5e+09', '1e+10', '7e+10', '7e+10', '5e+13', '9e+13', '1e+17', '3e+17'], 'L': ['2e+13', '3e+13', '4e+16', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'Q': ['5e+12', '4e+14'], 'u': ['1e+17', '3e+17'], 'e': ['1e+17', '3e+17']}
+      Higgs 246: sets 6 top 0.62 second quark 0.0 neutrinos eV, median 3.9e+00 2.0e-04 4.0e-05 | least 7e-01 4e-05 5e-06 | largest 3e+02 1e-03 2e-04
+      Higgs 526: sets 6 top 0.84 second quark 0.0 neutrinos eV, median 1.0e+01 1.4e-05 1.0e-06 | least 6e-01 3e-06 4e-07 | largest 3e+02 8e-05 2e-06
+      Higgs mix: sets 6 top 0.77 second quark 0.0 neutrinos eV, median 4.2e+00 1.0e-04 1.7e-05 | least 5e-02 1e-05 3e-06 | largest 7e+00 4e-04 9e-05
+x 0.8 without S: miss 0.68 MR 2.8e+13 [34.5, 33.2, 33.4] {'d': ['1e+09', '2e+09', '2e+09', '5e+10', '5e+10', '3e+13', '4e+14', '3e+17', '4e+17'], 'L': ['2e+13', '2e+13', '2e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'Q': ['1e+12', '7e+14'], 'u': ['3e+17', '4e+17'], 'e': ['3e+17', '4e+17']}
+  S 0.001 miss 0.67 MR 3.3e+13 [34.7, 33.3, 33.9] eights 4e+14 masses {'d': ['1e+09', '2e+09', '3e+09', '6e+10', '6e+10', '3e+13', '4e+14', '3e+17', '4e+17'], 'L': ['2e+13', '3e+13', '2e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'Q': ['1e+12', '7e+14'], 'u': ['3e+17', '4e+17'], 'e': ['3e+17', '4e+17']}
+      Higgs 246: sets 5 top 0.60 second quark 0.0 neutrinos eV, median 2.2e+00 2.5e-04 2.1e-05 | least 2e-01 3e-05 7e-06 | largest 8e+01 4e-03 6e-05
+      Higgs 526: sets 6 top 0.77 second quark 0.0 neutrinos eV, median 9.7e+00 2.0e-04 1.5e-06 | least 2e-01 4e-06 4e-09 | largest 9e+01 8e-04 8e-06
+      Higgs mix: sets 5 top 0.75 second quark 0.0 neutrinos eV, median 1.2e+01 1.5e-04 1.6e-05 | least 4e-01 2e-05 7e-06 | largest 8e+01 3e-03 4e-05
+  S 0.003 miss 0.67 MR 4.8e+13 [35.0, 33.7, 34.0] eights 1e+15 masses {'d': ['3e+09', '5e+09', '7e+09', '9e+10', '9e+10', '5e+13', '4e+14', '3e+17', '4e+17'], 'L': ['3e+13', '4e+13', '2e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'Q': ['3e+12', '7e+14'], 'u': ['3e+17', '4e+17'], 'e': ['3e+17', '4e+17']}
+      Higgs 246: sets 5 top 0.60 second quark 0.0 neutrinos eV, median 2.2e+00 2.5e-04 2.1e-05 | least 2e-01 3e-05 7e-06 | largest 8e+01 4e-03 6e-05
+      Higgs 526: sets 6 top 0.77 second quark 0.0 neutrinos eV, median 9.7e+00 2.0e-04 1.5e-06 | least 2e-01 4e-06 4e-09 | largest 9e+01 8e-04 8e-06
+      Higgs mix: sets 5 top 0.75 second quark 0.0 neutrinos eV, median 1.2e+01 1.5e-04 1.6e-05 | least 4e-01 2e-05 7e-06 | largest 8e+01 3e-03 4e-05
+  S 0.01 miss 0.66 MR 6.9e+13 [35.3, 34.0, 34.2] eights 4e+15 masses {'d': ['6e+09', '1e+10', '1e+10', '1e+11', '1e+11', '7e+13', '4e+14', '3e+17', '4e+17'], 'L': ['4e+13', '6e+13', '2e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'Q': ['6e+12', '7e+14'], 'u': ['3e+17', '4e+17'], 'e': ['3e+17', '4e+17']}
+      Higgs 246: sets 5 top 0.60 second quark 0.0 neutrinos eV, median 2.2e+00 2.5e-04 2.1e-05 | least 2e-01 3e-05 7e-06 | largest 8e+01 4e-03 6e-05
+      Higgs 526: sets 6 top 0.77 second quark 0.0 neutrinos eV, median 9.7e+00 2.0e-04 1.5e-06 | least 2e-01 4e-06 4e-09 | largest 9e+01 8e-04 8e-06
+      Higgs mix: sets 5 top 0.75 second quark 0.0 neutrinos eV, median 1.2e+01 1.5e-04 1.6e-05 | least 4e-01 2e-05 7e-06 | largest 8e+01 3e-03 4e-05
+
+## survey of the last class
+   neutral fermions by (breakers, loops, S^4): {0.0: 113, 0.01: 12, 1.0: 5, 1.1: 1}
+   x 0.3 S 0.003 miss 0.56 MR 3.0e+12 | eV 254: 2e+09 7e-03
+   x 0.6 S 0.003 miss 0.53 MR 3.6e+12 | eV 254: 1e+09 1e-02

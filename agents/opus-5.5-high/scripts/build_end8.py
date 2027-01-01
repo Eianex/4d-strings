@@ -11,6 +11,7 @@ dial FILE X EPS   : the same for a point of build_nolock (file of local/nolock) 
 light X MR N    : top and neutrinos at the best point, N sets of numbers of order one
 """
 import itertools
+import os
 import pickle
 import sys
 from collections import Counter
@@ -22,8 +23,9 @@ from build_nolock_hand import MS
 from scipy.optimize import linprog
 
 BEST = (0, 0, 1, 2, 0, 0, 1, 4), 44                                        # kind and number of large scalars
-M = B.Mother(10)
-_row, d, e_, three, _lk = pickle.load(open(B.D + "good10.pkl", "rb"))[0]
+K0 = int(os.environ.get("D20", "10"))                                       # 9 for the twin string 9:0
+M = B.Mother(K0)
+_row, d, e_, three, _lk = pickle.load(open(B.D + f"good{K0}.pkl", "rb"))[0]
 s = B.NoSusy(M, d, *e_).spectrum()
 p = B.Place(s, B.readings(s)[three[0]])
 g = B.Gate(p, 4).order()

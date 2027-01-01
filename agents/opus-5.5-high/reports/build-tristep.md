@@ -1,3 +1,5 @@
+> **Nota del 1 de enero de 2027, de build-onelaw.** El siguiente paso propuesto aquí, buscar una regla de resto 4 que deje neutras a las tres familias, queda retirado: un paso con un tercio de T₃R nunca deja neutra una familia completa. Ver [build-onelaw](build-onelaw.md), apartado 3.
+
 > **Nota del 1 de enero de 2027, integración 119.** Este informe se escribió como `build-three`, un nombre que ya tenía otro del 31 de diciembre (R17067 a R17081). Los dos se conservan; este pasa a llamarse `build-tristep`.
 
 # build-tristep: el tres de N30 viene de la cuerda, y une la carga eléctrica con el color

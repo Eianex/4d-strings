@@ -4,6 +4,97 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (cuarta entrada) · Una sola operación explica las cargas enteras. Y 9:0, dejada a su aire, se cae
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hoy cambia la cuerda de trabajo: **de 9:0 pasamos a 11:0**. Sabemos por qué falla la primera y qué hace mejor la segunda.
+
+> **Lo mejor de hoy.** El paso de orden dos y el de orden tres de 9:0 son dos partes de *una misma operación de orden seis*. Ella sola dice qué cargas eléctricas pueden ir sueltas.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido, ningún vacío está resuelto y nada es candidato.**
+
+### Lo nuevo
+
+**1. De dónde salen las cargas enteras** (R18420 a R18425).
+
+La regla que nadie ha visto fallar es *carga + color ÷ 3 = un entero*:
+
+- quark up: 2/3 + 1/3 = 1
+- quark down: −1/3 + 1/3 = 0
+- electrón: −1 + 0 = −1
+
+En la cuerda, esa suma se lee con una sola flecha x. Cada operación corta la flecha por su número:
+
+1. la de orden 2 la corta en medios;
+2. la de orden 3, en tercios;
+3. las dos juntas, 2 × 3 = 6, en sextos.
+
+Son el cubo y el cuadrado de una misma operación g. Hemos construido las cuatro cuerdas:
+
+| | Familias completas | Supercompañeras | Cargas raras sueltas |
+|---|---:|---|---|
+| sin el 2 ni el 3 | 0 | sí | tercios |
+| solo con el 3 | 6 | sí | ninguna |
+| solo con el 2 | 0 | no | tercios |
+| **con los dos: 9:0** | **3** | **no** | **ninguna** |
+
+El 2 quita las supercompañeras, separa las fuerzas y deja 6 ÷ 2 = 3 familias. El 3 borra los tercios sueltos. *Deducido, y comprobado por código en todos los estados sin masa.*
+
+*Lo que no hace:* g actúa sobre las cargas y no gira los planos. La unión entre los «tres más uno» de los planos y los del color sigue sin aparecer.
+
+**2. 9:0 se cae sola** (R18403 a R18409, R18440 a R18445).
+
+Antes elegíamos qué campos se encienden. Ahora los hemos soltado todos. Hay parejas, un campo neutro φ y un doblete débil χ, cuya energía es
+
+    V ÷ g² = ½ φ⁴ + ¼ χ⁴ + K φ² χ²
+
+Los dos primeros términos suben. Si K es menor que −0,71, gana el tercero y *la energía baja sin freno*. En 9:0 hay seis parejas así, con K hasta −1,24; en 10:0, la cuerda de D20, cuatro.
+
+- Es **nivel clásico**: no depende de correcciones cuánticas pequeñas.
+- El color se rompe. Si lo congelamos, la fuerza débil se ata a un trozo de la oculta.
+- «Sin freno» quiere decir hasta el tamaño de la cuerda, donde la fórmula acaba. El fondo no está calculado.
+
+**3. Contar en vez de integrar** (R18342).
+
+¿Sube o baja la masa de un campo con la primera corrección cuántica? La integral exacta tarda. Basta contar partículas sin masa: los bosones suman, los fermiones restan. Sin ajustar nada, acierta el signo en **310 de 353** grupos de campos, y en 68 de 74 con color. Decir siempre «sube» acierta 217.
+
+El examen estaba fijado antes. *Los signos lo pasan.* El parecido pedido era 0,95: una cuerda da 0,957 y la otra 0,948. **Esa se queda corta por poco**, así que no lo damos por pasado entero.
+
+**4. Veintiuna cuerdas a prueba** (R18343 a R18349, R18450).
+
+| Prueba | Pasan |
+|---|---:|
+| ninguna pareja cae | 3 de 21: 11:0, S1 y S2 |
+| ningún grupo de campos cae | 0 de 21 |
+
+S1 y S2 se apartan: romperían la carga eléctrica. Queda **11:0**, la que aguanta más lejos. Y tiene algo nuevo: *su dirección más empinada rompe sola la fuerza de la derecha*. De nuestras fuerzas quedan color, débil e hipercarga, sin elegir los campos.
+
+Sus fallos, todos abiertos:
+
+- un grupo de seis campos con color sigue negativo;
+- bajan cuatro Higgs, y queremos uno;
+- la energía del vacío es negativa, −0,025;
+- quedan fuerzas de más.
+
+**5. En breve: S⁴ no sirve como segundo escalón** (R18376 a R18381).
+
+El charm pesa 300 veces menos que el top. Probamos a hacer ese número con un campo S a la cuarta: 0,3⁴ = 0,008. El charm sale del tamaño bueno, *pero en ningún caso se juntan las fuerzas*: el mejor fallo es 2,0 y se pide 0,5.
+
+De ahí sale una razón general. Con este grupo de fuerzas y un solo Higgs ligero, **top, bottom y tau son un mismo choque**. Ninguna carga los separa. Tienen que cambiar de sitio el down y el leptón de esa familia. Se apoya en una estimación sobre los Higgs.
+
+### Correcciones del día
+
+- **El freno de los seis campos** de la entrada anterior vale solo con los dobletes apagados. Tampoco eran los primeros: hay al menos 1518 grupos que se encienden solos.
+- **Retirado** el siguiente paso que proponíamos para el tres, una regla que dejara neutras a las tres familias. No puede existir.
+- El umbral −0,71 es un caso de una regla más general, −√(2q).
+
+**Comprobaciones, aparte.** La peor pareja de 9:0, calculada de dos maneras, da −1,2383 en las dos. Dar los dos pasos de un golpe, uno de orden seis, cierra, pero ninguna de 19 044 cuerdas da tres familias limpias.
+
+**Elegido y reproducido.** Elegida: la cuerda. En 11:0 salen sin elegir los cinco campos y el grupo de fuerzas que queda. Reproducido: ningún número medido.
+
+**Cómo quedan.** 11:0, *abierta y taller*. 11:9 y 9:20, *abiertas*, con las masas sin calcular. 9:0 y D20, con todos sus puntos, *apartadas como mundos*; sirven de laboratorio de cargas. S0, S1, S2 y las otras SU(5) volteadas, *apartadas*.
+
+**Qué viene.** Buscar pareja para el campo con color de 11:0: si no la tiene, 11:0 se cierra. En marcha, sin conclusiones: `build-eleven`, `build-ladder` y `build-quiet`.
+
 ## 1 de enero de 2027 (tercera entrada) · Para qué sirve el tres: ata la carga eléctrica al color. Y 9:0 enciende sola seis campos
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. La base es la cuerda 9:0. Hemos hecho tres cosas con ella: quitarle el paso de orden tres para ver qué hacía, dejar que elija sus propios campos, y poner en N30 los tamaños de verdad.
@@ -51,7 +142,7 @@ Al crecer, esos seis arrastran a una partícula con fuerza débil. Su masa al cu
 
 Eso ocurre antes del freno. Entonces la fuerza débil se rompe a unos 10¹⁷ GeV, y debería ser a 246. *El vacío que 9:0 elige sola no es nuestro mundo, hasta donde lo hemos seguido.* Falta mirar dónde acaba con ese doblete encendido.
 
-*Corrección de última hora, de `build-own`, que se integra en la próxima entrega:* el freno del punto 2 vale solo con esos dobletes congelados. Si se sueltan, la energía de 9:0 ya baja a primer orden, sin el freno, hasta donde la fórmula deja de valer.
+*Corrección de `build-own`, contada en la cuarta entrada:* el freno del punto 2 vale solo con esos dobletes congelados. Si se sueltan, la energía de 9:0 ya baja a primer orden, sin el freno, hasta donde la fórmula deja de valer.
 
 Hay puntos donde el doblete está a salvo. Todos los que hemos encontrado cuestan energía.
 

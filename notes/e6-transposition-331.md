@@ -12043,7 +12043,7 @@ De 394 248 V sobre E₈ × E₈ × E₆, 66 823 tienen sitio para nuestras fuerz
 
 **7. El grupo de dos operaciones** (R18435 a R18439, R18470 a R18475, R18530 a R18547).
 
-- *Criterio corregido.* Con las tres familias en la misma mitad caen 48 de 48; con las familias repartidas, 9 de 41 no caen. En las de un generador el reparto no salva (R18478).
+- *Criterio corregido.* Con las tres familias en la misma mitad caen 48 de 48 *(FALSO, sección 686: 4:1 y 6:1 no tienen caída encontrada)*; con las familias repartidas, 9 de 41 no caen. En las de un generador el reparto no salva (R18478).
 - De las 13 parejas espejo con candado y sin fuerza de la derecha, 4 tienen las familias juntas, 1 no cae, 7 encienden primero neutros, y 0 reúnen las tres cosas.
 - 12:1: el grupo más empinado rompe el color; ningún neutro solo lo cura a primer orden. 13:3: neutros primero, pero dejan 24 multipletes de la división sin masa de árbol; neutrinos unas 2500 veces demasiado ligeros (`heuristic`).
 - Las nueve que no caen: 8:20, 9:18, 10:19, 15:1, 12:1, 0:14, 3:1, 16:17 y 17:20. En ninguna un solo tamaño y da bottom, tau y V_cb; el strange sale por encima del bottom. 17:20 es la mejor de las nueve por energía, −0,017 en neutros, pero nada rompe su SU(6) × SU(2).
@@ -12060,11 +12060,79 @@ De 394 248 V sobre E₈ × E₈ × E₆, 66 823 tienen sitio para nuestras fuerz
 - `build-noright` aún llama «base» a 10:19. Manda `build-whofirst`: *apartada*.
 - `build-oneturn` señalaba la cuerda 12. Mandan `build-boxmass` y `build-onetest`: *apartada*.
 
-**9. Estados.** *Resultado:* una operación para planos y cargas; orden doce con tres planos distintos. *Abiertas:* las otras 113 de orden doce; 17:20. *En reserva:* 13:3. *Apartadas:* las 147 de orden seis, 73 y 112, que tienen una región de menos energía y una vida por calcular; 9:20, 3:1, 16:17 y 0:14. *Cerrada:* 12:1 como vacío propio. Buscar y no encontrar no prueba que sea imposible.
+**9. Estados.** *Resultado:* una operación para planos y cargas; orden doce con tres planos distintos. *Abiertas:* las otras 113 de orden doce; 17:20. *En reserva:* 13:3 *(apartada en la sección 686)*. *Apartadas:* las 147 de orden seis, 73 y 112, que tienen una región de menos energía y una vida por calcular; 9:20, 3:1, 16:17 y 0:14. *Cerrada:* 12:1 como vacío propio. Buscar y no encontrar no prueba que sea imposible.
+
+## 686. Gemelos con color y débil cambiados; Higgs y triplete separados por planos; espejo de la 73; la prueba de caída, corregida (R18526 a R18631)
+
+Informes `build-weakthree`, `build-twinlaw`, `build-dtsplit`, `build-exact73`, `build-lifetime` y `build-thirteen`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. Nada es candidato. La ley sigue congelada.* Unidad de las masas contadas: g² M_s² ÷ 48π².
+
+**1. La ley de los gemelos** (R18561, R18562, R18568, R18569, R18576, R18577). X es una raíz con un extremo en el color y otro en la fuerza débil, con X · V = 1/2. Cambiar bosón por fermión resta media unidad en cada plano, y los giros suman una vuelta: otra fase de 1/2.
+
+    G = E_X · S,     t G t⁻¹ = (−1)(−1) G = G
+
+A cada escalar de cajón par con p · X ≠ 0 le toca un fermión con las mismas cargas ocultas. Comprobado en 115 de 115. *Sin gemelo:* singletes de SU(N), cajones impares y fuerzas ocultas. G ordena la lista de estados; **no es una simetría de las amplitudes**. La igualdad de acoplos a nivel árbol se hereda de la cuerda madre. En 13:3, 4:1, 12:0 y 10:19, de dos operaciones, no hay gemelos.
+
+**2. Un lazo del Higgs** (R18570 a R18575). Con R raíces de la madre y r supervivientes, las fuerzas dan 2r + 4 − 2(R − r).
+
+| | R, r | fuerzas | productos | traza + impares en A, B, C |
+|---|---|---:|---:|---:|
+| Higgs | 4, 1 | 0 | −12 + 12 = 0 | −12, −20, +12 |
+| triplete | 4, 2 | +4 | 0 | −4, −12, +20 |
+
+- T − H = 4 + 8. El 4 se deduce; 8 = (n₁ − n₃) ÷ 2, con n₁ − n₃ = 16 en las 75, *sin explicar*.
+- En las 75: T = H + 12, Q = 12 − H/2, u = −12 − H/2. Luego **H + Q + u = 0**, contado, no deducido.
+- T ≥ 0 pide H ≥ −12, y u ≥ 0 pide H ≤ −24: *siempre hay un escalar con color negativo*. Las 75, **apartadas**.
+- El Higgs no está protegido: el resto tiene el tamaño normal de un lazo.
+
+**3. Triplete y Higgs** (R18591 a R18599, R18610 a R18612). Son partes de un solo cinco: los planos 1 y 2 dejan el triplete; el 3, el doblete. T se une a u e en las 75, lo que cierra R18584.
+
+| clase | H | T | cuerdas |
+|---|---:|---:|---:|
+| A | −12 | 0 | 12 |
+| B | −20 | −8 | 27 |
+| C | +12 | +24 | 36 |
+
+Integral exacta, en g² M_s²: cuerda 12, H = −0,0253 y T = +0,0033 ± 0,0004; en 11 y 31 se mantiene T > H. M_T ≈ 2 · 10¹⁶ GeV, y p → K⁰ + antileptón en unos 10³⁷ años contra 3,6 · 10³³ (`heuristic`). El grupo de carga cero más bajo de la 12 lleva color, −12 contra −8. En orden doce la diferencia no es fija: 4 y 52 en la 73. *La predicción escrita antes, 12 y 60, falló* (R18619, R18630).
+
+**4. La cuerda 73** (R18563 a R18567, R18613 a R18618, R18631).
+
+- *Simetría exacta en el origen:* t⁷ genera el mismo grupo. Cambia los planos 1 y 2, y la SU(3) de color con la que contiene a la débil. Lo mismo en 112. Las colocaciones 73:0 y 73:1 son la misma física.
+- *Masas exactas*, en g² M_s²: Higgs más bajo y su espejo con color, −0,1012 ± 0,001; neutro más bajo, −0,0338; T₃, −0,0016 ± 0,0005. El espejo es un escalar, no el fermión gemelo.
+- *Quién va primero:* neutros, cota −0,011. Sin color, −0,035; con color, −0,038: *sin decidir* entre estos dos. El origen, **descartado como vacío**.
+- *Lejos del origen, abierta.* Hay direcciones D = F = 0 hasta seis campos que dejan SU(3) × SU(2) × U(1) y SU(8), con todos los Q, u y e de más pesados. En la mejor de 31 sobran 1 pareja d, 2 L, 4 H_d y una pareja fermiónica (3, 2) de cargas 1/3 y 4/3.
+- *Higgs por recuento:* con n campos de clase 3̄ quedan n − 1 dobletes H_u ligeros, a nivel árbol. Uno solo en 6 de 31; en 5 da masa al u del cajón 6.
+- En las 31 queda algún escalar con color sin masa de árbol.
+
+**5. La prueba de caída, corregida** (R18526 a R18529, R18620 a R18622). K < −√(2q) usaba la K de la peor componente y la q repartida entre todas. Con la matriz entera, 160 parejas de 4:1, 6:1, 11:6 y 14:1 aguantan. *Las cinco, con 13:3, no tienen caída encontrada a cuarto orden:* búsqueda, no certificado. Las caídas por direcciones planas no usan q y siguen en pie, las 147 incluidas.
+
+*Caer no es durar poco.* Hace falta S > 550, o sea λ = g² f < 0,048.
+
+| 73, 1 ÷ α = 32 elegido | S |
+|---|---:|
+| sin masas, todos los campos | 479 |
+| sin masas, neutros | 545 |
+| con masas y campos menores que M_s | 1450 o más |
+
+Los túneles por debajo de 550 viven a varias M_s, donde el cuarto orden no vale: **sin decidir**. K = −1,375 viene de un estado de los cajones 1 o 7 con masa² M_s² ÷ 3.
+
+**6. 13:3 con masas exactas** (R18623 a R18627). Los 24 multipletes de la división son positivos, +0,006 el menor. Pero un singlete de carga uno tiene −0,168, contra −0,086 del neutro más bajo. En grupos de carga cero, con el programa entero cerrado: −0,0371 con carga y color, −0,0255 solo neutros. La bajada no se para con Σ φ² hasta 0,4 M_s². *Apartada como vacío propio.*
+
+**7. Correcciones, y dos números para lo mismo.**
+
+- «48 de 48 con las familias juntas caen» (R18436): **falso**. R18435 queda sustituido.
+- La búsqueda de «quién va primero» se cortaba a 300 pasos. En 13:3 dio −0,0272 y el mínimo es −0,0371. Los «primero, neutros» de `build-whofirst` y `build-noright` (9:20, 17:20, 10:19 y los demás) están *por rehacer con la versión cerrada*, y lo mismo el orden de 4:1 y 6:1.
+- Error de la regla de contar: 0,0085 de media cuadrática y 0,039 el peor en la 73; 0,012 y 0,050 en 13:3. Los 0,004 de antes eran de nueve masas de orden seis.
+- Escalares impares de la 73: +0,080 *g²* M_s², o 0,031 M_s² con 1 ÷ α = 32.
+- R18518 decía que el up pesado es el del plano 3. Con el campo que hace pesada la pareja u encendido, es el del cajón 6.
+- `build-lifetime` llama «candidata» a 13:3. Manda `build-thirteen`: *apartada*.
+
+**8. Estados.** *Resultado:* gemelos; cancelación del top; separación por planos; espejo de la 73. *Abiertas:* 4:1, sin nada con color negativo por la regla, pero nada conocido rompe su SU(6); 6:1, con aviso de color; 17:20; las otras 113 de orden doce; la 73 lejos del origen. *Apartadas:* las 147, 73 como base, 112, 13:3, 11:6 y 14:1. Buscar y no encontrar no prueba que sea imposible.
 
 ## Siguiente paso
 
-**Lo primero.** La caída de la 73 (sección 685, punto 6). *Pregunta exacta, a mano:* ¿qué estado intermedio da K = −1,375, y qué condición sobre V lo quita? Con ella se filtran las otras 113 de orden doce antes de calcular nada. A la vez, dos números deciden: cuánto vive el vacío de partida (`build-lifetime`) y cuánto pesan los dos tripletes de color (`build-dtsplit`). En marcha y sin conclusiones aquí: esos dos y `build-weakthree` (romper la SU(3) que contiene a la débil en la 73). *Abiertas:* las 113 y 17:20. *En reserva:* 13:3, Q1 y Q2. *Sin calcular:* los tamaños de bottom y tau en las 75; las fuerzas y la caída de las 113. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** Poner la condición al principio (sección 686, puntos 2 y 7). *Pregunta exacta:* ¿qué cuerdas no tienen ningún escalar con color ni con carga eléctrica más negativo que su neutro más negativo? Primero la regla y el programa cerrado `build_thirteen.py close` en 4:1, 6:1, 9:20 y 17:20; después, masas exactas solo de los campos que deciden. En orden doce, además, ningún t^m puede cambiar el color por otra fuerza (`build_exact73.py swap`). En marcha y sin conclusiones aquí: `build-coloursafe`, `build-noswap` y `build-freeweak`. *Abiertas:* 4:1, 6:1, 17:20, las 113 y la 73 lejos del origen. *Sin calcular:* qué rompe la SU(6) de 4:1; la vida de la 73 con el estado intercambiado como campo propio; la razón de las 8 unidades. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (1 de enero de 2027, sexta entrada): **Lo primero.** La caída de la 73 (sección 685, punto 6). *Pregunta exacta, a mano:* ¿qué estado intermedio da K = −1,375, y qué condición sobre V lo quita? Con ella se filtran las otras 113 de orden doce antes de calcular nada. A la vez, dos números deciden: cuánto vive el vacío de partida (`build-lifetime`) y cuánto pesan los dos tripletes de color (`build-dtsplit`). En marcha y sin conclusiones aquí: esos dos y `build-weakthree` (romper la SU(3) que contiene a la débil en la 73). *Abiertas:* las 113 y 17:20. *En reserva:* 13:3, Q1 y Q2. *Sin calcular:* los tamaños de bottom y tau en las 75; las fuerzas y la caída de las 113. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 686: K = −1,375 viene de un estado con masa² M_s² ÷ 3; la vida queda sin decidir; los tripletes pesan unos 2 · 10¹⁶ GeV en la cuerda 12. 13:3, apartada.)*
 
 Anteriores (1 de enero de 2027, quinta entrada): **Lo primero.** La cuerda 12:1 (sección 684, punto 7). *Pregunta exacta:* con todos sus campos sueltos, ¿cuál se enciende primero, y lleva color? Después, las 26 cuerdas con candado y sin fuerza de la derecha, por tres condiciones y en este orden: las tres familias en la misma mitad; ninguna caída a cuarto orden; un primer campo sin color. Lo mira `build-noright`. En marcha y sin conclusiones aquí: `build-noright`, `build-onetest` y `build-oneturn`. *Abiertas:* 9:20 y ese grupo. *En reserva:* la clase de orden tres, Q1 y Q2. *Sin calcular:* las fuerzas de 9:20; el lazo del bottom y del tau con su propia suma; el fondo de 9:0. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 685: en 12:1 va primero un grupo con color, y se cierra como vacío propio. Pedir las tres familias en la misma mitad era un mal criterio: las 48 examinadas caen. Las fuerzas de 9:20 fallan 0,0 con masas elegidas y 5,3 o más con parejas pesadas.)*
 

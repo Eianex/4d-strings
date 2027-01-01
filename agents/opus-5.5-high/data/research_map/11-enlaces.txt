@@ -984,5 +984,13 @@
 ~trasgemtop|trassinder26|otra masa igualada por una simetría
 ~tras73|trasunfin|depende de cuánto viva
 ~tras112|trasunfin|depende de cuánto viva
-~trasjuntas|trassinder26|corrige el criterio de búsqueda
+~trasjuntas|trasfreno|la prueba que la engañó
 ~traslazos|trasplanofam|las cargas lo permiten
+~trasgemelos|trasdostrip|otra manera de emparejar Higgs y color
+~trassumacero|trasdoce75|el signo, con la integral exacta
+~trasespejo73|tras112|la misma simetría
+~trashermanos|trasgemelos|el Higgs trae su gemela
+~trasfreno|trasunfin|caer lejos no es durar poco
+~trastrece3|trasfreno|dejó de caer
+~trastrece3|trasprimero|falla aquí
+~trasseis1|trasprimero|sin decidir

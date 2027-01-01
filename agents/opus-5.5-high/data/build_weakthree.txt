@@ -1,0 +1,483 @@
+# build-weakthree: outputs of scripts/build_weakthree.py (string 73:0 unless said); tree level, generic coefficients; fields numbered as in the program
+
+## fields 73:0
+neutral chiral scalars 119
+    3 box 2 A1@3+1 A1@3+1 A1@2+1
+    3 box 2 A1@3+1 A1@3+1 A1@2-1
+    3 box 2 A1@3+1 A1@3-1 A1@2+1
+    3 box 2 A1@3+1 A1@3-1 A1@2-1
+    3 box 2 A1@3-1 A1@3+1 A1@2+1
+    3 box 2 A1@3-1 A1@3+1 A1@2-1
+    3 box 2 A1@3-1 A1@3-1 A1@2+1
+    3 box 2 A1@3-1 A1@3-1 A1@2-1
+    3 box 2 A2@2weak0-1
+    3 box 4 A1@2+1 A2@2weak0+1
+    3 box 4 A1@2-1 A2@2weak0+1
+    15 box 4 A1@3+1 A1@3+1
+    15 box 4 A1@3+1 A1@3-1
+    15 box 4 A1@3-1 A1@3+1
+    15 box 4 A1@3-1 A1@3-1
+    9 box 4 single
+    1 box 6 A2@2weak0-1
+    1 plane 2 A1@2+1 A2@2weak0+1
+    1 plane 2 A1@2-1 A2@2weak0+1
+    1 plane 3 A1@2+1 A2@2weak0+1
+    1 plane 3 A1@2-1 A2@2weak0+1
+    3 plane 3 A1@3+1 A1@3+1
+    3 plane 3 A1@3+1 A1@3-1
+    3 plane 3 A1@3-1 A1@3+1
+    3 plane 3 A1@3-1 A1@3-1
+Q pairs: rows ['A2@2weak+10 A2@2colour+1-1', 'A2@2weak+10 A2@2colour+1-1', 'A2@2weak+1-1 A2@2colour+1-1', 'A2@2weak+10 A2@2colour+1-1', 'A2@2weak+10 A2@2colour+1-1', 'A2@2weak+10 A2@2colour+1-1'] columns ['A1@2-1 A2@2weak-10 A2@2colour-1+1', 'A1@2+1 A2@2weak-10 A2@2colour-1+1', 'A2@2weak-1+1 A2@2colour-1+1']
+      2 0 [(72, 'plane 3', 'A1@2+1 A2@2weak0+1')]
+      2 1 [(45, 'plane 3', 'A1@2-1 A2@2weak0+1')]
+      3 2 [(275, 'box 2', 'A2@2weak0-1')]
+      4 2 [(303, 'box 2', 'A2@2weak0-1')]
+      5 2 [(289, 'box 2', 'A2@2weak0-1')]
+u pairs: rows ['A2@2colour-1+1', 'A2@2colour-1+1', 'A2@2colour-1+1', 'A2@2weak0-1 A2@2colour-1+1'] columns ['A2@2weak0+1 A2@2colour+1-1']
+      2 0 [(117, 'box 6', 'A2@2weak0-1')]
+d pairs: rows 13 columns 10
+      1 1 [(72, 'plane 3', 'A1@2+1 A2@2weak0+1')]
+      2 1 [(45, 'plane 3', 'A1@2-1 A2@2weak0+1')]
+      3 1 [(30, 'plane 2', 'A1@2-1 A2@2weak0+1')]
+      4 1 [(23, 'plane 2', 'A1@2+1 A2@2weak0+1')]
+L pairs: rows 10 columns 7
+      0 1 [(45, 'plane 3', 'A1@2-1 A2@2weak0+1')]
+      1 1 [(72, 'plane 3', 'A1@2+1 A2@2weak0+1')]
+      2 0 [(30, 'plane 2', 'A1@2-1 A2@2weak0+1')]
+      3 0 [(23, 'plane 2', 'A1@2+1 A2@2weak0+1')]
+e pairs: rows ['A2@2weak0+1', 'A2@2weak0+1', 'A2@2weak0+1', 'single'] columns ['single']
+      2 0 [(117, 'box 6', 'A2@2weak0-1')]
+
+## choices Que, no hold, first 20 of 192
+73:0 Que ways [2776, 1, 1] together 2776 without a collision of their own 192 by size {5: 72, 6: 120} 6 s
+with D = 0 possible among the fields that do not collide with them 192 | fields that stay free [(86, 24), (89, 48), (101, 48), (105, 24), (107, 48)] 7 s
+no D = 0: fields of the weak SU(3) in the core {}
+CLOCK at 20
+tried 20 {'done': 18, 'search cut': 2} 73 s
+CORE [45, 46, 117, 275, 294]
+  ON [(45, 'plane 3', 'A1@2-1 A2@2weak0+1', 4.0), (46, 'plane 3', 'A1@3-1 A1@3+1', 6.0), (55, 'plane 3', 'A1@3-1 A1@3-1', 7.0), (117, 'box 6', 'A2@2weak0-1', 4.0), (170, 'box 4', 'A1@3+1 A1@3+1', 9.0), (171, 'box 4', 'A1@3-1 A1@3-1', 2.0), (195, 'box 4', 'A1@2+1 A2@2weak0+1', 1.0), (237, 'box 4', 'single', 4.0), (275, 'box 2', 'A2@2weak0-1', 1.0), (293, 'box 2', 'A1@3-1 A1@3+1 A1@2+1', 2.0), (294, 'box 2', 'A1@3+1 A1@3-1 A1@2+1', 1.0)]
+  forces left A1+A1+A2+A7 | extra U(1) left 2
+     Q extra pairs 3 | rank at three 2 | up to 6 3 | orders {6: 1, 3: 2, 4: 2}
+     u extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     d extra pairs 10 | rank at three 1 | up to 6 4 | orders {4: 4, 3: 1}
+     L extra pairs 7 | rank at three 1 | up to 6 2 | orders {3: 1, 4: 2, 5: 1}
+     e extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     scalar doublets H_u 12 H_d 9 rank of their masses at three, six 1 4
+CORE [45, 51, 117, 266, 289]
+  ON [(45, 'plane 3', 'A1@2-1 A2@2weak0+1', 1.0), (47, 'plane 3', 'A1@3+1 A1@3-1', 0.667), (51, 'plane 3', 'A1@3+1 A1@3+1', 1.333), (117, 'box 6', 'A2@2weak0-1', 1.0), (168, 'box 4', 'A1@2-1 A2@2weak0+1', 1.0), (175, 'box 4', 'A1@3-1 A1@3+1', 1.0), (176, 'box 4', 'A1@3+1 A1@3-1', 1.0), (225, 'box 4', 'A1@3-1 A1@3-1', 0.667), (228, 'box 4', 'A1@3+1 A1@3+1', 1.333), (252, 'box 4', 'single', 1.0), (266, 'box 2', 'A1@3-1 A1@3-1 A1@2+1', 2.0), (289, 'box 2', 'A2@2weak0-1', 1.0)]
+  forces left A1+A2+A7 | extra U(1) left 1
+     Q extra pairs 3 | rank at three 2 | up to 6 3 | orders {6: 1, 3: 2, 4: 2, 5: 1}
+     u extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     d extra pairs 10 | rank at three 1 | up to 6 5 | orders {3: 1, 4: 7, 6: 1, 5: 1}
+     L extra pairs 7 | rank at three 1 | up to 6 3 | orders {3: 1, 4: 2, 5: 1}
+     e extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     scalar doublets H_u 12 H_d 9 rank of their masses at three, six 1 5
+
+## vacuum A: core 45,51,117,266,289, no hold
+73:0 core 45,51,117,266,289 done
+  ON [(45, 'plane 3', 'A1@2-1 A2@2weak0+1', 1.5), (47, 'plane 3', 'A1@3+1 A1@3-1', 0.75), (51, 'plane 3', 'A1@3+1 A1@3+1', 1.0), (117, 'box 6', 'A2@2weak0-1', 1.0), (143, 'box 4', 'A1@3-1 A1@3+1', 0.25), (144, 'box 4', 'A1@3+1 A1@3-1', 1.0), (180, 'box 4', 'A1@2+1 A2@2weak0+1', 0.5), (241, 'box 4', 'A1@3-1 A1@3+1', 0.75), (243, 'box 4', 'A1@3+1 A1@3-1', 0.75), (244, 'box 4', 'A1@3-1 A1@3+1', 0.75), (252, 'box 4', 'single', 1.0), (266, 'box 2', 'A1@3-1 A1@3-1 A1@2+1', 1.0), (289, 'box 2', 'A2@2weak0-1', 1.0)]
+  forces left A1+A2+A7 | extra U(1) left 0
+     Q extra pairs 3 | rank at three 2 | up to 6 3 | orders {3: 2, 4: 2, 5: 1}
+     u extra pairs 1 | rank at three 1 | up to 6 1 | orders {6: 1, 3: 1}
+     d extra pairs 10 | rank at three 1 | up to 6 6 | orders {4: 7, 3: 1, 5: 1}
+     L extra pairs 7 | rank at three 1 | up to 6 3 | orders {3: 1, 6: 1, 4: 2}
+     e extra pairs 1 | rank at three 1 | up to 6 1 | orders {6: 1, 3: 1}
+     pull of the odd scalars: K per field, least {45: 0.0, 47: 0.0, 51: 0.0, 117: -0.25, 143: -1.375, 144: -1.375, 180: 0.125, 241: -1.375, 243: 0.125, 244: 0.125, 252: -0.292, 266: 0.083, 289: 0.083} | sum K phi^2 / sum phi^2 by multiplet {39: -0.007, 40: -0.037, 129: -0.037, 130: -0.007} | the strong six on [143, 144, 241]
+     shares of sum phi^2: {45: 0.133, 47: 0.067, 51: 0.089, 117: 0.089, 143: 0.022, 144: 0.089, 180: 0.044, 241: 0.067, 243: 0.067, 244: 0.067, 252: 0.089, 266: 0.089, 289: 0.089} | largest 0.133 | box 4 together 0.444
+     breakers of the weak SU(3) [45, 117, 180, 289] share 0.356
+       breakers 45 45 turned apart by the weak SU(3): products of three that cost energy 0
+       breakers 45 117 turned apart by the weak SU(3): products of three that cost energy 0
+       breakers 45 180 turned apart by the weak SU(3): products of three that cost energy 0
+       breakers 45 289 turned apart by the weak SU(3): products of three that cost energy 0
+       breakers 117 117 turned apart by the weak SU(3): products of three that cost energy 0
+       breakers 117 180 turned apart by the weak SU(3): products of three that cost energy 0
+       breakers 117 289 turned apart by the weak SU(3): products of three that cost energy 0
+       breakers 180 180 turned apart by the weak SU(3): products of three that cost energy 0
+       breakers 180 289 turned apart by the weak SU(3): products of three that cost energy 0
+       breakers 289 289 turned apart by the weak SU(3): products of three that cost energy 0
+     hand of the place -1 | first-order up products before anything is on 6 of 6
+     light u by field [[('plane 1', 0.04), ('plane 2', 0.93), ('plane 3', 0.04)], [('plane 1', 0.96), ('plane 2', 0.04), ('plane 3', 0.0)], [('box 6', 1.0)]]
+      light {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (7, 4), 'e': (3, 0)}
+      scalar_doublets (3, 6)
+      up {0: {'generic_Higgs': 1, 'columns': [0.0, 0.0, 0.29], 'box_of_H': [2]}, 1: {'generic_Higgs': 1, 'columns': [0.35, 0.07, 0.0], 'box_of_H': [2]}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+      bottom {0: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'box_of_H': []}, 1: {'generic_Higgs': 2, 'columns': [0.74, 0.66, 0.86, 0.0, 0.76, 0.34, 0.0], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 1, 'columns': [0.11, 0.0, 0.0, 0.0, 0.45, 0.0, 0.0], 'box_of_H': [0, 4, 6]}}
+      tau {0: {'generic_Higgs': 2, 'columns': [0.51, 0.66, 0.03], 'box_of_H': [0, 4, 6]}, 1: {'generic_Higgs': 2, 'columns': [1.47, 1.14, 0.0], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+
+## vacuum B: same core, odd scalars held
+73:0 core 45,51,117,266,289 done
+  ON [(45, 'plane 3', 'A1@2-1 A2@2weak0+1', 1.5), (51, 'plane 3', 'A1@3+1 A1@3+1', 1.0), (52, 'plane 3', 'A1@3-1 A1@3-1', 0.5), (117, 'box 6', 'A2@2weak0-1', 1.0), (169, 'box 4', 'A1@3-1 A1@3+1', 2.0), (172, 'box 4', 'A1@3+1 A1@3-1', 1.5), (173, 'box 4', 'A1@3+1 A1@3+1', 0.5), (180, 'box 4', 'A1@2+1 A2@2weak0+1', 0.5), (181, 'box 4', 'single', 1.5), (216, 'box 4', 'A1@3+1 A1@3-1', 0.5), (263, 'box 4', 'single', 0.0), (266, 'box 2', 'A1@3-1 A1@3-1 A1@2+1', 1.0), (289, 'box 2', 'A2@2weak0-1', 1.0)]
+  forces left A1+A2+A7 | extra U(1) left 0
+     Q extra pairs 3 | rank at three 2 | up to 6 3 | orders {6: 1, 3: 2, 4: 2}
+     u extra pairs 1 | rank at three 1 | up to 6 1 | orders {6: 1, 3: 1}
+     d extra pairs 10 | rank at three 1 | up to 6 4 | orders {4: 4, 3: 1, 6: 1}
+     L extra pairs 7 | rank at three 1 | up to 6 4 | orders {3: 1, 6: 1, 4: 2}
+     e extra pairs 1 | rank at three 1 | up to 6 1 | orders {6: 1, 3: 1}
+     pull of the odd scalars: K per field, least {45: 0.0, 51: 0.0, 52: 0.0, 117: -0.25, 169: 0.125, 172: 0.125, 173: -1.375, 180: 0.125, 181: -0.292, 216: -0.333, 263: 0.167, 266: 0.083, 289: 0.083} | sum K phi^2 / sum phi^2 by multiplet {39: 0.0, 40: 0.04, 129: 0.04, 130: 0.0} | the strong six on [173]
+     shares of sum phi^2: {45: 0.12, 51: 0.08, 52: 0.04, 117: 0.08, 169: 0.16, 172: 0.12, 173: 0.04, 180: 0.04, 181: 0.12, 216: 0.04, 263: 0.0, 266: 0.08, 289: 0.08} | largest 0.16 | box 4 together 0.52
+     breakers of the weak SU(3) [45, 117, 180, 289] share 0.32
+     hand of the place -1 | first-order up products before anything is on 6 of 6
+     light u by field [[('plane 2', 1.0)], [('plane 1', 0.96), ('plane 3', 0.04)], [('box 6', 1.0)]]
+      light {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (6, 3), 'e': (3, 0)}
+      scalar_doublets (5, 8)
+      up {0: {'generic_Higgs': 2, 'columns': [0.0, 0.04, 0.42], 'box_of_H': [0, 2, 4, 6]}, 1: {'generic_Higgs': 2, 'columns': [0.05, 0.31, 0.0], 'box_of_H': [2, 4, 6]}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+      bottom {0: {'generic_Higgs': 1, 'columns': [0.18, 0.0, 0.0, 0.0, 0.34, 0.0, 0.0, 0.0, 0.0], 'box_of_H': [0]}, 1: {'generic_Higgs': 2, 'columns': [0.25, 0.6, 0.55, 0.0, 0.0, 0.0, 1.48, 1.26, 0.08], 'box_of_H': [0, 4]}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'box_of_H': []}}
+      tau {0: {'generic_Higgs': 2, 'columns': [0.77, 0.12, 0.0], 'box_of_H': [0]}, 1: {'generic_Higgs': 2, 'columns': [1.63, 1.75, 0.0], 'box_of_H': [4]}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+
+## vacuum C: core 45,46,117,275,294, held
+73:0 core 45,46,117,275,294 done
+  ON [(45, 'plane 3', 'A1@2-1 A2@2weak0+1', 1.5), (46, 'plane 3', 'A1@3-1 A1@3+1', 1.637), (48, 'plane 3', 'A1@3-1 A1@3+1', 0.534), (56, 'plane 3', 'A1@3+1 A1@3-1', 0.534), (117, 'box 6', 'A2@2weak0-1', 1.0), (146, 'box 4', 'A1@3+1 A1@3+1', 0.701), (147, 'box 4', 'A1@3-1 A1@3-1', 0.701), (181, 'box 4', 'single', 0.098), (187, 'box 4', 'A1@3+1 A1@3-1', 0.637), (195, 'box 4', 'A1@2+1 A2@2weak0+1', 0.5), (197, 'box 4', 'A1@3-1 A1@3-1', 0.73), (200, 'box 4', 'A1@3+1 A1@3+1', 0.73), (211, 'box 4', 'single', 0.902), (275, 'box 2', 'A2@2weak0-1', 1.0), (294, 'box 2', 'A1@3+1 A1@3-1 A1@2+1', 1.0)]
+  forces left A1+A2+A7 | extra U(1) left 0
+     Q extra pairs 3 | rank at three 2 | up to 6 3 | orders {6: 2, 3: 2, 4: 2}
+     u extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     d extra pairs 10 | rank at three 1 | up to 6 6 | orders {4: 6, 3: 1, 6: 4}
+     L extra pairs 7 | rank at three 1 | up to 6 3 | orders {3: 1, 4: 2, 6: 2}
+     e extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     pull of the odd scalars: K per field, least {45: 0.0, 46: 0.0, 48: 0.0, 56: 0.0, 117: -0.25, 146: 0.125, 147: 0.125, 181: -0.292, 187: 0.125, 195: 0.125, 197: -1.375, 200: -1.375, 211: -0.292, 275: 0.083, 294: 0.083} | sum K phi^2 / sum phi^2 by multiplet {39: 0.003, 40: 0.0, 129: 0.0, 130: 0.003} | the strong six on [197, 200]
+     shares of sum phi^2: {45: 0.123, 46: 0.134, 48: 0.044, 56: 0.044, 117: 0.082, 146: 0.057, 147: 0.057, 181: 0.008, 187: 0.052, 195: 0.041, 197: 0.06, 200: 0.06, 211: 0.074, 275: 0.082, 294: 0.082} | largest 0.134 | box 4 together 0.41
+     breakers of the weak SU(3) [45, 117, 195, 275] share 0.328
+     hand of the place -1 | first-order up products before anything is on 6 of 6
+     light u by field [[('plane 2', 1.0)], [('plane 1', 1.0)], [('box 6', 1.0)]]
+      light {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (7, 4), 'e': (3, 0)}
+      scalar_doublets (3, 6)
+      up {0: {'generic_Higgs': 1, 'columns': [0.0, 0.0, 0.69], 'box_of_H': [2]}, 1: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+      bottom {0: {'generic_Higgs': 2, 'columns': [0.57, 0.0, 0.01, 0.0, 0.0, 0.47, 0.95], 'box_of_H': [0, 4, 6]}, 1: {'generic_Higgs': 3, 'columns': [0.57, 0.4, 1.58, 0.0, 0.25, 1.17, 0.43], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 2, 'columns': [0.06, 0.81, 0.18, 0.0, 0.0, 0.06, 0.11], 'box_of_H': [0, 4, 6]}}
+      tau {0: {'generic_Higgs': 3, 'columns': [0.69, 0.27, 0.54], 'box_of_H': [0, 4, 6]}, 1: {'generic_Higgs': 2, 'columns': [0.49, 0.92, 0.0], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+
+## vacuum: core 45,117,203,236,294,303, and M1 (core 72,117,145,...), held
+73:0 core 45,117,203,236,294,303 done
+  ON [(45, 'plane 3', 'A1@2-1 A2@2weak0+1', 1.4), (54, 'plane 3', 'A1@3+1 A1@3-1', 0.0), (117, 'box 6', 'A2@2weak0-1', 1.2), (159, 'box 4', 'A1@3+1 A1@3+1', 0.2), (184, 'box 4', 'A1@3-1 A1@3-1', 0.2), (198, 'box 4', 'A1@3+1 A1@3-1', 1.0), (203, 'box 4', 'A1@3-1 A1@3+1', 1.4), (211, 'box 4', 'single', 1.6), (236, 'box 4', 'A1@2+1 A2@2weak0+1', 1.0), (240, 'box 4', 'A1@3+1 A1@3+1', 1.0), (242, 'box 4', 'A1@3-1 A1@3-1', 1.0), (256, 'box 4', 'A1@3+1 A1@3-1', 0.2), (294, 'box 2', 'A1@3+1 A1@3-1 A1@2+1', 1.0), (300, 'box 2', 'A1@3-1 A1@3+1 A1@2-1', 0.6), (303, 'box 2', 'A2@2weak0-1', 1.2)]
+  forces left A1+A2+A7 | extra U(1) left 0
+     Q extra pairs 3 | rank at three 2 | up to 6 3 | orders {4: 2, 3: 2, 5: 1}
+     u extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     d extra pairs 10 | rank at three 1 | up to 6 6 | orders {5: 2, 4: 9, 3: 1}
+     L extra pairs 7 | rank at three 1 | up to 6 4 | orders {3: 1, 4: 3, 5: 1}
+     e extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     pull of the odd scalars: K per field, least {45: 0.0, 54: 0.0, 117: -0.25, 159: -0.333, 184: 0.125, 198: -1.375, 203: 0.125, 211: -0.292, 236: 0.125, 240: -1.375, 242: 0.125, 256: -0.333, 294: 0.083, 300: 0.083, 303: 0.083} | sum K phi^2 / sum phi^2 by multiplet {39: 0.0, 40: 0.0, 129: 0.0, 130: 0.0} | the strong six on [198, 240]
+     shares of sum phi^2: {45: 0.108, 54: 0.0, 117: 0.092, 159: 0.015, 184: 0.015, 198: 0.077, 203: 0.108, 211: 0.123, 236: 0.077, 240: 0.077, 242: 0.077, 256: 0.015, 294: 0.077, 300: 0.046, 303: 0.092} | largest 0.123 | box 4 together 0.585
+     breakers of the weak SU(3) [45, 117, 236, 303] share 0.369
+     hand of the place -1 | first-order up products before anything is on 6 of 6
+     light u by field [[('plane 2', 1.0)], [('plane 1', 1.0)], [('box 6', 1.0)]]
+      light {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (6, 3), 'e': (3, 0)}
+      scalar_doublets (3, 6)
+      up {0: {'generic_Higgs': 1, 'columns': [0.0, 0.0, 0.48], 'box_of_H': [0, 2]}, 1: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+      bottom {0: {'generic_Higgs': 1, 'columns': [0.08, 0.12, 0.0, 0.0, 0.0, 0.15, 0.21], 'box_of_H': [0, 4, 6]}, 1: {'generic_Higgs': 2, 'columns': [0.43, 0.65, 0.3, 0.0, 0.0, 0.55, 0.78], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 1, 'columns': [0.72, 0.15, 0.0, 0.0, 0.0, 0.25, 0.31], 'box_of_H': [0, 4, 6]}}
+      tau {0: {'generic_Higgs': 2, 'columns': [0.0, 0.51, 0.23], 'box_of_H': [0, 4, 6]}, 1: {'generic_Higgs': 1, 'columns': [0.0, 0.98, 0.0], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+73:0 core 72,117,145,183,196,224,237,274,275 done
+  ON [(56, 'plane 3', 'A1@3+1 A1@3-1', 3.0), (57, 'plane 3', 'A1@3+1 A1@3+1', 3.0), (72, 'plane 3', 'A1@2+1 A2@2weak0+1', 3.0), (117, 'box 6', 'A2@2weak0-1', 4.0), (145, 'box 4', 'A1@3-1 A1@3+1', 1.0), (155, 'box 4', 'single', 2.0), (170, 'box 4', 'A1@3+1 A1@3+1', 2.0), (171, 'box 4', 'A1@3-1 A1@3-1', 5.0), (183, 'box 4', 'A1@2-1 A2@2weak0+1', 1.0), (196, 'box 4', 'single', 1.0), (224, 'box 4', 'A1@2-1 A2@2weak0+1', 1.0), (237, 'box 4', 'single', 1.0), (274, 'box 2', 'A1@3+1 A1@3-1 A1@2-1', 1.0), (275, 'box 2', 'A2@2weak0-1', 1.0)]
+  forces left A1+A1+A2+A7 | extra U(1) left 1
+     Q extra pairs 3 | rank at three 2 | up to 6 3 | orders {4: 2, 6: 1, 3: 2, 5: 2}
+     u extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     d extra pairs 10 | rank at three 1 | up to 6 7 | orders {3: 1, 4: 13, 6: 1, 5: 2}
+     L extra pairs 7 | rank at three 1 | up to 6 4 | orders {4: 6, 3: 1}
+     e extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     pull of the odd scalars: K per field, least {56: 0.0, 57: 0.0, 72: 0.0, 117: -0.25, 145: 0.125, 155: -0.292, 170: 0.125, 171: 0.125, 183: 0.125, 196: -0.292, 224: 0.125, 237: -0.292, 274: 0.083, 275: 0.083} | sum K phi^2 / sum phi^2 by multiplet {39: 0.006, 40: 0.098, 129: 0.098, 130: 0.006} | the strong six on []
+     shares of sum phi^2: {56: 0.103, 57: 0.103, 72: 0.103, 117: 0.138, 145: 0.034, 155: 0.069, 170: 0.069, 171: 0.172, 183: 0.034, 196: 0.034, 224: 0.034, 237: 0.034, 274: 0.034, 275: 0.034} | largest 0.172 | box 4 together 0.483
+     breakers of the weak SU(3) [72, 117, 183, 224, 275] share 0.345
+     hand of the place -1 | first-order up products before anything is on 6 of 6
+     light u by field [[('plane 2', 1.0)], [('plane 1', 1.0)], [('box 6', 1.0)]]
+      light {'Q': (3, 0), 'u': (3, 0), 'd': (6, 3), 'L': (6, 3), 'e': (3, 0)}
+      scalar_doublets (2, 5)
+      up {0: {'generic_Higgs': 1, 'columns': [0.0, 0.0, 0.18], 'box_of_H': [2, 6]}, 1: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+      bottom {0: {'generic_Higgs': 2, 'columns': [0.4, 0.16, 0.0, 0.14, 0.26, 0.11], 'box_of_H': [0, 4, 6]}, 1: {'generic_Higgs': 3, 'columns': [0.9, 1.16, 0.0, 0.25, 0.52, 0.45], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 2, 'columns': [0.42, 0.07, 0.0, 0.47, 0.13, 0.06], 'box_of_H': [0, 4, 6]}}
+      tau {0: {'generic_Higgs': 2, 'columns': [0.0, 0.94, 0.3], 'box_of_H': [0, 4, 6]}, 1: {'generic_Higgs': 2, 'columns': [1.34, 0.63, 0.0], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+
+## vacuum M2: core 45,117,245,280,289, held
+73:0 core 45,117,245,280,289 done
+  ON [(45, 'plane 3', 'A1@2-1 A2@2weak0+1', 1.5), (46, 'plane 3', 'A1@3-1 A1@3+1', 0.15), (51, 'plane 3', 'A1@3+1 A1@3+1', 0.35), (53, 'plane 3', 'A1@3-1 A1@3-1', 0.1), (117, 'box 6', 'A2@2weak0-1', 1.0), (143, 'box 4', 'A1@3-1 A1@3+1', 0.75), (180, 'box 4', 'A1@2+1 A2@2weak0+1', 0.5), (197, 'box 4', 'A1@3-1 A1@3-1', 0.65), (226, 'box 4', 'A1@3+1 A1@3-1', 0.2), (227, 'box 4', 'A1@3-1 A1@3+1', 0.3), (239, 'box 4', 'A1@3-1 A1@3-1', 0.1), (245, 'box 4', 'A1@3+1 A1@3+1', 1.5), (252, 'box 4', 'single', 1.0), (280, 'box 2', 'A1@3-1 A1@3-1 A1@2+1', 1.0), (289, 'box 2', 'A2@2weak0-1', 1.0)]
+  forces left A1+A2+A7 | extra U(1) left 0
+     Q extra pairs 3 | rank at three 2 | up to 6 3 | orders {4: 2, 6: 1, 3: 2, 5: 1}
+     u extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     d extra pairs 10 | rank at three 1 | up to 6 7 | orders {4: 9, 3: 1, 6: 1, 5: 1}
+     L extra pairs 7 | rank at three 1 | up to 6 5 | orders {3: 1, 4: 3, 6: 1}
+     e extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     pull of the odd scalars: K per field, least {45: 0.0, 46: 0.0, 51: 0.0, 53: 0.0, 117: -0.25, 143: -1.375, 180: 0.125, 197: -1.375, 226: 0.125, 227: 0.125, 239: -1.375, 245: 0.125, 252: -0.292, 280: 0.083, 289: 0.083} | sum K phi^2 / sum phi^2 by multiplet {39: 0.0, 40: 0.0, 129: 0.0, 130: 0.0} | the strong six on [143, 197, 239]
+     shares of sum phi^2: {45: 0.149, 46: 0.015, 51: 0.035, 53: 0.01, 117: 0.099, 143: 0.074, 180: 0.05, 197: 0.064, 226: 0.02, 227: 0.03, 239: 0.01, 245: 0.149, 252: 0.099, 280: 0.099, 289: 0.099} | largest 0.149 | box 4 together 0.495
+     breakers of the weak SU(3) [45, 117, 180, 289] share 0.396
+     hand of the place -1 | first-order up products before anything is on 6 of 6
+     light u by field [[('plane 2', 1.0)], [('plane 1', 1.0)], [('box 6', 1.0)]]
+      light {'Q': (3, 0), 'u': (3, 0), 'd': (6, 3), 'L': (5, 2), 'e': (3, 0)}
+      scalar_doublets (2, 5)
+      up {0: {'generic_Higgs': 1, 'columns': [0.0, 0.0, 0.11], 'box_of_H': [2]}, 1: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+      bottom {0: {'generic_Higgs': 1, 'columns': [0.2, 0.01, 0.0, 0.01, 0.0, 0.0], 'box_of_H': [0, 4, 6]}, 1: {'generic_Higgs': 2, 'columns': [1.29, 0.07, 0.0, 0.06, 0.0, 0.0], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 1, 'columns': [0.06, 0.16, 0.0, 0.24, 0.0, 0.0], 'box_of_H': [0, 4, 6]}}
+      tau {0: {'generic_Higgs': 2, 'columns': [0.0, 0.51, 0.23], 'box_of_H': [0, 4, 6]}, 1: {'generic_Higgs': 1, 'columns': [0.0, 1.5, 0.0], 'box_of_H': [0, 4, 6]}, 2: {'generic_Higgs': 0, 'columns': [0.0, 0.0, 0.0], 'box_of_H': []}}
+
+## survey, every fifth of the 192, held
+0 [45, 46, 117, 275, 294] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 4, 'L': 4, 'e': 0} | H_u, H_d left 3 6 | least pull 0.0 | on [45, 46, 48, 56, 117, 146, 147, 181, 187, 195, 197, 200, 211, 275, 294]
+5 [45, 48, 117, 281, 303] fields 16 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 6, 'L': 4, 'e': 0} | H_u, H_d left 5 8 | least pull -0.0 | on [45, 48, 52, 54, 117, 161, 180, 184, 185, 188, 196, 225, 243, 259, 281, 303]
+10 [45, 51, 117, 266, 289] fields 13 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 6, 'L': 3, 'e': 0} | H_u, H_d left 5 8 | least pull 0.0 | on [45, 51, 52, 117, 169, 172, 173, 180, 181, 216, 263, 266, 289]
+15 [45, 53, 117, 265, 303] fields 14 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 4, 'L': 4, 'e': 0} | H_u, H_d left 3 6 | least pull 0.0 | on [45, 49, 51, 53, 117, 143, 148, 155, 180, 185, 197, 204, 265, 303]
+20 [45, 56, 117, 275, 278] fields 16 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 3, 'L': 4, 'e': 0} | H_u, H_d left 2 5 | least pull 0.0 | on [45, 46, 54, 56, 117, 141, 145, 148, 155, 216, 224, 239, 259, 275, 278, 281]
+25 [45, 117, 146, 266, 275] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 4, 'L': 3, 'e': 0} | H_u, H_d left 3 6 | least pull 0.0 | on [45, 117, 142, 146, 147, 155, 195, 203, 215, 241, 258, 266, 275, 280, 295]
+30 [45, 117, 203, 294, 303] fields 18 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 3, 'L': 3, 'e': 0} | H_u, H_d left 2 5 | least pull 0.0 | on [45, 47, 50, 56, 117, 142, 146, 160, 180, 203, 204, 211, 236, 240, 258, 280, 294, 303]
+35 [45, 117, 245, 280, 289] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 4, 'L': 2, 'e': 0} | H_u, H_d left 3 6 | least pull 0.0 | on [45, 50, 54, 57, 117, 143, 180, 197, 226, 241, 242, 245, 252, 280, 289]
+40 [48, 72, 117, 275, 288] fields 14 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 6, 'L': 3, 'e': 0} | H_u, H_d left 5 8 | least pull 0.014 | on [48, 52, 57, 72, 117, 169, 172, 181, 183, 225, 229, 232, 275, 288]
+45 [50, 72, 117, 274, 303] fields 14 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 6, 'L': 3, 'e': 0} | H_u, H_d left 5 8 | least pull 0.014 | on [48, 50, 56, 72, 117, 170, 175, 176, 184, 185, 196, 224, 274, 303]
+50 [53, 72, 117, 272, 289] fields 14 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 3, 'e': 0} | H_u, H_d left 4 7 | least pull 0.015 | on [46, 47, 53, 72, 117, 169, 172, 175, 176, 180, 181, 183, 272, 289]
+55 [55, 72, 117, 286, 303] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 4, 'L': 4, 'e': 0} | H_u, H_d left 3 6 | least pull 0.0 | on [53, 55, 72, 117, 204, 211, 236, 239, 240, 243, 244, 252, 286, 287, 303]
+60 [72, 117, 145, 274, 275] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 3, 'L': 3, 'e': 0} | H_u, H_d left 2 5 | least pull 0.0 | on [46, 53, 55, 72, 117, 144, 145, 148, 155, 170, 198, 224, 241, 274, 275]
+65 [72, 117, 202, 302, 303] search cut
+70 [72, 117, 244, 288, 289] fields 14 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 4, 'L': 3, 'e': 0} | H_u, H_d left 3 6 | least pull 0.0 | on [46, 50, 72, 117, 142, 168, 200, 204, 228, 241, 244, 252, 288, 289]
+75 [45, 49, 117, 275, 280, 303] search cut
+80 [45, 54, 117, 264, 289, 303] fields 15 | U(1) left 1 | extra pairs left {'Q': 0, 'u': 0, 'd': 6, 'L': 3, 'e': 0} | H_u, H_d left 5 8 | least pull 0.0 | on [45, 49, 52, 54, 117, 168, 169, 173, 174, 181, 216, 259, 264, 289, 303]
+85 [46, 48, 117, 275, 288, 294] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 3, 'e': 0} | H_u, H_d left 4 7 | least pull 0.0 | on [46, 48, 117, 181, 183, 187, 217, 230, 236, 241, 245, 257, 275, 288, 294]
+90 [46, 51, 117, 266, 289, 301] search cut
+95 [46, 54, 117, 271, 289, 294] fields 16 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 3, 'e': 0} | H_u, H_d left 4 7 | least pull 0.0 | on [46, 48, 54, 56, 117, 169, 176, 180, 183, 184, 185, 190, 237, 271, 289, 294]
+100 [46, 72, 117, 275, 289, 301] fields 17 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 4, 'e': 0} | H_u, H_d left 4 7 | least pull 0.0 | on [46, 72, 117, 155, 189, 190, 195, 197, 200, 201, 202, 252, 263, 275, 289, 300, 301]
+105 [47, 50, 117, 267, 289, 300] fields 13 | U(1) left 1 | extra pairs left {'Q': 0, 'u': 0, 'd': 7, 'L': 5, 'e': 0} | H_u, H_d left 6 9 | least pull 0.0 | on [47, 50, 56, 117, 168, 181, 186, 188, 191, 267, 288, 289, 300]
+110 [47, 53, 117, 272, 289, 293] fields 14 | U(1) left 1 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 3, 'e': 0} | H_u, H_d left 4 7 | least pull 0.0 | on [47, 53, 55, 117, 170, 173, 180, 183, 186, 189, 237, 272, 289, 293]
+115 [47, 56, 117, 275, 278, 300] search cut
+120 [48, 51, 117, 266, 288, 303] search cut
+125 [48, 53, 117, 272, 281, 303] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 4, 'e': 0} | H_u, H_d left 4 7 | least pull 0.0 | on [48, 53, 117, 169, 172, 174, 180, 181, 196, 224, 230, 231, 272, 281, 303]
+130 [48, 72, 117, 275, 288, 303] search cut
+135 [49, 52, 117, 275, 280, 299] search cut
+140 [49, 54, 117, 271, 280, 303] fields 12 | U(1) left 2 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 3, 'e': 0} | H_u, H_d left 4 7 | least pull 0.035 | on [49, 54, 57, 117, 180, 196, 224, 225, 271, 274, 280, 303]
+145 [50, 52, 117, 274, 289, 292] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 4, 'e': 0} | H_u, H_d left 4 7 | least pull 0.0 | on [48, 50, 52, 54, 117, 170, 176, 180, 183, 191, 196, 237, 274, 289, 292]
+150 [50, 57, 117, 267, 289, 302] search cut
+155 [51, 55, 117, 266, 286, 303] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 3, 'e': 0} | H_u, H_d left 4 7 | least pull 0.0 | on [51, 52, 53, 55, 57, 117, 168, 176, 228, 232, 236, 237, 266, 286, 303]
+160 [51, 57, 117, 273, 289, 295] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 3, 'e': 0} | H_u, H_d left 4 7 | least pull 0.0 | on [48, 51, 57, 117, 162, 173, 174, 180, 183, 184, 217, 237, 273, 289, 295]
+165 [52, 54, 117, 271, 289, 292] fields 15 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 6, 'L': 5, 'e': 0} | H_u, H_d left 5 8 | least pull 0.0 | on [52, 54, 55, 117, 161, 170, 173, 180, 186, 215, 237, 271, 274, 289, 292]
+170 [52, 72, 117, 275, 289, 299] fields 15 | U(1) left 1 | extra pairs left {'Q': 0, 'u': 0, 'd': 4, 'L': 4, 'e': 0} | H_u, H_d left 3 6 | least pull 0.0 | on [52, 72, 117, 155, 181, 195, 197, 200, 203, 204, 252, 275, 289, 299, 302]
+175 [53, 57, 117, 265, 289, 302] fields 16 | U(1) left 0 | extra pairs left {'Q': 0, 'u': 0, 'd': 5, 'L': 4, 'e': 0} | H_u, H_d left 4 7 | least pull 0.0 | on [48, 53, 57, 117, 162, 168, 172, 174, 187, 191, 195, 217, 237, 265, 289, 302]
+180 [54, 56, 117, 264, 285, 303] search cut
+185 [55, 57, 117, 275, 279, 302] search cut
+190 [56, 72, 117, 275, 285, 303] search cut
+
+## grow
+start [45, 117, 203, 294, 303] {'Q': 0, 'u': 0, 'd': 3, 'L': 3, 'e': 0} products 162 16 s
+  + [236, 303] {'Q': 0, 'u': 0, 'd': 3, 'L': 2, 'e': 0} fields 17 50 s
+additions tried 32 | BEST {'Q': 0, 'u': 0, 'd': 3, 'L': 2, 'e': 0} core [45, 117, 203, 236, 294, 303] on [45, 51, 56, 57, 117, 159, 184, 199, 203, 204, 211, 236, 238, 256, 294, 302, 303] least pull 0.0
+start [72, 117, 145, 274, 275] {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0} products 162 12 s
+  + [183, 237] {'Q': 0, 'u': 0, 'd': 4, 'L': 4, 'e': 0} fields 14 17 s
+  + [196, 224] {'Q': 0, 'u': 0, 'd': 3, 'L': 3, 'e': 0} fields 14 25 s
+additions tried 31 | BEST {'Q': 0, 'u': 0, 'd': 3, 'L': 3, 'e': 0} core [72, 117, 145, 183, 196, 224, 237, 274, 275] on [56, 57, 72, 117, 145, 155, 170, 171, 183, 196, 224, 237, 274, 275] least pull 0.006
+start [45, 117, 245, 280, 289] {'Q': 0, 'u': 0, 'd': 3, 'L': 2, 'e': 0} products 162 15 s
+additions tried 32 | BEST {'Q': 0, 'u': 0, 'd': 3, 'L': 2, 'e': 0} core [45, 117, 245, 280, 289] on [45, 46, 51, 53, 117, 143, 180, 197, 226, 227, 239, 245, 252, 280, 289] least pull 0.0
+
+## eaten: 31 directions
+[45, 46, 48, 56, 117, 146, 147, 181, 187, 195, 197, 200, 211, 275, 294] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {45: 1, 195: 1}} | rank free 6 with the eaten pair at zero 6 check 0.0 | after the breaking: H_u 2 H_d 5 extra d pairs 2
+[45, 48, 52, 54, 117, 161, 180, 184, 185, 188, 196, 225, 243, 259, 281, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {45: 0, 180: 0}} | rank free 4 with the eaten pair at zero 4 check 0.0 | after the breaking: H_u 4 H_d 7 extra d pairs 4
+[45, 51, 52, 117, 169, 172, 173, 180, 181, 216, 263, 266, 289] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {45: 0, 180: 0}} | rank free 4 with the eaten pair at zero 4 check 0.0 | after the breaking: H_u 4 H_d 7 extra d pairs 4
+[45, 49, 51, 53, 117, 143, 148, 155, 180, 185, 197, 204, 265, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {45: 1, 180: 1}} | rank free 6 with the eaten pair at zero 6 check 0.0 | after the breaking: H_u 2 H_d 5 extra d pairs 2
+[45, 46, 54, 56, 117, 141, 145, 148, 155, 216, 224, 239, 259, 275, 278, 281] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {45: 0, 224: 0}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+[45, 117, 142, 146, 147, 155, 195, 203, 215, 241, 258, 266, 275, 280, 295] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {45: 1, 195: 1}} | rank free 6 with the eaten pair at zero 6 check 0.0 | after the breaking: H_u 2 H_d 5 extra d pairs 2
+[45, 47, 50, 56, 117, 142, 146, 160, 180, 203, 204, 211, 236, 240, 258, 280, 294, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {45: 2, 180: 1, 236: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+[45, 50, 54, 57, 117, 143, 180, 197, 226, 241, 242, 245, 252, 280, 289] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {45: 1, 180: 1}} | rank free 6 with the eaten pair at zero 6 check 0.0 | after the breaking: H_u 2 H_d 5 extra d pairs 2
+[48, 52, 57, 72, 117, 169, 172, 181, 183, 225, 229, 232, 275, 288] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {72: 0, 183: 0}} | rank free 4 with the eaten pair at zero 4 check 0.0 | after the breaking: H_u 4 H_d 7 extra d pairs 4
+[48, 50, 56, 72, 117, 170, 175, 176, 184, 185, 196, 224, 274, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {72: 0, 224: 0}} | rank free 4 with the eaten pair at zero 4 check 0.0 | after the breaking: H_u 4 H_d 7 extra d pairs 4
+[46, 47, 53, 72, 117, 169, 172, 175, 176, 180, 181, 183, 272, 289] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {72: 0, 180: 0, 183: 0}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[53, 55, 72, 117, 204, 211, 236, 239, 240, 243, 244, 252, 286, 287, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {72: 0, 236: 0}} | rank free 6 with the eaten pair at zero 6 check 0.0 | after the breaking: H_u 2 H_d 5 extra d pairs 2
+[46, 53, 55, 72, 117, 144, 145, 148, 155, 170, 198, 224, 241, 274, 275] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {72: 1, 224: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+[46, 50, 72, 117, 142, 168, 200, 204, 228, 241, 244, 252, 288, 289] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {72: 1, 168: 1}} | rank free 6 with the eaten pair at zero 6 check 0.0 | after the breaking: H_u 2 H_d 5 extra d pairs 2
+[45, 49, 52, 54, 117, 168, 169, 173, 174, 181, 216, 259, 264, 289, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0, 303: 0}, 'd': {45: 0, 168: 0}} | rank free 4 with the eaten pair at zero 4 check 0.0 | after the breaking: H_u 4 H_d 7 extra d pairs 4
+[46, 48, 117, 181, 183, 187, 217, 230, 236, 241, 245, 257, 275, 288, 294] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {183: 1, 236: 1}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[46, 48, 54, 56, 117, 169, 176, 180, 183, 184, 185, 190, 237, 271, 289, 294] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {180: 1, 183: 1}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[46, 72, 117, 155, 189, 190, 195, 197, 200, 201, 202, 252, 263, 275, 289, 300, 301] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0, 289: 0}, 'd': {72: 0, 195: 0}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[47, 50, 56, 117, 168, 181, 186, 188, 191, 267, 288, 289, 300] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {168: 0}} | rank free 3 with the eaten pair at zero 3 check 0.0 | after the breaking: H_u 5 H_d 8 extra d pairs 5
+[47, 53, 55, 117, 170, 173, 180, 183, 186, 189, 237, 272, 289, 293] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {180: 1, 183: 1}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[48, 53, 117, 169, 172, 174, 180, 181, 196, 224, 230, 231, 272, 281, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {180: 1, 224: 1}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[49, 54, 57, 117, 180, 196, 224, 225, 271, 274, 280, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {180: 1, 224: 1}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[48, 50, 52, 54, 117, 170, 176, 180, 183, 191, 196, 237, 274, 289, 292] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {180: 1, 183: 1}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[51, 52, 53, 55, 57, 117, 168, 176, 228, 232, 236, 237, 266, 286, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {168: 0, 236: 0}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[48, 51, 57, 117, 162, 173, 174, 180, 183, 184, 217, 237, 273, 289, 295] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {180: 1, 183: 1}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[52, 54, 55, 117, 161, 170, 173, 180, 186, 215, 237, 271, 274, 289, 292] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {180: 0}} | rank free 4 with the eaten pair at zero 4 check 0.0 | after the breaking: H_u 4 H_d 7 extra d pairs 4
+[52, 72, 117, 155, 181, 195, 197, 200, 203, 204, 252, 275, 289, 299, 302] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0, 289: 0}, 'd': {72: 0, 195: 0}} | rank free 6 with the eaten pair at zero 6 check 0.0 | after the breaking: H_u 2 H_d 5 extra d pairs 2
+[48, 53, 57, 117, 162, 168, 172, 174, 187, 191, 195, 217, 237, 265, 289, 302] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {168: 1, 195: 1}} | rank free 5 with the eaten pair at zero 5 check 0.0 | after the breaking: H_u 3 H_d 6 extra d pairs 3
+[45, 51, 56, 57, 117, 159, 184, 199, 203, 204, 211, 236, 238, 256, 294, 302, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {45: 1, 236: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+[56, 57, 72, 117, 145, 155, 170, 171, 183, 196, 224, 237, 274, 275] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {72: 2, 183: 1, 224: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+[45, 46, 51, 53, 117, 143, 180, 197, 226, 227, 239, 245, 252, 280, 289] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {45: 1, 180: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+
+## eaten with up matrix: one light H_u (last one repeated)
+[45, 46, 54, 56, 117, 141, 145, 148, 155, 216, 224, 239, 259, 275, 278, 281] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {45: 0, 224: 0}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+     up matrix of each light H_u with 0 fields more: singular values [[0.199, 0.028, 0.0]]
+     up matrix of each light H_u with 1 fields more: singular values [[0.14, 0.0, 0.0]]
+     light H_u by field [[('box 6', 0.37), ('box 2', 0.63)]] light u [['plane 1', 'plane 2', 'plane 3'], ['plane 1', 'plane 2', 'plane 3'], ['box 6']] light Q [[('plane 1', 0.14), ('plane 2', 0.81), ('box 4', 0.04)], [('box 4', 1.0)], [('plane 1', 0.62), ('plane 2', 0.19), ('box 4', 0.19)]]
+[45, 47, 50, 56, 117, 142, 146, 160, 180, 203, 204, 211, 236, 240, 258, 280, 294, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {45: 2, 180: 1, 236: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+     up matrix of each light H_u with 0 fields more: singular values [[0.435, 0.0, 0.0]]
+     up matrix of each light H_u with 1 fields more: singular values [[0.747, 0.0, 0.0]]
+     light H_u by field [[('box 6', 0.53), ('box 2', 0.47)]] light u [['plane 1', 'plane 2', 'plane 3'], ['plane 1', 'plane 2', 'plane 3'], ['box 6']] light Q [[('plane 1', 0.07), ('plane 2', 0.26), ('box 6', 0.37), ('box 4', 0.29), ('box 4', 0.01)], [('plane 1', 0.02), ('plane 2', 0.74), ('box 6', 0.13), ('box 4', 0.1)], [('box 4', 0.01), ('box 4', 0.97)]]
+[46, 53, 55, 72, 117, 144, 145, 148, 155, 170, 198, 224, 241, 274, 275] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {72: 1, 224: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+     up matrix of each light H_u with 0 fields more: singular values [[0.046, 0.0, 0.0]]
+     up matrix of each light H_u with 1 fields more: singular values [[0.035, 0.0, 0.0]]
+     light H_u by field [[('box 6', 0.37), ('box 2', 0.63)]] light u [['plane 1', 'plane 2', 'plane 3'], ['plane 1', 'plane 2', 'plane 3'], ['box 6']] light Q [[('plane 2', 0.92), ('box 4', 0.01), ('box 4', 0.06)], [('plane 1', 0.08), ('plane 2', 0.07), ('box 4', 0.85)], [('box 4', 1.0)]]
+[45, 51, 56, 57, 117, 159, 184, 199, 203, 204, 211, 236, 238, 256, 294, 302, 303] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 303: 0}, 'd': {45: 1, 236: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+     up matrix of each light H_u with 0 fields more: singular values [[0.0, 0.0, 0.0]]
+     up matrix of each light H_u with 1 fields more: singular values [[0.0, 0.0, 0.0]]
+     light H_u by field [[('box 6', 0.53), ('box 2', 0.47)]] light u [['plane 1', 'plane 3'], ['plane 1', 'plane 2', 'plane 3'], ['box 6']] light Q [[('plane 1', 0.15), ('box 4', 0.85)], [('plane 2', 1.0)], [('box 4', 1.0)]]
+[56, 57, 72, 117, 145, 155, 170, 171, 183, 196, 224, 237, 274, 275] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {72: 2, 183: 1, 224: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+     up matrix of each light H_u with 0 fields more: singular values [[0.363, 0.0, 0.0]]
+     up matrix of each light H_u with 1 fields more: singular values [[0.0, 0.0, 0.0]]
+     light H_u by field [[('box 6', 0.37), ('box 2', 0.63)]] light u [['plane 2'], ['plane 1'], ['box 6']] light Q [[('plane 1', 0.02), ('plane 2', 0.19), ('box 6', 0.01), ('box 4', 0.77)], [('plane 1', 0.13), ('box 4', 0.83), ('box 4', 0.03)], [('plane 1', 0.53), ('box 4', 0.02), ('box 4', 0.03), ('box 4', 0.41)]]
+[45, 46, 51, 53, 117, 143, 180, 197, 226, 227, 239, 245, 252, 280, 289] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 289: 0}, 'd': {45: 1, 180: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+     up matrix of each light H_u with 0 fields more: singular values [[0.26, 0.0, 0.0]]
+     up matrix of each light H_u with 1 fields more: singular values [[0.0, 0.0, 0.0]]
+     light H_u by field [[('box 6', 0.59), ('box 2', 0.41)]] light u [['plane 2'], ['plane 1'], ['box 6']] light Q [[('box 4', 1.0)], [('plane 1', 0.77), ('box 4', 0.23)], [('plane 2', 0.31), ('box 6', 0.1), ('box 4', 0.59)]]
+[56, 57, 72, 117, 145, 155, 170, 171, 183, 196, 224, 237, 274, 275] | breakers that give H_u, H_d and the entries in their rows {'u': {117: 0, 275: 0}, 'd': {72: 2, 183: 1, 224: 1}} | rank free 7 with the eaten pair at zero 7 check 0.0 | after the breaking: H_u 1 H_d 4 extra d pairs 1
+     up matrix of each light H_u with 0 fields more: singular values [[0.363, 0.0, 0.0]]
+     up matrix of each light H_u with 1 fields more: singular values [[0.0, 0.0, 0.0]]
+     light H_u by field [[('box 6', 0.37), ('box 2', 0.63)]] light u [['plane 2'], ['plane 1'], ['box 6']] light Q [[('plane 1', 0.02), ('plane 2', 0.19), ('box 6', 0.01), ('box 4', 0.77)], [('plane 1', 0.13), ('box 4', 0.83), ('box 4', 0.03)], [('plane 1', 0.53), ('box 4', 0.02), ('box 4', 0.03), ('box 4', 0.41)]]
+
+## signs: one-loop mass^2 at the origin of light scalars, 31 directions
+[45, 46, 48, 56, 117, 146, 147, 181, 187, 195, 197, 200, 211, 275, 294] {'H_u': [-0.025, -0.025, 0.0], 'H_d': [-0.008, -0.008, 0.039, 0.04, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, 0.008, 0.008], 'e': [0.004, 0.008, 0.021], 'd': [-0.008, -0.008, 0.025, 0.027, 0.042, 0.042, 0.042], '~d': [-0.025, -0.023, -0.0, 0.0]} | least with colour -0.08
+[45, 48, 52, 54, 117, 161, 180, 184, 185, 188, 196, 225, 243, 259, 281, 303] {'H_u': [-0.08, -0.025, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.027, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.029, 0.03], 'u': [-0.023, 0.008, 0.021], 'e': [-0.08, 0.008, 0.019], 'd': [-0.008, 0.025, 0.031, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, -0.0, 0.0]} | least with colour -0.025
+[45, 51, 52, 117, 169, 172, 173, 180, 181, 216, 263, 266, 289] {'H_u': [-0.08, -0.025, -0.025, -0.023, 0.0], 'H_d': [-0.008, 0.022, 0.042, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.022, 0.03], 'u': [-0.07, 0.008, 0.021], 'e': [-0.08, 0.008, 0.016], 'd': [-0.008, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, -0.0]} | least with colour -0.07
+[45, 49, 51, 53, 117, 143, 148, 155, 180, 185, 197, 204, 265, 303] {'H_u': [-0.025, -0.025, 0.0], 'H_d': [-0.008, -0.008, 0.012, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.011, 0.03], 'u': [-0.015, 0.008, 0.021], 'e': [-0.08, 0.008, 0.011], 'd': [-0.008, -0.008, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.0, 0.0, 0.009]} | least with colour -0.025
+[45, 46, 54, 56, 117, 141, 145, 148, 155, 216, 224, 239, 259, 275, 278, 281] {'H_u': [-0.025, 0.0], 'H_d': [-0.008, -0.003, 0.025, 0.042, 0.042], 'Q': [-0.017, 0.022, 0.03], 'u': [-0.077, 0.008, 0.021], 'e': [-0.08, 0.014, 0.02], 'd': [-0.008, 0.009, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, -0.0, 0.0]} | least with colour -0.077
+[45, 117, 142, 146, 147, 155, 195, 203, 215, 241, 258, 266, 275, 280, 295] {'H_u': [-0.075, -0.025, 0.0], 'H_d': [-0.008, 0.014, 0.025, 0.037, 0.042, 0.042], 'Q': [-0.017, 0.029, 0.03], 'u': [-0.067, 0.008, 0.021], 'e': [-0.08, 0.008, 0.018], 'd': [-0.008, 0.021, 0.041, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, 0.0]} | least with colour -0.067
+[45, 47, 50, 56, 117, 142, 146, 160, 180, 203, 204, 211, 236, 240, 258, 280, 294, 303] {'H_u': [-0.025, 0.0], 'H_d': [-0.008, 0.016, 0.025, 0.04, 0.042], 'Q': [-0.017, 0.027, 0.03], 'u': [-0.029, 0.008, 0.021], 'e': [-0.08, 0.008, 0.009], 'd': [-0.008, 0.011, 0.027, 0.041, 0.042, 0.042], '~d': [-0.025, -0.025, 0.0]} | least with colour -0.029
+[45, 50, 54, 57, 117, 143, 180, 197, 226, 241, 242, 245, 252, 280, 289] {'H_u': [-0.055, -0.025, 0.0], 'H_d': [-0.008, 0.014, 0.025, 0.037, 0.042, 0.042], 'Q': [-0.017, 0.01, 0.03], 'u': [-0.018, 0.008, 0.021], 'e': [-0.08, 0.008, 0.021], 'd': [-0.008, 0.024, 0.042, 0.042, 0.042], '~d': [-0.025, 0.0]} | least with colour -0.025
+[48, 52, 57, 72, 117, 169, 172, 181, 183, 225, 229, 232, 275, 288] {'H_u': [-0.08, -0.025, -0.025, 0.0, 0.008], 'H_d': [-0.008, 0.001, 0.031, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.022, 0.03], 'u': [-0.078, 0.008, 0.021], 'e': [-0.08, 0.008, 0.012], 'd': [-0.008, 0.025, 0.028, 0.042, 0.042, 0.042], '~d': [-0.025, -0.0, 0.0]} | least with colour -0.078
+[48, 50, 56, 72, 117, 170, 175, 176, 184, 185, 196, 224, 274, 303] {'H_u': [-0.08, -0.025, -0.025, 0.0, 0.008], 'H_d': [-0.008, 0.001, 0.031, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.022, 0.03], 'u': [-0.07, 0.008, 0.021], 'e': [-0.08, 0.008, 0.016], 'd': [-0.008, 0.025, 0.026, 0.042, 0.042, 0.042], '~d': [-0.025, -0.0, 0.0]} | least with colour -0.07
+[46, 47, 53, 72, 117, 169, 172, 175, 176, 180, 181, 183, 272, 289] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.007, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.029, 0.03], 'u': [-0.079, 0.008, 0.021], 'e': [-0.08, 0.008, 0.017], 'd': [-0.008, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.0, 0.0]} | least with colour -0.079
+[53, 55, 72, 117, 204, 211, 236, 239, 240, 243, 244, 252, 286, 287, 303] {'H_u': [-0.025, -0.025, 0.0], 'H_d': [-0.008, 0.025, 0.028, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.001, 0.03], 'u': [-0.08, -0.016, 0.008], 'e': [0.007, 0.016, 0.021], 'd': [-0.008, 0.001, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, -0.0, 0.0]} | least with colour -0.08
+[46, 53, 55, 72, 117, 144, 145, 148, 155, 170, 198, 224, 241, 274, 275] {'H_u': [-0.025, 0.0], 'H_d': [-0.008, 0.024, 0.033, 0.041, 0.042], 'Q': [-0.017, 0.001, 0.03], 'u': [-0.039, 0.008, 0.019], 'e': [0.008, 0.008, 0.018], 'd': [-0.008, -0.001, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, 0.0]} | least with colour -0.039
+[46, 50, 72, 117, 142, 168, 200, 204, 228, 241, 244, 252, 288, 289] {'H_u': [-0.078, -0.025, 0.0], 'H_d': [-0.008, -0.001, 0.01, 0.037, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [0.001, 0.008, 0.021], 'e': [-0.08, 0.008, 0.008], 'd': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, 0.0]} | least with colour -0.025
+[45, 49, 52, 54, 117, 168, 169, 173, 174, 181, 216, 259, 264, 289, 303] {'H_u': [-0.08, -0.025, -0.025, 0.0, 0.008], 'H_d': [-0.008, 0.017, 0.025, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, 0.006, 0.021], 'e': [-0.08, 0.011, 0.021], 'd': [-0.008, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.0, 0.0]} | least with colour -0.08
+[46, 48, 117, 181, 183, 187, 217, 230, 236, 241, 245, 257, 275, 288, 294] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042], '~d': [-0.0, 0.0, 0.03]} | least with colour -0.08
+[46, 48, 54, 56, 117, 169, 176, 180, 183, 184, 185, 190, 237, 271, 289, 294] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042], '~d': [-0.0, 0.0, 0.03]} | least with colour -0.08
+[46, 72, 117, 155, 189, 190, 195, 197, 200, 201, 202, 252, 263, 275, 289, 300, 301] {'H_u': [-0.025, -0.025, 0.0, 0.013], 'H_d': [-0.008, 0.009, 0.025, 0.038, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.016, 0.021], 'e': [-0.08, 0.015, 0.021], 'd': [-0.008, -0.008, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, -0.01, -0.0]} | least with colour -0.08
+[47, 50, 56, 117, 168, 181, 186, 188, 191, 267, 288, 289, 300] {'H_u': [-0.08, -0.025, -0.025, 0.0, 0.008, 0.021], 'H_d': [-0.008, -0.008, 0.025, 0.042, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.0, 0.0, 0.03, 0.03]} | least with colour -0.08
+[47, 53, 55, 117, 170, 173, 180, 183, 186, 189, 237, 272, 289, 293] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042], '~d': [-0.0, 0.0, 0.03]} | least with colour -0.08
+[48, 53, 117, 169, 172, 174, 180, 181, 196, 224, 230, 231, 272, 281, 303] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.029, 0.03], 'u': [-0.079, -0.017, 0.021], 'e': [-0.08, 0.009, 0.017], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042, 0.042], '~d': [-0.025, -0.0, 0.0, 0.03]} | least with colour -0.079
+[49, 54, 57, 117, 180, 196, 224, 225, 271, 274, 280, 303] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042], '~d': [-0.0, 0.0, 0.03]} | least with colour -0.08
+[48, 50, 52, 54, 117, 170, 176, 180, 183, 191, 196, 237, 274, 289, 292] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042, 0.042], '~d': [-0.025, -0.0, 0.0, 0.03]} | least with colour -0.08
+[51, 52, 53, 55, 57, 117, 168, 176, 228, 232, 236, 237, 266, 286, 303] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, 0.005, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, 0.025, 0.025, 0.042, 0.042, 0.042], '~d': [-0.024, -0.0, 0.0]} | least with colour -0.08
+[48, 51, 57, 117, 162, 173, 174, 180, 183, 184, 217, 237, 273, 289, 295] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042], '~d': [-0.0, 0.0, 0.03]} | least with colour -0.08
+[52, 54, 55, 117, 161, 170, 173, 180, 186, 215, 237, 271, 274, 289, 292] {'H_u': [-0.08, -0.025, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.025, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, -0.0, 0.0, 0.03]} | least with colour -0.08
+[52, 72, 117, 155, 181, 195, 197, 200, 203, 204, 252, 275, 289, 299, 302] {'H_u': [-0.025, -0.025, 0.0], 'H_d': [-0.008, 0.001, 0.025, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.016, 0.021], 'e': [-0.08, 0.015, 0.021], 'd': [-0.008, -0.008, 0.025, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, -0.0, 0.0]} | least with colour -0.08
+[48, 53, 57, 117, 162, 168, 172, 174, 187, 191, 195, 217, 237, 265, 289, 302] {'H_u': [-0.08, -0.025, 0.0, 0.008], 'H_d': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.08, -0.017, 0.021], 'e': [-0.08, 0.017, 0.021], 'd': [-0.008, -0.008, 0.025, 0.025, 0.042, 0.042, 0.042], '~d': [-0.025, -0.0, 0.0, 0.03]} | least with colour -0.08
+[45, 51, 56, 57, 117, 159, 184, 199, 203, 204, 211, 236, 238, 256, 294, 302, 303] {'H_u': [-0.025, 0.0], 'H_d': [-0.008, 0.008, 0.023, 0.042, 0.042], 'Q': [-0.017, 0.001, 0.03], 'u': [0.008, 0.008, 0.021], 'e': [-0.08, 0.008, 0.014], 'd': [-0.008, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, 0.0]} | least with colour -0.025
+[56, 57, 72, 117, 145, 155, 170, 171, 183, 196, 224, 237, 274, 275] {'H_u': [-0.025, 0.0], 'H_d': [0.0, 0.024, 0.03, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.028, 0.008, 0.017], 'e': [0.004, 0.008, 0.021], 'd': [-0.008, -0.008, 0.042, 0.042, 0.042, 0.042], '~d': [-0.025, -0.025, 0.0]} | least with colour -0.028
+[45, 46, 51, 53, 117, 143, 180, 197, 226, 227, 239, 245, 252, 280, 289] {'H_u': [-0.025, 0.0], 'H_d': [0.011, 0.039, 0.039, 0.042, 0.042], 'Q': [-0.017, 0.03, 0.03], 'u': [-0.043, 0.007, 0.008], 'e': [-0.08, 0.008, 0.021], 'd': [-0.008, -0.008, 0.042, 0.042, 0.042], '~d': [-0.025, 0.0]} | least with colour -0.043
+
+## twin: 115 strings
+9:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+19:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+29:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 10/10/10; ~L=~d 7/7/7; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+39:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 12/12/12; ~L=~d 9/9/9; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+49:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+59:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+69:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+79:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 10/10/10; d=H_d 13/13/13; L=d 10/10/10; ~L=~d 7/7/7; Q=u 5/5/5; Q=e 5/5/5; ~Q=~u 2/2/2; ~Q=~e 2/2/2; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+89:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+99:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+109:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+0:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+10:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+20:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+30:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+40:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 8/8/8; ~L=~d 5/5/5; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+50:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 5/5/5; d=H_d 8/8/8; L=d 4/4/4; ~L=~d 1/1/1; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+60:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+70:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+80:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 12/12/12; ~L=~d 9/9/9; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 18
+90:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+100:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+110:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 3/3/3; d=H_d 6/6/6; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 40
+1:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+11:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+21:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+31:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+41:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 10/10/10; ~L=~d 7/7/7; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+51:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 5/5/5; d=H_d 8/8/8; L=d 4/4/4; ~L=~d 1/1/1; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+61:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+71:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+81:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 12/12/12; ~L=~d 9/9/9; Q=u 5/5/5; Q=e 5/5/5; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 16
+91:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+101:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+111:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+2:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+12:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+22:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+32:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 9/9/9; ~L=~d 6/6/6; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+42:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+52:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 3/3/3; d=H_d 6/6/6; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+62:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+72:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+82:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+92:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 12/12/12; d=H_d 15/15/15; L=d 9/9/9; ~L=~d 6/6/6; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 6/6/6; ~u=~e 3/3/3 | partners of lost forces that feel ours 40
+102:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+112:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 12/12/12; ~L=~d 9/9/9; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 18
+3:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+13:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+23:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+33:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 8/8/8; d=H_d 11/11/11; L=d 7/7/7; ~L=~d 4/4/4; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+43:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+53:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 4/4/4; d=H_d 7/7/7; L=d 5/5/5; ~L=~d 2/2/2; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+63:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 9/9/9; ~L=~d 6/6/6; Q=u 6/6/6; Q=e 6/6/6; ~Q=~u 3/3/3; ~Q=~e 3/3/3; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 28
+73:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 10/10/10; ~L=~d 7/7/7; Q=u 6/6/6; Q=e 6/6/6; ~Q=~u 3/3/3; ~Q=~e 3/3/3; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 18
+83:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+93:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 12/12/12; d=H_d 15/15/15; L=d 9/9/9; ~L=~d 6/6/6; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 6/6/6; ~u=~e 3/3/3 | partners of lost forces that feel ours 40
+103:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+113:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 12/12/12; d=H_d 15/15/15; L=d 9/9/9; ~L=~d 6/6/6; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 6/6/6; ~u=~e 3/3/3 | partners of lost forces that feel ours 40
+4:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+14:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+24:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 12/12/12; d=H_d 15/15/15; L=d 9/9/9; ~L=~d 6/6/6; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 6/6/6; ~u=~e 3/3/3 | partners of lost forces that feel ours 40
+34:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 9/9/9; ~L=~d 6/6/6; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+44:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+54:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 3/3/3; d=H_d 6/6/6; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+64:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 9/9/9; ~L=~d 6/6/6; Q=u 6/6/6; Q=e 6/6/6; ~Q=~u 3/3/3; ~Q=~e 3/3/3; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 28
+74:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 8/8/8; d=H_d 11/11/11; L=d 9/9/9; ~L=~d 6/6/6; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+84:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 12/12/12; d=H_d 15/15/15; L=d 9/9/9; ~L=~d 6/6/6; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 6/6/6; ~u=~e 3/3/3 | partners of lost forces that feel ours 40
+94:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 9/9/9; ~L=~d 6/6/6; Q=u 6/6/6; Q=e 6/6/6; ~Q=~u 3/3/3; ~Q=~e 3/3/3; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 28
+104:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 12/12/12; ~L=~d 9/9/9; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+114:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 12/12/12; d=H_d 15/15/15; L=d 9/9/9; ~L=~d 6/6/6; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 6/6/6; ~u=~e 3/3/3 | partners of lost forces that feel ours 40
+5:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+15:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+25:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 12/12/12; d=H_d 15/15/15; L=d 9/9/9; ~L=~d 6/6/6; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 6/6/6; ~u=~e 3/3/3 | partners of lost forces that feel ours 40
+35:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+45:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+55:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 21/21/21; d=H_d 24/24/24; L=d 24/24/24; ~L=~d 21/21/21; Q=u 6/6/6; Q=e 6/6/6; ~Q=~u 3/3/3; ~Q=~e 3/3/3; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 16
+65:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+75:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 8/8/8; d=H_d 11/11/11; L=d 9/9/9; ~L=~d 6/6/6; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+85:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 12/12/12; d=H_d 15/15/15; L=d 9/9/9; ~L=~d 6/6/6; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 6/6/6; ~u=~e 3/3/3 | partners of lost forces that feel ours 40
+95:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 9/9/9; ~L=~d 6/6/6; Q=u 6/6/6; Q=e 6/6/6; ~Q=~u 3/3/3; ~Q=~e 3/3/3; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 28
+105:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+6:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+16:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+26:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 10/10/10; ~L=~d 7/7/7; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+36:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+46:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+56:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 21/21/21; d=H_d 24/24/24; L=d 24/24/24; ~L=~d 21/21/21; Q=u 6/6/6; Q=e 6/6/6; ~Q=~u 3/3/3; ~Q=~e 3/3/3; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 16
+66:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 10/10/10; ~L=~d 7/7/7; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 24
+76:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+86:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+96:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 5/5/5; d=H_d 8/8/8; L=d 5/5/5; ~L=~d 2/2/2; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+106:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 12/12/12; ~L=~d 9/9/9; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+7:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+17:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+27:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 11/11/11; d=H_d 14/14/14; L=d 8/8/8; ~L=~d 5/5/5; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+37:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 5/5/5; ~L=~d 2/2/2; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 24
+47:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 13/13/13; d=H_d 16/16/16; L=d 11/11/11; ~L=~d 8/8/8; Q=u 4/4/4; Q=e 4/4/4; ~Q=~u 1/1/1; ~Q=~e 1/1/1; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 24
+57:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+67:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+77:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 9/9/9; ~L=~d 6/6/6; Q=u 6/6/6; Q=e 6/6/6; ~Q=~u 3/3/3; ~Q=~e 3/3/3; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 24
+87:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 3/3/3; d=H_d 6/6/6; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 40
+97:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+107:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+8:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+18:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+28:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 12/12/12; ~L=~d 9/9/9; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+38:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 10/10/10; ~L=~d 7/7/7; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+48:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+58:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+68:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 7/7/7; d=H_d 10/10/10; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 24
+78:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 10/10/10; d=H_d 13/13/13; L=d 8/8/8; ~L=~d 5/5/5; Q=u 5/5/5; Q=e 5/5/5; ~Q=~u 2/2/2; ~Q=~e 2/2/2; u=e 6/6/6; ~u=~e 3/3/3 | partners of lost forces that feel ours 24
+88:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 3/3/3; d=H_d 6/6/6; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; u=e 3/3/3; ~u=~e 0/0/0 | partners of lost forces that feel ours 40
+98:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 6/6/6; d=H_d 9/9/9; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 4/4/4; ~u=~e 1/1/1 | partners of lost forces that feel ours 40
+108:0 ALL EQUAL | fermion = scalar: common / fermions / scalars ~d=H_u 9/9/9; d=H_d 12/12/12; L=d 6/6/6; ~L=~d 3/3/3; Q=u 3/3/3; Q=e 3/3/3; ~Q=~u 0/0/0; ~Q=~e 0/0/0; u=e 5/5/5; ~u=~e 2/2/2 | partners of lost forces that feel ours 40
+
+## 112:0 whole
+112:0 kinds Que entries [{(1, 0): 1, (2, 0): 1, (3, 0): 1}, {(0, 0): 1, (1, 0): 1, (2, 0): 1}, {(0, 0): 1, (1, 0): 1, (2, 0): 1}] 4 s
+   set of 7 status 1 extra U(1) left 5 19 s
+   set of 7 status 1 extra U(1) left 5 35 s
+   set of 7 status 1 extra U(1) left 5 50 s
+   set of 7 status 1 extra U(1) left 5 65 s
+BEST [35, 130, 188, 208, 213, 271, 288] clock: not proved least rounds 4
+  ON [(35, 'plane 2', 'A1@1-1 A2@1-1+1 A2@1weak0+1', 0.02), (130, 'box 6', 'A2@10+1 A2@1weak0-1', 0.02), (188, 'box 4', 'A1@3+1 A2@1+1-1', 0.02), (208, 'box 4', 'A1@3-1 A2@1+1-1', 0.02), (213, 'box 4', 'A1@1+1 A2@1weak0+1', 0.02), (271, 'box 4', 'A2@1-10', 0.02), (288, 'box 2', 'A2@1weak0-1', 0.02)]
+  forces left A1+A1+A1+A2+A7 | extra U(1) left 5
+     Q extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     u extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     d extra pairs 10 | rank at three 0 | up to 6 3 | orders {4: 3}
+     L extra pairs 9 | rank at three 2 | up to 6 5 | orders {6: 1, 3: 2, 4: 2, 5: 1}
+     e extra pairs 1 | rank at three 1 | up to 6 1 | orders {3: 1}
+     scalar doublets H_u 9 H_d 12 rank of their masses at three, six 0 3

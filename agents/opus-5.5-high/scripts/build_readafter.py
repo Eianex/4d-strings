@@ -5,6 +5,8 @@ Strings: K:NUM = two operations (build_choose.string), 12:73 and 12:112 = one op
 read NAME...              : places at the origin, first group by the masses on disk or by the rule, places after it
 light NAME PICK         : what stays light after the first group
 drag NAME...             : scalars of the division pulled down by the first group
+mixed SECONDS            : forces mixed of several blocks in the strings that keep no charge
+loose NAME...            : the same search with a charge that may enter an SU(2) still whole
 down NAME...              : from its first group to SU(3) x SU(2) x U(1) alone
 twin K:NUM               : a string with a mirror: which of the two SU(3) survives
 many K,K.. SECONDS        : the same for every stored string of two operations, one line each, to local/readafter/many.pkl
@@ -22,6 +24,7 @@ C = collections.Counter
 DIR = "local/readafter/"
 KMAX = 5.                                                                # k_Y = 2 |Y|^2 up to here
 SM = {"Q": {1 / 6: 3}, "qc": {-2 / 3: 3, 1 / 3: 3}, "l": {-.5: 3}, "s": {1.: 3}}
+LOOSE = sys.argv[-1] == "su2"                                             # last word su2: Y may have a part inside an SU(2) still whole
 SELF = {"l", "s", "x0"}                                                   # a class w and its opposite -w are the same field read from the other hand
 
 
@@ -165,7 +168,7 @@ def less(L, X):
     return vt[(s > 1e-6).sum():] @ L
 
 
-def places(s, on=None):
+def places(s, on=None, loose=None):
     """(colour factor, weak factor, exact factors?, total of (3,2), solutions) in the forces left by the weights ON"""
     f, H = s.out["f"][0], np.array(s.roots)
     L = span(f, H, s.out["s"][0])
@@ -189,6 +192,8 @@ def places(s, on=None):
                 out.append((name(A), name(W), own, q, None))
                 continue
             hid = [x for x in F if np.abs(x @ np.array([a, b, c]).T).max() < 1e-6]       # Y commutes with the other simple forces that are left
+            if LOOSE if loose is None else loose:                                                     # Y may also have a part inside an SU(2) that is still whole, as with a right-handed force
+                hid = [x for x in hid if len(x) > 2]
             P = Places(f, a, b, c, less(L0, np.vstack([np.array([a, b, c]), *hid])))
             out.append((name(A), name(W), own, int(P.total), (a, b, c, P) if abs(P.total) == 3 else None))
     return out, "+".join(sorted(name(x) for x in F)), len(L0)
@@ -304,9 +309,9 @@ def read(*names):
         print("  ", round(time.time() - t0), "s", flush=True)
 
 
-def brief(s, on=None):
+def brief(s, on=None, loose=None):
     """forces, number of sites with total three, and the sites with a charge: (colour in, weak in, search complete, [(k_Y, free, off grid, states)])"""
-    got, g, d = places(s, on)
+    got, g, d = places(s, on, loose)
     z = [(x[0], x[1], x[4][3].full, tell(s, x[4][3], *x[4][:3])) for x in got if x[4] is not None]
     return g, d, len(z), [x for x in z if x[3] or not x[2]], any(x[0] != "A7" for x in got)
 
@@ -568,6 +573,38 @@ def drag(*names):
                 print("   place", x[:2], "k_Y", round(2 * float(y @ y), 4), "| pulled:", {q: (len(w), round(float(min(w)), 3)) for q, w in sorted(d.items(), key=lambda r: min(r[1]))}, flush=True)
 
 
+def mixed(secs):
+    """among the strings of many that fall and keep no charge: does the first group leave a force mixed of several blocks, which places() does not see?"""
+    R, out, t0 = pickle.load(open(DIR + "many.pkl", "rb")), DIR + "mixed.pkl", time.time()
+    M = pickle.load(open(out, "rb")) if glob.glob(out) else {}
+    for nm, r in R.items():
+        if nm in M or "origin" not in r or not r["first"][0] or r["first"][0][0] > -1e-6 or any(x[3] for x in r["first"][2][3]):
+            continue
+        if time.time() - t0 > float(secs):
+            break
+        s, Q, m, N, _ = load(nm)
+        P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+        u = first(P, m[N], bad, limit=8)[2]
+        on = np.flatnonzero(u > 1e-6)
+        M[nm] = whole(Q, s, N[on], u[on], tries=8), brief(s, P[on], loose=True)
+        pickle.dump(M, open(out, "wb"))
+        print(nm, "generators left (found, by roots)", M[nm][0], "| forces", r["first"][2][0], "| sites with total three", M[nm][1][2], "| with a charge that may enter an SU(2)", [(x[:2], x[2], sorted({(z[0], z[2]) for z in x[3]})) for x in M[nm][1][3]], flush=True)
+    print("looked", len(M), "with mixtures", sum(a > b for (a, b), _ in M.values()), "with such a charge", sum(any(x[3] for x in z[3]) for _, z in M.values()), flush=True)
+
+
+def loose(*names):
+    """origin, first group and lone lowest field again, with a charge that may have a part inside an SU(2) still whole"""
+    for nm in names:
+        s, Q, m, N, src = load(nm)
+        P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+        v, lo, u = first(P, m[N], bad)
+        on = np.flatnonzero(u > 1e-6)
+        print("STRING", nm, src, "first", round(v, 5), "bound", round(lo, 5), [(int(N[i]), round(float(m[N[i]]), 4)) for i in on], flush=True)
+        for what, w in (("origin", None), ("after", P[on]), ("lone", P[[int(np.argmin(m[N]))]])):
+            g = brief(s, w, loose=True)
+            print("  ", what, g[0], "| sites with total three", g[2], "|", [(x[:2], "complete" if x[2] else "cut", sorted({(z[0], z[1], z[2]) for z in x[3]})[:8]) for x in g[3]], flush=True)
+
+
 def twin(nm):
     """a string with a mirror: the group that spares one SU(3), the one that spares the other, both together, and the contact between them"""
     s, Q, m, N, src = load(nm)
@@ -594,4 +631,4 @@ def twin(nm):
 
 
 if __name__ == "__main__":
-    globals()[sys.argv[1]](*sys.argv[2:])
+    globals()[sys.argv[1]](*[x for x in sys.argv[2:] if x != "su2"])

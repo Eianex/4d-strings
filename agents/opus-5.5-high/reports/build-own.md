@@ -1,3 +1,5 @@
+> **Nota del 1 de enero de 2027, de build-choose.** El umbral −0,71 es el caso de un (2;8), q = 1/4, de la regla general K < −√(2q). Ver [build-choose](build-choose.md), apartado C.
+
 **Qué se ha construido:** el camino cuesta abajo de la cuerda 9:0 sin elegir nada: los campos neutros, los dobletes de la división y los campos con color, todos sueltos a la vez, con D, F, un lazo y los frenos.
 **Qué cambia:** *el vacío propio de 9:0 no es nuestro mundo.* Los seis campos no se paran en su freno: con φ = 0,24 M_s entra un doblete débil y la energía cae hasta el tamaño de la cuerda, donde la fórmula acaba. 10:0 tiene la misma caída. Sale una prueba barata, de un solo número, para la cuerda siguiente.
 **Nuevo y comprobación:** nuevo, que la energía *clásica* de cuarto orden cae sin fondo con esos dobletes, la regla K < −0,71, la lista de direcciones y el cierre SU(2) débil con SU(2) oculta. Comprobación: la masa media de los seis y el umbral 0,36, que ya dio build-phi4.

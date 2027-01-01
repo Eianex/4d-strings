@@ -90,9 +90,17 @@ class Theta:
 
 class Loop:
     def __init__(self, k, num, mother=False):
-        M = self.M = B.Mother(int(k))
-        _r, d, e, _t, _l = pickle.load(open(B.D + f"good{k}.pkl", "rb"))[int(num)]
-        self.s = B.NoSusy(M, d, *e)
+        self.over = 1
+        if k == "flip":                                                       # flipped SU(5) x SU(8) string number num of build-onesix: no W, so the sums over b and l count it twice
+            from build_choose import flip
+            self.s, _ = flip(num)
+            M, self.over = self.s.M, 2
+            self.s.spectrum = lambda *_a: self.s
+        else:
+            M = B.Mother(int(k))
+            _r, d, e, _t, _l = pickle.load(open(B.D + f"good{k}.pkl", "rb"))[int(num)]
+            self.s = B.NoSusy(M, d, *e)
+        self.M = M
         self.mother = mother
         F8 = frame8()
         s6 = B.E.comp("E6")[1]
@@ -173,7 +181,7 @@ class Loop:
                     for PE, Pr, w in PK:
                         R = R + w * self.e6(rt, g, sR, bR, PE) * self.so8(rt, sv, bv, Pr)
                     out += L * R
-        return out / (12 * nc)
+        return out / (12 * nc * self.over)
 
 
 def eta(t):
@@ -416,7 +424,7 @@ class Blocks:
             sh, be = aa * S.V + b * S.W + c * S.D, k * S.V + l * S.W + m * S.D
             ph = k * (aa / 2 * (S.x @ S.x + S.v @ S.v) - aa * M.V2 / 2 + b * M.z / 2 + c * e1 / 2) + l * (-b * M.W2 / 2 - aa * M.VW + aa * M.z / 2 + c * e2_ / 2) \
                 + m * (c / 2 - c * s.d2 / 2 - aa * s.Vd - b * s.Wd + aa * e1 / 2 + b * e2_ / 2)
-            lef = S.e8(self.lt, sh[:8], be[:8], p[:8]) * S.e8(self.lt, sh[8:16], be[8:16], p[8:16]) * np.exp(2j * PI * ph) / (12 * self.nc)
+            lef = S.e8(self.lt, sh[:8], be[:8], p[:8]) * S.e8(self.lt, sh[8:16], be[8:16], p[8:16]) * np.exp(2j * PI * ph) / (12 * self.nc * S.over)
             for g in range(3):
                 L = lef * S.e6(self.lt, g, sh[16:], be[16:], p[16:])
                 for i, R in enumerate(Rs):

@@ -1,0 +1,717 @@
+# build-choose: outputs of build_choose.py (order, fall, roll, rule, twice) and of build_loop20.py energy; names K:NUM, '=' exact masses, flip:J = S_J
+## rule
+   all 99 | signs right 91 always positive 60 anomalous part alone 70 | cosine 0.957 correlation 0.952 slope 1.068 | spread of exact - rule 0.013 mean 0.0034
+   ordinary 95 | signs right 87 always positive 56 anomalous part alone 70 | cosine 0.949 correlation 0.946 slope 1.056 | spread of exact - rule 0.0132 mean 0.0031
+   division 4 | signs right 4 always positive 4 anomalous part alone 0 | cosine 1.0 correlation -1.0 slope 1.137 | spread of exact - rule 0.0007 mean 0.0106
+   all 85 | signs right 73 always positive 51 anomalous part alone 52 | cosine 0.948 correlation 0.943 slope 1.134 | spread of exact - rule 0.0158 mean 0.0054
+   ordinary 81 | signs right 69 always positive 47 anomalous part alone 52 | cosine 0.939 correlation 0.935 slope 1.135 | spread of exact - rule 0.0162 mean 0.0052
+   division 4 | signs right 4 always positive 4 anomalous part alone 0 | cosine 1.0 correlation -0.17 slope 1.126 | spread of exact - rule 0.0 mean 0.0099
+## ord0
+10:0= A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars 444 764 | multiplets 85 negative 34 | length of the anomalous charge 45.25
+     ordinary breaker colour | multiplets 5 negative 1 below -0.013 1 | least -0.0339 largest 0.0344
+     ordinary colour | multiplets 4 negative 0 below -0.013 0 | least 0.0361 largest 0.0765
+     ordinary colour and weak | multiplets 6 negative 4 below -0.013 2 | least -0.0155 largest 0.0354
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0339 largest 0.0339
+     ordinary neutral | multiplets 58 negative 22 below -0.013 13 | least -0.0699 largest 0.1097
+     ordinary weak | multiplets 7 negative 7 below -0.013 6 | least -0.0481 largest -0.0058
+     division weak | multiplets 4 negative 0 below -0.013 0 | least 0.088 largest 0.088
+     rule against exact: signs right 73 always positive 51 | cosine all 0.948 ordinary 0.939 slope 1.134 spread 0.0158
+     coloured: signs right 13 of 15 always positive 10
+     least mean mass over D = 0 without looking at the products of three -0.0435
+     neutral fields 129 | least mean mass over D = 0 with no product of three in the way -0.0435 with 2 fields [(516, 'neutral', -0.0435, 0.5), (517, 'neutral', -0.0435, 0.5)] {'neutral': 2}
+     the same with fields that carry only electric charge too: 134 fields, least -0.0435 | [(516, 0, -0.0435), (517, 0, -0.0435)]
+     colour | fields 114 without partner at first order 42 of them negative 18 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 26 of them negative 26 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 5 without partner at first order 5 of them negative 1 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 4 multiplets ['weak'] sizes [16, 16, 16, 16]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least -0.0 largest 0.0
+8:0 A1@1+A1@1+A7@2+D3@1+D3@3 | fermions, scalars 512 888 | multiplets 78 negative 25 | length of the anomalous charge 115.01
+     ordinary breaker colour | multiplets 7 negative 0 below -0.013 0 | least 0.0197 largest 0.083
+     ordinary colour | multiplets 5 negative 3 below -0.013 3 | least -0.0704 largest 0.0478
+     ordinary colour and weak | multiplets 9 negative 2 below -0.013 2 | least -0.076 largest 0.076
+     ordinary hidden | multiplets 3 negative 0 below -0.013 0 | least 0.0267 largest 0.0577
+     ordinary neutral | multiplets 45 negative 16 below -0.013 13 | least -0.1041 largest 0.1238
+     ordinary weak | multiplets 5 negative 4 below -0.013 4 | least -0.1041 largest 0.0028
+     division weak | multiplets 4 negative 0 below -0.013 0 | least 0.0668 largest 0.0668
+     least mean mass over D = 0 without looking at the products of three -0.0215
+     neutral fields 125 | least mean mass over D = 0 with no product of three in the way -0.0215 with 10 fields [(130, 'neutral', -0.0056, 0.091), (154, 'neutral', -0.0056, 0.091), (155, 'neutral', -0.0056, 0.091), (156, 'neutral', -0.0056, 0.091), (274, 'neutral', 0.0056, 0.091), (285, 'neutral', -0.0028, 0.091), (371, 'neutral', -0.1041, 0.091), (426, 'neutral', -0.0704, 0.091), (464, 'neutral', -0.0141, 0.182), (478, 'neutral', -0.0141, 0.091)] {'neutral': 10}
+     the same with fields that carry only electric charge too: 132 fields, least -0.0215 | [(129, 0, -0.0056), (159, 0, -0.0056), (160, 0, -0.0056), (161, 0, -0.0056), (277, 0, 0.0056), (285, 0, -0.0028), (386, 0, -0.0704), (454, 0, -0.1041), (464, 0, -0.0141), (478, 0, -0.0141)]
+     colour | fields 126 without partner at first order 72 of them negative 12 | best least mass with free D terms 0.0074 | neutral ones held too None
+     weak without colour | fields 38 without partner at first order 10 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 7 without partner at first order 5 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 4 multiplets ['weak'] sizes [16, 16, 16, 16]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least -0.2439 largest -0.035
+1:9 A1@1+A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A7@2+D3@1 | fermions, scalars 460 628 | multiplets 48 negative 18 | length of the anomalous charge 19.6
+     division breaker colour | multiplets 2 negative 0 below -0.013 0 | least 0.0394 largest 0.0394
+     ordinary colour | multiplets 4 negative 1 below -0.013 0 | least -0.0014 largest 0.0436
+     division colour | multiplets 2 negative 0 below -0.013 0 | least 0.0774 largest 0.0774
+     ordinary electric charge only | multiplets 1 negative 0 below -0.013 0 | least 0.0478 largest 0.0478
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0563 largest 0.0563
+     ordinary neutral | multiplets 23 negative 8 below -0.013 7 | least -0.0929 largest 0.0422
+     division neutral | multiplets 8 negative 8 below -0.013 8 | least -0.083 largest -0.0155
+     ordinary weak | multiplets 3 negative 1 below -0.013 1 | least -0.0211 largest 0.031
+     division weak | multiplets 4 negative 0 below -0.013 0 | least 0.069 largest 0.069
+     least mean mass over D = 0 without looking at the products of three -0.0422
+     neutral fields 56 | least mean mass over D = 0 with no product of three in the way -0.0169 with 4 fields [(112, 'neutral', -0.0366, 0.25), (113, 'neutral', -0.0366, 0.25), (317, 'neutral', 0.0028, 0.25), (324, 'neutral', 0.0028, 0.25)] {'neutral': 4}
+     the same with fields that carry only electric charge too: 56 fields, least -0.0169 | [(112, 0, -0.0366), (113, 0, -0.0366), (317, 0, 0.0028), (324, 0, 0.0028)]
+     colour | fields 42 all with partner
+     weak without colour | fields 12 without partner at first order 12 of them negative 4 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 32 without partner at first order 32 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 8 multiplets ['breaker colour', 'colour', 'weak'] sizes [16, 32, 8, 8, 8, 8, 32, 16]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least -0.25 largest 0.25
+7:6 A1@1+A1@1+A1@1+A7@2+D3@1+D3@3 | fermions, scalars 436 636 | multiplets 48 negative 16 | length of the anomalous charge 48.0
+     ordinary colour | multiplets 7 negative 6 below -0.013 6 | least -0.076 largest 0.038
+     division colour | multiplets 2 negative 0 below -0.013 0 | least 0.0929 largest 0.0929
+     division colour and weak | multiplets 4 negative 0 below -0.013 0 | least 0.0443 largest 0.0443
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.1182 largest 0.1182
+     ordinary neutral | multiplets 22 negative 10 below -0.013 7 | least -0.1098 largest 0.0802
+     division neutral | multiplets 6 negative 0 below -0.013 0 | least 0.0422 largest 0.1098
+     ordinary weak | multiplets 4 negative 0 below -0.013 0 | least 0.0127 largest 0.0802
+     division weak | multiplets 2 negative 0 below -0.013 0 | least 0.0464 largest 0.0464
+     least mean mass over D = 0 without looking at the products of three -0.0591
+     neutral fields 44 | least mean mass over D = 0 with no product of three in the way -0.0591 with 4 fields [(103, 'neutral', -0.0633, 0.25), (114, 'neutral', -0.0633, 0.25), (170, 'neutral', -0.0549, 0.25), (188, 'neutral', -0.0549, 0.25)] {'neutral': 4}
+     the same with fields that carry only electric charge too: 44 fields, least -0.0591 | [(103, 0, -0.0633), (114, 0, -0.0633), (170, 0, -0.0549), (188, 0, -0.0549)]
+     colour | fields 42 without partner at first order 42 of them negative 36 | best least mass with free D terms -0.0549 | neutral ones held too None
+     weak without colour | fields 44 without partner at first order 44 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 0 all with partner
+     division scalars that feel our forces: 8 multiplets ['colour', 'colour and weak', 'weak'] sizes [32, 16, 8, 8, 8, 8, 16, 32]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least -0.3794 largest 0.1319
+19:5 A1@1+A1@1+A7@2+D3@1+D3@3 | fermions, scalars 412 512 | multiplets 56 negative 24 | length of the anomalous charge 48.0
+     division breaker colour | multiplets 2 negative 0 below -0.013 0 | least 0.0239 largest 0.0239
+     ordinary colour | multiplets 7 negative 3 below -0.013 2 | least -0.0591 largest 0.0197
+     division colour and weak | multiplets 2 negative 0 below -0.013 0 | least 0.007 largest 0.007
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0957 largest 0.0957
+     ordinary neutral | multiplets 27 negative 16 below -0.013 14 | least -0.0774 largest 0.0464
+     division neutral | multiplets 8 negative 0 below -0.013 0 | least 0.0169 largest 0.0422
+     ordinary weak | multiplets 9 negative 5 below -0.013 4 | least -0.0211 largest 0.0549
+     least mean mass over D = 0 without looking at the products of three -0.0443
+     neutral fields 62 | least mean mass over D = 0 with no product of three in the way -0.0443 with 4 fields [(34, 'neutral', -0.0211, 0.25), (184, 'neutral', -0.0577, 0.25), (221, 'neutral', -0.0211, 0.25), (228, 'neutral', -0.0774, 0.25)] {'neutral': 4}
+     the same with fields that carry only electric charge too: 62 fields, least -0.0443 | [(34, 0, -0.0211), (184, 0, -0.0577), (221, 0, -0.0211), (228, 0, -0.0774)]
+     colour | fields 42 without partner at first order 42 of them negative 18 | best least mass with free D terms -0.0232 | neutral ones held too None
+     weak without colour | fields 60 without partner at first order 52 of them negative 16 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 0 all with partner
+     division scalars that feel our forces: 4 multiplets ['breaker colour', 'colour and weak'] sizes [8, 8, 8, 8]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least 0.0828 largest 0.1673
+19:6 A1@1+A1@1+A7@2+D3@1+D3@3 | fermions, scalars 402 576 | multiplets 58 negative 29 | length of the anomalous charge 36.37
+     division breaker colour | multiplets 2 negative 2 below -0.013 0 | least -0.0014 largest -0.0014
+     ordinary colour | multiplets 7 negative 2 below -0.013 2 | least -0.0169 largest 0.0577
+     division colour and weak | multiplets 2 negative 0 below -0.013 0 | least 0.0493 largest 0.0493
+     division electric charge only | multiplets 4 negative 0 below -0.013 0 | least 0.0675 largest 0.0675
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0872 largest 0.0872
+     ordinary neutral | multiplets 27 negative 14 below -0.013 10 | least -0.0844 largest 0.0591
+     division neutral | multiplets 8 negative 4 below -0.013 0 | least -0.0084 largest 0.0338
+     ordinary weak | multiplets 7 negative 7 below -0.013 7 | least -0.0633 largest -0.031
+     least mean mass over D = 0 without looking at the products of three -0.0338
+     neutral fields 62 | least mean mass over D = 0 with no product of three in the way -0.0338 with 4 fields [(34, 'neutral', -0.0084, 0.25), (200, 'neutral', -0.0493, 0.25), (237, 'neutral', -0.0084, 0.25), (244, 'neutral', -0.069, 0.25)] {'neutral': 4}
+     the same with fields that carry only electric charge too: 62 fields, least -0.0338 | [(34, 0, -0.0084), (200, 0, -0.0493), (237, 0, -0.0084), (244, 0, -0.069)]
+     colour | fields 42 without partner at first order 42 of them negative 12 | best least mass with free D terms 0.0169 | neutral ones held too None
+     weak without colour | fields 28 without partner at first order 20 of them negative 20 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 0 all with partner
+     division scalars that feel our forces: 4 multiplets ['breaker colour', 'colour and weak'] sizes [8, 8, 8, 8]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least 0.0828 largest 0.1673
+## ord1
+9:0= A1@1+A1@1+A2@3+A7@2+D3@1 | fermions, scalars 444 764 | multiplets 99 negative 39 | length of the anomalous charge 53.47
+     ordinary breaker colour | multiplets 5 negative 1 below -0.013 0 | least -0.0085 largest 0.01
+     ordinary colour | multiplets 7 negative 1 below -0.013 0 | least -0.0057 largest 0.0622
+     ordinary colour and weak | multiplets 7 negative 4 below -0.013 2 | least -0.0198 largest 0.0335
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0335 largest 0.0335
+     ordinary neutral | multiplets 68 negative 26 below -0.013 22 | least -0.1042 largest 0.0819
+     ordinary weak | multiplets 7 negative 7 below -0.013 7 | least -0.0619 largest -0.0142
+     division weak | multiplets 4 negative 0 below -0.013 0 | least 0.088 largest 0.0887
+     rule against exact: signs right 91 always positive 60 | cosine all 0.957 ordinary 0.949 slope 1.068 spread 0.013
+     coloured: signs right 17 of 19 always positive 13
+     least mean mass over D = 0 without looking at the products of three -0.0457
+     neutral fields 129 | least mean mass over D = 0 with no product of three in the way -0.0397 with 4 fields [(228, 'neutral', -0.0367, 0.25), (250, 'neutral', -0.0933, 0.25), (373, 'neutral', -0.014, 0.25), (410, 'neutral', -0.015, 0.25)] {'neutral': 4}
+     the same with fields that carry only electric charge too: 134 fields, least -0.0397 | [(228, 0, -0.0367), (250, 0, -0.0933), (373, 0, -0.014), (410, 0, -0.015)]
+     colour | fields 114 without partner at first order 60 of them negative 6 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 14 of them negative 10 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 5 without partner at first order 3 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 4 multiplets ['weak'] sizes [16, 16, 16, 16]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least -0.494 largest 0.1569
+11:0 A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars 444 764 | multiplets 79 negative 25 | length of the anomalous charge 53.47
+     ordinary breaker colour | multiplets 4 negative 2 below -0.013 2 | least -0.0197 largest 0.045
+     ordinary colour | multiplets 7 negative 3 below -0.013 0 | least -0.0113 largest 0.0591
+     ordinary colour and weak | multiplets 7 negative 4 below -0.013 0 | least -0.0056 largest 0.0253
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0521 largest 0.0521
+     ordinary neutral | multiplets 54 negative 13 below -0.013 5 | least -0.0366 largest 0.0661
+     ordinary weak | multiplets 4 negative 3 below -0.013 0 | least -0.007 largest 0.0028
+     division weak | multiplets 2 negative 0 below -0.013 0 | least 0.107 largest 0.107
+     least mean mass over D = 0 without looking at the products of three -0.0101
+     neutral fields 129 | least mean mass over D = 0 with no product of three in the way -0.0101 with 5 fields [(148, 'breaker colour', -0.0197, 0.2), (220, 'breaker colour', -0.0197, 0.2), (222, 'neutral', -0.0366, 0.2), (319, 'neutral', 0.0084, 0.2), (361, 'neutral', 0.0169, 0.2)] {'breaker colour': 2, 'neutral': 3}
+     the same with fields that carry only electric charge too: 134 fields, least -0.0101 | [(144, 2, -0.0197), (214, -2, -0.0197), (223, 0, -0.0366), (318, 0, 0.0169), (373, 0, 0.0084)]
+     colour | fields 114 without partner at first order 84 of them negative 48 | best least mass with free D terms -0.0169 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 6 of them negative 4 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 5 without partner at first order 5 of them negative 3 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 2 multiplets ['weak'] sizes [32, 32]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least 0.0 largest 0.0
+flip:2= A1@1+A1@3+A1@3+A4@1+A7@2 | fermions, scalars 548 676 | multiplets 90 negative 34 | length of the anomalous charge 55.43
+     ordinary breaker colour and weak | multiplets 4 negative 0 below -0.013 0 | least 0.0295 largest 0.0798
+     ordinary colour and weak | multiplets 18 negative 3 below -0.013 3 | least -0.0541 largest 0.0487
+     ordinary electric charge only | multiplets 7 negative 7 below -0.013 7 | least -0.1779 largest -0.0169
+     division electric charge only | multiplets 4 negative 0 below -0.013 0 | least 0.1047 largest 0.1047
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0441 largest 0.0441
+     ordinary neutral | multiplets 56 negative 24 below -0.013 16 | least -0.0549 largest 0.0831
+     rule against exact: signs right 75 always positive 56 | cosine all 0.961 ordinary 0.953 slope 1.26 spread 0.0183
+     coloured: signs right 21 of 22 always positive 19
+     least mean mass over D = 0 without looking at the products of three -0.041
+     neutral fields 121 | least mean mass over D = 0 with no product of three in the way -0.041 with 2 fields [(427, 'neutral', -0.041, 0.5), (430, 'neutral', -0.041, 0.5)] {'neutral': 2}
+     the same with fields that carry only electric charge too: 128 fields, least -0.113 | [(413, -2, -0.113), (420, 2, -0.113)]
+     colour | fields 108 without partner at first order 45 of them negative 6 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 14 of them negative 4 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 7 without partner at first order 2 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+flip:0 A1@1+A2@3+A4@1+A7@2 | fermions, scalars 536 792 | multiplets 85 negative 26 | length of the anomalous charge 51.02
+     ordinary breaker colour and weak | multiplets 4 negative 1 below -0.013 0 | least -0.0084 largest 0.0535
+     ordinary colour and weak | multiplets 18 negative 3 below -0.013 2 | least -0.0281 largest 0.0478
+     division colour and weak | multiplets 2 negative 0 below -0.013 0 | least 0.0999 largest 0.0999
+     ordinary electric charge only | multiplets 7 negative 7 below -0.013 7 | least -0.1238 largest -0.0155
+     division electric charge only | multiplets 2 negative 0 below -0.013 0 | least 0.0668 largest 0.0668
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0352 largest 0.0352
+     ordinary neutral | multiplets 51 negative 15 below -0.013 8 | least -0.0788 largest 0.0858
+     (search cut)
+     least mean mass over D = 0 without looking at the products of three -0.0514
+     neutral fields 115 | least mean mass over D = 0 with no product of three in the way -0.0169 with 4 fields [(227, 'neutral', -0.0788, 0.25), (238, 'neutral', 0.031, 0.25), (367, 'neutral', -0.0099, 0.25), (408, 'neutral', -0.0099, 0.25)] {'neutral': 4}
+     the same with fields that carry only electric charge too: 122 fields, least -0.0567 | [(161, 0, -0.0704), (223, 0, -0.0056), (234, 0, 0.0056), (425, -2, -0.0647), (514, 2, -0.0985)]
+     colour | fields 108 without partner at first order 45 of them negative 12 | best least mass with free D terms 0.0021 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 18 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 7 without partner at first order 7 of them negative 7 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 2 multiplets ['colour and weak'] sizes [40, 40]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least -0.0512 largest 0.0512
+flip:1 A1@1+A1@3+A1@3+A4@1+A7@2 | fermions, scalars 532 676 | multiplets 78 negative 26 | length of the anomalous charge 49.75
+     ordinary breaker colour and weak | multiplets 6 negative 0 below -0.013 0 | least 0.0028 largest 0.0563
+     ordinary colour and weak | multiplets 16 negative 2 below -0.013 0 | least -0.0084 largest 0.0478
+     ordinary electric charge only | multiplets 5 negative 5 below -0.013 5 | least -0.1492 largest -0.076
+     division electric charge only | multiplets 4 negative 0 below -0.013 0 | least 0.0746 largest 0.0915
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0155 largest 0.0155
+     ordinary neutral | multiplets 46 negative 19 below -0.013 10 | least -0.0985 largest 0.0549
+     least mean mass over D = 0 without looking at the products of three -0.045
+     neutral fields 115 | least mean mass over D = 0 with no product of three in the way -0.045 with 3 fields [(246, 'neutral', -0.0788, 0.333), (256, 'neutral', -0.045, 0.333), (257, 'neutral', -0.0113, 0.333)] {'neutral': 3}
+     the same with fields that carry only electric charge too: 120 fields, least -0.0971 | [(165, -2, -0.1492), (182, 0, -0.0985), (441, 2, -0.0957), (461, 0, -0.045)]
+     colour | fields 120 without partner at first order 51 of them negative 6 | best least mass with free D terms 0.0148 | neutral ones held too None
+     weak without colour | fields 38 without partner at first order 14 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 5 without partner at first order 5 of them negative 5 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+flip:3 A1@1+A2@3+A4@1+A7@2 | fermions, scalars 456 856 | multiplets 86 negative 20 | length of the anomalous charge 54.65
+     ordinary breaker colour and weak | multiplets 7 negative 0 below -0.013 0 | least 0.0113 largest 0.0774
+     ordinary colour and weak | multiplets 15 negative 3 below -0.013 2 | least -0.076 largest 0.076
+     ordinary electric charge only | multiplets 4 negative 2 below -0.013 2 | least -0.1942 largest 0.0591
+     division electric charge only | multiplets 8 negative 0 below -0.013 0 | least 0.0964 largest 0.1126
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0267 largest 0.0267
+     ordinary neutral | multiplets 51 negative 15 below -0.013 6 | least -0.0521 largest 0.0661
+     least mean mass over D = 0 without looking at the products of three -0.0063
+     neutral fields 141 | least mean mass over D = 0 with no product of three in the way -0.0063 with 4 fields [(189, 'neutral', -0.0113, 0.25), (251, 'neutral', -0.045, 0.25), (407, 'neutral', 0.0281, 0.25), (580, 'neutral', 0.0028, 0.25)] {'neutral': 4}
+     the same with fields that carry only electric charge too: 146 fields, least -0.0675 | [(540, -2, 0.0591), (545, 2, -0.1942)]
+     colour | fields 120 without partner at first order 93 of them negative 9 | best least mass with free D terms -0.0394 | neutral ones held too None
+     weak without colour | fields 38 without partner at first order 14 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 5 without partner at first order 1 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+## ord2
+flip:4 A1@1+A4@1+A7@2+D3@3 | fermions, scalars 484 724 | multiplets 60 negative 21 | length of the anomalous charge 53.47
+     ordinary breaker colour and weak | multiplets 5 negative 0 below -0.013 0 | least 0.0056 largest 0.0422
+     ordinary colour and weak | multiplets 17 negative 7 below -0.013 3 | least -0.0478 largest 0.031
+     ordinary electric charge only | multiplets 6 negative 6 below -0.013 6 | least -0.0675 largest -0.0478
+     division electric charge only | multiplets 6 negative 0 below -0.013 0 | least 0.0436 largest 0.0654
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0493 largest 0.0493
+     ordinary neutral | multiplets 25 negative 8 below -0.013 4 | least -0.1013 largest 0.0591
+     least mean mass over D = 0 without looking at the products of three -0.0185
+     neutral fields 113 | least mean mass over D = 0 with no product of three in the way -0.0185 with 11 fields [(232, 'neutral', -0.0422, 0.048), (233, 'neutral', -0.0422, 0.048), (234, 'neutral', -0.0422, 0.048), (248, 'neutral', -0.0422, 0.048), (318, 'neutral', -0.0788, 0.048), (322, 'neutral', 0.0141, 0.19), (325, 'neutral', 0.0141, 0.19), (326, 'neutral', -0.0028, 0.095), (375, 'neutral', -0.1013, 0.095), (494, 'neutral', -0.0113, 0.143), (495, 'neutral', -0.0113, 0.048)] {'neutral': 11}
+     the same with fields that carry only electric charge too: 120 fields, least -0.0675 | [(477, -2, -0.0675), (482, 2, -0.0675)]
+     colour | fields 108 without partner at first order 78 of them negative 12 | best least mass with free D terms 0.0063 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 18 of them negative 4 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 7 without partner at first order 2 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+flip:5 A2@3+A4@1+A7@2 | fermions, scalars 468 836 | multiplets 114 negative 40 | length of the anomalous charge 53.47
+     ordinary breaker colour and weak | multiplets 5 negative 2 below -0.013 0 | least -0.0028 largest 0.0788
+     ordinary colour and weak | multiplets 21 negative 8 below -0.013 6 | least -0.0535 largest 0.0591
+     ordinary electric charge only | multiplets 7 negative 5 below -0.013 5 | least -0.0872 largest 0.0816
+     division electric charge only | multiplets 12 negative 0 below -0.013 0 | least 0.0563 largest 0.0943
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0436 largest 0.0436
+     ordinary neutral | multiplets 68 negative 25 below -0.013 16 | least -0.0774 largest 0.0816
+     (search cut)
+     least mean mass over D = 0 without looking at the products of three -0.0197
+     neutral fields 137 | least mean mass over D = 0 with no product of three in the way -0.0132 with 7 fields [(169, 'neutral', 0.0183, 0.125), (222, 'neutral', -0.0197, 0.25), (233, 'neutral', -0.0422, 0.125), (376, 'neutral', 0.0169, 0.125), (402, 'neutral', -0.0, 0.125), (418, 'neutral', -0.0169, 0.125), (487, 'neutral', -0.0422, 0.125)] {'neutral': 7}
+     the same with fields that carry only electric charge too: 144 fields, least -0.0675 | [(478, -2, -0.0675), (486, 2, -0.0675)]
+     colour | fields 108 without partner at first order 75 of them negative 33 | best least mass with free D terms 0.0021 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 10 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 7 without partner at first order 2 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+flip:6 A1@3+A1@3+A4@1+A7@2 | fermions, scalars 480 816 | multiplets 115 negative 35 | length of the anomalous charge 54.65
+     ordinary breaker colour and weak | multiplets 3 negative 0 below -0.013 0 | least 0.0197 largest 0.0647
+     ordinary colour and weak | multiplets 23 negative 4 below -0.013 2 | least -0.0816 largest 0.076
+     ordinary electric charge only | multiplets 9 negative 7 below -0.013 7 | least -0.1942 largest 0.0872
+     division electric charge only | multiplets 8 negative 0 below -0.013 0 | least 0.0936 largest 0.1281
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0493 largest 0.0493
+     ordinary neutral | multiplets 71 negative 24 below -0.013 14 | least -0.045 largest 0.0872
+     least mean mass over D = 0 without looking at the products of three -0.0179
+     neutral fields 133 | least mean mass over D = 0 with no product of three in the way -0.0179 with 4 fields [(219, 'neutral', -0.045, 0.25), (227, 'neutral', -0.0394, 0.25), (334, 'neutral', -0.0056, 0.25), (404, 'neutral', 0.0183, 0.25)] {'neutral': 4}
+     the same with fields that carry only electric charge too: 142 fields, least -0.0728 | [(179, -2, -0.1534), (219, 0, -0.045), (334, 0, -0.0056), (507, 2, -0.0872)]
+     colour | fields 96 without partner at first order 63 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 46 without partner at first order 14 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 9 without partner at first order 4 of them negative 4 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+flip:7 A2@3+A4@1+A7@2 | fermions, scalars 548 676 | multiplets 106 negative 47 | length of the anomalous charge 47.55
+     ordinary breaker colour and weak | multiplets 5 negative 1 below -0.013 1 | least -0.0141 largest 0.0422
+     ordinary colour and weak | multiplets 21 negative 10 below -0.013 4 | least -0.0253 largest 0.0422
+     ordinary electric charge only | multiplets 7 negative 6 below -0.013 3 | least -0.1323 largest 0.0084
+     division electric charge only | multiplets 4 negative 0 below -0.013 0 | least 0.0394 largest 0.0443
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0155 largest 0.0155
+     ordinary neutral | multiplets 68 negative 30 below -0.013 23 | least -0.0985 largest 0.0675
+     least mean mass over D = 0 without looking at the products of three -0.0415
+     neutral fields 121 | least mean mass over D = 0 with no product of three in the way -0.0367 with 9 fields [(161, 'neutral', -0.0985, 0.211), (185, 'neutral', 0.0197, 0.053), (187, 'neutral', -0.0352, 0.105), (295, 'neutral', 0.0056, 0.053), (298, 'neutral', 0.0056, 0.105), (299, 'neutral', 0.0056, 0.053), (325, 'neutral', -0.0127, 0.053), (391, 'neutral', -0.0338, 0.211), (398, 'neutral', -0.0422, 0.158)] {'neutral': 9}
+     the same with fields that carry only electric charge too: 128 fields, least -0.0675 | [(446, -2, -0.0675), (454, 2, -0.0675)]
+     colour | fields 108 without partner at first order 66 of them negative 24 | best least mass with free D terms -0.0063 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 14 of them negative 6 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 7 without partner at first order 2 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+flip:8 A2@3+A4@1+A7@2 | fermions, scalars 532 676 | multiplets 104 negative 43 | length of the anomalous charge 49.75
+     ordinary breaker colour and weak | multiplets 7 negative 0 below -0.013 0 | least 0.0169 largest 0.0591
+     ordinary colour and weak | multiplets 19 negative 5 below -0.013 3 | least -0.0197 largest 0.0422
+     ordinary electric charge only | multiplets 5 negative 5 below -0.013 5 | least -0.1548 largest -0.0732
+     division electric charge only | multiplets 4 negative 0 below -0.013 0 | least 0.0443 largest 0.0788
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0267 largest 0.0267
+     ordinary neutral | multiplets 68 negative 33 below -0.013 23 | least -0.0872 largest 0.0732
+     least mean mass over D = 0 without looking at the products of three -0.0619
+     neutral fields 115 | least mean mass over D = 0 with no product of three in the way -0.0489 with 5 fields [(161, 'neutral', -0.0872, 0.286), (187, 'neutral', -0.0324, 0.143), (226, 'neutral', -0.076, 0.286), (358, 'neutral', 0.0084, 0.143), (390, 'neutral', 0.0084, 0.143)] {'neutral': 5}
+     the same with fields that carry only electric charge too: 120 fields, least -0.0725 | [(146, -2, -0.1548), (161, 0, -0.0872), (216, 2, -0.121), (226, 0, -0.076), (317, 0, -0.0042), (320, 0, 0.0084)]
+     colour | fields 120 without partner at first order 48 of them negative 6 | best least mass with free D terms 0.0084 | neutral ones held too None
+     weak without colour | fields 38 without partner at first order 14 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 5 without partner at first order 5 of them negative 5 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+## ord3
+flip:9 A4@1+A7@2+D3@3 | fermions, scalars 608 896 | multiplets 83 negative 28 | length of the anomalous charge 51.02
+     ordinary breaker colour and weak | multiplets 9 negative 2 below -0.013 0 | least -0.0113 largest 0.0872
+     ordinary colour and weak | multiplets 17 negative 5 below -0.013 5 | least -0.0225 largest 0.0704
+     division colour and weak | multiplets 2 negative 0 below -0.013 0 | least 0.0894 largest 0.0894
+     ordinary electric charge only | multiplets 3 negative 3 below -0.013 3 | least -0.2336 largest -0.0535
+     division electric charge only | multiplets 10 negative 0 below -0.013 0 | least 0.0556 largest 0.107
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0408 largest 0.0408
+     ordinary neutral | multiplets 41 negative 18 below -0.013 18 | least -0.1464 largest 0.1182
+     least mean mass over D = 0 without looking at the products of three -0.0872
+     neutral fields 91 | least mean mass over D = 0 with no product of three in the way -0.0325 with 11 fields [(102, 'neutral', -0.0141, 0.051), (155, 'neutral', -0.0225, 0.026), (159, 'neutral', -0.0141, 0.051), (160, 'neutral', -0.0141, 0.051), (161, 'neutral', -0.0141, 0.051), (171, 'neutral', -0.0394, 0.154), (208, 'neutral', 0.0141, 0.077), (212, 'neutral', -0.045, 0.154), (228, 'neutral', 0.0535, 0.154), (385, 'neutral', -0.1464, 0.154), (467, 'neutral', -0.0366, 0.077)] {'neutral': 11}
+     the same with fields that carry only electric charge too: 94 fields, least -0.0325 | [(102, 0, -0.0141), (155, 0, -0.0225), (159, 0, -0.0141), (160, 0, -0.0141), (161, 0, -0.0141), (171, 0, -0.0394), (208, 0, 0.0141), (212, 0, -0.045), (228, 0, 0.0535), (385, 0, -0.1464), (467, 0, -0.0366)]
+     colour | fields 132 without partner at first order 60 of them negative 6 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 34 without partner at first order 10 of them negative 0 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 3 without partner at first order 3 of them negative 3 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 2 multiplets ['colour and weak'] sizes [40, 40]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least -0.0769 largest 0.0
+flip:10 A1@1+A4@1+A7@2+D3@3 | fermions, scalars 452 756 | multiplets 78 negative 20 | length of the anomalous charge 56.57
+     ordinary breaker colour and weak | multiplets 7 negative 0 below -0.013 0 | least 0.0028 largest 0.0591
+     ordinary colour and weak | multiplets 15 negative 7 below -0.013 3 | least -0.0478 largest 0.0478
+     ordinary electric charge only | multiplets 4 negative 4 below -0.013 4 | least -0.0619 largest -0.0141
+     division electric charge only | multiplets 4 negative 0 below -0.013 0 | least 0.0443 largest 0.0697
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0408 largest 0.0408
+     ordinary neutral | multiplets 47 negative 9 below -0.013 5 | least -0.1098 largest 0.0901
+     least mean mass over D = 0 without looking at the products of three -0.0104
+     neutral fields 155 | least mean mass over D = 0 with no product of three in the way -0.0094 with 11 fields [(134, 'neutral', 0.0028, 0.056), (135, 'neutral', 0.0028, 0.056), (136, 'neutral', 0.0028, 0.056), (137, 'neutral', 0.0028, 0.056), (185, 'neutral', 0.0788, 0.056), (211, 'neutral', -0.0084, 0.111), (213, 'neutral', 0.0844, 0.111), (293, 'neutral', 0.0267, 0.111), (323, 'neutral', -0.1098, 0.222), (357, 'neutral', 0.0084, 0.111), (487, 'neutral', -0.0422, 0.056)] {'neutral': 11}
+     the same with fields that carry only electric charge too: 160 fields, least -0.0253 | [(146, -2, -0.0141), (221, 0, 0.0844), (323, 0, -0.1098), (504, 2, -0.0619)]
+     colour | fields 120 without partner at first order 48 of them negative 18 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 38 without partner at first order 26 of them negative 16 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 5 without partner at first order 2 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+flip:11 A1@1+A4@1+A7@2+D3@3 | fermions, scalars 500 692 | multiplets 70 negative 28 | length of the anomalous charge 60.93
+     ordinary breaker colour and weak | multiplets 5 negative 1 below -0.013 0 | least -0.0056 largest 0.0619
+     ordinary colour and weak | multiplets 17 negative 9 below -0.013 6 | least -0.0535 largest 0.0422
+     ordinary electric charge only | multiplets 6 negative 5 below -0.013 5 | least -0.0675 largest 0.031
+     division electric charge only | multiplets 4 negative 0 below -0.013 0 | least 0.0485 largest 0.0528
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0436 largest 0.0436
+     ordinary neutral | multiplets 37 negative 13 below -0.013 8 | least -0.152 largest 0.0788
+     least mean mass over D = 0 without looking at the products of three -0.0307
+     neutral fields 129 | least mean mass over D = 0 with no product of three in the way -0.0306 with 7 fields [(135, 'neutral', -0.0197, 0.125), (137, 'neutral', -0.0197, 0.125), (272, 'neutral', 0.0239, 0.125), (274, 'neutral', 0.0239, 0.125), (320, 'neutral', -0.152, 0.25), (387, 'neutral', 0.0253, 0.125), (389, 'neutral', 0.0253, 0.125)] {'neutral': 7}
+     the same with fields that carry only electric charge too: 136 fields, least -0.0675 | [(437, -2, -0.0675), (442, 2, -0.0675)]
+     colour | fields 108 without partner at first order 93 of them negative 30 | best least mass with free D terms -0.0174 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 26 of them negative 8 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 7 without partner at first order 2 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+flip:12 A1@1+A1@3+A1@3+A4@1+A7@2 | fermions, scalars 468 836 | multiplets 108 negative 43 | length of the anomalous charge 45.25
+     ordinary breaker colour and weak | multiplets 4 negative 0 below -0.013 0 | least 0.0366 largest 0.0535
+     ordinary colour and weak | multiplets 18 negative 5 below -0.013 4 | least -0.0478 largest 0.0591
+     ordinary electric charge only | multiplets 7 negative 5 below -0.013 5 | least -0.0675 largest 0.0084
+     division electric charge only | multiplets 10 negative 0 below -0.013 0 | least 0.0408 largest 0.0816
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0155 largest 0.0155
+     ordinary neutral | multiplets 68 negative 33 below -0.013 21 | least -0.0619 largest 0.0901
+     least mean mass over D = 0 without looking at the products of three -0.0366
+     neutral fields 137 | least mean mass over D = 0 with no product of three in the way -0.0366 with 5 fields [(246, 'neutral', -0.0253, 0.167), (253, 'neutral', -0.0422, 0.167), (371, 'neutral', -0.0619, 0.333), (533, 'neutral', -0.0169, 0.167), (535, 'neutral', -0.0113, 0.167)] {'neutral': 5}
+     the same with fields that carry only electric charge too: 144 fields, least -0.0675 | [(517, -2, -0.0675), (524, 2, -0.0675)]
+     colour | fields 108 without partner at first order 39 of them negative 6 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 26 of them negative 4 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 7 without partner at first order 2 of them negative 2 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+## exact_11
+11:0= A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars 444 764 | multiplets 79 negative 29 | length of the anomalous charge 53.47
+     ordinary breaker colour | multiplets 4 negative 2 below -0.013 2 | least -0.0441 largest 0.0345
+     ordinary colour | multiplets 7 negative 3 below -0.013 1 | least -0.032 largest 0.0623
+     ordinary colour and weak | multiplets 7 negative 5 below -0.013 0 | least -0.0078 largest 0.0335
+     ordinary hidden | multiplets 1 negative 0 below -0.013 0 | least 0.0459 largest 0.0459
+     ordinary neutral | multiplets 54 negative 15 below -0.013 4 | least -0.0749 largest 0.0847
+     ordinary weak | multiplets 4 negative 4 below -0.013 3 | least -0.0193 largest -0.0058
+     division weak | multiplets 2 negative 0 below -0.013 0 | least 0.1206 largest 0.1206
+     rule against exact: signs right 71 always positive 50 | cosine all 0.947 ordinary 0.935 slope 1.113 spread 0.015
+     coloured: signs right 17 of 18 always positive 8
+     least mean mass over D = 0 without looking at the products of three -0.0278
+     neutral fields 129 | least mean mass over D = 0 with no product of three in the way -0.0278 with 5 fields [(148, 'breaker colour', -0.0441, 0.2), (220, 'breaker colour', -0.0339, 0.2), (222, 'neutral', -0.0749, 0.2), (319, 'neutral', 0.0009, 0.2), (361, 'neutral', 0.013, 0.2)] {'breaker colour': 2, 'neutral': 3}
+     the same with fields that carry only electric charge too: 134 fields, least -0.0278 | [(145, 2, -0.0441), (214, -2, -0.0339), (222, 0, -0.0749), (319, 0, 0.0009), (361, 0, 0.013)]
+     colour | fields 114 without partner at first order 84 of them negative 48 | best least mass with free D terms -0.0401 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 6 of them negative 6 | best least mass with free D terms 1.0 | neutral ones held too None
+     electric charge only | fields 5 without partner at first order 5 of them negative 3 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 2 multiplets ['weak'] sizes [32, 32]
+     pairs of them that two fields of the direction can mix: 0
+     their tree mass along that direction, diagonal part: least 0.0 largest 0.0
+## exact_flip2
+flip:2= A1@1+A1@3+A1@3+A4@1+A7@2 | fermions, scalars 548 676 | multiplets 90 negative 34 | length of the anomalous charge 55.43
+     ordinary breaker colour and weak | multiplets 4 negative 0 below -0.013 0 | least 0.0295 largest 0.0798
+     ordinary colour and weak | multiplets 18 negative 3 below -0.013 3 | least -0.0541 largest 0.0487
+     ordinary hidden | multiplets 8 negative 7 below -0.013 7 | least -0.1779 largest 0.0441
+     division hidden | multiplets 4 negative 0 below -0.013 0 | least 0.1047 largest 0.1047
+     ordinary neutral | multiplets 56 negative 24 below -0.013 16 | least -0.0549 largest 0.0831
+     rule against exact: signs right 75 always positive 56 | cosine all 0.961 ordinary 0.953 slope 1.26 spread 0.0183
+     coloured: signs right 21 of 22 always positive 19
+     least mean mass over D = 0 without looking at the products of three -0.041
+     neutral fields 121 | least mean mass over D = 0 with no product of three in the way -0.041 with 2 fields [(427, 'neutral', -0.041, 0.5), (430, 'neutral', -0.041, 0.5)] {'neutral': 2}
+     colour | fields 108 without partner at first order 45 of them negative 6 | best least mass with free D terms 1.0 | neutral ones held too None
+     weak without colour | fields 42 without partner at first order 14 of them negative 4 | best least mass with free D terms 1.0 | neutral ones held too None
+     division scalars that feel our forces: 0 multiplets [] sizes []
+## fall_1
+9:0 | neutral fields 129 | multiplets of the division 4
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0774 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.539 [(226, 0.25), (230, 0.25), (357, 0.25), (408, 0.25)]
+     (search cut)
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0774 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.414 [(222, 0.25), (230, 0.25), (354, 0.25), (421, 0.25)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0781 | V4 / v^2 0.25 limit for K -0.707 | least K -1.059 pairs below 1 | along D = F = 0: least sum K u -0.494 [(228, 0.25), (250, 0.25), (373, 0.25), (410, 0.25)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0781 | V4 / v^2 0.25 limit for K -0.707 | least K -1.059 pairs below 1 | along D = F = 0: least sum K u -0.494 [(228, 0.25), (250, 0.25), (362, 0.25), (397, 0.25)]
+    TOTAL {'ours': 'pairs 6, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.144 M_s^2
+10:0 | neutral fields 129 | multiplets of the division 4
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0781 | V4 / v^2 0.25 limit for K -0.707 | least K -1.112 pairs below 1 | along D = F = 0: least sum K u -0.507 [(222, 0.25), (244, 0.25), (423, 0.25), (544, 0.25)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0781 | V4 / v^2 0.25 limit for K -0.707 | least K -1.112 pairs below 1 | along D = F = 0: least sum K u -0.507 [(194, 0.25), (241, 0.25), (415, 0.25), (544, 0.25)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0781 | V4 / v^2 0.25 limit for K -0.707 | least K -1.241 pairs below 1 | along D = F = 0: least sum K u -0.539 [(223, 0.25), (259, 0.25), (381, 0.25), (543, 0.25)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0781 | V4 / v^2 0.25 limit for K -0.707 | least K -1.241 pairs below 1 | along D = F = 0: least sum K u -0.539 [(195, 0.25), (258, 0.12), (261, 0.12), (369, 0.12), (370, 0.13), (543, 0.25)]
+    TOTAL {'ours': 'pairs 4, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.145 M_s^2
+8:0 | neutral fields 125 | multiplets of the division 4
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0668 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 1 | along D = F = 0: least sum K u -0.414 [(263, 0.25), (274, 0.25), (386, 0.25), (464, 0.25)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0668 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 1 | along D = F = 0: least sum K u -0.414 [(263, 0.25), (274, 0.25), (403, 0.25), (481, 0.25)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0668 | V4 / v^2 0.25 limit for K -0.707 | least K -1.059 pairs below 1 | along D = F = 0: least sum K u -0.369 [(277, 0.25), (300, 0.25), (426, 0.25), (495, 0.25)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0668 | V4 / v^2 0.25 limit for K -0.707 | least K -1.059 pairs below 1 | along D = F = 0: least sum K u -0.369 [(277, 0.25), (300, 0.25), (443, 0.25), (478, 0.25)]
+    TOTAL {'ours': 'pairs 4, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.162 M_s^2
+11:0 | neutral fields 129 | multiplets of the division 2
+     ours size 32 sector (3, 1, 1)  | one-loop mass by the rule 0.107 | V4 / v^2 0.0938 limit for K -0.433 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(179, 0.25), (182, 0.25), (447, 0.25), (468, 0.25)]
+     ours size 32 sector (3, 1, 1)  | one-loop mass by the rule 0.107 | V4 / v^2 0.0938 limit for K -0.433 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(204, 0.25), (208, 0.25), (466, 0.25), (470, 0.25)]
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 2', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.428 M_s^2
+## fall_2
+1:9 | neutral fields 56 | multiplets of the division 16
+     ours size 8 sector (1, 1, 1)  | one-loop mass by the rule 0.069 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(280, 0.33), (285, 0.33), (288, 0.33)]
+     hidden size 2 sector (1, 1, 1) neutral inside | one-loop mass by the rule -0.083 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 6 | along D = F = 0: least sum K u -0.828 [(200, 0.25), (201, 0.25), (268, 0.25), (269, 0.25)]
+     ours size 8 sector (1, 1, 1)  | one-loop mass by the rule 0.069 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(280, 0.33), (285, 0.33), (288, 0.33)]
+     hidden size 2 sector (1, 1, 1) neutral inside | one-loop mass by the rule -0.083 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 6 | along D = F = 0: least sum K u -0.828 [(200, 0.25), (201, 0.25), (274, 0.25), (275, 0.25)]
+     ours size 8 sector (1, 1, 1)  | one-loop mass by the rule 0.069 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(279, 0.17), (280, 0.17), (285, 0.33), (287, 0.17), (290, 0.17)]
+     hidden size 2 sector (1, 1, 1) neutral inside | one-loop mass by the rule -0.083 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 6 | along D = F = 0: least sum K u -0.829 [(126, 0.25), (127, 0.25), (317, 0.25), (324, 0.25)]
+     ours size 8 sector (1, 1, 1)  | one-loop mass by the rule 0.069 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(279, 0.17), (280, 0.17), (285, 0.33), (287, 0.17), (290, 0.17)]
+     hidden size 2 sector (1, 1, 1) neutral inside | one-loop mass by the rule -0.083 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 6 | along D = F = 0: least sum K u -0.829 [(112, 0.25), (113, 0.25), (317, 0.25), (324, 0.25)]
+     ours size 32 sector (3, 0, 1)  | one-loop mass by the rule 0.0774 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(280, 0.33), (285, 0.33), (288, 0.33)]
+     ours size 32 sector (3, 0, 1)  | one-loop mass by the rule 0.0774 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(280, 0.33), (285, 0.33), (288, 0.33)]
+     ours size 16 sector (3, 1, 1) neutral inside | one-loop mass by the rule 0.0394 | V4 / v^2 0.0625 limit for K -0.354 | least K -1.112 pairs below 12 | along D = F = 0: least sum K u -0.764 [(204, 0.25), (205, 0.25), (270, 0.25), (271, 0.25)]
+     hidden size 2 sector (3, 1, 1) neutral inside | one-loop mass by the rule -0.0155 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 2 | along D = F = 0: least sum K u -0.829 [(206, 0.25), (207, 0.25), (257, 0.25), (258, 0.25)]
+     hidden size 2 sector (3, 1, 1) neutral inside | one-loop mass by the rule -0.0155 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 2 | along D = F = 0: least sum K u -0.76 [(198, 0.25), (199, 0.25), (255, 0.25), (256, 0.25)]
+     hidden size 2 sector (3, 1, 1) neutral inside | one-loop mass by the rule -0.0155 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 2 | along D = F = 0: least sum K u -0.76 [(198, 0.25), (199, 0.25), (253, 0.25), (254, 0.25)]
+     ours size 16 sector (3, 1, 1) neutral inside | one-loop mass by the rule 0.0394 | V4 / v^2 0.0938 limit for K -0.433 | least K -1.112 pairs below 8 | along D = F = 0: least sum K u -0.764 [(202, 0.25), (203, 0.25), (272, 0.25), (273, 0.25)]
+     hidden size 2 sector (3, 1, 1) neutral inside | one-loop mass by the rule -0.0155 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 2 | along D = F = 0: least sum K u -0.829 [(206, 0.25), (207, 0.25), (259, 0.25), (260, 0.25)]
+    TOTAL {'ours': 'pairs 20, multiplets with a falling flat direction 2', 'hidden': 'pairs 32, multiplets with a falling flat direction 8'} | first one to turn: sum of phi^2 = -0.1 M_s^2
+7:6 | neutral fields 44 | multiplets of the division 14
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.784 [(107, 0.25), (114, 0.25), (188, 0.25), (203, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.784 [(107, 0.25), (114, 0.25), (197, 0.25), (205, 0.25)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.1098 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.783 [(103, 0.25), (114, 0.25), (170, 0.25), (197, 0.25)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0422 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(107, 0.25), (108, 0.25), (204, 0.25), (205, 0.25)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.1098 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.783 [(103, 0.25), (114, 0.25), (179, 0.25), (188, 0.25)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0422 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(107, 0.25), (108, 0.25), (202, 0.25), (203, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.25 limit for K -0.707 | least K -1.066 pairs below 2 | along D = F = 0: least sum K u -0.74 [(103, 0.25), (108, 0.25), (170, 0.25), (204, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.25 limit for K -0.707 | least K -1.066 pairs below 2 | along D = F = 0: least sum K u -0.74 [(103, 0.25), (108, 0.25), (179, 0.25), (202, 0.25)]
+     ours size 16 sector (3, 0, 1)  | one-loop mass by the rule 0.0464 | V4 / v^2 0.0938 limit for K -0.433 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(206, 0.17), (209, 0.17), (214, 0.33), (220, 0.17), (221, 0.17)]
+     hidden size 8 sector (3, 0, 1) neutral inside | one-loop mass by the rule 0.0549 | V4 / v^2 0.25 limit for K -0.707 | least K -1.241 pairs below 6 | along D = F = 0: least sum K u -0.794 [(103, 0.25), (116, 0.25), (175, 0.25), (188, 0.25)]
+     hidden size 8 sector (3, 0, 1) neutral inside | one-loop mass by the rule 0.0549 | V4 / v^2 0.25 limit for K -0.707 | least K -1.241 pairs below 6 | along D = F = 0: least sum K u -0.794 [(103, 0.25), (114, 0.25), (170, 0.25), (197, 0.25)]
+     ours size 16 sector (3, 0, 1)  | one-loop mass by the rule 0.0464 | V4 / v^2 0.0938 limit for K -0.433 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(206, 0.17), (209, 0.17), (214, 0.33), (220, 0.17), (221, 0.17)]
+     ours size 32 sector (3, 1, 1)  | one-loop mass by the rule 0.0929 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(208, 0.33), (214, 0.33), (220, 0.33)]
+     ours size 32 sector (3, 1, 1)  | one-loop mass by the rule 0.0929 | V4 / v^2 0.125 limit for K -0.5 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.0 [(208, 0.33), (214, 0.33), (220, 0.33)]
+    TOTAL {'ours': 'pairs 8, multiplets with a falling flat direction 4', 'hidden': 'pairs 16, multiplets with a falling flat direction 6'} | first one to turn: sum of phi^2 = 0.057 M_s^2
+19:5 | neutral fields 62 | multiplets of the division 12
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.007 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.0 [(34, 0.17), (94, 0.33), (96, 0.17), (99, 0.17), (221, 0.17)]
+     ours size 8 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0239 | V4 / v^2 0.25 limit for K -0.707 | least K -0.25 pairs below 0 | along D = F = 0: least sum K u -0.032 [(34, 0.1), (96, 0.1), (99, 0.1), (190, 0.2), (192, 0.2), (221, 0.1)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.007 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.0 [(34, 0.17), (94, 0.33), (96, 0.17), (99, 0.17), (221, 0.17)]
+     ours size 8 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0239 | V4 / v^2 0.25 limit for K -0.707 | least K -0.25 pairs below 0 | along D = F = 0: least sum K u -0.032 [(34, 0.1), (96, 0.1), (99, 0.1), (182, 0.2), (184, 0.2), (221, 0.1)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0422 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(53, 0.33), (102, 0.11), (177, 0.22), (197, 0.11), (219, 0.11), (254, 0.11)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0169 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(54, 0.33), (102, 0.11), (176, 0.22), (196, 0.11), (219, 0.11), (254, 0.11)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0422 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(41, 0.22), (43, 0.11), (102, 0.11), (169, 0.22), (207, 0.11), (219, 0.11)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0169 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(41, 0.22), (44, 0.11), (102, 0.11), (169, 0.22), (206, 0.11), (219, 0.11)]
+     hidden size 4 sector (3, 0, 1) neutral inside | one-loop mass by the rule 0.0422 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(32, 0.11), (52, 0.11), (102, 0.11), (104, 0.11), (169, 0.22), (198, 0.11)]
+     hidden size 4 sector (3, 0, 1) neutral inside | one-loop mass by the rule 0.0169 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(32, 0.11), (54, 0.11), (102, 0.11), (104, 0.11), (178, 0.22), (195, 0.22)]
+     hidden size 4 sector (3, 0, 1) neutral inside | one-loop mass by the rule 0.0169 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(32, 0.11), (43, 0.11), (102, 0.11), (104, 0.11), (178, 0.22), (205, 0.22)]
+     hidden size 4 sector (3, 0, 1) neutral inside | one-loop mass by the rule 0.0422 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(32, 0.11), (42, 0.11), (102, 0.11), (104, 0.11), (175, 0.22), (208, 0.33)]
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 2', 'hidden': 'pairs 56, multiplets with a falling flat direction 8'} | first one to turn: sum of phi^2 = 0.031 M_s^2
+19:6 | neutral fields 62 | multiplets of the division 16
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0493 | V4 / v^2 0.25 limit for K -0.707 | least K -0.25 pairs below 0 | along D = F = 0: least sum K u -0.032 [(34, 0.1), (96, 0.1), (99, 0.1), (206, 0.2), (208, 0.2), (237, 0.1)]
+     ours size 8 sector (1, 0, 1) neutral inside | one-loop mass by the rule -0.0014 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.0 [(34, 0.17), (94, 0.33), (96, 0.17), (99, 0.17), (237, 0.17)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0493 | V4 / v^2 0.25 limit for K -0.707 | least K -0.25 pairs below 0 | along D = F = 0: least sum K u -0.032 [(34, 0.1), (96, 0.1), (99, 0.1), (198, 0.2), (200, 0.2), (237, 0.1)]
+     ours size 8 sector (1, 0, 1) neutral inside | one-loop mass by the rule -0.0014 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.0 [(34, 0.17), (94, 0.33), (96, 0.17), (99, 0.17), (237, 0.17)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule -0.0084 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(53, 0.33), (102, 0.11), (193, 0.22), (213, 0.11), (235, 0.11), (270, 0.11)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0338 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(54, 0.33), (102, 0.11), (192, 0.22), (212, 0.11), (235, 0.11), (270, 0.11)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule -0.0084 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(41, 0.22), (43, 0.11), (102, 0.11), (185, 0.22), (223, 0.11), (235, 0.11)]
+     hidden size 4 sector (1, 0, 1) neutral inside | one-loop mass by the rule 0.0338 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(41, 0.22), (44, 0.11), (102, 0.11), (185, 0.22), (222, 0.11), (235, 0.11)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0675 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.042 [(41, 0.1), (96, 0.1), (99, 0.1), (185, 0.15), (190, 0.05), (206, 0.2)]
+     ours size 16 sector (1, 1, 1)  | one-loop mass by the rule 0.0675 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.042 [(51, 0.1), (96, 0.1), (99, 0.1), (185, 0.15), (190, 0.05), (198, 0.2)]
+     hidden size 4 sector (3, 0, 1) neutral inside | one-loop mass by the rule -0.0084 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(32, 0.11), (52, 0.11), (102, 0.11), (104, 0.11), (193, 0.22), (212, 0.22)]
+     hidden size 4 sector (3, 0, 1) neutral inside | one-loop mass by the rule 0.0338 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(32, 0.11), (54, 0.11), (102, 0.11), (104, 0.11), (194, 0.22), (211, 0.22)]
+     hidden size 4 sector (3, 0, 1) neutral inside | one-loop mass by the rule 0.0338 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(32, 0.11), (43, 0.11), (102, 0.11), (104, 0.11), (192, 0.22), (223, 0.33)]
+     hidden size 4 sector (3, 0, 1) neutral inside | one-loop mass by the rule -0.0084 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 7 | along D = F = 0: least sum K u -0.553 [(32, 0.11), (42, 0.11), (102, 0.11), (104, 0.11), (191, 0.22), (224, 0.33)]
+     ours size 16 sector (3, 1, 1)  | one-loop mass by the rule 0.0675 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.044 [(54, 0.1), (96, 0.1), (99, 0.1), (185, 0.1), (190, 0.1), (198, 0.2)]
+     ours size 16 sector (3, 1, 1)  | one-loop mass by the rule 0.0675 | V4 / v^2 0.25 limit for K -0.707 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.044 [(44, 0.1), (96, 0.1), (99, 0.1), (185, 0.1), (190, 0.1), (206, 0.2)]
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 6', 'hidden': 'pairs 56, multiplets with a falling flat direction 8'} | first one to turn: sum of phi^2 = -0.015 M_s^2
+## fall_3
+flip:0 | neutral fields 115 | multiplets of the division 4
+     (search cut)
+     ours size 40 sector (1, 0, 1)  | one-loop mass by the rule 0.0999 | V4 / v^2 0.1 limit for K -0.447 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.028 [(213, 0.08), (233, 0.17), (244, 0.08), (352, 0.08), (402, 0.25), (511, 0.08)]
+     (search cut)
+     ours size 40 sector (1, 0, 1)  | one-loop mass by the rule 0.0999 | V4 / v^2 0.1 limit for K -0.447 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.028 [(213, 0.08), (233, 0.17), (244, 0.08), (339, 0.08), (410, 0.25), (511, 0.08)]
+     (search cut)
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0668 | V4 / v^2 0.5 limit for K -1.0 | least K -1.112 pairs below 2 | along D = F = 0: least sum K u -0.243 [(208, 0.25), (227, 0.25), (416, 0.25), (534, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0668 | V4 / v^2 0.5 limit for K -1.0 | least K -1.112 pairs below 2 | along D = F = 0: least sum K u -0.391 [(161, 0.03), (183, 0.09), (185, 0.03), (219, 0.06), (224, 0.15), (227, 0.21)]
+    TOTAL {'ours': 'pairs 4, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.171 M_s^2
+flip:1 | neutral fields 115 | multiplets of the division 4
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0746 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(180, 0.25), (182, 0.25), (439, 0.25), (461, 0.25)]
+     (search cut)
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0915 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.125 [(168, 0.25), (207, 0.25), (444, 0.25), (460, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0915 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(192, 0.25), (207, 0.25), (444, 0.25), (460, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0746 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(204, 0.25), (206, 0.25), (439, 0.25), (461, 0.25)]
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.298 M_s^2
+flip:2 | neutral fields 121 | multiplets of the division 4
+     (search cut)
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0858 | V4 / v^2 0.5 limit for K -1.0 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.2 [(168, 0.1), (169, 0.1), (207, 0.2), (229, 0.05), (231, 0.1), (239, 0.15)]
+     (search cut)
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0858 | V4 / v^2 0.5 limit for K -1.0 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.188 [(205, 0.12), (206, 0.25), (209, 0.13), (429, 0.25), (430, 0.13), (453, 0.13)]
+     (search cut)
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0858 | V4 / v^2 0.5 limit for K -1.0 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.188 [(180, 0.13), (182, 0.25), (184, 0.13), (429, 0.25), (430, 0.13), (456, 0.13)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0858 | V4 / v^2 0.5 limit for K -1.0 | least K -0.417 pairs below 0 | along D = F = 0: least sum K u -0.3 [(193, 0.1), (204, 0.1), (205, 0.1), (206, 0.1), (208, 0.1), (209, 0.1)]
+    TOTAL {'ours': 'pairs 0, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.286 M_s^2
+flip:3 | neutral fields 141 | multiplets of the division 8
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0964 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 2 | along D = F = 0: least sum K u -0.751 [(185, 0.25), (254, 0.25), (414, 0.25), (584, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0964 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 2 | along D = F = 0: least sum K u -0.751 [(214, 0.25), (254, 0.25), (428, 0.25), (584, 0.25)]
+     ours size 24 sector (1, 0, 1)  | one-loop mass by the rule 0.1126 | V4 / v^2 0.1667 limit for K -0.577 | least K -1.238 pairs below 14 | along D = F = 0: least sum K u -0.796 [(191, 0.25), (234, 0.25), (389, 0.25), (578, 0.25)]
+     ours size 24 sector (1, 0, 1)  | one-loop mass by the rule 0.1126 | V4 / v^2 0.1667 limit for K -0.577 | least K -1.238 pairs below 14 | along D = F = 0: least sum K u -0.796 [(162, 0.25), (234, 0.25), (406, 0.25), (578, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.1084 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 3 | along D = F = 0: least sum K u -0.539 [(218, 0.25), (251, 0.25), (421, 0.25), (580, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.1084 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 2 | along D = F = 0: least sum K u -0.496 [(225, 0.25), (254, 0.25), (376, 0.25), (428, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.1084 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 3 | along D = F = 0: least sum K u -0.539 [(189, 0.25), (251, 0.25), (407, 0.25), (580, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.1084 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 2 | along D = F = 0: least sum K u -0.496 [(225, 0.25), (254, 0.25), (393, 0.25), (414, 0.25)]
+    TOTAL {'ours': 'pairs 42, multiplets with a falling flat direction 8', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.128 M_s^2
+flip:4 | neutral fields 113 | multiplets of the division 6
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0436 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 4 | along D = F = 0: least sum K u -0.405 [(113, 0.13), (162, 0.27), (248, 0.2), (325, 0.13), (326, 0.07), (509, 0.2)]
+     (search cut)
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0436 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 4 | along D = F = 0: least sum K u -0.405 [(113, 0.13), (194, 0.27), (248, 0.2), (325, 0.13), (326, 0.07), (509, 0.2)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0654 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(232, 0.25), (240, 0.25), (405, 0.25), (411, 0.25)]
+     ours size 16 sector (1, 0, 1)  | one-loop mass by the rule 0.057 | V4 / v^2 0.25 limit for K -0.707 | least K -1.112 pairs below 2 | along D = F = 0: least sum K u -0.507 [(203, 0.25), (234, 0.25), (402, 0.25), (494, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0654 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.25 [(232, 0.25), (240, 0.25), (388, 0.25), (394, 0.25)]
+     ours size 16 sector (1, 0, 1)  | one-loop mass by the rule 0.057 | V4 / v^2 0.25 limit for K -0.707 | least K -1.112 pairs below 2 | along D = F = 0: least sum K u -0.507 [(171, 0.25), (248, 0.25), (388, 0.25), (494, 0.25)]
+    TOTAL {'ours': 'pairs 12, multiplets with a falling flat direction 6', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.108 M_s^2
+flip:5 | neutral fields 137 | multiplets of the division 12
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0739 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 5 | along D = F = 0: least sum K u -0.796 [(211, 0.25), (214, 0.25), (329, 0.25), (518, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0739 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 5 | along D = F = 0: least sum K u -0.796 [(185, 0.25), (214, 0.25), (345, 0.25), (518, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0781 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 1 | along D = F = 0: least sum K u -0.496 [(218, 0.25), (247, 0.25), (321, 0.25), (368, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0612 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 2 | along D = F = 0: least sum K u -0.74 [(222, 0.25), (233, 0.25), (328, 0.25), (415, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0781 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 1 | along D = F = 0: least sum K u -0.496 [(218, 0.25), (247, 0.25), (337, 0.25), (355, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0612 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 2 | along D = F = 0: least sum K u -0.74 [(222, 0.25), (233, 0.25), (344, 0.25), (402, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0563 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 5 | along D = F = 0: least sum K u -0.539 [(185, 0.25), (254, 0.25), (352, 0.25), (518, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0943 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 1 | along D = F = 0: least sum K u -0.539 [(169, 0.25), (247, 0.25), (355, 0.25), (501, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0943 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 1 | along D = F = 0: least sum K u -0.38 [(158, 0.08), (211, 0.08), (218, 0.25), (242, 0.08), (337, 0.25), (428, 0.08)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0943 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 1 | along D = F = 0: least sum K u -0.38 [(184, 0.25), (218, 0.25), (321, 0.25), (519, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0943 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 1 | along D = F = 0: least sum K u -0.539 [(208, 0.25), (247, 0.25), (368, 0.25), (521, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0563 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 5 | along D = F = 0: least sum K u -0.539 [(210, 0.25), (254, 0.25), (365, 0.25), (519, 0.25)]
+    TOTAL {'ours': 'pairs 30, multiplets with a falling flat direction 12', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.083 M_s^2
+## fall_4
+flip:6 | neutral fields 133 | multiplets of the division 8
+     ours size 16 sector (1, 0, 1)  | one-loop mass by the rule 0.1189 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 8 | along D = F = 0: least sum K u -0.794 [(183, 0.25), (226, 0.25), (405, 0.25), (526, 0.25)]
+     ours size 16 sector (1, 0, 1)  | one-loop mass by the rule 0.1189 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 8 | along D = F = 0: least sum K u -0.794 [(210, 0.25), (226, 0.25), (417, 0.25), (524, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.1281 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 1 | along D = F = 0: least sum K u -0.539 [(219, 0.25), (227, 0.25), (334, 0.25), (416, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.1281 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 1 | along D = F = 0: least sum K u -0.539 [(219, 0.25), (226, 0.25), (347, 0.25), (405, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.1281 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 1 | along D = F = 0: least sum K u -0.496 [(219, 0.25), (248, 0.25), (334, 0.25), (366, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.1281 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 1 | along D = F = 0: least sum K u -0.496 [(219, 0.25), (248, 0.25), (347, 0.25), (354, 0.25)]
+     ours size 16 sector (3, 0, 1)  | one-loop mass by the rule 0.0936 | V4 / v^2 0.25 limit for K -0.707 | least K -1.241 pairs below 12 | along D = F = 0: least sum K u -0.829 [(238, 0.25), (246, 0.25), (356, 0.25), (364, 0.25)]
+     ours size 16 sector (3, 0, 1)  | one-loop mass by the rule 0.0936 | V4 / v^2 0.25 limit for K -0.707 | least K -1.241 pairs below 12 | along D = F = 0: least sum K u -0.829 [(237, 0.25), (245, 0.25), (365, 0.25), (369, 0.25)]
+    TOTAL {'ours': 'pairs 44, multiplets with a falling flat direction 8', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.113 M_s^2
+flip:7 | neutral fields 121 | multiplets of the division 4
+     (search cut)
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0394 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 1 | along D = F = 0: least sum K u -0.377 [(213, 0.13), (222, 0.06), (231, 0.13), (302, 0.06), (309, 0.06), (325, 0.25)]
+     (search cut)
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0394 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 1 | along D = F = 0: least sum K u -0.085 [(171, 0.05), (314, 0.21), (347, 0.05), (361, 0.16), (366, 0.11), (368, 0.11)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.5 limit for K -1.0 | least K -1.112 pairs below 3 | along D = F = 0: least sum K u -0.59 [(197, 0.16), (213, 0.21), (227, 0.11), (237, 0.11), (245, 0.11), (347, 0.05)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.5 limit for K -1.0 | least K -1.112 pairs below 3 | along D = F = 0: least sum K u -0.59 [(171, 0.16), (187, 0.21), (227, 0.11), (237, 0.11), (245, 0.11), (347, 0.05)]
+    TOTAL {'ours': 'pairs 8, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.075 M_s^2
+flip:8 | neutral fields 115 | multiplets of the division 4
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0788 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 3 | along D = F = 0: least sum K u -0.784 [(231, 0.25), (237, 0.25), (317, 0.25), (358, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0788 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 3 | along D = F = 0: least sum K u -0.784 [(231, 0.25), (237, 0.25), (328, 0.25), (369, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.5 limit for K -1.0 | least K -1.112 pairs below 2 | along D = F = 0: least sum K u -0.507 [(213, 0.25), (226, 0.25), (364, 0.25), (494, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.5 limit for K -1.0 | least K -1.112 pairs below 2 | along D = F = 0: least sum K u -0.507 [(187, 0.25), (226, 0.25), (353, 0.25), (494, 0.25)]
+    TOTAL {'ours': 'pairs 10, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.087 M_s^2
+flip:9 | neutral fields 91 | multiplets of the division 12
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0598 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.125 [(211, 0.25), (212, 0.25), (310, 0.25), (317, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0598 | V4 / v^2 0.5 limit for K -1.0 | least K -0.333 pairs below 0 | along D = F = 0: least sum K u -0.125 [(211, 0.25), (212, 0.25), (304, 0.25), (323, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.107 | V4 / v^2 0.5 limit for K -1.0 | least K -1.112 pairs below 1 | along D = F = 0: least sum K u -0.507 [(192, 0.25), (222, 0.25), (370, 0.25), (467, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.107 | V4 / v^2 0.5 limit for K -1.0 | least K -1.112 pairs below 1 | along D = F = 0: least sum K u -0.507 [(171, 0.25), (222, 0.25), (360, 0.25), (467, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.107 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 1 | along D = F = 0: least sum K u -0.539 [(192, 0.25), (228, 0.25), (339, 0.25), (467, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.107 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 1 | along D = F = 0: least sum K u -0.539 [(171, 0.25), (228, 0.25), (329, 0.25), (467, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0767 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 2 | along D = F = 0: least sum K u -0.542 [(228, 0.17), (289, 0.17), (294, 0.08), (297, 0.08), (329, 0.25), (360, 0.08)]
+     ours size 40 sector (3, 0, 1)  | one-loop mass by the rule 0.0894 | V4 / v^2 0.1 limit for K -0.447 | least K -1.104 pairs below 2 | along D = F = 0: least sum K u -0.1 [(171, 0.2), (212, 0.1), (291, 0.2), (293, 0.05), (298, 0.05), (353, 0.05)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0556 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 1 | along D = F = 0: least sum K u -0.366 [(153, 0.17), (208, 0.08), (222, 0.08), (316, 0.25), (336, 0.08), (348, 0.08)]
+     ours size 40 sector (3, 0, 1)  | one-loop mass by the rule 0.0894 | V4 / v^2 0.1 limit for K -0.447 | least K -1.104 pairs below 2 | along D = F = 0: least sum K u -0.338 [(211, 0.25), (228, 0.25), (304, 0.25), (329, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0556 | V4 / v^2 0.5 limit for K -1.0 | least K -1.104 pairs below 1 | along D = F = 0: least sum K u -0.366 [(153, 0.17), (208, 0.08), (222, 0.08), (303, 0.25), (326, 0.08), (348, 0.08)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0767 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 2 | along D = F = 0: least sum K u -0.542 [(228, 0.17), (289, 0.17), (294, 0.08), (297, 0.08), (339, 0.25), (370, 0.08)]
+    TOTAL {'ours': 'pairs 14, multiplets with a falling flat direction 12', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.142 M_s^2
+flip:10 | neutral fields 155 | multiplets of the division 4
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.547 [(179, 0.2), (195, 0.1), (293, 0.3), (350, 0.1), (352, 0.1), (353, 0.1)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0443 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.547 [(178, 0.2), (197, 0.1), (316, 0.3), (369, 0.1), (370, 0.1), (372, 0.1)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0697 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 3 | along D = F = 0: least sum K u -0.74 [(189, 0.25), (211, 0.25), (292, 0.25), (376, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0697 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 3 | along D = F = 0: least sum K u -0.74 [(189, 0.25), (211, 0.25), (314, 0.25), (357, 0.25)]
+    TOTAL {'ours': 'pairs 10, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.081 M_s^2
+flip:11 | neutral fields 129 | multiplets of the division 4
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0528 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 3 | along D = F = 0: least sum K u -0.626 [(274, 0.2), (314, 0.2), (378, 0.2), (472, 0.2), (473, 0.2)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0528 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 3 | along D = F = 0: least sum K u -0.626 [(295, 0.2), (307, 0.2), (379, 0.2), (472, 0.2), (473, 0.2)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0485 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 2 | along D = F = 0: least sum K u -0.347 [(156, 0.18), (203, 0.09), (271, 0.27), (274, 0.09), (303, 0.18), (389, 0.09)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0485 | V4 / v^2 0.5 limit for K -1.0 | least K -1.066 pairs below 2 | along D = F = 0: least sum K u -0.347 [(175, 0.09), (176, 0.09), (204, 0.09), (294, 0.27), (295, 0.09), (310, 0.18)]
+    TOTAL {'ours': 'pairs 10, multiplets with a falling flat direction 4', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.084 M_s^2
+flip:12 | neutral fields 137 | multiplets of the division 10
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0816 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.539 [(230, 0.25), (248, 0.25), (375, 0.25), (429, 0.25)]
+     ours size 16 sector (1, 0, 1)  | one-loop mass by the rule 0.0521 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 8 | along D = F = 0: least sum K u -0.572 [(234, 0.09), (238, 0.09), (244, 0.18), (353, 0.09), (367, 0.09), (429, 0.09)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0816 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 2 | along D = F = 0: least sum K u -0.539 [(229, 0.25), (248, 0.25), (362, 0.25), (442, 0.25)]
+     ours size 16 sector (1, 0, 1)  | one-loop mass by the rule 0.0521 | V4 / v^2 0.25 limit for K -0.707 | least K -1.238 pairs below 8 | along D = F = 0: least sum K u -0.572 [(234, 0.09), (238, 0.09), (244, 0.18), (353, 0.09), (381, 0.09), (442, 0.09)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0739 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 5 | along D = F = 0: least sum K u -0.796 [(224, 0.25), (239, 0.25), (371, 0.25), (557, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0739 | V4 / v^2 0.5 limit for K -1.0 | least K -1.238 pairs below 5 | along D = F = 0: least sum K u -0.796 [(196, 0.25), (239, 0.25), (385, 0.25), (557, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0739 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 5 | along D = F = 0: least sum K u -0.785 [(219, 0.25), (239, 0.25), (371, 0.25), (562, 0.25)]
+     ours size 8 sector (1, 0, 1)  | one-loop mass by the rule 0.0739 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 5 | along D = F = 0: least sum K u -0.785 [(190, 0.25), (239, 0.25), (385, 0.25), (535, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0408 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 5 | along D = F = 0: least sum K u -0.539 [(191, 0.25), (253, 0.25), (399, 0.25), (535, 0.25)]
+     ours size 8 sector (3, 0, 1)  | one-loop mass by the rule 0.0408 | V4 / v^2 0.5 limit for K -1.0 | least K -1.241 pairs below 5 | along D = F = 0: least sum K u -0.539 [(218, 0.25), (253, 0.25), (400, 0.25), (535, 0.25)]
+    TOTAL {'ours': 'pairs 50, multiplets with a falling flat direction 10', 'hidden': 'pairs 0, multiplets with a falling flat direction 0'} | first one to turn: sum of phi^2 = 0.076 M_s^2
+## roll
+11:0 direction [(148, 'A1@1:2 A1@1:2 D3@1:4', -0.0441, 0.2), (220, 'A1@1:2 D3@1:4', -0.0339, 0.2), (222, '1', -0.0749, 0.2), (319, 'A1@3:2', 0.0009, 0.2), (361, 'A1@1:2 A1@3:2', 0.013, 0.2)] mean -0.0278 | on-fields level to 0.0
+     roots left 66 of 78 | of ours 8 | rank of the direction 4
+     charged weights 181 with tree mass 16 | without it, negative 69 of 165 | net of them: see names
+        mass with D -0.0652 bare -0.0441 A1@1:2 A1@1:2 D3@1:4 weights 3
+        mass with D -0.0602 bare -0.0441 A1@1:2 A1@1:2 D3@1:4 weights 4
+        mass with D -0.0378 bare -0.0441 A1@1:2 A1@1:2 D3@1:4 weights 3
+        mass with D -0.0281 bare -0.017 A1@1:2 A1@1:2 A1@1:2 weights 4
+        mass with D -0.0271 bare -0.032 D3@1:6 weights 3
+        mass with D -0.0255 bare -0.0193 A1@1:2 A1@1:2 A1@1:2 weights 2
+        mass with D -0.0221 bare -0.032 D3@1:6 weights 3
+        mass with D -0.0219 bare -0.0058 A1@1:2 A1@1:2 weights 2
+        mass with D -0.0178 bare -0.0339 A1@1:2 D3@1:4 weights 3
+        mass with D -0.0173 bare -0.0074 A1@1:2 D3@1:4 weights 6
+        mass with D -0.0123 bare -0.0074 A1@1:2 D3@1:4 weights 2
+        mass with D -0.0058 bare -0.017 A1@1:2 A1@1:2 A1@1:2 weights 4
+        mass with D -0.0032 bare -0.0193 A1@1:2 A1@1:2 A1@1:2 weights 2
+        mass with D -0.003 bare -0.0078 A1@1:2 D3@1:4 weights 6
+        mass with D -0.0029 bare -0.0078 A1@1:2 D3@1:4 weights 6
+        mass with D -0.0025 bare -0.0025 A1@1:2 D3@1:4 weights 12
+        mass with D -0.0008 bare -0.017 A1@1:2 A1@1:2 A1@1:2 weights 2
+        mass with D -0.0007 bare -0.017 A1@1:2 A1@1:2 A1@1:2 weights 2
+     division scalars with our charges, tree k: least 0.0 largest 0.0
+9:0 direction [(228, '1', -0.0367, 0.25), (250, '1', -0.0933, 0.25), (373, '1', -0.014, 0.25), (410, '1', -0.015, 0.25)] mean -0.0397 | on-fields level to 0.0
+     roots left 78 of 78 | of ours 16 | rank of the direction 3
+     charged weights 189 with tree mass 0 | without it, negative 64 of 189 | net of them: see names
+        mass with D -0.0892 bare -0.0619 A1@1:2 A1@1:2 weights 8
+        mass with D -0.0563 bare -0.0481 A1@1:2 A1@1:2 weights 4
+        mass with D -0.0398 bare -0.0311 A1@1:2 A1@1:2 weights 4
+        mass with D -0.0338 bare -0.0142 A1@1:2 A1@1:2 weights 4
+        mass with D -0.0337 bare -0.0142 A1@1:2 A1@1:2 weights 4
+        mass with D -0.0266 bare -0.0261 A1@1:2 A1@1:2 weights 4
+        mass with D -0.0203 bare 0.0034 D3@1:6 weights 6
+        mass with D -0.0103 bare -0.0025 A1@1:2 D3@1:4 weights 8
+        mass with D -0.0057 bare -0.0057 D3@1:6 weights 6
+        mass with D -0.0048 bare -0.0198 A1@1:2 D3@1:4 weights 8
+        mass with D -0.0031 bare -0.019 A1@1:2 D3@1:4 weights 8
+     division scalars with our charges, tree k: least -0.494 largest 0.1569
+10:0 direction [(516, '1', -0.0435, 0.5), (517, '1', -0.0435, 0.5)] mean -0.0435 | on-fields level to 0.0
+     roots left 78 of 78 | of ours 16 | rank of the direction 1
+     charged weights 189 with tree mass 0 | without it, negative 67 of 189 | net of them: see names
+        mass with D -0.0481 bare -0.0481 A1@1:2 A1@1:2 weights 8
+        mass with D -0.0339 bare -0.0339 A1@1:2 D3@1:4 weights 7
+        mass with D -0.0155 bare -0.0155 A1@1:2 D3@1:4 weights 16
+        mass with D -0.0142 bare -0.0142 A1@1:2 A1@1:2 weights 16
+        mass with D -0.0058 bare -0.0058 A1@1:2 A1@1:2 weights 4
+        mass with D -0.0025 bare -0.0025 A1@1:2 D3@1:4 weights 16
+     division scalars with our charges, tree k: least -0.0 largest 0.0
+flip:2 direction [(427, '1', -0.041, 0.5), (430, '1', -0.041, 0.5)] mean -0.041 | on-fields level to 0.0
+     roots left 82 of 82 | of ours 20 | rank of the direction 1
+     charged weights 185 with tree mass 0 | without it, negative 22 of 185 | net of them: see names
+        mass with D -0.1779 bare -0.1779 1 weights 2
+        mass with D -0.113 bare -0.113 1 weights 2
+        mass with D -0.0541 bare -0.0541 A4@1:5 weights 5
+        mass with D -0.0379 bare -0.0379 1 weights 1
+        mass with D -0.0345 bare -0.0345 A4@1:5 weights 10
+        mass with D -0.0169 bare -0.0169 1 weights 2
+     division scalars with our charges, tree k: least -0.0 largest 0.0
+## exact masses S1, electric charge only
+350 (2, 0, 0) 1 | p.t -32.0 helicity 1.0 | main 1629.71 contact 81.47 | m^2 / g^2 M_s^2 -0.13724 | 17 s
+2 (0, 0, 0) 1 | p.t 16.0 helicity -1.0 | main 2778.8 contact 178.4 | m^2 / g^2 M_s^2 -0.23718 | 34 s
+26 (0, 0, 0) 1 | p.t 16.0 helicity -1.0 | main 2778.8 contact 178.64 | m^2 / g^2 M_s^2 -0.2372 | 52 s
+46 (0, 0, 0) 1 | p.t 16.0 helicity -1.0 | main 1245.19 contact 178.63 | m^2 / g^2 M_s^2 -0.11419 | 59 s
+371 (3, 0, 0) 1 | p.t -16.0 helicity -1.0 | main 2444.93 contact -146.93 | m^2 / g^2 M_s^2 -0.18431 | 75 s
+379 (3, 0, 0) 1 | p.t -16.0 helicity -1.0 | main 911.31 contact -146.95 | m^2 / g^2 M_s^2 -0.0613 | 83 s
+316 (2, 0, 0) 1 | p.t -32.0 helicity 1.0 | main 1629.71 contact 81.47 | m^2 / g^2 M_s^2 -0.13724 | 100 s
+## energy S1
+mother Z(t), Z(t + 1), Z(-1/t): [-0.+0.j -0.+0.j -0.+0.j] other point -0j
+divided Z(t), Z(t + 1), Z(-1/t): [71.89222955-880.19286536j 71.89222955-880.19286536j
+   points 216 I up to tau2 = 4: -83.876794
+   points 440 I up to tau2 = 4: -83.874727
+## energy S2
+mother Z(t), Z(t + 1), Z(-1/t): [-0.+0.j -0.+0.j -0.+0.j] other point -0j
+divided Z(t), Z(t + 1), Z(-1/t): [151.51888719-891.02941867j 151.51888719-891.02941867j
+   points 216 I up to tau2 = 4: -46.943285
+   points 440 I up to tau2 = 4: -46.941218
+## twice 9:0
+p.p -0.833 | K with the zero picture on the neutral field -1.2383 | on the scalar of the division -1.2383
+p.p -0.833 | K with the zero picture on the neutral field -1.1036 | on the scalar of the division -1.1036
+p.p -0.833 | K with the zero picture on the neutral field -1.0592 | on the scalar of the division -1.0592
+p.p -0.833 | K with the zero picture on the neutral field -0.6075 | on the scalar of the division -0.6075
+p.p -0.833 | K with the zero picture on the neutral field -0.5631 | on the scalar of the division -0.5631
+p.p -0.833 | K with the zero picture on the neutral field -0.4283 | on the scalar of the division -0.4283
+p.p -0.833 | K with the zero picture on the neutral field -0.4167 | on the scalar of the division -0.4167
+p.p -0.667 | K with the zero picture on the neutral field -0.3333 | on the scalar of the division -0.3333
+p.p -0.5 | K with the zero picture on the neutral field -0.25 | on the scalar of the division -0.25
+p.p -0.5 | K with the zero picture on the neutral field 0.25 | on the scalar of the division 0.25
+p.p -0.333 | K with the zero picture on the neutral field 0.1667 | on the scalar of the division 0.1667
+p.p -0.167 | K with the zero picture on the neutral field 0.0833 | on the scalar of the division 0.0833
+p.p -0.167 | K with the zero picture on the neutral field 0.0851 | on the scalar of the division 0.0851
+p.p -0.167 | K with the zero picture on the neutral field 0.0857 | on the scalar of the division 0.0857
+p.p -0.167 | K with the zero picture on the neutral field 0.1126 | on the scalar of the division 0.1126
+p.p -0.167 | K with the zero picture on the neutral field 0.1202 | on the scalar of the division 0.1202
+p.p -0.167 | K with the zero picture on the neutral field 0.1215 | on the scalar of the division 0.1215
+p.p -0.167 | K with the zero picture on the neutral field 0.2118 | on the scalar of the division 0.2118
+p.p -0.167 | K with the zero picture on the neutral field 0.2131 | on the scalar of the division 0.2131
+p.p -0.167 | K with the zero picture on the neutral field 0.2207 | on the scalar of the division 0.2207
+p.p -0.167 | K with the zero picture on the neutral field 0.2477 | on the scalar of the division 0.2477
+p.p -0.167 | K with the zero picture on the neutral field 0.2482 | on the scalar of the division 0.2482
+p.p -0.0 | K with the zero picture on the neutral field 0.0 | on the scalar of the division 0.0
+p.p 0.167 | K with the zero picture on the neutral field 0.0833 | on the scalar of the division 0.0833
+p.p 0.167 | K with the zero picture on the neutral field 0.0851 | on the scalar of the division 0.0851
+p.p 0.167 | K with the zero picture on the neutral field 0.0857 | on the scalar of the division 0.0857
+p.p 0.167 | K with the zero picture on the neutral field 0.1126 | on the scalar of the division 0.1126
+p.p 0.167 | K with the zero picture on the neutral field 0.1202 | on the scalar of the division 0.1202
+p.p 0.167 | K with the zero picture on the neutral field 0.1215 | on the scalar of the division 0.1215
+p.p 0.167 | K with the zero picture on the neutral field 0.2118 | on the scalar of the division 0.2118
+p.p 0.167 | K with the zero picture on the neutral field 0.2131 | on the scalar of the division 0.2131
+p.p 0.167 | K with the zero picture on the neutral field 0.2207 | on the scalar of the division 0.2207
+p.p 0.167 | K with the zero picture on the neutral field 0.2477 | on the scalar of the division 0.2477
+p.p 0.167 | K with the zero picture on the neutral field 0.2482 | on the scalar of the division 0.2482
+p.p 0.333 | K with the zero picture on the neutral field 0.1667 | on the scalar of the division 0.1667
+p.p 0.5 | K with the zero picture on the neutral field -0.25 | on the scalar of the division -0.25
+p.p 0.5 | K with the zero picture on the neutral field 0.25 | on the scalar of the division 0.25
+p.p 0.667 | K with the zero picture on the neutral field -0.3333 | on the scalar of the division -0.3333
+p.p 0.833 | K with the zero picture on the neutral field -1.2383 | on the scalar of the division -1.2383
+p.p 0.833 | K with the zero picture on the neutral field -1.1036 | on the scalar of the division -1.1036
+p.p 0.833 | K with the zero picture on the neutral field -1.0592 | on the scalar of the division -1.0592
+p.p 0.833 | K with the zero picture on the neutral field -0.6075 | on the scalar of the division -0.6075
+p.p 0.833 | K with the zero picture on the neutral field -0.5631 | on the scalar of the division -0.5631
+p.p 0.833 | K with the zero picture on the neutral field -0.4283 | on the scalar of the division -0.4283
+p.p 0.833 | K with the zero picture on the neutral field -0.4167 | on the scalar of the division -0.4167

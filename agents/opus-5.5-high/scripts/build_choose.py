@@ -5,6 +5,7 @@
 order K:NUM ...  : the rule alone on strings K:NUM (or flip:J, the J-th flipped SU(5) x SU(8) string): signs, cures, directions, division scalars
 fall K:NUM ...   : tree level, fourth order: can a neutral field (or a direction with D = F = 0 of neutral ones) and a scalar of the division fall without limit?
 twice K:NUM      : every coupling K with the zero picture on one field and on the other
+roll K:NUM ...   : exact masses: the string follows its steepest D = F = 0 direction; which charged scalars stay without tree mass, and their one-loop mass with the D term that the direction itself fixes
 rule K:NUM ...   : the rule against the exact masses in local/loop20/masses_K_NUM_8_0.pkl
 """
 import collections
@@ -273,7 +274,7 @@ def order(*names):
             col, weak = (ch[v][:, :2] != 0).any(), (ch[v][:, 3] != 0).any()
             z = zero[v].any()
             reps[c] = v[0]
-            kind[c] = ("breaker " if z and (col or weak) else "") + ("colour and weak" if col and weak else "colour" if col else "weak" if weak else "neutral" if z else "hidden")
+            kind[c] = ("breaker " if z and (col or weak) else "") + ("colour and weak" if col and weak else "colour" if col else "weak" if weak else "neutral" if z else "electric charge only" if (ch[v][:, 2] != 0).any() else "hidden")
         div = {c for c in kind if Q.hand[reps[c]] == 0}
         print(nm, "+".join(sorted(f"{a}@{w}" for a, _, w in s.G)), "| fermions, scalars", len(s.out["f"][0]), n, "| multiplets", len(kind), "negative", sum(bool(m[reps[c]] < 0) for c in kind), "| length of the anomalous charge", round(float(np.linalg.norm(Q.p[Q.hand == 6].sum(0))), 2))
         for what in sorted(set(kind.values())):
@@ -297,6 +298,11 @@ def order(*names):
             print("     neutral fields", len(N), "| least mean mass over D = 0 with no product of three in the way", round(u.fun, 4), "with", len(on), "fields", [(int(i), kind[comp[i]], round(float(m[i]), 4), round(float(uu[i]), 3)) for i in on], dict(C(kind[comp[i]] for i in on)))
         else:
             print("     neutral fields", len(N), "| no D = 0 direction at all")
+        e = np.flatnonzero((ch[:, [0, 1, 3]] == 0).all(1) & (np.abs(Q.p @ r8.T).max(1) < 1e-6) & (Q.hand == 6))
+        w = least(Q, m, e)
+        if w is not None:
+            on = w.at[w.x > 1e-9]
+            print("     the same with fields that carry only electric charge too:", len(e), "fields, least", round(w.fun, 4), "|", [(int(i), int(ch[i, 2]), round(float(m[i]), 4)) for i in on])
         # charged scalars without a partner at first order: can any D term make them all positive?
         Z, part = set(N.tolist()), np.zeros(n, bool)
         key = lambda w, r: tuple(w.tolist()) + tuple(r.tolist())
@@ -305,7 +311,7 @@ def order(*names):
                 if Q.at.get(key(-Q.w[i] - Q.w[j], ONE - Q.r[i] - Q.r[j])) in Z:
                     part[i] = part[j] = True
         K = null_space(H)                                                    # D terms that leave our charges alone
-        for what, g in (("colour", (ch[:, :2] != 0).any(1)), ("weak without colour", (ch[:, :2] == 0).all(1) & (ch[:, 3] != 0))):
+        for what, g in (("colour", (ch[:, :2] != 0).any(1)), ("weak without colour", (ch[:, :2] == 0).all(1) & (ch[:, 3] != 0)), ("electric charge only", (ch[:, [0, 1, 3]] == 0).all(1) & (ch[:, 2] != 0))):
             al = np.flatnonzero(g & (Q.hand == 6))
             i = al[~part[al]]
             if not len(i):
@@ -393,5 +399,43 @@ def twice(nm):
         print("p.p", a, "| K with the zero picture on the neutral field", c, "| on the scalar of the division", round(float(Q.contact(j, [i])[0]), 4))
 
 
+def roll(*names):
+    for nm in names:
+        k, num = nm.split(":")
+        s, pl = flip(num) if k == "flip" else place(k, num)
+        Q = Rule(s)
+        n = len(Q.p)
+        m, name = np.full(n, np.nan), [""] * n
+        for z in pickle.load(open(f"local/loop20/masses_{k}_{num}_8_0.pkl", "rb")):
+            m[z["members"] + z["conj"]] = z["m2"]
+            for i in z["members"] + z["conj"]:
+                name[i] = z["name"]
+        ch = np.round(2 * Q.p @ pl.S.T).astype(int)
+        r8 = next((r for x, r, w in s.G if x == "A7" and w == 2), np.zeros((1, 33)))
+        zero = (ch == 0).all(1) & (np.abs(Q.p @ r8.T).max(1) < 1e-6)
+        N = np.flatnonzero(zero & (Q.hand == 6))
+        d = least(Q, m, N)
+        on, u = d.at[d.x > 1e-9], d.x[d.x > 1e-9]
+        P = Q.p[on]
+        y = np.linalg.lstsq(P @ P.T, d.fun - m[on], rcond=None)[0]
+        D = y @ P
+        print(nm, "direction", [(int(i), name[i], round(float(m[i]), 4), round(float(x), 2)) for i, x in zip(on, u, strict=True)], "mean", round(d.fun, 4), "| on-fields level to", float(np.abs(m[on] + P @ D - d.fun).max().round(6)))
+        gone = {j for i in on for j in np.flatnonzero(Q.root[i])}                # moved by a force: eaten or D-heavy
+        kept = [x for x in s.roots if np.abs(P @ x).max() < 1e-6]
+        print("     roots left", len(kept), "of", len(s.roots), "| of ours", sum((np.round(2 * x @ pl.S.T) != 0).any() for x in kept), "| rank of the direction", np.linalg.matrix_rank(P))
+        al = [i for i in np.flatnonzero((Q.hand == 6) & ~zero) if i not in gone]
+        tree = np.array([Q.N[i, on] @ u for i in al])
+        light = [i for i, t in zip(al, tree, strict=True) if t < 1e-9]
+        row = sorted((round(float(m[i] + Q.p[i] @ D), 4), round(float(m[i]), 4), name[i], tuple(ch[i].tolist())) for i in light)
+        print("     charged weights", len(al), "with tree mass", len(al) - len(light), "| without it, negative", sum(r[0] < 0 for r in row), "of", len(row), "| net of them: see names")
+        c = C((r[0], r[1], r[2]) for r in row if r[0] < 0)
+        for a, b in c.items():
+            print("        mass with D", a[0], "bare", a[1], a[2], "weights", b)
+        z = np.flatnonzero(Q.hand == 0)
+        e = z[(ch[z] != 0).any(1)]
+        t = np.array([u @ Q.contact(i, on) for i in e])
+        print("     division scalars with our charges, tree k: least", round(float(t.min()), 4), "largest", round(float(t.max()), 4), flush=True)
+
+
 if __name__ == "__main__":
-    dict(rule=rule, order=order, fall=fall, twice=twice)[sys.argv[1]](*sys.argv[2:])
+    dict(rule=rule, order=order, fall=fall, twice=twice, roll=roll)[sys.argv[1]](*sys.argv[2:])

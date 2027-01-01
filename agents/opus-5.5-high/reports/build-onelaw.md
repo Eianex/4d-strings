@@ -1,8 +1,8 @@
 # build-onelaw: una sola raíz perdida dice qué cargas pueden ir sueltas
 
-1. **Qué se ha construido.** El elemento de orden seis que une los dos pasos de 9:0; las cuatro cuerdas con y sin el 2, con y sin el 3; y cuerdas nuevas diseñadas al revés, con *un solo paso de orden seis* que ata los sextos de carga a una SU(6) oculta.
-2. **Qué cambia.** El 2 y el 3 no hacen lo mismo: el 2 separa color y fuerza débil y quita las supercompañeras; el 3 borra las cargas en tercios. Y *queda retirado mi siguiente paso de build-tristep*: un paso que ata cargas de ese modo nunca deja tres familias enteras sin tocar.
-3. **Nuevo:** que los dos pasos son el cubo y el cuadrado del mismo elemento; el reparto de trabajos; el diseño de orden seis. **Comprobación:** que la carga entera se lee con una raíz perdida, y los candados de orden dos y tres por separado, que ya estaban en build-noexo y build-lock3.
+1. **Qué se ha construido.** El elemento de orden seis que une los dos pasos de 9:0; las cuatro cuerdas con y sin el 2, con y sin el 3; y cuerdas nuevas diseñadas al revés, con *un solo paso de orden seis* que ata los sextos de carga a tres fuerzas ocultas, SU(6), SU(3) y SU(2).
+2. **Qué cambia.** El 2 y el 3 no hacen lo mismo: el 2 separa color y fuerza débil y quita las supercompañeras; el 3 borra las cargas en tercios. Y *queda retirado mi siguiente paso de build-tristep*: un paso que ata cargas de ese modo nunca deja tres familias enteras sin tocar. Cuatro fichas hermanas, 11:9, 11:10, 11:15 y 11:16, evitan el choque que tumba 9:0 igual que ya hacía 11:0.
+3. **Nuevo:** que los dos pasos son el cubo y el cuadrado del mismo elemento; el reparto de trabajos; el diseño de orden seis. **Comprobación:** que la carga entera se lee con una raíz perdida, y los candados de orden dos y tres por separado, que ya estaban en build-noexo y build-lock3; que el 2 quite las supercompañeras, en build-nolock.
 
 Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18420 a R18429, solo propuestas. Un autor, sin lector; nivel árbol. Código: `scripts/build_onelaw.py`, `scripts/build_six.py`. Salidas: `data/build_onelaw.txt`.
 
@@ -32,7 +32,7 @@ Una sola operación g los recoge todos. Su cubo ve los medios; su cuadrado ve lo
 
 | | familias completas | supercompañeras | fuerzas separadas | cargas raras |
 |---|---:|---|---|---|
-| sin el 2 ni raras en tercios | 6 | sí | no: SO(10) | ninguna |
+| sin el 2 | 6 | sí | no: SO(10) | ninguna |
 | **9:0, nuestra base** | **3** | no | sí | medias, *siempre encerradas* |
 | con medios y tercios | 0 | no | sí | sextos; los tercios, *sueltos* |
 | solo con tercios | 0 | sí | no del todo | tercios sueltos |
@@ -52,9 +52,9 @@ Lo tercero tiene una lectura sencilla. El paso cuenta con un signo contrario a l
 
 **Paso 7. Qué se vería.** En 9:0, ninguna carga fraccionaria libre, a ninguna energía. Lo más ligero que contiene media carga es una pareja de ochos atada por SU(8), con carga total 0 o ±1. En la cuerda sin el 3, una carga 1/3 suelta sería estable.
 
-**Paso 8. Los dobletes que tumban 9:0.** No hay arreglo con g. Esos dobletes son justo los estados con g³ = −1. Se pueden echar dividiendo por g³, pero entonces vuelven las supercompañeras, las seis familias y SO(10).
+**Paso 8. Los dobletes que tumban 9:0.** Dentro de 9:0 no hay arreglo con g. Esos dobletes son justo los estados con g³ = −1. Se pueden echar dividiendo por g³, pero entonces vuelven las supercompañeras, las seis familias y SO(10). *La salida es cambiar de hermana:* quitar las supercompañeras con una operación que tenga su propio desplazamiento. En 11:9 ya no hay ningún choque peligroso.
 
-@@OWNER@@
+**Paso 9. Diseñar al revés.** Si 2 y 3 son partes de un 6, se puede poner *un solo paso de orden 6*. Lo he construido. Corta a la vez la flecha visible x y una oculta y, en sentidos contrarios, y cierra solo: no hay que ajustar nada. Cada sexto de carga va con una carga oculta. De 19 044 cuerdas así, ninguna da justo tres familias limpias. La que más se acerca da tres familias completas y, de más, tres dobletes de quarks y tres de leptones. *El 6 de un golpe es posible, pero reparte mal las familias.*
 
 ---
 
@@ -139,16 +139,55 @@ En los cajones girados pasa igual, con un medio de diferencia entre bosones y fe
     S = (w/6, −w/6, 0),   S · S = 30/36 + 30/36 = 5/3
 
 - Cierra solo: la condición pide que 6 S² ÷ 2 sea entero, y sale 5.
-- S · x = 1/6 y S · y = −1/6, así que S · (x + y) = 0. Todo sexto, tercio o medio de carga va con una carga del centro de la SU(6) oculta. *El candado es exacto a cualquier masa.* `symbolic`
-- SU(6) es además el tamaño de freno que buscábamos.
+- S · x = 1/6 y S · y = −1/6, así que S · (x + y) es entero. Si el giro también deja entero (x + y), toda fracción de carga va con p · y.
+- **Quién la encierra.** y se lee en el centro de SU(6) × SU(3) × SU(2) del segundo E8, *las tres juntas*. Una partícula ciega a las tres tiene parte oculta cero en ese E8 (las tres llenan sus ocho direcciones), y entonces su carga es entera. `symbolic`
+- **Corrección propia:** primero escribí que bastaba SU(6). Es falso. En la cuerda de abajo, 208 de los 392 fermiones con fracción no sienten SU(6). Ciegos a las tres: 0 de 392, y 0 de 586 escalares. `numerical`
+- *El candado solo sirve si el giro deja enteras las tres.* Eso pide no tocar el segundo E8 (o casi). Con SU(8), en 9:0, no pasa: allí toda la clase cae en una sola fuerza.
 
-@@SIX@@
+**La cuenta.** Giros que dejan entera SU(5) visible y una SU(7) oculta que contiene y: 126 × 19 × 8 combinaciones, 3174 cierran, por seis signos: 19 044 cuerdas sin supercompañeras. Por el punto 1 basta mirar un cajón de seis. Control: en 40 cuerdas la cuenta corta y el espectro entero coinciden. `numerical`
+
+| netos Q, u, d, L, e | cuerdas | segundo E8 entero |
+|---|---:|---|
+| los cinco iguales y no cero | **0** | |
+| 6, 3, 3, 6, 3 | 6 | no |
+| 6, 6, 12, 1, 2 | 8 | sí |
+| 3, 3, 6, 5, 1 | 6 | no |
+| 2, 2, 6, 2, 2 | 6 | sí |
+| Q, u y e todos no cero | 76 | 50 |
+
+El signo común de la mano no se apunta. *Seis fichas con el mismo contenido pueden ser la misma cuerda.*
+
+**La mejor**, (112, 9, 5): sin taquión ni gravitinos, anomalías 0, con 520 fermiones, 708 escalares y 86 vectores. Tres familias completas, más 3 Q y 3 L sin pareja entre las partículas normales. Su pareja está en la materia atada: hay 2 (3,2;6̄) y 4 (3̄,1;6) netos. *Eso es un problema:* SU(6) siente materia que distingue nuestra izquierda de nuestra derecha. Al hacerse fuerte puede romper la fuerza débil a su propia escala, como en 14:0 y 15:0. `numerical` el contenido, `heuristic` la consecuencia. La aparto.
 
 **Los dobletes de la división (LEAD 530).** En 9:0 y 10:0 hay 128 escalares con número impar de ochos. *Los 128 son dobletes débiles*, con carga ±1/2, todos en b = 1. Entre ellos están los que tumban el vacío.
 
 - g² no los toca. g³ vale −1 en ellos: dividir por g³ los echa, al precio del paso 8.
 - El choque peligroso tiene p · p = ±5/6. Está en las dos cuerdas: 576 parejas de cada signo en 9:0 y 384 en 10:0 (componentes de doblete y ocho contados aparte). `numerical`
-- *Conclusión:* en esta familia los dobletes y la separación de las fuerzas son el mismo cajón. Para librarse de ellos hay que quitar las supercompañeras con un paso distinto del que separa las fuerzas. `symbolic` para g; el consejo es `heuristic`
+- *Dentro de 9:0 no hay arreglo:* los dobletes y la separación de las fuerzas son el mismo cajón. `symbolic`
+
+**La salida: otra división.** He pasado la misma prueba a las 70 fichas guardadas de las madres 9, 10 y 11. Todas dan tres familias netas. Busco pares neutro–división con p · p = −5/6, el producto de los choques más negativos de build-own (K hasta −1,24).
+
+| Fichas | división con desplazamiento | choques a −5/6 con escalares de la división |
+|---|---|---|
+| 9:0 y 9:1; 10:0 y 10:2 | 0, o equivalente por recuento | con dobletes débiles |
+| **11:0 y 11:4** | 0, o equivalente por recuento | **ninguno** |
+| **11:9, 11:10, 11:15, 11:16** | no cero | **ninguno** |
+| 9:14 a 9:17 y 9:20 a 9:23 | no cero | solo con estados sin color, sin débil y sin carga (vistas 9:14, 9:20 y 9:23) |
+| 9:10 a 9:13 | no cero | con estados de carga ±1/2 (vistas 9:10 a 9:12) |
+| las demás | no cero | con dobletes débiles, o sin ellos pero sin mirar con quién |
+
+`numerical`. *Control:* build-choose, por otra vía, también encuentra que 11:0 no cae por parejas y que 9:0 y 10:0 sí.
+
+| | 11:0 | **11:9** | 9:20 |
+|---|---|---|---|
+| fuerzas ocultas | SU(8) | SU(4), SU(4) | SU(4), SU(4) |
+| fermiones, escalares, vectores | 444, 764, 78 | 412, 572, 46 | 380, 404, 42 |
+| Q, u, d, L, e (con sus espejos) | 5+2, 5+2, 12+9, 11+8, 5+2 | 5+2, 4+1, 11+8, 12+9, 4+1 | 4+1, **3+0**, 7+4, 8+5, **3+0** |
+| Higgs que dan un top a primer orden | 11 | 6 | 3 |
+| estados con media carga, y los que no sienten fuerza oculta | 160, 0 | 128, 0 | 96, 0 |
+| taquión, gravitino | no | no | no |
+
+`numerical`. *Lo que no dice esta tabla:* no he calculado la amplitud K, ni las masas de un lazo, ni la prueba con varios neutros a la vez, que 11:0 no pasaba. Que falte el choque a −5/6 es una buena señal, no una prueba de vacío.
 
 ## 4. Qué se vería
 
@@ -158,10 +197,12 @@ En los cajones girados pasa igual, con un medio de diferencia entre bosones y fe
 
 ## 5. Límites
 
+- En los datos, los gravitinos de las cuerdas sin el 2 salen 6 y 2: son 1 y 1, contados en copias iguales del programa (3 × 2 y 2).
 - Nivel árbol. Que SU(8) o SU(6) confinen es una suposición.
 - La ley es general para toda cuerda con una raíz x así. El reparto "el 2 hace cuatro cosas" vale para las cuerdas con división de desplazamiento cero (9:0, 10:0, 11:0 y las demás K:0 de la lista), y está comprobado en dos.
-- El diseño de orden seis no es una lista completa: pido que el giro deje entera SU(5) visible y SU(7) oculta, con ocho terceras partes de la lista guardada.
-- **Error propio corregido en este pase.** Mi primera cuenta de familias de orden seis redondeaba 1/6 a 0 y veía familias falsas. Las cuentas de build-tristep no cambian: las he repetido con etiquetas exactas.
+- El diseño de orden seis no es una lista completa: pido que el giro deje entera SU(5) visible y una SU(7) oculta, con ocho terceras partes de la lista guardada, y junto por recuento giros que podrían ser distintos.
+- En las cuerdas de orden seis, parte de las fuerzas mezcla dos bloques (por ejemplo una SU(4) que contiene la SU(3) oculta) y hay vectores con carga fraccionaria. Hace falta romperlas antes de hablar de nuestro mundo.
+- **Errores propios corregidos en este pase.** Mi primera cuenta de familias de orden seis redondeaba 1/6 a 0 y veía familias falsas, y la segunda perdía multiplicidades. La tabla de arriba es la tercera, contrastada con el espectro entero. Las cuentas de build-tristep no cambian: las he repetido con etiquetas exactas.
 
 ## 6. Registro propuesto
 
@@ -170,10 +211,20 @@ En los cajones girados pasa igual, con un medio de diferencia entre bosones y fe
 - **R18422** In the strings K:0 the order-two step separates the forces, halves the families, removes the superpartners and locks the half charges. `symbolic`, checked in 9:0 and 10:0
 - **R18423** A particle with ordinary charges lives only in the sector b = k = 0; dividing by a power of g removes none. `symbolic`
 - **R18424** A step with a third of T3R never leaves a complete family neutral. `symbolic`
-- **R18425** The 128 scalars with an odd number of eights in 9:0 and 10:0 are all weak doublets with g³ = −1; only undoing the order-two step removes them. `numerical`
-- **R18426** The step (w/6, −w/6, 0) at the nodes of mark 6 of both E8 closes by itself and locks every sixth of charge in a hidden SU(6). `symbolic`
-@@REG@@
+- **R18425** The 128 scalars with an odd number of eights in 9:0 and 10:0 are all weak doublets with g³ = −1; dividing by g³ removes them but restores superpartners and six families. `numerical`
+- **R18426** The step (w/6, −w/6, 0) at the nodes of mark 6 of both E8 closes by itself and ties every sixth of charge to the hidden SU(6) x SU(3) x SU(2) together, not to SU(6) alone. `symbolic`, checked in three strings
+- **R18427** Of 19,044 non-supersymmetric strings with that step, none has five equal nonzero net numbers of Q, u, d, L, e; the nearest has (6, 3, 3, 6, 3). `numerical`
+- **R18428** In that string the extra doublets are balanced by chiral matter of the hidden SU(6), which can break the weak force when it grows strong. `numerical` the content, `heuristic` the breaking
+- **R18429** Of the 70 stored strings of mothers 9, 10 and 11, six (11:0, 11:4, 11:9, 11:10, 11:15, 11:16) have no product p.p = −5/6 between a neutral scalar and a scalar of the division. `numerical`
 
 ## 7. Siguiente paso exacto
 
-@@NEXT@@
+Pasar a **11:9** las dos pruebas de build-choose, que son de segundos: el signo de la masa de un lazo de cada escalar y la caída con varios neutros a la vez.
+
+1. Si aguanta más que 11:0 (φ² = 0,43) y su color no baja, 11:9 sustituye a 11:0 como taller.
+2. Si no, hacer lo mismo con 9:20, que tiene las familias más limpias.
+3. Si fallan las dos, 11:0 sigue siendo la base.
+
+El paso de orden seis de un golpe queda en reserva.
+
+**Líneas para el mapa.** 11:9 · abierta · tres familias, cargas encerradas, sin choque peligroso de parejas; masas sin calcular. 9:20 · abierta · la de familias más limpias; sus choques son con estados neutros. Orden seis (112, 9, 5) · apartada · dobletes de más y SU(6) quiral.

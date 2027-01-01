@@ -148,5 +148,53 @@ def more(k, name):
     print("   left vectors above the massless level by (b, t)", dict(n), "| against the law", bad, flush=True)
 
 
+def sisters(k, first="0", last="99"):
+    """every stored string K:i: what the order-two step cuts, weak doublets with g^3 = -1 among the scalars, and products p.p = -5/6 with neutral scalars (they meet a state of the division at 1/6 of a level)"""
+    M = B.Mother(int(k))
+    rows = pickle.load(open(B.D + f"good{k}.pkl", "rb"))
+    for i, (_r, d, e, three, _l) in list(enumerate(rows))[int(first):int(last)]:
+        s = B.NoSusy(M, d, *e).spectrum()
+        p = B.Place(s, B.readings(s)[three[0]])
+        S = p.g * p.S
+        x = S[2]
+        b, sec = p.b, s.out["s"][2]
+        half = lambda v, x=x: round(float(2 * v @ x)) % 2
+        lab = np.round(36 * p.b @ S.T).astype(int)
+        f = np.round(36 * p.g * p.f @ p.S.T).astype(int)
+        net = tuple(int(sum(w * (f == w * 36 * np.array(B.KIND[q])).all(1).sum() for w in (1, -1))) for q in "QudLe")
+        weak = (np.abs(lab[:, 3]) > 1) & (np.abs(lab[:, :2]).max(1) < 1)
+        frac = ~whole(p.b @ x)
+        neu = np.abs(lab).max(1) < 1
+        div = sec[:, 2] == 1
+        q = lambda c, p=p, neu=neu: int((np.abs(p.b[neu] @ p.b[c].T + 5 / 6) < 1e-4).sum()) if c.any() and neu.any() else 0
+        print(f"{k}:{i} | x.W {half(M.W) / 2} x.d {half(s.D) / 2} | d^2 {round(s.d2, 2)} | net {net} | scalars {len(b)}, of the division {int(div.sum())} | uncoloured weak doublets with a half {int((weak & frac).sum())}, in the division {int((weak & frac & div).sum())} | neutral {int(neu.sum())} | products -5/6: with weak states of the division {q(weak & div)}, with any state of the division {q(div)}", flush=True)
+
+
+def sister(k, i):
+    """one of them: forces, superpartners, loose charges, light content, and who meets the neutral scalars at p.p = -5/6"""
+    M = B.Mother(int(k))
+    _r, d, e, three, _l = pickle.load(open(B.D + f"good{k}.pkl", "rb"))[int(i)]
+    s = B.NoSusy(M, d, *e).spectrum()
+    p = B.Place(s, B.readings(s)[three[0]])
+    S = p.g * p.S
+    x, div = S[2], s.out["s"][2][:, 2] == 1
+    print(f"{k}:{i} | group", "+".join(sorted(f"{n}@{w}" for n, _, w in s.G)), "| f, s, v", [len(s.out[q][0]) for q in "fsv"], "| tachyon, gravitini", s.tachyon(), s.gravitino(), "| anomaly", [round(float(y), 4) for y in B.anomaly(s)])
+    hid = np.vstack([r for _, r, w in s.G if w > 1])
+    for kd, P in (("fermions", p.f), ("scalars", p.b)):
+        fr = ~whole(P @ x)
+        bl = np.abs(P @ hid.T).max(1) < 1e-6
+        free = fr & bl
+        print("   ", kd, "with half charge", int(fr.sum()), "| of them blind to every hidden force", int(free.sum()), "| hidden forces they feel", dict(C(tuple(n for n, r, w in s.G if w > 1 and np.abs(r @ v).max() > 1e-6) for v in P[fr])))
+    lab = np.round(36 * p.b @ S.T).astype(int) / 36
+    n = {q: (int((p.lf == 2 * np.array(v)).all(1).sum()), int((p.lf == -2 * np.array(v)).all(1).sum())) for q, v in B.KIND.items()}
+    print("    fermions (field, mirror)", n, "| Higgs scalars", len(p.B["H_u"]), len(p.B["H_d"]))
+    neu = np.abs(lab).max(1) < .01
+    hit = (np.abs(p.b[neu] @ p.b.T + 5 / 6) < 1e-4)
+    kind = lambda v, q: ("coloured " if np.abs(v[:2]).max() > .01 else "") + ("weak " if abs(v[3]) > .01 else "") + f"charge {round(float(q), 2)}"
+    print("    who meets a neutral scalar at -5/6", dict(C(("division " if div[j] else "plain ") + kind(lab[j], p.b[j] @ (T3.QEM @ S)) for j in np.flatnonzero(hit.any(0)))))
+    terms = p.tops()
+    print("    first-order tops", str(terms)[:160], flush=True)
+
+
 if __name__ == "__main__":
-    {"gen": gen, "four": four, "more": more}[sys.argv[1]](*sys.argv[2:])
+    {"gen": gen, "four": four, "more": more, "sisters": sisters, "sister": sister}[sys.argv[1]](*sys.argv[2:])

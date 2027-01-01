@@ -149,12 +149,12 @@ def quick(x, S):
     P = []
     for (a, c), Rt in B.RT[0].items():
         aa = a if a < 4 else a - 6
-        for kind, cl, g, h in {(y[0], y[1], round(y[2], 6), round(y[3], 6)) for y in Rt}:
+        for (kind, cl, g, h), m in C((y[0], y[1], round(y[2], 6), round(y[3], 6)) for y in Rt).items():
             if kind != "f":
                 continue
             X = x.join(aa, 0, c, 0, cl, 2.)
             if len(X):
-                P.append(X[whole(x.phases(aa, 0, c, 0, X, g, h)).all(1)])
+                P += [X[whole(x.phases(aa, 0, c, 0, X, g, h)).all(1)]] * m
     P = -np.vstack(P)
     lab = np.round(2 * P @ S.T).astype(int)
     return tuple(int(sum(w * (lab == w * 2 * np.array(B.KIND[q])).all(1).sum() for w in (1, -1))) for q in "QudLe")
@@ -186,6 +186,58 @@ def make(seconds, first="0", step="1", signs="01,02,00,10,11,12"):
     print("   by |Q|, |u|, |e|", sorted(C(tuple(abs(y[z]) for z in (0, 1, 4)) for y in n.elements() if y != "does not close").items()), flush=True)
 
 
+def hidden(i, j, k, e, z):
+    """net left-handed multiplets of SU(3) x SU(2) x hidden SU(6) with 6 x (charge + colour/3) of the highest weight"""
+    a, b, s = blocks()
+    V = turns(a, b)
+    v = np.concatenate([V[0][int(i)], V[1][int(j)], V[2][int(k)]])
+    x = build(v, s, int(z), int(e)).spectrum()
+    F = -x.out["f"][0]
+    c = np.array(a.place[:2])
+    A5 = np.vstack([r for n, r, w in x.G if n == "A5" and w == 2])[:, 12:24]          # simple roots
+    o = [next(q for q in range(6) if sum(abs(A5[q] @ y) > .5 for y in A5) == 2)]
+    while len(o) < 6 and (n := [q for q in range(len(A5)) if q not in o and abs(A5[q] @ A5[o[-1]]) > .5]):
+        o.append(n[0])
+    A5 = A5[o]
+    l = np.c_[np.round(F[:, :12] @ np.c_[c.T, a.place[3]]), np.round(F[:, 12:24] @ A5.T)].astype(int)
+    q = np.round(6 * F[:, :12] @ a.x).astype(int) % 6
+    n = C()
+    for w, y in zip(l[(l >= 0).all(1)].tolist(), q[(l >= 0).all(1)].tolist(), strict=True):
+        n[tuple(w[:2]), w[2], tuple(w[3:]), y] += 1
+        n[tuple(w[:2][::-1]), w[2], tuple(w[3:][::-1]), -y % 6] -= 1
+    for w, m in sorted(n.items()):
+        if m > 0:
+            print("   ", m, "colour", w[0], "weak", w[1], "SU(6)", w[2], "| 6 (Q + colour/3) mod 6:", w[3])
+
+
+def lock(i, j, k, e, z):
+    """massless states with a fraction of charge that feel no hidden force of the second E8 (SU(6) alone, and the three that the step leaves)"""
+    a, b, s = blocks()
+    V = turns(a, b)
+    v = np.concatenate([V[0][int(i)], V[1][int(j)], V[2][int(k)]])
+    x = build(v, s, int(z), int(e)).spectrum()
+    A5 = np.vstack([r for n, r, w in x.G if n == "A5" and w == 2])
+    al = np.pad(np.vstack([b.a5, b.a2, b.a1]), ((0, 0), (12, 9)))             # SU(6) x SU(3) x SU(2) of the step, whole or not in this string
+    print("string", (i, j, k, e, z), "| V keeps the hidden E8", bool(whole(b.r @ V[1][int(j)]).all()), "| forces of the second E8", [n for n, r, w in x.G if w == 2], "| forces across two blocks", [n for n, r, w in x.G if w == 0], "| net", tuple(nets(x, np.c_[a.place, np.zeros((4, 21))]).values()), "| tachyon", x.bad()[0])
+    for kd in "fs":
+        p = -x.out[kd][0]
+        q = np.round(6 * p[:, :12] @ a.x).astype(int) % 6
+        print("   ", kd, "with a fraction", int((q != 0).sum()), "| blind to SU(6)", int(((q != 0) & (np.abs(p @ A5.T).max(1) < 1e-6)).sum()), "| blind to SU(6) x SU(3) x SU(2) of the second E8", int(((q != 0) & (np.abs(p @ al.T).max(1) < 1e-6)).sum()), flush=True)
+
+
+def test(n):
+    """quick count against the whole spectrum on N strings taken at even distance"""
+    a, b, s = blocks()
+    V = turns(a, b)
+    L, S, bad = triples(V, s), np.c_[a.place, np.zeros((4, 21))], 0
+    for q in range(int(n)):
+        i, j, k = L[q * len(L) // int(n)]
+        v = np.concatenate([V[0][i], V[1][j], V[2][k]])
+        x = build(v, s, q % 2, q // 2 % 3)
+        bad += quick(x, S) != tuple(nets(x.spectrum(), S).values())
+    print("strings", n, "| quick and whole count differ in", bad)
+
+
 def check(i, j, k, e, z=0):
     """one string: quick count against the whole spectrum, content, tachyon, gravitini, anomaly, charges by sector, with and without superpartners"""
     a, b, s = blocks()
@@ -198,12 +250,12 @@ def check(i, j, k, e, z=0):
         x.spectrum()
         print("supersymmetric sister" if susy else "string", (i, j, k), "torsions z, e", z, e, "| quick", f, "whole", tuple(nets(x, S).values()), "| group", "+".join(sorted(f"{y[0]}@{y[2]}" for y in x.G)), "| f, s, v", [len(x.out[y][0]) for y in "fsv"], "| tachyon, gravitini", x.bad(), "| anomaly", [round(float(y), 5) for y in B.anomaly(x)], flush=True)
         X, Y = np.r_[a.x, np.zeros(21)], np.r_[np.zeros(12), b.x, np.zeros(9)]
-        for z in "fsv":
-            p, sec = -x.out[z][0], x.out[z][2]
+        for kd in "fsv":
+            p, sec = -x.out[kd][0], x.out[kd][2]
             q = np.round(6 * (p @ X)).astype(int) % 6
             w = np.round(6 * (p @ Y)).astype(int) % 6
-            print("    ", z, "(6 (Q + colour/3), 6 p.y) mod 6", dict(sorted(C(zip(q.tolist(), w.tolist(), strict=True)).items())), "| sectors (b, t)", dict(sorted(C((int(y[1]), int(y[3])) for y in sec).items())))
+            print("    ", kd, "(6 (Q + colour/3), 6 p.y) mod 6", dict(sorted(C(zip(q.tolist(), w.tolist(), strict=True)).items())), "| sectors (b, t)", dict(sorted(C((int(y[1]), int(y[3])) for y in sec).items())))
 
 
 if __name__ == "__main__":
-    {"parts": parts, "make": make, "check": check}[sys.argv[1]](*sys.argv[2:])
+    {"parts": parts, "make": make, "check": check, "test": test, "hidden": hidden, "lock": lock}[sys.argv[1]](*sys.argv[2:])

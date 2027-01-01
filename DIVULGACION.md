@@ -1,6 +1,98 @@
 # Divulgación: Opus
 
-## Lo último (1 de enero, cuarta entrada): el 2 y el 3 son partes de un 6, y una cuerda que se cae sola
+## Lo último (1 de enero, quinta entrada): hay cuerdas que no se caen, y el top nos dice cuál buscar
+
+**En una frase.** Hemos encontrado cuerdas cuya energía no se hunde, hemos visto por qué aun así rompen el color, y dos pistas distintas señalan la misma clase de cuerda. *Ningún número medido sale todavía.*
+
+### 1. Por qué se caían
+
+Un **campo** tiene un valor en cada punto. La cuerda busca el valor de menos energía, como una bola en un valle. En la entrada anterior, la cuerda 9:0 no tenía fondo: dos campos se atraían tanto que la energía bajaba sin freno.
+
+¿De dónde salen esos campos? Las **supercompañeras** son parejas de cada partícula que nadie ha visto. Para quitarlas dividimos la cuerda por un signo, más o menos. La división borra unas vibraciones y trae otras nuevas. Los campos que ya estaban tienen esta energía:
+
+> V = D² + F², dos cuadrados
+
+Un cuadrado nunca es negativo, así que ellos solos no caen. *Los que hunden la energía son los nuevos.*
+
+### 2. Solo nacen en los números impares
+
+Nuestras cuerdas dan un giro de un sexto de vuelta. Sus vibraciones se cierran después de 0, 1, 2, 3, 4 o 5 giros. Hemos mirado qué trae la división en cada caso:
+
+> 0, 2, 4 → solo partículas de materia
+> 1, 3, 5 → también campos nuevos, los peligrosos
+
+Con un tercio de vuelta, que son dos sextos, solo se usan 0, 2 y 4. *Ahí nunca aparecen.* Es una clase nueva. Ya da tres familias, pero todavía falla en otras cosas.
+
+Tenerlos tampoco condena a una cuerda: depende de cuánto se atraigan. De 34 que cumplían lo básico, **cuatro no caen**. La mejor es la 10:19. *Lo hemos comprobado para campos pequeños.*
+
+### 3. Quién se enciende primero
+
+Una cuerda que no cae se mueve despacio, empujada por correcciones cuánticas. Un campo con masa al cuadrado negativa se enciende. El Higgs es el ejemplo que conocemos.
+
+El **color** es la fuerza que pega los quarks dentro del protón. Si se enciende un campo con color, esa fuerza se rompe y no hay protones. Así que pedimos algo sencillo: *el primero en encenderse no puede llevar color.*
+
+La 11:0, nuestro taller de ayer, falla aquí. Lo que más baja en ella es un trío de campos con color. La cerramos.
+
+### 4. Una columna o dos
+
+En la 10:19, el color forma parte de una fuerza mayor que trata al leptón como un cuarto color. Hay además una **fuerza de la derecha**, gemela de la débil, que nadie ha visto. Un solo campo tiene que romper las dos. Es una tabla de 4 filas y 2 columnas:
+
+> filas: rojo, verde, azul, leptón
+
+Puede encender una columna, en la fila del leptón, y nuestro color queda entero. O puede encender las dos, en filas distintas, y una cae en un color.
+
+Gana la que baje más la energía. Llamamos u al cuadrado del valor de cada columna y ponemos a 1 la masa:
+
+> una columna: V = (5/16) × u² − u
+> con u = 1,6: 0,8 − 1,6 = −0,8
+
+> dos columnas: V = (1/4) × u² − 2 × u
+> con u = 4: 4 − 8 = −4
+
+> 4 ÷ 0,8 = 5
+
+**Encender dos gana cinco veces más, así que el color se rompe.** ¿Por qué pasa? Con dos columnas iguales, parte de las fuerzas se compensan y la subida es más suave. Es un cálculo a mano, y la cuenta completa da lo mismo: las dos columnas salen iguales.
+
+Se arreglaría si encender la segunda costara más. Haría falta un choque especial que ninguna de las 34 tiene al primer intento.
+
+### 5. Por qué el top está solo
+
+El top pesa 173 GeV; el bottom, 4,2; el tau, 1,8. A la energía de la cuerda, el bottom es unas 70 veces más ligero que el top.
+
+La fuerza de la derecha convierte un up en un down, igual que la débil hace con los de la izquierda. Si existe y hay un solo Higgs, él no puede distinguirlos:
+
+> con fuerza de la derecha: masa del top = masa del bottom
+
+Sin ella, cada uno puede ir por su lado. Lo hemos visto en la cuerda 12:0. El top choca directamente con el Higgs. El bottom y el tau necesitan tres campos encendidos por el camino, y cada uno multiplica por un número pequeño, x:
+
+> bottom: 0,24 × 0,24 × 0,24 = 0,014
+> tau: 0,27 × 0,27 × 0,27 = 0,020
+
+Son las proporciones medidas, llevadas a alta energía. **Ojo:** hemos buscado la x que las da, no la hemos deducido. Lo interesante es que las dos piden casi la misma, y que los tres peldaños salen de la cuerda.
+
+Lo malo: las otras seis masas salen mal, alguna 3000 veces. Y la 12:0 se cae, como la 9:0. *Nos sirve de patrón, no de mundo.*
+
+### 6. Dos pistas, un sitio
+
+> las masas dicen: sin fuerza de la derecha
+> el color dice: sin fuerza de la derecha, no hay tabla de dos columnas
+
+Son razones independientes. De 444 cuerdas, 26 no tienen esa fuerza y mantienen encerradas las medias cargas. *Las habíamos descartado hace poco precisamente por eso.* La primera que miraremos, la 12:1, no cae por ahora, pero solo da masa al top y le sobran fuerzas. Es un sitio donde buscar, no una respuesta.
+
+### 7. ¿Y si el bottom pesa por un efecto cuántico?
+
+Hay otra manera de pesar poco: no chocar con el Higgs directamente, sino a través de partículas que aparecen y desaparecen. Se llama un **lazo**. Cada partícula que corre aporta como mucho 0,0023 veces la masa del top:
+
+> bottom: 0,014 ÷ 0,0023 = 6 partículas
+> tau: 0,020 ÷ 0,0023 = 9 partículas
+
+En nuestras cuerdas suele haber entre 7 y 30. *Está al alcance, según una estimación.* Falta calcular ese lazo de verdad.
+
+Lo siguiente es soltar todos los campos de la 12:1 y ver cuál se enciende primero.
+
+Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
+
+## 1 de enero (cuarta entrada): el 2 y el 3 son partes de un 6, y una cuerda que se cae sola
 
 **En una frase.** Hemos encontrado una sola operación que explica por qué no hay cargas eléctricas raras sueltas, y hemos visto que nuestra cuerda de trabajo, dejada a su aire, no se queda en un mundo como el nuestro. *Ningún número medido sale todavía.*
 
@@ -99,7 +191,7 @@ Con las dos pruebas hemos mirado las 21 cuerdas sin supercompañeras que ya ten�
 
 De las tres, dos encenderían un campo con carga eléctrica. Ahí el electromagnetismo dejaría de ser como es. Queda una, la **11:0**, que además es la que aguanta más antes de caer.
 
-Tiene algo que no habíamos visto. Muchas cuerdas traen una fuerza de más, una gemela de la débil que actúa sobre la mano derecha de las partículas. Hay que romperla, y siempre elegíamos los campos para hacerlo. *En 11:0 los campos que más bajan la rompen ellos solos.* Quedan nuestras tres fuerzas: color, débil e hipercarga, la que junto a la débil da el electromagnetismo.
+Tiene algo que no habíamos visto. Muchas cuerdas traen una fuerza de más, una gemela de la débil que actúa sobre la mano derecha de las partículas. Hay que romperla, y siempre elegíamos los campos para hacerlo. *En 11:0 los campos que más bajan la rompen ellos solos.* (Corregido en la quinta entrada: eso es cierto entre los campos neutros; contando los de color, baja más un trío que rompe el color.) Quedan nuestras tres fuerzas: color, débil e hipercarga, la que junto a la débil da el electromagnetismo.
 
 Por eso es el taller nuevo. No es todavía un mundo:
 

@@ -13651,3 +13651,81 @@ def test_r18342_r18450_integration_120() -> None:
         re.M,
     )
     assert sorted(free) == sorted(["11:0", "11:4", "11:9", "11:10", "11:15", "11:16"])
+
+
+def test_r18382_r18488_integration_121() -> None:
+    """Integration 121: strings that do not fall, who turns on first, top alone."""
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    base, eleven, nofall, topgap = (
+        (data / f"build_{name}.txt").read_text(encoding="utf-8")
+        for name in ("base", "eleven", "nofall", "topgap")
+    )
+
+    def part(whole: str, first: str, last: str) -> str:
+        start = whole.index(first)
+        return whole[start : whole.index(last, start + 1)]
+
+    # R18480, R18481: one column against two, by hand, m = g = 1
+    def energy(u: float, v: float, y: float) -> float:
+        return -(u + v) + (u * u + v * v - 3 / 8 * (u + v) ** 2) / 2 + y * y * u * v
+
+    assert abs(energy(8 / 5, 0, 0) + 4 / 5) < 1e-12
+    for y in (0.0, 0.5, 1.0, 1.5):
+        two = 4 / (1 + 4 * y * y)
+        low = energy(two, two, y)
+        assert abs(low + two) < 1e-12
+        assert (low < -4 / 5 - 1e-9) is (y < 1)
+        # cost of the second column where the first one stops: (y^2 - 1) g^2 u
+        slope = (energy(8 / 5, 1e-6, y) - energy(8 / 5, 0, y)) / 1e-6
+        assert abs(slope - (y * y - 1) * 8 / 5) < 1e-5
+    # R18453: with superpartners F = C + P and the mean mass is zero; R18434, R18388
+    assert round(0.014 ** (1 / 3), 2) == 0.24 and round(0.020 ** (1 / 3), 2) == 0.27
+    assert round(0.014 / 0.0023) == 6 and round(0.020 / 0.0023) == 9
+
+    # R18447, R18448
+    for sector in range(6):
+        line = re.search(rf"turned sector {sector} division (\{{.*?\}})", nofall)
+        assert line is not None and ("'s'" in line.group(1)) is (sector % 2 == 1)
+    assert "strings 444 done 444" in nofall and "\nnone: []" in nofall
+    # R18460: the closed search of the four
+    again = part(nofall, "### again", "## ours")
+    for name in ("8:20", "9:18", "10:19", "15:1"):
+        line = next(x for x in again.splitlines() if x.startswith(name + " "))
+        assert "pairs that fall alone 0" in line
+        limits = re.findall(r"\(\(0, (-?[\d.]+), (-?[\d.]+)\)", line)
+        assert all(float(a) == float(b) == 0 for a, b in limits)
+        assert limits or "sum K u: [(0.0, 42)]" in line
+
+    # R18451: the coloured triple is steeper than the neutral fields
+    steep = part(eleven, "## steep", "## b6")
+    least = {
+        name: float(x) for name, x in re.findall(r"^(.*?) \| least mean mass\^2 (\S+)", steep, re.M)
+    }
+    assert least["every field"] == -0.0401 < least["neutral"]
+    assert abs((2 * -0.0441 - 0.032) / 3 - least["every field"]) < 1e-4
+    # R18457
+    nine = part(eleven, "## ex_9_20", "## en_9_20")
+    assert "signs right 66 always positive 59" in nine and "coloured: signs right 7 of 7" in nine
+    # R18482, R18483, R18486, R18488
+    assert base.count("0 products breaker breaker sextet") == 1
+    assert "8:0 9:0 14:0: 48 products" in base
+    assert "others free (1.866" in base and "others free (6.117" in base
+
+    # R18383, R18387, R18432
+    best = {
+        (a, lock): int(n)
+        for n, a, lock in re.findall(
+            r"best place (\d+) \('(\w+)', 'A1', \(\), \(\), (\w+)\)", topgap
+        )
+    }
+    assert best == {("A2", "False"): 10, ("A2", "True"): 2, ("D3", "True"): 24}
+    turned = re.findall(r"best place (\d+) \('\w+', 'A1', \('.*?\), \(", topgap)
+    assert sum(map(int, turned)) == 392
+    masses = part(topgap, "## matrices 12_0", "## matrices 13_0")
+    assert masses.count("up [2, 0, 3, 3]") == masses.count("down [20, 3, 5, 5]") == 6
+    assert masses.count("lepton [15, 3, 3, 4]") == 6
+    falls = part(topgap, "fall 12(colon)0", "fall 10(colon)4")
+    assert "'ours': 'pairs 24" in falls and "sum of phi^2 = 0.056" in falls

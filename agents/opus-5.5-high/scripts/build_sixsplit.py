@@ -6,6 +6,7 @@ read NUM I,J,..   : Y' in each block SU(6) x SU(2): net families, charges, what 
 fields NUM W      : scalars under SU(6) x SU(2) of block W: hand, box, exact mass^2; the entries that break it to our forces
 """
 import collections
+import itertools
 import sys
 
 import build_exact24 as X
@@ -294,8 +295,9 @@ class Two:
 
 
 def cubic(f, G):
-    """SU(3) or larger factors: the anomaly, as a check; the largest |sum (p.x)^3 - mixed| over the Cartan of each factor"""
-    return max((abs(float(((f @ np.array(r)[0] * 1.)**3).sum())) for n, r in G), default=0.)
+    """anomaly of every SU(n) factor: the largest |sum (p.x)^3| for a generic direction x of its span (simple roots with different weights)"""
+    g = np.array([1., .7, .31, .13, .57, .23, .41, .83, .19])
+    return max((abs(float(((f @ (g[:len(simple(r))] @ simple(r)))**3).sum())) for n, r in G if n != "A1"), default=0.)
 
 
 def places(R, E6):
@@ -412,6 +414,217 @@ def scan(num="8", n="2", first="0", seconds="80"):
             by[d["force"], d["f"], d["s"], d["tachyon"] is not None, d["gravitini"], d["seen"]].append(q)
     for a, v in sorted(by.items(), key=lambda y: -len(y[1])):
         print(*a[:3], "tachyon" if a[3] else "no tachyon", "gravitini", a[4], "| strings", len(v), v[:6], "| kept, number of readings with three families (block 2; 3)", dict(C((*D[q]["kept"], *[len(x) for x in D[q]["three"]]) for q in v).most_common(5)), "| cubes", max(D[q]["cubic"] for q in v) < 1e-6)
+
+
+def clean(num="8", *orders):
+    """kinds of string without tachyon or gravitino: is it string NUM again; net (3, 2), 3bar and (1, 2) for EVERY pair colour + weak force among the forces left, whatever the hypercharge"""
+    import os
+    import pickle
+    first, seen = None, {}
+    for n in map(int, orders or ("2", "3")):
+        D = pickle.load(open(os.environ["FW"] + f"/sixsplit_{num}_{n}.pkl", "rb"))
+        for q, d in D.items():
+            if d is None:
+                s = X.get(num)
+                z = Two(s, np.zeros(33), 0, 1)
+                first = (len(z.states()["f"][0]), len(z.out["s"][0]), "+".join(sorted(x[0] for x in T.algebra(z.out["v"][0]))))
+                print("string", num, "itself", first)
+                continue
+            if d["tachyon"] is None and not d["gravitini"]:
+                seen.setdefault((d["force"], d["f"], d["s"], d["seen"]), []).append((n, q))
+    for (g, f, c, _), v in sorted(seen.items(), key=lambda y: -len(y[1])):
+        n, q = v[0]
+        D = pickle.load(open(os.environ["FW"] + f"/sixsplit_{num}_{n}.pkl", "rb"))[q]
+        z = Two(s, D["L"], D["k"], n)
+        o = z.states()
+        p, G, hit = o["f"][0], T.algebra(o["v"][0]), C()
+        R = np.vstack([x[1] for x in G])
+        R = o["v"][0]
+        ip = np.round(R @ R.T).astype(int)
+        name = {tuple(np.round(6 * r).astype(int).tolist()): i for i, (_, x) in enumerate(G) for r in R[np.abs(R - R @ np.linalg.pinv(np.array(x)) @ np.array(x)).max(1) < 1e-6]}
+        who = [name[tuple(np.round(6 * r).astype(int).tolist())] for r in R]
+        P = np.round(p @ R.T).astype(np.int8)
+        for i in range(len(R)):
+            if R[i][np.abs(R[i]) > 1e-6][0] < 0:
+                continue
+            for j in np.flatnonzero(ip[i] == -1):
+                for k in np.flatnonzero((ip[i] == 0) & (ip[j] == 0)):
+                    a, b, w = P[:, i], P[:, j], P[:, k]
+                    q2 = int(((a == 1) & (b == 0) & (w == 1)).sum()) - int(((a == 0) & (b == 1) & (w == 1)).sum())
+                    t3 = int(((a == 0) & (b == 1) & (w == 0)).sum()) - int(((a == 1) & (b == 0) & (w == 0)).sum())
+                    sg = 1 if q2 >= 0 else -1
+                    hit[f"{G[who[i]][0]} + {G[who[k]][0]}" + (" same" if who[i] == who[k] else ""), sg * q2, sg * t3] += 1
+        print(g, "fermions", f, "scalars", c, "| strings", len(v), v[:3], "| THE SAME STRING" if (f, c, g) == first else "", "| colour in + weak in, net (3,2), net (3bar,1): places", dict(x for x in hit.items() if x[0][1] == 3), "others", sorted({x[1:] for x in hit if x[1] != 3}), flush=True)
+
+
+def second(num, n, q):
+    import os
+    import pickle
+    s = X.get(num)
+    d = pickle.load(open(os.environ["FW"] + f"/sixsplit_{num}_{n}.pkl", "rb"))[int(q)]
+    z = Two(s, d["L"], d["k"], int(n))
+    z.states()
+    return s, z, T.algebra(z.out["v"][0])
+
+
+def simple(r):
+    """simple roots of a list of all roots, or the list itself if it is simple already"""
+    r = np.asarray(r)
+    w = np.random.default_rng(1).normal(size=r.shape[1])
+    r = r[r @ w > 0] if any(np.abs(r + x).max(1).min() < 1e-6 for x in r[:1]) else r
+    r = [x for x in r if not any(np.abs(x - a - b).max() < 1e-6 for a in r for b in r)]
+    end = [x for x in r if sum(abs(x @ y) > 1e-6 for y in r) <= 2]
+    out = end[:1]                                                         # along the diagram, for SU(n)
+    while len(out) < len(r):
+        out.append(next((x for x in r if abs(x @ out[-1]) > 1e-6 and not any(x is y for y in out)), None) if len(out) else r[0])
+        if out[-1] is None:
+            return np.array(r)
+    return np.array(out)
+
+
+def content(num="8", n="3", q="187", names="A2,A4"):
+    """multiplets of one string with the second generator under its forces of the given names: fermions and scalars, by box; charges of the fields that are on"""
+    s, z, G = second(num, n, q)
+    Q = X.load(num)[1]
+    on = Q.p[FIRST[num]]
+    print("forces", [(a, T.where(np.array(r))) for a, r in G])
+    print("fields that are on: charge under each force", [round(float(np.abs(on @ np.array(r).T).max()), 2) for _, r in G], "still there", [bool((np.abs(z.out["s"][0] - x).max(1) < 1e-6).any()) for x in on])
+    F = [(a, simple(r), T.where(np.array(r))) for a, r in G if a in names.split(",")]
+    H = np.vstack([simple(r) for _, r in G])
+    for k in "fs":
+        p, lab, sec = z.out[k]
+        c = C()
+        top = (np.round(p @ H.T) >= 0).all(1)
+        for x, h, b in zip(p[top], lab[top, 6:].sum(1), sec[top], strict=True):
+            d = tuple(tuple(np.round(x @ r.T).astype(int).tolist()) for _, r, _ in F)
+            rest = tuple(f"{a}" for a, r in G if a not in names.split(",") and np.abs(x @ np.array(r).T).max() > 1e-6)
+            if any(any(y) for y in d):
+                c[d, rest, int(h), tuple(b.tolist())] += 1
+        print("fermions" if k == "f" else "scalars", [(a, w) for a, _, w in F])
+        for a, b in sorted(c.items(), key=str):
+            print("   ", a, b)
+
+
+def left(num, n, q, name, block):
+    """what the fields that are on leave of one force of a string with the second generator"""
+    s, z, G = second(num, n, q)
+    on = X.load(num)[1].p[FIRST[num]]
+    for a, r in G:
+        if a == name and T.where(np.array(r)) == int(block):
+            r = z.out["v"][0]
+            P = np.linalg.pinv(simple(next(x for b, x in G if b == name and T.where(np.array(x)) == int(block))))
+            R = r[np.abs(r - r @ P @ np.linalg.pinv(P)).max(1) < 1e-6]
+            k = R[np.abs(R @ on.T).max(1) < 1e-6]
+            print(name, "block", block, "roots", len(R), "left by the fields", len(k))
+
+
+def cubes():
+    """the anomaly check over the two lists"""
+    import os
+    import pickle
+    for n in (2, 3):
+        D = pickle.load(open(os.environ["FW"] + f"/sixsplit_8_{n}.pkl", "rb"))
+        s, m = X.get("8"), 0.
+        for d in list(D.values())[::1 if n == 2 else 6]:
+            if d:
+                z = Two(s, d["L"], d["k"], n)
+                z.states("fv")
+                m = max(m, cubic(z.out["f"][0], T.algebra(z.out["v"][0])))
+        print("order", n, "largest anomaly of an SU(n) force", m, flush=True)
+
+
+def after(num="8", n="3", q="187", show="1"):
+    """forces left by the fields that are on, and the net (3, 2), 3bar, (1, 2) and singlets by their charges under the U(1) that are left"""
+    s, z, G = second(num, n, q)
+    on = X.load(num)[1].p[FIRST[num]]
+    v, f = z.out["v"][0], z.out["f"][0]
+    k = v[np.abs(v @ on.T).max(1) < 1e-6]
+    H = T.algebra(k)
+    span = np.vstack([on, k])
+    L = np.vstack([T.ROOT[i] for i in range(len(T.TYPES))])
+    P = np.linalg.pinv(L) @ L                                             # the 22 directions
+    N = P - np.linalg.pinv(span) @ span
+    w, U = np.linalg.eigh((N + N.T) / 2)
+    U = U[:, w > .5].T
+    print("string", n, q, "forces left", [(a, T.where(np.array(r)), len(r)) for a, r in H], "| U(1) left", len(U), "| trace of the U(1) left", np.round(U @ f.sum(0), 3).tolist())
+    return s, z, H, on, U, f, k
+
+
+def hyper(num="8", n="3", q="187", more=""):
+    """every hypercharge among the U(1) left, and inside the hidden forces MORE (as A1:1,A4:2), that gives three families: pairings of the (3, 2), then linear equations"""
+    s, z, H, on, U, f, k = after(num, n, q)
+    for x in filter(None, more.split(",")):
+        r = simple(next(r for a, r in H if a == x.split(":")[0] and T.where(np.array(r)) == int(x.split(":")[1])))
+        U = np.vstack([U, np.linalg.svd(r, full_matrices=False)[2]])
+    roots = lambda r: k[np.abs(k - k @ np.linalg.pinv(np.array(r)) @ np.array(r)).max(1) < 1e-6]
+    for (n1, r1), (n2, r2) in itertools.permutations(H, 2):
+        if n1 != "A2" or n2 != "A1":
+            continue
+        a, b = simple(roots(r1))
+        c = simple(roots(r2))[0]
+        d = np.round(f @ np.array([a, b, c]).T).astype(int)
+        side = {}
+        for nm, kk in (("32", (1, 0, 1)), ("3b2", (0, 1, 1)), ("3", (1, 0, 0)), ("3b", (0, 1, 0)), ("2", (0, 0, 1)), ("1", (0, 0, 0))):
+            on_ = (d == kk).all(1)
+            side[nm] = C(tuple(x) for x in np.round(f[on_] @ U.T, 4).tolist())
+        m = {x: sum(y.values()) for x, y in side.items()}
+        print("colour", T.where(np.array(r1)), "weak", T.where(np.array(r2)), "numbers", m)
+        if abs(m["32"] - m["3b2"]) != 3:
+            continue
+        A, Bb = (side["32"], side["3b2"]) if m["32"] > m["3b2"] else (side["3b2"], side["32"])
+        A, Bb = [np.array(x) for x, v in A.items() for _ in range(v)], [np.array(x) for x, v in Bb.items() for _ in range(v)]
+        sols = {}
+        for i in itertools.combinations(range(len(A)), 3):
+            rest = [x for x in range(len(A)) if x not in i]
+            for o in itertools.permutations(rest):
+                M = np.array([A[x] for x in i] + [A[x] + y for x, y in zip(o, Bb, strict=True)])
+                r = np.r_[np.full(3, 1 / 6), np.zeros(len(Bb))]
+                y = np.linalg.lstsq(M, r, rcond=None)[0]
+                if np.abs(M @ y - r).max() < 1e-5:
+                    sols[tuple(np.round(y, 4).tolist())] = (M, r)
+        print("   pairings with a solution", len(sols), "| equations of rank", {int(np.linalg.matrix_rank(M, 1e-6)) for M, _ in sols.values()}, "of", len(U))
+        for M, r in sols.values():
+            Y = np.linalg.lstsq(M, r, rcond=None)[0] @ U
+            print("   least charge with that Q: k", round(float(2 * Y @ Y), 4), "net content", net(f, a, b, c, Y, 1 if m["32"] > m["3b2"] else -1))
+        yield_ = []
+        for M, r in sols.values():
+            yield_ += antis(side, M, r, m["32"] > m["3b2"])
+        uniq = {tuple(np.round(y, 4).tolist()): y for y in yield_}
+        print("   hypercharges with three families:", len(uniq))
+        for y in uniq.values():
+            Y = y @ U
+            print("   k_Y", round(float(2 * Y @ Y), 4), "trace", round(float(Y @ f.sum(0)), 4), "net", net(f, a, b, c, Y, 1 if m["32"] > m["3b2"] else -1))
+        return
+
+
+def antis(side, M, r, straight):
+    """from the equations of the (3, 2): choose net 3bar with charge -2/3 and 1/3, one value at a time, until the hypercharge is fixed"""
+    X3, Y3 = (side["3b"], side["3"]) if straight else (side["3"], side["3b"])
+    vals = [(np.array(x), v, (-2 / 3, 1 / 3)) for x, v in X3.items()] + [(np.array(x), v, (2 / 3, -1 / 3)) for x, v in Y3.items()]
+    d = M.shape[1]
+    out = []
+
+    def go(M, r, i):
+        if np.linalg.matrix_rank(M, 1e-6) == d:
+            out.append(np.linalg.lstsq(M, r, rcond=None)[0])
+            return
+        for j in range(i, len(vals)):
+            x = vals[j][0]
+            if np.linalg.matrix_rank(np.vstack([M, x]), 1e-6) > np.linalg.matrix_rank(M, 1e-6):
+                for h in vals[j][2]:
+                    go(np.vstack([M, x]), np.r_[r, h], j + 1)
+    go(M, r, 0)
+    good = []
+    for y in {tuple(np.round(y, 6).tolist()) for y in out}:
+        y = np.array(y)
+        n = C()
+        for x, v in X3.items():
+            n[round(float(np.array(x) @ y), 2)] += v
+        for x, v in Y3.items():
+            n[round(-float(np.array(x) @ y), 2)] -= v
+        if {h: v for h, v in n.items() if v} == {-.67: 3, .33: 3}:
+            good.append(y)
+    return good
 
 
 if __name__ == "__main__":

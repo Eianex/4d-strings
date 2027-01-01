@@ -344,3 +344,28 @@ local/pot20/D9.pkl | fields 37 rank 10 | different zeros 4 of 12 | ranks Counter
 done
 
 ######## six
+least vector after 950 steps, size 2.9316230824646854 | centraliser 6 | grades of roots [ 6 14 13 12 13 14]
+plane 1 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 2 norm 1.0 roots 14 | sum |c|^2 root 0.0
+plane 3 norm 1.0 roots 12 | sum |c|^2 root 0.0
+table with step 5e-3 | 568 main -293.77 contact -275.36 | m^2 / g^2 M_s^2 0.04565
+table with step 5e-3 | 635 main -467.17 contact -419.97 | m^2 / g^2 M_s^2 0.07115
+table with step 5e-3 | 674 main -237.62 contact 536.84 | m^2 / g^2 M_s^2 -0.024
+table with step 5e-3 | 679 main 551.92 contact 610.76 | m^2 / g^2 M_s^2 -0.09325
+z grid 12 x 24 | 568 main -298.64 contact -275.36 | m^2 / g^2 M_s^2 0.04604
+z grid 12 x 24 | 635 main -470.29 contact -419.97 | m^2 / g^2 M_s^2 0.0714
+z grid 12 x 24 | 674 main -242.67 contact 536.84 | m^2 / g^2 M_s^2 -0.02359
+z grid 12 x 24 | 679 main 548.99 contact 610.76 | m^2 / g^2 M_s^2 -0.09302
+tau grid | 568 main -293.76 contact -275.36 | m^2 / g^2 M_s^2 0.04565
+tau grid | 635 main -467.15 contact -419.97 | m^2 / g^2 M_s^2 0.07115
+tau grid | 674 main -237.59 contact 536.84 | m^2 / g^2 M_s^2 -0.024
+tau grid | 679 main 551.96 contact 610.77 | m^2 / g^2 M_s^2 -0.09325
+tail 2.5 | 568 main -287.28 contact -275.82 | m^2 / g^2 M_s^2 0.04516
+tail 2.5 | 635 main -473.37 contact -420.26 | m^2 / g^2 M_s^2 0.07167
+tail 2.5 | 674 main -235.35 contact 536.84 | m^2 / g^2 M_s^2 -0.02418
+tail 2.5 | 679 main 592.07 contact 611.21 | m^2 / g^2 M_s^2 -0.09651
+tail 3.5 | 568 main -295.25 contact -276.29 | m^2 / g^2 M_s^2 0.04584
+tail 3.5 | 635 main -464.28 contact -422.01 | m^2 / g^2 M_s^2 0.07108
+tail 3.5 | 674 main -238.48 contact 534.74 | m^2 / g^2 M_s^2 -0.02376
+tail 3.5 | 679 main 537.1 contact 609.43 | m^2 / g^2 M_s^2 -0.09195
+595 s

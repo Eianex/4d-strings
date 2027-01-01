@@ -3,6 +3,7 @@
 Strings: K:NUM = two operations (build_choose.string), 12:73 and 12:112 = one operation of order twelve, 6:I = one of order six (I of build_onetest).
 
 read NAME...              : places at the origin, first group by the masses on disk or by the rule, places after it
+twin K:NUM               : a string with a mirror: which of the two SU(3) survives
 many K,K.. SECONDS        : the same for every stored string of two operations, one line each, to local/readafter/many.pkl
 """
 import collections
@@ -31,16 +32,18 @@ class Places:
         cl = collections.defaultdict(lambda: collections.defaultdict(float))
         kind = {(1, 0, 1): ("Q", 1), (0, 1, 1): ("Q", -1), (0, 1, 0): ("qc", 1), (1, 0, 0): ("qc", -1), (0, 0, 1): ("l", 1), (0, 0, 0): ("s", 1)}
         other = C()
-        for x, v in zip(n.tolist(), w, strict=True):
-            x = tuple(x)
+        todo = [(tuple(x), v, 1) for x, v in zip(n.tolist(), w, strict=True)]
+        if c @ c > 2.1:                                                   # SU(2) mixed of several: count by characters, every 2 T3 = m >= 2 takes one from m - 2
+            todo += [((x[0], x[1], x[2] - 2), v, -1) for x, v, _ in todo if x[2] >= 2]
+        for x, v, mult in todo:
             if x in kind:
                 r, g = kind[x]
-                self.add(cl[r], g * v, g)
+                self.add(cl[r], g * v, g * mult)
             elif min(x) >= 0:                                             # other highest weights: must cancel
                 r, g = ("x" + str(x), 1) if x[0] >= x[1] else ("x" + str((x[1], x[0], x[2])), -1)
                 r = "x0" + r if x[0] == x[1] else r
-                self.add(cl[r], g * v, g)
-                other[x] += 1
+                self.add(cl[r], g * v, g * mult)
+                other[x] += mult
         q = sum(cl["Q"].values())
         self.total = q
         if abs(q) != 3:
@@ -278,6 +281,152 @@ def read(*names):
         i = int(np.argmin(m[N]))
         show(s, f"after the lone lowest field {N[i]} {m[N[i]]:+.4f}", places(s, P[[i]]))
         print("  ", round(time.time() - t0), "s", flush=True)
+
+
+def brief(s, on=None):
+    """forces, number of sites with total three, and the sites with a charge: (colour in, weak in, search complete, [(k_Y, free, off grid, states)])"""
+    got, g, d = places(s, on)
+    z = [(x[0], x[1], x[4][3].full, tell(s, x[4][3], *x[4][:3])) for x in got if x[4] is not None]
+    return g, d, len(z), [x for x in z if x[3] or not x[2]], any(x[0] != "A7" for x in got)
+
+
+def many(ks, secs, draws=2):
+    """strings of two operations on disk, one of each mirror pair, those with SU(8) closed in triplets of charge first"""
+    from build_choose import Rule, string
+    t0, out = time.time(), DIR + "many.pkl"
+    R = pickle.load(open(out, "rb")) if glob.glob(out) else {}
+    import build_onetest as O
+    todo = []
+    for k in ks.split(","):
+        for num, x in enumerate(pickle.load(open(f"local/nolock/good{k}.pkl", "rb"))):
+            todo.append((not len(x[4]), num, k))
+    for nolock, num, k in sorted(todo, key=lambda x: (x[0], x[1], int(x[2]))):
+        nm = f"{k}:{num}"
+        if nm in R:
+            continue
+        if time.time() - t0 > float(secs):
+            break
+        t1 = time.time()
+        s = string(k, num)
+        f = s.out["f"][0]
+        G = np.round(f @ f.T * 72).astype(int)
+        sig = k, len(f), len(s.out["s"][0]), len(s.roots), int((G**2).sum()), int((G**3).sum()), int((G**4).sum())
+        twin = next((a for a, r in R.items() if r.get("sig") == sig and "origin" in r), None)
+        if twin:
+            R[nm] = dict(sig=sig, twin=twin)
+            pickle.dump(R, open(out, "wb"))
+            continue
+        Q = Rule(s)
+        m, comp = O.rule_masses(s, Q)
+        N = np.flatnonzero(Q.hand == 6)
+        P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+        r = dict(sig=sig, lock=not nolock, origin=brief(s), neg=int((m[N] < 0).sum()))
+        rng = np.random.default_rng(1000 * int(k) + num)
+        cl = np.array([min(comp[i], comp[Q.conj[i]]) for i in N])
+        u, at = np.unique(cl, return_inverse=True)
+        val = np.array([m[N][at == j][0] for j in range(len(u))])
+        for d in range(draws + 1):
+            mu = m[N] if d == 0 else val[rng.permutation(len(u))][at]   # control: the same masses dealt at random among the multiplets
+            g = first(P, mu, bad, limit=8)
+            on = np.flatnonzero(g[2] > 1e-6) if g else []
+            r["first" if d == 0 else f"dealt{d}"] = (g and (g[0], g[1]), len(on), brief(s, P[on]) if len(on) else None)
+            if d == 0:
+                r["lone"] = brief(s, P[[int(np.argmin(mu))]])
+        R[nm] = r
+        pickle.dump(R, open(out, "wb"))
+        print(nm, "lock" if r["lock"] else "", "| origin", r["origin"][0], r["origin"][2:4], "| first", r["first"], "| lone", r["lone"][2:4], "| dealt", [r[f"dealt{d}"][2] and r[f"dealt{d}"][2][2:4] for d in range(1, draws + 1)], round(time.time() - t1), "s", flush=True)
+    print("seen", len(R), flush=True)
+
+
+def left(Q, s, on, u, tries=30):
+    """most forces that fields ON with sizes^2 u can leave, counting mixtures of roots: generators that do not move them, by block of the origin; signs of the couplings drawn, best of TRIES"""
+    v0, H = np.sqrt(u), np.array(s.roots)
+    half = np.random.default_rng(1).normal(size=H.shape[1])
+    H = H[H @ half > 0]
+    key = lambda w, r: tuple(w.tolist()) + tuple(r.tolist())
+    best, out = -1, None
+    blocks = [(name(X), X) for X in simple(np.array(s.roots))]
+    for tr in range(tries):
+        rng, tot, o = np.random.default_rng(tr), 0, []
+        for nm, X in blocks:
+            pos = [h for h in H if np.abs(X - h).max(1).min() < 1e-6]
+            rows = []
+            for h in pos:
+                w = np.round(72 * h).astype(int)
+                mv = []
+                for a, i in enumerate(on):
+                    for sg in (1, -1):
+                        j = Q.at.get(key(Q.w[i] + sg * w, Q.r[i]))
+                        if j is not None:
+                            mv.append((j, sg, a, rng.choice([-1, 1])))
+                for ph in (1, 1j):
+                    d = np.zeros(len(Q.p), complex)
+                    for j, sg, a, e in mv:
+                        d[j] += e * v0[a] * (ph if sg > 0 else -np.conj(ph))
+                    rows.append(d)
+            for c in np.linalg.qr(span(X).T)[0].T:
+                d = np.zeros(len(Q.p), complex)
+                d[on] = 1j * (Q.p[on] @ c) * v0
+                rows.append(d)
+            M = np.array(rows)
+            k = len(M) - np.linalg.matrix_rank(np.c_[M.real, M.imag], 1e-6)
+            o.append((nm, k, len(M)))
+            tot += k
+        if tot > best:
+            best, out = tot, o
+    return best, " ".join(f"{a}:{b}/{c}" for a, b, c in out)
+
+
+def whole(Q, s, on, u, tries=12):
+    """the same with every block at once, so mixtures of different blocks count too: (generators left, those that the roots alone give)"""
+    H, best = np.array(s.roots), 0
+    half = np.random.default_rng(1).normal(size=H.shape[1])
+    key = lambda w, r: tuple(w.tolist()) + tuple(r.tolist())
+    L = span(s.out["f"][0], H, s.out["s"][0])
+    for tr in range(tries):
+        rng, rows = np.random.default_rng(tr), []
+        for h in H[H @ half > 0]:
+            w = np.round(72 * h).astype(int)
+            mv = [(Q.at.get(key(Q.w[i] + sg * w, Q.r[i])), sg, a) for a, i in enumerate(on) for sg in (1, -1)]
+            e = rng.choice([-1, 1], len(mv))
+            for ph in (1, 1j):
+                d = np.zeros(len(Q.p), complex)
+                for (j, sg, a), x in zip(mv, e, strict=True):
+                    if j is not None:
+                        d[j] += x * np.sqrt(u[a]) * (ph if sg > 0 else -np.conj(ph))
+                rows.append(d)
+        for c in L:
+            d = np.zeros(len(Q.p), complex)
+            d[on] = 1j * (Q.p[on] @ c) * np.sqrt(u)
+            rows.append(d)
+        M = np.array(rows)
+        best = max(best, len(M) - np.linalg.matrix_rank(np.c_[M.real, M.imag], 1e-6))
+    return int(best), int((np.abs(H @ Q.p[on].T).max(1) < 1e-6).sum() + len(less(L, Q.p[on])))
+
+
+def twin(nm):
+    """a string with a mirror: the group that spares one SU(3), the one that spares the other, both together, and the contact between them"""
+    s, Q, m, N, src = load(nm)
+    P, bad = Q.p[N], (Q.N[np.ix_(N, N)] > 0) | Q.root[np.ix_(N, N)]
+    A = [X for X in simple(np.array(s.roots)) if name(X) == "A2"]
+    print("STRING", nm, "masses", src, "| SU(3) blocks", len(A), "| negative fields", int((m[N] < 0).sum()))
+    G = []
+    for j, X in enumerate(A):
+        free = np.abs(P @ X.T).max(1) < 1e-6
+        v, lo, u = first(P, m[N], bad, free=free)
+        on = np.flatnonzero(u > 1e-6)
+        G.append((on, u[on]))
+        print(f"   spares SU(3) number {j}: {v:.5f} bound {lo:.5f} |", [(int(N[i]), round(float(u[i]), 4), round(float(m[N[i]]), 4)) for i in on])
+        print("      forces left by roots", "+".join(sorted(name(x) for x in simple(np.array([h for h in s.roots if np.abs(P[on] @ h).max() < 1e-6])))), "| generators left by block", left(Q, s, N[on], u[on]), "| all blocks at once (found, by roots)", whole(Q, s, N[on], u[on]), flush=True)
+    a = float(G[0][1] @ bad[np.ix_(G[0][0], G[0][0])] @ G[0][1])
+    K = [float(G[0][1] @ B[np.ix_(G[0][0], G[1][0])] @ G[1][1]) for B in (Q.N[np.ix_(N, N)] > 0, Q.root[np.ix_(N, N)])]
+    print("   own brake", a, "| between the two groups as written: products of three", round(K[0], 4), "roots", round(K[1], 4))
+    both = [~(np.abs(P @ X.T).max(1) < 1e-6) for X in A[:2]]
+    print("   fields charged under both SU(3):", int((both[0] & both[1]).sum()), "with negative mass^2", int((both[0] & both[1] & (m[N] < 0)).sum()))
+    v, lo, u = first(P, m[N], bad, limit=50)
+    on = np.flatnonzero(u > 1e-6)
+    print(f"   free choice: {v:.5f} bound {lo:.5f} | weight on fields charged under SU(3) 0 only, 1 only, both, none:", [round(float(u[x].sum()), 3) for x in (both[0] & ~both[1], both[1] & ~both[0], both[0] & both[1], ~both[0] & ~both[1])])
+    print("      forces left by roots", "+".join(sorted(name(x) for x in simple(np.array([h for h in s.roots if np.abs(P[on] @ h).max() < 1e-6])))), "| generators left by block", left(Q, s, N[on], u[on]), "| all blocks at once (found, by roots)", whole(Q, s, N[on], u[on]), flush=True)
 
 
 if __name__ == "__main__":

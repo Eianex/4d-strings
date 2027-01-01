@@ -4,6 +4,8 @@
 Needs the lists quiet_0..8.npy of build_freeweak.py and data/build_freeweak_strings.txt (as strings.txt) in the folder RA (default local/readall).
 clean SECONDS        : survivors without tachyon or gravitino, with the fingerprint of the spectrum
 read SECONDS         : one string of each spectrum: every SU(3) x SU(2) with net three doublets, every Y with three exact families, way out, lock
+who SECONDS MIXES    : for the readings that pass: the first group by the rule, by chance, and the twins without the trace
+tally FILE           : counts
 known                : the same for the eight strings of build-freeweak (control)
 """
 import collections
@@ -328,6 +330,99 @@ def read(seconds="100", quick=""):
         D[h] = z, reading(z, quick=bool(quick))
     pickle.dump(D, open(f, "wb"))
     print("spectra", len(one), "done", len(D), round(time.time() - t0), "s", "cut", sum(bool(x[1][3]) for x in D.values()), flush=True)
+
+
+def rule(z):
+    """string, counting rule of order twelve, mass^2 of every scalar by the rule, multiplets"""
+    s = W.Gen(FW.vb(z), 12, W.engine("twelve")).spectrum()
+    T12 = FW.rule12()
+    s.raw = list(s.G)
+    Q = T12.Rule12(s)
+    return s, Q, *T12.O.rule_masses(s, Q)
+
+
+def group_of(Q, mu, far, need=None, limit=8.):
+    """least mean mass^2 over sets of ordinary fields with charges that add to zero and no two joined by a product or a root: closed (whole numbers); FAR = fields left out, NEED = fields with a fifth of the weight at least; (value, bound, fields, sizes)"""
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    g = np.flatnonzero((Q.hand == 6) & ~far)
+    n = len(g)
+    bad = (Q.N[np.ix_(g, g)] > 0) | Q.root[np.ix_(g, g)]
+    I, J = np.nonzero(np.triu(bad, 1))
+    X = np.zeros((len(I), 2 * n))
+    X[np.arange(len(I)), n + I] = X[np.arange(len(I)), n + J] = 1
+    _, sv, vt = np.linalg.svd(Q.p[g], full_matrices=False)
+    P = Q.p[g] @ vt[:(sv > 1e-8).sum()].T
+    con = [LinearConstraint(np.c_[P.T, 0 * P.T], 0, 0), LinearConstraint(np.r_[np.ones(n), np.zeros(n)][None], 1, 1), LinearConstraint(np.c_[np.eye(n), -np.eye(n)], -np.inf, 0), LinearConstraint(X, -np.inf, 1)]
+    if need is not None:
+        con.append(LinearConstraint(np.r_[need[g].astype(float), np.zeros(n)][None], .2, np.inf))
+    r = milp(np.r_[mu[g], np.zeros(n)], constraints=con, integrality=np.r_[np.zeros(n), np.ones(n)], bounds=Bounds(0, 1), options=dict(time_limit=limit))
+    if r.x is None:
+        return None
+    on = np.flatnonzero(r.x[:n] > 1e-6)
+    return r.fun, r.mip_dual_bound, g[on], r.x[on]
+
+
+def twins(s, Q, a, b, c, Y):
+    """{kind: [(box, [values of the scalars that no neutral field tells apart from it: forces + products + odd boxes, without the trace])]} for every chiral fermion of the five kinds; units g^2 M_s^2/48 pi^2"""
+    from build_coloursafe import Pairs, four
+    f = s.out["f"]
+    P = Pairs(f)
+    X = np.array([a, b, c, Y])
+    O = np.linalg.qr(X.T)[0].T
+    off = lambda p: KEY(p - p @ O.T @ O)
+    at, memo = collections.defaultdict(list), {}
+    for i in np.flatnonzero(Q.hand == 6):
+        if np.abs(Q.p[i] @ X.T).max() > 1e-6:
+            at[tuple(off(Q.p[i])), tuple(Q.r[i].tolist())].append(int(i))
+
+    def rest(i):
+        if i not in memo:
+            x = four(Q, None, i, P)
+            memo[i] = round(x[0] + x[1] + x[3], 1)
+        return memo[i]
+    l, y = -np.round(f[0] @ X[:3].T).astype(int), -f[0] @ Y
+    out = collections.defaultdict(list)
+    one = np.array([0] * 6 + [6] * 3)
+    for kind, w, q in (("Q", (1, 0, 1), 1 / 6), ("u", (0, 1, 0), -2 / 3), ("d", (0, 1, 0), 1 / 3), ("L", (0, 0, 1), -1 / 2), ("e", (0, 0, 0), 1)):
+        for j in np.flatnonzero((l == w).all(1) & (np.abs(y - q) < 1e-4)):
+            i = at.get((tuple(off(f[0][j])), tuple((f[1][j] + one).tolist())), [])
+            out[kind].append((int(f[2][j, 0]), sorted(rest(k) for k in i)))
+    return {k: sorted(v) for k, v in out.items()}
+
+
+def who(seconds="100", mixes="3"):
+    """for every reading that passes: who goes first by the rule, the same with the masses dealt at random among the multiplets, and the twins without the trace"""
+    t0, f = time.time(), DIR + "who.pkl"
+    D = pickle.load(open(DIR + "read.pkl", "rb"))
+    F = pickle.load(open(f, "rb")) if os.path.exists(f) else {}
+    todo = [(h, z, x) for h, (z, (_, _, res, _)) in D.items() for x in res if x["out"] is not None and x["out"][0]]
+    have = None
+    for h, z, x in todo:
+        k = h, x["place"], x["kY"], x["odd"], x["out"][1], round(float(np.abs(x["Y"]).sum()), 4)
+        if k in F:
+            continue
+        if time.time() - t0 > float(seconds):
+            break
+        if have != z:
+            s, Q, m, comp = rule(z)
+            have = z
+        feel = np.abs(Q.p @ np.array([x["a"], x["b"], x["c"], x["Y"]]).T).max(1) > 1e-5
+        no = np.zeros(len(m), bool)
+        r = group_of(Q, m, no), group_of(Q, m, feel), group_of(Q, m, no, feel)
+        rng, chance = np.random.default_rng(7), []
+        rep = sorted({min(comp[i], comp[Q.conj[i]]) for i in np.flatnonzero(Q.hand == 6)})
+        val = np.array([m[np.flatnonzero(comp == q)[0]] for q in rep])
+        for _ in range(int(mixes)):
+            v, mu = dict(zip(rep, rng.permutation(val), strict=True)), m.copy()
+            for i in np.flatnonzero(Q.hand != 0):
+                mu[i] = v[min(comp[i], comp[Q.conj[i]])]
+            g = group_of(Q, mu, no, limit=4.)
+            chance.append(None if g is None else not feel[g[2]].any())
+        F[k] = dict(z=z, x=x, first=r, clean=None if r[0] is None else not feel[r[0][2]].any(), chance=chance, twins=twins(s, Q, x["a"], x["b"], x["c"], x["Y"]), odd=round(float(m[Q.hand == 0].min(initial=9)), 4))
+        pickle.dump(F, open(f, "wb"))
+        w = F[k]
+        print(z, k[1:5], "| first", *(None if q is None else (round(q[0], 4), round(q[1], 4)) for q in r), "| neutral first", w["clean"], "| dealt", chance, "| odd", w["odd"], "|", round(time.time() - t0), "s", flush=True)
+    print("readings", len(todo), "done", len(F))
 
 
 def tally(name="read.pkl", show="40"):

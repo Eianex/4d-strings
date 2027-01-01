@@ -1,412 +1,196 @@
-== classes
-string 9 | (B - L)^2, T3^2 12.0 2.0
-N30 fields 30 rules left 1 | class 4 | light {'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []} | breakers [11, 451] [2 2]
-     with a (B - L) + b 2T3R: (a, b): (class, charges of the breakers) {(0, 0): (4, (2, 2)), (0, 1): (0, (0, 1)), (0, 2): (0, (1, 0)), (1, 0): (4, (2, 2)), (1, 1): (0, (0, 1)), (1, 2): (0, (1, 0)), (2, 0): (4, (2, 2)), (2, 1): (0, (0, 1)), (2, 2): (0, (1, 0))}
-N32 fields 32 rules left 1 | class 4 | light {'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []} | breakers [11, 451] [2 2]
-     with a (B - L) + b 2T3R: (a, b): (class, charges of the breakers) {(0, 0): (4, (2, 2)), (0, 1): (0, (0, 1)), (0, 2): (0, (1, 0)), (1, 0): (4, (2, 2)), (1, 1): (0, (0, 1)), (1, 2): (0, (1, 0)), (2, 0): (4, (2, 2)), (2, 1): (0, (0, 1)), (2, 2): (0, (1, 0))}
-N33 fields 33 rules left 1 | class 2 | light {'F': [1, 2, 2], 'Fc': [1, 1, 2], 'S6': [2, 2, 2, 2], 'H': [1]} | breakers [11, 101, 451] [1 2 1]
-     with a (B - L) + b 2T3R: (a, b): (class, charges of the breakers) {(0, 0): (2, (1, 2, 1)), (0, 1): (4, (2, 0, 0)), (0, 2): (4, (0, 1, 2)), (1, 0): (2, (1, 2, 1)), (1, 1): (4, (2, 0, 0)), (1, 2): (4, (0, 1, 2)), (2, 0): (2, (1, 2, 1)), (2, 1): (4, (2, 0, 0)), (2, 2): (4, (0, 1, 2))}
-keep (3, 0.35) fields 37 breakers (11, 451) | classes [4] | light [{'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []}]
-keep (3, 0.35) fields 37 breakers (11, 451, 655) | classes [4] | light [{'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []}]
-keep (3, 0.35) fields 37 breakers (11, 451) | classes [4] | light [{'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []}]
-keep (3, 0.35) fields 37 breakers (11, 451, 655) | classes [4] | light [{'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []}]
-keep (3, 0.35) fields 37 breakers (11, 451) | classes [4] | light [{'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []}]
-keep (3, 0.35) fields 37 breakers (11, 451, 655) | classes [4] | light [{'F': [1, 1, 1], 'Fc': [2, 2, 2], 'S6': [1, 1, 1], 'H': []}]
-keep (2, 3.3) fields 43 breakers (11, 451) | classes [0] | light [{'F': [2, 2, 2, 2], 'Fc': [1, 1, 1], 'S6': [2, 2], 'H': []}]
-keep (2, 3.3) fields 43 breakers (11, 451) | classes [0] | light [{'F': [2, 2, 2, 2], 'Fc': [1, 1, 1], 'S6': [2, 2], 'H': []}]
-keep (2, 3.3) fields 43 breakers (11, 451) | classes [0] | light [{'F': [2, 2, 2, 2], 'Fc': [1, 1, 1], 'S6': [2, 2], 'H': []}]
-keep (0, 4.84) fields 55 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 33 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 33 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 55 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 41 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 57 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 33 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 55 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 31 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 41 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 41 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 63 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 33 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 57 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 55 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 31 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 57 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 33 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 41 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 41 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 33 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 41 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 41 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 33 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 31 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 41 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 33 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 41 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 57 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 37 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 53 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 33 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 39 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 49 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [0] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 51 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 35 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 43 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 45 breakers (11, 101, 451, 655) | classes [4] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (0, 4.84) fields 47 breakers (11, 101, 451, 655) | classes [2] | light [{'F': [0, 1, 2], 'Fc': [0, 1, 2], 'S6': [], 'H': []}]
-keep (3, 6.5) fields 41 breakers (11, 451, 655) | classes [0] | light [{'F': [0, 0, 0], 'Fc': [0, 0, 0, 0], 'S6': [2, 2, 2], 'H': [2, 2]}]
-keep (3, 6.5) fields 41 breakers (11, 451, 655) | classes [0] | light [{'F': [0, 0, 0], 'Fc': [0, 0, 0, 0], 'S6': [2, 2, 2], 'H': [2, 2]}]
-keep (3, 6.5) fields 41 breakers (11, 451, 655) | classes [0] | light [{'F': [0, 0, 0], 'Fc': [0, 0, 0, 0], 'S6': [2, 2, 2], 'H': [2, 2]}]
-== census
-sets 2752 different sets of large fields 593 Counter({(4,): 226, (2,): 218, (0,): 149})
-    599 ('miss 1 or more', (0,), '')
-    22 ('miss 1 or more', (0,), 'exact below the breakers and class 0')
-    1027 ('miss 1 or more', (2,), '')
-    909 ('miss 1 or more', (4,), '')
-    106 ('miss 1 or more', (4,), 'exact below the breakers and class 0')
-    26 ('miss under 1', (0,), '')
-    33 ('miss under 1', (2,), '')
-    30 ('miss under 1', (4,), '')
-== without
-N30 | class 0 | T^2 14.6667 | torsions 2 0 | tachyon, gravitini without the step: (None, 0)
-   anomaly [0.0, 86.53323, 0.08333]
-   9:0, with the step    | group A1@1+A1@1+A2@3+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
-     fermions (field, mirror) {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} | net {'Q': 3, 'u': 3, 'd': 3, 'L': 3, 'e': 3}
-     scalars (one hand, other hand, no hand) {'Q': (2, 5, 0), 'u': (1, 4, 0), 'd': (8, 11, 0), 'L': (9, 12, 0), 'e': (1, 4, 0)}
-   X, without the step   | group A1@0+A1@3+A2@0+A5@0+A7@2 | fermions, scalars, vectors [580, 752, 96] bosons - fermions -168
-     fermions (field, mirror) {'Q': (0, 0), 'u': (1, 1), 'd': (7, 4), 'L': (3, 3), 'e': (3, 0)} | net {'Q': 0, 'u': 0, 'd': 3, 'L': 0, 'e': 3}
-     scalars (one hand, other hand, no hand) {'Q': (1, 1, 0), 'u': (0, 3, 0), 'd': (2, 2, 0), 'L': (1, 4, 0), 'e': (1, 1, 0)}
-   net by sector of T without the step (0 = shared with the other) {'Q': [0, 0, 0], 'u': [0, 0, 0], 'd': [3, 0, 0], 'L': [0, 0, 0], 'e': [3, 0, 0]}
-   net by charge of T with the step                               {'Q': [0, 3, 0], 'u': [0, 2, 1], 'd': [3, 0, 0], 'L': [0, 4, -1], 'e': [3, 0, 0]}
-   large fields of the point also in X: 30 of 30 | breakers [True, False] | lock False
-N30 | class 0 | T^2 14.0 | torsions 2 0 | tachyon, gravitini without the step: (None, 0)
-   anomaly [0.0, 86.53323, 0.08333]
-   9:0, with the step    | group A1@1+A1@1+A2@3+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
-     fermions (field, mirror) {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} | net {'Q': 3, 'u': 3, 'd': 3, 'L': 3, 'e': 3}
-     scalars (one hand, other hand, no hand) {'Q': (2, 5, 0), 'u': (1, 4, 0), 'd': (8, 11, 0), 'L': (9, 12, 0), 'e': (1, 4, 0)}
-   X, without the step   | group A1@0+A1@3+A2@0+A5@0+A7@2 | fermions, scalars, vectors [580, 752, 96] bosons - fermions -168
-     fermions (field, mirror) {'Q': (0, 0), 'u': (3, 0), 'd': (5, 5), 'L': (3, 3), 'e': (1, 1)} | net {'Q': 0, 'u': 3, 'd': 0, 'L': 0, 'e': 0}
-     scalars (one hand, other hand, no hand) {'Q': (1, 1, 0), 'u': (1, 1, 0), 'd': (1, 4, 0), 'L': (4, 1, 0), 'e': (0, 3, 0)}
-   net by sector of T without the step (0 = shared with the other) {'Q': [0, 0, 0], 'u': [3, 0, 0], 'd': [0, 0, 0], 'L': [0, 0, 0], 'e': [0, 0, 0]}
-   net by charge of T with the step                               {'Q': [0, 1, 2], 'u': [3, 0, 0], 'd': [0, 2, 1], 'L': [0, 0, 3], 'e': [0, 2, 1]}
-   large fields of the point also in X: 30 of 30 | breakers [False, True] | lock False
-== h1
-N30 | class 0 | T^2 16.0 | torsions 2 0 | tachyon, gravitini without the step: ((1, 1, 1, 1), 0)
-   anomaly [0.0, 55.42563, 0.08333]
-   9:0, with the step    | group A1@1+A1@1+A2@3+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
-     fermions (field, mirror) {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} | net {'Q': 3, 'u': 3, 'd': 3, 'L': 3, 'e': 3}
-     scalars (one hand, other hand, no hand) {'Q': (2, 5, 0), 'u': (1, 4, 0), 'd': (8, 11, 0), 'L': (9, 12, 0), 'e': (1, 4, 0)}
-   X, without the step   | group A1@0+A1@0+A1@1+A1@1+A1@3+A5@2+D3@1 | fermions, scalars, vectors [404, 568, 52] bosons - fermions -88
-     fermions (field, mirror) {'Q': (1, 3), 'u': (1, 1), 'd': (6, 6), 'L': (3, 5), 'e': (1, 1)} | net {'Q': -2, 'u': 0, 'd': 0, 'L': -2, 'e': 0}
-     scalars (one hand, other hand, no hand) {'Q': (1, 1, 0), 'u': (2, 0, 0), 'd': (5, 3, 0), 'L': (6, 6, 0), 'e': (2, 0, 0)}
-   net by sector of T without the step (0 = shared with the other) {'Q': [0, 0, -2], 'u': [0, 0, 0], 'd': [0, 0, 0], 'L': [0, 0, -2], 'e': [0, 0, 0]}
-   net by charge of T with the step                               {'Q': [0, 2, 1], 'u': [0, 1, 2], 'd': [0, 1, 2], 'L': [0, 2, 1], 'e': [0, 1, 2]}
-   large fields of the point also in X: 30 of 30 | breakers [False, False] | lock False
-    {"classes": classes, "census": census, "without": without, "vacuum": vacuum, "chiral": chiral}[sys.argv[1]](*sys.argv[2:])
-  File "/home/ubuntu/.t3/worktrees/4d-strings/t3-38acb69e-f310f2ed3c82abaf/agents/opus-5.5-high/scripts/build_three.py", line 146, in vacuum
-    left2 = r[np.abs(r @ P.p.b[full].T).max(1) < 1e-6]
-                         ~~~~~^^^^^^
-== chiral
-N30 100 | charge of the step under electric charge 0.3333 | sectors of T without the step, fermions Counter({0: 217, 1: 204, 2: 159})
-   with the step net chiral content: (SU(3), SU(2), SU(8) label, charge of the highest weight): number
-       3 (0, 0) 0 1 1.0
-       2 (0, 0) 0 SU(8)7 -0.5
-       2 (0, 0) 0 SU(8)7 0.5
-       1 (0, 0) 0 SU(8)2 0.0
-       3 (0, 0) 1 1 -1.0
-       3 (0, 1) 0 1 -0.667
-       3 (0, 1) 0 1 0.333
-       3 (1, 0) 1 1 -0.333
-   without it net chiral content: (SU(3), SU(2), SU(8) label, charge of the highest weight): number
-       4 (0, 0) 0 1 -0.667
-       3 (0, 0) 0 1 1.0
-       1 (0, 0) 0 SU(8)7 -0.5
-       6 (0, 0) 0 SU(8)7 0.167
-       1 (0, 0) 0 SU(8)7 0.5
-       1 (0, 0) 0 SU(8)2 0.0
-       4 (0, 0) 0 SU(8)1 0.167
-       6 (0, 0) 1 1 -0.667
-       2 (0, 0) 1 1 0.333
-       3 (0, 1) 0 1 0.333
-       2 (0, 1) 1 1 -0.333
-       1 (1, 0) 0 1 -0.667
-       4 (1, 0) 0 1 0.0
-       2 (1, 0) 0 1 0.333
-   charge + (a - b) / 3 mod 1 against the sector of T, SU(8) singlets: [((0, 0.0), 103), ((1, 0.667), 100), ((2, 0.333), 135)]
-== light
-   Q light, (charge u, charge T): number {(1, 1): 3}
-   u light, (charge u, charge T): number {(2, 1): 3}
-   d light, (charge u, charge T): number {(2, 0): 3, (1, 1): 3}
-   L light, (charge u, charge T): number {(1, 1): 3}
-   e light, (charge u, charge T): number {(2, 0): 3}
-   neutral fermions by charge u {0: 47, 2: 43, 1: 34} | left over after pairing {1: -9, 2: 9} | charge T of the kind left over Counter({1: 34}) | breakers, charge u [2, 2] charge T [0, 1]
-   Higgs of the first-order top, charge T {np.int64(526): 2, np.int64(196): 1, np.int64(170): 1, np.int64(82): 1, np.int64(546): 1, np.int64(575): 1, np.int64(619): 0, np.int64(479): 2, np.int64(246): 1}
-   roots that join two large fields: the same in both strings True
-== partners
-    10 neutrals enough for the three class 0 S6 4
-    3 neutrals enough for the three class 0 S6 5
-    9 neutrals enough for the three class 2 S6 4
-    6 neutrals enough for the three class 4 S6 3
-    9 neutrals enough for the three class 4 S6 4
-    13 not enough class 0 S6 4
-    12 not enough class 2 S6 3
-    12 not enough class 2 S6 4
-    12 not enough class 4 S6 4
-    3 not enough class 4 S6 5
-== vacuum
-with the step | roots 78 | roots that join two of the large fields 2 | roots left by the large fields 72 ['A1', 'A1', 'A7', 'D3'] | with the neutral breaker 64 | U(1) left 0 kept whole True
-    charges of fermions without colour and SU(8): [(-1.0, 13), (0.0, 150), (1.0, 13)]
-    charges of fermions with SU(8), no colour: [(-0.5, 16), (0.0, 98), (0.5, 16)]
-without it | roots 96 | roots that join two of the large fields 2 | roots left by the large fields 70 ['A1', 'A7', 'D3'] | with the neutral breaker 64 | U(1) left 1 kept whole True
-    charges of fermions without colour and SU(8): [(-1.0, 3), (-0.667, 29), (-0.333, 39), (0.0, 55), (0.333, 47), (0.667, 19), (1.0, 6), (1.333, 2)]
-    charges of fermions with SU(8), no colour: [(-0.5, 8), (-0.167, 24), (0.0, 98), (0.167, 104), (0.5, 8)]
-== both_9
-string 9 | rules of class 4: 9477 | of the kind of N30: 24
-    9 net Q, u, d, L, e without the step (0, 3, 0, 0, 0) tachyon False free charges in thirds True 
-    6 net Q, u, d, L, e without the step (0, 0, 3, 0, 3) tachyon False free charges in thirds True 
-    6 net Q, u, d, L, e without the step (0, 3, 0, 0, 0) tachyon True free charges in thirds True 
-    3 net Q, u, d, L, e without the step (0, 3, 0, 8, 0) tachyon False free charges in thirds True 
-== both_10
-string 10 | rules of class 4: 9477 | of the kind of N30: 36
-    20 net Q, u, d, L, e without the step (0, 3, 0, 0, 0) tachyon False free charges in thirds True 
-    16 net Q, u, d, L, e without the step (0, 0, 3, 0, 3) tachyon False free charges in thirds True 
-== both_11
-string 11 | rules of class 4: 9477 | of the kind of N30: 24
-    20 net Q, u, d, L, e without the step (0, 0, 3, 0, 3) tachyon False free charges in thirds True 
-    4 net Q, u, d, L, e without the step (0, 0, 3, 0, 3) tachyon True free charges in thirds True 
-== p28
-P28 | class 0 | T^2 56.0 | torsions 2 2 | tachyon, gravitini without the step: (None, 0)
-   anomaly [0.0, 80.19975, 0.08333]
-   10:0, with the step    | group A1@1+A1@1+A1@1+A1@3+A1@3+A7@2+D3@1 | fermions, scalars, vectors [444, 764, 78] bosons - fermions 80
-     fermions (field, mirror) {'Q': (5, 2), 'u': (5, 2), 'd': (12, 9), 'L': (11, 8), 'e': (5, 2)} | net {'Q': 3, 'u': 3, 'd': 3, 'L': 3, 'e': 3}
-     scalars (one hand, other hand, no hand) {'Q': (2, 5, 0), 'u': (1, 4, 0), 'd': (8, 11, 0), 'L': (9, 12, 0), 'e': (1, 4, 0)}
-   X, without the step   | group A1@0+A1@1+A7@2+D3@1 | fermions, scalars, vectors [552, 744, 72] bosons - fermions -168
-     fermions (field, mirror) {'Q': (2, 0), 'u': (2, 2), 'd': (3, 1), 'L': (5, 2), 'e': (2, 0)} | net {'Q': 2, 'u': 0, 'd': 2, 'L': 3, 'e': 2}
-     scalars (one hand, other hand, no hand) {'Q': (0, 1, 0), 'u': (0, 2, 0), 'd': (3, 2, 0), 'L': (0, 7, 0), 'e': (1, 0, 0)}
-   net by sector of T without the step (0 = shared with the other) {'Q': [2, 0, 0], 'u': [0, 0, 0], 'd': [2, 0, 0], 'L': [3, 0, 0], 'e': [2, 0, 0]}
-   net by charge of T with the step                               {'Q': [2, -1, 2], 'u': [0, 1, 2], 'd': [2, 2, -1], 'L': [3, -1, 1], 'e': [2, 2, -1]}
-   large fields of the point also in X: 28 of 28 | breakers [True, False] | lock False
-P28 100 | charge of the step under electric charge 0.6667 | sectors of T without the step, fermions Counter({2: 201, 0: 177, 1: 174})
-   with the step net chiral content: (SU(3), SU(2), SU(8) label, charge of the highest weight): number
-       3 (0, 0) 0 1 1.0
-       2 (0, 0) 0 SU(8)7 -0.5
-       2 (0, 0) 0 SU(8)7 0.5
-       1 (0, 0) 0 SU(8)2 0.0
-       3 (0, 0) 1 1 -1.0
-       3 (0, 1) 0 1 -0.667
-       3 (0, 1) 0 1 0.333
-       3 (1, 0) 1 1 -0.333
-   without it net chiral content: (SU(3), SU(2), SU(8) label, charge of the highest weight): number
-       1 (0, 0) 0 1 0.333
-       2 (0, 0) 0 1 1.0
-       1 (0, 0) 0 SU(8)7 -0.5
-       3 (0, 0) 0 SU(8)7 0.167
-       4 (0, 0) 0 SU(8)1 0.167
-       3 (0, 0) 1 1 -1.0
-       1 (0, 0) 1 1 -0.667
-       1 (0, 0) 1 1 0.333
-       3 (0, 1) 0 1 -0.333
-       2 (0, 1) 0 1 0.333
-       1 (0, 1) 1 1 -0.333
-       3 (1, 0) 0 1 0.0
-       2 (1, 0) 1 1 -0.333
-   charge + (a - b) / 3 mod 1 against the sector of T, SU(8) singlets: [((0, 0.0), 99), ((1, 0.333), 126), ((2, 0.667), 97)]
-   Q light, (charge u, charge T): number {(0, 0): 2, (2, 2): 2}
-   u light, (charge u, charge T): number {(0, 1): 1, (1, 2): 2}
-   d light, (charge u, charge T): number {(0, 2): 1, (1, 0): 2, (2, 2): 6}
-   L light, (charge u, charge T): number {(2, 0): 1, (0, 0): 2, (2, 2): 2}
-   e light, (charge u, charge T): number {(0, 2): 1, (1, 0): 2}
-   neutral fermions by charge u {2: 38, 0: 43, 1: 43} | left over after pairing {1: 5, 2: -5} | charge T of the kind left over Counter({1: 43}) | breakers, charge u [1, 1] charge T [0, 2]
-   Higgs of the first-order top, charge T {np.int64(93): 0, np.int64(92): 1, np.int64(46): 2, np.int64(18): 2, np.int64(489): 1, np.int64(254): 1, np.int64(246): 1}
-   roots that join two large fields: the same in both strings True
-== door_f
-pairs forbidden by F = 0 term by term 240
-order 1: open, fields 67, 10 and 10b 1 1, roots left 8, U(1) left 0, conditions 240, 0 s | fields [0, 8, 9, 19, 23, 24, 25, 33, 34, 44, 48, 49, 453, 454, 455, 456, 457, 458, 459, 467, 479, 569, 570, 579, 580, 581, 594, 595, 604, 605, 606, 608, 609, 616, 617, 623, 624, 625, 626, 638, 639, 640, 641, 642, 645, 650, 651, 652, 653, 654, 657, 662, 663, 681, 682, 684, 685, 689, 690, 691, 692, 693, 694, 695, 696, 703, 704]
-order 2: open, fields 58, 10 and 10b 1 1, roots left 8, U(1) left 0, conditions 278, 2 s | fields [0, 8, 9, 19, 23, 24, 25, 33, 34, 44, 48, 49, 456, 457, 458, 467, 479, 569, 570, 588, 589, 590, 591, 592, 593, 594, 595, 608, 609, 616, 617, 623, 624, 625, 626, 638, 639, 640, 641, 642, 644, 645, 652, 653, 654, 656, 657, 676, 677, 678, 684, 685, 689, 690, 691, 694, 695, 704]
-order 3: open, fields 53, 10 and 10b 1 1, roots left 8, U(1) left 0, conditions 352, 7 s | fields [0, 8, 9, 19, 23, 24, 25, 33, 34, 44, 48, 49, 456, 457, 458, 467, 479, 569, 570, 588, 589, 590, 591, 592, 593, 594, 595, 608, 609, 616, 617, 623, 624, 625, 626, 638, 639, 640, 641, 642, 644, 652, 653, 654, 656, 676, 677, 678, 684, 685, 694, 695, 704]
-order 4: CLOCK, conditions 1719
-== door
-order 1: open, fields 115, 10 and 10b 4 1, roots left 8, U(1) left 0, conditions 0, 0 s | fields [0, 8, 9, 19, 20, 21, 22, 23, 24, 25, 33, 34, 44, 45, 46, 47, 48, 49, 50, 84, 85, 104, 105, 448, 449, 453, 454, 455, 456, 457, 458, 459, 467, 479, 480, 481, 482, 483, 484, 485, 569, 570, 574, 575, 579, 580, 581, 582, 588, 589, 590, 591, 592, 593, 594, 595, 599, 600, 604, 605, 606, 607, 608, 609, 615, 616, 617, 623, 624, 625, 626, 627, 628, 629, 633, 634, 638, 639, 640, 641, 642, 644, 645, 650, 651, 652, 653, 654, 656, 657, 662, 663, 664, 665, 675, 676, 677, 678, 681, 682, 684, 685, 689, 690, 691, 692, 693, 694, 695, 696, 702, 703, 704, 710, 711]
-order 2: open, fields 89, 10 and 10b 4 1, roots left 8, U(1) left 0, conditions 63, 0 s | fields [0, 8, 9, 19, 20, 21, 22, 23, 24, 25, 33, 34, 44, 45, 46, 47, 48, 49, 50, 84, 85, 104, 105, 467, 479, 480, 481, 482, 483, 484, 485, 569, 570, 574, 575, 579, 580, 581, 582, 588, 589, 590, 591, 592, 593, 594, 595, 599, 600, 604, 605, 606, 607, 608, 609, 615, 616, 617, 623, 624, 625, 626, 627, 628, 629, 633, 634, 638, 639, 640, 641, 642, 644, 645, 650, 651, 652, 653, 654, 656, 657, 662, 663, 664, 665, 675, 676, 677, 678]
+== spectra
+   without the 3
+      level 0: helicity {'2': 1, '3/2': 2, '1': 352, '1/2': 1598, '0': 2494, '-1/2': 1598, '-1': 352, '-3/2': 2, '-2': 1} bosons - fermions 0
+      level 1/6: spin {'1/2': 1296, '0': 2592} states 5184 bosons - fermions 0
+      level 1/2: spin {'2': 16, '3/2': 112, '1': 18256, '1/2': 126560, '0': 198720} states 507136 bosons - fermions 0
+   with the 3
+      level 0: helicity {'2': 1, '3/2': 1, '1': 170, '1/2': 863, '0': 1386, '-1/2': 863, '-1': 170, '-3/2': 1, '-2': 1} bosons - fermions 0
+      level 1/6: spin {'1/2': 1440, '0': 2880} states 5760 bosons - fermions 0
+      level 1/3: spin {'1': 1152, '1/2': 21618, '0': 39780} states 86472 bosons - fermions 0
+      level 1/2: spin {'3/2': 32, '1': 19072, '1/2': 108736, '0': 160384} states 435200 bosons - fermions 0
+   common part
+      level 0: helicity {'2': 1, '3/2': 1, '1': 170, '1/2': 557, '0': 774, '-1/2': 557, '-1': 170, '-3/2': 1, '-2': 1} bosons - fermions 0
+      level 1/6: spin {'1/2': 432, '0': 864} states 1728 bosons - fermions 0
+      level 1/2: spin {'3/2': 32, '1': 5680, '1/2': 41776, '0': 66640} states 167360 bosons - fermions 0
+   only without the 3
+      level 0: helicity {'3/2': 1, '1': 182, '1/2': 1041, '0': 1720, '-1/2': 1041, '-1': 182, '-3/2': 1} bosons - fermions 0
+      level 1/6: spin {'1/2': 864, '0': 1728} states 3456 bosons - fermions 0
+      level 1/2: spin {'2': 16, '3/2': 80, '1': 12576, '1/2': 84784, '0': 132080} states 339776 bosons - fermions 0
+   only with the 3
+      level 0: helicity {'1/2': 306, '0': 612, '-1/2': 306} bosons - fermions 0
+      level 1/6: spin {'1/2': 1008, '0': 2016} states 4032 bosons - fermions 0
+      level 1/3: spin {'1': 1152, '1/2': 21618, '0': 39780} states 86472 bosons - fermions 0
+      level 1/2: spin {'1': 13392, '1/2': 66960, '0': 93744} states 267840 bosons - fermions 0
+   states at levels 0, 1/6, 1/3, 1/2 by class k (rows) and phase f (columns), all helicities
+     k = 0 [1624, 0, 0, 0] [1640, 0, 0, 0] [1492, 0, 0, 0] [1328, 0, 0, 0] [1492, 0, 0, 0] [1640, 0, 0, 0]
+     k = 1 [144, 2016, 11520, 133920] [0, 0, 0, 0] [0, 0, 0, 0] [0, 0, 0, 0] [0, 0, 0, 0] [0, 0, 0, 0]
+     k = 2 [468, 0, 31716, 0] [0, 0, 0, 0] [0, 0, 0, 0] [504, 0, 29520, 0] [0, 0, 0, 0] [0, 0, 0, 0]
+     k = 3 [608, 1728, 0, 167360] [0, 0, 0, 0] [592, 1728, 0, 169888] [0, 0, 0, 0] [592, 1728, 0, 169888] [0, 0, 0, 0]
+     k = 4 [468, 0, 31716, 0] [0, 0, 0, 0] [0, 0, 0, 0] [504, 0, 29520, 0] [0, 0, 0, 0] [0, 0, 0, 0]
+     k = 5 [144, 2016, 11520, 133920] [0, 0, 0, 0] [0, 0, 0, 0] [0, 0, 0, 0] [0, 0, 0, 0] [0, 0, 0, 0]
+   class 1 level 1/6 with the 3: {'-1/2': 504, '0': 1008, '1/2': 504}
+   class 2 level 1/6 with the 3: {}
+   class 3 level 1/6 with the 3: {'-1/2': 432, '0': 864, '1/2': 432}
+== number
+   k/3 = w.p modulo 1 for every state, w = twice a root of one E8 (either block): the dual number is a LEFT charge; exact, since w.(E8) is whole and w.v = 1/3
+   w on the kept roots of the block, modulo 1: [0.0] -> it commutes with all final forces: an element of the CENTRE
+   k mod 3 as a combination of (SU(6) class, SU(3) class; the same in block 2) modulo 3: [(0, 0, 1, 2), (1, 2, 0, 0), (2, 1, 2, 1)]
+   colour class alone, per value of k mod 3 (SU(3) of block 1): {0: {1: 117, 0: 233, 2: 36}, 1: {0: 117, 2: 117}, 2: {1: 36, 0: 36}}
+   dividing by it adds the vector (w | 0): norm 8.0 ; phase under G: 0.333333 ; under 3G: 0.0 -> it lies in the string without the 3, class 0; x3 lies in both: True
+   massless helicity 3/2 (gravitini): common 1 , without the 3 2 , with the 3 1
+   on a full set of generators of all states (any mass): w.p = k/3 holds for all 35
+== four
+   parents by the classes of (1,1,2)/6 they hold: {'A': 234, '4': 234, '03': 242, '345': 242}
+   different non-trivial numbers modulo 3 on the 692 fields that come from the centre (up to sign): 13
+       (0, 0, 0, 1) fields with 0, 1, 2: [386, 153, 153] ; parents inside 0: [] ; terms by numbers {'000': 1440, '111': 360, '012': 720, '222': 360}
+       (0, 0, 1, 0) fields with 0, 1, 2: [386, 234, 72] ; parents inside 0: [] ; terms by numbers {'000': 1440, '111': 720, '012': 720}
+       (0, 0, 1, 1) fields with 0, 1, 2: [233, 189, 270] ; parents inside 0: [] ; terms by numbers {'000': 720, '222': 720, '012': 1080, '111': 360}
+       (0, 0, 1, 2) fields with 0, 1, 2: [386, 234, 72] ; parents inside 0: ['A', '03'] ; terms by numbers {'000': 1440, '012': 720, '111': 720}
+       (0, 1, 0, 0) fields with 0, 1, 2: [386, 153, 153] ; parents inside 0: [] ; terms by numbers {'111': 360, '000': 1440, '012': 720, '222': 360}
+       (0, 1, 0, 1) fields with 0, 1, 2: [80, 306, 306] ; parents inside 0: [] ; terms by numbers {'111': 720, '012': 1440, '222': 720}
+       (0, 1, 0, 2) fields with 0, 1, 2: [80, 306, 306] ; parents inside 0: [] ; terms by numbers {'111': 720, '222': 720, '012': 1440}
+       (0, 1, 1, 0) fields with 0, 1, 2: [386, 234, 72] ; parents inside 0: ['4', '345'] ; terms by numbers {'111': 720, '012': 720, '000': 1440}
+       (0, 1, 1, 1) fields with 0, 1, 2: [233, 189, 270] ; parents inside 0: [] ; terms by numbers {'111': 360, '222': 720, '012': 1080, '000': 720}
+       (0, 1, 1, 2) fields with 0, 1, 2: [386, 234, 72] ; parents inside 0: [] ; terms by numbers {'111': 720, '000': 1440, '012': 720}
+       (0, 1, 2, 0) fields with 0, 1, 2: [233, 270, 189] ; parents inside 0: [] ; terms by numbers {'111': 720, '222': 360, '012': 1080, '000': 720}
+       (0, 1, 2, 1) fields with 0, 1, 2: [233, 270, 189] ; parents inside 0: [] ; terms by numbers {'111': 720, '000': 720, '012': 1080, '222': 360}
+       (0, 1, 2, 2) fields with 0, 1, 2: [80, 468, 144] ; parents inside 0: [] ; terms by numbers {'111': 1440, '012': 1440}
+== joints
+   terms by classes: {'000': 720, '033': 720, '345': 720, '444': 720}
+   by dual number:  {'000': 1440, '012': 720, '111': 720} ; without the 3 only the terms with k in {0,3} are left (its own terms add f = 2, 4)
+      000: (15b,3,1; 1,1,1) x (6,3,2; 1,1,1) x (6,3,2; 1,1,1)  components 360
+      000: (1,1,1; 15b,3,1) x (1,1,1; 6,3,2) x (1,1,1; 6,3,2)  components 360
+      033: (15b,3,1; 1,1,1) x (20,1,1; 1,1,2) x (6b,3b,1; 1,1,2)  components 360
+      033: (1,1,1; 15b,3,1) x (1,1,2; 20,1,1) x (1,1,2; 6b,3b,1)  components 360
+      345: (1,1,2; 20,1,1) x (1,3,2; 6b,1,1) x (1,3b,1; 15b,1,1)  components 360
+      345: (15b,1,1; 1,3b,1) x (20,1,1; 1,1,2) x (6b,1,1; 1,3,2)  components 360
+      444: (15b,1,1; 1,3b,1) x (6,1,2; 1,3b,1) x (6,1,2; 1,3b,1)  components 360
+      444: (1,3b,1; 15b,1,1) x (1,3b,1; 6,1,2) x (1,3b,1; 6,1,2)  components 360
+   terms with three equal colour classes (epsilon of colour, SU(3) of block b): {('000', 1): 360, ('000', 2): 360, ('444', 2): 360, ('444', 1): 360}
+   left products -1 and right products 0 in every term; exceptions: 0
+   amplitude psi1 psi2 psi1* psi2*: left exponents (-1, -2, 1) right exponents (-1.0, -1.0, 0.0) sum left -2 sum right -2.0
+   A(s,t) = G(-s) G(-1-t) G(1-u) / [G(1+s) G(1+t) G(u-1)], s + t + u = 0; at small s, t:  A s t / u = 1.0 -> A = u/(s t) = -1/s - 1/t: the exchange of field 3 (1/s) and of the force bosons (1/t) have equal strength; with T1.T2 = -1/2 this is |Y| = g
+== particles
+   k_Y = 5.6667 ; number of copies with dual number 0, 1, 2
+      N     [211.0, 129.0, 42.0]
+      L/Hd  [12.0, 12.0, 0.0]
+      d     [12.0, 12.0, 0.0]
+      Q     [5.0, 3.0, 0.0]
+      d*    [9.0, 3.0, 6.0]
+      Hu    [9.0, 3.0, 6.0]
+      u     [5.0, 3.0, 0.0]
+      e     [5.0, 3.0, 0.0]
+      Q*    [2.0, 0.0, 0.0]
+      e*    [2.0, 0.0, 0.0]
+      u*    [2.0, 0.0, 0.0]
+   net copies (fields minus mirrors of opposite number) by the dual number
+      L/Hd  {0: 3.0, 1: 6.0, 2: -3.0}
+      d     {0: 3.0, 1: 6.0, 2: -3.0}
+      Q     {0: 3.0, 1: 3.0}
+      u     {0: 3.0, 1: 3.0}
+      e     {0: 3.0, 1: 3.0}
+   net copies (fields minus mirrors of opposite number) by both numbers (line of A, B; line of C, D)
+      L/Hd  {(0, 1): 6.0, (0, 2): -3.0, (1, 0): 6.0, (2, 0): -3.0}
+      d     {(0, 1): 6.0, (0, 2): -3.0, (1, 0): 6.0, (2, 0): -3.0}
+      Q     {(0, 1): 3.0, (1, 0): 3.0}
+      u     {(0, 1): 3.0, (1, 0): 3.0}
+      e     {(0, 1): 3.0, (1, 0): 3.0}
+   norm^2 of colour in SU(6), SU(3), SU(2) of block 1, block 2 and in the E6 part: [0.0, 0.0, 0.0, 2.0, 0.0, 0.0] 0.0
+   norm^2 of weak in SU(6), SU(3), SU(2) of block 1, block 2 and in the E6 part: [0.0, 0.0, 0.0, 2.0, 0.0, 0.0] 0.0
+   norm^2 of Y in SU(6), SU(3), SU(2) of block 1, block 2 and in the E6 part: [0.0, 0.0, 0.0, 0.833, 0.0, 0.0] 2.0
+   where each copy comes from (SU6,SU3,SU2; SU6,SU3,SU2): copies
+      Hu 01 {'class 0 (1,1,1; 15b,3,1)': 3.0}
+      Hu 02 {'class 3 (1,1,2; 6b,3b,1)': 6.0}
+      Hu 10 {'class 4 (1,3b,1; 15b,1,1)': 3.0}
+      Hu 20 {'class 5 (1,3,2; 6b,1,1)': 6.0}
+      L/Hd 01 {'class 0 (1,1,1; 6,3,2)': 12.0}
+      L/Hd 10 {'class 4 (1,3b,1; 6,1,2)': 12.0}
+      Q 00 {'class 3 (1,1,2; 20,1,1)': 2.0}
+      Q 01 {'class 0 (1,1,1; 15b,3,1)': 3.0}
+      Q 10 {'class 4 (1,3b,1; 15b,1,1)': 3.0}
+      d 01 {'class 0 (1,1,1; 6,3,2)': 12.0}
+      d 10 {'class 4 (1,3b,1; 6,1,2)': 12.0}
+      d* 01 {'class 0 (1,1,1; 15b,3,1)': 3.0}
+      d* 02 {'class 3 (1,1,2; 6b,3b,1)': 6.0}
+      d* 10 {'class 4 (1,3b,1; 15b,1,1)': 3.0}
+      d* 20 {'class 5 (1,3,2; 6b,1,1)': 6.0}
+      e 00 {'class 3 (1,1,2; 20,1,1)': 2.0}
+      e 01 {'class 0 (1,1,1; 15b,3,1)': 3.0}
+      e 10 {'class 4 (1,3b,1; 15b,1,1)': 3.0}
+      u 00 {'class 3 (1,1,2; 20,1,1)': 2.0}
+      u 01 {'class 0 (1,1,1; 15b,3,1)': 3.0}
+      u 10 {'class 4 (1,3b,1; 15b,1,1)': 3.0}
+   three-field terms among fields with known charges (each field: its two numbers): components
+      Hu Hu e* {'00 01 02': 12, '00 10 20': 12}
+      Hu Q u {'00 01 02': 72, '00 10 20': 72}
+      Hu Q* d* {'00 01 02': 72, '00 10 20': 72}
+      L/Hd L/Hd e {'01 01 01': 24, '10 10 10': 24}
+      L/Hd Q d {'01 01 01': 144, '10 10 10': 144}
+      Q Q d* {'00 01 02': 72, '00 10 20': 72}
+      d d u {'01 01 01': 72, '10 10 10': 72}
+      d* d* u* {'00 01 02': 36, '00 10 20': 36}
+      d* e u {'00 01 02': 36, '00 10 20': 36}
+   fields of each kind by both numbers (components / size):
+      Q {'00': 2.0, '01': 3.0, '10': 3.0}
+      u {'00': 2.0, '01': 3.0, '10': 3.0}
+      d {'01': 12.0, '10': 12.0}
+      L/Hd {'01': 12.0, '10': 12.0}
+      e {'00': 2.0, '01': 3.0, '10': 3.0}
+      Hu {'01': 3.0, '02': 6.0, '10': 3.0, '20': 6.0}
+      d* {'01': 3.0, '02': 6.0, '10': 3.0, '20': 6.0}
+      N {'00': 40.0, '01': 129.0, '02': 42.0, '10': 129.0, '20': 42.0}
+      Q Q Q L                      sums of the dual number over the choices of copies: {0: 5, 1: 5, 2: 6} -> allowed by it: True
+      u u d e                      sums of the dual number over the choices of copies: {0: 5, 1: 5, 2: 6} -> allowed by it: True
+      u d d (n)                    sums of the dual number over the choices of copies: {0: 2, 1: 3, 2: 3} -> allowed by it: True
+      Q d L                        sums of the dual number over the choices of copies: {0: 2, 1: 3, 2: 3} -> allowed by it: True
+      L L e                        sums of the dual number over the choices of copies: {0: 2, 1: 3, 2: 3} -> allowed by it: True
+      L Hu L Hu (neutrino mass)    sums of the dual number over the choices of copies: {0: 12, 1: 12, 2: 12} -> allowed by it: True
+      u d d u d d (n - nbar)       sums of the dual number over the choices of copies: {0: 22, 1: 21, 2: 21} -> allowed by it: True
+      Q u Hu                       sums of the dual number over the choices of copies: {0: 4, 1: 4, 2: 4} -> allowed by it: True
+      Q d Hd                       sums of the dual number over the choices of copies: {0: 2, 1: 3, 2: 3} -> allowed by it: True
+      if every field in it carries 1: Q Q Q L                      sum 1 -> forbidden
+      if every field in it carries 1: u u d e                      sum 1 -> forbidden
+      if every field in it carries 1: u d d (n)                    sum 0 -> allowed
+      if every field in it carries 1: Q d L                        sum 0 -> allowed
+      if every field in it carries 1: L L e                        sum 0 -> allowed
+      if every field in it carries 1: L Hu L Hu (neutrino mass)    sum 1 -> forbidden
+      if every field in it carries 1: u d d u d d (n - nbar)       sum 0 -> allowed
+      if every field in it carries 1: Q u Hu                       sum 0 -> allowed
+      if every field in it carries 1: Q d Hd                       sum 0 -> allowed
+   same Q, different number: [0, 1] -> it is not B, L, B - L nor colour class on known particles: it tells copies apart
+   the same number as a charge orthogonal to colour, weak and Y: found, norm 2.0 candidates 2130 -> it can be read wholly in hidden charges
+== collide
+   without the 3 : matter fields of one hand 896
+      matter + matter: first level alpha' M^2/4 of the resonance, number of pairs {'0': 12992, '1/2': 100352, '1': 161728, '3/2': 98560, '2': 25088, '5/2': 1792, '3': 1344}
+          of these, pairs with number 0 and 0: {'0': 12992, '1/2': 100352, '1': 161728, '3/2': 98560, '2': 25088, '5/2': 1792, '3': 1344}
+      matter + antimatter: first level alpha' M^2/4 of the resonance, number of pairs {'0': 13440, '1/2': 100352, '1': 161728, '3/2': 98560, '2': 25088, '5/2': 1792, '3': 896}
+          of these, pairs with number 0 and 0: {'0': 13440, '1/2': 100352, '1': 161728, '3/2': 98560, '2': 25088, '5/2': 1792, '3': 896}
+   with the 3 : matter fields of one hand 692
+      matter + matter: first level alpha' M^2/4 of the resonance, number of pairs {'0': 8640, '1/6': 5184, '1/3': 21330, '1/2': 21312, '2/3': 8640, '1': 81510, '7/6': 13824, '4/3': 37260, '3/2': 22464, '5/3': 4320, '2': 11380, '13/6': 1728, '7/3': 1350, '3': 836}
+          of these, pairs with number 0 and 0: {'0': 4320, '1/2': 10656, '1': 42135, '3/2': 11232, '2': 5890, '3': 458}
+      matter + antimatter: first level alpha' M^2/4 of the resonance, number of pairs {'0': 3720, '1/3': 4320, '1/2': 22464, '2/3': 38610, '5/6': 15552, '1': 86326, '4/3': 8640, '3/2': 20736, '5/3': 21330, '11/6': 5184, '2': 12280, '5/2': 576, '3': 40}
+          of these, pairs with number 0 and 0: {'0': 2100, '1/2': 11232, '1': 44323, '3/2': 10368, '2': 6340, '5/2': 288, '3': 40}
+== weights
+   charges that commute with all Virasoro constraints have weight 1.  Weight of the cheapest operator with a given spacetime index, and what is left for the interior:
+      left (24 bosons)                 vector           dX^mu   weight 1    left for the interior 0
+      right, picture 0                 vector           psi^mu  weight 1/2  left for the interior 1/2
+      right, picture -1/2 (ghost 3/8)  spinor of D = 4  S_a     weight 5/8  left for the interior 3/8
+   spinor on the left side: none, its 24 bosons have no surface partner with a spacetime index
+   products of n supercharges lower the helicity of the graviton by n/2: 3/2, 1, 1/2, 0; a spin-1/2 field needs n = 3, and N = 3 multiplets:
+      N = 1 graviton multiplet {'2': 1, '3/2': 1} ; matter multiplet from +1/2 {'1/2': 1, '0': 1}
+      N = 2 graviton multiplet {'2': 1, '3/2': 2, '1': 1} ; matter multiplet from +1/2 {'1/2': 1, '0': 2, '-1/2': 1}
+      N = 3 graviton multiplet {'2': 1, '3/2': 3, '1': 3, '1/2': 1} ; vector multiplet from +1 {'1': 1, '1/2': 3, '0': 3, '-1/2': 1}
+   right side, weight 1 = ghosts e^{q phi} + spacetime index + interior; ghosts give at most 1/2 (q = -1):
+      psi^mu  + interior nothing                           ghosts must give 1/2    q = -1
+      psi^mu  + spectral flow by 1/2 (order two, 3/8)      ghosts must give 1/8    q = -1 +- sqrt(3/4), not a picture
+      psi^mu  + spectral flow by 1/3 (order three, 1/6)    ghosts must give 1/3    q = -1 +- sqrt(1/3), not a picture
+      psi^mu  + spectral flow by 1/6 (order six, 1/24)     ghosts must give 11/24  q = -1 +- sqrt(1/12), not a picture
+      psi^mu  + field of a turned plane psi^i (1/2)        ghosts must give 0      q = 0 or -2
+      S_a     + interior nothing                           ghosts must give 3/4    no real q
+      S_a     + spectral flow by 1/2 (order two, 3/8)      ghosts must give 3/8    q = -1/2 or -3/2
+      S_a     + spectral flow by 1/3 (order three, 1/6)    ghosts must give 7/12   no real q
+      S_a     + spectral flow by 1/6 (order six, 1/24)     ghosts must give 17/24  no real q
+      S_a     + field of a turned plane psi^i (1/2)        ghosts must give 1/4    q = -1 +- sqrt(1/2), not a picture
+      matrices that commute with the rotations of 2 directions, one vector: dimension 2 ; real of order three among them: True
+      matrices that commute with the rotations of 3 directions, one vector: dimension 1 ; real of order three among them: False
+      matrices that commute with the rotations of 4 directions, one vector: dimension 1 ; real of order three among them: False

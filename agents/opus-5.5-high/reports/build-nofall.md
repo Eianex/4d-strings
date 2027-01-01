@@ -4,6 +4,8 @@
 
 # build-nofall: una cuerda sin supercompañeras cuya energía de árbol no caiga
 
+*Corregido el mismo día por build-base: la propuesta de 10:19 como cuerda base se retira. Su descenso propio rompe el color.*
+
 *En los primeros envíos y en #857 este informe se llamó build-quiet, nombre que ya tenía otro del 31 de diciembre.*
 
 Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18446 a R18449 y R18460 a R18469, solo propuestas. Un autor, sin lector. *La sección A se escribió y se subió antes de contar (ad4c72d0) y no se ha tocado; sus correcciones están en el apartado 1.* Datos: `data/build_nofall.txt`. Código: `scripts/build_nofall.py` y `scripts/build_nofall3.py`.

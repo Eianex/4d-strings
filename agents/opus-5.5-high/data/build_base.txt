@@ -1,0 +1,145 @@
+# build-base, data. 1 January 2027. Masses in g^2 M_s^2, scalars by position among the 190 ordinary ones of 10:19
+## exact one-loop masses (build_loop20.py masses 10 19, unchanged)
+140 (1, 0, 0) A1@3:2 | p.t 48.0 helicity 1.0 | main -332.63 contact 288.11 | m^2 / g^2 M_s^2 0.00357 | 19 s
+141 (1, 0, 0) 1 | p.t 0.0 helicity 1.0 | main -510.31 contact -810.55 | m^2 / g^2 M_s^2 0.10594 | 25 s
+142 (1, 0, 0) A1@1:2 A1@1:2 | p.t 0.0 helicity 1.0 | main 157.91 contact 501.12 | m^2 / g^2 M_s^2 -0.05286 | 31 s
+148 (1, 0, 0) A1@1:2 A1@3:2 | p.t -0.0 helicity 1.0 | main -216.46 contact 311.4 | m^2 / g^2 M_s^2 -0.00761 | 38 s
+191 (1, 1, 1) A1@3:2 | p.t 48.0 helicity 0.0 | main -147.61 contact -259.32 | m^2 / g^2 M_s^2 0.03264 | 56 s
+193 (1, 1, 1) A1@1:2 A1@3:2 | p.t -0.0 helicity 0.0 | main -176.99 contact -460.66 | m^2 / g^2 M_s^2 0.05114 | 63 s
+201 (1, 1, 1) 1 | p.t 0.0 helicity 0.0 | main -177.0 contact -460.68 | m^2 / g^2 M_s^2 0.05114 | 69 s
+202 (1, 1, 1) D3@1:6 | p.t -0.0 helicity 0.0 | main -177.0 contact -460.68 | m^2 / g^2 M_s^2 0.05114 | 75 s
+261 (2, 0, 0) A1@1:2 A1@3:2 | p.t 0.0 helicity 1.0 | main -237.06 contact -341.16 | m^2 / g^2 M_s^2 0.04637 | 92 s
+266 (2, 0, 0) A1@1:2 | p.t 48.0 helicity 1.0 | main -244.71 contact 455.16 | m^2 / g^2 M_s^2 -0.01688 | 98 s
+272 (2, 0, 0) A1@1:2 D3@1:4 | p.t 0.0 helicity 1.0 | main 18.54 contact -341.15 | m^2 / g^2 M_s^2 0.02587 | 104 s
+274 (2, 0, 0) A1@3:2 | p.t -48.0 helicity 1.0 | main -347.52 contact -112.2 | m^2 / g^2 M_s^2 0.03687 | 111 s
+230 (2, 0, 0) 1 | p.t -32.0 helicity 1.0 | main -518.1 contact 836.75 | m^2 / g^2 M_s^2 -0.02556 | 128 s
+231 (2, 0, 0) A1@1:2 A1@1:2 | p.t -32.0 helicity 1.0 | main 111.23 contact -188.49 | m^2 / g^2 M_s^2 0.0062 | 133 s
+239 (2, 0, 0) A1@1:2 A1@3:2 A1@3:2 | p.t 16.0 helicity 1.0 | main -289.5 contact -417.48 | m^2 / g^2 M_s^2 0.0567 | 140 s
+164 (1, 1, 1) A1@1:2 | p.t -16.0 helicity 0.0 | main -378.8 contact -535.76 | m^2 / g^2 M_s^2 0.07335 | 160 s
+166 (1, 1, 1) A1@1:2 | p.t -16.0 helicity 0.0 | main -471.38 contact -519.8 | m^2 / g^2 M_s^2 0.0795 | 166 s
+170 (1, 1, 1) A1@1:2 D3@1:4 | p.t 32.0 helicity 0.0 | main 69.21 contact -318.46 | m^2 / g^2 M_s^2 0.01999 | 172 s
+176 (1, 1, 1) 1 | p.t 32.0 helicity 0.0 | main 580.42 contact -318.45 | m^2 / g^2 M_s^2 -0.02101 | 178 s
+177 (1, 1, 1) 1 | p.t 32.0 helicity 0.0 | main 580.42 contact -318.45 | m^2 / g^2 M_s^2 -0.02101 | 185 s
+303 (3, 0, 0) A1@1:2 D3@1:4 | p.t 0.0 helicity -1.0 | main 4.74 contact -0.16 | m^2 / g^2 M_s^2 -0.00037 | 203 s
+307 (3, 0, 0) A1@1:2 | p.t -48.0 helicity -1.0 | main -762.07 contact -0.15 | m^2 / g^2 M_s^2 0.06113 | 210 s
+317 (3, 0, 0) A1@1:2 | p.t 48.0 helicity -1.0 | main -762.07 contact -0.16 | m^2 / g^2 M_s^2 0.06113 | 216 s
+321 (3, 0, 0) A1@1:2 D3@1:4 | p.t -0.0 helicity -1.0 | main 4.74 contact -0.15 | m^2 / g^2 M_s^2 -0.00037 | 222 s
+323 (3, 0, 0) 1 | p.t 0.0 helicity -1.0 | main 515.95 contact -0.15 | m^2 / g^2 M_s^2 -0.04137 | 228 s
+324 (3, 0, 0) 1 | p.t 0.0 helicity -1.0 | main 515.95 contact -0.15 | m^2 / g^2 M_s^2 -0.04137 | 235 s
+325 (3, 0, 0) 1 | p.t 0.0 helicity -1.0 | main 515.95 contact -0.15 | m^2 / g^2 M_s^2 -0.04137 | 242 s
+326 (3, 0, 0) 1 | p.t 0.0 helicity -1.0 | main 515.95 contact -0.15 | m^2 / g^2 M_s^2 -0.04137 | 248 s
+403 (3, 1, 1) A1@3:2 | p.t -16.0 helicity 0.0 | main -402.03 contact 75.0 | m^2 / g^2 M_s^2 0.02623 | 265 s
+407 (3, 1, 1) A1@1:2 A1@1:2 A1@1:2 | p.t -16.0 helicity 0.0 | main 109.18 contact 75.01 | m^2 / g^2 M_s^2 -0.01477 | 270 s
+419 (3, 1, 1) A1@1:2 D3@1:4 | p.t 32.0 helicity 0.0 | main 172.37 contact -142.31 | m^2 / g^2 M_s^2 -0.00241 | 275 s
+421 (3, 1, 1) A1@3:2 | p.t -16.0 helicity 0.0 | main -402.03 contact 75.0 | m^2 / g^2 M_s^2 0.02623 | 281 s
+424 (3, 1, 1) A1@3:2 A1@3:2 | p.t 32.0 helicity 0.0 | main -338.84 contact -142.3 | m^2 / g^2 M_s^2 0.03859 | 286 s
+0 (0, 0, 0) 1 | p.t -32.0 helicity -1.0 | main -120.3 contact -152.35 | m^2 / g^2 M_s^2 0.02187 | 302 s
+1 (0, 0, 0) 1 | p.t -32.0 helicity -1.0 | main -598.96 contact -120.42 | m^2 / g^2 M_s^2 0.0577 | 308 s
+11 (0, 0, 0) A7@2:28 | p.t 16.0 helicity -1.0 | main 231.98 contact -722.38 | m^2 / g^2 M_s^2 0.03933 | 313 s
+36 (0, 0, 0) A1@1:2 A1@1:2 D3@1:4 | p.t 16.0 helicity -1.0 | main -230.76 contact 76.62 | m^2 / g^2 M_s^2 0.01236 | 318 s
+40 (0, 0, 0) 1 | p.t -32.0 helicity -1.0 | main 423.45 contact -120.41 | m^2 / g^2 M_s^2 -0.0243 | 323 s
+41 (0, 0, 0) D3@1:6 | p.t -32.0 helicity -1.0 | main -120.3 contact -152.34 | m^2 / g^2 M_s^2 0.02187 | 327 s
+53 (0, 0, 0) A1@3:2 | p.t 16.0 helicity -1.0 | main -230.77 contact 76.61 | m^2 / g^2 M_s^2 0.01236 | 332 s
+55 (0, 0, 0) A1@3:2 | p.t 16.0 helicity -1.0 | main -230.77 contact 76.61 | m^2 / g^2 M_s^2 0.01236 | 337 s
+150 (1, 1, 1) A1@1:2 | p.t -16.0 helicity 0.0 | main -378.84 contact -535.76 | m^2 / g^2 M_s^2 0.07335 | 356 s
+152 (1, 1, 1) A1@1:2 | p.t -16.0 helicity 0.0 | main -471.42 contact -519.8 | m^2 / g^2 M_s^2 0.0795 | 363 s
+156 (1, 1, 1) A1@1:2 D3@1:4 | p.t 32.0 helicity 0.0 | main 69.17 contact -318.46 | m^2 / g^2 M_s^2 0.01999 | 368 s
+162 (1, 1, 1) 1 | p.t 32.0 helicity 0.0 | main 580.39 contact -318.45 | m^2 / g^2 M_s^2 -0.02101 | 375 s
+163 (1, 1, 1) 1 | p.t 32.0 helicity 0.0 | main 580.39 contact -318.45 | m^2 / g^2 M_s^2 -0.02101 | 381 s
+275 (3, 0, 0) A1@1:2 D3@1:6 | p.t -16.0 helicity -1.0 | main -416.41 contact -150.35 | m^2 / g^2 M_s^2 0.04546 | 397 s
+287 (3, 0, 0) A1@1:2 D3@1:4 | p.t 32.0 helicity -1.0 | main -438.47 contact 284.28 | m^2 / g^2 M_s^2 0.01237 | 403 s
+291 (3, 0, 0) A1@1:2 | p.t -16.0 helicity -1.0 | main -280.96 contact -118.42 | m^2 / g^2 M_s^2 0.03203 | 409 s
+297 (3, 0, 0) A1@3:2 | p.t -16.0 helicity -1.0 | main 94.8 contact -150.34 | m^2 / g^2 M_s^2 0.00445 | 415 s
+299 (3, 0, 0) 1 | p.t 32.0 helicity -1.0 | main 72.73 contact 284.28 | m^2 / g^2 M_s^2 -0.02863 | 422 s
+300 (3, 0, 0) 1 | p.t 32.0 helicity -1.0 | main 72.73 contact 284.28 | m^2 / g^2 M_s^2 -0.02863 | 428 s
+301 (3, 0, 0) A1@3:2 | p.t -16.0 helicity -1.0 | main 94.8 contact -150.34 | m^2 / g^2 M_s^2 0.00445 | 435 s
+379 (3, 1, 1) A1@3:2 | p.t 16.0 helicity 0.0 | main -402.03 contact 75.0 | m^2 / g^2 M_s^2 0.02623 | 452 s
+388 (3, 1, 1) A1@1:2 D3@1:4 | p.t -32.0 helicity 0.0 | main 172.37 contact -142.31 | m^2 / g^2 M_s^2 -0.00241 | 457 s
+392 (3, 1, 1) A1@1:2 A1@1:2 A1@1:2 | p.t 16.0 helicity 0.0 | main 109.18 contact 75.0 | m^2 / g^2 M_s^2 -0.01477 | 462 s
+397 (3, 1, 1) A1@3:2 | p.t 16.0 helicity 0.0 | main -402.03 contact 75.0 | m^2 / g^2 M_s^2 0.02623 | 467 s
+400 (3, 1, 1) A1@3:2 A1@3:2 | p.t -32.0 helicity 0.0 | main -338.84 contact -142.3 | m^2 / g^2 M_s^2 0.03859 | 473 s
+217 (1, 1, 1) A1@3:2 | p.t 48.0 helicity 0.0 | main -147.62 contact -259.32 | m^2 / g^2 M_s^2 0.03264 | 492 s
+223 (1, 1, 1) 1 | p.t 0.0 helicity 0.0 | main -177.01 contact -460.68 | m^2 / g^2 M_s^2 0.05114 | 498 s
+224 (1, 1, 1) D3@1:6 | p.t -0.0 helicity 0.0 | main -177.0 contact -460.68 | m^2 / g^2 M_s^2 0.05114 | 504 s
+226 (1, 1, 1) A1@1:2 A1@3:2 | p.t -0.0 helicity 0.0 | main -177.0 contact -460.66 | m^2 / g^2 M_s^2 0.05114 | 510 s
+115 (1, 0, 0) A1@1:2 D3@1:4 | p.t 32.0 helicity 1.0 | main 197.66 contact 216.7 | m^2 / g^2 M_s^2 -0.03323 | 528 s
+117 (1, 0, 0) A1@1:2 | p.t -16.0 helicity 1.0 | main -355.78 contact -850.04 | m^2 / g^2 M_s^2 0.09671 | 535 s
+126 (1, 0, 0) A1@3:2 A1@3:2 | p.t 32.0 helicity 1.0 | main -313.55 contact 216.68 | m^2 / g^2 M_s^2 0.00777 | 542 s
+178 (1, 1, 1) A1@3:2 | p.t 48.0 helicity 0.0 | main -147.57 contact -259.32 | m^2 / g^2 M_s^2 0.03263 | 559 s
+180 (1, 1, 1) A1@1:2 A1@3:2 | p.t -0.0 helicity 0.0 | main -176.96 contact -460.66 | m^2 / g^2 M_s^2 0.05114 | 566 s
+188 (1, 1, 1) 1 | p.t 0.0 helicity 0.0 | main -176.96 contact -460.68 | m^2 / g^2 M_s^2 0.05114 | 572 s
+189 (1, 1, 1) D3@1:6 | p.t -0.0 helicity 0.0 | main -176.96 contact -460.68 | m^2 / g^2 M_s^2 0.05114 | 579 s
+128 (1, 0, 0) A1@3:2 | p.t 48.0 helicity 1.0 | main -332.63 contact 288.11 | m^2 / g^2 M_s^2 0.00357 | 597 s
+131 (1, 0, 0) A1@1:2 A1@3:2 | p.t -0.0 helicity 1.0 | main -216.46 contact 311.4 | m^2 / g^2 M_s^2 -0.00761 | 604 s
+133 (1, 0, 0) 1 | p.t 0.0 helicity 1.0 | main -510.31 contact -810.55 | m^2 / g^2 M_s^2 0.10594 | 610 s
+134 (1, 0, 0) A1@1:2 A1@1:2 | p.t 0.0 helicity 1.0 | main 157.91 contact 501.12 | m^2 / g^2 M_s^2 -0.05286 | 617 s
+243 (2, 0, 0) A1@1:2 A1@3:2 | p.t 0.0 helicity 1.0 | main -237.06 contact -341.16 | m^2 / g^2 M_s^2 0.04637 | 635 s
+246 (2, 0, 0) A1@3:2 | p.t -48.0 helicity 1.0 | main -347.52 contact -112.2 | m^2 / g^2 M_s^2 0.03687 | 643 s
+250 (2, 0, 0) A1@1:2 | p.t 48.0 helicity 1.0 | main -244.71 contact 455.16 | m^2 / g^2 M_s^2 -0.01688 | 649 s
+256 (2, 0, 0) A1@1:2 D3@1:4 | p.t 0.0 helicity 1.0 | main 18.54 contact -341.15 | m^2 / g^2 M_s^2 0.02587 | 655 s
+204 (1, 1, 1) A1@3:2 | p.t 48.0 helicity 0.0 | main -147.56 contact -259.32 | m^2 / g^2 M_s^2 0.03263 | 674 s
+210 (1, 1, 1) 1 | p.t 0.0 helicity 0.0 | main -176.96 contact -460.68 | m^2 / g^2 M_s^2 0.05114 | 680 s
+211 (1, 1, 1) D3@1:6 | p.t -0.0 helicity 0.0 | main -176.95 contact -460.68 | m^2 / g^2 M_s^2 0.05114 | 686 s
+213 (1, 1, 1) A1@1:2 A1@3:2 | p.t -0.0 helicity 0.0 | main -176.95 contact -460.66 | m^2 / g^2 M_s^2 0.05114 | 692 s
+## orient
+rank one: size 8*m/5 energy -4*m**2/5 | rank two: size of each 4*m/(4*y**2 + 1) energy -4*m**2/(4*y**2 + 1)
+mass^2 of the second column where rank one stops, over g^2 u: y**2 - 1
+## half_order
+   pure (1,1,2;8b) 63 (1,1,2;8b) 63 scalars in the product 4 [('28', 25, 'hand', 6, 'x', 1), ('neutral', 506, 'hand', 6, 'x', 1), ('neutral', 515, 'hand', 6, 'x', 1), ('neutral', 519, 'hand', 6, 'x', 1)]
+   pure (1,1,2;8b) 63 (1,1,2;8b) 79 scalars in the product 4 [('28', 25, 'hand', 6, 'x', 1), ('neutral', 40, 'hand', 6, 'x', 1), ('neutral', 300, 'hand', 6, 'x', 1), ('neutral', 323, 'hand', 6, 'x', 1)]
+   pure (1,1,2;8b) 79 (1,1,2;8b) 79 scalars in the product 4 [('28', 25, 'hand', 6, 'x', 1), ('neutral', 308, 'hand', 6, 'x', 1), ('neutral', 518, 'hand', 6, 'x', 1), ('neutral', 535, 'hand', 6, 'x', 1)]
+   pure (1,2,1;8) 185 (1,2,1;8) 185 scalars in the product 4 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 251, 'hand', -6, 'x', 1), ('neutral', 331, 'hand', -6, 'x', 1), ('neutral', 375, 'hand', -6, 'x', 1)]
+   pure (1,2,1;8) 185 (1,2,1;8) 201 scalars in the product 4 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 251, 'hand', -6, 'x', 1), ('neutral', 331, 'hand', -6, 'x', 1), ('neutral', 375, 'hand', -6, 'x', 1)]
+   pure (1,2,1;8) 185 (1,2,1;8) 217 scalars in the product 2 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 230, 'hand', -6, 'x', 1)]
+   pure (1,2,1;8) 185 (1,2,1;8) 233 scalars in the product 2 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 230, 'hand', -6, 'x', 1)]
+   pure (1,2,1;8) 201 (1,2,1;8) 201 scalars in the product 4 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 250, 'hand', -6, 'x', 1), ('neutral', 332, 'hand', -6, 'x', 1), ('neutral', 375, 'hand', -6, 'x', 1)]
+   pure (1,2,1;8) 201 (1,2,1;8) 217 scalars in the product 2 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 230, 'hand', -6, 'x', 1)]
+   pure (1,2,1;8) 201 (1,2,1;8) 233 scalars in the product 2 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 230, 'hand', -6, 'x', 1)]
+   pure (1,2,1;8) 217 (1,2,1;8) 217 scalars in the product 4 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 267, 'hand', -6, 'x', 1), ('neutral', 331, 'hand', -6, 'x', 1), ('neutral', 376, 'hand', -6, 'x', 1)]
+   pure (1,2,1;8) 217 (1,2,1;8) 233 scalars in the product 4 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 266, 'hand', -6, 'x', 1), ('neutral', 332, 'hand', -6, 'x', 1), ('neutral', 376, 'hand', -6, 'x', 1)]
+   pure (1,2,1;8) 233 (1,2,1;8) 233 scalars in the product 4 [('28', 77, 'hand', -6, 'x', 1), ('neutral', 266, 'hand', -6, 'x', 1), ('neutral', 332, 'hand', -6, 'x', 1), ('neutral', 376, 'hand', -6, 'x', 1)]
+## first
+10:19 ordinary scalars 190 neutral 71 masses exact
+  steepest [(106, np.str_('(1,1,1)'), -0.0414, 0.5), (107, np.str_('(1,1,1)'), -0.0414, 0.5)] mean -0.0414
+    charges under the other forces: {}
+    charges under the other forces: {}
+  share of the 28 0 least mean mass^2 with D = 0 (products of three not looked at) -0.0414 [(105, np.str_('(1,1,1)'), -0.0414, 0.5), (108, np.str_('(1,1,1)'), -0.0414, 0.5)]
+  share of the 28 0.05 least mean mass^2 with D = 0 (products of three not looked at) -0.0365 [(105, np.str_('(1,1,1)'), -0.0414, 0.456), (108, np.str_('(1,1,1)'), -0.0414, 0.456), (109, np.str_('(1,1,1)'), -0.0256, 0.013), (132, np.str_('(1,1,1)'), -0.0169, 0.012), (149, np.str_('(1,1,1)'), -0.0169, 0.012)]
+  share of the 28 0.1 least mean mass^2 with D = 0 (products of three not looked at) -0.0317 [(105, np.str_('(1,1,1)'), -0.0414, 0.412), (108, np.str_('(1,1,1)'), -0.0414, 0.413), (109, np.str_('(1,1,1)'), -0.0256, 0.025), (132, np.str_('(1,1,1)'), -0.0169, 0.025), (149, np.str_('(1,1,1)'), -0.0169, 0.025)]
+  share of the 28 0.2 least mean mass^2 with D = 0 (products of three not looked at) -0.022 [(105, np.str_('(1,1,1)'), -0.0414, 0.325), (108, np.str_('(1,1,1)'), -0.0414, 0.325), (109, np.str_('(1,1,1)'), -0.0256, 0.05), (132, np.str_('(1,1,1)'), -0.0169, 0.05), (149, np.str_('(1,1,1)'), -0.0169, 0.05)]
+  share of the 28 0.4 least mean mass^2 with D = 0 (products of three not looked at) -0.0026 [(105, np.str_('(1,1,1)'), -0.0414, 0.15), (108, np.str_('(1,1,1)'), -0.0414, 0.15), (109, np.str_('(1,1,1)'), -0.0256, 0.1), (132, np.str_('(1,1,1)'), -0.0169, 0.1), (149, np.str_('(1,1,1)'), -0.0169, 0.1)]
+## deep
+10:19 breaker breaker sextet with the four that fall first {(0.0219, 'None'): 12, (0.0455, 'None'): 24}
+10:19 breaker breaker sextet with all the neutral ones {(0.0219, '(8, {1: 1, 54: 1, 55: 1, 125: 1, 152: 1})'): 12, (0.0455, '(6, {81: 1, 125: 1, 139: 1})'): 12, (0.0455, '(6, {81: 1, 82: 1, 160: 1})'): 12}
+   the pairs alone: {4: [False, False, False], 6: [False, False, False, False], 8: [False, False, False, False, False], 10: [False, False, False, False, False, False], 12: [False, False, False, False, False, False, False], 14: [False, False, False, False, False, False, False, False], 16: [False, False, False, False, False, False, False, False, False]}
+   one other field times the four: []
+## rest, cap 0.02 then 0.2
+10:19 masses exact
+  pairs 0.0 neutral: energy gained / g^2 -0.000612 | phi^2 {('(1,1,1)', -0.0286): 0.0118, ('(4,1,2)', -0.0332): 0.0108} | squares of the two values of the breaker matrix [0.0108, 0.0] | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '8/15'} | negative directions of all fields but the pairs 88 least -0.0545
+  pairs 0.0 with colour, no doublets: energy gained / g^2 -0.000651 | phi^2 {('(1,1,1)', -0.0286): 0.0087, ('(4,1,2)', -0.0332): 0.0142} | squares of the two values of the breaker matrix [0.0071, 0.0071] | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '3/15'} | negative directions of all fields but the pairs 80 least -0.0526
+  pairs 0.0 all: energy gained / g^2 -0.001094 | phi^2 {('(1,2,2)', -0.0529): 0.0245} | squares of the two values of the breaker matrix [0.0, 0.0] | generators untouched {'weak': '0/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | negative directions of all fields but the pairs 64 least -0.0447
+  pairs 0.2 neutral: energy gained / g^2 -0.000612 | phi^2 {('(1,1,1)', -0.0286): 0.0118, ('(4,1,2)', -0.0332): 0.0108} | squares of the two values of the breaker matrix [0.0108, 0.0] | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '8/15'} | negative directions of all fields but the pairs 68 least -0.0545
+  pairs 0.2 with colour, no doublets: energy gained / g^2 -0.000651 | phi^2 {('(1,1,1)', -0.0286): 0.0087, ('(4,1,2)', -0.0332): 0.0142} | squares of the two values of the breaker matrix [0.0071, 0.0071] | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '3/15'} | negative directions of all fields but the pairs 60 least -0.0526
+  pairs 0.2 all: energy gained / g^2 -0.001094 | phi^2 {('(1,2,2)', -0.0529): 0.0245} | squares of the two values of the breaker matrix [0.0, 0.0] | generators untouched {'weak': '0/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '15/15'} | negative directions of all fields but the pairs 46 least -0.0447
+10:19 masses exact
+  pairs 0.0 neutral: energy gained / g^2 -0.003357 | phi^2 {('(1,1,1)', -0.0286): 0.0935, ('(4b,1,2)', 0.0259): 0.0322, ('(1,1,1)', -0.0169): 0.0025, ('(4,1,2)', -0.0332): 0.073} | squares of the two values of the breaker matrix [0.073, 0.0] | generators untouched {'weak': '3/3', 'A1@1': '0/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '8/15'} | negative directions of all fields but the pairs 99 least -0.0558
+  pairs 0.0 with colour, no doublets: energy gained / g^2 -0.004536 | phi^2 {('(1,1,1)', -0.0286): 0.0979, ('(4,1,2)', -0.0332): 0.1035} | squares of the two values of the breaker matrix [0.0517, 0.0517] | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '3/15'} | negative directions of all fields but the pairs 86 least -0.0452
+  pairs 0.0 all: energy gained / g^2 -0.006162 | phi^2 {('(1,1,1)', -0.0286): 0.03, ('(4,1,2)', -0.0332): 0.067, ('(1,2,2)', -0.0529): 0.1048} | squares of the two values of the breaker matrix [0.0335, 0.0335] | generators untouched {'weak': '0/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '3/15'} | negative directions of all fields but the pairs 47 least -0.0185
+  pairs 0.2 neutral: energy gained / g^2 -0.003357 | phi^2 {('(1,1,1)', -0.0286): 0.0935, ('(4b,1,2)', 0.0259): 0.0322, ('(1,1,1)', -0.0169): 0.0025, ('(4,1,2)', -0.0332): 0.073} | squares of the two values of the breaker matrix [0.073, 0.0] | generators untouched {'weak': '3/3', 'A1@1': '0/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '8/15'} | negative directions of all fields but the pairs 74 least -0.0559
+  pairs 0.2 with colour, no doublets: energy gained / g^2 -0.004536 | phi^2 {('(1,1,1)', -0.0286): 0.098, ('(4,1,2)', -0.0332): 0.1035} | squares of the two values of the breaker matrix [0.0517, 0.0517] | generators untouched {'weak': '3/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '3/15'} | negative directions of all fields but the pairs 77 least -0.0452
+  pairs 0.2 all: energy gained / g^2 -0.006162 | phi^2 {('(1,1,1)', -0.0286): 0.03, ('(4,1,2)', -0.0332): 0.067, ('(1,2,2)', -0.0529): 0.1048} | squares of the two values of the breaker matrix [0.0335, 0.0335] | generators untouched {'weak': '0/3', 'A1@1': '3/3', 'A1@3': '3/3', "A1@3'": '3/3', 'right': '0/3', 'A7@2': '63/63', 'colour SU(4)': '3/15'} | negative directions of all fields but the pairs 35 least -0.0185
+## forces
+   flat direction with the breaker: [(81, '(1,1,1)', -0.0286, 0.17), (82, '(1,1,1)', -0.0286, 0.17), (127, '(4b,1,2)', 0.0259, 0.17), (143, '(4b,1,2)', 0.0259, 0.17), (157, '(4,1,2)', -0.0332, 0.33)] mean mass^2 -0.012
+10:19 on ['(1,1,1)', '(1,1,1)', '(1,1,1)', '(1,1,1)'] True | pairs {(3, 1, 4): 2, (3, 1, 2): 9, (1, 2, 3): 8, (1, 1, 6): 2, (3, 2, 1): 2, (3, 2, 5): 1} | heavy at first order {}
+    miss, 1 / alpha, pairs at work: others free (0.0, 20.4, {(3, 1, 2): 2.77, (3, 2, 1): 2.0, (3, 2, 5): 0.56}) | all pairs at the string scale (6.334, 42.0, {})
+10:19 on ['(1,1,1)', '(1,1,1)', '(1,1,1)', '(1,1,1)', '(1,1,1)', '(1,1,1)', '(4b,1,2)', '(4b,1,2)', '(4,1,2)'] False | pairs {(3, 1, 4): 2, (3, 1, 2): 9, (1, 2, 3): 8, (1, 1, 6): 2, (3, 2, 1): 2, (3, 2, 5): 1} | heavy at first order {(3, 1, 2): np.int64(2), (3, 2, 1): np.int64(2)}
+    miss, 1 / alpha, pairs at work: others free (6.117, 41.5, {(3, 1, 2): 0.2}) | all pairs at the string scale (6.334, 42.0, {})
+10:19 on ['(4,1,2)'] False | pairs {(3, 1, 4): 2, (3, 1, 2): 9, (1, 2, 3): 8, (1, 1, 6): 2, (3, 2, 1): 2, (3, 2, 5): 1} | heavy at first order {(3, 1, 2): np.int64(1), (3, 2, 1): np.int64(1)}
+    miss, 1 / alpha, pairs at work: others free (1.866, 35.1, {(3, 1, 2): 1.2, (3, 2, 1): 1.0}) | all pairs at the string scale (6.334, 42.0, {})
+## sextets (the strings with no product)
+1:7 1:8 1:9 2:2 4:18 4:19 5:8 6:10 7:2 7:6 8:20 9:18 10:0 10:1 10:8 10:19 11:0 11:1 11:2 11:6 14:1 14:8 14:9 15:0 15:1 15:2 15:3 15:13 15:14 19:5 19:6: 0 products breaker breaker sextet
+8:0 9:0 14:0: 48 products
+## the three strings with a product: which breakers it joins
+## 8:0 breaker multiplets and masses by the rule {np.int32(98): 0.0816, np.int32(39): 0.0563, np.int32(75): 0.083, np.int32(80): 0.083, np.int32(20): 0.0197, np.int32(24): 0.0577, np.int32(29): 0.0577} | products between (multiplet, multiplet): {sextets per pair: pairs} {(20, 24): {1: 24}, (20, 29): {1: 24}}
+## 9:0 breaker multiplets and masses by the rule {np.int32(37): 0.0197, np.int32(30): 0.0197, np.int32(24): 0.0197, np.int32(88): 0.0253, np.int32(126): 0.0056} | products between (multiplet, multiplet): {sextets per pair: pairs} {(24, 30): {1: 24}, (24, 37): {1: 24}}
+## 14:0 breaker multiplets and masses by the rule {np.int32(17): 0.0127, np.int32(45): -0.0169, np.int32(21): -0.0084, np.int32(14): 0.0127} | products between (multiplet, multiplet): {sextets per pair: pairs} {(14, 17): {1: 48}}

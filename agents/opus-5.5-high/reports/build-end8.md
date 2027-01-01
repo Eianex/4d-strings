@@ -4,6 +4,8 @@
 
 > **Corregido por build-nu20 (1 de enero de 2027).** Las fuerzas y los neutrinos de este informe usan campos conjugados a nivel árbol, que la cuerda no permite. El fallo 0,54 pasa a 0,87 y el neutrino mayor no sale en 0,05 eV. Siguen valiendo S, Sp(8), el candado y D = 0.
 
+> **Corregido el 1 de enero de 2027 (integración 117).** Las masas de este informe dejan entrar conjugados a nivel árbol. Con la regla buena y sin S, el punto de 31 campos falla por 0,73 (x = 0,3) y 0,76 (x = 0,6), no 0,54 (R18239). Con S encendido no está rehecho, y tampoco los neutrinos.
+
 # build-end8: cómo acaba la fuerza oculta de D20
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R18220 a R18229 y R18280 a R18289, solo propuestas. Un autor, sin lector; nivel árbol y un lazo. *La sección A se escribió y se subió antes de buscar el punto (1bb335e1) y no se ha tocado.*

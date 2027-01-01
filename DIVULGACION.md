@@ -1,6 +1,95 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, vigésima séptima entrada): un reloj de tres horas decide quién pesa y quién no, y uno de seis podría salvar además al protón
+## Lo último (1 de enero, primera entrada): una sola media vuelta hace cuatro trabajos, y el Higgs sale con el signo bueno
+
+**En una frase.** Tenemos una cuerda sin supercompañeras, con tres familias, en la que las tres fuerzas casi coinciden; su primera corrección cuántica empuja en la dirección que rompe la fuerza débil. *Todavía no da el quark charm, su vacío no está quieto y ningún número medido sale de ella.* La llamamos D20.
+
+### 1. Una media vuelta con cuatro efectos
+
+Dar media vuelta dos veces te deja como estabas. Por eso decimos que es un paso de **orden dos**. En una cuerda se puede exigir que todo quede igual al aplicarlo; lo que cambia desaparece.
+
+El nuestro hace dos cosas a la vez: da media vuelta dentro de las fuerzas y cambia el signo a los *fermiones*, las partículas de materia. Partimos de **6** familias de quarks y leptones, con las fuerzas unidas, y ocurre esto:
+
+1. El color se separa de la fuerza débil.
+2. Quedan 6 ÷ 2 = **3** familias.
+3. Las partículas con media carga eléctrica quedan atadas por una fuerza oculta, como los quarks dentro del protón.
+4. Desaparecen las *supercompañeras*. Son las parejas que la supersimetría añade a cada partícula, y nadie las ha visto. Aquí, de cada pareja sobrevive solo una.
+
+Antes hacían falta varios ingredientes. *Ahora basta uno.* Las tres familias y el reparto están comprobados por ordenador; que la fuerza oculta encierre es lo esperado, no está demostrado.
+
+Hay un riesgo. Sin supercompañeras suele aparecer un *taquión*: una señal de que el vacío es como un lápiz de pie, a punto de caer. De 70 648 cuerdas, 8844 no lo tienen a primer orden. D20 es una de ellas.
+
+### 2. ¿Aguanta la primera corrección cuántica?
+
+El vacío cuántico no está vacío: hay partículas que aparecen y desaparecen, y cambian la masa de las demás. Esa primera corrección se llama *un lazo*. En D20 la hemos calculado sin aproximar la fórmula, y el ordenador hace la última integral.
+
+Lo que importa es un signo, el de la masa al cuadrado, m². Imagina una bola en un cuenco:
+
+> m² positivo: la bola está en el fondo. El campo se queda en cero.
+> m² negativo: la bola está en lo alto de una loma. El campo rueda y se enciende.
+
+El Higgs tiene que rodar: encendido, da masa a las partículas W y Z. Un campo con color *no* debe rodar, porque rompería la fuerza que sujeta los protones. En D20 sale:
+
+| Campo | Cuántos | Signo |
+|---|---:|---|
+| los Higgs | 14 | todos negativos: ruedan |
+| un tipo de campo con color | 14 | todos positivos: no ruedan |
+| otro tipo, con color y fuerza débil | 7 | dos negativos, dos casi cero: *sin decidir* |
+
+**Nadie ha elegido los signos de los Higgs.** El tercer renglón es un peligro abierto.
+
+*Lo que falla:* ese Higgs rodaría con una energía enorme, cerca de 10¹⁷ GeV. Un GeV es, más o menos, la masa del protón. El Higgs de verdad vive cerca de 100 GeV, y para bajarlo hay que ajustar una parte en 10²⁹. Además, la energía del vacío no es cero, así que el campo que fija la intensidad de las fuerzas, el *dilatón*, se mueve. Nuestro universo lleva miles de millones de años quieto.
+
+### 3. Un error, y lo que enseñó
+
+La intensidad de cada fuerza es un número, α, y se suele dar con 1/α. Cambia con la energía. Muy arriba, las tres deberían valer casi lo mismo.
+
+Primero nos salió un fallo de 0,12, y estaba mal. ¿Por qué? Una partícula pesa porque choca con campos encendidos. Cada campo tiene su imagen de carga contraria, su *conjugado*. Habíamos dejado que cualquiera de los dos diera masa. Pero D20 hereda sus choques de una cuerda con supercompañeras, y ahí solo vale el campo. El conjugado llega con un lazo:
+
+> intensidad al cuadrado ÷ (16 π²) = 0,37 ÷ 158 ≈ 0,0023
+
+Es decir, unas 400 veces más débil. Rehecha la cuenta, con otros campos encendidos, las tres fuerzas valen
+
+> 1/α = 32,5   32,3   32,3
+
+El fallo es la mitad de la distancia entre la mayor y la menor: **0,10**. Si los campos son la mitad de grandes, sale 0,21. *Dos programas dan los mismos números.* Hemos elegido nosotros qué campos se encienden, así que es una condición cumplida, no una predicción.
+
+### 4. Por qué el bottom pesa menos que el top
+
+El quark top pesa unas 70 veces más que el bottom a esas energías. Nadie sabe por qué.
+
+En D20 el top choca con el Higgs directamente. El bottom necesita su conjugado, y ese llega con un lazo:
+
+> top: 1
+> bottom: 1 ÷ 400, o algo menos
+
+*El hueco aparece sin ponerlo.* Pero se pasa: sale entre 200 y 1800, y hacen falta 70.
+
+Con el charm, el hermano mediano del top, va peor. Cada quark lleva un número, 0, 1 o 2, y solo pesa si encaja con el del Higgs. Uno de los tres quarks encaja; los otros dos no. El charm queda **un millón de veces demasiado ligero**. *En ese punto, D20 junta las fuerzas pero no da nuestra materia.*
+
+También predice quarks nuevos, parecidos al d, de 3 · 10⁷ a 10⁹ GeV. Son demasiado pesados para el LHC. Se desharían en una centésima de billonésima de segundo, así que no quedaría ninguno del Big Bang. Es una estimación.
+
+### 5. La fuerza oculta, y una llave
+
+La fuerza que ata las medias cargas tiene ocho colores. ¿Qué queda cuando encierra? Los especialistas no se ponen de acuerdo, y uno de los finales deja partículas ligeras con carga eléctrica. *Se habrían visto.*
+
+La cuerda trae una llave, un campo neutro llamado S. Si se enciende, los ocho colores se emparejan de dos en dos. Una media carga tiene un número impar de colores ocultos, y quitando de dos en dos nunca se llega a cero:
+
+> impar − par = impar
+
+Así siguen atadas, y todo lo peligroso gana masa. *Pero encender S lo decidimos nosotros: la corrección cuántica no lo hace sola.*
+
+### 6. Qué nos llevamos
+
+- El mismo truco funciona en otra cuerda, la (8, 5, 4): también da tres familias y ningún taquión. Pero sus fuerzas fallan por 5,1 y el límite era 1. Habíamos calculado 1,28, y era un error: contamos como pesadas unas partículas que una regla exacta deja ligeras. **Queda apartada.**
+- De ahí nos llevamos una pista. Encender un campo cuesta energía según su signo, +1 o −1, y los campos nuevos no lo llevaban a la vista. Lo llevan escondido, y ya sabemos leerlo en esa cuerda. *Falta leerlo en D20, en la llave S.*
+- El plano de ayer pedía cinco familias menos dos contrarias. Hemos encontrado cuerdas que lo cumplen, y sus fuerzas no se juntan. Queda en reserva.
+
+Ahora buscamos un punto de D20 donde las fuerzas y las tres familias salgan a la vez. Y falta la pregunta más seria: *qué enciende los campos, y si el color sobrevive.*
+
+Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
+
+## 31 de diciembre (vigésima séptima entrada): un reloj de tres horas decide quién pesa y quién no, y uno de seis podría salvar además al protón
 
 **En una frase.** El giro de la cuerda reparte a cada partícula un número pequeño, y sumando esos números se sabe qué puede pesar y qué no. *Con él hemos dibujado un plano que cuadra a mano. Falta la cuerda que lo cumpla, y ningún número medido sale todavía.*
 

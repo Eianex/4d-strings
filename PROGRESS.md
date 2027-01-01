@@ -4,6 +4,81 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (primera entrada) · Una media vuelta que hace cuatro trabajos: D20, una cuerda sin supercompañeras, con su primera corrección cuántica ya calculada
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Tenemos una cuerda sin supercompañeras en la que las tres fuerzas se juntan. La llamamos **D20**. *En el punto donde cierran las fuerzas falta la masa del quark charm.* Es una candidata para las fuerzas, no todavía para el resto.
+
+> **Lo mejor de hoy.** Al calcular la primera corrección cuántica de D20, los 14 Higgs salen con el signo que rompe la fuerza débil. Nadie lo ha elegido.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido y ningún vacío está resuelto.** El fallo de las fuerzas se mide en 1/α; en estas cuerdas se admitía 1.
+
+### Lo nuevo
+
+**1. Un solo paso, cuatro trabajos** (R18230 a R18232).
+
+La cuerda es (10, 21, 37), con seis familias y las fuerzas unidas. Le aplicamos una media vuelta que además cambia el signo a los fermiones. Hecha dos veces, no hace nada. Con ella:
+
+1. el color se separa de la fuerza débil;
+2. quedan 6 ÷ 2 = **3** familias;
+3. toda media carga eléctrica queda atada por una fuerza oculta, SU(8);
+4. de cada pareja de partícula y supercompañera sobrevive solo una.
+
+El peligro de quitar las supercompañeras es un taquión, la señal de que el vacío se deshace. De 70 648 cuerdas quedan 8844 sin taquión a primer orden, 444 de ellas con tres familias y sin supercompañeras, y 164 con las medias cargas atadas (*por código*). Que SU(8) encierre de verdad se supone.
+
+**2. La primera corrección cuántica, exacta** (R18235 a R18237).
+
+Hemos calculado la energía del vacío y la masa cuántica de todos los escalares, con todos los campos apagados. La fórmula se probó antes en la cuerda con supercompañeras, donde el resultado ya se conocía: coincide al 0,1 % de media.
+
+| Escalares | Cuántos | Signo de la masa al cuadrado |
+|---|---:|---|
+| con color, (6,1,1) | 14 | todos positivos: el color no se rompe por aquí |
+| Higgs | 14 | **todos negativos**: el signo que rompe la fuerza débil |
+| con color y fuerza débil, (4,2,1) | 7 | dos negativos y dos compatibles con cero: *sin decidir* |
+
+*Qué falla.* La energía del vacío no es cero, −0,0247 en unidades de la cuerda, y el dilatón, el campo que fija la intensidad de todo, no está quieto. El mismo cálculo empuja a apagarse a casi todos los campos que hemos encendido. Y dejar un Higgs ligero pide ajustar una parte en 10²⁹.
+
+**3. Las fuerzas, con una corrección nuestra** (R18238, R18239 y R18276).
+
+1. El primer resultado fue 0,12, con 48 campos encendidos. Estaba mal.
+2. *El error:* dejábamos que un campo o su conjugado, su imagen de carga contraria, diera masa. A primer orden solo puede el campo. El conjugado llega con un lazo, unas 400 veces menor.
+3. Rehecho con 42 campos, el fallo es **0,21** si los campos miden 0,3 de la escala de la cuerda, y **0,10** si miden 0,6. Dos programas dan los mismos números.
+4. Con solo 35 de esos campos sale lo mismo, y las fuerzas de más quedan en equilibrio en todas las direcciones (D = 0).
+
+El punto viejo de 48 campos queda entre 0,7 y 0,8. La cuerda hermana 9:0, con 30 campos, da 0,18 y 0,05, y sigue abierta.
+
+**4. Las familias** (R18272 a R18279).
+
+- El top pesa a primer orden. El bottom y el tau necesitan el conjugado del Higgs, así que nacen a un lazo. *El hueco entre top y bottom sale solo,* pero es demasiado grande: entre 1/200 y 1/1800, y hace falta 1/70 (*estimación*).
+- **El charm falla** en el punto de las fuerzas: sale un millón de veces ligero. Uno de los tres quarks u ligeros lleva un número de orden tres distinto del de los otros dos, y un solo Higgs no puede servir a los tres.
+- Bottom y tau salen iguales arriba. Al bajar la energía, el bottom queda un 48 % por encima.
+- Hay quarks nuevos parecidos al d, de 3 · 10⁷ a 10⁹ GeV. Se desintegran en 10⁻¹⁴ segundos o menos, y no dejan rastro peligroso (*estimación*).
+- En 9:0 hay un punto con las nueve masas. Solo están bien escalonadas donde las fuerzas fallan por 3,1.
+
+**5. Cómo acaba la fuerza oculta** (R18220 a R18225).
+
+Los artículos no se ponen de acuerdo sobre el final de SU(8), y uno de los finales posibles deja partículas cargadas ligeras que se habrían visto. La cuerda trae una salida: un campo neutro, S. Si se enciende, SU(8) baja a una fuerza menor, Sp(8), toda su materia pesa y las medias cargas siguen atadas.
+
+*Encender S, y su tamaño, lo elegimos nosotros.* El lazo no lo enciende. El neutrino mayor puede caer cerca de 0,05 eV, pero el segundo sale unas diez mil veces ligero. Esas cuentas llevan la regla vieja de las masas: sin S, las fuerzas de ese punto fallan por 0,73 o 0,76, no por 0,54. Con S están por rehacer. Además S nace con el paso, sin mano a la vista: falta comprobar que su signo oculto permita encenderlo.
+
+**6. Otras tres piezas, en breve.**
+
+- **El mismo paso en otra cuerda, apartada** (R18263 a R18266, R18269, R18300 a R18305). En (8, 5, 4) vuelve a hacer los cuatro trabajos, pero sus fuerzas fallan por **5,1**. Con otros campos encendidos queda el contenido más limpio que hemos visto, tres familias y nada más, y el fallo es 6,7.
+- **Una mano oculta** (R18302). Con supercompañeras, cada escalar tiene una mano, +1 o −1, que entra en su energía. Los que nacen con el nuevo paso no la tienen a la vista. Calculando sus choques aparece una escondida: coinciden las 481 064 parejas comprobadas en una copia de (8, 5, 4) (*por código*). En otras dos copias el signo cambia según la pareja. *Dice qué escalares se pueden encender sin pagar energía.*
+- **Cinco familias y dos opuestas** (R18253 a R18259, R18270 y R18271). Existen, en 62 lugares de (13, 26, 31). Las paran las fuerzas: 1,6 con las piezas juntas y 3,4 con un top. El diseño de orden seis con supercompañeras pasa a la reserva.
+- **La lista de 94 con supercompañeras,** apartada (R18192 a R18199). Una carga exacta que guarde ligeros tres tripletes obliga a guardar también dos dobletes de más. *Es una decisión de trabajo, no una demostración.*
+
+### Correcciones del día
+
+- **El 0,12 de D20** (R18233), sustituido por R18239. También se retira el 0,41 a 0,47 de una versión intermedia: le faltaban productos.
+- **El 0,54** del punto de 31 campos pasa a 0,73 o 0,76 sin S.
+- **El 1,28 de (8, 5, 4)** era un error nuestro; se retiran R18267 y R18268. Un campo daba masa a una de cada cuatro parejas de medias cargas, y habíamos contado tres. Lo impide una paridad exacta que no vimos.
+- Faltaba por contar un fermión de SU(8), el 70. Pesa solo y no cambia las fuerzas.
+- M74: quizá se contaron parejas que se comen los bosones rotos. Sin comprobar; sigue apartada.
+
+**Elegido y reproducido.** Elegidos: la red, el giro, el paso, qué campos se encienden, su tamaño y qué Higgs es el ligero. Salen: tres familias, un solo quark pesado y una igualdad entre las fuerzas. La cuerda se escogió entre muchas, así que algún acierto por azar cabe.
+
+**Qué viene.** En marcha, sin conclusiones: `build-nu20` (el segundo neutrino), `build-point20` (un punto de D20 con fuerzas y familias a la vez) y `build-pot20` (el potencial de D20 en el punto de 35 campos). Este último lleva la pregunta que decide: *¿qué enciende esos campos, y queda entero el color?*
+
 ## 31 de diciembre de 2026 (vigésima séptima entrada) · Seis entre dos: un top y ninguna media carga libre; y una regla de orden tres, salida del giro, que decide qué queda ligero
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hay un diseño nuevo que acierta en muchas cosas y falla en las fuerzas. *Al intentar arreglarlo ha salido una regla que viene de la propia cuerda.* Ahora sabemos qué tiene que traer una cuerda para usarla. No tenemos todavía ninguna que lo traiga.

@@ -979,3 +979,10 @@
 ~trascolumnas|tras1019|aquí se vio
 ~trasprimero|trasonce0|la que falla por un trío con color
 ~trascontar|trasprimero|la cuenta que usa
+~trasunaop|traselemento|ahora también gira los planos
+~trasgemtop|trasplanodoce|tres giros distintos quitan los gemelos
+~trasgemtop|trassinder26|otra masa igualada por una simetría
+~tras73|trasunfin|depende de cuánto viva
+~tras112|trasunfin|depende de cuánto viva
+~trasjuntas|trassinder26|corrige el criterio de búsqueda
+~traslazos|trasplanofam|las cargas lo permiten

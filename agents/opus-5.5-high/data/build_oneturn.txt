@@ -1,0 +1,418 @@
+# build_oneturn.py squares E8E8E6
+{'E6': 20, 'E8': 5}
+0 s {'close': 40, ('N equal for Q, u, e', True): 110}
+net tens of SU(5) in the string of h^2: [(('E6', 0), 30), (('E8', 0), 51), (('E8', 9), 11), (('E8', 12), 9), (('E8', 18), 8), (('E8', 36), 1)]
+with six: 0 []
+# build_oneturn.py squares E6E6E6A2A2 (list of hits cut)
+{'E6': 20, 'A2': 10}
+80 s {'close': 10137, ('N equal for Q, u, e', True): 27018, 'no SU(5)': 39}
+net tens of SU(5) in the string of h^2: [(('E6', 0), 8442), (('E6', 3), 5832), (('E6', 6), 6480), (('E6', 9), 3888), (('E6', 12), 1350), (('E6', 15), 54), (('E6', 18), 648), (('E6', 21), 324)]
+with six: 6480 [((0, 1, 2, 2, 7), 1, (6, 6, 6, 6, 6)), ((0, 1, 2, 4, 6), 1, (6, 6, 6, 6, 6)), ((0, 1, 2, 8, 1), 1, (6, 6, 6, 6, 6)), ((0, 1, 14, 2, 6), 1, (-6, -6, -6, -6, -6)), ((0, 1, 14, 4, 1), 1, (-6, -6, -6, -6, -6)), ((0, 1, 14, 8, 7), 1, (-6, -6, -6, -6, -6)), ((0, 2, 1, 1, 8), 1, (6, 6, 6, 6
+# build_oneturn.py six E6E6E6A2A2 150 0 12
+U with six tens 6480 | different by counts 309
+97 s
+    26 U done
+    60507 V
+    9212 a place with k = 3
+    30265 close
+    1253 three families
+    39 ('no tachyon, gravitini', 0)
+    5 ('no tachyon, gravitini', 0, 'lock', False)
+    34 ('no tachyon, gravitini', 0, 'lock', True)
+    1214 ('tachyon in', 1)
+    39 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 1 12
+U with six tens 6480 | different by counts 309
+98 s
+    26 U done
+    62181 V
+    8636 a place with k = 3
+    31102 close
+    1549 three families
+    47 ('no tachyon, gravitini', 0)
+    19 ('no tachyon, gravitini', 0, 'lock', False)
+    28 ('no tachyon, gravitini', 0, 'lock', True)
+    1502 ('tachyon in', 1)
+    47 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 2 12
+U with six tens 6480 | different by counts 309
+100 s
+    26 U done
+    63882 V
+    9838 a place with k = 3
+    31950 close
+    1327 three families
+    43 ('no tachyon, gravitini', 0)
+    11 ('no tachyon, gravitini', 0, 'lock', False)
+    32 ('no tachyon, gravitini', 0, 'lock', True)
+    1284 ('tachyon in', 1)
+    43 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 3 12
+U with six tens 6480 | different by counts 309
+105 s
+    26 U done
+    65988 V
+    10001 a place with k = 3
+    33001 close
+    1414 three families
+    44 ('no tachyon, gravitini', 0)
+    15 ('no tachyon, gravitini', 0, 'lock', False)
+    29 ('no tachyon, gravitini', 0, 'lock', True)
+    1370 ('tachyon in', 1)
+    44 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 4 12
+U with six tens 6480 | different by counts 309
+104 s
+    26 U done
+    66717 V
+    10232 a place with k = 3
+    33364 close
+    1386 three families
+    39 ('no tachyon, gravitini', 0)
+    13 ('no tachyon, gravitini', 0, 'lock', False)
+    26 ('no tachyon, gravitini', 0, 'lock', True)
+    1347 ('tachyon in', 1)
+    39 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 5 12
+U with six tens 6480 | different by counts 309
+107 s
+    26 U done
+    66663 V
+    10243 a place with k = 3
+    33335 close
+    1379 three families
+    30 ('no tachyon, gravitini', 0)
+    14 ('no tachyon, gravitini', 0, 'lock', False)
+    16 ('no tachyon, gravitini', 0, 'lock', True)
+    1349 ('tachyon in', 1)
+    30 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 6 12
+U with six tens 6480 | different by counts 309
+105 s
+    26 U done
+    64233 V
+    10002 a place with k = 3
+    32118 close
+    1326 three families
+    23 ('no tachyon, gravitini', 0)
+    12 ('no tachyon, gravitini', 0, 'lock', False)
+    11 ('no tachyon, gravitini', 0, 'lock', True)
+    1303 ('tachyon in', 1)
+    23 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 7 12
+U with six tens 6480 | different by counts 309
+95 s
+    26 U done
+    60102 V
+    8663 a place with k = 3
+    30056 close
+    1312 three families
+    40 ('no tachyon, gravitini', 0)
+    20 ('no tachyon, gravitini', 0, 'lock', False)
+    20 ('no tachyon, gravitini', 0, 'lock', True)
+    1272 ('tachyon in', 1)
+    40 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 8 12
+U with six tens 6480 | different by counts 309
+88 s
+    26 U done
+    56727 V
+    7928 a place with k = 3
+    28372 close
+    1312 three families
+    49 ('no tachyon, gravitini', 0)
+    15 ('no tachyon, gravitini', 0, 'lock', False)
+    34 ('no tachyon, gravitini', 0, 'lock', True)
+    1263 ('tachyon in', 1)
+    49 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 9 12
+U with six tens 6480 | different by counts 309
+91 s
+    25 U done
+    56160 V
+    8832 a place with k = 3
+    28088 close
+    1013 three families
+    33 ('no tachyon, gravitini', 0)
+    1 ('no tachyon, gravitini', 0, 'lock', False)
+    32 ('no tachyon, gravitini', 0, 'lock', True)
+    980 ('tachyon in', 1)
+    33 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 10 12
+U with six tens 6480 | different by counts 309
+96 s
+    25 U done
+    60696 V
+    9263 a place with k = 3
+    30357 close
+    1177 three families
+    34 ('no tachyon, gravitini', 0)
+    5 ('no tachyon, gravitini', 0, 'lock', False)
+    29 ('no tachyon, gravitini', 0, 'lock', True)
+    1143 ('tachyon in', 1)
+    34 ('tachyon in', None)
+# build_oneturn.py six E6E6E6A2A2 150 11 12
+U with six tens 6480 | different by counts 309
+106 s
+    25 U done
+    61992 V
+    9614 a place with k = 3
+    31006 close
+    1134 three families
+    29 ('no tachyon, gravitini', 0)
+    2 ('no tachyon, gravitini', 0, 'lock', False)
+    27 ('no tachyon, gravitini', 0, 'lock', True)
+    1105 ('tachyon in', 1)
+    29 ('tachyon in', None)
+# build_onebest.py list
+strings 450 done 450 12 s
+different 132
+    132 (('lock', False), ('breaker', True, 'flat', False), ('coloured scalars of the odd sectors', True), ('lock on every half charge', False), ('tops', True))
+    75 (('lock', True), ('breaker', False, 'flat', True), ('coloured scalars of the odd sectors', False), ('lock on every half charge', True), ('tops', True))
+    101 (('lock', True), ('breaker', True, 'flat', False), ('coloured scalars of the odd sectors', False), ('lock on every half charge', True), ('tops', True))
+    142 (('lock', True), ('breaker', True, 'flat', False), ('coloured scalars of the odd sectors', True), ('lock on every half charge', True), ('tops', True))
+[301, 350] 2 {'group': 'A1@1+A1@1+A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+D3@2+D3@3', 'at': 2, 'lock': [(1, 'A1+A1+A1+A1')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (104, 16, 1), 'loose_breakers': [3, 0, 0]}
+[302, 351] 2 {'group': 'A1@1+A1@1+A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@5+D3@2+D3@3', 'at': 2, 'lock': [(1, 'A1+A1+A1+A1')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (104, 16, 1), 'loose_breakers': [3, 0, 0]}
+[303, 352] 2 {'group': 'A1@1+A1@1+A1@1+A1@1+A1@2+A1@2+A4@3+D3@2', 'at': 2, 'lock': [(1, 'A1+A1+A1+A1')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (104, 16, 1), 'loose_breakers': [3, 0, 0]}
+[14, 27, 69, 336] 6 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@2+A1@2+A1@3+A1@3+A1@4+D3@1+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+A1+A1')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (104, 16, 1), 'loose_breakers': [3, 0, 0]}
+[55, 369, 428, 440] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@2+A1@2+A1@3+A1@3+A1@4+D3@1+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[15, 28, 70, 337] 6 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@2+A1@2+A1@3+A1@3+A1@5+D3@1+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+A1+A1')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (104, 16, 1), 'loose_breakers': [3, 0, 0]}
+[56, 370, 429, 441] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@2+A1@2+A1@3+A1@3+A1@5+D3@1+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[16, 29, 71, 338] 6 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@2+A1@2+A4@3+D3@1', 'at': 1, 'lock': [(2, 'A1+A1+A1+A1')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (104, 16, 1), 'loose_breakers': [3, 0, 0]}
+[46, 322, 363, 423] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@3+A1@4+D3@1+D3@2', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[7, 93] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@3+A1@4+D3@1+D3@2', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[47, 323, 364, 424] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@3+A1@5+D3@1+D3@2', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[8, 94] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@3+A1@5+D3@1+D3@2', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[384] 1 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@1+D3@2+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (148, 16, 1), 'loose_breakers': [3, 0, 0]}
+[192, 253] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 96, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (144, 16, 1), 'loose_breakers': [3, 0, 0]}
+[153, 189] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (148, 16, 1), 'loose_breakers': [3, 0, 0]}
+[99, 318] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 96, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (144, 16, 1), 'loose_breakers': [3, 0, 0]}
+[207, 223] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (148, 16, 1), 'loose_breakers': [3, 0, 0]}
+[328] 1 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@3+D3@1+D3@2', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 96, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (144, 16, 1), 'loose_breakers': [3, 0, 0]}
+[308, 404] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@3+D3@1+D3@2', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (148, 16, 1), 'loose_breakers': [3, 0, 0]}
+[50, 54, 67, 72] 8 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A1@5+A2@2+A2@3+D3@1', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 24, 'odd_weak': 80, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (234, 16, 1), 'loose_breakers': [3, 0, 0]}
+[13, 26, 275, 287] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A1@5+A2@2+A2@3+D3@1', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}, 'tops': (2, [2]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 32, 'half': 64, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (139, 8, 0), 'loose_breakers': [0, 0, 0]}
+[126, 170] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A2@1+D3@2+D3@3', 'at': 2, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 64, 'half': 56, 'half_coloured': 12, 'half_weak': 16, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[195, 228, 284, 332] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A2@2+D3@1+D3@3', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 80, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[244, 310, 327, 402] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A2@3+D3@1+D3@2', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[218, 267, 281, 368] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A2@3+D3@1+D3@2', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 8, 'L': 7, 'e': 0}, 'tops': (2, [2]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 0, 'half': 32, 'half_coloured': 0, 'half_weak': 0, 'half_without_lock': False, 'breaker': (105, 8, 0), 'loose_breakers': [0, 0, 0]}
+[307, 401] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A4@3+D3@1+D3@2', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 488, 'scalars': 864, 'odd_scalars': 288, 'odd_coloured': 48, 'odd_weak': 128, 'half': 112, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': False, 'breaker': (128, 16, 1), 'loose_breakers': [3, 0, 0]}
+[62, 104] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A5@3+D3@1+D3@2', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (187, 32, 2), 'loose_breakers': [6, 0, 0]}
+[112, 158, 358, 391] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@4+A5@3+D3@1+D3@2', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (71, 32, 3), 'loose_breakers': [6, 0, 0]}
+[127, 171] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@5+A2@1+D3@2+D3@3', 'at': 2, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 64, 'half': 56, 'half_coloured': 12, 'half_weak': 16, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[196, 229, 285, 333] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@5+A2@2+D3@1+D3@3', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 80, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[63, 105] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@5+A5@3+D3@1+D3@2', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (187, 32, 2), 'loose_breakers': [6, 0, 0]}
+[113, 159, 359, 392] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A1@5+A5@3+D3@1+D3@2', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (71, 32, 3), 'loose_breakers': [6, 0, 0]}
+[309, 403] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@3+A2@4+D3@1+D3@2+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 424, 'scalars': 744, 'odd_scalars': 160, 'odd_coloured': 48, 'odd_weak': 32, 'half': 48, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (140, 16, 1), 'loose_breakers': [3, 0, 0]}
+[128, 172] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@4+A1@5+A2@1+A2@3+A2@3+D3@2', 'at': 2, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 480, 'scalars': 876, 'odd_scalars': 320, 'odd_coloured': 72, 'odd_weak': 112, 'half': 128, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[197, 230, 286, 334] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@4+A1@5+A2@2+A2@3+A2@3+D3@1', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 480, 'scalars': 876, 'odd_scalars': 320, 'odd_coloured': 72, 'odd_weak': 112, 'half': 128, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[6, 19, 135, 367] 4 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@4+A1@5+A4@3+D3@1+D3@2', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 10, 'L': 8, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 488, 'scalars': 864, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (64, 16, 1), 'loose_breakers': [3, 0, 0]}
+[400] 1 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@4+A1@5+A4@3+D3@1+D3@2', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 10, 'L': 8, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 488, 'scalars': 864, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (64, 16, 1), 'loose_breakers': [3, 0, 0]}
+[298, 385] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@4+A2@1+A4@3+D3@2', 'at': 2, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 432, 'scalars': 768, 'odd_scalars': 176, 'odd_coloured': 48, 'odd_weak': 48, 'half': 56, 'half_coloured': 12, 'half_weak': 16, 'half_without_lock': None, 'breaker': (220, 16, 1), 'loose_breakers': [3, 0, 0]}
+[52, 154, 190, 193] 6 {'group': 'A1@1+A1@1+A1@2+A1@2+A1@4+A2@2+A4@3+D3@1', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 432, 'scalars': 768, 'odd_scalars': 176, 'odd_coloured': 48, 'odd_weak': 64, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (220, 16, 1), 'loose_breakers': [3, 0, 0]}
+[324, 365] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+D3@1+D3@2+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 96, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (144, 16, 1), 'loose_breakers': [3, 0, 0]}
+[9, 95] 2 {'group': 'A1@1+A1@1+A1@2+A1@2+D3@1+D3@2+D3@3', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 96, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (144, 16, 1), 'loose_breakers': [3, 0, 0]}
+[123, 380] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A1@5+A2@1+A2@2+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}, 'tops': (2, [2]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 32, 'half': 64, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (139, 8, 0), 'loose_breakers': [0, 0, 0]}
+[167, 240, 299, 420] 4 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A1@5+A2@1+A2@2+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 24, 'odd_weak': 80, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (234, 16, 1), 'loose_breakers': [3, 0, 0]}
+[49, 53, 68, 73] 8 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A1@5+A2@2+A2@3+D3@1', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 24, 'odd_weak': 80, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (234, 16, 1), 'loose_breakers': [3, 0, 0]}
+[11, 97, 335, 362] 4 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A1@5+A2@2+A2@3+D3@1', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}, 'tops': (2, [2]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 32, 'half': 64, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (139, 8, 0), 'loose_breakers': [0, 0, 0]}
+[35, 83] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A2@1+D3@2+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 80, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[51, 155, 188, 191] 6 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[12, 109, 142, 143] 6 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 8, 'L': 7, 'e': 0}, 'tops': (2, [2]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 0, 'half': 32, 'half_coloured': 0, 'half_weak': 0, 'half_without_lock': False, 'breaker': (105, 8, 0), 'loose_breakers': [0, 0, 0]}
+[98, 208, 222, 225] 6 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[149, 203, 233, 248] 8 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A2@3+D3@1+D3@2', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 80, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[151, 186] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A4@2+D3@1+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 488, 'scalars': 864, 'odd_scalars': 288, 'odd_coloured': 48, 'odd_weak': 128, 'half': 112, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': False, 'breaker': (128, 16, 1), 'loose_breakers': [3, 0, 0]}
+[205, 220] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A4@2+D3@1+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 488, 'scalars': 864, 'odd_scalars': 288, 'odd_coloured': 48, 'odd_weak': 128, 'half': 112, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': False, 'breaker': (128, 16, 1), 'loose_breakers': [3, 0, 0]}
+[138, 182] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A5@2+D3@1+D3@3', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (187, 32, 2), 'loose_breakers': [6, 0, 0]}
+[22, 436] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A5@2+D3@1+D3@3', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (71, 32, 3), 'loose_breakers': [6, 0, 0]}
+[36, 84] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@5+A2@1+D3@2+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 80, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[150, 204, 234, 249] 8 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@5+A2@3+D3@1+D3@2', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 80, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[139, 183] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@5+A5@2+D3@1+D3@3', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (187, 32, 2), 'loose_breakers': [6, 0, 0]}
+[23, 437] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A1@5+A5@2+D3@1+D3@3', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (71, 32, 3), 'loose_breakers': [6, 0, 0]}
+[152, 187] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A2@4+D3@1+D3@2+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 424, 'scalars': 744, 'odd_scalars': 160, 'odd_coloured': 48, 'odd_weak': 32, 'half': 48, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (140, 16, 1), 'loose_breakers': [3, 0, 0]}
+[206, 221] 2 {'group': 'A1@1+A1@1+A1@2+A1@3+A1@3+A2@4+D3@1+D3@2+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 424, 'scalars': 744, 'odd_scalars': 160, 'odd_coloured': 48, 'odd_weak': 32, 'half': 48, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (140, 16, 1), 'loose_breakers': [3, 0, 0]}
+[198, 231, 283, 331] 4 {'group': 'A1@1+A1@1+A1@2+A1@3+A2@2+D3@1+D3@3', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 24, 'odd_weak': 80, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (234, 16, 1), 'loose_breakers': [3, 0, 0]}
+[101, 144, 145, 199] 4 {'group': 'A1@1+A1@1+A1@2+A1@3+A2@2+D3@1+D3@3', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}, 'tops': (2, [2]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 32, 'half': 64, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (139, 8, 0), 'loose_breakers': [0, 0, 0]}
+[148, 202, 235, 250] 8 {'group': 'A1@1+A1@1+A1@2+A1@3+A2@3+D3@1+D3@2', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 24, 'odd_weak': 80, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (234, 16, 1), 'loose_breakers': [3, 0, 0]}
+[66, 108, 219, 246] 6 {'group': 'A1@1+A1@1+A1@2+A1@3+A2@3+D3@1+D3@2', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}, 'tops': (2, [2]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 32, 'half': 64, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (139, 8, 0), 'loose_breakers': [0, 0, 0]}
+[141, 185] 2 {'group': 'A1@1+A1@1+A1@2+A1@4+A4@3+A5@2+D3@1', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[137, 181] 2 {'group': 'A1@1+A1@1+A1@2+A1@4+A5@2+D3@1+D5@3', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[140, 184] 2 {'group': 'A1@1+A1@1+A1@2+A1@5+A4@3+A5@2+D3@1', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[136, 180] 2 {'group': 'A1@1+A1@1+A1@2+A1@5+A5@2+D3@1+D5@3', 'at': 2, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[194, 227, 282, 330] 4 {'group': 'A1@1+A1@1+A1@2+A2@3+A2@3+A4@2+D3@1', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 464, 'scalars': 828, 'odd_scalars': 288, 'odd_coloured': 72, 'odd_weak': 112, 'half': 112, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': None, 'breaker': (222, 16, 1), 'loose_breakers': [3, 0, 0]}
+[48, 325, 366, 425] 4 {'group': 'A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A4@2+D3@1', 'at': 1, 'lock': [(3, 'A1+A1+A1+A1')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (104, 16, 1), 'loose_breakers': [3, 0, 0]}
+[37, 85] 2 {'group': 'A1@1+A1@1+A1@3+A1@3+A1@4+A1@5+A2@1+A2@2+A2@2+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 480, 'scalars': 876, 'odd_scalars': 320, 'odd_coloured': 72, 'odd_weak': 112, 'half': 128, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[147, 201, 237, 252] 8 {'group': 'A1@1+A1@1+A1@3+A1@3+A1@4+A1@5+A2@2+A2@2+A2@3+D3@1', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 480, 'scalars': 876, 'odd_scalars': 320, 'odd_coloured': 72, 'odd_weak': 112, 'half': 128, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[30, 45, 374] 3 {'group': 'A1@1+A1@1+A1@3+A1@3+A1@4+A1@5+A4@2+D3@1+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 10, 'L': 8, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 488, 'scalars': 864, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (64, 16, 1), 'loose_breakers': [3, 0, 0]}
+[92, 179, 413] 3 {'group': 'A1@1+A1@1+A1@3+A1@3+A1@4+A1@5+A4@2+D3@1+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 10, 'L': 8, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 488, 'scalars': 864, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (64, 16, 1), 'loose_breakers': [3, 0, 0]}
+[17, 339, 398, 411] 4 {'group': 'A1@1+A1@1+A1@3+A1@3+A1@4+A1@5+D3@1+D3@2+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 504, 'scalars': 912, 'odd_scalars': 320, 'odd_coloured': 48, 'odd_weak': 128, 'half': 128, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': False, 'breaker': (136, 16, 1), 'loose_breakers': [3, 0, 0]}
+[57, 371, 430, 442] 4 {'group': 'A1@1+A1@1+A1@3+A1@3+A1@4+A1@5+D3@1+D3@2+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 504, 'scalars': 912, 'odd_scalars': 320, 'odd_coloured': 48, 'odd_weak': 128, 'half': 128, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': False, 'breaker': (136, 16, 1), 'loose_breakers': [3, 0, 0]}
+[245, 311, 329, 405] 4 {'group': 'A1@1+A1@1+A1@3+A1@3+A1@4+A2@3+A4@2+D3@1', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 432, 'scalars': 768, 'odd_scalars': 176, 'odd_coloured': 48, 'odd_weak': 64, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (220, 16, 1), 'loose_breakers': [3, 0, 0]}
+[18, 340, 399, 412] 4 {'group': 'A1@1+A1@1+A1@3+A1@3+D3@1+D3@2+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (148, 16, 1), 'loose_breakers': [3, 0, 0]}
+[58, 372, 431, 443] 4 {'group': 'A1@1+A1@1+A1@3+A1@3+D3@1+D3@2+D3@3', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (148, 16, 1), 'loose_breakers': [3, 0, 0]}
+[65, 106] 2 {'group': 'A1@1+A1@1+A1@3+A1@4+A4@2+A5@3+D3@1', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[61, 102] 2 {'group': 'A1@1+A1@1+A1@3+A1@4+A5@3+D3@1+D5@2', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[64, 107] 2 {'group': 'A1@1+A1@1+A1@3+A1@5+A4@2+A5@3+D3@1', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[60, 103] 2 {'group': 'A1@1+A1@1+A1@3+A1@5+A5@3+D3@1+D5@2', 'at': 3, 'lock': [(1, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[146, 200, 236, 251] 8 {'group': 'A1@1+A1@1+A1@3+A2@2+A2@2+A4@3+D3@1', 'at': 1, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 464, 'scalars': 828, 'odd_scalars': 288, 'odd_coloured': 72, 'odd_weak': 112, 'half': 112, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': None, 'breaker': (222, 16, 1), 'loose_breakers': [3, 0, 0]}
+[448] 1 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A1@5+A2@1+A2@2+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}, 'tops': (2, [2]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 32, 'half': 64, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (139, 8, 0), 'loose_breakers': [0, 0, 0]}
+[166, 241, 300, 419] 4 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A1@5+A2@1+A2@2+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 24, 'odd_weak': 80, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (234, 16, 1), 'loose_breakers': [3, 0, 0]}
+[264, 349] 2 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@1+D3@2+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 8, 'L': 7, 'e': 0}, 'tops': (2, [2]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 0, 'half': 32, 'half_coloured': 0, 'half_weak': 0, 'half_without_lock': False, 'breaker': (105, 8, 0), 'loose_breakers': [0, 0, 0]}
+[297, 383] 2 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@1+D3@2+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 3, 'L': 3, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 64, 'half': 32, 'half_coloured': 0, 'half_weak': 16, 'half_without_lock': False, 'breaker': (146, 16, 1), 'loose_breakers': [3, 0, 0]}
+[78, 120] 2 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 80, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[382] 1 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A4@1+D3@2+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 488, 'scalars': 864, 'odd_scalars': 288, 'odd_coloured': 48, 'odd_weak': 96, 'half': 112, 'half_coloured': 36, 'half_weak': 24, 'half_without_lock': False, 'breaker': (128, 16, 1), 'loose_breakers': [3, 0, 0]}
+[2, 41, 175, 214] 6 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A5@1+D3@2+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (187, 32, 2), 'loose_breakers': [6, 0, 0]}
+[88, 131] 2 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A5@1+D3@2+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (71, 32, 3), 'loose_breakers': [6, 0, 0]}
+[79, 121] 2 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@5+A2@2+D3@1+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 408, 'scalars': 732, 'odd_scalars': 176, 'odd_coloured': 24, 'odd_weak': 80, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[3, 42, 176, 215] 6 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@5+A5@1+D3@2+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (187, 32, 2), 'loose_breakers': [6, 0, 0]}
+[89, 132] 2 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A1@5+A5@1+D3@2+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 504, 'scalars': 876, 'odd_scalars': 128, 'odd_coloured': 0, 'odd_weak': 128, 'half': 32, 'half_coloured': 0, 'half_weak': 32, 'half_without_lock': False, 'breaker': (71, 32, 3), 'loose_breakers': [6, 0, 0]}
+[386] 1 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@3+A2@4+D3@1+D3@2+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 424, 'scalars': 744, 'odd_scalars': 160, 'odd_coloured': 48, 'odd_weak': 64, 'half': 48, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (140, 16, 1), 'loose_breakers': [3, 0, 0]}
+[165, 211, 306, 355] 10 {'group': 'A1@1+A1@2+A1@2+A1@3+A1@4+A1@5+A2@2+A2@3+A5@1', 'at': 3, 'lock': [(1, 'A1+A5')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 8, 'L': 13, 'e': 0}, 'tops': (2, [2]), 'fermions': 528, 'scalars': 948, 'odd_scalars': 320, 'odd_coloured': 0, 'odd_weak': 96, 'half': 128, 'half_coloured': 36, 'half_weak': 24, 'half_without_lock': False, 'breaker': (159, 8, 0), 'loose_breakers': [0, 0, 0]}
+[38, 449] 2 {'group': 'A1@1+A1@2+A1@2+A1@3+A2@1+D3@2+D3@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}, 'tops': (2, [2]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 32, 'half': 64, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (139, 8, 0), 'loose_breakers': [0, 0, 0]}
+[125, 169] 2 {'group': 'A1@1+A1@2+A1@2+A1@3+A2@1+D3@2+D3@3', 'at': 2, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 24, 'odd_weak': 80, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (234, 16, 1), 'loose_breakers': [3, 0, 0]}
+[5, 43, 178, 217] 6 {'group': 'A1@1+A1@2+A1@2+A1@4+A4@3+A5@1+D3@2', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[1, 39, 174, 213] 6 {'group': 'A1@1+A1@2+A1@2+A1@4+A5@1+D3@2+D5@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[4, 44, 177, 216] 6 {'group': 'A1@1+A1@2+A1@2+A1@5+A4@3+A5@1+D3@2', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[0, 40, 173, 212] 6 {'group': 'A1@1+A1@2+A1@2+A1@5+A5@1+D3@2+D5@3', 'at': 1, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[124, 168] 2 {'group': 'A1@1+A1@2+A1@2+A2@3+A2@3+A4@1+D3@2', 'at': 2, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 464, 'scalars': 828, 'odd_scalars': 288, 'odd_coloured': 72, 'odd_weak': 80, 'half': 112, 'half_coloured': 36, 'half_weak': 24, 'half_without_lock': None, 'breaker': (222, 16, 1), 'loose_breakers': [3, 0, 0]}
+[32, 75, 117, 239] 8 {'group': 'A1@1+A1@2+A1@3+A1@3+A1@4+A1@5+A2@2+A2@3+A5@1', 'at': 2, 'lock': [(1, 'A1+A5')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 8, 'L': 13, 'e': 0}, 'tops': (2, [2]), 'fermions': 528, 'scalars': 948, 'odd_scalars': 320, 'odd_coloured': 0, 'odd_weak': 96, 'half': 128, 'half_coloured': 36, 'half_weak': 24, 'half_without_lock': False, 'breaker': (159, 8, 0), 'loose_breakers': [0, 0, 0]}
+[348, 381] 2 {'group': 'A1@1+A1@2+A1@3+A1@3+A2@1+D3@2+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}, 'tops': (2, [2]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 32, 'half': 64, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (139, 8, 0), 'loose_breakers': [0, 0, 0]}
+[34, 82] 2 {'group': 'A1@1+A1@2+A1@3+A1@3+A2@1+D3@2+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 24, 'odd_weak': 80, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (234, 16, 1), 'loose_breakers': [3, 0, 0]}
+[379, 418] 2 {'group': 'A1@1+A1@2+A1@3+A1@3+A2@2+D3@1+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}, 'tops': (2, [2]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 32, 'half': 64, 'half_coloured': 12, 'half_weak': 8, 'half_without_lock': False, 'breaker': (139, 8, 0), 'loose_breakers': [0, 0, 0]}
+[80, 122] 2 {'group': 'A1@1+A1@2+A1@3+A1@3+A2@2+D3@1+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 416, 'scalars': 756, 'odd_scalars': 192, 'odd_coloured': 24, 'odd_weak': 80, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (234, 16, 1), 'loose_breakers': [3, 0, 0]}
+[31, 74, 116, 238] 8 {'group': 'A1@1+A1@2+A1@3+A2@2+A4@3+A5@1', 'at': 2, 'lock': [(1, 'A1+A5')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 8, 'L': 13, 'e': 0}, 'tops': (2, [2]), 'fermions': 512, 'scalars': 900, 'odd_scalars': 288, 'odd_coloured': 0, 'odd_weak': 96, 'half': 112, 'half_coloured': 36, 'half_weak': 24, 'half_without_lock': False, 'breaker': (151, 8, 0), 'loose_breakers': [0, 0, 0]}
+[164, 210, 305, 354] 10 {'group': 'A1@1+A1@2+A1@3+A2@3+A4@2+A5@1', 'at': 3, 'lock': [(1, 'A1+A5')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 0, 'u': 0, 'd': 8, 'L': 13, 'e': 0}, 'tops': (2, [2]), 'fermions': 512, 'scalars': 900, 'odd_scalars': 288, 'odd_coloured': 0, 'odd_weak': 96, 'half': 112, 'half_coloured': 36, 'half_weak': 24, 'half_without_lock': False, 'breaker': (151, 8, 0), 'loose_breakers': [0, 0, 0]}
+[91, 133] 2 {'group': 'A1@1+A1@3+A1@3+A1@4+A4@2+A5@1+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[87, 129] 2 {'group': 'A1@1+A1@3+A1@3+A1@4+A5@1+D3@3+D5@2', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[90, 134] 2 {'group': 'A1@1+A1@3+A1@3+A1@5+A4@2+A5@1+D3@3', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[86, 130] 2 {'group': 'A1@1+A1@3+A1@3+A1@5+A5@1+D3@3+D5@2', 'at': 1, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[33, 81] 2 {'group': 'A1@1+A1@3+A1@3+A2@2+A2@2+A4@1+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 464, 'scalars': 828, 'odd_scalars': 288, 'odd_coloured': 72, 'odd_weak': 112, 'half': 112, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': None, 'breaker': (222, 16, 1), 'loose_breakers': [3, 0, 0]}
+[59, 373, 432, 444] 4 {'group': 'A1@2+A1@2+A1@2+A1@2+A1@3+A1@3+A4@1+D3@3', 'at': 3, 'lock': [(2, 'A1+A1+A1+A1')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (104, 16, 1), 'loose_breakers': [3, 0, 0]}
+[10, 96] 2 {'group': 'A1@2+A1@2+A1@3+A1@3+A1@3+A1@3+A4@1+D3@2', 'at': 2, 'lock': [(3, 'A1+A1+A1+A1')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (104, 16, 1), 'loose_breakers': [3, 0, 0]}
+[77, 119] 2 {'group': 'A1@2+A1@2+A1@3+A1@3+A1@4+A1@5+A2@1+A2@1+A2@2+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 480, 'scalars': 876, 'odd_scalars': 320, 'odd_coloured': 72, 'odd_weak': 112, 'half': 128, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': None, 'breaker': (230, 16, 1), 'loose_breakers': [3, 0, 0]}
+[326, 341, 433, 445] 4 {'group': 'A1@2+A1@2+A1@3+A1@3+A1@4+A1@5+A4@1+D3@2+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 10, 'L': 8, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 488, 'scalars': 864, 'odd_scalars': 192, 'odd_coloured': 48, 'odd_weak': 64, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (64, 16, 1), 'loose_breakers': [3, 0, 0]}
+[100, 226] 2 {'group': 'A1@2+A1@2+A1@3+A1@3+A1@4+A2@2+A4@1+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 432, 'scalars': 768, 'odd_scalars': 176, 'odd_coloured': 48, 'odd_weak': 48, 'half': 56, 'half_coloured': 12, 'half_weak': 16, 'half_without_lock': None, 'breaker': (220, 16, 1), 'loose_breakers': [3, 0, 0]}
+[209, 224, 289, 319] 4 {'group': 'A1@2+A1@2+A1@3+A1@3+A1@4+A2@2+A4@1+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 4, 'L': 2, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 432, 'scalars': 768, 'odd_scalars': 176, 'odd_coloured': 48, 'odd_weak': 64, 'half': 56, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': None, 'breaker': (220, 16, 1), 'loose_breakers': [3, 0, 0]}
+[304, 353] 2 {'group': 'A1@2+A1@2+A1@3+A1@3+D3@1+D3@2+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 2, 'L': 4, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 440, 'scalars': 792, 'odd_scalars': 192, 'odd_coloured': 0, 'odd_weak': 96, 'half': 64, 'half_coloured': 12, 'half_weak': 24, 'half_without_lock': False, 'breaker': (144, 16, 1), 'loose_breakers': [3, 0, 0]}
+[115, 161, 361, 393] 4 {'group': 'A1@2+A1@2+A1@3+A1@4+A4@1+A5@3+D3@2', 'at': 3, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[111, 157, 357, 389] 4 {'group': 'A1@2+A1@2+A1@3+A1@4+A5@3+D3@2+D5@1', 'at': 3, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[114, 160, 360, 394] 4 {'group': 'A1@2+A1@2+A1@3+A1@5+A4@1+A5@3+D3@2', 'at': 3, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[110, 156, 356, 390] 4 {'group': 'A1@2+A1@2+A1@3+A1@5+A5@3+D3@2+D5@1', 'at': 3, 'lock': [(2, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[24, 439] 2 {'group': 'A1@2+A1@3+A1@3+A1@4+A4@1+A5@2+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[20, 435] 2 {'group': 'A1@2+A1@3+A1@3+A1@4+A5@2+D3@3+D5@1', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[25, 438] 2 {'group': 'A1@2+A1@3+A1@3+A1@5+A4@1+A5@2+D3@3', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 568, 'scalars': 996, 'odd_scalars': 256, 'odd_coloured': 48, 'odd_weak': 160, 'half': 96, 'half_coloured': 24, 'half_weak': 48, 'half_without_lock': False, 'breaker': (183, 32, 2), 'loose_breakers': [6, 0, 0]}
+[21, 434] 2 {'group': 'A1@2+A1@3+A1@3+A1@5+A5@2+D3@3+D5@1', 'at': 2, 'lock': [(3, 'A1+A1+D3')], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 2, 'u': 0, 'd': 3, 'L': 4, 'e': 0}, 'tops': (6, [1, 1, 1, 1, 1, 1]), 'fermions': 600, 'scalars': 1020, 'odd_scalars': 320, 'odd_coloured': 96, 'odd_weak': 128, 'half': 128, 'half_coloured': 48, 'half_weak': 32, 'half_without_lock': False, 'breaker': (159, 32, 2), 'loose_breakers': [6, 0, 0]}
+[76, 118] 2 {'group': 'A1@2+A1@3+A1@3+A2@1+A2@1+A4@2+D3@3', 'at': 3, 'lock': [], 'net': [3, 3, 3, 3, 3], 'pairs': {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}, 'tops': (3, [1, 1, 1]), 'fermions': 464, 'scalars': 828, 'odd_scalars': 288, 'odd_coloured': 72, 'odd_weak': 112, 'half': 112, 'half_coloured': 36, 'half_weak': 40, 'half_without_lock': None, 'breaker': (222, 16, 1), 'loose_breakers': [3, 0, 0]}
+# build_onebest.py data
+strings 450 contents 132
+    14 (('lock', False), ('only SU(3) x SU(2) on our side', False), ('families whole in boxes', '{0: [1, 2, 2, 1, 2], 2: [0, 0, 0, 0, 0], 4: [2, 1, 1, 2, 1]}'))
+    118 (('lock', False), ('only SU(3) x SU(2) on our side', False), ('families whole in boxes', '{0: [2, 1, 1, 2, 1], 2: [0, 0, 0, 0, 0], 4: [1, 2, 2, 1, 2]}'))
+    108 (('lock', True), ('only SU(3) x SU(2) on our side', False), ('families whole in boxes', '{0: [0, 0, 0, 0, 0], 2: [0, 0, 0, 0, 0], 4: [3, 3, 3, 3, 3]}'))
+    18 (('lock', True), ('only SU(3) x SU(2) on our side', False), ('families whole in boxes', '{0: [1, 2, 2, 1, 2], 2: [0, 0, 0, 0, 0], 4: [2, 1, 1, 2, 1]}'))
+    117 (('lock', True), ('only SU(3) x SU(2) on our side', False), ('families whole in boxes', '{0: [2, 1, 1, 2, 1], 2: [0, 0, 0, 0, 0], 4: [1, 2, 2, 1, 2]}'))
+    75 (('lock', True), ('only SU(3) x SU(2) on our side', True), ('families whole in boxes', '{0: [3, 3, -1, -2, 3], 2: [0, 0, 0, 0, 0], 4: [0, 0, 4, 5, 0]}'))
+# build_onebest.py every
+    609722 states
+    0 fraction of charge different from the turn
+    0 strings with an anomaly (every ninth looked at)
+    75 ('planes', "{'Q': [1, 2, 3], 'u': [1, 2, 3], 'e': [1, 2, 3]}", 'Q1 and Q2 same charges', True, 'products (plane of Q, of u, of H)', '[(1, 2, 3), (2, 1, 3)]')
+    27 ('odd scalars that feel colour', 0, 'weak', 32, 'half charges with colour', 12, 'weak', 8, 'pairs', "{'Q': 0, 'u': 0, 'd': 4, 'L': 5, 'e': 0}")
+    12 ('odd scalars that feel colour', 0, 'weak', 0, 'half charges with colour', 0, 'weak', 0, 'pairs', "{'Q': 0, 'u': 0, 'd': 8, 'L': 7, 'e': 0}")
+    36 ('odd scalars that feel colour', 0, 'weak', 96, 'half charges with colour', 36, 'weak', 24, 'pairs', "{'Q': 0, 'u': 0, 'd': 8, 'L': 13, 'e': 0}")
+# build_onebest.py law
+string 38 states 1210 against the law 0
+    117 ('f', 0, 'turn of plane 1 = 0/6, of plane 3 = 0/6', 'p.x whole', 'three Q + colour: 0.0')
+    42 ('f', 0, 'turn of plane 1 = 0/6, of plane 3 = 0/6', 'p.x whole', 'three Q + colour: coloured')
+    32 ('f', 1, 'turn of plane 1 = 1/6, of plane 3 = 2/6', 'p.x half', 'three Q + colour: 1.5')
+    20 ('f', 3, 'turn of plane 1 = 3/6, of plane 3 = 0/6', 'p.x half', 'three Q + colour: 1.5')
+    12 ('f', 3, 'turn of plane 1 = 3/6, of plane 3 = 0/6', 'p.x half', 'three Q + colour: coloured')
+    163 ('f', 4, 'turn of plane 1 = 4/6, of plane 3 = 2/6', 'p.x whole', 'three Q + colour: 0.0')
+    30 ('f', 4, 'turn of plane 1 = 4/6, of plane 3 = 2/6', 'p.x whole', 'three Q + colour: coloured')
+    128 ('s', 0, 'turn of plane 1 = 0/6, of plane 3 = 0/6', 'p.x whole', 'three Q + colour: 0.0')
+    66 ('s', 0, 'turn of plane 1 = 0/6, of plane 3 = 0/6', 'p.x whole', 'three Q + colour: coloured')
+    64 ('s', 1, 'turn of plane 1 = 1/6, of plane 3 = 2/6', 'p.x half', 'three Q + colour: 1.5')
+    152 ('s', 2, 'turn of plane 1 = 2/6, of plane 3 = 4/6', 'p.x whole', 'three Q + colour: 0.0')
+    33 ('s', 2, 'turn of plane 1 = 2/6, of plane 3 = 4/6', 'p.x whole', 'three Q + colour: coloured')
+    64 ('s', 3, 'turn of plane 1 = 3/6, of plane 3 = 0/6', 'p.x half', 'three Q + colour: 1.5')
+    152 ('s', 4, 'turn of plane 1 = 4/6, of plane 3 = 2/6', 'p.x whole', 'three Q + colour: 0.0')
+    33 ('s', 4, 'turn of plane 1 = 4/6, of plane 3 = 2/6', 'p.x whole', 'three Q + colour: coloured')
+    64 ('s', 5, 'turn of plane 1 = 5/6, of plane 3 = 4/6', 'p.x half', 'three Q + colour: 1.5')
+    38 ('v', 0, 'turn of plane 1 = 0/6, of plane 3 = 0/6', 'p.x whole', 'three Q + colour: 0.0')
+# build_onebest.py planes
+string 38 A1@1+A1@2+A1@2+A1@3+A2@1+D3@2+D3@3
+    Q {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    u {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    d {(4, (-1, -1, -1)): 7}
+    ~d {(0, (-3, -3, 3)): 1, (4, (-1, -1, -1)): 3}
+    L {(4, (-1, -1, -1)): 8}
+    ~L {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (4, (-1, -1, -1)): 3}
+    e {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    H_u {(0, (0, 0, 6)): 1, (2, (-2, -2, -2)): 7, (4, (2, 2, 2)): 3}
+    product Q [3, -3, -3] u [-3, 3, -3] H_u 87 [0, 0, 6] boxes 0 0 | overlap Q.Q' [2.0, 2.0, 1.0]
+    product Q [-3, 3, -3] u [3, -3, -3] H_u 87 [0, 0, 6] boxes 0 0 | overlap Q.Q' [2.0, 2.0, 1.0]
+    k_Y 1.6667 net (colour, weak, 6Y, feels the lock) {(3, 1, -4, False): 3, (1, 1, 6, False): 3, (-3, 2, 1, False): 3, (1, 2, -3, False): 3, (3, 1, 2, False): 3}
+    pairs without the lock {(1, 1, 0): 85.5, (3, 2, 5): 1.0, (3, 2, 1): 0.0, (3, 1, 2): 4.0, (1, 2, 3): 5.0} with it {(1, 1, 0): 40.0, (1, 2, 0): 2.0, (1, 1, 3): 22.0, (3, 1, 1): 2.0}
+    forces, miss, 1 / alpha, pairs at work: without the lock (6.117, 41.5, {(3, 1, 2): 0.2}) | all (2.929, 37.6, {(1, 2, 0): 2.0, (3, 1, 1): 2.0, (3, 1, 2): 0.2})
+string 12 A1@1+A1@1+A1@2+A1@3+A1@3+A1@4+A2@2+D3@1+D3@3
+    Q {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    u {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    d {(4, (-1, -1, -1)): 11}
+    ~d {(0, (-3, -3, 3)): 1, (4, (-1, -1, -1)): 7}
+    L {(4, (-1, -1, -1)): 10}
+    ~L {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (4, (-1, -1, -1)): 5}
+    e {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    H_u {(0, (0, 0, 6)): 1, (2, (-2, -2, -2)): 11, (4, (2, 2, 2)): 7}
+    product Q [3, -3, -3] u [-3, 3, -3] H_u 70 [0, 0, 6] boxes 0 0 | overlap Q.Q' [2.0, 2.0, 1.0]
+    product Q [-3, 3, -3] u [3, -3, -3] H_u 70 [0, 0, 6] boxes 0 0 | overlap Q.Q' [2.0, 2.0, 1.0]
+    k_Y 1.6667 net (colour, weak, 6Y, feels the lock) {(3, 2, -1, False): 3, (-3, 1, 4, False): 3, (1, 1, -6, False): 3, (-3, 1, -2, False): 3, (1, 2, 3, False): 3}
+    pairs without the lock {(3, 2, 5): 1.0, (1, 1, 0): 70.5, (3, 1, 4): 0.0, (1, 2, 3): 7.0, (1, 1, 6): 0.0, (3, 1, 2): 8.0} with it {(1, 1, 0): 51.0, (1, 1, 3): 16.0}
+    forces, miss, 1 / alpha, pairs at work: without the lock (6.117, 41.5, {(3, 1, 2): 0.2}) | all (6.117, 41.5, {(3, 1, 2): 0.2})
+string 32 A1@1+A1@2+A1@3+A1@3+A1@4+A1@5+A2@2+A2@3+A5@1
+    Q {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    u {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    d {(4, (-1, -1, -1)): 11}
+    ~d {(0, (-3, -3, 3)): 1, (4, (-1, -1, -1)): 7}
+    L {(4, (-1, -1, -1)): 16}
+    ~L {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (4, (-1, -1, -1)): 11}
+    e {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    H_u {(0, (0, 0, 6)): 1, (2, (-2, -2, -2)): 11, (4, (2, 2, 2)): 7}
+    product Q [3, -3, -3] u [-3, 3, -3] H_u 67 [0, 0, 6] boxes 0 0 | overlap Q.Q' [2.0, 2.0, 1.0]
+    product Q [-3, 3, -3] u [3, -3, -3] H_u 67 [0, 0, 6] boxes 0 0 | overlap Q.Q' [2.0, 2.0, 1.0]
+    k_Y 1.6667 net (colour, weak, 6Y, feels the lock) {(-3, 1, 4, False): 3, (3, 2, -1, False): 3, (1, 1, -6, False): 3, (1, 2, 3, False): 3, (-3, 1, -2, False): 3}
+    pairs without the lock {(1, 1, 0): 101.5, (3, 2, 5): 1.0, (1, 2, 3): 13.0, (3, 1, 4): 0.0, (1, 1, 6): 0.0, (3, 1, 2): 8.0} with it {(1, 1, 0): 20.0, (1, 1, 3): 34.0, (1, 2, 0): 6.0, (3, 1, 1): 6.0}
+    forces, miss, 1 / alpha, pairs at work: without the lock (6.117, 41.5, {(3, 1, 2): 0.2}) | all (0.0, 22.8, {(1, 2, 0): 5.19, (3, 1, 1): 6.0, (3, 2, 5): 0.61})
+string 31 A1@1+A1@2+A1@3+A2@2+A4@3+A5@1
+    Q {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    u {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    d {(4, (-1, -1, -1)): 11}
+    ~d {(0, (-3, -3, 3)): 1, (4, (-1, -1, -1)): 7}
+    L {(4, (-1, -1, -1)): 16}
+    ~L {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (4, (-1, -1, -1)): 11}
+    e {(0, (3, -3, -3)): 1, (0, (-3, 3, -3)): 1, (0, (-3, -3, 3)): 1}
+    H_u {(0, (0, 0, 6)): 1, (2, (-2, -2, -2)): 11, (4, (2, 2, 2)): 7}
+    product Q [3, -3, -3] u [-3, 3, -3] H_u 59 [0, 0, 6] boxes 0 0 | overlap Q.Q' [2.0, 2.0, 1.0]
+    product Q [-3, 3, -3] u [3, -3, -3] H_u 59 [0, 0, 6] boxes 0 0 | overlap Q.Q' [2.0, 2.0, 1.0]
+    k_Y 1.6667 net (colour, weak, 6Y, feels the lock) {(-3, 1, 4, False): 3, (3, 2, -1, False): 3, (1, 1, -6, False): 3, (1, 2, 3, False): 3, (-3, 1, -2, False): 3}
+    pairs without the lock {(1, 1, 0): 101.5, (3, 2, 5): 1.0, (1, 2, 3): 13.0, (3, 1, 4): 0.0, (1, 1, 6): 0.0, (3, 1, 2): 8.0} with it {(1, 1, 0): 20.0, (1, 1, 3): 26.0, (1, 2, 0): 6.0, (3, 1, 1): 6.0}
+    forces, miss, 1 / alpha, pairs at work: without the lock (6.117, 41.5, {(3, 1, 2): 0.2}) | all (0.0, 22.8, {(1, 2, 0): 5.19, (3, 1, 1): 6.0, (3, 2, 5): 0.61})
+string 2 A1@1+A1@2+A1@2+A1@3+A1@3+A1@4+A5@1+D3@2+D3@3
+    Q {(0, (3, 3, 3)): 2, (4, (-1, -1, -1)): 3}
+    ~Q {(0, (3, 3, 3)): 2}
+    u {(4, (-1, -1, -1)): 3}
+    d {(4, (-1, -1, -1)): 6}
+    ~d {(4, (-1, -1, -1)): 3}
+    L {(0, (3, 3, 3)): 1, (4, (-1, -1, -1)): 6}
+    ~L {(0, (3, 3, 3)): 1, (4, (-1, -1, -1)): 3}
+    e {(4, (-1, -1, -1)): 3}
+    H_u {(2, (-2, -2, -2)): 6, (4, (2, 2, 2)): 3}
+    product Q [3, 3, 3] u [-1, -1, -1] H_u 465 [-2, -2, -2] boxes 0 4 | overlap Q.Q' [2.0, 1.0, 1.0, 1.0, 1.0]
+    product Q [3, 3, 3] u [-1, -1, -1] H_u 240 [-2, -2, -2] boxes 0 4 | overlap Q.Q' [2.0, 1.0, 1.0, 1.0, 1.0]
+    product Q [3, 3, 3] u [-1, -1, -1] H_u 283 [-2, -2, -2] boxes 0 4 | overlap Q.Q' [2.0, 1.0, 1.0, 1.0, 1.0]
+    product Q [3, 3, 3] u [-1, -1, -1] H_u 473 [-2, -2, -2] boxes 0 4 | overlap Q.Q' [1.0, 2.0, 1.0, 1.0, 1.0]
+    product Q [3, 3, 3] u [-1, -1, -1] H_u 248 [-2, -2, -2] boxes 0 4 | overlap Q.Q' [1.0, 2.0, 1.0, 1.0, 1.0]
+    product Q [3, 3, 3] u [-1, -1, -1] H_u 291 [-2, -2, -2] boxes 0 4 | overlap Q.Q' [1.0, 2.0, 1.0, 1.0, 1.0]
+    k_Y 1.6667 net (colour, weak, 6Y, feels the lock) {(1, 2, 3, False): 3, (3, 2, -1, False): 3, (1, 1, -6, False): 3, (-3, 1, -2, False): 3, (-3, 1, 4, False): 3}
+    pairs without the lock {(1, 1, 0): 111.5, (3, 2, 5): 1.0, (3, 2, 1): 2.0, (1, 2, 3): 4.0, (1, 1, 6): 0.0, (3, 1, 2): 3.0, (3, 1, 4): 0.0} with it {(1, 1, 0): 67.0, (1, 2, 0): 8.0}
+    forces, miss, 1 / alpha, pairs at work: without the lock (0.0, 32.3, {(3, 1, 2): 1.64, (3, 2, 1): 1.44}) | all (0.0, 20.4, {(3, 1, 2): 2.77, (3, 2, 1): 2.0, (3, 2, 5): 0.56})
+# build_onebest.py chance
+[(('lock', False), 3327), (('lock', True), 1066), (('random with a place', 'other', 'no tachyon'), 168), (('random with a place', 'other', 'tachyon'), 3230), (('random with a place', 'three', 'no tachyon'), 112), (('random with a place', 'three', 'tachyon'), 883)]

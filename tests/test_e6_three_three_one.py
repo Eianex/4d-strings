@@ -13729,3 +13729,118 @@ def test_r18382_r18488_integration_121() -> None:
     assert masses.count("lepton [15, 3, 3, 4]") == 6
     falls = part(topgap, "fall 12(colon)0", "fall 10(colon)4")
     assert "'ours': 'pairs 24" in falls and "sum of phi^2 = 0.056" in falls
+
+
+def test_r18435_r18590_integration_122() -> None:
+    """Integration 122: one operation for planes and charges, its price, three angles, the fall."""
+    import ast
+    import itertools
+    import re
+    from collections import Counter
+    from fractions import Fraction
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    text = {
+        name: (data / f"build_{name}.txt").read_text(encoding="utf-8")
+        for name in (
+            "boxmass noright onehalf onetest oneturn oneturn_strings planeamp threeplanes "
+            "twelve_strings whofirst"
+        ).split()
+    }
+
+    # R18507, R18515: square roots of a third of a turn, and fourth roots, by hand
+    third = Fraction(1, 3)
+    for order, free in ((2, False), (4, True)):
+        roots = [third / order + Fraction(i, order) for i in range(order)]
+        different = [x for x in itertools.product(roots, repeat=3) if len(set(x)) == 3]
+        assert bool(different) is free
+    t = [Fraction(n, 12) for n in (1, 7, 4)]
+    assert [(3 * x) % 1 for x in t] == [Fraction(1, 4), Fraction(3, 4), 0]
+    assert {(4 * x) % 1 for x in t} == {third}
+    # R18511: k = 2, tens with phases 0, 1/3, 2/3 counted by c0, c1, c2
+    for c0, c1, c2 in itertools.product(range(4), repeat=3):
+        assert (c0 - c1) + (c1 - c2) + (c2 - c0) == 0
+
+    # R18500, R18504, R18505: V.x = 1/2 mod 1 in every stored string, x of norm two
+    alone = 0
+    for name, unit, size in (("oneturn_strings", 36, 450), ("twelve_strings", 72, 186)):
+        rows = [x for x in text[name].splitlines() if x and not x.startswith("#")]
+        assert len(rows) == size
+        for row in rows:
+            place = re.search(r"place36 (\[\[.*?\]\])", row)
+            shift = re.search(rf"V{unit} (\[.*?\])", row)
+            assert place is not None and shift is not None
+            x = ast.literal_eval(place.group(1))[2]
+            v = ast.literal_eval(shift.group(1))
+            # coordinates stored as whole numbers over 36 and 72
+            assert abs(sum(a * a for a in x) / 36**2 - 2) < 0.05
+            turn = sum(a * b for a, b in zip(x, v, strict=True)) / (36 * unit)
+            assert abs(turn % 1 - 0.5) < 0.03
+            alone += name == "oneturn_strings" and "alone True" in row and "lock []" not in row
+    assert alone == 75
+    every = text["oneturn"][text["oneturn"].index("# build_onebest.py every") :]
+    assert "609722 states" in every and "0 fraction of charge different" in every
+    assert "75 ('planes', \"{'Q': [1, 2, 3], 'u': [1, 2, 3], 'e': [1, 2, 3]}\"" in every
+
+    # R18436: families in one half against the fall, second part of the sample
+    halves = text["noright"][text["noright"].index("## bound, and summary") :]
+    stand = set()
+    for line in halves.splitlines():
+        m = re.match(
+            r"(\d+:\d+) +(PURE|mixed) .* pairs +(\d+) flat falls (\d+) undecided (\d+)", line
+        )
+        if m and m.group(3) == m.group(4) == m.group(5) == "0":
+            assert m.group(2) == "mixed"
+            stand.add(m.group(1))
+    assert stand >= {"12:1", "0:14", "3:1", "16:17", "17:20"}
+
+    # R18477, R18478: every one of the 110 with lock has a falling direction
+    fall = text["onetest"][text["onetest"].index("## fall") : text["onetest"].index("## sextet")]
+    kinds = ast.literal_eval(next(x for x in fall.splitlines() if x.startswith("[((")))
+    assert sum(n for _, n in kinds) == 2522 and sum(n for k, n in kinds if k[2]) == 2490
+    rows = re.findall(r"^\d+ \(\d, .*? \| neutral \d+ \| (\{.*?\})", fall, re.M)
+    assert rows and all(any(v[2] > 0 for v in ast.literal_eval(x).values()) for x in rows)
+    assert "least K -1.375 and -1.375 (12 pairs)" in text["onetest"]
+    assert "73:0: neutral -0.0113, no colour -0.0302" in text["onetest"]
+    # R18521
+    masses = re.findall(r"exact (-?[\d.]+) rule (-?[\d.]+)", text["onetest"])
+    assert len(masses) == 9 and max(abs(float(a) - float(b)) for a, b in masses) < 0.0041
+
+    # R18588, R18589, R18583
+    first = re.findall(
+        r"ell +(-?\d) (same|diff): .*?'(-?[\d.]+)'\] \| .*? \['(-?[\d.]+)'", text["planeamp"]
+    )
+    contact = {(int(e), w): float(c) for e, w, _, c in first}
+    residue = {(int(e), w): float(r) for e, w, r, _ in first}
+    for e in (1, 0, -1):
+        assert contact[e, "same"] == 0.5 and contact[e, "diff"] == -0.5
+        assert abs(residue[e, "same"] / residue[e, "diff"] - 0.3 / 1.3) < 1e-3
+    assert "Q P.P between planes, same weight: [[2.0, 2.0, 1.0]" in text["planeamp"]
+    # R18586: alpha^2 m^5 / M^4 against 3.6e33 years
+    life = 3.6e33 * 3.156e7 / 6.582e-25
+    weight = (0.938**5 * life / 41**2) ** 0.25
+    assert 2.8e15 < weight < 3.1e15 and round(1.35e18 / weight, -1) == 460
+
+    # R18548, R18550, R18552
+    assert "that keep the three classes 72 | doublet irreducible" in text["boxmass"]
+    light = text["boxmass"][text["boxmass"].index("## light") : text["boxmass"].index("## vacua")]
+    orders = text["boxmass"][
+        text["boxmass"].index("## orders") : text["boxmass"].index("## least2")
+    ]
+    size = Counter(
+        {
+            int(c): len(ast.literal_eval(s))
+            for s, c in re.findall(r"^string (\[.*?\]) content (\d+)", orders, re.M)
+        }
+    )
+    good = {
+        int(c)
+        for c, n in re.findall(
+            r"^string \d+ content (\d+) \| d: .*?in the loop products .*?, (\d+) light \| L",
+            light,
+            re.M,
+        )
+        if int(n) > 0
+    }
+    assert size.total() == 75 and sum(size[c] for c in good) == 47 and 12 not in good

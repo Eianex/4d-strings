@@ -1,0 +1,299 @@
+# box0
+E6 (7,1,-2)/6 phases of left-handed fermions in box 0 (sixths) {np.int64(5): 1, np.int64(2): 2, np.int64(3): 1}
+    k 1 contents (Q,u,d,L,e) 15 | Q+u+e = 0 in all False | Q+u = 0 in all False | all five equal {} | Q = u = e []
+    k 2 contents (Q,u,d,L,e) 15 | Q+u+e = 0 in all True | Q+u = 0 in all False | all five equal {} | Q = u = e []
+    k 3 contents (Q,u,d,L,e) 7 | Q+u+e = 0 in all False | Q+u = 0 in all False | all five equal {(0, 0, 0, 0, 0): 15} | Q = u = e [0, 3]
+E6 (7,2,-3)/6 phases of left-handed fermions in box 0 (sixths) {np.int64(0): 1, np.int64(1): 1, np.int64(2): 1, np.int64(3): 1}
+    k 1 contents (Q,u,d,L,e) 15 | Q+u+e = 0 in all False | Q+u = 0 in all False | all five equal {} | Q = u = e [0]
+    k 2 contents (Q,u,d,L,e) 15 | Q+u+e = 0 in all True | Q+u = 0 in all False | all five equal {} | Q = u = e [0]
+    k 3 contents (Q,u,d,L,e) 6 | Q+u+e = 0 in all False | Q+u = 0 in all True | all five equal {(0, 0, 0, 0, 0): 15} | Q = u = e [0]
+E8 (7,1,-2)/6 phases of left-handed fermions in box 0 (sixths) {np.int64(5): 1, np.int64(2): 2, np.int64(3): 1}
+    k 1 contents (Q,u,d,L,e) 22 | Q+u+e = 0 in all False | Q+u = 0 in all False | all five equal {} | Q = u = e []
+    k 2 contents (Q,u,d,L,e) 20 | Q+u+e = 0 in all True | Q+u = 0 in all False | all five equal {} | Q = u = e [0]
+    k 3 contents (Q,u,d,L,e) 9 | Q+u+e = 0 in all False | Q+u = 0 in all False | all five equal {(0, 0, 0, 0, 0): 20} | Q = u = e [0]
+E8 (7,2,-3)/6 phases of left-handed fermions in box 0 (sixths) {np.int64(0): 1, np.int64(1): 1, np.int64(2): 1, np.int64(3): 1}
+    k 1 contents (Q,u,d,L,e) 22 | Q+u+e = 0 in all False | Q+u = 0 in all False | all five equal {} | Q = u = e []
+    k 2 contents (Q,u,d,L,e) 20 | Q+u+e = 0 in all True | Q+u = 0 in all False | all five equal {} | Q = u = e [0]
+    k 3 contents (Q,u,d,L,e) 9 | Q+u+e = 0 in all False | Q+u = 0 in all True | all five equal {(0, 0, 0, 0, 0): 20} | Q = u = e [0]
+# centre
+order of the group 51840
+commute with the turn: 72
+    1 turn of planes 1, 2 (sixths) (0.0, 0.0) plane 3 (0.0,)
+    4 turn of planes 1, 2 (sixths) (0.0, 2.0) plane 3 (0.0,)
+    4 turn of planes 1, 2 (sixths) (0.0, 2.0) plane 3 (4.0,)
+    4 turn of planes 1, 2 (sixths) (0.0, 4.0) plane 3 (0.0,)
+    4 turn of planes 1, 2 (sixths) (0.0, 4.0) plane 3 (2.0,)
+    6 turn of planes 1, 2 (sixths) (0.5, 3.5) plane 3 (4.0,)
+    1 turn of planes 1, 2 (sixths) (1.0, 1.0) plane 3 (2.0,)
+    4 turn of planes 1, 2 (sixths) (1.0, 3.0) plane 3 (0.0,)
+    4 turn of planes 1, 2 (sixths) (1.0, 3.0) plane 3 (2.0,)
+    4 turn of planes 1, 2 (sixths) (1.0, 5.0) plane 3 (2.0,)
+    4 turn of planes 1, 2 (sixths) (1.0, 5.0) plane 3 (4.0,)
+    6 turn of planes 1, 2 (sixths) (1.5, 4.5) plane 3 (0.0,)
+    1 turn of planes 1, 2 (sixths) (2.0, 2.0) plane 3 (4.0,)
+    4 turn of planes 1, 2 (sixths) (2.0, 4.0) plane 3 (2.0,)
+    4 turn of planes 1, 2 (sixths) (2.0, 4.0) plane 3 (4.0,)
+    6 turn of planes 1, 2 (sixths) (2.5, 5.5) plane 3 (2.0,)
+    1 turn of planes 1, 2 (sixths) (3.0, 3.0) plane 3 (0.0,)
+    4 turn of planes 1, 2 (sixths) (3.0, 5.0) plane 3 (0.0,)
+    4 turn of planes 1, 2 (sixths) (3.0, 5.0) plane 3 (4.0,)
+    1 turn of planes 1, 2 (sixths) (4.0, 4.0) plane 3 (2.0,)
+    1 turn of planes 1, 2 (sixths) (5.0, 5.0) plane 3 (4.0,)
+# test
+level True tachyon None None gravitini 2 2 same fermions True 1168 | with superpartners: gravitini 2 fermions 1168 scalars 1296 vectors 520
+level True tachyon 1 1 gravitini 0 0 same fermions True 784 | with superpartners: gravitini 1 fermions 784 scalars 1344 vectors 112
+level True tachyon 1 1 gravitini 0 0 same fermions True 692 | with superpartners: gravitini 1 fermions 1098 scalars 1712 vectors 242
+level True tachyon 1 1 gravitini 0 0 same fermions True 902 | with superpartners: gravitini 1 fermions 976 scalars 1552 vectors 200
+level True tachyon 1 1 gravitini 0 0 same fermions True 702 | with superpartners: gravitini 1 fermions 696 scalars 1104 vectors 144
+twelve x^2 + v^2 = 2.333333333333333 {0: {'s': 6, 'v': 1, 'f': 4}, 1: {'s': 3, 'f': 3}, 2: {'s': 3}, 3: {'s': 2, 'f': 1}, 4: {'s': 9}, 5: {'s': 3}, 6: {'s': 4, 'f': 2}, 7: {'s': 3, 'f': 3}, 8: {'s': 9, 'f': 9}, 9: {'s': 2, 'f': 1}, 10: {'s': 3, 'f': 3}, 11: {'s': 3}} tachyon levels {0: [], 1: [np.float64(1.833333)], 2: [], 3: [np.float64(1.5), np.float64(1.833333)], 4: [], 5: [np.float64(1.833333)], 6: [], 7: [np.float64(1.833333)], 8: [], 9: [np.float64(1.5), np.float64(1.833333)], 10: [], 11: [np.float64(1.833333)]}
+   box 0 fermions: phase in twelfths [(np.float64(1.0), (6, -6, 6)), (np.float64(6.0), (-6, -6, -6)), (np.float64(7.0), (-6, 6, 6)), (np.float64(10.0), (6, 6, -6))]
+twelve0 x^2 + v^2 = 1.3333333333333326 {0: {'s': 6, 'v': 1, 'f': 4}, 1: {'s': 3}, 2: {'s': 3}, 3: {'s': 2, 'f': 1}, 4: {'s': 9}, 5: {'s': 3, 'f': 3}, 6: {'s': 4, 'f': 2}, 7: {'s': 3}, 8: {'s': 9, 'f': 9}, 9: {'s': 2, 'f': 1}, 10: {'s': 3, 'f': 3}, 11: {'s': 3, 'f': 3}} tachyon levels {0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [], 7: [], 8: [], 9: [], 10: [], 11: []}
+   box 0 fermions: phase in twelfths [(np.float64(0.0), (-6, -6, -6)), (np.float64(1.0), (-6, 6, 6)), (np.float64(4.0), (6, 6, -6)), (np.float64(7.0), (6, -6, 6))]
+# squares
+22 s [('close', 3117), (('N', 0), 3803), (('N', 1), 513), (('N', 10), 122), (('N', 11), 27), (('N', 12), 113), (('N', 13), 1), (('N', 14), 16), (('N', 16), 17), (('N', 18), 24), (('N', 2), 428), (('N', 20), 8), (('N', 24), 12), (('N', 3), 449), (('N', 36), 1), (('N', 4), 430), (('N', 5), 364), (('N', 6), 455), (('N', 7), 191), (('N', 8), 302), (('N', 9), 73), (('equal in the five', True), 7349)]
+six tens: 455 Counter({1: 229, 2: 220, 3: 6})
+# twelve 130 0 8
+40 s
+    57 U
+    47215 V
+    23497 close
+    7999 place, V.x = 1/2
+    2758 three families
+    427 three families, lock
+    20287 ('Q + u = six', True)
+    12 ('clean', 'gravitini', 0, 'lock', False)
+    14 ('clean', 'gravitini', 0, 'lock', True)
+    2476 ('tachyon in', 1)
+    218 ('tachyon in', 3)
+    38 ('tachyon in', 5)
+# twelve 130 1 8
+42 s
+    57 U
+    49011 V
+    24605 close
+    8073 place, V.x = 1/2
+    2733 three families
+    473 three families, lock
+    22045 ('Q + u = six', True)
+    12 ('clean', 'gravitini', 0, 'lock', True)
+    2518 ('tachyon in', 1)
+    178 ('tachyon in', 3)
+    25 ('tachyon in', 5)
+# twelve 130 2 8
+43 s
+    57 U
+    47649 V
+    24010 close
+    8253 place, V.x = 1/2
+    2790 three families
+    352 three families, lock
+    21497 ('Q + u = six', True)
+    12 ('clean', 'gravitini', 0, 'lock', True)
+    2525 ('tachyon in', 1)
+    219 ('tachyon in', 3)
+    34 ('tachyon in', 5)
+# twelve 130 3 8
+43 s
+    57 U
+    49693 V
+    24829 close
+    8705 place, V.x = 1/2
+    2967 three families
+    473 three families, lock
+    23314 ('Q + u = six', True)
+    13 ('clean', 'gravitini', 0, 'lock', True)
+    2707 ('tachyon in', 1)
+    205 ('tachyon in', 3)
+    42 ('tachyon in', 5)
+# twelve 130 4 8
+45 s
+    57 U
+    54832 V
+    27436 close
+    9219 place, V.x = 1/2
+    3167 three families
+    350 three families, lock
+    21597 ('Q + u = six', True)
+    11 ('clean', 'gravitini', 0, 'lock', True)
+    2879 ('tachyon in', 1)
+    244 ('tachyon in', 3)
+    33 ('tachyon in', 5)
+# twelve 130 5 8
+43 s
+    57 U
+    49747 V
+    24883 close
+    8638 place, V.x = 1/2
+    2840 three families
+    476 three families, lock
+    22961 ('Q + u = six', True)
+    1 ('clean', 'gravitini', 0, 'lock', False)
+    11 ('clean', 'gravitini', 0, 'lock', True)
+    2587 ('tachyon in', 1)
+    202 ('tachyon in', 3)
+    39 ('tachyon in', 5)
+# twelve 130 6 8
+43 s
+    57 U
+    49567 V
+    24786 close
+    8315 place, V.x = 1/2
+    2680 three families
+    370 three families, lock
+    20990 ('Q + u = six', True)
+    2 ('clean', 'gravitini', 0, 'lock', False)
+    6 ('clean', 'gravitini', 0, 'lock', True)
+    2417 ('tachyon in', 1)
+    213 ('tachyon in', 3)
+    42 ('tachyon in', 5)
+# twelve 130 7 8
+39 s
+    56 U
+    46534 V
+    23401 close
+    7621 place, V.x = 1/2
+    2594 three families
+    510 three families, lock
+    20329 ('Q + u = six', True)
+    1 ('clean', 'gravitini', 0, 'lock', False)
+    20 ('clean', 'gravitini', 0, 'lock', True)
+    2329 ('tachyon in', 1)
+    208 ('tachyon in', 3)
+    36 ('tachyon in', 5)
+# exam
+strings 115 done 115 4 s
+places 186 different 120
+    4 (('lock', False), ('right-handed force', False), ('SU(4)', False), ('families', '-'), ('ranks of the up products', '[1]'))
+    2 (('lock', False), ('right-handed force', True), ('SU(4)', True), ('families', '-'), ('ranks of the up products', '[1, 2]'))
+    10 (('lock', False), ('right-handed force', True), ('SU(4)', True), ('families', '-'), ('ranks of the up products', '[1, 3]'))
+    4 (('lock', False), ('right-handed force', True), ('SU(4)', True), ('families', '-'), ('ranks of the up products', '[1]'))
+    4 (('lock', True), ('right-handed force', False), ('SU(4)', False), ('families', "{'Q': ['box 6', 'box 8', 'box 8', 'box 8'], 'u': [3, 3, 3, 'box 6'], 'e': [3, 3, 3, 'box 6']}"), ('ranks of the up products', '[1]'))
+    4 (('lock', True), ('right-handed force', False), ('SU(4)', False), ('families', "{'Q': [1, 2, 'box 6', 'box 8', 'box 8', 'box 8'], 'u': [1, 2, 3, 'box 6'], 'e': [1, 2, 3, 'box 6']}"), ('ranks of the up products', '[1]'))
+    12 (('lock', True), ('right-handed force', False), ('SU(4)', True), ('families', "{'Q': [1, 1, 2, 'box 6', 'box 6', 'box 6'], 'u': [1, 2, 2, 3, 'box 6'], 'e': [1, 2, 2, 3, 'box 6']}"), ('ranks of the up products', '[1, 3]'))
+    12 (('lock', True), ('right-handed force', False), ('SU(4)', True), ('families', "{'Q': [1, 2, 2, 'box 6', 'box 6', 'box 6'], 'u': [1, 1, 2, 3, 'box 6'], 'e': [1, 1, 2, 3, 'box 6']}"), ('ranks of the up products', '[1, 3]'))
+    1 (('lock', True), ('right-handed force', False), ('SU(4)', True), ('families', "{'Q': [1, 3, 3, 3, 'box 6', 'box 6'], 'u': [2, 'box 8', 'box 8', 'box 8'], 'e': [2, 'box 8', 'box 8', 'box 8']}"), ('ranks of the up products', '[1]'))
+    1 (('lock', True), ('right-handed force', False), ('SU(4)', True), ('families', "{'Q': [2, 3, 3, 3, 'box 6', 'box 6'], 'u': [1, 'box 8', 'box 8', 'box 8'], 'e': [1, 'box 8', 'box 8', 'box 8']}"), ('ranks of the up products', '[1]'))
+    1 (('lock', True), ('right-handed force', False), ('SU(4)', True), ('families', "{'Q': [3, 3, 3, 'box 6', 'box 6'], 'u': ['box 8', 'box 8', 'box 8'], 'e': ['box 8', 'box 8', 'box 8']}"), ('ranks of the up products', '[1]'))
+    48 (('lock', True), ('right-handed force', True), ('SU(4)', True), ('families', '-'), ('ranks of the up products', '[1, 2]'))
+    14 (('lock', True), ('right-handed force', True), ('SU(4)', True), ('families', '-'), ('ranks of the up products', '[1, 3]'))
+    69 (('lock', True), ('right-handed force', True), ('SU(4)', True), ('families', '-'), ('ranks of the up products', '[1]'))
+# best
+['112:0', '112:1'] 2 A1@1+A1@3+A1@3+A1@3+A2@1+A2@1+A2@1+A7@2 [(2, 'A7')] {'colour_in': 'A2', 'weak_in': 'A2', 'right': 0, 'pairs': {'Q': 1, 'u': 1, 'd': 10, 'L': 9, 'e': 1}, 'miss': 1.866, 'weakest': None, 'odd': (64, 0, 0), 'half': (32, 0, 0), 'left_by_D': (8, 0), 'ups': [6, [1]], 'downs': ([((8, 0), (0, 'lost'), 4)], 3, [((0, 1), (0, 3), 0)], 12)}
+['112:2', '112:3'] 2 A1@1+A1@3+A1@3+A1@3+A2@1+A2@1+A2@1+A7@2 [(2, 'A7')] {'colour_in': 'A2', 'weak_in': 'A2', 'right': 0, 'pairs': {'Q': 1, 'u': 1, 'd': 10, 'L': 9, 'e': 1}, 'miss': 1.866, 'weakest': None, 'odd': (64, 0, 0), 'half': (32, 0, 0), 'left_by_D': (8, 0), 'ups': [6, [1]], 'downs': ([((8, 0), (0, 'lost'), 4)], 3, [((0, 2), (0, 3), 0)], 12)}
+['73:0', '73:1'] 2 A1@2+A1@3+A1@3+A1@3+A1@3+A2@2+A2@2+A7@1 [(1, 'A7')] {'colour_in': 'A2', 'weak_in': 'A2', 'right': 0, 'pairs': {'Q': 3, 'u': 1, 'd': 10, 'L': 7, 'e': 1}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (64, 0, 0), 'half': (32, 0, 0), 'left_by_D': (8, 0), 'ups': [6, [1]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 1), (0, 2), 0), ((0, 1), (0, 3), 0), ((0, 2), (0, 'lost'), 0), ((6, 0), (0, 3), 6), ((6, 0), (6, 0), 0), ((8, 0), (0, 'lost'), 4)], 13, [((0, 1), (0, 2), 0), ((0, 3), (0, 1), 0), ((0, 3), (6, 0), 6)], 6)}
+['73:2', '73:3'] 2 A1@2+A1@3+A1@3+A1@3+A1@3+A2@2+A2@2+A7@1 [(1, 'A7')] {'colour_in': 'A2', 'weak_in': 'A2', 'right': 0, 'pairs': {'Q': 3, 'u': 1, 'd': 10, 'L': 7, 'e': 1}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (64, 0, 0), 'half': (32, 0, 0), 'left_by_D': (8, 0), 'ups': [6, [1]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 2), (0, 'lost'), 0), ((0, 2), (0, 1), 0), ((0, 2), (0, 3), 0), ((6, 0), (0, 3), 6), ((6, 0), (6, 0), 0), ((8, 0), (0, 'lost'), 4)], 13, [((0, 2), (0, 1), 0), ((0, 3), (0, 2), 0), ((0, 3), (6, 0), 6)], 6)}
+['81:0'] 1 A1@1+A1@2+A2@1+D3@1+D3@2+D3@2+D4@3 [(2, 'D3+D3')] {'colour_in': 'D3', 'weak_in': 'A1', 'right': 0, 'pairs': {'Q': 2, 'u': 0, 'd': 9, 'L': 10, 'e': 0}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (256, 96, 64), 'half': (128, 48, 32), 'left_by_D': (8, 0), 'ups': [6, [1]], 'downs': ([((0, 3), (0, 1), 0), ((0, 3), (0, 2), 0)], 12, [((0, 'lost'), (8, 0), 4)], 3)}
+['55:0', '56:0'] 2 A1@1+A1@2+A2@1+A7@2+D3@1+D4@3 [(2, 'A7')] {'colour_in': 'D3', 'weak_in': 'A1', 'right': 0, 'pairs': {'Q': 3, 'u': 1, 'd': 21, 'L': 22, 'e': 1}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (256, 96, 64), 'half': (128, 48, 32), 'left_by_D': (20, 5), 'ups': [9, [1]], 'downs': ([], 0, [((0, 'lost'), (8, 0), 4), ((8, 0), (8, 0), 8)], 27)}
+['63:3', '63:4', '63:5'] 3 A1@2+A1@2+A2@3+A2@3+A2@3+D3@1+D3@1+D5@2 [(2, 'A1+A1+D5')] {'colour_in': 'D3', 'weak_in': 'D3', 'right': 0, 'pairs': {'Q': 3, 'u': 2, 'd': 9, 'L': 7, 'e': 2}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (192, 24, 16), 'half': (96, 12, 8), 'left_by_D': (24, 5), 'ups': [7, [1, 3]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 2), (0, 'lost'), 0), ((6, 0), (0, 'lost'), 6)], 8, [((0, 'lost'), (0, 1), 0), ((0, 'lost'), (0, 3), 0), ((0, 'lost'), (6, 0), 6)], 4)}
+['63:0', '63:1', '63:2'] 3 A1@2+A1@2+A2@3+A2@3+A2@3+D3@1+D3@1+D5@2 [(2, 'A1+A1+D5')] {'colour_in': 'D3', 'weak_in': 'D3', 'right': 0, 'pairs': {'Q': 3, 'u': 2, 'd': 9, 'L': 7, 'e': 2}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (192, 24, 16), 'half': (96, 12, 8), 'left_by_D': (24, 5), 'ups': [7, [1, 3]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 2), (0, 'lost'), 0), ((6, 0), (0, 'lost'), 6)], 8, [((0, 'lost'), (0, 2), 0), ((0, 'lost'), (0, 3), 0), ((0, 'lost'), (6, 0), 6)], 4)}
+['95:3', '95:4', '95:5'] 3 A1@2+A2@2+A5@2+D3@1+D3@1+D4@3 [(2, 'A1+A5')] {'colour_in': 'D3', 'weak_in': 'D3', 'right': 0, 'pairs': {'Q': 3, 'u': 2, 'd': 9, 'L': 7, 'e': 2}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (192, 24, 16), 'half': (96, 12, 8), 'left_by_D': (8, 0), 'ups': [7, [1, 3]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 2), (0, 'lost'), 0), ((6, 0), (0, 'lost'), 6)], 8, [((0, 'lost'), (0, 1), 0), ((0, 'lost'), (0, 3), 0), ((0, 'lost'), (6, 0), 6)], 4)}
+['95:0', '95:1', '95:2'] 3 A1@2+A2@2+A5@2+D3@1+D3@1+D4@3 [(2, 'A1+A5')] {'colour_in': 'D3', 'weak_in': 'D3', 'right': 0, 'pairs': {'Q': 3, 'u': 2, 'd': 9, 'L': 7, 'e': 2}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (192, 24, 16), 'half': (96, 12, 8), 'left_by_D': (8, 0), 'ups': [7, [1, 3]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 2), (0, 'lost'), 0), ((6, 0), (0, 'lost'), 6)], 8, [((0, 'lost'), (0, 2), 0), ((0, 'lost'), (0, 3), 0), ((0, 'lost'), (6, 0), 6)], 4)}
+['64:3', '64:4', '64:5'] 3 A1@3+A1@3+A1@3+D3@1+D3@1+D3@2+D4@2 [(2, 'D3+D4')] {'colour_in': 'D3', 'weak_in': 'D3', 'right': 0, 'pairs': {'Q': 3, 'u': 2, 'd': 9, 'L': 7, 'e': 2}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (96, 0, 0), 'half': (48, 0, 0), 'left_by_D': (8, 1), 'ups': [7, [1, 3]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 2), (0, 'lost'), 0), ((6, 0), (0, 'lost'), 6)], 8, [((0, 'lost'), (0, 1), 0), ((0, 'lost'), (0, 3), 0), ((0, 'lost'), (6, 0), 6)], 4)}
+['94:3', '94:4', '94:5'] 3 A1@2+A1@2+A1@3+A1@3+A1@3+A1@3+A5@2+D3@1+D3@1 [(2, 'A1+A5')] {'colour_in': 'D3', 'weak_in': 'D3', 'right': 0, 'pairs': {'Q': 3, 'u': 2, 'd': 9, 'L': 7, 'e': 2}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (96, 0, 0), 'half': (48, 0, 0), 'left_by_D': (8, 1), 'ups': [7, [1, 3]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 2), (0, 'lost'), 0), ((6, 0), (0, 'lost'), 6)], 8, [((0, 'lost'), (0, 1), 0), ((0, 'lost'), (0, 3), 0), ((0, 'lost'), (6, 0), 6)], 4)}
+['64:0', '64:1', '64:2'] 3 A1@3+A1@3+A1@3+D3@1+D3@1+D3@2+D4@2 [(2, 'D3+D4')] {'colour_in': 'D3', 'weak_in': 'D3', 'right': 0, 'pairs': {'Q': 3, 'u': 2, 'd': 9, 'L': 7, 'e': 2}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (96, 0, 0), 'half': (48, 0, 0), 'left_by_D': (8, 1), 'ups': [7, [1, 3]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 2), (0, 'lost'), 0), ((6, 0), (0, 'lost'), 6)], 8, [((0, 'lost'), (0, 2), 0), ((0, 'lost'), (0, 3), 0), ((0, 'lost'), (6, 0), 6)], 4)}
+['94:0', '94:1', '94:2'] 3 A1@2+A1@2+A1@3+A1@3+A1@3+A1@3+A5@2+D3@1+D3@1 [(2, 'A1+A5')] {'colour_in': 'D3', 'weak_in': 'D3', 'right': 0, 'pairs': {'Q': 3, 'u': 2, 'd': 9, 'L': 7, 'e': 2}, 'miss': 0.0, 'weakest': (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}), 'odd': (96, 0, 0), 'half': (48, 0, 0), 'left_by_D': (8, 1), 'ups': [7, [1, 3]], 'downs': ([((0, 1), (0, 'lost'), 0), ((0, 2), (0, 'lost'), 0), ((6, 0), (0, 'lost'), 6)], 8, [((0, 'lost'), (0, 2), 0), ((0, 'lost'), (0, 3), 0), ((0, 'lost'), (6, 0), 6)], 4)}
+lack of string 12 (8 d, 7 L): with Q pairs added {0: ((6.117, 41.5, {(3, 1, 2): 0.2}), None), 0.5: ((3.991, 38.3, {(3, 1, 2): 0.7, (3, 2, 1): 0.5}), None), 1: ((1.866, 35.1, {(3, 1, 2): 1.2, (3, 2, 1): 1.0}), None), 2: ((0.0, 32.3, {(3, 1, 2): 1.64, (3, 2, 1): 1.44}), (32.4, {(3, 1, 2): 1.61, (3, 2, 1): 1.43}))}
+    149256 states
+    0 strings with a state against the law
+    12 ('lock no | lock in one force no | no right-handed force no | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) no', 'u, e planes 1 2 3:', False, 'one per Higgs', False)
+    4 ('lock no | lock in one force no | no right-handed force no | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) no', 'u, e planes 1 2 3:', False, 'one per Higgs', True)
+    4 ('lock no | lock in one force no | no right-handed force yes | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) yes', 'u, e planes 1 2 3:', False, 'one per Higgs', True)
+    44 ('lock yes | lock in one force no | no right-handed force no | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) no', 'u, e planes 1 2 3:', False, 'one per Higgs', False)
+    29 ('lock yes | lock in one force no | no right-handed force no | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) no', 'u, e planes 1 2 3:', False, 'one per Higgs', True)
+    2 ('lock yes | lock in one force no | no right-handed force no | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) yes', 'u, e planes 1 2 3:', False, 'one per Higgs', True)
+    6 ('lock yes | lock in one force no | no right-handed force yes | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) no', 'u, e planes 1 2 3:', False, 'one per Higgs', False)
+    18 ('lock yes | lock in one force no | no right-handed force yes | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) yes', 'u, e planes 1 2 3:', False, 'one per Higgs', False)
+    1 ('lock yes | lock in one force no | no right-handed force yes | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) yes', 'u, e planes 1 2 3:', False, 'one per Higgs', True)
+    6 ('lock yes | lock in one force yes | no right-handed force no | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) no', 'u, e planes 1 2 3:', False, 'one per Higgs', False)
+    18 ('lock yes | lock in one force yes | no right-handed force no | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) no', 'u, e planes 1 2 3:', False, 'one per Higgs', True)
+    12 ('lock yes | lock in one force yes | no right-handed force no | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) yes', 'u, e planes 1 2 3:', False, 'one per Higgs', False)
+    20 ('lock yes | lock in one force yes | no right-handed force no | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) yes', 'u, e planes 1 2 3:', False, 'one per Higgs', True)
+    2 ('lock yes | lock in one force yes | no right-handed force yes | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) no', 'u, e planes 1 2 3:', False, 'one per Higgs', True)
+    4 ('lock yes | lock in one force yes | no right-handed force yes | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) yes', 'u, e planes 1 2 3:', False, 'one per Higgs', True)
+    4 ('lock yes | lock in one force yes | no right-handed force yes | only SU(3)xSU(2) of our side as it stands no | D = 0 leaves only SU(3)xSU(2) yes', 'u, e planes 1 2 3:', True, 'one per Higgs', True)
+# one
+73:0 A1@2+A1@3+A1@3+A1@3+A1@3+A2@2+A2@2+A7@1 | factors (name, block, holds the weak force, holds colour) [('A2', 2, True, False), ('A2', 2, False, True)] | 36 V [8.0, 2.0, -10.0, 12.0, -6.0, -6.0, -2.0, 22.0, -20.0, 10.0, -14.0, 4.0, 7.0, -8.0, 1.0, -1.0, -19.0, 20.0, -3.0, 21.0, -18.0, 7.0, -2.0, -5.0, 18.0, -12.0, -6.0, 12.0, -6.0, -6.0, 6.0, 0.0, -6.0]
+    lock [(1, 'A7')] gravitini 0 tachyon None anomaly (2.2382096176443156e-13, 67.88225099390849, 0.08333333333333309)
+    k_Y 1.6667 net (colour, weak, 6Y, feels the lock) {(3, 1, 2, False): 3, (3, 1, -4, False): 3, (-3, 2, 1, False): 3, (1, 1, 6, False): 3, (1, 2, -3, False): 3}
+    pairs without the lock {(3, 2, 5): 1.0, (1, 1, 0): 72.5, (3, 1, 2): 10.0, (3, 2, 1): 3.0, (1, 2, 3): 7.0, (3, 1, 4): 1.0, (1, 1, 6): 1.0} with it {(1, 1, 0): 49.0, (1, 1, 3): 16.0}
+    forces, miss, 1 / alpha, pairs at work: without the lock (0.0, 5.8, {(3, 1, 2): 3.14, (3, 1, 4): 1.0, (3, 2, 1): 2.94, (3, 2, 5): 1.0}) | all (0.0, 5.8, {(3, 1, 2): 3.14, (3, 1, 4): 1.0, (3, 2, 1): 2.94, (3, 2, 5): 1.0})
+     Q [((0, 1), 'A2@2+A2@2'), ((0, 2), 'A2@2+A2@2'), ((6, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2')]
+     ~Q [((6, 0), 'A1@2+A2@2+A2@2'), ((6, 0), 'A1@2+A2@2+A2@2'), ((6, 0), 'A2@2+A2@2')]
+     u [((0, 1), 'A2@2'), ((0, 2), 'A2@2'), ((0, 3), 'A2@2'), ((6, 0), 'A2@2+A2@2')]
+     ~u [((6, 0), 'A2@2+A2@2')]
+     d [((0, 'lost'), 'A2@2+A2@2'), ((0, 2), 'A1@2+A2@2'), ((0, 2), 'A1@2+A2@2'), ((0, 3), 'A1@2+A2@2'), ((0, 3), 'A1@2+A2@2'), ((6, 0), 'A1@2+A2@2+A2@2'), ((6, 0), 'A1@2+A2@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2')]
+     ~d [((0, 'lost'), 'A2@2+A2@2'), ((0, 1), 'A2@2+A2@2'), ((0, 2), 'A2@2+A2@2'), ((6, 0), 'A2@2'), ((8, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2'), ((10, 0), 'A2@2'), ((10, 0), 'A2@2'), ((10, 0), 'A2@2')]
+     L [((0, 1), 'A1@2+A2@2'), ((0, 1), 'A1@2+A2@2'), ((0, 3), 'A1@2+A2@2'), ((0, 3), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2')]
+     ~L [((0, 1), 'A2@2'), ((0, 2), 'A2@2'), ((0, 3), 'A2@2'), ((6, 0), 'A2@2'), ((10, 0), 'A2@2'), ((10, 0), 'A2@2'), ((10, 0), 'A2@2')]
+     e [((0, 1), 'A2@2'), ((0, 2), 'A2@2'), ((0, 3), 'A2@2'), ((6, 0), 'none')]
+     ~e [((6, 0), 'none')]
+     product Q (0, 1) A2@2+A2@2 u (0, 3) A2@2 H 38 box 0 A2@2
+     product Q (0, 2) A2@2+A2@2 u (0, 3) A2@2 H 14 box 0 A2@2
+     product Q (6, 0) A2@2+A2@2 u (0, 3) A2@2 H 411 box 6 A2@2
+     product Q (8, 0) A2@2+A2@2 u (6, 0) A2@2+A2@2 H 638 box 10 A2@2
+     product Q (8, 0) A2@2+A2@2 u (6, 0) A2@2+A2@2 H 666 box 10 A2@2
+     product Q (8, 0) A2@2+A2@2 u (6, 0) A2@2+A2@2 H 652 box 10 A2@2
+     half charges: hidden factors felt Counter({'A1@3+A7@1': 32})
+     odd scalars Counter({(3, 'A1@3+A7@1'): 32, (9, 'A1@3+A7@1'): 32})
+73:1 A1@2+A1@3+A1@3+A1@3+A1@3+A2@2+A2@2+A7@1 | factors (name, block, holds the weak force, holds colour) [('A2', 2, True, False), ('A2', 2, False, True)] | 36 V [8.0, 2.0, -10.0, 12.0, -6.0, -6.0, -2.0, 22.0, -20.0, 10.0, -14.0, 4.0, 7.0, -8.0, 1.0, -1.0, -19.0, 20.0, -3.0, 21.0, -18.0, 7.0, -2.0, -5.0, 18.0, -12.0, -6.0, 12.0, -6.0, -6.0, 6.0, 0.0, -6.0]
+    lock [(1, 'A7')] gravitini 0 tachyon None anomaly (2.2382096176443156e-13, 67.88225099390849, 0.08333333333333309)
+    k_Y 1.6667 net (colour, weak, 6Y, feels the lock) {(3, 1, 2, False): 3, (1, 2, -3, False): 3, (3, 1, -4, False): 3, (-3, 2, 1, False): 3, (1, 1, 6, False): 3}
+    pairs without the lock {(1, 1, 0): 72.5, (3, 1, 2): 10.0, (3, 2, 5): 1.0, (1, 2, 3): 7.0, (3, 2, 1): 3.0, (1, 1, 6): 1.0, (3, 1, 4): 1.0} with it {(1, 1, 0): 49.0, (1, 1, 3): 16.0}
+    forces, miss, 1 / alpha, pairs at work: without the lock (0.0, 5.8, {(3, 1, 2): 3.14, (3, 1, 4): 1.0, (3, 2, 1): 2.94, (3, 2, 5): 1.0}) | all (0.0, 5.8, {(3, 1, 2): 3.14, (3, 1, 4): 1.0, (3, 2, 1): 2.94, (3, 2, 5): 1.0})
+     Q [((0, 1), 'A2@2+A2@2'), ((0, 2), 'A2@2+A2@2'), ((6, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2')]
+     ~Q [((6, 0), 'A1@2+A2@2+A2@2'), ((6, 0), 'A1@2+A2@2+A2@2'), ((6, 0), 'A2@2+A2@2')]
+     u [((0, 1), 'A2@2'), ((0, 2), 'A2@2'), ((0, 3), 'A2@2'), ((6, 0), 'A2@2+A2@2')]
+     ~u [((6, 0), 'A2@2+A2@2')]
+     d [((0, 'lost'), 'A2@2+A2@2'), ((0, 2), 'A1@2+A2@2'), ((0, 2), 'A1@2+A2@2'), ((0, 3), 'A1@2+A2@2'), ((0, 3), 'A1@2+A2@2'), ((6, 0), 'A1@2+A2@2+A2@2'), ((6, 0), 'A1@2+A2@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2')]
+     ~d [((0, 'lost'), 'A2@2+A2@2'), ((0, 1), 'A2@2+A2@2'), ((0, 2), 'A2@2+A2@2'), ((6, 0), 'A2@2'), ((8, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2'), ((8, 0), 'A2@2+A2@2'), ((10, 0), 'A2@2'), ((10, 0), 'A2@2'), ((10, 0), 'A2@2')]
+     L [((0, 1), 'A1@2+A2@2'), ((0, 1), 'A1@2+A2@2'), ((0, 3), 'A1@2+A2@2'), ((0, 3), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2'), ((8, 0), 'A1@2+A2@2')]
+     ~L [((0, 1), 'A2@2'), ((0, 2), 'A2@2'), ((0, 3), 'A2@2'), ((6, 0), 'A2@2'), ((10, 0), 'A2@2'), ((10, 0), 'A2@2'), ((10, 0), 'A2@2')]
+     e [((0, 1), 'A2@2'), ((0, 2), 'A2@2'), ((0, 3), 'A2@2'), ((6, 0), 'none')]
+     ~e [((6, 0), 'none')]
+     product Q (0, 1) A2@2+A2@2 u (0, 3) A2@2 H 32 box 0 A2@2
+     product Q (0, 2) A2@2+A2@2 u (0, 3) A2@2 H 10 box 0 A2@2
+     product Q (6, 0) A2@2+A2@2 u (0, 3) A2@2 H 413 box 6 A2@2
+     product Q (8, 0) A2@2+A2@2 u (6, 0) A2@2+A2@2 H 639 box 10 A2@2
+     product Q (8, 0) A2@2+A2@2 u (6, 0) A2@2+A2@2 H 667 box 10 A2@2
+     product Q (8, 0) A2@2+A2@2 u (6, 0) A2@2+A2@2 H 653 box 10 A2@2
+     half charges: hidden factors felt Counter({'A1@3+A7@1': 32})
+     odd scalars Counter({(3, 'A1@3+A7@1'): 32, (9, 'A1@3+A7@1'): 32})
+112:0 A1@1+A1@3+A1@3+A1@3+A2@1+A2@1+A2@1+A7@2 | factors (name, block, holds the weak force, holds colour) [('A2', 1, False, True), ('A2', 1, True, False)] | 36 V [15.0, -21.0, 6.0, 10.0, -5.0, -5.0, -4.0, 2.0, 2.0, -5.0, 4.0, 1.0, 8.0, 2.0, -10.0, 12.0, -6.0, -6.0, -2.0, 22.0, -20.0, 10.0, -14.0, 4.0, 20.0, -16.0, -4.0, 11.0, -7.0, -4.0, 8.0, -4.0, -4.0]
+    lock [(2, 'A7')] gravitini 0 tachyon None anomaly (1.9501067427540996e-13, 67.88225099390846, 0.08333333333333309)
+    k_Y 1.6667 net (colour, weak, 6Y, feels the lock) {(-3, 1, -2, False): 3, (1, 2, 3, False): 3, (-3, 1, 4, False): 3, (1, 1, -6, False): 3, (3, 2, -1, False): 3}
+    pairs without the lock {(1, 1, 0): 70.5, (3, 1, 2): 10.0, (3, 2, 5): 1.0, (1, 2, 3): 9.0, (3, 1, 4): 1.0, (1, 1, 6): 1.0, (3, 2, 1): 1.0} with it {(1, 1, 0): 49.0, (1, 1, 3): 16.0}
+    forces, miss, 1 / alpha, pairs at work: without the lock (1.866, 35.1, {(3, 1, 2): 1.2, (3, 2, 1): 1.0}) | all (1.866, 35.1, {(3, 1, 2): 1.2, (3, 2, 1): 1.0})
+     Q [((6, 0), 'A2@1+A2@1'), ((8, 0), 'A2@1+A2@1'), ((8, 0), 'A2@1+A2@1'), ((8, 0), 'A2@1+A2@1')]
+     ~Q [((6, 0), 'A2@1+A2@1')]
+     u [((0, 3), 'A2@1+A2@1'), ((0, 3), 'A2@1+A2@1'), ((0, 3), 'A2@1+A2@1'), ((6, 0), 'A2@1+A2@1')]
+     ~u [((6, 0), 'A2@1+A2@1')]
+     d [((0, 'lost'), 'A2@1+A2@1'), ((0, 2), 'A1@1+A2@1+A2@1'), ((0, 2), 'A1@1+A2@1+A2@1'), ((0, 2), 'A1@1+A2@1+A2@1'), ((0, 2), 'A1@1+A2@1+A2@1'), ((0, 2), 'A1@1+A2@1+A2@1'), ((0, 2), 'A1@1+A2@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1')]
+     ~d [((0, 'lost'), 'A2@1+A2@1'), ((6, 0), 'A2@1+A2@1'), ((6, 0), 'A2@1+A2@1'), ((6, 0), 'A2@1+A2@1'), ((8, 0), 'A2@1+A2@1'), ((8, 0), 'A2@1+A2@1'), ((8, 0), 'A2@1+A2@1'), ((10, 0), 'A2@1'), ((10, 0), 'A2@1'), ((10, 0), 'A2@1')]
+     L [((0, 1), 'A1@1+A2@1+A2@1'), ((0, 1), 'A1@1+A2@1+A2@1'), ((0, 1), 'A1@1+A2@1+A2@1'), ((0, 1), 'A1@1+A2@1+A2@1'), ((0, 1), 'A1@1+A2@1+A2@1'), ((0, 1), 'A1@1+A2@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1'), ((8, 0), 'A1@1+A2@1')]
+     ~L [((0, 3), 'A2@1+A2@1'), ((0, 3), 'A2@1+A2@1'), ((0, 3), 'A2@1+A2@1'), ((6, 0), 'A2@1+A2@1'), ((6, 0), 'A2@1+A2@1'), ((6, 0), 'A2@1+A2@1'), ((10, 0), 'A2@1'), ((10, 0), 'A2@1'), ((10, 0), 'A2@1')]
+     e [((0, 3), 'A2@1+A2@1'), ((0, 3), 'A2@1+A2@1'), ((0, 3), 'A2@1+A2@1'), ((6, 0), 'none')]
+     ~e [((6, 0), 'none')]
+     product Q (6, 0) A2@1+A2@1 u (0, 3) A2@1+A2@1 H 397 box 6 A2@1+A2@1
+     product Q (6, 0) A2@1+A2@1 u (0, 3) A2@1+A2@1 H 399 box 6 A2@1+A2@1
+     product Q (6, 0) A2@1+A2@1 u (0, 3) A2@1+A2@1 H 398 box 6 A2@1+A2@1
+     product Q (8, 0) A2@1+A2@1 u (6, 0) A2@1+A2@1 H 647 box 10 A2@1
+     product Q (8, 0) A2@1+A2@1 u (6, 0) A2@1+A2@1 H 659 box 10 A2@1
+     product Q (8, 0) A2@1+A2@1 u (6, 0) A2@1+A2@1 H 653 box 10 A2@1
+     half charges: hidden factors felt Counter({'A1@1+A7@2': 32})
+     odd scalars Counter({(3, 'A1@1+A7@2'): 32, (9, 'A1@1+A7@2'): 32})
+# draw 80 1 20
+    2520 U that close
+    132 U with six tens
+    2620 V with a place
+    913 three families
+    4 ('clean, lock', True)
+    868 ('tachyon in', 1)
+    40 ('tachyon in', 3)
+    1 ('tachyon in', 5)
+    4 ('tachyon in', None)
+    1 (('lock', "[(1, 'A1+A5')]"), ('right', False), ('SU(4)', False), ('left by D', 8), 'A1@1+A1@2+A1@3+A1@3+A1@3+A1@3+A1@4+A1@5+A2@2+A5@1', "{'Q': 2, 'u': 0, 'd': 7, 'L': 4, 'e': 0}", '[[(0, 1), (10, 0), (10, 0), (10, 0), (10, 0)], [(0, 2), (10, 0), (10, 0)], [(0, 2), (10, 0), (10, 0)]]', '[]')
+    1 (('lock', "[(1, 'A1+A1+D3')]"), ('right', True), ('SU(4)', True), ('left by D', 16), 'A1@1+A1@1+A1@2+A1@2+A2@3+D3@1+D3@2', "{'Q': 1, 'u': 0, 'd': 5, 'L': 3, 'e': 0}", "[[(0, 'lost'), (0, 2), (10, 0), (8, 0)], [(0, 1), (8, 0), (8, 0)], [(0, 1), (8, 0), (8, 0)]]", '[1, 1, 1, 1, 1]')
+    1 (('lock', "[(1, 'A1+A1+D3')]"), ('right', True), ('SU(4)', True), ('left by D', 16), 'A1@1+A1@1+A1@2+A1@2+A2@3+D3@1+D3@2', "{'Q': 1, 'u': 0, 'd': 5, 'L': 3, 'e': 0}", "[[(0, 'lost'), (0, 1), (8, 0), (8, 0)], [(0, 2), (10, 0), (8, 0)], [(0, 2), (10, 0), (8, 0)]]", '[1, 1, 1, 1, 1]')
+    1 (('lock', "[(1, 'A1+A1+D3')]"), ('right', True), ('SU(4)', True), ('left by D', 16), 'A1@1+A1@1+A1@2+A1@2+A2@3+D3@1+D3@2', "{'Q': 1, 'u': 0, 'd': 5, 'L': 3, 'e': 0}", "[[(0, 'lost'), (0, 1), (10, 0), (8, 0)], [(0, 2), (8, 0), (8, 0)], [(0, 2), (8, 0), (8, 0)]]", '[1, 1, 1, 1, 1]')
+    1 (('lock', "[(1, 'A1+A1+D3')]"), ('right', True), ('SU(4)', True), ('left by D', 16), 'A1@1+A1@1+A1@2+A1@2+A2@3+D3@1+D3@2', "{'Q': 1, 'u': 0, 'd': 5, 'L': 3, 'e': 0}", "[[(0, 'lost'), (0, 2), (8, 0), (8, 0)], [(0, 1), (10, 0), (8, 0)], [(0, 1), (10, 0), (8, 0)]]", '[1, 1, 1, 1, 1]')
+    1 (('lock', "[(3, 'A1+A5')]"), ('right', False), ('SU(4)', False), ('left by D', 8), 'A1@1+A1@1+A1@1+A1@1+A1@2+A1@3+A1@4+A1@5+A2@2+A5@3', "{'Q': 2, 'u': 0, 'd': 7, 'L': 4, 'e': 0}", '[[(0, 2), (10, 0), (10, 0), (10, 0), (10, 0)], [(0, 1), (10, 0), (10, 0)], [(0, 1), (10, 0), (10, 0)]]', '[]')

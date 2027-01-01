@@ -474,6 +474,18 @@ def fam(what, *a):
     dict(truth=F.truth, who=F.who, light=F.light, decay=F.decay, charge=F.charge, real=F.real, level=F.level, rule=F.rule)[what](*a)
 
 
+def sister(k):
+    """build_nu20 for string K; for 11(0) the one-loop scalar masses do not exist and count as none (they only enter its forces, not used here)"""
+    import builtins
+    import os
+    os.environ["D20"], keep = str(k), builtins.open
+    if int(k) == 11:
+        builtins.open = lambda a, *m, **w: io.BytesIO(pickle.dumps([])) if "masses_11" in str(a) else keep(a, *m, **w)
+    import build_nu20 as N
+    builtins.open = keep
+    return N
+
+
 def blur(A, R):
     return A * R.uniform(.5, 1.5, A.shape) * R.choice([-1, 1], A.shape)
 
@@ -504,7 +516,7 @@ def seesaw(P, y, M, ep, W, seeds):
 
 def nu(key, x, MR, higgs, S="0", seeds="5"):
     """condition (g) at a point of 10(0): heaviest light neutrinos for the given Higgs fields (327+0.01*246: a mixture), with the neutral matrix of build_nu20"""
-    import build_nu20 as N
+    N = sister(F.KEYS[key][0])
     from scipy.optimize import linear_sum_assignment
     P = N.Point(f"local/nolock/{F.KEYS[key][3]}")
     W = [{int(z.split("*")[-1]): float(z.split("*")[0]) if "*" in z else 1. for z in h.split("+")} for h in higgs.split(",")]

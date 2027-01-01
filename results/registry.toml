@@ -103734,7 +103734,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R18230"]
 claim_issue = 606
-assumptions = ["20 contents of the 94; equal phases on the roots counted as equal", "no superpartners, tree level and one loop, no string thresholds", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: hand doors, hand forces; not run: scan, exam, every, bound, close, robust", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-readafter): our list of places asks colour and weak in one block with k_Y = 5/3; it is NOT all: 13:3 has others with k_Y = 8/3, 11/3 and 14/3", "20 contents of the 94; equal phases on the roots counted as equal", "no superpartners, tree level and one loop, no string thresholds", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: hand doors, hand forces; not run: scan, exam, every, bound, close, robust", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-nolock.md", "agents/opus-5.5-high/scripts/build_nolock.py", "agents/opus-5.5-high/scripts/build_nolock_hand.py", "agents/opus-5.5-high/data/build_nolock.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -103808,7 +103808,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R18236"]
 claim_issue = 606
-assumptions = ["2027-01-01: the D shift is now computed: with the neutral fields free, three (4,2,1) of D20 stay negative (R18334)", "NOT SAFE: of seven (4,2,1), which carry colour, two are negative and two compatible with zero; at least three find no partner at any point; the D shift that would cure them is not computed", "the loop pushes the chosen scalars off: 8 of the 42 are favoured; Higgs tuned to one part in 1e29", "one loop, at the point with no scalar on for masses and energy; the dilaton is not at rest", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: energy 10 0, same for 8:0 to 11:0 and 10:19, test 10 0; not run: masses, fine, color, long, clean, close", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: 85 multiplets of 10:0 with n = 8; the ten that decide were moved one setting at a time (report build-loop20), the other 75 not; the error falls as 1/n^2 and is NOT recomputed here", "2027-01-01: the D shift is now computed: with the neutral fields free, three (4,2,1) of D20 stay negative (R18334)", "NOT SAFE: of seven (4,2,1), which carry colour, two are negative and two compatible with zero; at least three find no partner at any point; the D shift that would cure them is not computed", "the loop pushes the chosen scalars off: 8 of the 42 are favoured; Higgs tuned to one part in 1e29", "one loop, at the point with no scalar on for masses and energy; the dilaton is not at rest", "no measured number is reproduced; no vacuum solved", "in integration 117 run again, same output as stored: energy 10 0, same for 8:0 to 11:0 and 10:19, test 10 0; not run: masses, fine, color, long, clean, close", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18192_r18279_integration_117", "agents/opus-5.5-high/reports/build-loop20.md", "agents/opus-5.5-high/scripts/build_loop20.py", "agents/opus-5.5-high/scripts/build_loop20_forces.py", "agents/opus-5.5-high/data/build_loop20.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -104362,7 +104362,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18284", "R18334"]
 claim_issue = 606
-assumptions = ["ANSWERED 2027-01-01 (build-phi4, R18340): with the 30 fields on it goes to +0.006 and with the six to +0.037: cured; the danger for colour moves to field 446, at -0.027", "DANGER: if nothing else pushes it, colour breaks; its mass with the 30 fields on is not computed and decides N30", "only rules of order three; numbers of order one drawn at random; the same x for all fields; factor 0.0023 for one loop is an estimate; no string thresholds", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 118 run again: the rule at N30 (nine neutrals left over) and its zero of D and F, same result; its neutrinos at x = 0.8 with two draws, 0.04 to 0.07 and 0.001 to 0.003 eV, same size; the count, the forces and the masses NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "ANSWERED 2027-01-01 (build-phi4, R18340): with the 30 fields on it goes to +0.006 and with the six to +0.037: cured; the danger for colour moves to field 446, at -0.027", "DANGER: if nothing else pushes it, colour breaks; its mass with the 30 fields on is not computed and decides N30", "only rules of order three; numbers of order one drawn at random; the same x for all fields; factor 0.0023 for one loop is an estimate; no string thresholds", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 118 run again: the rule at N30 (nine neutrals left over) and its zero of D and F, same result; its neutrinos at x = 0.8 with two draws, 0.04 to 0.07 and 0.001 to 0.003 eV, same size; the count, the forces and the masses NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18226_r18354_integration_118", "agents/opus-5.5-high/reports/build-nine.md", "agents/opus-5.5-high/scripts/build_nine.py", "agents/opus-5.5-high/scripts/build_nine_points.py", "agents/opus-5.5-high/data/build_nine.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -104674,7 +104674,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18289", "R18284"]
 claim_issue = 606
-assumptions = ["with only the six fields on, +0.037 and -0.028; 446 has no partner at tree level: colour stays OPEN, now because of 446 and 617", "one loop at the empty point plus the D and F shift that it causes", "zeros of D and F found by short local searches, double precision", "tree level and one loop; the formula of the fourth order is at the edge of its validity at the brake (heaviest mass 0.66 M_s)", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 119 run again: stop and cross (same numbers as stored) and coloured at the zero of N30 (another weight of the small sizes: 99 at +0.005, 446 at -0.027, same signs)", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: the one-loop part with n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "with only the six fields on, +0.037 and -0.028; 446 has no partner at tree level: colour stays OPEN, now because of 446 and 617", "one loop at the empty point plus the D and F shift that it causes", "zeros of D and F found by short local searches, double precision", "tree level and one loop; the formula of the fourth order is at the edge of its validity at the brake (heaviest mass 0.66 M_s)", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 119 run again: stop and cross (same numbers as stored) and coloured at the zero of N30 (another weight of the small sizes: 99 at +0.005, 446 at -0.027, same signs)", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18335_r18419_integration_119", "agents/opus-5.5-high/reports/build-phi4.md", "agents/opus-5.5-high/scripts/build_phi4.py", "agents/opus-5.5-high/data/build_phi4.txt", "agents/opus-5.5-high/data/build_phi4_point.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -104686,7 +104686,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18340"]
 claim_issue = 606
-assumptions = ["the sum of charges is symbolic, the masses are numerical: entered with the lower label", "N30 escapes because 477 gets a mass with four fields; with only the six on it does not", "zeros of D and F found by short local searches, double precision", "tree level and one loop; the formula of the fourth order is at the edge of its validity at the brake (heaviest mass 0.66 M_s)", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 119 run again: stop and cross (same numbers as stored) and coloured at the zero of N30 (another weight of the small sizes: 99 at +0.005, 446 at -0.027, same signs)", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "the sum of charges is symbolic, the masses are numerical: entered with the lower label", "N30 escapes because 477 gets a mass with four fields; with only the six on it does not", "zeros of D and F found by short local searches, double precision", "tree level and one loop; the formula of the fourth order is at the edge of its validity at the brake (heaviest mass 0.66 M_s)", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 119 run again: stop and cross (same numbers as stored) and coloured at the zero of N30 (another weight of the small sizes: 99 at +0.005, 446 at -0.027, same signs)", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18335_r18419_integration_119", "agents/opus-5.5-high/reports/build-phi4.md", "agents/opus-5.5-high/scripts/build_phi4.py", "agents/opus-5.5-high/data/build_phi4.txt", "agents/opus-5.5-high/data/build_phi4_point.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -105058,7 +105058,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18397", "R18284"]
 claim_issue = 606
-assumptions = ["ten: the six, 568 and 656, and 47 and 608 with little; a wall at phi^2 = 0.3 stands for the brakes; three forces too many are left", "masses of one loop at the empty point, from build-loop20; g^2 = 0.37 taken from D20, CHOSEN", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 119 run again: numbers, content, push, lift and slope for 9:0, same output as stored", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "ten: the six, 568 and 656, and 47 and 608 with little; a wall at phi^2 = 0.3 stands for the brakes; three forces too many are left", "masses of one loop at the empty point, from build-loop20; g^2 = 0.37 taken from D20, CHOSEN", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 119 run again: numbers, content, push, lift and slope for 9:0, same output as stored", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18335_r18419_integration_119", "agents/opus-5.5-high/reports/build-hold.md", "agents/opus-5.5-high/scripts/build_hold.py", "agents/opus-5.5-high/data/build_hold.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -105190,7 +105190,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18236", "R18396"]
 claim_issue = 606
-assumptions = ["2027-01-01 (integration 123, build-thirteen, build-exact73): errors against exact masses: 0.012 rms and 0.050 at most in 13:3, 0.0085 and 0.039 in string 73 (R18627, R18616): no longer used to decide small differences", "2027-01-01 (integration 122, build-whofirst, build-onetest): the rule missed the lowest neutral fields of 10:19 by 0.025, more than the typical error given here; in string 11 of one operation the largest error in nine masses is 0.004 (R18521)", "2027-01-01 (integration 121, build-base, build-eleven): in two strings outside the exam the rule gets 71 signs of 81 in 10:19 (14 of 17 with colour) and 66 of 83 in 9:20 (7 of 7), the latter against 59 for 'always positive'; it missed the one negative Higgs of 9:20", "always 'positive' gets 217; with colour 68 of 74 against 50", "EXAM FIXED BEFOREHAND on 9:0 and 10:0: signs 92 and 86 per cent, passed; cosine asked 0.95, 9:0 has 0.957 and 10:0 0.948: NOT passed whole", "11:0 (71 of 79) and S2 (75 of 90) computed afterwards", "typical error 0.013 to 0.018 g^2 M_s^2: below that it does not decide; no fitted number; all couplings taken equal to g", "the force entry between two division scalars was replaced by the D-term value during the work: four multiplets of 9:0", "one loop at the empty point, or fourth order at tree level; F = 0 checked only with products of three", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 120 run again for 11:0, same numbers as stored: the rule against the exact masses, the flat directions and the steepest one; the exact masses were read, NOT integrated again; the other 20 strings NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe, build-readafter): in 1:0 it misses by 5.8 on average with spread 7.9 units and 18.9 at worst (R18665), and it puts the most negative singlets too high by 0.036 to 0.050 (R18647)", "2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: the 353 exact masses it was judged against were done with n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "2027-01-01 (integration 123, build-thirteen, build-exact73): errors against exact masses: 0.012 rms and 0.050 at most in 13:3, 0.0085 and 0.039 in string 73 (R18627, R18616): no longer used to decide small differences", "2027-01-01 (integration 122, build-whofirst, build-onetest): the rule missed the lowest neutral fields of 10:19 by 0.025, more than the typical error given here; in string 11 of one operation the largest error in nine masses is 0.004 (R18521)", "2027-01-01 (integration 121, build-base, build-eleven): in two strings outside the exam the rule gets 71 signs of 81 in 10:19 (14 of 17 with colour) and 66 of 83 in 9:20 (7 of 7), the latter against 59 for 'always positive'; it missed the one negative Higgs of 9:20", "always 'positive' gets 217; with colour 68 of 74 against 50", "EXAM FIXED BEFOREHAND on 9:0 and 10:0: signs 92 and 86 per cent, passed; cosine asked 0.95, 9:0 has 0.957 and 10:0 0.948: NOT passed whole", "11:0 (71 of 79) and S2 (75 of 90) computed afterwards", "typical error 0.013 to 0.018 g^2 M_s^2: below that it does not decide; no fitted number; all couplings taken equal to g", "the force entry between two division scalars was replaced by the D-term value during the work: four multiplets of 9:0", "one loop at the empty point, or fourth order at tree level; F = 0 checked only with products of three", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 120 run again for 11:0, same numbers as stored: the rule against the exact masses, the flat directions and the steepest one; the exact masses were read, NOT integrated again; the other 20 strings NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18342_r18450_integration_120", "agents/opus-5.5-high/reports/build-choose.md", "agents/opus-5.5-high/scripts/build_choose.py", "agents/opus-5.5-high/scripts/build_loop20.py", "agents/opus-5.5-high/data/build_choose.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -105250,7 +105250,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18345", "R18342"]
 claim_issue = 606
-assumptions = ["S1 and S2 SET ASIDE: electric charge would break; in S1 only five charged fields and two neutral ones were computed", "by the counting rule the steepest direction carries electric charge in twelve of the thirteen flipped strings (heuristic)", "one loop at the empty point, or fourth order at tree level; F = 0 checked only with products of three", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 120 run again for 11:0, same numbers as stored: the rule against the exact masses, the flat directions and the steepest one; the exact masses were read, NOT integrated again; the other 20 strings NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "S1 and S2 SET ASIDE: electric charge would break; in S1 only five charged fields and two neutral ones were computed", "by the counting rule the steepest direction carries electric charge in twelve of the thirteen flipped strings (heuristic)", "one loop at the empty point, or fourth order at tree level; F = 0 checked only with products of three", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 120 run again for 11:0, same numbers as stored: the rule against the exact masses, the flat directions and the steepest one; the exact masses were read, NOT integrated again; the other 20 strings NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18342_r18450_integration_120", "agents/opus-5.5-high/reports/build-choose.md", "agents/opus-5.5-high/scripts/build_choose.py", "agents/opus-5.5-high/scripts/build_loop20.py", "agents/opus-5.5-high/data/build_choose.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -105274,7 +105274,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18348"]
 claim_issue = 606
-assumptions = ["2027-01-01 (integration 121, R18451, R18454): half of the (6,1,1) has no partner with the five at any order, the other half only at order 8; the 'no charge veto' left out the (4,1,2): with them there IS one, their charges sum to zero with negative sum of masses squared", "-0.032 at the empty point; no partner through a product of three; longer products not looked at", "part of the remains are eaten by the broken forces, not separated", "all four Higgs negative, -0.006 to -0.019; V = -0.025 M_s^4", "no charge veto: a D term could cure them, the one of this first step does not", "one loop at the empty point, or fourth order at tree level; F = 0 checked only with products of three", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 120 run again for 11:0, same numbers as stored: the rule against the exact masses, the flat directions and the steepest one; the exact masses were read, NOT integrated again; the other 20 strings NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "2027-01-01 (integration 121, R18451, R18454): half of the (6,1,1) has no partner with the five at any order, the other half only at order 8; the 'no charge veto' left out the (4,1,2): with them there IS one, their charges sum to zero with negative sum of masses squared", "-0.032 at the empty point; no partner through a product of three; longer products not looked at", "part of the remains are eaten by the broken forces, not separated", "all four Higgs negative, -0.006 to -0.019; V = -0.025 M_s^4", "no charge veto: a D term could cure them, the one of this first step does not", "one loop at the empty point, or fourth order at tree level; F = 0 checked only with products of three", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 120 run again for 11:0, same numbers as stored: the rule against the exact masses, the flat directions and the steepest one; the exact masses were read, NOT integrated again; the other 20 strings NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18342_r18450_integration_120", "agents/opus-5.5-high/reports/build-choose.md", "agents/opus-5.5-high/scripts/build_choose.py", "agents/opus-5.5-high/scripts/build_loop20.py", "agents/opus-5.5-high/data/build_choose.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -105382,7 +105382,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18403", "R18236"]
 claim_issue = 606
-assumptions = ["14 of 25,835 and 15 of 17,902 branches not closed; points where two products cancel are not in the list", "the six fields of R18397 are therefore not the first: the steepest set of 9:0 pushes 17 times more", "fourth order in the fields, tree level, one-loop masses of the empty point; 'without limit' means as far as the formula holds (phi^2 well under 1.8 M_s^2); the bottom is NOT computed", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 120 run again, same output as stored: charges left (left), pairs of 9:0 (rule 9) and the masses along the six (first); the lists, the brakes, the fourth-order minima and the fall NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: means of masses with n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "14 of 25,835 and 15 of 17,902 branches not closed; points where two products cancel are not in the list", "the six fields of R18397 are therefore not the first: the steepest set of 9:0 pushes 17 times more", "fourth order in the fields, tree level, one-loop masses of the empty point; 'without limit' means as far as the formula holds (phi^2 well under 1.8 M_s^2); the bottom is NOT computed", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 120 run again, same output as stored: charges left (left), pairs of 9:0 (rule 9) and the masses along the six (first); the lists, the brakes, the fourth-order minima and the fall NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18342_r18450_integration_120", "agents/opus-5.5-high/reports/build-own.md", "agents/opus-5.5-high/scripts/build_own.py", "agents/opus-5.5-high/scripts/build_own_control.py", "agents/opus-5.5-high/data/build_own.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -105970,7 +105970,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18345", "R18342"]
 claim_issue = 606
-assumptions = ["CORRECTS R18348, which looked at neutral fields only: -0.028", "11:0 CLOSED as its own vacuum; it stays only as a chosen point", "the product of the three is forbidden by the right-side charges up to order 12", "the steepest from the empty point: another minimum far away is not excluded", "one-loop masses of the empty point, not computed again with fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same output as stored: who falls first in 9:20 and 11:0, from the stored exact masses; the masses, the descents and the partners NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "CORRECTS R18348, which looked at neutral fields only: -0.028", "11:0 CLOSED as its own vacuum; it stays only as a chosen point", "the product of the three is forbidden by the right-side charges up to order 12", "the steepest from the empty point: another minimum far away is not excluded", "one-loop masses of the empty point, not computed again with fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same output as stored: who falls first in 9:20 and 11:0, from the stored exact masses; the masses, the descents and the partners NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18382_r18488_integration_121", "agents/opus-5.5-high/reports/build-eleven.md", "agents/opus-5.5-high/scripts/build_eleven.py", "agents/opus-5.5-high/scripts/build_choose.py", "agents/opus-5.5-high/data/build_eleven.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106042,7 +106042,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18429"]
 claim_issue = 606
-assumptions = ["2027-01-01 (integration 122, build-whofirst): forces now computed, 0.0 with chosen masses and 5.3 or more with heavy pairs (R18475); 9:20 OPEN -> SET ASIDE as base: its breakers do not turn on (R18474)", "9:20 OPEN; V = +0.0169 M_s^4", "its steepest direction is six neutral fields, mean -0.029", "against: the right-handed breakers are positive, +0.022 and +0.037; a half-charge multiplet tied to a hidden SU(4) at -0.023; forces NOT computed", "going down, colour is clearly safe only to sum phi^2 = 0.05 M_s^2, and the weak force breaks at 0.43; with the small Higgs held off by the cap put by hand", "one-loop masses of the empty point, not computed again with fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same output as stored: who falls first in 9:20 and 11:0, from the stored exact masses; the masses, the descents and the partners NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: 83 multiplets of 9:20 with n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "2027-01-01 (integration 122, build-whofirst): forces now computed, 0.0 with chosen masses and 5.3 or more with heavy pairs (R18475); 9:20 OPEN -> SET ASIDE as base: its breakers do not turn on (R18474)", "9:20 OPEN; V = +0.0169 M_s^4", "its steepest direction is six neutral fields, mean -0.029", "against: the right-handed breakers are positive, +0.022 and +0.037; a half-charge multiplet tied to a hidden SU(4) at -0.023; forces NOT computed", "going down, colour is clearly safe only to sum phi^2 = 0.05 M_s^2, and the weak force breaks at 0.43; with the small Higgs held off by the cap put by hand", "one-loop masses of the empty point, not computed again with fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same output as stored: who falls first in 9:20 and 11:0, from the stored exact masses; the masses, the descents and the partners NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18382_r18488_integration_121", "agents/opus-5.5-high/reports/build-eleven.md", "agents/opus-5.5-high/scripts/build_eleven.py", "agents/opus-5.5-high/scripts/build_choose.py", "agents/opus-5.5-high/data/build_eleven.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106126,7 +106126,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18463", "R18260"]
 claim_issue = 606
-assumptions = ["28 of SU(8) at +0.039", "81 multiplets, 30 minutes of integrals", "one-loop masses of the empty point, not computed again with fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same numbers as stored: the two orientations (symbolic), what falls first in 10:19 and the cost of the 28, the orders of the masses of its eights, and the sextets for 9:0 and 9:18; the exact masses, the descent, the forces and the other contents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: 81 multiplets of 10:19 with n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "28 of SU(8) at +0.039", "81 multiplets, 30 minutes of integrals", "one-loop masses of the empty point, not computed again with fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same numbers as stored: the two orientations (symbolic), what falls first in 10:19 and the cost of the 28, the orders of the masses of its eights, and the sextets for 9:0 and 9:18; the exact masses, the descent, the forces and the other contents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18382_r18488_integration_121", "agents/opus-5.5-high/reports/build-base.md", "agents/opus-5.5-high/scripts/build_base.py", "agents/opus-5.5-high/data/build_base.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106138,7 +106138,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18484"]
 claim_issue = 606
-assumptions = ["no brake known; they give no mass to our fermions at first order and do not change what follows", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same numbers as stored: the two orientations (symbolic), what falls first in 10:19 and the cost of the 28, the orders of the masses of its eights, and the sextets for 9:0 and 9:18; the exact masses, the descent, the forces and the other contents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "no brake known; they give no mass to our fermions at first order and do not change what follows", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same numbers as stored: the two orientations (symbolic), what falls first in 10:19 and the cost of the 28, the orders of the masses of its eights, and the sextets for 9:0 and 9:18; the exact masses, the descent, the forces and the other contents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18382_r18488_integration_121", "agents/opus-5.5-high/reports/build-base.md", "agents/opus-5.5-high/scripts/build_base.py", "agents/opus-5.5-high/data/build_base.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106150,7 +106150,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18484", "R18480"]
 claim_issue = 606
-assumptions = ["10:19 SET ASIDE as base, kept as a test bench", "cap in sum phi^2 put by hand, 0.02 and 0.2, the same orientation in both; at 0.02 with every field free only the weak force breaks", "the steps found one by one were too optimistic: F terms cancel; the full energy is used", "tree level at fourth order, neutral fields and one division scalar at a time", "one-loop masses of the empty point, not computed again with fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same numbers as stored: the two orientations (symbolic), what falls first in 10:19 and the cost of the 28, the orders of the masses of its eights, and the sextets for 9:0 and 9:18; the exact masses, the descent, the forces and the other contents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: descent with masses of n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "10:19 SET ASIDE as base, kept as a test bench", "cap in sum phi^2 put by hand, 0.02 and 0.2, the same orientation in both; at 0.02 with every field free only the weak force breaks", "the steps found one by one were too optimistic: F terms cancel; the full energy is used", "tree level at fourth order, neutral fields and one division scalar at a time", "one-loop masses of the empty point, not computed again with fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 121 run again, same numbers as stored: the two orientations (symbolic), what falls first in 10:19 and the cost of the 28, the orders of the masses of its eights, and the sextets for 9:0 and 9:18; the exact masses, the descent, the forces and the other contents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18382_r18488_integration_121", "agents/opus-5.5-high/reports/build-base.md", "agents/opus-5.5-high/scripts/build_base.py", "agents/opus-5.5-high/data/build_base.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106443,7 +106443,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18437", "R18342"]
 claim_issue = 606
-assumptions = ["2027-01-01 (integration 123, build-thirteen): search cut at 300 steps: 'neutral fields first' of 17:20 is TO BE REDONE with the closed version", "17:20 OPEN, the best of the nine by energy; the margin 0.012 is below the error 0.025 seen in 10:19 (R18470)", "forces 0.0 with chosen masses but at 1/alpha = 5.8, strong coupling", "orders in y and x, no coefficients; products between halves by left charges only; one light Higgs assumed", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the hand of the Higgs in 17:20 and 3:1; the matrices, the other strings and the masses NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): who goes first redone with the closed programme and the rule: neutral -0.017, with charge -0.011 g^2 M_s^2, inside the error of the rule: UNDECIDED; 17:20 stays OPEN", "2027-01-01 (integration 123, build-thirteen): search cut at 300 steps: 'neutral fields first' of 17:20 is TO BE REDONE with the closed version", "17:20 OPEN, the best of the nine by energy; the margin 0.012 is below the error 0.025 seen in 10:19 (R18470)", "forces 0.0 with chosen masses but at 1/alpha = 5.8, strong coupling", "orders in y and x, no coefficients; products between halves by left charges only; one light Higgs assumed", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the hand of the Higgs in 17:20 and 3:1; the matrices, the other strings and the masses NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18435_r18590_integration_122", "agents/opus-5.5-high/reports/build-onehalf.md", "agents/opus-5.5-high/scripts/build_onehalf.py", "agents/opus-5.5-high/data/build_onehalf.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106467,7 +106467,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18457", "R18484", "R18342"]
 claim_issue = 606
-assumptions = ["2027-01-01 (integration 123, build-thirteen): the search of who goes first was cut at 300 steps and missed the winner in 13:3; 'neutral fields first' of 9:20 and the others is TO BE REDONE with the closed version", "the order of 9:18 and 8:20, and that of 15:1 between a division neutral and the Higgs, is NOT decided: the rule missed the neutrals of 10:19 by 0.025, more than said before", "searches cut at 300 branches in several rows", "one-loop masses at the empty point; exact in 9:20 and 10:19, by the counting rule in 9:18, 8:20 and 15:1", "D = F = 0 asked field by field", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the breaker of 10:19; the exact masses, the tables of groups, the descents and the forces NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): in this reading 9:20 does not have its lock in SU(8)", "2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 only in 9:20 and 10:19; the error falls as 1/n^2 and is NOT recomputed here", "2027-01-01 (integration 123, build-thirteen): the search of who goes first was cut at 300 steps and missed the winner in 13:3; 'neutral fields first' of 9:20 and the others is TO BE REDONE with the closed version", "the order of 9:18 and 8:20, and that of 15:1 between a division neutral and the Higgs, is NOT decided: the rule missed the neutrals of 10:19 by 0.025, more than said before", "searches cut at 300 branches in several rows", "one-loop masses at the empty point; exact in 9:20 and 10:19, by the counting rule in 9:18, 8:20 and 15:1", "D = F = 0 asked field by field", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the breaker of 10:19; the exact masses, the tables of groups, the descents and the forces NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18435_r18590_integration_122", "agents/opus-5.5-high/reports/build-whofirst.md", "agents/opus-5.5-high/scripts/build_whofirst.py", "agents/opus-5.5-high/data/build_whofirst.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106515,7 +106515,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18470"]
 claim_issue = 606
-assumptions = ["cap put by hand; build-eleven called colour clearly safe only to 0.05: both hold, one is what the descent does and the other a bound", "9:20 SET ASIDE as base", "one-loop masses at the empty point; exact in 9:20 and 10:19, by the counting rule in 9:18, 8:20 and 15:1", "D = F = 0 asked field by field", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the breaker of 10:19; the exact masses, the tables of groups, the descents and the forces NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 only; the error falls as 1/n^2 and is NOT recomputed here", "cap put by hand; build-eleven called colour clearly safe only to 0.05: both hold, one is what the descent does and the other a bound", "9:20 SET ASIDE as base", "one-loop masses at the empty point; exact in 9:20 and 10:19, by the counting rule in 9:18, 8:20 and 15:1", "D = F = 0 asked field by field", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the breaker of 10:19; the exact masses, the tables of groups, the descents and the forces NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18435_r18590_integration_122", "agents/opus-5.5-high/reports/build-whofirst.md", "agents/opus-5.5-high/scripts/build_whofirst.py", "agents/opus-5.5-high/data/build_whofirst.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106587,7 +106587,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18502"]
 claim_issue = 606
-assumptions = ["reduced by counts of phases: bounded, not a full list", "TWO COUNTS, both right: 132 contents, 147 different spectra (build-onetest)", "three families are not rare there: 23 per cent of random V; the tachyon is the hard filter", "tree level; turn (7,1,2)/6; colour and weak in one block at level one; k = 6 V.x CHOSEN", "F = 0 not looked at; the whole class falls at tree level (R18477): SET ASIDE, lifetime not computed", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the law in the 1210 states of string 38; V.x = 1/2 checked in the 450 stored strings; the counts and the other states NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-readafter): the places counted have k_Y = 5/3; string 12 has others with 7/3 and 11/3", "reduced by counts of phases: bounded, not a full list", "TWO COUNTS, both right: 132 contents, 147 different spectra (build-onetest)", "three families are not rare there: 23 per cent of random V; the tachyon is the hard filter", "tree level; turn (7,1,2)/6; colour and weak in one block at level one; k = 6 V.x CHOSEN", "F = 0 not looked at; the whole class falls at tree level (R18477): SET ASIDE, lifetime not computed", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the law in the 1210 states of string 38; V.x = 1/2 checked in the 450 stored strings; the counts and the other states NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18435_r18590_integration_122", "agents/opus-5.5-high/reports/build-oneturn.md", "agents/opus-5.5-high/scripts/build_oneturn.py", "agents/opus-5.5-high/scripts/build_onebest.py", "agents/opus-5.5-high/data/build_oneturn.txt", "agents/opus-5.5-high/data/build_oneturn_strings.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106743,7 +106743,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18515"]
 claim_issue = 606
-assumptions = ["bounded: 394,248 shifts, one for each count of phases", "Q + colour/3 = box/2 in their 149,256 massless states", "none leaves only SU(3) x SU(2) as it stands; in 65 of 186 places D = 0 does", "only 73 and 112 tested for the fall (R18522, R18523): the other 113 OPEN", "tree level; colour and weak in one block at level one; shifts reduced by counts of phases; second lattice only sampled", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the unturned box by k, and the 72 turns; the counts of shifts, the exam and the forces NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-readafter, build-noswap): the places counted have k_Y = 5/3; 112 has others with 8/3. Today string 70 goes ahead of 73 (R18634), and the 35 places without right-handed force are closed at the origin (R18601)", "bounded: 394,248 shifts, one for each count of phases", "Q + colour/3 = box/2 in their 149,256 massless states", "none leaves only SU(3) x SU(2) as it stands; in 65 of 186 places D = 0 does", "only 73 and 112 tested for the fall (R18522, R18523): the other 113 OPEN", "tree level; colour and weak in one block at level one; shifts reduced by counts of phases; second lattice only sampled", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same output as stored: the unturned box by k, and the 72 turns; the counts of shifts, the exam and the forces NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18435_r18590_integration_122", "agents/opus-5.5-high/reports/build-threeplanes.md", "agents/opus-5.5-high/scripts/build_threeplanes.py", "agents/opus-5.5-high/scripts/build_twelve.py", "agents/opus-5.5-high/data/build_threeplanes.txt", "agents/opus-5.5-high/data/build_twelve_strings.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106852,7 +106852,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18342"]
 claim_issue = 606
-assumptions = ["2027-01-01 (integration 123, build-exact73): now measured in order twelve: 0.0085 rms, 0.039 at worst (R18616)", "string 11; NOT measured in order twelve; in 10:19 the error reached 0.025 (R18470)", "tree level at fourth order, neutral fields and one odd-box scalar at a time; sixth order NOT computed", "a fall says that there is a region of lower energy far away; HOW LONG the vacuum would live is being computed (build-lifetime), so set aside is not discarded", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same values as stored: the list of the 147, and the falls, couplings and closed bounds of 73 and 112; the falls of the 147, who turns on first, the exact masses and the one-loop energies NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: nine masses with n = 8 only, and the program prints a 'pole' of 60 in five of them; the error falls as 1/n^2 and is NOT recomputed here", "2027-01-01 (integration 123, build-exact73): now measured in order twelve: 0.0085 rms, 0.039 at worst (R18616)", "string 11; NOT measured in order twelve; in 10:19 the error reached 0.025 (R18470)", "tree level at fourth order, neutral fields and one odd-box scalar at a time; sixth order NOT computed", "a fall says that there is a region of lower energy far away; HOW LONG the vacuum would live is being computed (build-lifetime), so set aside is not discarded", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same values as stored: the list of the 147, and the falls, couplings and closed bounds of 73 and 112; the falls of the 147, who turns on first, the exact masses and the one-loop energies NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18435_r18590_integration_122", "agents/opus-5.5-high/reports/build-onetest.md", "agents/opus-5.5-high/scripts/build_onetest.py", "agents/opus-5.5-high/scripts/build_onetest12.py", "agents/opus-5.5-high/data/build_onetest.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -106872,7 +106872,9 @@ id = "R18523"
 title = "String 112 falls too, and turns on fields with electric charge first"
 owner = "opus-5.5-high"
 status = "numerical"
-state = "active"
+state = "superseded"
+reason = "Its second half fails: with six exact masses the lowest group of 112 is a pair with colour and weak force, -0.018, and the electric pair rises from -0.034 (rule) to -0.015 (R18641). That 112 has a far region of lower energy stands, with every brake (R18526 to R18528 study it in 73)."
+superseded_by = "R18641"
 date = "2027-01-01"
 depends_on = ["R18517", "R18344", "R18342"]
 claim_issue = 606
@@ -106888,7 +106890,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18522", "R18342"]
 claim_issue = 606
-assumptions = ["2027-01-01 (integration 123, build-exact73): with exact masses -0.038 found with colour and -0.035 without, undecided; the neutral fields stay behind (R18617, R18618)", "-0.0311 against a closed bound of -0.0113 for the neutral fields; sign rule, error not measured in order twelve", "Higgs alone against Higgs with colour NOT decided", "tree level at fourth order, neutral fields and one odd-box scalar at a time; sixth order NOT computed", "a fall says that there is a region of lower energy far away; HOW LONG the vacuum would live is being computed (build-lifetime), so set aside is not discarded", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same values as stored: the list of the 147, and the falls, couplings and closed bounds of 73 and 112; the falls of the 147, who turns on first, the exact masses and the one-loop energies NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-readafter): confirmed with exact masses: the first group of 73 is at -0.0379 and breaks both SU(3) (R18642)", "2027-01-01 (integration 123, build-exact73): with exact masses -0.038 found with colour and -0.035 without, undecided; the neutral fields stay behind (R18617, R18618)", "-0.0311 against a closed bound of -0.0113 for the neutral fields; sign rule, error not measured in order twelve", "Higgs alone against Higgs with colour NOT decided", "tree level at fourth order, neutral fields and one odd-box scalar at a time; sixth order NOT computed", "a fall says that there is a region of lower energy far away; HOW LONG the vacuum would live is being computed (build-lifetime), so set aside is not discarded", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 122 run again, same values as stored: the list of the 147, and the falls, couplings and closed bounds of 73 and 112; the falls of the 147, who turns on first, the exact masses and the one-loop energies NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18435_r18590_integration_122", "agents/opus-5.5-high/reports/build-onetest.md", "agents/opus-5.5-high/scripts/build_onetest.py", "agents/opus-5.5-high/scripts/build_onetest12.py", "agents/opus-5.5-high/data/build_onetest.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107524,7 +107526,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18613"]
 claim_issue = 606
-assumptions = ["THE ORIGIN OF 73 IS OUT AS A VACUUM; away from it a CHOSEN field can tell colour from weak: open", "a mirror scalar, not the twin fermion of R18561", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-noswap): the tie with the mirror does NOT exclude the origin of 73 by itself, it only changes names (R18671); the verdict stands by R18617", "THE ORIGIN OF 73 IS OUT AS A VACUUM; away from it a CHOSEN field can tell colour from weak: open", "a mirror scalar, not the twin fermion of R18561", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-exact73.md", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_exact73.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107536,7 +107538,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18613"]
 claim_issue = 606
-assumptions = ["errors 0.001, 0.001 and 0.0005; the coarse grid of the full list is off by up to 0.002", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-noswap): GRID: 676 masses on the 6 x 12 grid with cut-off 2.8, off by up to 0.002; the quoted ones on finer grids; field 320 has 'pole' 10, GRID NOT CHECKED for it, not repeated", "errors 0.001, 0.001 and 0.0005; the coarse grid of the full list is off by up to 0.002", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-exact73.md", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_exact73.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107548,7 +107550,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18615", "R18342"]
 claim_issue = 606
-assumptions = ["the rule does not decide differences of 0.01 there", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-noswap): GRID: from the 6 x 12 list; field 320 has 'pole' 10 and is not repeated", "the rule does not decide differences of 0.01 there", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-exact73.md", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_exact73.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107560,7 +107562,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18615"]
 claim_issue = 606
-assumptions = ["F = 0 only with products of three", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-noswap): GRID: from the 6 x 12 list, field 320 not repeated; THIS is why the origin of 73 is out: the first group breaks the weak force and the neutral fields go behind (R18671)", "F = 0 only with products of three", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-exact73.md", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_exact73.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107572,7 +107574,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18615"]
 claim_issue = 606
-assumptions = ["the difference 0.0025 is the size of the error; and the mirror with colour alone ties exactly", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-noswap): GRID: from the 6 x 12 list, field 320 not repeated; the free group is now found at -0.0379 and breaks both SU(3) (R18642)", "the difference 0.0025 is the size of the error; and the mirror with colour alone ties exactly", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-exact73.md", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_exact73.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107608,7 +107610,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18620"]
 claim_issue = 606
-assumptions = ["a SEARCH with 24 to 60 starts, not a certificate; the same search finds the falls of 73, 112 and 1:8", "4:1 OPEN: nothing with colour, weak or charge is negative by the rule, but nothing known breaks its SU(6); 6:1 OPEN WITH WARNING: colour perhaps first; 11:6 and 14:1 SET ASIDE by colour and by the octets; 13:3 SET ASIDE by R18624", "'neutral first' of 4:1 and 6:1 comes from a search cut at 300 steps: to be redone closed", "fourth order at tree level, cold tunnelling only, no gravity; masses by the counting rule; the coupling 1/alpha = 32 is CHOSEN", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again from the stored matrices, same output as stored: the pairs of 4:1, 13:3 and 73 with every brake; the matrices, the steepest directions and the actions NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): 4:1 OPEN -> SET ASIDE: nothing ordinary and neutral breaks its SU(6) with D = 0 (R18661). 6:1 stays OPEN: closed search by the rule, neutral -0.001 and with charge -0.008, inside the error", "a SEARCH with 24 to 60 starts, not a certificate; the same search finds the falls of 73, 112 and 1:8", "4:1 OPEN: nothing with colour, weak or charge is negative by the rule, but nothing known breaks its SU(6); 6:1 OPEN WITH WARNING: colour perhaps first; 11:6 and 14:1 SET ASIDE by colour and by the octets; 13:3 SET ASIDE by R18624", "'neutral first' of 4:1 and 6:1 comes from a search cut at 300 steps: to be redone closed", "fourth order at tree level, cold tunnelling only, no gravity; masses by the counting rule; the coupling 1/alpha = 32 is CHOSEN", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again from the stored matrices, same output as stored: the pairs of 4:1, 13:3 and 73 with every brake; the matrices, the steepest directions and the actions NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-lifetime.md", "agents/opus-5.5-high/scripts/build_lifetime.py", "agents/opus-5.5-high/data/build_lifetime.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107632,7 +107634,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18534"]
 claim_issue = 606
-assumptions = ["one loop at the origin, fourth order at tree level for the descent; one place for our forces", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again from the stored masses, same output as stored: exact against rule, the closed groups and the energy of the winner; the integrals and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 for the 24; the two lowest checked with n = 10, +0.0072 and +0.0061; the error falls as 1/n^2 and is NOT recomputed here", "one loop at the origin, fourth order at tree level for the descent; one place for our forces", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again from the stored masses, same output as stored: exact against rule, the closed groups and the energy of the winner; the integrals and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-thirteen.md", "agents/opus-5.5-high/scripts/build_thirteen.py", "agents/opus-5.5-high/data/build_thirteen.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107656,7 +107658,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18624"]
 claim_issue = 606
-assumptions = ["closed by an integer program, value equal to bound; grid error 0.0005", "SHOWS that the search 'who goes first' of build-whofirst and build-noright, cut at 300 steps, can miss the winner", "one loop at the origin, fourth order at tree level for the descent; one place for our forces", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again from the stored masses, same output as stored: exact against rule, the closed groups and the energy of the winner; the integrals and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 except six fields checked with n = 10 that agree to 0.001; the group was searched with the n = 8 values; the error falls as 1/n^2 and is NOT recomputed here", "closed by an integer program, value equal to bound; grid error 0.0005", "SHOWS that the search 'who goes first' of build-whofirst and build-noright, cut at 300 steps, can miss the winner", "one loop at the origin, fourth order at tree level for the descent; one place for our forces", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again from the stored masses, same output as stored: exact against rule, the closed groups and the energy of the winner; the integrals and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-thirteen.md", "agents/opus-5.5-high/scripts/build_thirteen.py", "agents/opus-5.5-high/data/build_thirteen.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107680,7 +107682,7 @@ state = "active"
 date = "2027-01-01"
 depends_on = ["R18623", "R18342"]
 claim_issue = 606
-assumptions = ["the largest miss is in the field that decides", "one loop at the origin, fourth order at tree level for the descent; one place for our forces", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again from the stored masses, same output as stored: exact against rule, the closed groups and the energy of the winner; the integrals and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2027-01-01 (integration 124, build-coloursafe): GRID NOT CHECKED: n = 8 except six fields with n = 10; the error falls as 1/n^2 and is NOT recomputed here", "the largest miss is in the field that decides", "one loop at the origin, fourth order at tree level for the descent; one place for our forces", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again from the stored masses, same output as stored: exact against rule, the closed groups and the energy of the winner; the integrals and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-thirteen.md", "agents/opus-5.5-high/scripts/build_thirteen.py", "agents/opus-5.5-high/data/build_thirteen.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -107706,3 +107708,447 @@ depends_on = ["R18613"]
 claim_issue = 606
 assumptions = ["the list of places counts it twice", "one loop, at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 123 run again, same output as stored: the swap, the rule, and four exact masses on the coarse grid; the finer grids, the full list, the modular check and the groups NOT run again", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r18526_r18631_integration_123", "agents/opus-5.5-high/reports/build-exact73.md", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_exact73.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18554"
+title = "In N(E6^4) minus SU(3) the unturned box of a turn (1,7,4)/12 gives at most one product Q u H, and never three Q or three u in three planes"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18515"]
+claim_issue = 606
+assumptions = ["an E6 block brings two tens, not three: corrects a slip of build-threeplanes A10, no result changes", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18555"
+title = "The closed list of one operation of order twelve, turn (1,7,4)/12, in N(E6^4) minus SU(3) has 80 clean three-family shifts, all with lock"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18515", "R18554"]
+claim_issue = 606
+assumptions = ["338,656,374 shifts close, 9,402 have neither tachyon nor gravitino; no draw", "the lattice, the turn and the filters are CHOSEN; the lock was not asked and comes in the 80", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18556"
+title = "Those 80 shifts give 8 different spectra once t and t^7 and the names of the hidden blocks are identified"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18555"]
+claim_issue = 606
+assumptions = ["two shifts of equal spectrum are taken as the same string: compared by spectrum only; the 8 are different for sure", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18557"
+title = "The 80 leave only SU(3) x SU(2) x hypercharge on our side, with three different planes, no right-handed force and k_Y = 5/3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18555"]
+claim_issue = 606
+assumptions = ["the block was asked to leave only colour and weak; that no right-handed force is left follows", "hidden forces and more U(1)s remain", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18558"
+title = "String N24 of the new lattice has one single first-order up product, Q3 u1 H2, from the unturned box: it joins the three planes"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18554", "R18556"]
+claim_issue = 606
+assumptions = ["N24 is NOT string 24 of the 115 of E8 x E8 x E6", "N24 OPEN: working string; exact masses running (build-exact24), no conclusion", "a product does not give the size of a mass", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18559"
+title = "In the 80 strings t^7 cannot exchange colour and the weak force"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18555", "R18613"]
+claim_issue = 606
+assumptions = ["colour is an SU(3) and weak an SU(2) alone; the general law is R18632", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18600"
+title = "By the counting rule the neutral group is the first to turn on in none of the 8 strings; in 7 the difference is smaller than the error of the rule"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18556", "R18616"]
+claim_issue = 606
+assumptions = ["N24: -0.0106 neutral against -0.0169 of two Higgses, error 0.0085: UNDECIDED", "string 26 of that list is behind for sure", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18601"
+title = "In E8 x E8 x E6, of 35 places with lock and without right-handed force 34 have the neutral group behind by more than the error of the rule and one, 81:0, is undecided"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18517", "R18616"]
+claim_issue = 606
+assumptions = ["81:0 decided by its exact masses: it does not go first either (R18637), so the 35 are CLOSED AT THE ORIGIN: 81 exact in this pass, 34 by the rule here", "73, among the 34, already had exact masses with the same verdict (R18617); 55, 56, 63, 64, 94 and 95 have none, and 112 six", "origin only", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18602"
+title = "By the rule twelve strings of E8 x E8 x E6, all with a right-handed force and one heavy up quark per Higgs, turn on a neutral group first, by 0.0099 at most"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18517", "R18616"]
+claim_issue = 606
+assumptions = ["48, 49, 61, 62, 69, 70, 71, 72, 82, 83, 90 and 91; only 70 has exact masses (R18634)", "the best of 166 places by the rule; the margin is just above the error", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18603"
+title = "In string N24 with all neutral fields on, first order leaves 3 Q, 3 u, 3 e, 7 d and 8 L light"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18558"]
+claim_issue = 606
+assumptions = ["exactly three Q, u and e; LEFT OVER: 4 pairs of d and 5 of L, for higher orders", "ranks from products of three only; F = 0 not looked at", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18604"
+title = "In string N24 bottom and tau come from the same H_d at first order, and the bottom shares its Q with the top"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18558"]
+claim_issue = 606
+assumptions = ["by charges", "OPEN PROBLEM: the same H_d gives more products, so strange and muon may come at the same order", "forces meet at 1/alpha 32.4 with TWO pair masses CHOSEN", "tree level; one turn, one lattice, our forces inside one E6 block; who goes first by the counting rule only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again: the size of the closed list, 338,656,374, same number; the filter, the spectra and the groups NOT run again, the stored lists were read and counted", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-freeweak.md", "agents/opus-5.5-high/scripts/build_freeweak.py", "agents/opus-5.5-high/data/build_freeweak.txt", "agents/opus-5.5-high/data/build_freeweak_strings.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18660"
+title = "In the 80 strings of two operations with lock, what tells positive coloured scalars from negative ones is the other half of the division (correlation 0.70), not the force (0.28)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18342", "R18231"]
+claim_issue = 606
+assumptions = ["by the counting rule over 576 coloured multiplets: a correlation, not a law", "the bet written before, the force, is right in 4:1 only", "one loop at the origin, no fields on; strings of two operations on file", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: what neutral fields with D = 0 leave of the force that holds colour in 4:1 and 1:0, and who goes first in them by the rule; the other 78 strings and the integrals NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-coloursafe.md", "agents/opus-5.5-high/scripts/build_coloursafe.py", "agents/opus-5.5-high/data/build_coloursafe.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18661"
+title = "In 4:1 no set of ordinary neutral scalars with D = 0 breaks the SU(6) that holds colour"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18621"]
+claim_issue = 606
+assumptions = ["4:1 OPEN -> SET ASIDE: what protects colour also locks it in", "the six neutral fields that feel SU(6) pull the same way; checked by a linear programme", "scalars of the division not used: it has none neutral that feel SU(6)", "one loop at the origin, no fields on; strings of two operations on file", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: what neutral fields with D = 0 leave of the force that holds colour in 4:1 and 1:0, and who goes first in them by the rule; the other 78 strings and the integrals NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-coloursafe.md", "agents/opus-5.5-high/scripts/build_coloursafe.py", "agents/opus-5.5-high/data/build_coloursafe.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18662"
+title = "Of 14 strings with no negative scalar of our charges by the rule none reaches SU(3) x SU(2) with ordinary neutral fields, D = 0 and F = 0 without cancellations; 22 of the 80 do"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18660"]
+claim_issue = 606
+assumptions = ["13 hide colour in an SU(6), one in an SU(4); 18:0 and 18:18 go half way", "cancellations inside F NOT tried: a search without success is not impossibility", "one loop at the origin, no fields on; strings of two operations on file", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: what neutral fields with D = 0 leave of the force that holds colour in 4:1 and 1:0, and who goes first in them by the rule; the other 78 strings and the integrals NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-coloursafe.md", "agents/opus-5.5-high/scripts/build_coloursafe.py", "agents/opus-5.5-high/data/build_coloursafe.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18663"
+title = "String 1:0 has exactly three families, the lock, and no scalar with colour or electric charge of negative one-loop mass squared; the least is +0.0157 g^2 M_s^2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18660", "R18236"]
+claim_issue = 606
+assumptions = ["45 multiplets integrated; 16 of them, all that decide, taken to the limit of grids 8, 9 and 12; the other 29 with n = 8", "1:0 OPEN, IN RESERVE: three d pairs stay light at first order; the group that breaks its SU(6) breaks the lock too", "fields one by one; groups are R18664", "one loop at the origin, no fields on; strings of two operations on file", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: what neutral fields with D = 0 leave of the force that holds colour in 4:1 and 1:0, and who goes first in them by the rule; the other 78 strings and the integrals NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-coloursafe.md", "agents/opus-5.5-high/scripts/build_coloursafe.py", "agents/opus-5.5-high/data/build_coloursafe.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18664"
+title = "In 1:0 the best neutral group, -0.0004, and the best with colour, -0.0007 g^2 M_s^2, tie inside the error: order and sign undecided"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18663"]
+claim_issue = 606
+assumptions = ["the group that breaks the whole SU(6) is at +0.0007; keeping the lock costs +0.015", "the report calls 1:0 a candidate: the state is OPEN, in reserve", "one loop at the origin, no fields on; strings of two operations on file", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: what neutral fields with D = 0 leave of the force that holds colour in 4:1 and 1:0, and who goes first in them by the rule; the other 78 strings and the integrals NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-coloursafe.md", "agents/opus-5.5-high/scripts/build_coloursafe.py", "agents/opus-5.5-high/data/build_coloursafe.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18665"
+title = "In 1:0 the counting rule misses by +5.8 on average with spread 7.9, in units g^2 M_s^2 / 48 pi^2, and by 18.9 at worst"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18663", "R18342"]
+claim_issue = 606
+assumptions = ["a margin of 3 units does not decide; about 8 is fair, and misses near 20 exist", "GRID: build_loop20.py masses has an error that falls as 1/n^2; a field of 4:1 gives 0.370 with n = 8 and 0.168 with n = 12, so 4:1 has NO integrated masses", "one loop at the origin, no fields on; strings of two operations on file", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: what neutral fields with D = 0 leave of the force that holds colour in 4:1 and 1:0, and who goes first in them by the rule; the other 78 strings and the integrals NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-coloursafe.md", "agents/opus-5.5-high/scripts/build_coloursafe.py", "agents/opus-5.5-high/data/build_coloursafe.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18628"
+title = "The charges with three families after a group turns on are the solutions of a linear system: the net charges of the origin and Y'.p = 0 for every field that is on"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2027-01-01"
+depends_on = []
+claim_issue = 606
+assumptions = ["a closed search by branches, no draw", "Pati-Salam like remains and a charge inside an SU(2) are allowed; the sites come from the forces left", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18629"
+title = "After their own first group 13:3, 73 and 112 have no SU(3) x SU(2) with three net families"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18628", "R18615", "R18625"]
+claim_issue = 606
+assumptions = ["THE IDEA 'let it fall and read the forces afterwards' FAILS there", "exact masses: all in 13:3 and 73, six multiplets (19 of 50 with copies) in 112", "73: its first group is found at -0.0379 with bound -0.041, not closed", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18640"
+title = "In 10:4 the first group is a pair of charges +1 and -1, -0.073 against -0.050 of the neutral fields, and no charge with k_Y up to 5 and three families is left"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18628", "R18236"]
+claim_issue = 606
+assumptions = ["GRID NOT CHECKED: integrals with n = 8 only", "38 of 194 scalars exact; if the rest went down by 0.05 the neutral ones would reach -0.0727: it still wins, by little", "the rule alone would have said yes", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18641"
+title = "In 112 the lowest triplets of its two SU(3) have the same mass squared, -0.027, and the descent turns on both up to sum phi^2 = 0.4 M_s^2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18613", "R18628"]
+claim_issue = 606
+assumptions = ["GRID NOT CHECKED: one grid, 8 x 16; its 'pole' is 4 or less", "CORRECTS R18523: with exact masses the lowest group is a pair with colour and weak force, -0.018, and the electric pair rises from -0.034 to -0.015", "four starts; fourth order at tree level", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18642"
+title = "In 73 the best group that spares one SU(3) is at -0.0351 and another, that breaks both, at -0.0379"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18615"]
+claim_issue = 606
+assumptions = ["the second has bound -0.041, search not closed", "most masses of 73 come from the 6 x 12 grid, off by up to 0.002; field 320 has a high pole: GRID NOT CHECKED for it", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18643"
+title = "15:2 has no ordinary scalar with colour"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18231"]
+claim_issue = 606
+assumptions = ["whole list; the coloured ones of the division are positive by the rule, +0.039, not integrated", "15:2 was CHOSEN among the 61 distinct strings looked at", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18644"
+title = "15:2 turns on four neutral fields first, -0.0746 against -0.0709 of the best group with a Higgs, and keeps a charge with three families and k_Y = 5/3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18643", "R18628", "R18236"]
+claim_issue = 606
+assumptions = ["15:2 OPEN; the report calls it a candidate: it is NOT", "GRID NOT CHECKED: integrals with n = 8 only, and the margin 0.004 is small", "16 of 54 multiplets exact, copies by symmetry included", "what is left is SU(4) x SU(2) x SU(2)_R x SU(8), with a right-handed force; the Higgs stays at -0.10 with no brake; only four division fields at +0.039 by the rule could break SU(4)", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18645"
+title = "After that group 15:2 keeps three (3,2) and three lepton (1,2) without any opposite pair"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18644"]
+claim_issue = 606
+assumptions = ["first order, coefficients drawn at random: only ranks count", "LEFT OVER on the right: 2 pairs of u, 2 of e, 20 of d", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18646"
+title = "Of 56 strings of two operations that fall, 22 keep a charge with three families after their first group; with the same masses dealt at random, 19"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18628", "R18342"]
+claim_issue = 606
+assumptions = ["THE FALL DOES NOT LOOK FOR OUR FORCES: 22 against 19 is chance", "masses by the rule; six searches cut; 17 strings with mixed forces not looked at, so 22 may rise; 61 distinct of the 164 with lock were looked at", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18647"
+title = "The sign rule puts the most negative singlets too high: by 0.050, 0.036 and 0.036 in 13:3, 10:4 and 15:2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18342", "R18627"]
+claim_issue = 606
+assumptions = ["three strings; the misses always against the singlets", "GRID NOT CHECKED in 10:4 and 15:2 (n = 8)", "one loop at the origin: who goes first, not where it stops; k_Y up to 5; mixed forces of several blocks looked at in string 73 only", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again from the stored masses: the first group of 15:2, -0.0746; the integrals, the 56 strings and the descents NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-readafter.md", "agents/opus-5.5-high/scripts/build_readafter.py", "agents/opus-5.5-high/data/build_readafter.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18632"
+title = "t^7 can exchange colour and the weak force only if the simple force of the mother string that holds both is split into two equal halves"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18515", "R18613"]
+claim_issue = 606
+assumptions = ["t^6 is a central element of the forces of t^2; only t^7 can do it, up to charge conjugation", "SU(6) as 3 + 3 and SU(8) as 4 + 4 have the mirror; SU(5), SU(6) as 4 + 2, SO(10) and E6 do not", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18633"
+title = "Of 186 places of order twelve 36 have the mirror between colour and weak and 150 do not; in 68 of these t^7 exchanges the weak SU(2) with another SU(2)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18632", "R18517"]
+claim_issue = 606
+assumptions = ["the law agrees in the 186; the places belong to the 115 strings and are not all different", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18634"
+title = "String 70 of the 115 turns on a neutral group first at the origin, mean mass squared -0.046 g^2 M_s^2, the lowest of any kind"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18633", "R18236"]
+claim_issue = 606
+assumptions = ["best of 6 computed exactly, out of 150 places ordered by the rule", "closed search; best charged rival found -0.031, search cut; decisive fields repeated on 12 x 12 with cut-off 2.0: 0.0018 at most", "70 OPEN, NOT a candidate: a right-handed force and an SU(6) that contains colour are whole, and nothing is known to break them", "first at the origin is not where it ends", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18635"
+title = "That group of string 70 touches no non-abelian force and breaks five of its seven U(1)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18634"]
+claim_issue = 606
+assumptions = ["six fields of equal weight; hypercharge is one of the two left", "three net families but NOT one per plane; extra pairs Q 2, u 2, d 9, L 4, e 2; forces may meet at 1/alpha 32.4 with chosen masses", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18636"
+title = "The 64 odd scalars of string 70 have mass squared +0.057 g^2 M_s^2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18634"]
+claim_issue = 606
+assumptions = ["they stay off at the origin; a far fall not looked at", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18637"
+title = "String 81 does not turn on a neutral group first: -0.004 against -0.018 of electric or coloured pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18633"]
+claim_issue = 606
+assumptions = ["the neutral search is closed; grid 6 x 12 only, low pole, not repeated", "closes the one place that R18601 left undecided", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18638"
+title = "Strings 55 and 56 do not either: by the rule their neutral group has positive mean mass squared"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18633", "R18342"]
+claim_issue = 606
+assumptions = ["+0.034 against -0.044, twice the worst error seen; NO exact masses", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18639"
+title = "42 and 100 are undecided, and in 47 the weak force goes first among what was found"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18633"]
+claim_issue = 606
+assumptions = ["42: -0.0300 and -0.0286; 100: -0.0168 and -0.0196; 47: -0.018 and -0.032", "87 turns on neutral fields first among what was found, but it has no confining force and some odd scalars are negative: it does not serve", "100 and 47 on the 6 x 12 grid only, low pole, not repeated", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18670"
+title = "The 6 x 12 grid with cut-off 2.8 fails in eight multiplet classes of string 42, by up to 0.06; 12 x 12 with cut-off 2.0 mends it"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18612"]
+claim_issue = 606
+assumptions = ["WARNING SIGN: the printed 'pole' above 10; it is 30 in the eight, 5 or less in the other classes of the six strings", "the false numbers said 'neutral first' for 42, at -0.061", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R18671"
+title = "An exact mirror only changes names: the tie between a group and its mirror does not exclude an origin by itself"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2027-01-01"
+depends_on = ["R18613", "R18614"]
+claim_issue = 606
+assumptions = ["CORRECTS the reading of R18614 in build-exact73; the origin of 73 stays out for another reason: its first group breaks the weak force and the neutral fields go behind (R18617)", "one loop at the origin, no fields on", "no measured number is reproduced; no vacuum solved", "IN INTEGRATION 124 run again, same output as stored: the mirror law over the 186 places, and the order of strings 70, 42 and 81 by the rule; the 192 integrals and the group searches with them NOT run again", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r18554_r18671_integration_124", "agents/opus-5.5-high/reports/build-noswap.md", "agents/opus-5.5-high/scripts/build_noswap.py", "agents/opus-5.5-high/scripts/build_exact73.py", "agents/opus-5.5-high/data/build_noswap.txt", "notes/e6-transposition-331.md"]

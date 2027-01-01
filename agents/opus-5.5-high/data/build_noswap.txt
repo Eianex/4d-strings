@@ -1,0 +1,520 @@
+# build-noswap. Units g^2 M_s^2, M_s^2 = 1/alpha'. Made by scripts/build_noswap.py and scripts/build_exact73.py
+
+## 1. mirror (build_noswap.py mirror)
+places 186 strings 115
+    12 ('A5', 'A2', 'A2', 'V ~ 7V', 'SWAP')
+    2 ('A5', 'D3', 'A1', 'V not 7V', 'no swap')
+    1 ('A5', 'D3', 'A1', 'V ~ 7V', 'no swap')
+    24 ('A7', 'D3', 'D3', 'V ~ 7V', 'SWAP')
+    12 ('D5', 'D3', 'A1', 'V not 7V', 'no swap')
+    72 ('D5', 'D3', 'A1', 'V ~ 7V', 'no swap')
+    50 ('E6', 'A5', 'A1', 'V not 7V', 'no swap')
+    13 ('E6', 'A5', 'A1', 'V ~ 7V', 'no swap')
+where the mirror sends the weak force:
+    12 ('A5', 'A2', 'A2', 'V ~ 7V', 'colour')
+    2 ('A5', 'D3', 'A1', 'V not 7V', None)
+    1 ('A5', 'D3', 'A1', 'V ~ 7V', 'itself')
+    24 ('A7', 'D3', 'D3', 'V ~ 7V', 'colour')
+    12 ('D5', 'D3', 'A1', 'V not 7V', None)
+    68 ('D5', 'D3', 'A1', 'V ~ 7V', 'another A1')
+    4 ('D5', 'D3', 'A1', 'V ~ 7V', 'itself')
+    50 ('E6', 'A5', 'A1', 'V not 7V', None)
+    13 ('E6', 'A5', 'A1', 'V ~ 7V', 'itself')
+without swap: 150 places of 108 strings
+    2 ('no swap', 'lock', 'no right-handed force', '-', 'one heavy')
+    1 ('no swap', 'lock', 'no right-handed force', 'D=0 to SU(3)xSU(2)', 'one heavy')
+    50 ('no swap', 'lock', 'right-handed force', '-', '-')
+    47 ('no swap', 'lock', 'right-handed force', '-', 'one heavy')
+    12 ('no swap', 'lock', 'right-handed force', 'D=0 to SU(3)xSU(2)', '-')
+    22 ('no swap', 'lock', 'right-handed force', 'D=0 to SU(3)xSU(2)', 'one heavy')
+    12 ('no swap', 'no lock', 'right-handed force', '-', '-')
+    4 ('no swap', 'no lock', 'right-handed force', '-', 'one heavy')
+    6 ('swap', 'lock', 'no right-handed force', '-', '-')
+    18 ('swap', 'lock', 'no right-handed force', 'D=0 to SU(3)xSU(2)', '-')
+    8 ('swap', 'lock', 'no right-handed force', 'D=0 to SU(3)xSU(2)', 'one heavy')
+    4 ('swap', 'no lock', 'no right-handed force', 'D=0 to SU(3)xSU(2)', 'one heavy')
+ORDER 81:0 55:0 56:0 24:0 25:0 37:0 37:1 47:0 47:1 66:0 66:1 77:1 78:0 79:0 79:1 84:0 85:0 89:0 89:1 92:0 93:0 111:0 111:1 113:0 114:0 35:0 35:1 36:0 36:1 45:0 45:1 46:0 46:1 59:0 59:1 60:0 60:1 4:0 16:0 32:0 32:1 33:0 33:1 34:0 34:1 42:0 43:0 43:1 44:0 44:1 48:0 49:0 57:0 57:1 58:0 58:1 61:0 62:0 65:0 67:0 67:1 68:0 68:1 69:0 70:0 71:0 72:0 76:0 77:0 78:1 82:0 83:0 86:0 90:0 91:0 100:0 104:0 104:1 105:0 105:1 106:0 106:1 109:0 110:0 0:0 1:0 6:0 7:0 11:0 12:0 17:0 20:0 22:0 23:0 26:0 26:1 27:0 27:1 28:0 28:1 29:0 29:1 30:0 31:0 38:0 38:1 39:0 39:1 40:0 40:1 41:0 41:1 50:0 50:1 51:0 51:1 52:0 52:1 53:0 53:1 54:0 54:1 74:0 74:1 75:0 75:1 97:0 98:0 99:0 101:0 102:0 103:0 107:0 108:0 5:0 15:0 87:0 88:0 2:0 3:0 8:0 9:0 10:0 13:0 14:0 18:0 19:0 21:0 96:0 96:1
+no swap, lock, no right-handed force: [('55:0', 'A5', 'D3', 'A1', 'one heavy', ''), ('56:0', 'A5', 'D3', 'A1', 'one heavy', ''), ('81:0', 'A5', 'D3', 'A1', 'one heavy', 'D=0')]
+
+## 2. order by the rule, 150 places without swap (build_noswap.py order)
+81:0 A1@2+A1@1+A2@1+D3@1+D3@2+D3@2+D4@3 | scalars 828 multiplets 52 | rule {'N': 0.0034, 'N bound': 0.0034, 'X': -0.0104, 'X no colour': -0.0076, 'X colour': -0.0104} | X - N -0.0138 | odd [-0.008, 0.008] 3 s
+55:0 A1@2+A1@1+A2@1+A7@2+D3@1+D4@3 | scalars 1044 multiplets 41 | rule {'N': 0.0338, 'N bound': 0.0338, 'X': -0.0443, 'X no colour': -0.0, 'X colour': -0.0443} | X - N -0.0781 | odd [0.03, 0.038, 0.046, 0.087] 3 s
+56:0 A1@2+A1@1+A2@1+A7@2+D3@1+D4@3 | scalars 1044 multiplets 41 | rule {'N': 0.0338, 'N bound': 0.0338, 'X': -0.0443, 'X no colour': -0.0232, 'X colour': -0.0443} | X - N -0.0781 | odd [0.03, 0.038, 0.046, 0.087] 4 s
+24:0 A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+A7@2 | scalars 700 multiplets 47 | rule {'N': -0.0066, 'N bound': -0.0066, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N -0.0103 | odd [0.05] 3 s
+25:0 A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+A7@2 | scalars 700 multiplets 47 | rule {'N': -0.0066, 'N bound': -0.0066, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N -0.0103 | odd [0.05] 4 s
+37:0 A1@3+A1@3+A1@3+A1@3+A1@1+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 724 multiplets 54 | rule {'N': -0.0169, 'N bound': -0.0169, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N 0.0 | odd [0.038] 5 s
+37:1 A1@3+A1@3+A1@3+A1@3+A1@1+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 724 multiplets 54 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N -0.0169 | odd [0.038] 4 s
+47:0 A1@1+A1@1+A1@1+A7@2+D3@1 | scalars 700 multiplets 119 | rule {'N': -0.0338, 'N bound': -0.0422, 'X': -0.0329, 'X no colour': -0.0329, 'X colour': -0.0304} | X - N 0.0009 | odd [0.076] 3 s
+47:1 A1@1+A1@1+A1@1+A7@2+D3@1 | scalars 700 multiplets 119 | rule {'N': -0.0338, 'N bound': -0.0422, 'X': -0.0329, 'X no colour': -0.0329, 'X colour': -0.0304} | X - N 0.0009 | odd [0.076] 3 s
+66:0 A1@3+A1@3+A1@1+A1@1+A7@2+D3@1 | scalars 712 multiplets 100 | rule {'N': -0.0197, 'N bound': -0.03, 'X': -0.0272, 'X no colour': -0.0272, 'X colour': -0.0217} | X - N -0.0075 | odd [0.051] 3 s
+66:1 A1@3+A1@3+A1@1+A1@1+A7@2+D3@1 | scalars 712 multiplets 100 | rule {'N': -0.0197, 'N bound': -0.03, 'X': -0.0272, 'X no colour': -0.0272, 'X colour': -0.0217} | X - N -0.0075 | odd [0.051] 3 s
+77:1 A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A7@2+D3@1 | scalars 796 multiplets 49 | rule {'N': -0.0169, 'N bound': -0.0169, 'X': -0.0201, 'X no colour': -0.0201, 'X colour': -0.0201} | X - N -0.0032 | odd [0.046] 3 s
+78:0 A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A7@2+D3@1 | scalars 796 multiplets 49 | rule {'N': -0.0169, 'N bound': -0.0169, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N 0.0 | odd [0.046] 3 s
+79:0 A1@3+A1@3+A1@1+A1@1+A7@2+D3@1 | scalars 672 multiplets 102 | rule {'N': -0.0152, 'N bound': -0.0197, 'X': -0.0179, 'X no colour': -0.0179, 'X colour': -0.0177} | X - N -0.0027 | odd [0.072] 2 s
+79:1 A1@3+A1@3+A1@1+A1@1+A7@2+D3@1 | scalars 672 multiplets 102 | rule {'N': -0.0169, 'N bound': -0.0197, 'X': -0.0179, 'X no colour': -0.0179, 'X colour': -0.0177} | X - N -0.001 | odd [0.072] 2 s
+84:0 A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+A7@2 | scalars 700 multiplets 47 | rule {'N': None, 'N bound': -0.0066, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N None | odd [0.05] 2 s
+85:0 A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+A7@2 | scalars 700 multiplets 47 | rule {'N': -0.0066, 'N bound': -0.0066, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N -0.0103 | odd [0.05] 2 s
+89:0 A1@3+A1@3+A1@1+A1@1+A7@2+D3@1 | scalars 712 multiplets 100 | rule {'N': -0.0197, 'N bound': -0.03, 'X': -0.027, 'X no colour': -0.0272, 'X colour': -0.0217} | X - N -0.0073 | odd [0.051] 3 s
+89:1 A1@3+A1@3+A1@1+A1@1+A7@2+D3@1 | scalars 712 multiplets 100 | rule {'N': -0.0197, 'N bound': -0.03, 'X': -0.027, 'X no colour': -0.0272, 'X colour': -0.0217} | X - N -0.0073 | odd [0.051] 3 s
+92:0 A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+A7@2 | scalars 700 multiplets 47 | rule {'N': -0.0066, 'N bound': -0.0066, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N -0.0103 | odd [0.05] 2 s
+93:0 A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+A7@2 | scalars 700 multiplets 47 | rule {'N': -0.0066, 'N bound': -0.0066, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N -0.0103 | odd [0.05] 2 s
+111:0 A1@3+A1@3+A1@1+A1@1+A7@2+D3@1 | scalars 712 multiplets 100 | rule {'N': -0.0197, 'N bound': -0.03, 'X': -0.026, 'X no colour': -0.027, 'X colour': -0.0217} | X - N -0.0063 | odd [0.051] 3 s
+111:1 A1@3+A1@3+A1@1+A1@1+A7@2+D3@1 | scalars 712 multiplets 100 | rule {'N': -0.0197, 'N bound': -0.03, 'X': -0.026, 'X no colour': -0.027, 'X colour': -0.0217} | X - N -0.0063 | odd [0.051] 3 s
+113:0 A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+A7@2 | scalars 700 multiplets 47 | rule {'N': -0.0066, 'N bound': -0.0066, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N -0.0103 | odd [0.05] 2 s
+114:0 A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+A7@2 | scalars 700 multiplets 47 | rule {'N': -0.0066, 'N bound': -0.0066, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N -0.0103 | odd [0.05] 2 s
+35:0 A1@3+A1@2+A1@2+A1@2+A7@1+D3@2 | scalars 712 multiplets 98 | rule {'N': -0.0186, 'N bound': -0.0338, 'X': -0.0312, 'X no colour': -0.0309, 'X colour': -0.0266} | X - N -0.0126 | odd [0.055] 3 s
+35:1 A1@3+A1@2+A1@2+A1@2+A7@1+D3@2 | scalars 712 multiplets 98 | rule {'N': -0.0186, 'N bound': -0.0338, 'X': -0.0312, 'X no colour': -0.0309, 'X colour': -0.0171} | X - N -0.0126 | odd [0.055] 3 s
+36:0 A1@2+A1@2+A1@2+A2@3+A7@1+D3@2 | scalars 832 multiplets 79 | rule {'N': -0.0113, 'N bound': -0.0159, 'X': -0.0317, 'X no colour': -0.0317, 'X colour': -0.0308} | X - N -0.0204 | odd [0.063, 0.08] 3 s
+36:1 A1@2+A1@2+A1@2+A2@3+A7@1+D3@2 | scalars 832 multiplets 79 | rule {'N': -0.0113, 'N bound': -0.0159, 'X': -0.0317, 'X no colour': -0.0317, 'X colour': -0.0308} | X - N -0.0204 | odd [0.063, 0.08] 3 s
+45:0 A1@2+A1@2+A1@2+A2@3+A7@1+D3@2 | scalars 832 multiplets 79 | rule {'N': -0.0113, 'N bound': -0.0159, 'X': -0.0232, 'X no colour': -0.0232, 'X colour': -0.0114} | X - N -0.0119 | odd [0.063, 0.08] 3 s
+45:1 A1@2+A1@2+A1@2+A2@3+A7@1+D3@2 | scalars 832 multiplets 79 | rule {'N': -0.0113, 'N bound': -0.0159, 'X': -0.0232, 'X no colour': -0.0232, 'X colour': -0.0114} | X - N -0.0119 | odd [0.063, 0.08] 3 s
+46:0 A1@3+A1@2+A1@2+A1@2+A7@1+D3@2 | scalars 712 multiplets 98 | rule {'N': -0.0186, 'N bound': -0.0338, 'X': -0.0304, 'X no colour': -0.0312, 'X colour': -0.0171} | X - N -0.0118 | odd [0.055] 3 s
+46:1 A1@3+A1@2+A1@2+A1@2+A7@1+D3@2 | scalars 712 multiplets 98 | rule {'N': -0.0186, 'N bound': -0.0338, 'X': -0.0304, 'X no colour': -0.0312, 'X colour': -0.0157} | X - N -0.0118 | odd [0.055] 3 s
+59:0 A1@3+A1@2+A1@2+A1@2+A7@1+D3@2 | scalars 712 multiplets 98 | rule {'N': -0.0186, 'N bound': -0.0338, 'X': -0.019, 'X no colour': -0.019, 'X colour': -0.0171} | X - N -0.0004 | odd [0.055] 3 s
+59:1 A1@3+A1@2+A1@2+A1@2+A7@1+D3@2 | scalars 712 multiplets 98 | rule {'N': -0.0186, 'N bound': -0.0338, 'X': -0.019, 'X no colour': -0.019, 'X colour': -0.0171} | X - N -0.0004 | odd [0.055] 3 s
+60:0 A1@2+A1@2+A1@2+A2@3+A7@1+D3@2 | scalars 832 multiplets 79 | rule {'N': -0.0113, 'N bound': -0.0159, 'X': -0.0317, 'X no colour': -0.0317, 'X colour': -0.0308} | X - N -0.0204 | odd [0.063, 0.08] 3 s
+60:1 A1@2+A1@2+A1@2+A2@3+A7@1+D3@2 | scalars 832 multiplets 79 | rule {'N': -0.0113, 'N bound': -0.0159, 'X': -0.0317, 'X no colour': -0.0317, 'X colour': -0.0308} | X - N -0.0204 | odd [0.063, 0.08] 3 s
+4:0 A1@2+A1@3+A1@3+A1@3+A1@3+A1@1+A2@2+A2@2+A5@1 | scalars 748 multiplets 78 | rule {'N': -0.0169, 'N bound': -0.0267, 'X': -0.0152, 'X no colour': -0.0152, 'X colour': -0.0152} | X - N 0.0017 | odd [0.008, 0.025] 3 s
+16:0 A1@3+A1@3+A1@3+A1@2+A1@2+A1@1+A5@1+D3@2 | scalars 748 multiplets 93 | rule {'N': -0.0106, 'N bound': -0.0121, 'X': -0.0152, 'X no colour': -0.016, 'X colour': -0.0152} | X - N -0.0046 | odd [-0.004, 0.013, 0.025] 3 s
+32:0 A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A2@2+D3@2+D3@1 | scalars 724 multiplets 57 | rule {'N': -0.0176, 'N bound': -0.0201, 'X': -0.0243, 'X no colour': -0.0243, 'X colour': -0.0151} | X - N -0.0067 | odd [0.006, 0.031, 0.034, 0.039, 0.042] 2 s
+32:1 A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A2@2+D3@2+D3@1 | scalars 724 multiplets 57 | rule {'N': -0.0176, 'N bound': -0.0201, 'X': -0.0243, 'X no colour': -0.0243, 'X colour': -0.0151} | X - N -0.0067 | odd [0.006, 0.031, 0.034, 0.039, 0.042] 2 s
+33:0 A1@3+A1@3+A1@3+A1@3+A1@1+A1@1+A2@2+D3@2+D3@1 | scalars 700 multiplets 86 | rule {'N': -0.0283, 'N bound': -0.0452, 'X': -0.0392, 'X no colour': -0.0372, 'X colour': -0.0392} | X - N -0.0109 | odd [-0.0, 0.025, 0.051] 2 s
+33:1 A1@3+A1@3+A1@3+A1@3+A1@1+A1@1+A2@2+D3@2+D3@1 | scalars 700 multiplets 86 | rule {'N': -0.0283, 'N bound': -0.0452, 'X': -0.0392, 'X no colour': -0.0372, 'X colour': -0.0392} | X - N -0.0109 | odd [-0.0, 0.025, 0.051] 2 s
+34:0 A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A2@2+D3@2+D3@1 | scalars 724 multiplets 57 | rule {'N': -0.0176, 'N bound': -0.0201, 'X': -0.0243, 'X no colour': -0.0243, 'X colour': -0.0146} | X - N -0.0067 | odd [0.006, 0.031, 0.034, 0.039, 0.042] 2 s
+34:1 A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A2@2+D3@2+D3@1 | scalars 724 multiplets 57 | rule {'N': -0.0176, 'N bound': -0.0201, 'X': -0.0243, 'X no colour': -0.0243, 'X colour': -0.0146} | X - N -0.0067 | odd [0.006, 0.031, 0.034, 0.039, 0.042] 2 s
+42:0 A1@1+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 580 multiplets 59 | rule {'N': -0.0338, 'N bound': -0.0338, 'X': -0.0298, 'X no colour': -0.0298, 'X colour': -0.0298} | X - N 0.004 | odd [0.07] 1 s
+43:0 A1@3+A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 628 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0169, 'X': -0.0146, 'X no colour': -0.0146, 'X colour': -0.0135} | X - N 0.0023 | odd [0.038, 0.046, 0.072] 1 s
+43:1 A1@3+A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 628 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0169, 'X': -0.0146, 'X no colour': -0.0146, 'X colour': -0.0135} | X - N 0.0023 | odd [0.038, 0.046, 0.072] 1 s
+44:0 A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 568 multiplets 84 | rule {'N': -0.0106, 'N bound': -0.0197, 'X': -0.0133, 'X no colour': -0.0133, 'X colour': -0.011} | X - N -0.0027 | odd [0.04] 2 s
+44:1 A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 568 multiplets 84 | rule {'N': -0.0106, 'N bound': -0.0197, 'X': -0.0133, 'X no colour': -0.0133, 'X colour': -0.011} | X - N -0.0027 | odd [0.04] 2 s
+48:0 A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': None, 'X no colour': -0.0258, 'X colour': None} | X - N None | odd [0.05] 3 s
+49:0 A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': None, 'X no colour': -0.0258, 'X colour': None} | X - N None | odd [0.05] 3 s
+57:0 A1@3+A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 628 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0169, 'X': -0.0146, 'X no colour': -0.0146, 'X colour': -0.0135} | X - N 0.0023 | odd [0.038, 0.046, 0.072] 2 s
+57:1 A1@3+A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 628 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0169, 'X': -0.0146, 'X no colour': -0.0146, 'X colour': -0.0135} | X - N 0.0023 | odd [0.038, 0.046, 0.072] 2 s
+58:0 A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 568 multiplets 84 | rule {'N': -0.0106, 'N bound': -0.0197, 'X': -0.0133, 'X no colour': -0.0133, 'X colour': -0.011} | X - N -0.0027 | odd [0.04] 2 s
+58:1 A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 568 multiplets 84 | rule {'N': -0.0106, 'N bound': -0.0197, 'X': -0.0133, 'X no colour': -0.0133, 'X colour': -0.011} | X - N -0.0027 | odd [0.04] 2 s
+61:0 A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': None, 'X no colour': -0.0246, 'X colour': None} | X - N None | odd [0.05] 4 s
+62:0 A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': None, 'X no colour': -0.0258, 'X colour': None} | X - N None | odd [0.05] 3 s
+65:0 A1@1+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 580 multiplets 59 | rule {'N': -0.0338, 'N bound': -0.0338, 'X': -0.0298, 'X no colour': -0.0298, 'X colour': -0.0298} | X - N 0.004 | odd [0.07] 1 s
+67:0 A1@3+A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 628 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0169, 'X': -0.0146, 'X no colour': -0.0146, 'X colour': -0.0135} | X - N 0.0023 | odd [0.038, 0.046, 0.072] 1 s
+67:1 A1@3+A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 628 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0169, 'X': -0.0146, 'X no colour': -0.0146, 'X colour': -0.0135} | X - N 0.0023 | odd [0.038, 0.046, 0.072] 2 s
+68:0 A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 568 multiplets 84 | rule {'N': -0.0106, 'N bound': -0.0197, 'X': -0.0133, 'X no colour': -0.0133, 'X colour': -0.011} | X - N -0.0027 | odd [0.04] 2 s
+68:1 A1@3+A1@3+A1@1+A1@1+D3@2+D3@2+D3@1 | scalars 568 multiplets 84 | rule {'N': -0.0106, 'N bound': -0.0197, 'X': -0.0133, 'X no colour': -0.0133, 'X colour': -0.011} | X - N -0.0027 | odd [0.04] 2 s
+69:0 A1@3+A1@3+A1@2+A5@2+A7@1 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': -0.0215, 'X no colour': -0.0246, 'X colour': -0.0246} | X - N 0.0142 | odd [0.05] 3 s
+70:0 A1@3+A1@3+A1@2+A5@2+A7@1 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': -0.0207, 'X no colour': -0.0246, 'X colour': -0.0246} | X - N 0.015 | odd [0.05] 3 s
+71:0 A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': None, 'X no colour': -0.0258, 'X colour': None} | X - N None | odd [0.05] 3 s
+72:0 A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': None, 'X no colour': -0.0258, 'X colour': None} | X - N None | odd [0.05] 3 s
+76:0 A1@1+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 580 multiplets 59 | rule {'N': -0.0338, 'N bound': -0.0338, 'X': -0.0298, 'X no colour': -0.0298, 'X colour': -0.0298} | X - N 0.004 | odd [0.07] 2 s
+77:0 A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A7@2+D3@1 | scalars 796 multiplets 49 | rule {'N': -0.0028, 'N bound': -0.0028, 'X': -0.0201, 'X no colour': -0.0201, 'X colour': -0.0201} | X - N -0.0173 | odd [0.046] 5 s
+78:1 A1@1+A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A7@2+D3@1 | scalars 796 multiplets 49 | rule {'N': -0.0028, 'N bound': -0.0028, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0169} | X - N -0.0141 | odd [0.046] 4 s
+82:0 A1@3+A1@3+A1@2+A5@2+A7@1 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': -0.0223, 'X no colour': -0.0246, 'X colour': -0.0246} | X - N 0.0134 | odd [0.05] 3 s
+83:0 A1@3+A1@3+A1@2+A5@2+A7@1 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': -0.0255, 'X no colour': -0.0246, 'X colour': -0.0246} | X - N 0.0102 | odd [0.05] 4 s
+86:0 A1@1+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 724 multiplets 67 | rule {'N': -0.0163, 'N bound': -0.0175, 'X': -0.0152, 'X no colour': -0.0152, 'X colour': -0.0152} | X - N 0.0011 | odd [0.034] 3 s
+90:0 A1@3+A1@3+A1@2+A5@2+A7@1 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': -0.0255, 'X no colour': -0.0246, 'X colour': -0.0246} | X - N 0.0102 | odd [0.05] 3 s
+91:0 A1@3+A1@3+A1@2+A5@2+A7@1 | scalars 704 multiplets 83 | rule {'N': -0.0357, 'N bound': -0.0357, 'X': -0.0219, 'X no colour': -0.0246, 'X colour': -0.0246} | X - N 0.0138 | odd [0.05] 3 s
+100:0 A1@2+A1@2+A1@1+A5@1+A5@2 | scalars 676 multiplets 107 | rule {'N': -0.0338, 'N bound': -0.0338, 'X': -0.0287, 'X no colour': -0.0287, 'X colour': -0.0287} | X - N 0.0051 | odd [0.004, 0.063] 2 s
+104:0 A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+D3@2 | scalars 772 multiplets 59 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0146} | X - N -0.0169 | odd [0.006, 0.042, 0.048, 0.059] 3 s
+104:1 A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+D3@2 | scalars 772 multiplets 59 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.0169, 'X no colour': -0.0169, 'X colour': -0.0146} | X - N -0.0169 | odd [0.006, 0.042, 0.048, 0.059] 2 s
+105:0 A1@3+A1@3+A1@3+A1@2+A1@2+A1@1+A5@1+D3@2 | scalars 748 multiplets 93 | rule {'N': -0.0106, 'N bound': -0.0121, 'X': -0.0169, 'X no colour': None, 'X colour': -0.0169} | X - N -0.0063 | odd [-0.004, 0.013, 0.025] 3 s
+105:1 A1@3+A1@3+A1@3+A1@2+A1@2+A1@1+A5@1+D3@2 | scalars 748 multiplets 93 | rule {'N': -0.0106, 'N bound': -0.0121, 'X': -0.0169, 'X no colour': None, 'X colour': -0.0169} | X - N -0.0063 | odd [-0.004, 0.013, 0.025] 3 s
+106:0 A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+D3@2 | scalars 772 multiplets 59 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.022, 'X no colour': -0.0169, 'X colour': -0.022} | X - N -0.022 | odd [0.006, 0.042, 0.048, 0.059] 2 s
+106:1 A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+D3@2 | scalars 772 multiplets 59 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.022, 'X no colour': -0.0169, 'X colour': -0.022} | X - N -0.022 | odd [0.006, 0.042, 0.048, 0.059] 2 s
+109:0 A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+D3@2+D3@2 | scalars 700 multiplets 48 | rule {'N': -0.0084, 'N bound': -0.0113, 'X': None, 'X no colour': -0.0155, 'X colour': -0.0155} | X - N None | odd [0.004] 3 s
+110:0 A1@3+A1@3+A1@3+A1@2+A1@1+A2@1+A5@1+D3@2+D3@2 | scalars 588 multiplets 35 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.0059, 'X no colour': -0.0051, 'X colour': -0.0051} | X - N -0.0059 | odd [0.03] 2 s
+0:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@3+A1@1+A5@2+A5@1 | scalars 820 multiplets 49 | rule {'N': -0.0148, 'N bound': -0.0191, 'X': -0.0187, 'X no colour': -0.0141, 'X colour': -0.0187} | X - N -0.0039 | odd [0.042, 0.045, 0.056] 2 s
+1:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+D3@2 | scalars 772 multiplets 60 | rule {'N': None, 'N bound': -0.0473, 'X': None, 'X no colour': None, 'X colour': -0.0372} | X - N None | odd [0.023, 0.039, 0.042, 0.059] 3 s
+6:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+D3@2 | scalars 772 multiplets 60 | rule {'N': -0.0443, 'N bound': -0.0473, 'X': None, 'X no colour': -0.0152, 'X colour': None} | X - N None | odd [0.023, 0.039, 0.042, 0.059] 3 s
+7:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@3+A1@1+A5@2+A5@1 | scalars 820 multiplets 49 | rule {'N': -0.0148, 'N bound': -0.0191, 'X': -0.0187, 'X no colour': -0.0141, 'X colour': -0.0187} | X - N -0.0039 | odd [0.042, 0.045, 0.056] 2 s
+11:0 A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+D3@2 | scalars 772 multiplets 59 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.0152, 'X no colour': -0.0152, 'X colour': None} | X - N -0.0152 | odd [0.006, 0.042, 0.048, 0.059] 2 s
+12:0 A1@1+A1@2+A1@2+A1@2+A1@1+A2@3+A2@3+A2@3+A5@1+D3@2 | scalars 924 multiplets 38 | rule {'N': 0.0338, 'N bound': 0.0338, 'X': -0.0152, 'X no colour': -0.0152, 'X colour': -0.0152} | X - N -0.049 | odd [-0.055, -0.046, 0.037, 0.042, 0.068] 2 s
+17:0 A1@1+A1@2+A1@2+A1@2+A1@1+A2@3+A2@3+A2@3+A5@1+D3@2 | scalars 924 multiplets 38 | rule {'N': 0.0338, 'N bound': 0.0338, 'X': None, 'X no colour': -0.0213, 'X colour': None} | X - N None | odd [-0.055, -0.046, 0.037, 0.042, 0.068] 3 s
+20:0 A1@1+A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@1+D3@2 | scalars 772 multiplets 59 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.0193, 'X no colour': -0.019, 'X colour': -0.0193} | X - N -0.0193 | odd [0.006, 0.042, 0.048, 0.059] 3 s
+22:0 A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 700 multiplets 36 | rule {'N': -0.0127, 'N bound': -0.0127, 'X': -0.0122, 'X no colour': -0.0122, 'X colour': -0.0122} | X - N 0.0005 | odd [0.02] 2 s
+23:0 A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 700 multiplets 36 | rule {'N': -0.0127, 'N bound': -0.0127, 'X': -0.0122, 'X no colour': -0.0122, 'X colour': -0.0122} | X - N 0.0005 | odd [0.02] 2 s
+26:0 A1@3+A1@3+A1@3+A1@2+A1@2+A1@1+A1@1+A2@1+A2@2+D3@2+D3@1 | scalars 756 multiplets 39 | rule {'N': -0.0096, 'N bound': -0.0096, 'X': -0.0094, 'X no colour': -0.0094, 'X colour': -0.0094} | X - N 0.0002 | odd [0.051, 0.059] 2 s
+26:1 A1@3+A1@3+A1@3+A1@2+A1@2+A1@1+A1@1+A2@1+A2@2+D3@2+D3@1 | scalars 756 multiplets 39 | rule {'N': -0.0096, 'N bound': -0.0096, 'X': -0.0094, 'X no colour': -0.0094, 'X colour': -0.0094} | X - N 0.0002 | odd [0.051, 0.059] 2 s
+27:0 A1@2+A1@2+A1@2+A1@1+A1@1+A2@1+A2@3+A2@3+A2@3+D3@2+D3@1 | scalars 884 multiplets 40 | rule {'N': 0.0338, 'N bound': 0.0338, 'X': -0.0253, 'X no colour': None, 'X colour': -0.0329} | X - N -0.0591 | odd [-0.025, 0.051] 2 s
+27:1 A1@2+A1@2+A1@2+A1@1+A1@1+A2@1+A2@3+A2@3+A2@3+D3@2+D3@1 | scalars 884 multiplets 40 | rule {'N': 0.0338, 'N bound': 0.0338, 'X': -0.0253, 'X no colour': None, 'X colour': -0.0329} | X - N -0.0591 | odd [-0.025, 0.051] 2 s
+28:0 A1@2+A1@2+A1@1+A1@1+A1@1+A2@2+A2@3+A2@3+A2@3+D3@2+D3@1 | scalars 884 multiplets 40 | rule {'N': -0.0169, 'N bound': -0.0394, 'X': -0.0329, 'X no colour': -0.0253, 'X colour': None} | X - N -0.016 | odd [-0.025, 0.051] 2 s
+28:1 A1@2+A1@2+A1@1+A1@1+A1@1+A2@2+A2@3+A2@3+A2@3+D3@2+D3@1 | scalars 884 multiplets 40 | rule {'N': -0.0169, 'N bound': -0.0394, 'X': -0.0329, 'X no colour': -0.0253, 'X colour': None} | X - N -0.016 | odd [-0.025, 0.051] 2 s
+29:0 A1@3+A1@3+A1@3+A1@2+A1@2+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 708 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0281, 'X': None, 'X no colour': -0.0084, 'X colour': None} | X - N None | odd [-0.0, 0.008, 0.025] 2 s
+29:1 A1@3+A1@3+A1@3+A1@2+A1@2+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 708 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0281, 'X': None, 'X no colour': -0.0084, 'X colour': None} | X - N None | odd [-0.0, 0.008, 0.025] 2 s
+30:0 A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 700 multiplets 36 | rule {'N': -0.0127, 'N bound': -0.0127, 'X': -0.0122, 'X no colour': -0.0122, 'X colour': -0.0122} | X - N 0.0005 | odd [0.02] 2 s
+31:0 A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 700 multiplets 36 | rule {'N': -0.0127, 'N bound': -0.0127, 'X': -0.0122, 'X no colour': -0.0122, 'X colour': -0.0122} | X - N 0.0005 | odd [0.02] 2 s
+38:0 A1@3+A1@3+A1@3+A1@2+A1@2+A1@1+A1@1+A2@1+A2@2+D3@2+D3@1 | scalars 756 multiplets 39 | rule {'N': -0.0096, 'N bound': -0.0096, 'X': -0.0094, 'X no colour': -0.0094, 'X colour': -0.0094} | X - N 0.0002 | odd [0.051, 0.059] 2 s
+38:1 A1@3+A1@3+A1@3+A1@2+A1@2+A1@1+A1@1+A2@1+A2@2+D3@2+D3@1 | scalars 756 multiplets 39 | rule {'N': -0.0096, 'N bound': -0.0096, 'X': -0.0094, 'X no colour': -0.0094, 'X colour': -0.0094} | X - N 0.0002 | odd [0.051, 0.059] 2 s
+39:0 A1@2+A1@2+A1@2+A1@1+A1@1+A2@1+A2@3+A2@3+A2@3+D3@2+D3@1 | scalars 884 multiplets 40 | rule {'N': -0.0169, 'N bound': -0.0394, 'X': -0.0253, 'X no colour': -0.0253, 'X colour': -0.0329} | X - N -0.0084 | odd [-0.025, 0.051] 2 s
+39:1 A1@2+A1@2+A1@2+A1@1+A1@1+A2@1+A2@3+A2@3+A2@3+D3@2+D3@1 | scalars 884 multiplets 40 | rule {'N': -0.0169, 'N bound': -0.0394, 'X': -0.0329, 'X no colour': -0.0317, 'X colour': -0.0329} | X - N -0.016 | odd [-0.025, 0.051] 2 s
+40:0 A1@2+A1@2+A1@1+A1@1+A1@1+A2@2+A2@3+A2@3+A2@3+D3@2+D3@1 | scalars 884 multiplets 40 | rule {'N': 0.0338, 'N bound': 0.0338, 'X': -0.0329, 'X no colour': None, 'X colour': -0.0329} | X - N -0.0667 | odd [-0.025, 0.051] 2 s
+40:1 A1@2+A1@2+A1@1+A1@1+A1@1+A2@2+A2@3+A2@3+A2@3+D3@2+D3@1 | scalars 884 multiplets 40 | rule {'N': 0.0338, 'N bound': 0.0338, 'X': -0.0329, 'X no colour': None, 'X colour': -0.0329} | X - N -0.0667 | odd [-0.025, 0.051] 2 s
+41:0 A1@3+A1@3+A1@3+A1@2+A1@2+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 708 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0281, 'X': None, 'X no colour': -0.0084, 'X colour': None} | X - N None | odd [-0.0, 0.008, 0.025] 2 s
+41:1 A1@3+A1@3+A1@3+A1@2+A1@2+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 708 multiplets 72 | rule {'N': -0.0169, 'N bound': -0.0281, 'X': None, 'X no colour': -0.0084, 'X colour': None} | X - N None | odd [-0.0, 0.008, 0.025] 2 s
+50:0 A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A2@1+D3@2+D3@1 | scalars 700 multiplets 49 | rule {'N': 0.0169, 'N bound': 0.0169, 'X': None, 'X no colour': -0.0074, 'X colour': None} | X - N None | odd [-0.0, 0.017, 0.044, 0.059, 0.068, 0.07, 0.101] 2 s
+50:1 A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A2@1+D3@2+D3@1 | scalars 700 multiplets 49 | rule {'N': 0.0169, 'N bound': 0.0169, 'X': None, 'X no colour': -0.0074, 'X colour': None} | X - N None | odd [-0.0, 0.017, 0.044, 0.059, 0.068, 0.07, 0.101] 2 s
+51:0 A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A2@1+D3@2+D3@1 | scalars 700 multiplets 49 | rule {'N': 0.0169, 'N bound': 0.0169, 'X': None, 'X no colour': -0.0074, 'X colour': None} | X - N None | odd [-0.0, 0.017, 0.044, 0.059, 0.068, 0.07, 0.101] 1 s
+51:1 A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A2@1+D3@2+D3@1 | scalars 700 multiplets 49 | rule {'N': 0.0169, 'N bound': 0.0169, 'X': None, 'X no colour': -0.0074, 'X colour': None} | X - N None | odd [-0.0, 0.017, 0.044, 0.059, 0.068, 0.07, 0.101] 1 s
+52:0 A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 676 multiplets 65 | rule {'N': -0.0169, 'N bound': -0.0338, 'X': None, 'X no colour': -0.0202, 'X colour': None} | X - N None | odd [0.013, 0.025, 0.046, 0.051, 0.059, 0.076] 2 s
+52:1 A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 676 multiplets 65 | rule {'N': -0.0169, 'N bound': -0.0338, 'X': None, 'X no colour': -0.0202, 'X colour': None} | X - N None | odd [0.013, 0.025, 0.046, 0.051, 0.059, 0.076] 2 s
+53:0 A1@2+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 588 multiplets 115 | rule {'N': -0.0169, 'N bound': -0.0267, 'X': -0.0182, 'X no colour': -0.0163, 'X colour': -0.0146} | X - N -0.0013 | odd [0.025, 0.063] 2 s
+53:1 A1@2+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 588 multiplets 115 | rule {'N': -0.0169, 'N bound': -0.0267, 'X': -0.0182, 'X no colour': -0.0163, 'X colour': -0.0146} | X - N -0.0013 | odd [0.025, 0.063] 2 s
+54:0 A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 676 multiplets 65 | rule {'N': -0.0169, 'N bound': -0.0338, 'X': -0.0202, 'X no colour': -0.0169, 'X colour': None} | X - N -0.0033 | odd [0.013, 0.025, 0.046, 0.051, 0.059, 0.076] 2 s
+54:1 A1@2+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A1@1+D3@2+D3@1 | scalars 676 multiplets 65 | rule {'N': -0.0169, 'N bound': -0.0338, 'X': -0.0202, 'X no colour': -0.0169, 'X colour': None} | X - N -0.0033 | odd [0.013, 0.025, 0.046, 0.051, 0.059, 0.076] 2 s
+74:0 A1@2+A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A2@1+D3@2+D3@1 | scalars 756 multiplets 58 | rule {'N': -0.0169, 'N bound': -0.0304, 'X': None, 'X no colour': None, 'X colour': None} | X - N None | odd [0.025, 0.051] 2 s
+74:1 A1@2+A1@3+A1@3+A1@3+A1@3+A1@2+A1@1+A1@1+A2@1+D3@2+D3@1 | scalars 756 multiplets 58 | rule {'N': -0.0169, 'N bound': -0.0304, 'X': None, 'X no colour': None, 'X colour': None} | X - N None | odd [0.025, 0.051] 2 s
+75:0 A1@2+A1@3+A1@3+A1@3+A1@3+A1@2+A1@2+A1@1+A1@1+A1@1+A2@2+D3@1 | scalars 708 multiplets 77 | rule {'N': -0.0169, 'N bound': -0.0354, 'X': None, 'X no colour': None, 'X colour': None} | X - N None | odd [-0.0, 0.025] 2 s
+75:1 A1@2+A1@3+A1@3+A1@3+A1@3+A1@2+A1@2+A1@1+A1@1+A1@1+A2@2+D3@1 | scalars 708 multiplets 77 | rule {'N': -0.0169, 'N bound': -0.0354, 'X': None, 'X no colour': None, 'X colour': None} | X - N None | odd [-0.0, 0.025] 2 s
+97:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@2+A5@1 | scalars 676 multiplets 45 | rule {'N': -0.0064, 'N bound': -0.0131, 'X': None, 'X no colour': None, 'X colour': None} | X - N None | odd [0.001, 0.021, 0.024, 0.035] 2 s
+98:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@2+A5@1 | scalars 820 multiplets 47 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.0197, 'X no colour': -0.0186, 'X colour': -0.0197} | X - N -0.0197 | odd [-0.004, 0.08, 0.086, 0.097] 2 s
+99:0 A1@1+A1@3+A1@3+A1@3+A1@2+A1@1+A2@2+A5@2+A5@1 | scalars 732 multiplets 35 | rule {'N': -0.0, 'N bound': -0.0, 'X': -0.0084, 'X no colour': -0.0084, 'X colour': -0.0084} | X - N -0.0084 | odd [-0.017, 0.037] 2 s
+101:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@2+A5@1 | scalars 820 multiplets 47 | rule {'N': 0.0, 'N bound': 0.0, 'X': -0.0197, 'X no colour': -0.0186, 'X colour': -0.0197} | X - N -0.0197 | odd [-0.004, 0.08, 0.086, 0.097] 2 s
+102:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@2+A1@1+A5@2+A5@1 | scalars 676 multiplets 45 | rule {'N': -0.0064, 'N bound': -0.0131, 'X': None, 'X no colour': -0.0102, 'X colour': None} | X - N None | odd [0.001, 0.021, 0.024, 0.035] 2 s
+103:0 A1@1+A1@3+A1@3+A1@3+A1@2+A1@1+A2@2+A5@2+A5@1 | scalars 732 multiplets 35 | rule {'N': -0.0, 'N bound': -0.0, 'X': -0.0084, 'X no colour': -0.0084, 'X colour': -0.0084} | X - N -0.0084 | odd [-0.017, 0.037] 2 s
+107:0 A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 700 multiplets 36 | rule {'N': -0.0127, 'N bound': -0.0127, 'X': -0.0122, 'X no colour': -0.0122, 'X colour': -0.0122} | X - N 0.0005 | odd [0.02] 2 s
+108:0 A1@1+A1@3+A1@3+A1@3+A1@3+A1@1+A5@1+A7@2 | scalars 700 multiplets 36 | rule {'N': -0.0127, 'N bound': -0.0127, 'X': -0.0122, 'X no colour': -0.0122, 'X colour': -0.0122} | X - N 0.0005 | odd [0.02] 2 s
+5:0 A1@1+A2@2+A2@2+A2@2+A5@1+D4@3 | scalars 820 multiplets 64 | rule {'N': -0.0338, 'N bound': -0.0338, 'X': -0.0287, 'X no colour': -0.0287, 'X colour': -0.0287} | X - N 0.0051 | odd [-0.0, 0.008, 0.017] 2 s
+15:0 A1@1+A2@3+A2@3+A2@3+A5@1+D4@2 | scalars 820 multiplets 74 | rule {'N': -0.0338, 'N bound': -0.0338, 'X': -0.0287, 'X no colour': -0.0287, 'X colour': -0.0287} | X - N 0.0051 | odd [-0.008, -0.0, 0.03, 0.034] 3 s
+87:0 A1@2+A1@1+A2@1+A5@2+A5@1+D4@3 | scalars 652 multiplets 28 | rule {'N': -0.0317, 'N bound': -0.0317, 'X': -0.0234, 'X no colour': -0.0221, 'X colour': -0.0229} | X - N 0.0083 | odd [-0.008, 0.008, 0.023, 0.037, 0.084] 1 s
+88:0 A1@2+A1@1+A2@1+A5@2+A5@1+D4@3 | scalars 652 multiplets 28 | rule {'N': -0.02, 'N bound': -0.0317, 'X': None, 'X no colour': -0.0135, 'X colour': None} | X - N None | odd [-0.008, 0.008, 0.023, 0.037, 0.084] 2 s
+2:0 A1@1+A1@1+A2@2+A5@2+A5@1+D4@3 | scalars 652 multiplets 28 | rule {'N': -0.0, 'N bound': -0.0, 'X': -0.0084, 'X no colour': -0.0084, 'X colour': -0.0084} | X - N -0.0084 | odd [-0.059, 0.059] 2 s
+3:0 A1@1+A1@2+A1@1+A2@2+A5@1+D3@2+D4@3 | scalars 948 multiplets 55 | rule {'N': -0.0338, 'N bound': -0.0796, 'X': None, 'X no colour': -0.0287, 'X colour': None} | X - N None | odd [-0.075, -0.046, -0.013, -0.004, 0.031, 0.053, 0.059, 0.076, 0.094] 3 s
+8:0 A1@1+A1@2+A1@1+A2@2+A5@1+D3@2+D4@3 | scalars 948 multiplets 55 | rule {'N': -0.0042, 'N bound': -0.0796, 'X': None, 'X no colour': -0.0122, 'X colour': None} | X - N None | odd [-0.075, -0.046, -0.013, -0.004, 0.031, 0.053, 0.059, 0.076, 0.094] 3 s
+9:0 A1@1+A1@1+A2@2+A5@2+A5@1+D4@3 | scalars 652 multiplets 28 | rule {'N': -0.0, 'N bound': -0.0, 'X': -0.0084, 'X no colour': -0.0084, 'X colour': -0.0084} | X - N -0.0084 | odd [-0.059, 0.059] 2 s
+10:0 A1@1+A1@2+A1@1+A2@3+A2@3+A2@3+A5@1+D5@2 | scalars 996 multiplets 39 | rule {'N': -0.0056, 'N bound': -0.0056, 'X': -0.0084, 'X no colour': -0.0084, 'X colour': -0.0084} | X - N -0.0028 | odd [-0.122, -0.03, 0.041, 0.042, 0.08, 0.082, 0.087, 0.144] 2 s
+13:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@1+A5@1+D4@2 | scalars 796 multiplets 74 | rule {'N': None, 'N bound': -0.0535, 'X': None, 'X no colour': None, 'X colour': None} | X - N None | odd [-0.038, -0.013, 0.013, 0.017, 0.042, 0.051, 0.072, 0.076] 3 s
+14:0 A1@1+A1@2+A1@1+A2@3+A2@3+A2@3+A5@1+D5@2 | scalars 652 multiplets 28 | rule {'N': -0.0056, 'N bound': -0.0056, 'X': -0.0084, 'X no colour': -0.0084, 'X colour': -0.0084} | X - N -0.0028 | odd [-0.059, 0.059] 2 s
+18:0 A1@1+A1@2+A1@3+A1@3+A1@3+A1@1+A5@1+D4@2 | scalars 796 multiplets 74 | rule {'N': -0.0092, 'N bound': -0.0535, 'X': None, 'X no colour': -0.0142, 'X colour': None} | X - N None | odd [-0.038, -0.013, 0.013, 0.017, 0.042, 0.051, 0.072, 0.076] 3 s
+19:0 A1@1+A1@2+A1@1+A2@3+A2@3+A2@3+A5@1+D5@2 | scalars 652 multiplets 28 | rule {'N': -0.0056, 'N bound': -0.0056, 'X': -0.0084, 'X no colour': -0.0084, 'X colour': -0.0084} | X - N -0.0028 | odd [-0.059, 0.059] 2 s
+21:0 A1@1+A1@2+A1@1+A2@3+A2@3+A2@3+A5@1+D5@2 | scalars 996 multiplets 39 | rule {'N': -0.0056, 'N bound': -0.0056, 'X': -0.0084, 'X no colour': -0.0084, 'X colour': -0.0084} | X - N -0.0028 | odd [-0.122, -0.03, 0.041, 0.042, 0.08, 0.082, 0.087, 0.144] 3 s
+96:0 A1@3+A1@3+A1@3+A1@1+A1@1+A2@1+A5@2+D3@1 | scalars 676 multiplets 66 | rule {'N': -0.0048, 'N bound': -0.0068, 'X': -0.0127, 'X no colour': -0.0047, 'X colour': -0.0127} | X - N -0.0079 | odd [0.006, 0.015, 0.04, 0.07] 2 s
+96:1 A1@3+A1@3+A1@3+A1@1+A1@1+A2@1+A5@2+D3@1 | scalars 676 multiplets 66 | rule {'N': -0.0048, 'N bound': -0.0068, 'X': -0.0127, 'X no colour': -0.0047, 'X colour': -0.0127} | X - N -0.0079 | odd [0.006, 0.015, 0.04, 0.07] 2 s
+
+## 3. exact masses, grid 6 12 5 3 8 6, cut-off 2.8. WARNING: in 42:0 the eight rows with pole 3e+01 are WRONG (see 4)
+70:0 multiplets 83 classes 55 CLASSES [[0], [3, 5], [7], [16], [45], [46], [47, 48], [51], [93], [94], [96, 97], [106], [112], [226, 244], [227, 247], [229, 245], [233, 251], [262], [264], [265, 267], [274, 275], [295, 415], [297, 416], [299, 419], [300, 420], [302, 408], [306, 412], [308, 414], [309, 403], [310, 402], [311, 404], [312, 405], [314, 407], [315], [316], [318, 319], [328], [334], [336, 337], [340], [355], [356], [359, 361], [363], [372], [384], [422, 438], [454], [455, 456], [457], [458], [459, 460], [461], [462], [463, 464]]
+70:0  226 box 2 | exact -0.023725 rule -0.01689 | p . sum p of fermions -8.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 15 s
+70:0  227 box 2 | exact -0.030951 rule -0.01689 | p . sum p of fermions -8.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 18 s
+70:0  229 box 2 | exact 0.02194 rule 0.01689 | p . sum p of fermions 16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 21 s
+70:0  233 box 2 | exact -0.00339 rule -0.00844 | p . sum p of fermions -8.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 26 s
+70:0  302 box 4 | exact 0.099333 rule 0.09147 | p . sum p of fermions -76.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 39 s
+70:0  306 box 4 | exact 0.001253 rule 0.00704 | p . sum p of fermions -4.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 42 s
+70:0  308 box 4 | exact -0.059514 rule -0.06051 | p . sum p of fermions 68.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 45 s
+70:0  356 box 4 | exact 0.008161 rule 0.01267 | p . sum p of fermions -8.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 58 s
+70:0  359 box 4 | exact 0.047271 rule 0.04222 | p . sum p of fermions -56.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 61 s
+70:0  363 box 4 | exact 0.026936 rule 0.03377 | p . sum p of fermions -56.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 64 s
+70:0  372 box 4 | exact 0.072601 rule 0.06755 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 67 s
+70:0  384 box 4 | exact -0.07938 rule -0.08443 | p . sum p of fermions 112.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 71 s
+70:0  459 box 6 | exact 0.057775 rule 0.07599 | p . sum p of fermions 72.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 83 s
+70:0  461 box 6 | exact 0.084875 rule 0.09288 | p . sum p of fermions 96.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 86 s
+70:0  462 box 6 | exact -0.117767 rule -0.10976 | p . sum p of fermions -96.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 89 s
+70:0  463 box 6 | exact -0.094207 rule -0.07599 | p . sum p of fermions -72.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 92 s
+70:0  0 box 0 | exact 0.065155 rule 0.06614 | p . sum p of fermions 68.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 105 s
+70:0  3 box 0 | exact 0.021789 rule 0.02392 | p . sum p of fermions 20.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 108 s
+70:0  7 box 0 | exact 0.016704 rule 0.0197 | p . sum p of fermions 20.0 | pole 4e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 111 s
+70:0  16 box 0 | exact 0.047895 rule 0.04503 | p . sum p of fermions 44.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 113 s
+70:0  45 box 0 | exact 0.042523 rule 0.04362 | p . sum p of fermions 68.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 127 s
+70:0  46 box 0 | exact -0.047572 rule -0.04081 | p . sum p of fermions -52.0 | pole 6e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 130 s
+70:0  47 box 0 | exact 0.035338 rule 0.03518 | p . sum p of fermions 20.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 133 s
+70:0  51 box 0 | exact 0.040478 rule 0.0394 | p . sum p of fermions 20.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 135 s
+70:0  93 box 0 | exact 0.001606 rule 0.00844 | p . sum p of fermions 32.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 145 s
+70:0  94 box 0 | exact 0.01971 rule 0.03377 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 148 s
+70:0  96 box 0 | exact 0.02194 rule 0.01689 | p . sum p of fermions 32.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 151 s
+70:0  106 box 0 | exact 0.04727 rule 0.04222 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 153 s
+70:0  112 box 0 | exact -0.104712 rule -0.10976 | p . sum p of fermions -136.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 156 s
+70:0  262 box 2 | exact 0.031601 rule 0.03377 | p . sum p of fermions -16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 169 s
+70:0  264 box 2 | exact -0.006838 rule -0.0 | p . sum p of fermions -40.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 173 s
+70:0  265 box 2 | exact 0.038827 rule 0.03377 | p . sum p of fermions -16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 176 s
+70:0  274 box 2 | exact 0.013496 rule 0.00844 | p . sum p of fermions -40.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 179 s
+70:0  334 box 4 | exact 0.075891 rule 0.06895 | p . sum p of fermions -44.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 192 s
+70:0  336 box 4 | exact -0.016178 rule -0.00704 | p . sum p of fermions -68.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 195 s
+70:0  340 box 4 | exact 0.065807 rule 0.06473 | p . sum p of fermions -44.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 199 s
+70:0  355 box 4 | exact -0.098234 rule -0.09147 | p . sum p of fermions 100.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 202 s
+70:0  315 box 4 | exact 0.042028 rule 0.04503 | p . sum p of fermions -44.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 215 s
+70:0  316 box 4 | exact 0.072969 rule 0.06614 | p . sum p of fermions -68.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 218 s
+70:0  318 box 4 | exact 0.031999 rule 0.04081 | p . sum p of fermions -44.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 221 s
+70:0  328 box 4 | exact 0.073219 rule 0.07036 | p . sum p of fermions -68.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 224 s
+70:0  309 box 4 | exact 0.099636 rule 0.10273 | p . sum p of fermions -76.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 237 s
+70:0  310 box 4 | exact 0.084522 rule 0.09429 | p . sum p of fermions -76.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 240 s
+70:0  311 box 4 | exact 0.00047 rule 0.00985 | p . sum p of fermions -76.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 243 s
+70:0  312 box 4 | exact 0.030565 rule 0.02674 | p . sum p of fermions -4.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 246 s
+70:0  314 box 4 | exact -0.071282 rule -0.06614 | p . sum p of fermions 92.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 249 s
+70:0  295 box 4 | exact 0.061926 rule 0.07599 | p . sum p of fermions -64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 262 s
+70:0  297 box 4 | exact 0.064157 rule 0.0591 | p . sum p of fermions -88.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 266 s
+70:0  299 box 4 | exact 0.013497 rule 0.00844 | p . sum p of fermions 8.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 269 s
+70:0  300 box 4 | exact -0.062494 rule -0.06755 | p . sum p of fermions 80.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 273 s
+70:0  422 box 5 | exact 0.05676 rule 0.05031 | p . sum p of fermions -32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 288 s
+70:0  454 box 6 | exact 0.064165 rule 0.0591 | p . sum p of fermions 40.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 299 s
+70:0  455 box 6 | exact 0.038834 rule 0.03377 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 302 s
+70:0  457 box 6 | exact -0.011825 rule -0.01689 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 305 s
+70:0  458 box 6 | exact -0.087817 rule -0.09288 | p . sum p of fermions -104.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 308 s
+100:0 multiplets 107 classes 29 CLASSES [[0, 2, 5, 35, 36, 39], [1, 3, 4, 34, 37, 40], [6, 38], [7, 41], [9, 42], [68], [69], [71, 72, 73, 74, 76, 77], [75], [78], [258, 262, 266], [270, 271, 288, 289, 306, 307], [274, 292, 310], [284, 285, 302, 303, 320, 321], [324, 336], [348, 351, 379, 382, 398, 401], [349, 352, 380, 383, 399, 402], [354, 385, 404], [355, 362, 368, 373, 387, 392], [357, 361, 367, 375, 386, 394], [358, 364, 370, 376, 389, 395], [359, 365, 371, 377, 390, 396], [405, 409, 413], [417, 418, 419, 420, 421, 422], [423], [435], [436, 437, 439, 440, 441, 442], [438, 443], [444]]
+100:0  258 box 1 | exact 0.006728 rule 0.00422 | p . sum p of fermions 32.0 | pole 5e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 17 s
+100:0  270 box 2 | exact 0.02194 rule 0.01689 | p . sum p of fermions -32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 33 s
+100:0  274 box 2 | exact 0.001605 rule 0.00844 | p . sum p of fermions -32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 36 s
+100:0  284 box 2 | exact -0.005621 rule 0.00844 | p . sum p of fermions -32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 40 s
+100:0  355 box 4 | exact 0.008741 rule 0.00844 | p . sum p of fermions 8.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 53 s
+100:0  357 box 4 | exact -0.018884 rule -0.01689 | p . sum p of fermions 8.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 56 s
+100:0  358 box 4 | exact -0.011755 rule -0.00844 | p . sum p of fermions -40.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 61 s
+100:0  359 box 4 | exact 0.052053 rule 0.05066 | p . sum p of fermions -40.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 67 s
+100:0  435 box 6 | exact -0.017749 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 99 s
+100:0  436 box 6 | exact -0.018216 rule -0.0 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 106 s
+100:0  438 box 6 | exact -0.01635 rule -0.03377 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 114 s
+100:0  444 box 6 | exact -0.017749 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 124 s
+100:0  0 box 0 | exact -0.003222 rule 0.0 | p . sum p of fermions -24.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 140 s
+100:0  1 box 0 | exact 0.022053 rule 0.02533 | p . sum p of fermions 24.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 145 s
+100:0  6 box 0 | exact -0.018226 rule -0.02533 | p . sum p of fermions 24.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 155 s
+100:0  7 box 0 | exact -0.031346 rule -0.02533 | p . sum p of fermions 24.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 158 s
+100:0  9 box 0 | exact 0.055313 rule 0.05066 | p . sum p of fermions 24.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 161 s
+100:0  68 box 0 | exact -0.034058 rule -0.02955 | p . sum p of fermions -48.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 180 s
+100:0  69 box 0 | exact -0.002172 rule 0.0 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 189 s
+100:0  71 box 0 | exact 0.005054 rule 0.0 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 195 s
+100:0  75 box 0 | exact -0.034058 rule -0.02955 | p . sum p of fermions -48.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 204 s
+100:0  78 box 0 | exact -0.01528 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 209 s
+100:0  324 box 3 | exact 0.072925 rule 0.06333 | p . sum p of fermions -0.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 243 s
+100:0  348 box 4 | exact -0.039395 rule -0.02533 | p . sum p of fermions 32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 258 s
+100:0  349 box 4 | exact -0.011834 rule -0.01689 | p . sum p of fermions 32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 262 s
+100:0  354 box 4 | exact 0.038827 rule 0.03377 | p . sum p of fermions -64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 265 s
+100:0  405 box 5 | exact 0.006732 rule 0.00422 | p . sum p of fermions -32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 280 s
+100:0  417 box 6 | exact 0.005061 rule -0.0 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 291 s
+100:0  423 box 6 | exact 0.01661 rule 0.02111 | p . sum p of fermions 48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 293 s
+42:0 multiplets 59 classes 34 CLASSES [[0, 7], [1, 6], [3, 5], [10], [12], [14, 16], [18], [48], [170], [186, 207], [190, 211], [200, 221], [202, 223], [205, 206], [226, 316], [228, 318], [232, 274], [233, 275], [235, 277], [243, 285], [251, 293], [253, 295], [262, 304], [264, 306], [322, 325], [323, 326], [328], [329, 330], [331], [339], [351], [367, 369], [371, 374], [372, 373]]
+42:0  186 box 2 | exact -0.02872 rule -0.03377 | p . sum p of fermions 16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 21 s
+42:0  190 box 2 | exact -0.049055 rule -0.04222 | p . sum p of fermions 16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 28 s
+42:0  200 box 2 | exact -0.030951 rule -0.01689 | p . sum p of fermions 40.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 36 s
+42:0  202 box 2 | exact 0.072602 rule 0.06755 | p . sum p of fermions -32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 46 s
+42:0  232 box 4 | exact 0.065868 rule 0.01407 | p . sum p of fermions -16.0 | pole 3e+01 grid 6 12 5 3 8 6 2.8 2e-3 | 63 s
+42:0  233 box 4 | exact 0.099691 rule 0.03518 | p . sum p of fermions -40.0 | pole 3e+01 grid 6 12 5 3 8 6 2.8 2e-3 | 71 s
+42:0  235 box 4 | exact 0.006234 rule -0.04503 | p . sum p of fermions 32.0 | pole 3e+01 grid 6 12 5 3 8 6 2.8 2e-3 | 78 s
+42:0  243 box 4 | exact 0.089004 rule 0.02674 | p . sum p of fermions -16.0 | pole 3e+01 grid 6 12 5 3 8 6 2.8 2e-3 | 85 s
+42:0  328 box 4 | exact 0.001606 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 100 s
+42:0  329 box 4 | exact -0.00562 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 107 s
+42:0  331 box 4 | exact -0.079379 rule -0.08443 | p . sum p of fermions 16.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 114 s
+42:0  339 box 4 | exact 0.047271 rule 0.04222 | p . sum p of fermions -8.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 122 s
+42:0  371 box 6 | exact -0.018216 rule 0.0 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 138 s
+42:0  372 box 6 | exact -0.01635 rule -0.03377 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 145 s
+42:0  0 box 0 | exact 0.018549 rule 0.00844 | p . sum p of fermions -16.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 160 s
+42:0  1 box 0 | exact 0.026994 rule 0.02111 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 167 s
+42:0  3 box 0 | exact 0.020557 rule 0.01267 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 174 s
+42:0  10 box 0 | exact 0.014715 rule 0.01689 | p . sum p of fermions -16.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 187 s
+42:0  12 box 0 | exact 0.033491 rule 0.038 | p . sum p of fermions 32.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 193 s
+42:0  14 box 0 | exact -0.003389 rule -0.00844 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 200 s
+42:0  18 box 0 | exact 0.021941 rule 0.01689 | p . sum p of fermions -16.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 207 s
+42:0  48 box 0 | exact -0.023723 rule -0.01689 | p . sum p of fermions 8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 213 s
+42:0  170 box 1 | exact 0.072662 rule 0.07036 | p . sum p of fermions 8.0 | pole 5e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 231 s
+42:0  205 box 2 | exact -0.039395 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 247 s
+42:0  322 box 4 | exact 0.013246 rule 0.02533 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 264 s
+42:0  323 box 4 | exact 0.043873 rule 0.03377 | p . sum p of fermions -8.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 271 s
+42:0  251 box 4 | exact -0.090521 rule -0.02674 | p . sum p of fermions -40.0 | pole 3e+01 grid 6 12 5 3 8 6 2.8 2e-3 | 300 s
+42:0  253 box 4 | exact 0.000254 rule 0.05348 | p . sum p of fermions -16.0 | pole 3e+01 grid 6 12 5 3 8 6 2.8 2e-3 | 313 s
+42:0  262 box 4 | exact -0.017157 rule 0.04925 | p . sum p of fermions -16.0 | pole 3e+01 grid 6 12 5 3 8 6 2.8 2e-3 | 334 s
+42:0  264 box 4 | exact -0.075736 rule -0.02252 | p . sum p of fermions 56.0 | pole 3e+01 grid 6 12 5 3 8 6 2.8 2e-3 | 354 s
+42:0  226 box 4 | exact -0.014065 rule -0.0 | p . sum p of fermions -40.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 394 s
+42:0  228 box 4 | exact 0.038826 rule 0.03377 | p . sum p of fermions -16.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 410 s
+42:0  351 box 5 | exact 0.072666 rule 0.07036 | p . sum p of fermions -8.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 462 s
+42:0  367 box 6 | exact 0.013504 rule 0.00844 | p . sum p of fermions -8.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 508 s
+87:0 multiplets 28 classes 18 CLASSES [[0], [1], [12], [32], [36], [37, 38, 39], [226, 232, 238], [244], [256], [286], [287], [336, 351, 366], [337, 352, 367], [381, 387, 393], [399], [400], [415], [417]]
+87:0  226 box 1 | exact 0.026961 rule 0.03659 | p . sum p of fermions 60.0 | pole 5e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 16 s
+87:0  286 box 3 | exact 0.084107 rule 0.08443 | p . sum p of fermions 36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 29 s
+87:0  287 box 3 | exact 0.015905 rule 0.00844 | p . sum p of fermions 36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 32 s
+87:0  415 box 6 | exact -0.017243 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 45 s
+87:0  417 box 6 | exact -0.017243 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 48 s
+87:0  0 box 0 | exact -0.047259 rule -0.0591 | p . sum p of fermions 72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 59 s
+87:0  1 box 0 | exact -0.080549 rule -0.0591 | p . sum p of fermions 72.0 | pole 4e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 62 s
+87:0  12 box 0 | exact 0.066769 rule 0.0591 | p . sum p of fermions 72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 75 s
+87:0  32 box 0 | exact -0.000162 rule 0.01689 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 86 s
+87:0  36 box 0 | exact -0.019981 rule -0.00422 | p . sum p of fermions 72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 89 s
+87:0  37 box 0 | exact 0.047733 rule 0.03377 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 91 s
+87:0  244 box 3 | exact -0.013235 rule -0.00844 | p . sum p of fermions -36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 106 s
+87:0  256 box 3 | exact 0.085393 rule 0.08443 | p . sum p of fermions 36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 109 s
+87:0  336 box 4 | exact -0.010398 rule -0.00844 | p . sum p of fermions -48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 123 s
+87:0  337 box 4 | exact 0.008927 rule 0.01689 | p . sum p of fermions 96.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 134 s
+87:0  381 box 5 | exact 0.01225 rule 0.02252 | p . sum p of fermions 12.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 164 s
+87:0  399 box 6 | exact -0.019973 rule -0.00422 | p . sum p of fermions -72.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 189 s
+87:0  400 box 6 | exact -0.019972 rule -0.00422 | p . sum p of fermions -72.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 195 s
+47:0 multiplets 119 classes 32 CLASSES [[0, 34], [1, 3, 6, 27, 28, 31], [2, 4, 5, 26, 29, 32], [7, 30], [8, 25], [13, 33], [50], [51], [53, 54, 55, 56, 58, 59], [57], [93], [214, 228, 242], [215, 216, 229, 230, 243, 244], [217, 225, 231, 239, 245, 253], [256], [272], [288, 292, 359, 363, 400, 404], [289, 290, 360, 361, 401, 402], [291, 362, 403], [294, 365, 406], [299, 300, 315, 316, 330, 331, 344, 345, 371, 372, 385, 386], [301, 317, 332, 346, 373, 387], [302, 314, 329, 347, 370, 388], [304, 318, 333, 349, 374, 390], [305, 319, 334, 350, 375, 391], [411], [412, 413, 414, 425, 426, 427], [415], [433], [434, 435, 437, 448, 449, 450], [436, 451], [438]]
+47:0  214 box 2 | exact -0.032169 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 23 s
+47:0  215 box 2 | exact -0.011834 rule -0.01689 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 35 s
+47:0  217 box 2 | exact -0.039395 rule -0.02533 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 41 s
+47:0  272 box 3 | exact 0.085854 rule 0.07599 | p . sum p of fermions 24.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 65 s
+47:0  299 box 4 | exact 0.039043 rule 0.038 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 89 s
+47:0  301 box 4 | exact -0.057914 rule -0.05488 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 97 s
+47:0  302 box 4 | exact 0.044183 rule 0.04222 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 104 s
+47:0  304 box 4 | exact -0.007363 rule -0.00422 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 111 s
+47:0  305 box 4 | exact 0.039043 rule 0.038 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 115 s
+47:0  433 box 6 | exact -0.016413 rule -0.01689 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 131 s
+47:0  434 box 6 | exact -0.018216 rule -0.0 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 140 s
+47:0  436 box 6 | exact -0.016349 rule -0.03377 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 150 s
+47:0  438 box 6 | exact -0.016413 rule -0.01689 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 162 s
+47:0  0 box 0 | exact 0.028141 rule 0.02533 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 182 s
+47:0  1 box 0 | exact 0.018111 rule 0.02111 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 187 s
+47:0  2 box 0 | exact 0.018167 rule 0.02111 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 192 s
+47:0  7 box 0 | exact -0.056773 rule -0.06333 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 195 s
+47:0  8 box 0 | exact -0.02936 rule -0.02533 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 198 s
+47:0  13 box 0 | exact 0.028223 rule 0.02533 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 203 s
+47:0  50 box 0 | exact -0.015281 rule -0.00844 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 231 s
+47:0  51 box 0 | exact 0.016603 rule 0.02111 | p . sum p of fermions 48.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 241 s
+47:0  53 box 0 | exact 0.005054 rule 0.0 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 259 s
+47:0  57 box 0 | exact -0.002173 rule 0.0 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 274 s
+47:0  93 box 0 | exact -0.002173 rule 0.0 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 280 s
+47:0  256 box 3 | exact 0.085854 rule 0.07599 | p . sum p of fermions -24.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 321 s
+47:0  288 box 4 | exact 0.02194 rule 0.01689 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 354 s
+47:0  289 box 4 | exact -0.005621 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 369 s
+47:0  291 box 4 | exact -0.02872 rule -0.03377 | p . sum p of fermions 64.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 386 s
+47:0  294 box 4 | exact 0.001605 rule 0.00844 | p . sum p of fermions -32.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 401 s
+47:0  411 box 6 | exact -0.002165 rule 0.0 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 438 s
+47:0  412 box 6 | exact 0.005061 rule -0.0 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 443 s
+47:0  415 box 6 | exact -0.015274 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 451 s
+81:0 multiplets 52 classes 24 CLASSES [[0, 46], [1, 30], [13, 42], [60, 61, 62], [84], [100], [107], [242, 246, 250], [254, 258, 262], [266], [274], [286], [318], [326], [358], [370, 405, 428], [373, 408, 431], [381, 390, 396, 399, 419, 422], [382, 387, 393, 400, 416, 423], [439, 443, 447], [451, 481], [457], [487, 519], [503, 505]]
+81:0  242 box 1 | exact 0.004969 rule 0.00844 | p . sum p of fermions 60.0 | pole 5e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 23 s
+81:0  254 box 2 | exact -0.010398 rule -0.00844 | p . sum p of fermions 48.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 63 s
+81:0  318 box 3 | exact -0.005859 rule -0.00844 | p . sum p of fermions 36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 86 s
+81:0  326 box 3 | exact 0.005763 rule 0.00844 | p . sum p of fermions 36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 95 s
+81:0  358 box 3 | exact 0.006197 rule 0.00844 | p . sum p of fermions -36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 104 s
+81:0  381 box 4 | exact 0.011717 rule 0.01689 | p . sum p of fermions -48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 138 s
+81:0  382 box 4 | exact -0.012947 rule -0.01689 | p . sum p of fermions -48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 144 s
+81:0  487 box 6 | exact -0.017242 rule -0.00844 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 176 s
+81:0  503 box 6 | exact -0.017933 rule 0.0 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 180 s
+81:0  0 box 0 | exact -0.011523 rule -0.01689 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 196 s
+81:0  1 box 0 | exact 0.000722 rule -0.0 | p . sum p of fermions 72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 203 s
+81:0  13 box 0 | exact 0.013446 rule 0.01689 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 207 s
+81:0  60 box 0 | exact 0.047734 rule 0.03377 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 231 s
+81:0  84 box 0 | exact -0.019981 rule -0.00422 | p . sum p of fermions 72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 237 s
+81:0  100 box 0 | exact -0.000164 rule 0.01689 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 244 s
+81:0  107 box 0 | exact -0.000163 rule 0.01689 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.8 2e-3 | 247 s
+81:0  266 box 3 | exact -0.005859 rule -0.00844 | p . sum p of fermions -36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 275 s
+81:0  274 box 3 | exact 0.006197 rule 0.00844 | p . sum p of fermions 36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 280 s
+81:0  286 box 3 | exact 0.005763 rule 0.00844 | p . sum p of fermions -36.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 290 s
+81:0  370 box 4 | exact 0.008928 rule 0.01689 | p . sum p of fermions 96.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 313 s
+81:0  373 box 4 | exact -0.010398 rule -0.00844 | p . sum p of fermions -48.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 327 s
+81:0  439 box 5 | exact 0.004973 rule 0.00844 | p . sum p of fermions -60.0 | pole 4e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 407 s
+81:0  451 box 6 | exact -0.019972 rule -0.00422 | p . sum p of fermions -72.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 489 s
+81:0  457 box 6 | exact -0.000155 rule 0.01689 | p . sum p of fermions 0.0 | pole 3e+00 grid 6 12 5 3 8 6 2.8 2e-3 | 512 s
+
+## 4. checks. 42:0 with cut-off 2.3 and 2.0, 70:0 with cut-off 2.0
+42:0  232 box 4 | exact 0.014353 rule 0.01407 | p . sum p of fermions -16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.3 2e-3 | 53 s
+42:0  233 box 4 | exact 0.049048 rule 0.03518 | p . sum p of fermions -40.0 | pole 4e+00 grid 6 12 5 3 8 6 2.3 2e-3 | 86 s
+42:0  235 box 4 | exact -0.045261 rule -0.04503 | p . sum p of fermions 32.0 | pole 4e+00 grid 6 12 5 3 8 6 2.3 2e-3 | 105 s
+42:0  243 box 4 | exact 0.038397 rule 0.02674 | p . sum p of fermions -16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.3 2e-3 | 140 s
+42:0  331 box 4 | exact -0.079212 rule -0.08443 | p . sum p of fermions 16.0 | pole 3e-01 grid 6 12 5 3 8 6 2.3 2e-3 | 235 s
+42:0  339 box 4 | exact 0.047439 rule 0.04222 | p . sum p of fermions -8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.3 2e-3 | 296 s
+42:0  251 box 4 | exact -0.039778 rule -0.02674 | p . sum p of fermions -40.0 | pole 4e+00 grid 6 12 5 3 8 6 2.3 2e-3 | 413 s
+42:0  253 box 4 | exact 0.051932 rule 0.05348 | p . sum p of fermions -16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.3 2e-3 | 475 s
+42:0  262 box 4 | exact 0.033667 rule 0.04925 | p . sum p of fermions -16.0 | pole 4e+00 grid 6 12 5 3 8 6 2.3 2e-3 | 542 s
+42:0  264 box 4 | exact -0.024059 rule -0.02252 | p . sum p of fermions 56.0 | pole 4e+00 grid 6 12 5 3 8 6 2.3 2e-3 | 583 s
+42:0  232 box 4 | exact 0.006472 rule 0.01407 | p . sum p of fermions -16.0 | pole 1e+00 grid 6 12 5 3 8 6 2.0 2e-3 | 85 s
+42:0  233 box 4 | exact 0.042383 rule 0.03518 | p . sum p of fermions -40.0 | pole 1e+00 grid 6 12 5 3 8 6 2.0 2e-3 | 111 s
+42:0  235 box 4 | exact -0.053133 rule -0.04503 | p . sum p of fermions 32.0 | pole 1e+00 grid 6 12 5 3 8 6 2.0 2e-3 | 128 s
+42:0  243 box 4 | exact 0.031658 rule 0.02674 | p . sum p of fermions -16.0 | pole 1e+00 grid 6 12 5 3 8 6 2.0 2e-3 | 143 s
+42:0  331 box 4 | exact -0.078893 rule -0.08443 | p . sum p of fermions 16.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 173 s
+42:0  339 box 4 | exact 0.047757 rule 0.04222 | p . sum p of fermions -8.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 185 s
+42:0  251 box 4 | exact -0.032835 rule -0.02674 | p . sum p of fermions -40.0 | pole 1e+00 grid 6 12 5 3 8 6 2.0 2e-3 | 215 s
+42:0  253 box 4 | exact 0.060016 rule 0.05348 | p . sum p of fermions -16.0 | pole 1e+00 grid 6 12 5 3 8 6 2.0 2e-3 | 226 s
+42:0  262 box 4 | exact 0.040541 rule 0.04925 | p . sum p of fermions -16.0 | pole 1e+00 grid 6 12 5 3 8 6 2.0 2e-3 | 240 s
+42:0  264 box 4 | exact -0.015974 rule -0.02252 | p . sum p of fermions 56.0 | pole 1e+00 grid 6 12 5 3 8 6 2.0 2e-3 | 248 s
+70:0  463 box 6 | exact -0.095939 rule -0.07599 | p . sum p of fermions -72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 23 s
+70:0  132 box 0 | exact -0.104226 rule -0.10976 | p . sum p of fermions 136.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 40 s
+70:0  139 box 0 | exact -0.047391 rule -0.04081 | p . sum p of fermions 52.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 65 s
+70:0  336 box 4 | exact -0.015741 rule -0.00704 | p . sum p of fermions -68.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 95 s
+70:0  355 box 4 | exact -0.098052 rule -0.09147 | p . sum p of fermions 100.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 105 s
+70:0  311 box 4 | exact -3.9e-05 rule 0.00985 | p . sum p of fermions -76.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 128 s
+70:0  465 box 6 | exact -0.095939 rule -0.07599 | p . sum p of fermions 72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 144 s
+70:0  467 box 6 | exact -0.117456 rule -0.10976 | p . sum p of fermions 96.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 147 s
+
+## 5. 42:0 on the grid 12 12 and cut-off 2.0 (these replace the eight), 87:0 whole with cut-off 2.0
+42:0  232 box 4 | exact 0.003389 rule 0.01407 | p . sum p of fermions -16.0 | pole 1e+00 grid 12 12 5 3 8 6 2.0 2e-3 | 65 s
+42:0  233 box 4 | exact 0.039884 rule 0.03518 | p . sum p of fermions -40.0 | pole 1e+00 grid 12 12 5 3 8 6 2.0 2e-3 | 81 s
+42:0  235 box 4 | exact -0.056041 rule -0.04503 | p . sum p of fermions 32.0 | pole 1e+00 grid 12 12 5 3 8 6 2.0 2e-3 | 103 s
+42:0  243 box 4 | exact 0.028915 rule 0.02674 | p . sum p of fermions -16.0 | pole 1e+00 grid 12 12 5 3 8 6 2.0 2e-3 | 127 s
+42:0  251 box 4 | exact -0.029076 rule -0.02674 | p . sum p of fermions -40.0 | pole 1e+00 grid 12 12 5 3 8 6 2.0 2e-3 | 307 s
+42:0  253 box 4 | exact 0.063818 rule 0.05348 | p . sum p of fermions -16.0 | pole 1e+00 grid 12 12 5 3 8 6 2.0 2e-3 | 392 s
+42:0  262 box 4 | exact 0.04391 rule 0.04925 | p . sum p of fermions -16.0 | pole 1e+00 grid 12 12 5 3 8 6 2.0 2e-3 | 499 s
+42:0  264 box 4 | exact -0.012173 rule -0.02252 | p . sum p of fermions 56.0 | pole 1e+00 grid 12 12 5 3 8 6 2.0 2e-3 | 613 s
+87:0  226 box 1 | exact 0.025534 rule 0.03659 | p . sum p of fermions 60.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 125 s
+87:0  286 box 3 | exact 0.084045 rule 0.08443 | p . sum p of fermions 36.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 257 s
+87:0  287 box 3 | exact 0.016998 rule 0.00844 | p . sum p of fermions 36.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 284 s
+87:0  415 box 6 | exact -0.018493 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 402 s
+87:0  417 box 6 | exact -0.018493 rule -0.00844 | p . sum p of fermions -0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 413 s
+87:0  0 box 0 | exact -0.045471 rule -0.0591 | p . sum p of fermions 72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 489 s
+87:0  1 box 0 | exact -0.084856 rule -0.0591 | p . sum p of fermions 72.0 | pole 4e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 516 s
+87:0  12 box 0 | exact 0.067785 rule 0.0591 | p . sum p of fermions 72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 598 s
+87:0  32 box 0 | exact -0.002797 rule 0.01689 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 648 s
+87:0  36 box 0 | exact -0.021975 rule -0.00422 | p . sum p of fermions 72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 663 s
+87:0  37 box 0 | exact 0.048562 rule 0.03377 | p . sum p of fermions 0.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 678 s
+87:0  244 box 3 | exact -0.014434 rule -0.00844 | p . sum p of fermions -36.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 768 s
+87:0  256 box 3 | exact 0.085024 rule 0.08443 | p . sum p of fermions 36.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 799 s
+87:0  336 box 4 | exact -0.009989 rule -0.00844 | p . sum p of fermions -48.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 896 s
+87:0  337 box 4 | exact 0.008418 rule 0.01689 | p . sum p of fermions 96.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 926 s
+87:0  381 box 5 | exact 0.010612 rule 0.02252 | p . sum p of fermions 12.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 1007 s
+87:0  399 box 6 | exact -0.021975 rule -0.00422 | p . sum p of fermions -72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 1033 s
+87:0  400 box 6 | exact -0.021974 rule -0.00422 | p . sum p of fermions -72.0 | pole 3e-01 grid 6 12 5 3 8 6 2.0 2e-3 | 1040 s
+
+## 6. 70:0, the decisive fields on the grid 12 12 and cut-off 2.0
+70:0  3 box 0 | exact 0.020425 rule 0.02392 | p . sum p of fermions 20.0 | pole 3e-01 grid 12 12 5 3 8 6 2.0 2e-3 | 27 s
+70:0  5 box 0 | exact 0.020425 rule 0.02392 | p . sum p of fermions 20.0 | pole 3e-01 grid 12 12 5 3 8 6 2.0 2e-3 | 35 s
+70:0  132 box 0 | exact -0.10419 rule -0.10976 | p . sum p of fermions 136.0 | pole 3e-01 grid 12 12 5 3 8 6 2.0 2e-3 | 64 s
+70:0  139 box 0 | exact -0.046948 rule -0.04081 | p . sum p of fermions 52.0 | pole 3e-01 grid 12 12 5 3 8 6 2.0 2e-3 | 98 s
+70:0  336 box 4 | exact -0.014984 rule -0.00704 | p . sum p of fermions -68.0 | pole 3e-01 grid 12 12 5 3 8 6 2.0 2e-3 | 146 s
+70:0  355 box 4 | exact -0.097609 rule -0.09147 | p . sum p of fermions 100.0 | pole 3e-01 grid 12 12 5 3 8 6 2.0 2e-3 | 157 s
+70:0  311 box 4 | exact 0.000132 rule 0.00985 | p . sum p of fermions -76.0 | pole 3e-01 grid 12 12 5 3 8 6 2.0 2e-3 | 188 s
+70:0  465 box 6 | exact -0.095939 rule -0.07599 | p . sum p of fermions 72.0 | pole 3e-01 grid 12 12 5 3 8 6 2.0 2e-3 | 211 s
+70:0  467 box 6 | exact -0.117456 rule -0.10976 | p . sum p of fermions 96.0 | pole 3e-01 grid 12 12 5 3 8 6 2.0 2e-3 | 217 s
+
+## 7. group searches with the masses of 3 (42:0 and 87:0 here are superseded by 8)
+70:0 VERDICT neutral first | exact - rule rms 0.0058 | odd scalars 64 from 0.0568 to 0.0568
+    N (-0.0458, '', ['139:-0.048:0.17', '467:-0.118:0.17', '465:-0.094:0.17', '311:+0.000:0.17', '404:+0.000:0.17', '337:-0.016:0.17'])
+    N bound (-0.0458, '', ['139:-0.048:0.17', '467:-0.118:0.17', '465:-0.094:0.17', '311:+0.000:0.17', '404:+0.000:0.17', '337:-0.016:0.17'])
+    any (-0.0458, '', ['139:-0.048:0.17', '467:-0.118:0.17', '465:-0.094:0.17', '311:+0.000:0.17', '404:+0.000:0.17', '337:-0.016:0.17'])
+    X (-0.0299, 'cut', ['139:-0.048:0.17', '132:-0.105:0.07', '311:+0.000:0.20', '404:+0.000:0.20', 'colour 345:+0.066:0.07', '355:-0.098:0.17', 'weak 237:-0.024:0.07', 'colour weak 260:-0.024:0.07'])
+    X no colour (-0.0308, 'cut', ['139:-0.048:0.14', '132:-0.105:0.10', '311:+0.000:0.19', '404:+0.000:0.19', '355:-0.098:0.11', '228:-0.031:0.03', 'weak 231:-0.024:0.03', 'weak 232:-0.024:0.03', 'electric 278:+0.032:0.07', '247:-0.031:0.03', 'weak 244:-0.024:0.03', 'weak 255:-0.024:0.03'])
+    X colour (-0.0308, 'cut', ['139:-0.048:0.14', '132:-0.105:0.10', '311:+0.000:0.19', '404:+0.000:0.19', '355:-0.098:0.11', '227:-0.031:0.03', 'colour weak 243:-0.024:0.03', 'colour weak 236:-0.024:0.03', 'colour 289:+0.032:0.07', '248:-0.031:0.03', 'colour weak 259:-0.024:0.03', 'colour weak 257:-0.024:0.03'])
+100:0 VERDICT undecided | exact - rule rms 0.0068 | odd scalars 96 from 0.0067 to 0.0729
+    N (-0.0168, 'cut', ['133:-0.034:0.10', '132:+0.005:0.10', '357:-0.019:0.05', '394:-0.019:0.15', '398:-0.039:0.20', '320:-0.006:0.25', '321:-0.006:0.15'])
+    N bound (-0.0235, '', ['227:-0.018:0.33', '195:-0.018:0.33', '133:-0.034:0.33'])
+    any (-0.0177, 'cut', ['colour weak 496:-0.018:0.50', 'colour weak 492:-0.018:0.50'])
+    X (-0.0177, 'cut', ['colour weak 498:-0.018:0.50', 'colour weak 490:-0.018:0.50'])
+    X no colour (-0.0177, 'cut', ['weak 485:-0.018:0.50', 'weak 478:-0.018:0.50'])
+    X colour (-0.0196, 'cut', ['colour 129:-0.034:0.14', '179:-0.034:0.14', 'colour 188:-0.034:0.14', '389:-0.012:0.14', '376:-0.012:0.14', '321:-0.006:0.14', '303:-0.006:0.14'])
+42:0 VERDICT neutral first | exact - rule rms 0.0308 | odd scalars 64 from 0.0727 to 0.0727
+    N (-0.0611, '', ['251:-0.091:0.17', '266:-0.017:0.17', '264:-0.076:0.17', '293:-0.091:0.17', '309:-0.076:0.17', '304:-0.017:0.17'])
+    N bound (-0.0611, '', ['251:-0.091:0.17', '266:-0.017:0.17', '264:-0.076:0.17', '293:-0.091:0.17', '309:-0.076:0.17', '304:-0.017:0.17'])
+    any (-0.0611, '', ['252:-0.091:0.17', '266:-0.017:0.17', '264:-0.076:0.17', '293:-0.091:0.17', '308:-0.017:0.17', '306:-0.076:0.17'])
+    X (-0.0538, 'cut', ['252:-0.091:0.13', 'colour 268:+0.000:0.05', '263:-0.017:0.13', '264:-0.076:0.13', '293:-0.091:0.13', '308:-0.017:0.13', '309:-0.076:0.13', 'colour 299:+0.000:0.05', 'weak 191:-0.049:0.05', 'colour weak 219:-0.049:0.05'])
+    X no colour (-0.0513, '', ['weak 144:-0.024:0.07', '251:-0.091:0.12', '263:-0.017:0.12', '264:-0.076:0.12', 'electric 261:+0.000:0.07', 'weak 349:+0.002:0.07', '293:-0.091:0.12', '307:-0.017:0.12', '309:-0.076:0.19'])
+    X colour (-0.0527, 'cut', ['colour weak 131:-0.024:0.03', '252:-0.091:0.13', '263:-0.017:0.13', '264:-0.076:0.13', 'colour 270:+0.000:0.03', 'colour 258:+0.000:0.03', 'colour weak 336:+0.002:0.03', '293:-0.091:0.13', '308:-0.017:0.13', '309:-0.076:0.16', 'colour 314:+0.000:0.03', 'colour weak 190:-0.049:0.03', 'colour weak 211:-0.049:0.03'])
+87:0 VERDICT neutral first | exact - rule rms 0.0108 | odd scalars 256 from -0.0132 to 0.0854
+    N (-0.0419, 'cut', ['214:-0.047:0.25', '219:-0.081:0.25', '476:-0.020:0.13', '463:-0.020:0.12', '469:-0.020:0.13', '468:-0.020:0.12'])
+    N bound (-0.0461, '', ['217:-0.081:0.13', '215:-0.081:0.25', '221:-0.047:0.13', '474:-0.020:0.12', '473:-0.020:0.12', '467:-0.020:0.13', '466:-0.020:0.12'])
+    any (-0.0289, 'cut', ['219:-0.081:0.27', '461:-0.017:0.13', '446:-0.017:0.13', '445:-0.017:0.27', '346:+0.009:0.07', '375:+0.009:0.07', '352:+0.009:0.07'])
+    X (-0.0231, 'cut', ['219:-0.081:0.21', 'colour 150:-0.000:0.03', 'colour 162:-0.000:0.00', 'colour 158:-0.000:0.00', 'colour 181:-0.000:0.03', 'colour 178:-0.000:0.06', 'colour 185:-0.000:0.03', 'colour 167:-0.000:0.00', 'electric 177:-0.000:0.03', '460:-0.017:0.11', '447:-0.017:0.11', '445:-0.017:0.21', '346:+0.009:0.05', '376:+0.009:0.05', '352:+0.009:0.05'])
+    X no colour (-0.0316, 'cut', ['214:-0.047:0.18', '219:-0.081:0.18', 'electric 177:-0.000:0.07', '476:-0.020:0.09', '463:-0.020:0.09', '469:-0.020:0.09', '468:-0.020:0.09', 'weak 349:-0.010:0.07', 'weak 370:-0.010:0.07', '352:+0.009:0.07'])
+    X colour (-0.0231, 'cut', ['219:-0.081:0.21', 'colour 150:-0.000:0.07', 'colour 190:-0.000:0.07', 'colour 174:-0.000:0.07', '460:-0.017:0.11', '447:-0.017:0.11', '445:-0.017:0.21', '345:+0.009:0.05', '376:+0.009:0.05', '352:+0.009:0.05'])
+47:0 VERDICT first: weak | exact - rule rms 0.0062 | odd scalars 64 from 0.0859 to 0.0859
+    N (-0.0182, 'cut', ['474:-0.018:0.50', '461:-0.018:0.50'])
+    N bound (-0.0386, '', ['191:-0.057:0.33', '170:-0.057:0.33', '110:-0.002:0.33'])
+    any (-0.0324, '', ['170:-0.057:0.25', '301:-0.058:0.25', 'weak 394:-0.007:0.25', 'weak 356:-0.007:0.25'])
+    X (-0.0324, '', ['170:-0.057:0.25', 'weak 311:-0.007:0.13', 'weak 308:-0.007:0.12', '387:-0.058:0.25', 'weak 355:-0.007:0.12', 'weak 349:-0.007:0.12'])
+    X no colour (-0.0324, '', ['170:-0.057:0.25', 'weak 311:-0.007:0.25', '387:-0.058:0.25', 'weak 353:-0.007:0.25'])
+    X colour (-0.0292, 'cut', ['170:-0.057:0.18', 'colour 182:-0.029:0.06', 'colour 181:-0.029:0.05', 'colour weak 144:-0.015:0.01', 'colour weak 162:-0.015:0.01', '473:-0.018:0.05', '472:-0.018:0.03', 'electric 468:-0.016:0.02', 'weak 311:-0.007:0.03', 'weak 308:-0.007:0.12', 'weak 397:-0.007:0.14', '346:-0.058:0.13', 'weak 353:-0.007:0.07', 'colour weak 223:-0.032:0.02', 'colour weak 234:-0.032:0.03', '239:-0.039:0.03', 'colour weak 238:-0.032:0.02'])
+
+## 8. group searches with the corrected masses. In 87:0 the line 'any' is a neutral group, so N <= -0.0436: the printed word 'colour' only reflects the cut search
+42:0 VERDICT undecided | exact - rule rms 0.0076 | odd scalars 64 from 0.0727 to 0.0727
+    N (-0.03, '', ['252:-0.029:0.25', '293:-0.029:0.25', '201:-0.031:0.25', '222:-0.031:0.25'])
+    N bound (-0.03, '', ['252:-0.029:0.25', '293:-0.029:0.25', '201:-0.031:0.25', '222:-0.031:0.25'])
+    any (-0.03, '', ['252:-0.029:0.25', '294:-0.029:0.25', '201:-0.031:0.25', '221:-0.031:0.25'])
+    X (-0.0286, '', ['colour weak 239:+0.003:0.03', 'colour weak 240:+0.003:0.05', '252:-0.029:0.22', 'weak 279:+0.003:0.02', '294:-0.029:0.17', '201:-0.031:0.22', 'colour weak 199:-0.049:0.05', 'weak 195:-0.049:0.02', 'colour weak 211:-0.049:0.03', '221:-0.031:0.17'])
+    X no colour (-0.0286, '', ['weak 248:+0.003:0.10', '252:-0.029:0.25', '293:-0.029:0.15', 'weak 192:-0.049:0.10', '201:-0.031:0.25', '222:-0.031:0.15'])
+    X colour (-0.0286, '', ['colour weak 236:+0.003:0.10', '252:-0.029:0.25', '294:-0.029:0.15', '201:-0.031:0.25', 'colour weak 199:-0.049:0.10', '221:-0.031:0.15'])
+87:0 VERDICT first: colour | exact - rule rms 0.0123 | odd scalars 256 from -0.0144 to 0.085
+    N (-0.0308, 'cut', ['219:-0.085:0.27', '443:-0.018:0.13', '441:-0.018:0.13', '445:-0.018:0.27', '337:+0.008:0.07', '376:+0.008:0.07', '360:+0.008:0.07'])
+    N bound (-0.0485, '', ['216:-0.085:0.13', '215:-0.085:0.25', '221:-0.045:0.13', '474:-0.022:0.13', '473:-0.022:0.12', '466:-0.022:0.12', '468:-0.022:0.13'])
+    any (-0.0436, 'cut', ['214:-0.045:0.25', '219:-0.085:0.25', '476:-0.022:0.12', '463:-0.022:0.12', '469:-0.022:0.12', '468:-0.022:0.12'])
+    X (-0.0354, 'cut', ['214:-0.045:0.20', '219:-0.085:0.20', 'colour 150:-0.003:0.02', 'colour 178:-0.003:0.05', 'colour 184:-0.003:0.02', 'colour 170:-0.003:0.03', 'colour 168:-0.003:0.03', 'colour 167:-0.003:0.03', 'colour 175:-0.003:0.02', '476:-0.022:0.10', '463:-0.022:0.10', '469:-0.022:0.10', '468:-0.022:0.10'])
+    X no colour (-0.0329, 'cut', ['214:-0.045:0.18', '219:-0.085:0.18', 'electric 177:-0.003:0.07', '476:-0.022:0.09', '463:-0.022:0.09', '469:-0.022:0.09', '468:-0.022:0.09', 'weak 349:-0.010:0.07', 'weak 370:-0.010:0.07', '352:+0.008:0.07'])
+    X colour (-0.0354, 'cut', ['214:-0.045:0.20', '219:-0.085:0.20', 'colour 152:-0.003:0.03', 'colour 149:-0.003:0.03', 'colour 158:-0.003:0.03', 'colour 181:-0.003:0.03', 'colour 178:-0.003:0.03', 'colour 187:-0.003:0.03', '476:-0.022:0.10', '463:-0.022:0.10', '469:-0.022:0.10', '468:-0.022:0.10'])
+
+## 9. group search of 81:0
+81:0 VERDICT first: electric | exact - rule rms 0.0092 | odd scalars 256 from -0.0059 to 0.0062
+    N (-0.0035, '', ['596:-0.000:0.20', '599:-0.000:0.20', '370:+0.009:0.20', '425:-0.013:0.20', '397:-0.013:0.20'])
+    N bound (-0.0035, '', ['596:-0.000:0.20', '599:-0.000:0.20', '370:+0.009:0.20', '425:-0.013:0.20', '397:-0.013:0.20'])
+    any (-0.0179, 'cut', ['colour 563:-0.018:0.50', 'colour 554:-0.018:0.50'])
+    X (-0.0179, 'cut', ['electric 565:-0.018:0.50', 'electric 552:-0.018:0.50'])
+    X no colour (-0.0179, 'cut', ['electric 566:-0.018:0.50', 'electric 551:-0.018:0.50'])
+    X colour (-0.0179, 'cut', ['colour 564:-0.018:0.50', 'colour 553:-0.018:0.50'])

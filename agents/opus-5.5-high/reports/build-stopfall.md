@@ -4,6 +4,24 @@
 
 Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18715 a R18724, solo propuestas. Un autor, sin lector.
 
+## Fórmula de B, lista para usar (build-vac34)
+
+Campos encendidos φ_a con pesos x_a = |φ_a|² ÷ φ², Σ x = 1, y D = F = 0. Cada estado gana M² = κ g² φ². Con t = g² φ² ÷ M_s²:
+
+    V(φ) − V(0) = μ_ex g² M_s² φ² − (M_s⁴ ÷ 32π⁴) Σᵢ ± nᵢ [ J(π κᵢ t) − J(0) + π κᵢ t · π/3 ]
+
++ bosones, − fermiones; nᵢ, grados de libertad reales; μ_ex, la masa² media exacta en el origen en g² M_s². A orden φ⁴:
+
+    V₄ = (g⁴ φ⁴ ÷ 64π²) Σᵢ ± nᵢ κᵢ² · ln(κᵢ t ÷ 0,84).
+
+Las κ:
+
+- **fermiones que quedan:** una pareja cuyas cargas suman las de φ_a (o las opuestas) recibe masa g|φ_a|. κ son los autovalores de A·A, con A la matriz de esas entradas √x_a. Dos grados por autovalor.
+- **bosones ordinarios:** la misma cuenta con los *fermiones que faltan*: uno por escalar ordinario, uno por raíz que queda y uno por cada dirección de Cartan (entrada g p_a φ_a). Dos grados por autovalor.
+- **impares:** κ = Σ_a K_a x_a, con el K de siempre. Dos grados por escalar complejo.
+
+Control: STr κ ÷ 2, en unidades 1/48π², tiene que dar la masa² media de la regla. Programa: `build_stopfall.py line N34 CAMPOS`, o `vac N34 CAMPOS` con la numeración de build-vac24.
+
 ## A. A mano, antes de calcular
 
 Un campo encendido de tamaño φ da a otros estados masa Mᵢ² = κᵢ g² φ². El número κᵢ sale de los productos de árbol. g es el acoplo y M_s² = 1/α′.

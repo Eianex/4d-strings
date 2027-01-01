@@ -1,0 +1,358 @@
+# build-onehalf: output of scripts/build_onehalf.py (and first of build_noright.py)
+
+## hand
+10:19 {'up': {('halves 01', 'hand +0'): 4, ('halves 11', 'hand +1'): 3, ('halves 11', 'hand -1'): 2, ('halves 10', 'hand +0'): 2}, 'down': {('halves 00', 'hand +1'): 4, ('halves 01', 'hand +0'): 4, ('halves 11', 'hand +1'): 2, ('halves 11', 'hand -1'): 5, ('halves 10', 'hand +0'): 4}, 'lepton': {('halves 01', 'hand +0'): 4, ('halves 11', 'hand +1'): 4, ('halves 11', 'hand -1'): 2}}
+    2 top in half [1] H_u*: downs in [0, 0] leptons in [1]
+    1 top in half [1] H_u*: downs in [1, 1] leptons in [1, 1]
+    2 top in half [1] H_u*: downs in [1] leptons in []
+9:18 {'up': {('halves 11', 'hand +1'): 3, ('halves 10', 'hand +0'): 4, ('halves 11', 'hand -1'): 2}, 'down': {('halves 11', 'hand +1'): 2, ('halves 11', 'hand -1'): 5, ('halves 10', 'hand +0'): 8}, 'lepton': {('halves 00', 'hand +1'): 2, ('halves 01', 'hand +0'): 2, ('halves 11', 'hand +1'): 4, ('halves 11', 'hand -1'): 2, ('halves 10', 'hand +0'): 2}}
+    1 top in half [1] H_u*: downs in [] leptons in [0, 0, 1]
+    1 top in half [1] H_u*: downs in [] leptons in [1]
+    2 top in half [1] H_u*: downs in [1] leptons in []
+    1 top in half [1] H_u*: downs in [1, 1] leptons in [1, 1]
+3:1 {'up': {('halves 11', 'hand -1'): 4, ('halves 10', 'hand +0'): 4}, 'down': {('halves 11', 'hand -1'): 6, ('halves 10', 'hand +0'): 4}, 'lepton': {('halves 11', 'hand -1'): 2, ('halves 10', 'hand +0'): 2}}
+    4 top in half [1] H_u*: downs in [] leptons in []
+16:17 {'up': {('halves 11', 'hand -1'): 4, ('halves 10', 'hand +0'): 4}, 'down': {('halves 11', 'hand -1'): 6, ('halves 10', 'hand +0'): 4}, 'lepton': {('halves 11', 'hand -1'): 2, ('halves 10', 'hand +0'): 2}}
+    4 top in half [1] H_u*: downs in [] leptons in []
+17:20 {'up': {('halves 10', 'hand +0'): 4, ('halves 11', 'hand -1'): 4}, 'down': {('halves 10', 'hand +0'): 4, ('halves 11', 'hand -1'): 6}, 'lepton': {('halves 10', 'hand +0'): 2, ('halves 11', 'hand -1'): 2}}
+    4 top in half [1] H_u*: downs in [] leptons in []
+0:14 {'up': {('halves 00', 'hand +1'): 2, ('halves 01', 'hand +0'): 2, ('halves 10', 'hand +0'): 4, ('halves 11', 'hand -1'): 4}, 'down': {('halves 00', 'hand +1'): 4, ('halves 01', 'hand +0'): 4, ('halves 10', 'hand +0'): 4, ('halves 11', 'hand -1'): 6}, 'lepton': {('halves 00', 'hand +1'): 4, ('halves 01', 'hand +0'): 4, ('halves 10', 'hand +0'): 2, ('halves 11', 'hand -1'): 2}}
+    1 top in half [0] H_u*: downs in [1, 1] leptons in [1]
+    2 top in half [1] H_u*: downs in [0, 0] leptons in [0, 0]
+    2 top in half [1] H_u*: downs in [] leptons in []
+8:20 {'up': {('halves 10', 'hand +0'): 6, ('halves 11', 'hand +1'): 2, ('halves 11', 'hand -1'): 1}, 'down': {('halves 10', 'hand +0'): 6, ('halves 11', 'hand -1'): 4, ('halves 11', 'hand +1'): 1}, 'lepton': {('halves 00', 'hand +1'): 2, ('halves 01', 'hand +0'): 2, ('halves 11', 'hand +1'): 2, ('halves 11', 'hand -1'): 1, ('halves 10', 'hand +0'): 2}}
+    1 top in half [1] H_u*: downs in [] leptons in [0, 0, 1]
+    1 top in half [1] H_u*: downs in [1] leptons in []
+    1 top in half [1] H_u*: downs in [1] leptons in [1]
+15:1 {'up': {('halves 00', 'hand +1'): 4, ('halves 10', 'hand +0'): 4, ('halves 11', 'hand -1'): 1}, 'down': {('halves 00', 'hand +1'): 4, ('halves 01', 'hand +0'): 4, ('halves 11', 'hand -1'): 4, ('halves 10', 'hand +0'): 8}, 'lepton': {('halves 00', 'hand +1'): 4}}
+    2 top in half [0] H_u*: downs in [1] leptons in []
+    1 top in half [1] H_u*: downs in [] leptons in []
+12:1 {'up': {('halves 11', 'hand +1'): 6}, 'down': {('halves 10', 'hand +0'): 24}, 'lepton': {('halves 11', 'hand -1'): 3}}
+    6 top in half [1] H_u*: downs in [] leptons in []
+
+## families, STEP 2.9137
+   vacuum: neutral 71 products of three 58 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -63.0
+16:17 | on 63 | roots left: ours 8 (8 = ours alone), hidden 0 | division neutrals without our charges 92 with negative mass^2 24
+   all division neutrals | H_u [47]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 0, 0]: yx y2x-1 y2x-1 / yx y2x-1 y2x-1 / 1 yx-2 yx-2
+      down: rows Q halves [0, 0, 1], columns d halves [0, 0, 0]: x2 x2 x2 / x2 x2 x2 / yx yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 0, 0]: yx x2 x2 / yx x2 x2 / yx2 x3 x3
+   all division neutrals | H_u [49]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 0, 0]: yx-1 y2x-3 y2x-3 / yx-1 y2x-3 y2x-3 / 1 yx-2 yx-2
+      down: rows Q halves [0, 0, 1], columns d halves [0, 0, 0]: x2 x3 x2 / x2 x3 x2 / yx yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 0, 0]: yx x2 x2 / yx x2 x2 / yx x2 x2
+   all division neutrals | H_u [89]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 0, 0]: yx y2 y2 / yx y2 y2 / 1 yx yx
+      down: rows Q halves [0, 0, 1], columns d halves [0, 0, 0]: x x x / x x x / yx yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 0, 0]: yx x x / yx x x / yx2 y2x-2 y2x-2
+   all division neutrals | H_u [91]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 0, 0]: yx-1 y2 y2 / yx-1 y2 y2 / 1 yx yx
+      down: rows Q halves [0, 0, 1], columns d halves [0, 0, 0]: x x4 x / x x4 x / yx yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 0, 0]: yx x x / yx x x / yx x x
+   vacuum: neutral 71 products of three 54 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -63.0
+17:20 | on 63 | roots left: ours 8 (8 = ours alone), hidden 0 | division neutrals without our charges 92 with negative mass^2 8
+   all division neutrals | H_u [43]
+      up: rows Q halves [1, 0, 0], columns u halves [0, 0, 1]: yx-2 yx-2 1 / y2x-1 y2x-1 yx / y2x-1 y2x-1 yx
+      down: rows Q halves [1, 0, 0], columns d halves [0, 0, 0]: yx2 yx2 yx2 / x2 x2 y2x-1 / x2 x2 y2x-1
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 1]: x2 x2 yx / x2 x2 yx / x2 x2 yx
+   all division neutrals | H_u [45]
+      up: rows Q halves [1, 0, 0], columns u halves [0, 0, 1]: yx-2 yx-2 1 / y2x-3 y2x-3 yx-1 / y2x-3 y2x-3 yx-1
+      down: rows Q halves [1, 0, 0], columns d halves [0, 0, 0]: yx2 yx2 yx2 / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 1]: x2 x2 yx / y2x-1 y2x-1 0 / x2 x2 yx
+   all division neutrals | H_u [66]
+      up: rows Q halves [1, 0, 0], columns u halves [0, 0, 1]: yx yx 1 / y2 y2 yx / y2 y2 yx
+      down: rows Q halves [1, 0, 0], columns d halves [0, 0, 0]: yx2 yx2 yx2 / x2 x2 y2x-1 / x2 x2 y2x-1
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 1]: x2 x2 yx / x2 x2 yx / x2 x2 yx
+   all division neutrals | H_u [68]
+      up: rows Q halves [1, 0, 0], columns u halves [0, 0, 1]: yx yx 1 / y2 y2 yx-1 / y2 y2 yx-1
+      down: rows Q halves [1, 0, 0], columns d halves [0, 0, 0]: yx2 yx2 yx2 / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 1]: x2 x2 yx / y2x-1 y2x-1 0 / x2 x2 yx
+   vacuum: neutral 69 products of three 42 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -63.0
+   all division neutrals | H_u [47, 61]
+      up: rows Q halves [1, 0, 0], columns u halves [1, 0, 0]: 1 yx yx / y y2x y2x / y y2x y2x
+      down: rows Q halves [1, 0, 0], columns d halves [0, 0, 0]: yx yx yx / x x x / x x x
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 0, 0]: yx x x / 0 x3 x3 / yx x x
+   all division neutrals | H_u [48, 72]
+      up: rows Q halves [1, 0, 0], columns u halves [1, 0, 0]: 1 yx yx / yx2 y2x y2x / yx2 y2x y2x
+      down: rows Q halves [1, 0, 0], columns d halves [0, 0, 0]: yx yx yx / x x4 x / x x4 x
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 0, 0]: yx x x / yx x x / yx x x
+   vacuum: neutral 65 products of three 16 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -63.0
+   all division neutrals | H_u [12]
+      up: rows Q halves [0, 0, 1], columns u halves [0, 0, 1]: x3 1 yx / 1 x3 yx / yx2 yx2 0
+      down: rows Q halves [0, 0, 1], columns d halves [0, 0, 0]: y2x y2x y2x / y2x y2x y2x / yx yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 1]: y2x y2x y / y2x y2x y / y2x y2x y
+   all division neutrals | H_u [19]
+      up: rows Q halves [0, 0, 1], columns u halves [0, 0, 1]: y2x3 y2x3 yx2 / y2x3 y2x3 yx2 / yx yx 1
+      down: rows Q halves [0, 0, 1], columns d halves [0, 0, 0]: x3 1 x3 / 1 1 1 / yx2 yx2 yx2
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 1]: 1 1 yx / 1 x3 yx / 1 x3 yx
+   all division neutrals | H_u [21]
+      up: rows Q halves [0, 0, 1], columns u halves [0, 0, 1]: y2x y2x y / y2x y2x y / yx yx 1
+      down: rows Q halves [0, 0, 1], columns d halves [0, 0, 0]: x3 y2x 1 / 1 y2x x3 / yx2 yx2 yx2
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 1]: y2 y2 0 / x3 1 yx / 1 x3 yx
+   all division neutrals | H_u [148]
+      up: rows Q halves [0, 0, 1], columns u halves [0, 0, 1]: y2x y2x yx / y2x y2x yx / yx yx x2
+      down: rows Q halves [0, 0, 1], columns d halves [0, 0, 0]: y2x y2x y2x / y2x y2x y2x / yx yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 1]: y2x y2x 0 / y2x y2x yx / y2x y2x yx
+   all division neutrals | H_u [158]
+      up: rows Q halves [0, 0, 1], columns u halves [0, 0, 1]: y2x y2x yx / y2x y2x yx / yx yx x2
+      down: rows Q halves [0, 0, 1], columns d halves [0, 0, 0]: y2x y2x y2x / y2x y2x y2x / yx yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 1]: y2x y2x yx / y2x y2x yx / y2x y2x yx
+   vacuum: neutral 71 products of three 52 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -63.0
+   vacuum: neutral 71 products of three 59 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -63.0
+   all division neutrals | H_u [89]
+      up: rows Q halves [1, 0, 0], columns u halves [0, 0, 1]: yx2 yx2 x / y2x y2x y / y2x y2x y
+      down: rows Q halves [1, 0, 0], columns d halves [1, 0, 0]: x4 y y / yx x x / yx x x
+      lepton: rows L halves [1, 0, 0], columns e halves [0, 0, 1]: yx yx x / 1 1 y / 1 1 y
+   all division neutrals | H_u [265]
+      up: rows Q halves [1, 0, 0], columns u halves [0, 0, 1]: yx yx x / y2 y2 y / y2 y2 y
+      down: rows Q halves [1, 0, 0], columns d halves [1, 0, 0]: y2x yx yx / y x2 x2 / y x2 x2
+      lepton: rows L halves [1, 0, 0], columns e halves [0, 0, 1]: y y x / x x y / x x y
+   all division neutrals | H_u [272]
+      up: rows Q halves [1, 0, 0], columns u halves [0, 0, 1]: y y x / x x yx / x x yx
+      down: rows Q halves [1, 0, 0], columns d halves [1, 0, 0]: x y y / y y2x y2x / y y2x y2x
+      lepton: rows L halves [1, 0, 0], columns e halves [0, 0, 1]: yx yx x / y2 y2 y / y2 y2 y
+   all division neutrals | H_u [305]
+      up: rows Q halves [1, 0, 0], columns u halves [0, 0, 1]: yx yx x2 / x4 x4 yx / x4 x4 yx
+      down: rows Q halves [1, 0, 0], columns d halves [1, 0, 0]: 1 yx yx / yx y2 y2 / yx y2 y2
+      lepton: rows L halves [1, 0, 0], columns e halves [0, 0, 1]: y y 1 / y2x y2x yx / y2x y2x yx
+   all division neutrals | H_u [542]
+      up: rows Q halves [1, 0, 0], columns u halves [0, 0, 1]: y y x / x2 x2 yx / x2 x2 yx
+      down: rows Q halves [1, 0, 0], columns d halves [1, 0, 0]: x y y / y y2x y2x / y y2x y2x
+      lepton: rows L halves [1, 0, 0], columns e halves [0, 0, 1]: yx yx x / y2 y2 y / y2 y2 y
+   vacuum: neutral 65 products of three 17 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -29.0
+   all division neutrals | H_u [42]
+      up: rows Q halves [0, 0, 0], columns u halves [0, 0, 0]: 0 0 0 / 0 0 0 / 0 0 0
+      down: rows Q halves [0, 0, 0], columns d halves [1, 0, 0]: y 0 0 / y 0 0 / y 0 0  (a mirror stays light)
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 0]: 0 0 0 / 0 0 0 / 0 0 0
+   all division neutrals | H_u [256]
+      up: rows Q halves [0, 0, 0], columns u halves [0, 0, 0]: y2x x2 x2 / y2x x2 x2 / y2x x2 x2
+      down: rows Q halves [0, 0, 0], columns d halves [1, 0, 0]: y2x2 y2x2 y2x2 / y2x2 y2x2 y2x2 / y2x2 y2x2 y2x2  (a mirror stays light)
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 0]: y2x2 y2x2 y2x2 / y2x2 y2x2 y2x2 / y2x2 y2x2 y2x2
+   all division neutrals | H_u [319]
+      up: rows Q halves [0, 0, 0], columns u halves [0, 0, 0]: 0 0 0 / 0 0 0 / 0 0 0
+      down: rows Q halves [0, 0, 0], columns d halves [1, 0, 0]: yx 0 0 / yx 0 0 / yx 0 0  (a mirror stays light)
+      lepton: rows L halves [0, 0, 0], columns e halves [0, 0, 0]: 0 0 0 / 0 0 0 / 0 0 0
+   vacuum: neutral 63 products of three 0 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -31.0
+   all division neutrals | H_u [11]
+      up: rows Q halves [0, 0, 0], columns u halves [0, 1, 0]: 1 yx x / 1 yx x / 1 yx x
+      down: rows Q halves [0, 0, 0], columns d halves [1, 1, 1]: y3x yx2 y / yx2 yx yx / yx2 yx yx
+      lepton: rows L halves [1, 0, 0], columns e halves [0, 1, 0]: yx2 y2 yx / y2 yx y2 / y2 yx y2
+   all division neutrals | H_u [65]
+      up: rows Q halves [0, 0, 0], columns u halves [0, 1, 0]: y2x y y2x / y2 yx y2 / y2 yx y2
+      down: rows Q halves [0, 0, 0], columns d halves [1, 1, 1]: y3x y3x yx / y3x y3x yx / y3x y3x yx
+      lepton: rows L halves [1, 0, 0], columns e halves [0, 1, 0]: yx y2x2 yx / x3 yx3 x3 / x3 yx3 x3
+   all division neutrals | H_u [491]
+      up: rows Q halves [0, 0, 0], columns u halves [0, 1, 0]: x3 yx x3 / x3 yx 1 / x yx 1
+      down: rows Q halves [0, 0, 0], columns d halves [1, 1, 1]: y3x yx y / y3x yx yx / y3x yx yx
+      lepton: rows L halves [1, 0, 0], columns e halves [0, 1, 0]: yx y2 yx2 / y2 yx y2 / y2 yx y2
+   vacuum: neutral 63 products of three 0 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -57.0
+   all division neutrals | H_u [500, 502]
+      up: rows Q halves [1, 1, 1], columns u halves [1, 1, 1]: 1 x4 x3 / 1 x4 x3 / 1 x4 x3  (a mirror stays light)
+      down: rows Q halves [1, 1, 1], columns d halves [0, 0, 0]: yx yx yx / yx yx yx / yx yx yx  (a mirror stays light)
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 1, 1]: yx2 yx2 yx2 / yx2 yx2 yx2 / yx2 yx2 yx2  (a mirror stays light)
+   all division neutrals | H_u [504, 506]
+      up: rows Q halves [1, 1, 1], columns u halves [1, 1, 1]: x3 x4 1 / x3 x4 1 / x3 x4 1  (a mirror stays light)
+      down: rows Q halves [1, 1, 1], columns d halves [0, 0, 0]: yx yx yx / yx yx yx / yx yx yx  (a mirror stays light)
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 1, 1]: yx2 yx2 yx2 / yx2 yx2 yx2 / yx2 yx2 yx2  (a mirror stays light)
+   all division neutrals | H_u [520, 522]
+      up: rows Q halves [1, 1, 1], columns u halves [1, 1, 1]: x3 1 x3 / x3 1 x3 / x3 1 x3  (a mirror stays light)
+      down: rows Q halves [1, 1, 1], columns d halves [0, 0, 0]: yx yx yx / yx yx yx / yx yx yx  (a mirror stays light)
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 1, 1]: yx2 yx2 yx2 / yx2 yx2 yx2 / yx2 yx2 yx2  (a mirror stays light)
+   vacuum: neutral 71 products of three 52 | Optimization terminated successfully. (HiGHS Status 7: Optimal) | bound -63.0
+10:19 | on 63 | roots left: ours 8 (8 = ours alone), hidden 0 | division neutrals without our charges 112 with negative mass^2 0
+   all division neutrals | H_u [89]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 0, 0]: y y2x y2x / y y2x y2x / x yx2 yx2
+      down: rows Q halves [0, 0, 1], columns d halves [1, 0, 0]: y x x / y x x / x5 yx2 yx2
+      lepton: rows L halves [1, 1, 0], columns e halves [1, 0, 0]: x y-1x4 y-1x4 / x y-1x4 y-1x4 / y x x
+   all division neutrals | H_u [90]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 0, 0]: y y2 y2 / y y2 y2 / x yx yx
+      down: rows Q halves [0, 0, 1], columns d halves [1, 0, 0]: y x x / y x x / x5 yx2 yx2
+      lepton: rows L halves [1, 1, 0], columns e halves [1, 0, 0]: x y-1x4 y-1x4 / x y-1x4 y-1x4 / y x x
+   all division neutrals | H_u [310]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 0, 0]: yx x4 x4 / yx x4 x4 / x2 yx yx
+      down: rows Q halves [0, 0, 1], columns d halves [1, 0, 0]: yx y2 y2 / yx y2 y2 / 1 yx-1 yx-1
+      lepton: rows L halves [1, 1, 0], columns e halves [1, 0, 0]: 1 y y / 1 y y / yx-1 y2x-1 y2x-1
+   all division neutrals | H_u [543, 551]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 0, 0]: yx x2 x2 / yx x2 x2 / x y y
+      down: rows Q halves [0, 0, 1], columns d halves [1, 0, 0]: y y2x-1 y2x-1 / y y2x-1 y2x-1 / x y y
+      lepton: rows L halves [1, 1, 0], columns e halves [1, 0, 0]: x yx yx / x yx yx / y y2 y2
+
+## families, STEP 0.0437
+16:17 | on 63 | roots left: ours 8 (8 = ours alone), hidden 0 | division neutrals without our charges 92 with negative mass^2 24
+   all division neutrals | H_u [47]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx yx2 y2x / x2 x3 yx2 / 1 x3 yx
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx yx y2 / yx2 yx2 y2 / x2 x2 y
+   all division neutrals | H_u [49]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx yx2 y2x / 1 x3 yx / x2 x3 yx2
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx2 yx2 y2 / yx yx y2 / x2 x2 y
+   all division neutrals | H_u [89]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx2 yx y2x2 / x3 x2 yx2 / x3 1 yx
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx yx y2 / yx2 yx2 y2 / x2 x2 y
+   all division neutrals | H_u [91]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx2 yx y2x2 / x3 1 yx / x3 x2 yx2
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx2 yx2 y2 / yx yx y2 / x2 x2 y
+17:20 | on 63 | roots left: ours 8 (8 = ours alone), hidden 0 | division neutrals without our charges 92 with negative mass^2 8
+   all division neutrals | H_u [43]
+      up: rows Q halves [1, 1, 0], columns u halves [0, 1, 1]: yx3 x2 x3 / yx 1 x3 / y2x2 yx yx2
+      down: rows Q halves [1, 1, 0], columns d halves [0, 0, 1]: yx2 yx2 x2 / yx2 yx2 x2 / y2x y2x yx
+      lepton: rows L halves [1, 1, 1], columns e halves [0, 1, 1]: yx x3 x3 / yx x3 x3 / yx2 x2 x2
+   all division neutrals | H_u [45]
+      up: rows Q halves [1, 1, 0], columns u halves [0, 1, 1]: yx 1 x3 / yx3 x2 x3 / y2x2 yx yx2
+      down: rows Q halves [1, 1, 0], columns d halves [0, 0, 1]: yx2 yx2 x2 / yx2 yx2 x2 / y2x y2x yx
+      lepton: rows L halves [1, 1, 1], columns e halves [0, 1, 1]: yx x3 x3 / yx x3 x3 / yx2 x2 x2
+   all division neutrals | H_u [66]
+      up: rows Q halves [1, 1, 0], columns u halves [0, 1, 1]: yx3 x3 x2 / yx x3 1 / y2x2 yx2 yx
+      down: rows Q halves [1, 1, 0], columns d halves [0, 0, 1]: yx2 yx2 x2 / yx2 yx2 x2 / y2x y2x yx
+      lepton: rows L halves [1, 1, 1], columns e halves [0, 1, 1]: yx x3 x3 / yx x3 x3 / yx2 x2 x2
+   all division neutrals | H_u [68]
+      up: rows Q halves [1, 1, 0], columns u halves [0, 1, 1]: yx x3 1 / yx3 x3 x2 / y2x2 yx2 yx
+      down: rows Q halves [1, 1, 0], columns d halves [0, 0, 1]: yx2 yx2 x2 / yx2 yx2 x2 / y2x y2x yx
+      lepton: rows L halves [1, 1, 1], columns e halves [0, 1, 1]: yx x3 x3 / yx x3 x3 / yx2 x2 x2
+3:1 | on 63 | roots left: ours 8 (8 = ours alone), hidden 0 | division neutrals without our charges 124 with negative mass^2 28
+   all division neutrals | H_u [47]
+      up: rows Q halves [1, 0, 0], columns u halves [1, 1, 0]: x2 1 yx / yx2 y y2x / yx2 y y2x
+      down: rows Q halves [1, 0, 0], columns d halves [1, 1, 1]: x2 x2 x2 / y-1x2 yx y-1x2 / y-1x2 yx y-1x2
+      lepton: rows L halves [1, 1, 0], columns e halves [1, 1, 0]: x x y / x x y / yx y-1x2 x
+   all division neutrals | H_u [48]
+      up: rows Q halves [1, 0, 0], columns u halves [1, 1, 0]: 1 x2 yx / yx2 yx2 y2x2 / yx2 yx2 y2x2
+      down: rows Q halves [1, 0, 0], columns d halves [1, 1, 1]: x2 x2 x2 / y-1x2 y-1x2 yx / y-1x2 y-1x2 yx
+      lepton: rows L halves [1, 1, 0], columns e halves [1, 1, 0]: x x y / x x y / y-1x2 yx x
+   all division neutrals | H_u [61]
+      up: rows Q halves [1, 0, 0], columns u halves [1, 1, 0]: 1 x2 yx / y yx2 y2x / y yx2 y2x
+      down: rows Q halves [1, 0, 0], columns d halves [1, 1, 1]: x2 x2 x2 / yx yx yx / yx yx yx
+      lepton: rows L halves [1, 1, 0], columns e halves [1, 1, 0]: x x y / x x y / y-1x2 yx x
+   all division neutrals | H_u [72]
+      up: rows Q halves [1, 0, 0], columns u halves [1, 1, 0]: x2 1 yx / yx2 yx2 y2x2 / yx2 yx2 y2x2
+      down: rows Q halves [1, 0, 0], columns d halves [1, 1, 1]: x2 x2 x2 / yx y-1x2 y-1x2 / yx y-1x2 y-1x2
+      lepton: rows L halves [1, 1, 0], columns e halves [1, 1, 0]: x x y / x x y / yx y-1x2 x
+
+STEP 0.4871
+16:17 | on 63 | roots left: ours 8 (8 = ours alone), hidden 0 | division neutrals without our charges 92 with negative mass^2 24
+   all division neutrals | H_u [47]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx yx2 y2x / x2 x3 yx2 / 1 x3 yx
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx yx y2 / yx2 yx2 y2 / x2 x2 y
+   all division neutrals | H_u [49]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx yx2 y2x / 1 x3 yx / x2 x3 yx2
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx2 yx2 y2 / yx yx y2 / x2 x2 y
+   all division neutrals | H_u [89]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx2 yx y2x2 / x3 x2 yx2 / x3 1 yx
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx yx y2 / yx2 yx2 y2 / x2 x2 y
+   all division neutrals | H_u [91]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx2 yx y2x2 / x3 1 yx / x3 x2 yx2
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx2 yx2 y2 / yx yx y2 / x2 x2 y
+STEP 0.9137
+16:17 | on 63 | roots left: ours 8 (8 = ours alone), hidden 0 | division neutrals without our charges 92 with negative mass^2 24
+   all division neutrals | H_u [47]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx yx2 y2x / x2 x3 yx2 / 1 x3 yx
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx yx y2 / yx2 yx2 y2 / x2 x2 y
+   all division neutrals | H_u [49]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx yx2 y2x / 1 x3 yx / x2 x3 yx2
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: yx yx yx / x2 x2 x2 / x2 x2 x2
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx2 yx2 y2 / yx yx y2 / x2 x2 y
+   all division neutrals | H_u [89]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx2 yx y2x2 / x3 x2 yx2 / x3 1 yx
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: y-1x2 y-1x2 y-1x2 / y-2x3 y-2x3 y-2x3 / y-2x3 y-2x3 y-2x3
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx yx x / yx2 yx2 y2 / x2 x2 y
+   all division neutrals | H_u [91]
+      up: rows Q halves [0, 1, 1], columns u halves [1, 1, 0]: yx2 yx y2x2 / x3 1 yx / x3 x2 yx2
+      down: rows Q halves [0, 1, 1], columns d halves [1, 1, 1]: y-1x2 y-1x2 y-1x2 / y-2x3 y-2x3 y-2x3 / y-2x3 y-2x3 y-2x3
+      lepton: rows L halves [0, 0, 1], columns e halves [1, 1, 0]: yx2 yx2 y2 / yx yx x / x2 x2 y
+STEP 1.0713
+16:17 | on 63 | roots left: ours 8 (8 = ours alone), hidden 0 | division neutrals without our charges 92 with negative mass^2 24
+   all division neutrals | H_u [47]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 1, 0]: yx yx2 y2x / yx yx2 y2x / 1 x3 yx
+      down: rows Q halves [0, 0, 1], columns d halves [1, 0, 0]: yx x2 y2 / yx x2 y2 / x3 yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 1, 0]: yx yx y2x-1 / yx yx y2x-1 / y-1x4 y-1x4 x2
+   all division neutrals | H_u [49]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 1, 0]: yx-1 yx2 y2 / yx-1 yx2 y2 / 1 x3 yx
+      down: rows Q halves [0, 0, 1], columns d halves [1, 0, 0]: yx y2 x2 / yx y2 x2 / x3 yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 1, 0]: yx yx y2x-1 / yx yx y2x-1 / yx yx x2
+   all division neutrals | H_u [89]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 1, 0]: yx2 yx y2x / yx2 yx y2x / x3 1 yx
+      down: rows Q halves [0, 0, 1], columns d halves [1, 0, 0]: y-1x3 x x2 / y-1x3 x x2 / x3 yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 1, 0]: y-1x3 y-1x3 x / y-1x3 y-1x3 x / y-1x4 y-1x4 x2
+   all division neutrals | H_u [91]
+      up: rows Q halves [0, 0, 1], columns u halves [1, 1, 0]: yx2 yx-1 y2 / yx2 yx-1 y2 / x3 1 yx
+      down: rows Q halves [0, 0, 1], columns d halves [1, 0, 0]: y-1x3 x2 x / y-1x3 x2 x / x3 yx yx
+      lepton: rows L halves [0, 0, 0], columns e halves [1, 1, 0]: y-1x3 y-1x3 x / y-1x3 y-1x3 x / y-1x3 y-1x3 x
+
+## first (build_noright.py)
+STRING 16:17 forces A1@1+A2@3+A5@1+A7@2 | ordinary 174 {'charged': 3, 'colour': 36, 'neutral': 71, 'weak': 18, 'eight, neutral': 28, 'colour and weak': 18} masses by the rule
+   mass^2 charged            multiplets   3 negative   0 least +0.0113 largest +0.0507
+   mass^2 colour             multiplets   3 negative   0 least +0.0113 largest +0.0507
+   mass^2 colour and weak    multiplets   3 negative   1 least -0.0113 largest +0.0422
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0127 largest +0.0127
+   mass^2 neutral            multiplets  36 negative  12 least -0.1013 largest +0.0929
+   mass^2 weak               multiplets   3 negative   1 least -0.0113 largest +0.0422
+   neutral only   -0.0038 (search cut) fields {'neutral': 6} | forces broken {'A2@3': '3/8'}
+   no colour      -0.0070 (search cut) fields {'neutral': 4, 'weak': 2} | forces broken {'weak': '0/3', 'A2@3': '3/8', 'colour SU(4)': '15/35'}
+   with colour    -0.0070 (search cut) fields {'neutral': 3, 'weak': 1, 'colour': 1, 'colour and weak': 1} | forces broken {'weak': '0/3', 'A2@3': '3/8', 'colour SU(4)': '15/35'}
+   with weak      -0.0070 (search cut) fields {'neutral': 4, 'weak': 2} | forces broken {'weak': '0/3', 'A2@3': '3/8', 'colour SU(4)': '15/35'}
+   with eights    -0.0052 (search cut) fields {'neutral': 8, 'eight, neutral': 4, 'weak': 2, 'colour': 1, 'colour and weak': 2} | forces broken {'weak': '0/3', 'A2@3': '3/8', 'colour SU(4)': '3/35'}
+   ANYTHING       -0.0070 (search cut) fields {'neutral': 4, 'weak': 2, 'colour': 1, 'colour and weak': 2} | forces broken {'weak': '0/3', 'A2@3': '3/8', 'colour SU(4)': '3/35'}
+   division multiplets (kinds, negative): {('neutral', True): 12, ('neutral', False): 18, ('colour and weak/weak', False): 2, ('eight, neutral', False): 2, ('charged/colour/neutral', False): 2} 14 s
+STRING 17:20 forces A1@1+A1@3+A1@3+A1@3+A5@1+A7@2 | ordinary 174 {'weak': 18, 'colour and weak': 18, 'neutral': 71, 'eight, neutral': 28, 'charged': 3, 'colour': 36} masses by the rule
+   mass^2 charged            multiplets   2 negative   0 least +0.0478 largest +0.0872
+   mass^2 colour             multiplets   2 negative   0 least +0.0478 largest +0.0872
+   mass^2 colour and weak    multiplets   3 negative   2 least -0.0113 largest +0.0169
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0070 largest +0.0070
+   mass^2 neutral            multiplets  32 negative   8 least -0.1070 largest +0.1013
+   mass^2 weak               multiplets   3 negative   2 least -0.0113 largest +0.0169
+   neutral only   -0.0169 (search cut) fields {'neutral': 2} | forces broken {}
+   no colour      -0.0169 (search cut) fields {'neutral': 2} | forces broken {}
+   with colour    -0.0053 (search cut) fields {'colour and weak': 2, 'neutral': 5} | forces broken {'A1@3': '0/3', 'weak': '0/3', 'colour SU(4)': '24/35'}
+   with weak      +0.0017 (search cut) fields {'neutral': 6, 'eight, neutral': 4, 'charged': 1, 'colour and weak': 3, 'weak': 1} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', "A1@3''": '0/3', 'weak': '0/3', 'colour SU(4)': '3/35'}
+   with eights    -0.0035 (search cut) fields {'neutral': 5, 'eight, neutral': 4, 'colour': 1, 'colour and weak': 2, 'weak': 2} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', "A1@3''": '0/3', 'weak': '0/3', 'colour SU(4)': '3/35'}
+   ANYTHING       -0.0056 (search cut) fields {'neutral': 3} | forces broken {'A1@3': '0/3'}
+   division multiplets (kinds, negative): {('neutral', False): 18, ('charged/colour/neutral', False): 2, ('neutral', True): 4, ('eight, neutral', False): 2, ('colour and weak/weak', False): 2} 10 s
+STRING 3:1 forces A1@1+A1@1+A2@3+A5@1+A7@2 | ordinary 172 {'neutral': 69, 'weak': 18, 'colour and weak': 18, 'charged': 3, 'colour': 36, 'eight, neutral': 28} masses by the rule
+   mass^2 charged            multiplets   3 negative   0 least +0.0056 largest +0.0675
+   mass^2 colour             multiplets   3 negative   0 least +0.0056 largest +0.0675
+   mass^2 colour and weak    multiplets   2 negative   1 least -0.0113 largest +0.0338
+   mass^2 eight, neutral     multiplets   1 negative   0 least +0.0324 largest +0.0324
+   mass^2 neutral            multiplets  26 negative   6 least -0.1154 largest +0.1126
+   mass^2 weak               multiplets   2 negative   1 least -0.0113 largest +0.0338
+   neutral only   -0.0056 (search cut) fields {'neutral': 5} | forces broken {'A1@1': '0/3'}
+   no colour      -0.0101 (search cut) fields {'weak': 2, 'neutral': 3} | forces broken {'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '24/35'}
+   with colour    -0.0101 (search cut) fields {'weak': 2, 'colour and weak': 2, 'neutral': 3} | forces broken {'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '15/35'}
+   with weak      -0.0101 (search cut) fields {'colour and weak': 4, 'neutral': 3} | forces broken {'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '15/35'}
+   with eights    -0.0073 (search cut) fields {'colour and weak': 2, 'weak': 1, 'colour': 1, 'eight, neutral': 4, 'neutral': 5} | forces broken {'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '15/35'}
+   ANYTHING       -0.0101 (search cut) fields {'weak': 2, 'neutral': 3} | forces broken {'weak': '0/3', 'A1@1': '0/3', 'colour SU(4)': '24/35'}
+   division multiplets (kinds, negative): {('neutral', False): 14, ('colour and weak/weak', False): 2, ('neutral', True): 8, ('charged/colour/neutral', False): 2, ('eight, neutral', False): 2} 10 s
+17:20 with 900 steps of search
+   mass^2 colour             multiplets   2 negative   0 least +0.0478 largest +0.0872
+   mass^2 colour and weak    multiplets   3 negative   2 least -0.0113 largest +0.0169
+   mass^2 weak               multiplets   3 negative   2 least -0.0113 largest +0.0169
+   neutral only   -0.0169  fields {'neutral': 2} | forces broken {}
+   no colour      -0.0169  fields {'neutral': 2} | forces broken {}
+   with colour    -0.0053 (search cut) fields {'colour and weak': 2, 'neutral': 5} | forces broken {'A1@3': '0/3', 'weak': '0/3', 'colour SU(4)': '24/35'}
+   with weak      -0.0049 (search cut) fields {'weak': 2, 'neutral': 4} | forces broken {'A1@3': '0/3', 'weak': '0/3', 'colour SU(4)': '24/35'}
+   with eights    -0.0035 (search cut) fields {'neutral': 5, 'eight, neutral': 4, 'colour': 1, 'colour and weak': 2, 'weak': 2} | forces broken {'A1@3': '0/3', "A1@3'": '0/3', "A1@3''": '0/3', 'weak': '0/3', 'colour SU(4)': '3/35'}
+   ANYTHING       -0.0056 (search cut) fields {'neutral': 3} | forces broken {'A1@3': '0/3'}
+3:1 neutral division scalars 132 | (rest of the multiplet, turns, mass^2, size): multiplets, conjugates counted [(('also in the multiplet: colour', 1, 0.0802, 15), 2), (('also in the multiplet: colour', 5, 0.0802, 15), 2), (('also in the multiplet: nothing of ours', 1, -0.0718, 2), 2), (('also in the multiplet: nothing of ours', 1, -0.0887, 1), 2), (('also in the multiplet: nothing of ours', 1, 0.0422, 1), 2), (('also in the multiplet: nothing of ours', 1, 0.0591, 2), 2), (('also in the multiplet: nothing of ours', 1, 0.0661, 3), 2), (('also in the multiplet: nothing of ours', 1, 0.0675, 3), 2), (('also in the multiplet: nothing of ours', 1, 0.0746, 6), 2), (('also in the multiplet: nothing of ours', 1, 0.0844, 6), 2), (('also in the multiplet: nothing of ours', 3, -0.0113, 3), 4), (('also in the multiplet: nothing of ours', 3, -0.045, 1), 4), (('also in the multiplet: nothing of ours', 3, 0.0521, 3), 4), (('also in the multiplet: nothing of ours', 5, -0.0718, 2), 2), (('also in the multiplet: nothing of ours', 5, -0.0887, 1), 2), (('also in the multiplet: nothing of ours', 5, 0.0422, 1), 2), (('also in the multiplet: nothing of ours', 5, 0.0591, 2), 2), (('also in the multiplet: nothing of ours', 5, 0.0661, 3), 2), (('also in the multiplet: nothing of ours', 5, 0.0675, 3), 2), (('also in the multiplet: nothing of ours', 5, 0.0746, 6), 2), (('also in the multiplet: nothing of ours', 5, 0.0844, 6), 2)]
+    pairs Q {('Q half 0', 'mirror half 1', 'in a charged multiplet', 0.0802): 4}
+    pairs u {}
+    pairs d {}
+    pairs L {('L half 0', 'mirror half 1', 'in a charged multiplet', 0.0802): 4}
+    pairs e {}
+16:17 neutral division scalars 100 | (rest of the multiplet, turns, mass^2, size): multiplets, conjugates counted [(('also in the multiplet: colour', 3, 0.0464, 15), 4), (('also in the multiplet: nothing of ours', 1, -0.0028, 1), 2), (('also in the multiplet: nothing of ours', 1, -0.0056, 1), 2), (('also in the multiplet: nothing of ours', 1, -0.0619, 1), 2), (('also in the multiplet: nothing of ours', 1, -0.0647, 1), 2), (('also in the multiplet: nothing of ours', 1, -0.0929, 1), 2), (('also in the multiplet: nothing of ours', 1, 0.0591, 3), 2), (('also in the multiplet: nothing of ours', 1, 0.0675, 3), 2), (('also in the multiplet: nothing of ours', 1, 0.0788, 1), 2), (('also in the multiplet: nothing of ours', 1, 0.0816, 3), 2), (('also in the multiplet: nothing of ours', 1, 0.0872, 3), 2), (('also in the multiplet: nothing of ours', 1, 0.0901, 1), 2), (('also in the multiplet: nothing of ours', 3, -0.0422, 1), 4), (('also in the multiplet: nothing of ours', 3, 0.0169, 1), 4), (('also in the multiplet: nothing of ours', 3, 0.0253, 1), 4), (('also in the multiplet: nothing of ours', 3, 0.0464, 1), 4), (('also in the multiplet: nothing of ours', 5, -0.0028, 1), 2), (('also in the multiplet: nothing of ours', 5, -0.0056, 1), 2), (('also in the multiplet: nothing of ours', 5, -0.0619, 1), 2), (('also in the multiplet: nothing of ours', 5, -0.0647, 1), 2), (('also in the multiplet: nothing of ours', 5, -0.0929, 1), 2), (('also in the multiplet: nothing of ours', 5, 0.0591, 3), 2), (('also in the multiplet: nothing of ours', 5, 0.0675, 3), 2), (('also in the multiplet: nothing of ours', 5, 0.0788, 1), 2), (('also in the multiplet: nothing of ours', 5, 0.0816, 3), 2), (('also in the multiplet: nothing of ours', 5, 0.0872, 3), 2), (('also in the multiplet: nothing of ours', 5, 0.0901, 1), 2)]
+    pairs Q {('Q half 0', 'mirror half 1', 'in a charged multiplet', 0.0464): 4, ('Q half 0', 'mirror half 1', 'pure neutral', -0.0422): 2}
+    pairs u {('u half 0', 'mirror half 1', 'pure neutral', -0.0929): 2}
+    pairs d {('d half 1', 'mirror half 0', 'pure neutral', -0.0929): 2, ('d half 0', 'mirror half 1', 'pure neutral', -0.0929): 4}
+    pairs L {('L half 0', 'mirror half 1', 'in a charged multiplet', 0.0464): 4, ('L half 0', 'mirror half 1', 'pure neutral', -0.0422): 4, ('L half 1', 'mirror half 0', 'pure neutral', -0.0422): 2}
+    pairs e {('e half 0', 'mirror half 1', 'pure neutral', -0.0929): 2}
+17:20 neutral division scalars 100 | (rest of the multiplet, turns, mass^2, size): multiplets, conjugates counted [(('also in the multiplet: colour', 1, 0.0746, 15), 2), (('also in the multiplet: colour', 5, 0.0746, 15), 2), (('also in the multiplet: nothing of ours', 1, -0.0985, 1), 2), (('also in the multiplet: nothing of ours', 1, 0.0113, 2), 4), (('also in the multiplet: nothing of ours', 1, 0.045, 2), 4), (('also in the multiplet: nothing of ours', 1, 0.0746, 1), 2), (('also in the multiplet: nothing of ours', 1, 0.0872, 4), 4), (('also in the multiplet: nothing of ours', 3, -0.0422, 1), 4), (('also in the multiplet: nothing of ours', 3, 0.0422, 2), 8), (('also in the multiplet: nothing of ours', 5, -0.0985, 1), 2), (('also in the multiplet: nothing of ours', 5, 0.0113, 2), 4), (('also in the multiplet: nothing of ours', 5, 0.045, 2), 4), (('also in the multiplet: nothing of ours', 5, 0.0746, 1), 2), (('also in the multiplet: nothing of ours', 5, 0.0872, 4), 4)]
+    pairs Q {('Q half 0', 'mirror half 1', 'pure neutral', -0.0985): 2, ('Q half 0', 'mirror half 1', 'in a charged multiplet', 0.0746): 4}
+    pairs u {('u half 0', 'mirror half 1', 'pure neutral', -0.0422): 2}
+    pairs d {('d half 0', 'mirror half 1', 'pure neutral', -0.0422): 4, ('d half 1', 'mirror half 0', 'pure neutral', -0.0422): 2}
+    pairs L {('L half 1', 'mirror half 0', 'pure neutral', -0.0985): 2, ('L half 0', 'mirror half 1', 'pure neutral', -0.0985): 4, ('L half 0', 'mirror half 1', 'in a charged multiplet', 0.0746): 4}
+    pairs e {('e half 0', 'mirror half 1', 'pure neutral', -0.0422): 2}

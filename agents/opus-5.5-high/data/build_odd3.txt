@@ -1,0 +1,395 @@
+== row 45 B, all conditions, 20 s a case, cut
+string 45 (102, 233, 103, 0) reading 1 asks THDLqf84
+  parity 2 top 35 327 310 eights 0 values 40 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 2 top 35 327 310 eights 1 values 40 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 2 top 35 327 310 eights 2 values 40 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 3 top 98 40 58 eights 0 values 49 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 3 top 98 40 58 eights 1 values 49 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 3 top 98 40 58 eights 2 values 49 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 4 top 98 40 58 eights 0 values 56 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 4 top 98 40 58 eights 1 values 56 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 4 top 98 40 58 eights 2 values 56 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 4 top 200 327 138 eights 0 values 56 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 4 top 200 327 138 eights 1 values 56 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 4 top 200 327 138 eights 2 values 56 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 5 top 98 40 58 eights 0 values 50 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 5 top 98 40 58 eights 1 values 50 STOPPED nodes 2144 leaves 0 | 28.8.8 : 126; D = 0 with a breaker : 3332; a kept value has no D = 0 : 178; even_triplets_heavy : 582; kept values and needed masses allow a forbidden mass : 3036; other_even_doublets_heavy : 356; values that cannot go allow a forbidden mass : 919 | 21 s
+  parity 5 top 98 40 58 eights 2 values 50 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 6 top 98 40 58 eights 0 values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 21 s
+  parity 6 top 98 40 58 eights 1 values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 21 s
+  parity 6 top 98 40 58 eights 2 values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 21 s
+  parity 7 top 35 327 310 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 7 top 35 327 310 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 7 top 35 327 310 eights 2 values 52 STOPPED nodes 15568 leaves 0 | D = 0 with a breaker : 1428; a kept value has no D = 0 : 118; even_Q_heavy : 9; even_triplets_heavy : 2355; odd_u_heavy : 23; values that cannot go allow a forbidden mass : 6919 | 41 s
+  parity 10 top 98 40 58 eights 0 values 50 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 41 s
+  parity 10 top 98 40 58 eights 1 values 50 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 41 s
+  parity 10 top 98 40 58 eights 2 values 50 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 41 s
+  parity 11 top 98 40 58 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 41 s
+  parity 11 top 98 40 58 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 41 s
+  parity 11 top 98 40 58 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 41 s
+  parity 11 top 200 327 138 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 41 s
+  parity 11 top 200 327 138 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 41 s
+  parity 11 top 200 327 138 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 41 s
+  parity 12 top 98 40 58 eights 0 values 54 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 41 s
+  parity 12 top 98 40 58 eights 1 values 54 STOPPED nodes 1664 leaves 0 | 28.8.8 : 20; D = 0 with a breaker : 3391; a kept value has no D = 0 : 20; even_triplets_heavy : 152; kept values and needed masses allow a forbidden mass : 2639; other_even_doublets_heavy : 73; values that cannot go allow a forbidden mass : 664 | 61 s
+  parity 12 top 98 40 58 eights 2 values 54 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 61 s
+  parity 13 top 98 40 58 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 61 s
+  parity 13 top 98 40 58 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 61 s
+  parity 13 top 98 40 58 eights 2 values 52 STOPPED nodes 12528 leaves 0 | D = 0 with a breaker : 4672; a kept value has no D = 0 : 134; even_triplets_heavy : 174; values that cannot go allow a forbidden mass : 5633 | 82 s
+  parity 13 top 200 327 138 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 82 s
+  parity 13 top 200 327 138 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 82 s
+  parity 13 top 200 327 138 eights 2 values 52 STOPPED nodes 12176 leaves 0 | D = 0 with a breaker : 4522; a kept value has no D = 0 : 147; even_triplets_heavy : 139; values that cannot go allow a forbidden mass : 5541 | 102 s
+clock at parity 14
+  sum {'odd ~d 2, too few': 2, 'complete, none': 34, 'STOPPED, none': 5}
+
+== row 45 B, open parities, 240 s a case
+  parity 5 top 98 40 58 eights 1 values 50 complete nodes 6182 leaves 0 | 28.8.8 : 280; D = 0 with a breaker : 8607; a kept value has no D = 0 : 1372; even_Q_heavy : 1; even_triplets_heavy : 3674; kept values and needed masses allow a forbidden mass : 10143; other_even_doublets_heavy : 590; values that cannot go allow a forbidden mass : 2671 | 80 s
+  parity 12 top 98 40 58 eights 1 values 54 STOPPED nodes 12992 leaves 0 | 28.8.8 : 700; 28^4 : 18; D = 0 with a breaker : 21541; a kept value has no D = 0 : 732; even_Q_heavy : 6; even_triplets_heavy : 3519; kept values and needed masses allow a forbidden mass : 15308; other_even_doublets_heavy : 829; values that cannot go allow a forbidden mass : 5268 | 241 s
+  parity 28 top 98 40 58 eights 1 values 54 STOPPED nodes 13056 leaves 0 | 28.8.8 : 761; 28^4 : 21; D = 0 with a breaker : 21947; a kept value has no D = 0 : 533; even_Q_heavy : 11; even_triplets_heavy : 3072; kept values and needed masses allow a forbidden mass : 15663; other_even_doublets_heavy : 899; values that cannot go allow a forbidden mass : 5160 | 241 s
+  parity 37 top 98 40 58 eights 1 values 54 STOPPED nodes 13088 leaves 0 | 28.8.8 : 864; 28^4 : 22; D = 0 with a breaker : 21906; a kept value has no D = 0 : 556; even_Q_heavy : 12; even_triplets_heavy : 3434; kept values and needed masses allow a forbidden mass : 15621; other_even_doublets_heavy : 953; values that cannot go allow a forbidden mass : 5143 | 241 s
+finished
+
+== row 45 B, without the hidden terms, cut
+string 45 (102, 233, 103, 0) reading 1 asks THDLqf
+  parity 2 top 35 327 310  values 40 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 3 top 98 40 58  values 49 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 4 top 98 40 58  values 56 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 4 top 200 327 138  values 56 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 5 top 98 40 58  values 50 STOPPED nodes 1952 leaves 0 | D = 0 with a breaker : 3915; a kept value has no D = 0 : 1; even_triplets_heavy : 38; kept values and needed masses allow a forbidden mass : 1377; other_even_doublets_heavy : 53; values that cannot go allow a forbidden mass : 906 | 13 s
+  parity 6 top 98 40 58  values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 13 s
+  parity 7 top 35 327 310  values 52 STOPPED nodes 7936 leaves 0 | D = 0 with a breaker : 1101; a kept value has no D = 0 : 48; even_Q_heavy : 4; even_triplets_heavy : 428; values that cannot go allow a forbidden mass : 3646 | 25 s
+  parity 10 top 98 40 58  values 50 STOPPED nodes 1680 leaves 0 | D = 0 with a breaker : 3132; a kept value has no D = 0 : 24; even_triplets_heavy : 341; kept values and needed masses allow a forbidden mass : 1220; other_even_doublets_heavy : 55; values that cannot go allow a forbidden mass : 780 | 37 s
+  parity 11 top 98 40 58  values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 37 s
+  parity 11 top 200 327 138  values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 37 s
+  parity 12 top 98 40 58  values 54 STOPPED nodes 1552 leaves 0 | D = 0 with a breaker : 2707; a kept value has no D = 0 : 22; even_triplets_heavy : 194; kept values and needed masses allow a forbidden mass : 1459; other_even_doublets_heavy : 14; values that cannot go allow a forbidden mass : 606 | 49 s
+  parity 13 top 98 40 58  values 52 STOPPED nodes 6256 leaves 0 | D = 0 with a breaker : 2384; a kept value has no D = 0 : 66; even_Q_heavy : 3; even_triplets_heavy : 146; values that cannot go allow a forbidden mass : 2648 | 61 s
+  parity 13 top 200 327 138  values 52 STOPPED nodes 7280 leaves 0 | D = 0 with a breaker : 3287; a kept value has no D = 0 : 220; even_Q_heavy : 20; even_triplets_heavy : 195; values that cannot go allow a forbidden mass : 3265 | 73 s
+  parity 14 top 35 327 310  values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 73 s
+  parity 17 top 98 40 58  values 49 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 73 s
+  parity 18 top 98 40 58  values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 73 s
+  parity 18 top 200 327 138  values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 73 s
+  parity 19 top 98 40 58  values 50 STOPPED nodes 1632 leaves 0 | D = 0 with a breaker : 3036; a kept value has no D = 0 : 26; even_triplets_heavy : 341; kept values and needed masses allow a forbidden mass : 1234; other_even_doublets_heavy : 61; values that cannot go allow a forbidden mass : 759 | 85 s
+  parity 20 top 98 40 58  values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 85 s
+  parity 23 top 35 327 310  values 52 STOPPED nodes 7312 leaves 0 | D = 0 with a breaker : 2016; a kept value has no D = 0 : 145; even_Q_heavy : 3; even_triplets_heavy : 287; odd_u_heavy : 10; values that cannot go allow a forbidden mass : 3376 | 97 s
+  parity 24 top 98 40 58  values 49 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 98 s
+  parity 25 top 35 327 310  values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 98 s
+  parity 28 top 98 40 58  values 54 STOPPED nodes 1504 leaves 0 | D = 0 with a breaker : 2463; a kept value has no D = 0 : 9; even_triplets_heavy : 248; kept values and needed masses allow a forbidden mass : 1075; other_even_doublets_heavy : 13; values that cannot go allow a forbidden mass : 558 | 110 s
+  parity 29 top 98 40 58  values 52 STOPPED nodes 8256 leaves 0 | D = 0 with a breaker : 3960; a kept value has no D = 0 : 82; even_triplets_heavy : 213; values that cannot go allow a forbidden mass : 3237 | 122 s
+  parity 29 top 200 327 138  values 52 STOPPED nodes 7472 leaves 0 | D = 0 with a breaker : 3308; a kept value has no D = 0 : 209; even_triplets_heavy : 153; values that cannot go allow a forbidden mass : 3271 | 134 s
+  parity 32 top 35 327 310  values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 134 s
+  parity 33 top 98 40 58  values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 134 s
+  parity 34 top 98 40 58  values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 134 s
+  parity 34 top 200 327 138  values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 134 s
+  parity 35 top 98 40 58  values 54 STOPPED nodes 2480 leaves 0 | D = 0 with a breaker : 4194; a kept value has no D = 0 : 58; even_triplets_heavy : 110; kept values and needed masses allow a forbidden mass : 967; other_even_doublets_heavy : 190; values that cannot go allow a forbidden mass : 1017 | 146 s
+  parity 36 top 98 40 58  values 52 STOPPED nodes 9392 leaves 0 | D = 0 with a breaker : 2654; a kept value has no D = 0 : 164; even_triplets_heavy : 212; other_even_doublets_heavy : 1; values that cannot go allow a forbidden mass : 3746 | 158 s
+  parity 36 top 200 327 138  values 52 STOPPED nodes 6144 leaves 0 | D = 0 with a breaker : 2325; a kept value has no D = 0 : 73; even_triplets_heavy : 20; values that cannot go allow a forbidden mass : 2982 | 170 s
+clock at parity 37
+  sum {'odd ~d 2, too few': 6, 'complete, none': 18, 'STOPPED, none': 14}
+
+== row 45 A, all conditions
+string 45 (102, 233, 103, 0) reading 0 asks THDLqf84
+  parity 2 top 327 32 313 eights 0 values 40 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 2 top 327 32 313 eights 1 values 40 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 2 top 327 32 313 eights 2 values 40 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 4 top 40 95 63 eights 0 values 56 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 4 top 40 95 63 eights 1 values 56 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 4 top 40 95 63 eights 2 values 56 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 4 top 327 199 139 eights 0 values 56 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 4 top 327 199 139 eights 1 values 56 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 4 top 327 199 139 eights 2 values 56 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 5 top 40 95 63 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 5 top 40 95 63 eights 1 values 48 complete nodes 547 leaves 0 | 28.8.8 : 51; 28^4 : 32; D = 0 with a breaker : 956; a kept value has no D = 0 : 4; even_triplets_heavy : 16; kept values and needed masses allow a forbidden mass : 971; other_even_doublets_heavy : 62; values that cannot go allow a forbidden mass : 232 | 5 s
+  parity 5 top 40 95 63 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 6 s
+  parity 7 top 327 32 313 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 6 s
+  parity 7 top 327 32 313 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 6 s
+  parity 7 top 327 32 313 eights 2 values 52 STOPPED nodes 3840 leaves 0 | 28^4 : 19; D = 0 with a breaker : 1054; a kept value has no D = 0 : 87; even_Q_heavy : 1; even_triplets_heavy : 46; other_even_doublets_heavy : 108; values that cannot go allow a forbidden mass : 1837 | 14 s
+  parity 10 top 40 95 63 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 14 s
+  parity 10 top 40 95 63 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 14 s
+  parity 10 top 40 95 63 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 14 s
+  parity 11 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 14 s
+  parity 11 top 40 95 63 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 14 s
+  parity 11 top 40 95 63 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 14 s
+  parity 11 top 327 199 139 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 14 s
+  parity 11 top 327 199 139 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 14 s
+  parity 11 top 327 199 139 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 14 s
+  parity 12 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 14 s
+  parity 12 top 40 95 63 eights 1 values 52 STOPPED nodes 736 leaves 0 | 28.8.8 : 92; 28^4 : 4; D = 0 with a breaker : 1281; a kept value has no D = 0 : 66; even_triplets_heavy : 3; kept values and needed masses allow a forbidden mass : 1165; other_even_doublets_heavy : 14; values that cannot go allow a forbidden mass : 313 | 22 s
+  parity 12 top 40 95 63 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 22 s
+  parity 13 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 22 s
+  parity 13 top 40 95 63 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 22 s
+  parity 13 top 40 95 63 eights 2 values 52 STOPPED nodes 4736 leaves 0 | D = 0 with a breaker : 934; a kept value has no D = 0 : 166; even_triplets_heavy : 141; other_even_doublets_heavy : 1; values that cannot go allow a forbidden mass : 2303 | 30 s
+  parity 13 top 327 199 139 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 30 s
+  parity 13 top 327 199 139 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 30 s
+  parity 13 top 327 199 139 eights 2 values 52 STOPPED nodes 3888 leaves 0 | 28^4 : 10; D = 0 with a breaker : 1121; a kept value has no D = 0 : 33; even_triplets_heavy : 20; values that cannot go allow a forbidden mass : 1353 | 38 s
+  parity 14 top 327 32 313 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 38 s
+  parity 14 top 327 32 313 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 38 s
+  parity 14 top 327 32 313 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 38 s
+  parity 18 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 38 s
+  parity 18 top 40 95 63 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 38 s
+  parity 18 top 40 95 63 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 38 s
+  parity 18 top 327 199 139 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 38 s
+  parity 18 top 327 199 139 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 38 s
+  parity 18 top 327 199 139 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 38 s
+  parity 19 top 40 95 63 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 38 s
+  parity 19 top 40 95 63 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 38 s
+  parity 19 top 40 95 63 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 38 s
+  parity 23 top 327 32 313 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 38 s
+  parity 23 top 327 32 313 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 38 s
+  parity 23 top 327 32 313 eights 2 values 52 STOPPED nodes 5520 leaves 0 | 28^4 : 3; D = 0 with a breaker : 1226; a kept value has no D = 0 : 38; even_Q_heavy : 4; even_triplets_heavy : 49; other_even_doublets_heavy : 7; values that cannot go allow a forbidden mass : 2597 | 46 s
+  parity 25 top 327 32 313 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 46 s
+  parity 25 top 327 32 313 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 47 s
+  parity 25 top 327 32 313 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 47 s
+  parity 28 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 47 s
+  parity 28 top 40 95 63 eights 1 values 52 complete nodes 638 leaves 0 | 28.8.8 : 93; 28^4 : 5; D = 0 with a breaker : 1115; a kept value has no D = 0 : 37; even_Q_heavy : 1; even_triplets_heavy : 3; kept values and needed masses allow a forbidden mass : 968; other_even_doublets_heavy : 12; values that cannot go allow a forbidden mass : 247 | 54 s
+  parity 28 top 40 95 63 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 54 s
+  parity 29 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 54 s
+  parity 29 top 40 95 63 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 54 s
+  parity 29 top 40 95 63 eights 2 values 52 STOPPED nodes 3072 leaves 0 | D = 0 with a breaker : 676; a kept value has no D = 0 : 27; even_triplets_heavy : 24; values that cannot go allow a forbidden mass : 1022 | 62 s
+  parity 29 top 327 199 139 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 62 s
+  parity 29 top 327 199 139 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 62 s
+  parity 29 top 327 199 139 eights 2 values 52 STOPPED nodes 3280 leaves 0 | 28^4 : 14; D = 0 with a breaker : 1030; a kept value has no D = 0 : 41; even_triplets_heavy : 30; values that cannot go allow a forbidden mass : 1166 | 70 s
+  parity 32 top 327 32 313 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 70 s
+  parity 32 top 327 32 313 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 70 s
+  parity 32 top 327 32 313 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 70 s
+  parity 34 top 40 95 63 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 70 s
+  parity 34 top 40 95 63 eights 1 values 48 complete nodes 61 leaves 0 | D = 0 with a breaker : 24; values that cannot go allow a forbidden mass : 38 | 70 s
+  parity 34 top 40 95 63 eights 2 values 48 complete nodes 61 leaves 0 | D = 0 with a breaker : 24; values that cannot go allow a forbidden mass : 38 | 70 s
+  parity 34 top 327 199 139 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 70 s
+  parity 34 top 327 199 139 eights 1 values 48 complete nodes 33 leaves 0 | D = 0 with a breaker : 12; values that cannot go allow a forbidden mass : 17 | 71 s
+  parity 34 top 327 199 139 eights 2 values 48 complete nodes 33 leaves 0 | D = 0 with a breaker : 12; values that cannot go allow a forbidden mass : 17 | 71 s
+  parity 35 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 71 s
+  parity 35 top 40 95 63 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 71 s
+  parity 35 top 40 95 63 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 71 s
+  parity 36 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 71 s
+  parity 36 top 40 95 63 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 71 s
+  parity 36 top 40 95 63 eights 2 values 52 STOPPED nodes 5696 leaves 0 | 28^4 : 1; D = 0 with a breaker : 569; a kept value has no D = 0 : 261; even_Q_heavy : 4; even_triplets_heavy : 20; values that cannot go allow a forbidden mass : 2320 | 79 s
+  parity 36 top 327 199 139 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 79 s
+  parity 36 top 327 199 139 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 79 s
+  parity 36 top 327 199 139 eights 2 values 52 STOPPED nodes 3232 leaves 0 | 28^4 : 15; D = 0 with a breaker : 827; a kept value has no D = 0 : 34; even_triplets_heavy : 54; values that cannot go allow a forbidden mass : 1101 | 87 s
+  parity 37 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 87 s
+  parity 37 top 40 95 63 eights 1 values 52 STOPPED nodes 768 leaves 0 | 28.8.8 : 96; 28^4 : 4; D = 0 with a breaker : 1299; a kept value has no D = 0 : 73; even_triplets_heavy : 1; kept values and needed masses allow a forbidden mass : 1221; other_even_doublets_heavy : 17; values that cannot go allow a forbidden mass : 323 | 95 s
+  parity 37 top 40 95 63 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 95 s
+  parity 41 top 327 32 313 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 95 s
+  parity 41 top 327 32 313 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 95 s
+  parity 41 top 327 32 313 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 95 s
+  parity 42 top 40 95 63 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 95 s
+  parity 42 top 40 95 63 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 95 s
+  parity 42 top 40 95 63 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 95 s
+  parity 43 top 40 95 63 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 95 s
+  parity 43 top 40 95 63 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 95 s
+  parity 43 top 40 95 63 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 95 s
+  parity 43 top 327 199 139 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 95 s
+  parity 43 top 327 199 139 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 95 s
+  parity 43 top 327 199 139 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 95 s
+  parity 44 top 327 32 313 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 95 s
+  parity 44 top 327 32 313 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 95 s
+  parity 44 top 327 32 313 eights 2 values 52 STOPPED nodes 4032 leaves 0 | 28.8.8 : 5; 28^4 : 30; D = 0 with a breaker : 640; a kept value has no D = 0 : 66; even_Q_heavy : 11; even_triplets_heavy : 79; odd_Q_heavy : 3; other_even_doublets_heavy : 107; values that cannot go allow a forbidden mass : 1657 | 103 s
+  sum {'odd ~d 1, too few': 8, 'complete, none': 85, 'odd ~d 2, too few': 8, 'STOPPED, none': 11}
+
+== row 48 B, all conditions
+string 48 (108, 233, 100, 1) reading 1 asks THDLqf84
+  parity 10 top 265 328 168 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 10 top 265 328 168 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 10 top 265 328 168 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 11 top 265 328 168 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 11 top 265 328 168 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 11 top 265 328 168 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 12 top 265 328 168 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 12 top 265 328 168 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 12 top 265 328 168 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 13 top 265 328 168 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 13 top 265 328 168 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 13 top 265 328 168 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 14 top 227 328 176 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 14 top 227 328 176 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 14 top 227 328 176 eights 2 values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 15 top 227 328 176 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 15 top 227 328 176 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 15 top 227 328 176 eights 2 values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 16 top 227 328 176 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 16 top 227 328 176 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 16 top 227 328 176 eights 2 values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 17 top 227 328 176 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 17 top 227 328 176 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 17 top 227 328 176 eights 2 values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 18 top 227 328 176 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 18 top 227 328 176 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 18 top 227 328 176 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 19 top 227 328 176 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 19 top 227 328 176 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 19 top 227 328 176 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 20 top 227 328 176 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 20 top 227 328 176 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 20 top 227 328 176 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 21 top 227 328 176 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 21 top 227 328 176 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 21 top 227 328 176 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 22 top 265 328 168 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 22 top 265 328 168 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 22 top 265 328 168 eights 2 values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 23 top 265 328 168 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 23 top 265 328 168 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 23 top 265 328 168 eights 2 values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 24 top 265 328 168 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 24 top 265 328 168 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 24 top 265 328 168 eights 2 values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 25 top 265 328 168 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 25 top 265 328 168 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 25 top 265 328 168 eights 2 values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 28 top 227 328 176 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 28 top 227 328 176 eights 1 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 28 top 227 328 176 eights 2 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 29 top 227 328 176 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 29 top 227 328 176 eights 1 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 29 top 227 328 176 eights 2 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 30 top 227 328 176 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 30 top 227 328 176 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 30 top 227 328 176 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 31 top 227 328 176 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 31 top 227 328 176 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 31 top 227 328 176 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 32 top 265 328 168 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 32 top 265 328 168 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 32 top 265 328 168 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 33 top 265 328 168 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 33 top 265 328 168 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 33 top 265 328 168 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 34 top 265 328 168 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 34 top 265 328 168 eights 1 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 34 top 265 328 168 eights 2 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 35 top 265 328 168 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 35 top 265 328 168 eights 1 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 35 top 265 328 168 eights 2 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 40 top 265 328 168 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 40 top 265 328 168 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 40 top 265 328 168 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 41 top 265 328 168 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 41 top 265 328 168 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 41 top 265 328 168 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 42 top 265 328 168 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 42 top 265 328 168 eights 1 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 42 top 265 328 168 eights 2 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 43 top 265 328 168 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 43 top 265 328 168 eights 1 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 43 top 265 328 168 eights 2 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 44 top 227 328 176 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 44 top 227 328 176 eights 1 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 44 top 227 328 176 eights 2 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 45 top 227 328 176 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 45 top 227 328 176 eights 1 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 45 top 227 328 176 eights 2 values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 2 s
+  parity 46 top 227 328 176 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 2 s
+  parity 46 top 227 328 176 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 2 s
+  parity 46 top 227 328 176 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 3 s
+  parity 47 top 227 328 176 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 3 s
+  parity 47 top 227 328 176 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 3 s
+  parity 47 top 227 328 176 eights 2 values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 3 s
+  sum {'odd ~d 2, too few': 8, 'complete, none': 96}
+
+== row 48 B, without first-order top and hidden terms
+string 48 (108, 233, 100, 1) reading 1 asks THDLqt
+  parity 8   values 49 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 9   values 65 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 10   values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 11   values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 12   values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 13   values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 14   values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 15   values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 16   values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 17   values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 18   values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 19   values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 20   values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 21   values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 22   values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 23   values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 24   values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 25   values 52 complete nodes 1 leaves 0 | D = 0 with a breaker : 1; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 26   values 65 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 27   values 49 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 28   values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 29   values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 30   values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 31   values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 32   values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 33   values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 34   values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 35   values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 36   values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 37   values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 38   values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 39   values 57 complete nodes 1 leaves 0 | with every value on: kept values and needed masses allow a forbidden mass : 1 | 1 s
+  parity 40   values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 41   values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 42   values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 43   values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 44   values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 45   values 48 complete nodes 1 leaves 0 | D = 0 with a breaker : 2; values that cannot go allow a forbidden mass : 1 | 1 s
+  parity 46   values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 47   values 52 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  sum {'odd ~d 2, too few': 8, 'complete, none': 40}
+
+== row 48 A, all conditions, cut
+string 48 (108, 233, 100, 1) reading 0 asks THDLqf84
+  parity 10 top 329 270 165 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 10 top 329 270 165 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 10 top 329 270 165 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 11 top 329 270 165 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 11 top 329 270 165 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 11 top 329 270 165 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 12 top 329 270 165 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 12 top 329 270 165 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 12 top 329 270 165 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 13 top 329 270 165 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 13 top 329 270 165 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 13 top 329 270 165 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 1 s
+  parity 14 top 329 232 173 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 14 top 329 232 173 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 1 s
+  parity 14 top 329 232 173 eights 2 values 52 STOPPED nodes 4224 leaves 0 | D = 0 with a breaker : 371; a kept value has no D = 0 : 359; even_Q_heavy : 43; even_triplets_heavy : 92; odd_Q_heavy : 1; other_even_doublets_heavy : 83; values that cannot go allow a forbidden mass : 1141 | 6 s
+  parity 15 top 329 232 173 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 6 s
+  parity 15 top 329 232 173 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 6 s
+  parity 15 top 329 232 173 eights 2 values 52 STOPPED nodes 4208 leaves 0 | D = 0 with a breaker : 599; a kept value has no D = 0 : 353; even_Q_heavy : 50; even_triplets_heavy : 94; odd_Q_heavy : 1; other_even_doublets_heavy : 42; values that cannot go allow a forbidden mass : 1214 | 11 s
+  parity 16 top 329 232 173 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 11 s
+  parity 16 top 329 232 173 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 11 s
+  parity 16 top 329 232 173 eights 2 values 52 STOPPED nodes 4784 leaves 0 | D = 0 with a breaker : 737; a kept value has no D = 0 : 870; even_Q_heavy : 69; even_triplets_heavy : 58; other_even_doublets_heavy : 197; values that cannot go allow a forbidden mass : 1441 | 16 s
+  parity 17 top 329 232 173 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 16 s
+  parity 17 top 329 232 173 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 16 s
+  parity 17 top 329 232 173 eights 2 values 52 STOPPED nodes 4496 leaves 0 | D = 0 with a breaker : 668; a kept value has no D = 0 : 598; even_Q_heavy : 64; even_triplets_heavy : 100; other_even_doublets_heavy : 141; values that cannot go allow a forbidden mass : 1135 | 21 s
+  parity 18 top 329 232 173 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 18 top 329 232 173 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 18 top 329 232 173 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 21 s
+  parity 19 top 329 232 173 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 19 top 329 232 173 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 19 top 329 232 173 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 21 s
+  parity 20 top 329 232 173 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 20 top 329 232 173 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 20 top 329 232 173 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 21 s
+  parity 21 top 329 232 173 eights 0 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 21 top 329 232 173 eights 1 values 48 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 21 top 329 232 173 eights 2 values 48 complete nodes 1 leaves 0 | with every value on: even_triplets_heavy : 1 | 21 s
+  parity 22 top 329 270 165 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 22 top 329 270 165 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 21 s
+  parity 22 top 329 270 165 eights 2 values 52 STOPPED nodes 3904 leaves 0 | 28^4 : 4; D = 0 with a breaker : 1005; a kept value has no D = 0 : 131; even_Q_heavy : 8; even_triplets_heavy : 40; odd_Q_heavy : 3; other_even_doublets_heavy : 13; values that cannot go allow a forbidden mass : 1185 | 26 s
+  parity 23 top 329 270 165 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 26 s
+  parity 23 top 329 270 165 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 26 s
+  parity 23 top 329 270 165 eights 2 values 52 STOPPED nodes 3776 leaves 0 | 28^4 : 12; D = 0 with a breaker : 1064; a kept value has no D = 0 : 212; even_Q_heavy : 1; even_triplets_heavy : 23; odd_Q_heavy : 20; other_even_doublets_heavy : 12; values that cannot go allow a forbidden mass : 1089 | 31 s
+  parity 24 top 329 270 165 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 32 s
+  parity 24 top 329 270 165 eights 1 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 32 s
+  parity 24 top 329 270 165 eights 2 values 52 STOPPED nodes 4224 leaves 0 | 28^4 : 2; D = 0 with a breaker : 980; a kept value has no D = 0 : 235; even_Q_heavy : 43; even_triplets_heavy : 40; other_even_doublets_heavy : 12; values that cannot go allow a forbidden mass : 1283 | 37 s
+  parity 25 top 329 270 165 eights 0 values 52 complete nodes 1 leaves 0 | with every value on: 28.8.8 : 1 | 37 s
+
+== row 45 B, nearest sets with true orders
+string 45 (102, 233, 103, 0) reading 1 asks THDLqt
+  parity 10   values 50 STOPPED nodes 1536 leaves 9 | D = 0 with a breaker : 2717; a kept value has no D = 0 : 37; even_triplets_heavy : 435; kept values and needed masses allow a forbidden mass : 934; other_even_doublets_heavy : 24; values that cannot go allow a forbidden mass : 708 | 11 s
+  values 37 | orders {'Q even': [2], 'u even': [1], 'e even': [1], 'd even': [1, 1, 2, 4, 4, 5], 'd odd': [9, 9, 9], 'L even': [1, 1, 2, 2], 'L odd': [2, 4, 9], 'Higgs': [9]} | even ~L x L [[4, 1, 1, 99, 5], [1, 5, 5, 99, 2], [1, 5, 5, 99, 2], [99, 99, 99, 99, 99], [1, 2, 2, 2, 2]] | Q u H_u of each [3, 0, 0, 99, 3] | hidden (9, 9) | miss (1.52, {'x': 0.5, 'brake': 21.9, 'forces': [21.9, 19.3, 18.9], 'm': '1e+08'})
+  values 39 | orders {'Q even': [2], 'u even': [1], 'e even': [1], 'd even': [1, 1, 2, 4, 4, 5], 'd odd': [9, 9, 9], 'L even': [1, 1, 2, 2], 'L odd': [2, 5, 9], 'Higgs': [9]} | even ~L x L [[4, 1, 1, 99, 5], [1, 5, 5, 99, 2], [1, 5, 5, 99, 2], [99, 99, 99, 99, 99], [1, 2, 2, 2, 2]] | Q u H_u of each [3, 0, 0, 99, 3] | hidden (9, 9) | miss (1.55, {'x': 0.5, 'brake': 21.9, 'forces': [21.9, 19.2, 18.8], 'm': '1e+08'})
+
+== W under exact rules
+string 48 (108, 233, 100, 1) reading 1 | W is a sum of changes of picture: True
+  combinations of fields without left charge: 11 generators; all of them sums of changes of picture and whole turns: True; those that are not: []
+  order of W in the quotient: 1 | generators with W 11
+
+== row 45 B, rules of order 4 with a matter parity (finite, refine)
+rules 33554432; different sets of values with a breaker and a safe proton 718; no D = 0: 718
+== anomaly over trace, rows 45 B, 45 A, 48 B: colour, weak, Y, su8 all 0.08333; part not along the trace 0.0

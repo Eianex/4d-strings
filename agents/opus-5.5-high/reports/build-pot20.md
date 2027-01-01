@@ -36,7 +36,7 @@ El acoplamiento g sale como factor común. *El resultado no depende del dilatón
 - 10:0: +0,031
 - 9:0: +0,008
 
-**Son positivas: los campos se apagan.** En 9:0 el empuje es cuatro veces menor. Y hay una dirección de seis campos donde sale −0,0002, *cero dentro del error*. Así que x sigue siendo un número elegido.
+**Son positivas: los campos se apagan.** En 9:0 el empuje es cuatro veces menor. La dirección más favorable, de seis campos, parecía dar cero. La he calculado más fina: +0,0012 ± 0,0005. *También se apaga, pero por muy poco.* Así que x sigue siendo un número elegido.
 
 **Paso 6. ¿Dónde acaban si se los deja solos?** He dejado libres los 124 campos neutros. Algunas parejas corren sin freno hasta el tamaño de la cuerda. Ahí pongo una pared, porque mi fórmula ya no vale; he probado tres alturas, y la tabla es la de en medio. Los signos del color y de los Higgs son los mismos en las tres.
 
@@ -95,7 +95,7 @@ En D20, esos tres (4,2,1) son justo los que no tienen pareja, y ningún choque p
 
 Punto limpio: campos 20, 21, 23, 24, 25, 46, 47, 49, 50, 51, 439, 456, 539, 557, 563, 568, 608, 610, 624, 625, 632, 634, 635, 636, 643, 645, 646, 648, 674, 675, 679, 681, 686, 696 y 698; rompen cinco. Fuerzas: color, débil, hipercarga y SU(8). M_R = 1,6 a 2,5 · 10¹³ GeV. Top 0,83 a 0,94.
 
-Dirección casi plana: 568, 635, 636, 674, 675 y 679, media −0,0002 ± 0,001. Rompe cuatro U(1) de las diez; *quedan fuerzas de más*. Los demás campos del punto cuestan energía de un lazo.
+Dirección casi plana: 568, 635, 636, 674, 675 y 679. Con las masas de la tabla la media es −0,0001 a −0,0002. Afinada (`fine 9 0`): +0,0002 con la malla de z más fina y +0,0003 con la cola en 3,5; extrapolando las dos, **+0,0012 ± 0,0005** (`heuristic` la extrapolación). Rompe cuatro U(1) de las diez; *quedan fuerzas de más*. Los demás campos del punto cuestan energía de un lazo.
 
 ## 4. El fondo (`numerical`; orden `bottom`)
 
@@ -149,7 +149,7 @@ Masas al cuadrado en g² M_s², con un error de 0,001 a 0,002.
 
 ## 8. Siguiente paso exacto
 
-En 9:0, la dirección casi plana de seis campos (568, 635, 636, 674, 675 y 679). *Su masa de un lazo es cero dentro del error y todo depende de ese signo.* Calcular sus seis μ con error 0,0002 (malla de z y cola más finas) y añadir los productos de cuatro campos. Si la pendiente es negativa, 9:0 enciende sola parte de su punto y fija x; si es positiva, no enciende nada de él.
+En 9:0, la dirección de seis campos (568, 635, 636, 674, 675 y 679). *Su término φ² es casi cero, +0,001, y por eso manda el siguiente:* el φ⁴ de un lazo. Calcular ese término con la misma integral, ahora con cuatro escalares en vez de dos. Si sale negativo, 9:0 enciende sola parte de su punto limpio y fija x. Si sale positivo, un lazo no basta, y hay que buscar quién sujeta el punto en la fuerza SU(8). Antes de eso, una cuenta corta: las fuerzas y las familias del punto limpio de 9:0 con los valores de verdad en lugar de un x común.
 
 ## A. A mano, antes del cálculo
 

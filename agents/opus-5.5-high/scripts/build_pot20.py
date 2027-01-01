@@ -147,7 +147,7 @@ def signs(k):
     v, g = V.value(f, True)
     d = rng.normal(size=len(f)) + 1j * rng.normal(size=len(f))
     print("gradient", (V.value(f + 1e-5 * d) - V.value(f - 1e-5 * d)) / 2e-5, 2 * (g.conj() @ d).real)
-    a, x = V.E[0], 0.1
+    x = 0.1
     for j, i, e, _r in V.E[:3]:
         h = f.copy()                                                         # finite rotation by the SU(2) of this root: V must not move
         from scipy.linalg import expm
@@ -247,7 +247,7 @@ def left(k, path, out):
     seen, br, l = pickle.load(open(path, "rb"))
     base = np.vstack([V.p.S, V.g.H])
     best = None
-    for s, (rk, sl, h) in sorted(seen.items(), key=lambda z: (-z[1][0], z[1][1]))[:12]:
+    for s, (rk, sl, _h) in sorted(seen.items(), key=lambda z: (-z[1][0], z[1][1]))[:12]:
         o = np.r_[list(s), br].astype(int)
         r = np.linalg.matrix_rank(np.vstack([base, V.p.b[o]]), tol=1e-6)
         n = int((np.abs(V.s.roots @ V.p.b[o].T).max(1) < 1e-6).sum())
@@ -286,7 +286,7 @@ def sharp(k, path, s=None):
             d[a[q % n]] = 1 if q < n else 1j
             J.append((parts(h + 1e-6 * d) - parts(h - 1e-6 * d)) / 2e-6)
         return np.array(J).T
-    for it in range(12):
+    for _ in range(12):
         r = parts(h)
         x = np.linalg.lstsq(jac(h), -r, rcond=1e-9)[0]
         h[a] += x[:n] + 1j * x[n:]
@@ -349,7 +349,6 @@ def held(k, path, zero_file="none"):
     from build_loop20_forces import Hol
     V = Pot(k)
     on, br, _l = pickle.load(open(path, "rb"))
-    a = np.array([V.at[i] for i in on])
     O = Hol(V.p.b[on], V.p.br[on], 4)
     hi = (V.P @ V.g.all.T > -1e-6).all(1)
     rest = V.P - V.P @ V.g.span.T @ V.g.span if V.g.span.shape[0] == 33 and V.g.span.shape[1] != 33 else V.P - V.P @ np.linalg.pinv(V.g.all) @ V.g.all

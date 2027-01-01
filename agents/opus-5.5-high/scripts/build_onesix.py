@@ -303,9 +303,163 @@ def wanted(k, num):
     for q, v in sorted(n.items()):
         print("   ", v, *q)
     good = np.flatnonzero(three & (S6 == 3) & (H == 0) & (cl == 0) & (F.max(1) == 3))
+    zero = np.flatnonzero(three & (cl == 0) & (F[:, 0] == 3))
+    pickle.dump([(co[i].tolist(), int(S6[i])) for i in zero], open(f"local/nolock/zero_{k}_{num}.pkl", "wb"))
     pickle.dump([(co[i].tolist(), int(many[i])) for i in good], open(f"local/nolock/wanted_{k}_{num}.pkl", "wb"))
     print("    divisible, three equal families, three light (6,1,1), no light (1,2,2):", len(good), "| neutral fields they allow", C(many[good].tolist()).most_common(5))
 
 
+def divide(k, num, first, last, extra=0):
+    """the string divided by T for the wanted rules number first..last (extra = "zero": the rules with the three families at charge 0; extra = seed: divisible rules drawn at random)"""
+    import time
+    s, p, g = load(k, num)
+    R = Rules(p, g)
+    L_ = [x[0] for x in pickle.load(open(f"local/nolock/{'zero' if extra == 'zero' else 'wanted'}_{k}_{num}.pkl", "rb"))]
+    if extra != "zero" and int(extra):
+        rng = np.random.default_rng(int(extra))
+        L_ = []
+        while len(L_) < int(last):
+            c = rng.integers(0, 3, len(R.K))
+            if c.any() and R.step(c, s)[0] == 0:
+                L_.append(c.tolist())
+    for n in range(int(first), min(int(last), len(L_))):
+        t0 = time.process_time()
+        _, x = R.step(L_[n], s)
+        tach, gr = x.bad()
+        head = f"rule {n} {''.join(map(str, L_[n]))} torsions {x.ep}{x.ew} | tachyon {tach} gravitini {gr}"
+        if tach or gr:
+            print(head, flush=True)
+            continue
+        x.spectrum()
+        an = [round(float(y), 4) for y in np.ravel(B.anomaly(x))]
+        sm(x, p.S, head + f" | anomaly {an[0]}", p.g)
+        old = x.roots[x.out["v"][2][(x.out["v"][0] ** 2).sum(1) > 1.9][:, 3] > 0]
+        lab = np.round(2 * p.g * -x.out["f"][0] @ p.S.T).astype(int)
+        print("     vectors born in t = 1, 2:", len(old), "touching ours", int((np.abs(old @ np.vstack([g.C, g.L]).T).max(1) > 1e-6).sum()) if len(old) else 0, "| net Q by t", [int(sum(w * ((lab == w * 2 * np.array(B.KIND["Q"])).all(1) & (x.out["f"][2][:, 3] == z)).sum() for w in (1, -1))) for z in range(3)], "| cpu", round(time.process_time() - t0), flush=True)
+
+
+def lock(x, p):
+    """a root y of the whole lattice (or of the sectors of T), hidden, with (x0 + y) kept by everything: half charges only inside SU(8)"""
+    x0, H = p.S[2], next((r for n, r, w in x.G if n == "A7" and w == 2), None)
+    if H is None:
+        return False
+    y = B.B.R[(np.abs(B.B.R[:, :12]).max(1) < 1e-6) & (np.abs(B.B.R - B.B.R @ np.linalg.pinv(H) @ H).max(1) < 1e-6)] + x0
+    A = np.vstack([x.out[q][0] for q in "fsv"])
+    return bool(whole(y @ A.T).all(1).any())
+
+
+def content(x, sel):
+    """Place and Gate of the divided string, and what the sector label t leaves light: F, Fc, (6,1,1), (1,2,2) by label; scalar families left over; tops"""
+    p = Place(x, sel)
+    g = Gate(p, 2).order()
+    nm = {g.name(l): [int(x.out["f"][2][i, 3]) for i, _ in v] for l, v in g.by.items()}
+    b = collections.defaultdict(list)
+    for i in np.flatnonzero((p.b @ g.all.T > -1e-6).all(1)):
+        h = int(np.sign(p.br[i, 6:].sum()))
+        b[g.name(tuple(np.round(g.all @ p.b[i]).astype(int).tolist())), h].append(int(-x.out["s"][2][i, 3] % 3) if h < 0 else int(x.out["s"][2][i, 3]))
+    return p, g, nm, b
+
+
+def hunt(k, num, seed, first, last):
+    """divisible rules drawn at random (seed): the strings with three whole families, with the sector of each family, lock, the light content the sector label allows, tops and scalar families"""
+    s, p, g = load(k, num)
+    R = Rules(p, g)
+    rng, n, seen = np.random.default_rng(int(seed)), C(), set()
+    for j in range(int(last)):
+        while True:
+            c = rng.integers(0, 3, len(R.K))
+            if c.any() and R.step(c, s)[0] == 0:
+                break
+        if j < int(first):
+            continue
+        _, x = R.step(c, s)
+        x.spectrum()
+        lab = np.round(2 * p.g * -x.out["f"][0] @ p.S.T).astype(int)
+        net = lambda a, z=..., lab=lab: int(sum(w * (lab[z] == w * 2 * np.array(B.KIND[a])).all(1).sum() for w in (1, -1)))
+        N = tuple(net(a) for a in "QudLe")
+        n["strings"] += 1
+        if len(set(N)) > 1 or abs(N[0]) != 3:
+            n["families", "whole" if len(set(N)) == 1 else "broken", abs(N[0]) if len(set(N)) == 1 else ""] += 1
+            continue
+        t = x.out["f"][2][:, 3]
+        Q, U = (tuple(net(a, t == z) for z in range(3)) for a in "Qu")
+        lk, bad = lock(x, p), x.bad()
+        gr = "+".join(sorted(f"{z}@{w}" for z, _, w in x.G))
+        key = gr, Q, U, lk, len(x.out["f"][0]), len(x.out["s"][0])
+        n["three families", "lock" if lk else "no lock", "clean" if bad == (None, 0) else "tachyon or gravitino", "one label" if max(map(abs, Q)) == 3 and min(map(abs, Q)) == 0 and sum(map(abs, Q)) == 3 else "several"] += 1
+        if key in seen:
+            continue
+        seen.add(key)
+        print("rule", j, "".join(map(str, c)), "|", gr, "| Q, u by t", Q, U, "| lock", lk, "| tachyon, gravitini", bad, "| f, s", key[-2:], flush=True)
+        try:
+            q, h, nm, b = content(x, p.S)
+        except StopIteration:
+            print("      our forces are mixed or enlarged")
+            continue
+        li = light(nm)
+        if not li["F"]:
+            li = light({n: nm.get(m, []) for n, m in {"(4b,2,1;1)": "(4,2,1;1)", "(4,2,1;1)": "(4b,2,1;1)", "(4,1,2;1)": "(4b,1,2;1)", "(4b,1,2;1)": "(4,1,2;1)"}.items()} | {n: nm.get(n, []) for n in ("(6,1,1;1)", "(1,2,2;1)")})
+        if len(set(li["F"])) == 1 and len(li["F"]) == 3 and li["Fc"] == [-li["F"][0] % 3] * 3:
+            n["MARRIED, all equal", "label", li["F"][0], "light (6,1,1)", tuple(li["S6"]), "(1,2,2)", tuple(li["H"])] += 1
+        print("      light by label", li, "| tops", q.tops()[:2], "| scalars (hand)", {f"{a[0]}{'-0+'[a[1] + 1]}": sorted(v) for a, v in sorted(b.items()) if "4" in a[0][:3] and ";1)" in a[0]})
+    print("string", k, num, "seed", seed, "rules", first, last)
+    for a, v in sorted(n.items(), key=str):
+        print("   ", v, a)
+
+
+def flipped(k):
+    """the mother of string k with W off: one step of order two d with (-1)^F that leaves SU(5) and not more from SO(10) in the first E8; all classes of d, both torsions"""
+    M = Mother(int(k))
+    M.W = 0 * M.W
+    M.wb, M.z, M.W2, M.VW, M.memo = [0 * y for y in M.wb], 0, 0., 0., {}
+    n, seen = C(), {}
+    S = M.steps()
+    r = B.E.comp("E8")[0]
+    S[0] = [d for d in S[0] if "A4" in [y[0] for y in algebra(r[whole(r @ M.vb[0]) & whole(r @ d)])]]
+    print("string", k, "V", M.V, "| steps of the first E8 that leave SU(5):", len(S[0]), "| others", [len(y) for y in S[1:]])
+    for d in itertools.product(*S):
+        for e in (0, 1):
+            s = NoSusy(M, d, e)
+            if not s.closes:
+                n["does not close"] += 1
+                continue
+            n["strings"] += 1
+            if s.tachyon() is not None:
+                n["tachyon"] += 1
+                continue
+            if s.gravitino():
+                n["superpartners"] += 1
+                continue
+            s.spectrum()
+            P, out = -s.out["f"][0], {}
+            a4 = next(x for m, x, w in s.G if m == "A4" and w == 1)
+            A = np.round(a4 @ a4.T)
+            ends = [i for i in range(4) if (A[i] == -1).sum() == 1]
+            lost = B.B.R[whole(B.B.R @ M.v) & (np.abs(B.B.R[:, 12:]).max(1) < 1e-6) & ~whole(B.B.R @ s.D)]
+            for i in ends:
+                o = [i]
+                while len(o) < 4:
+                    o.append(next(j for j in range(4) if A[o[-1], j] == -1 and j not in o))
+                a, b, c = a4[o[0]], a4[o[1]], a4[o[3]]
+                for x in lost[(np.abs(lost @ a) < 1e-6) & (np.abs(lost @ b + 1) < 1e-6) & (np.abs(lost @ c + 1) < 1e-6)]:
+                    l = np.round(2 * P @ np.array([a, b, x, c]).T).astype(int)
+                    net = tuple(int((l == 2 * y).all(1).sum() - (l == -2 * y).all(1).sum()) for y in B.KIND.values())
+                    lb = np.round(2 * s.out["s"][0] @ np.array([a, b, x, c]).T).astype(int)
+                    nu = (lb == 0).all(1) & (np.abs(s.out["s"][0] @ a4.T).max(1) > 1e-6)
+                    lk = B.lock(s, x)
+                    out.setdefault((net, tuple(lk), int(nu.sum())), (a, b, x, c))
+            gr = "+".join(sorted(f"{m}@{w}" for m, _, w in s.G))
+            n["no tachyon, no superpartners"] += 1
+            for (net, lk, nu), sel in out.items():
+                n["nets", net, "lock", lk, "scalars like the neutrino partner", nu] += 1
+                seen.setdefault((gr, net, lk, nu, len(s.out["f"][0]), len(s.out["s"][0])), (d, e, sel))
+    for a, v in sorted(n.items(), key=str):
+        print("   ", v, a)
+    for a in seen:
+        if len(set(a[1])) == 1 and abs(a[1][0]) == 3:
+            print("   three families:", a)
+    pickle.dump(seen, open(f"local/nolock/flip_{k}.pkl", "wb"))
+
+
 if __name__ == "__main__":
-    {"wanted": wanted, "both": both, "level": level, "known": known}[sys.argv[1]](*sys.argv[2:])
+    {"wanted": wanted, "divide": divide, "hunt": hunt, "flipped": flipped, "both": both, "level": level, "known": known}[sys.argv[1]](*sys.argv[2:])

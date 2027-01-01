@@ -11901,10 +11901,10 @@ El examen se fijó antes, sobre 9:0 y 10:0. Signos: pasa. Coseno pedido, 0,95: 1
 - S1 y S2: escalares de carga eléctrica uno con −0,24 y −0,18. Energía de vacío +0,0287 y +0,0171 M_s⁴. *Apartadas.*
 - 11:0, 11:4, 11:9, 11:10, 11:15 y 11:16, de 70 guardadas, no tienen p · p = −5/6 entre neutro y división (R18429). *Es una marca, no una prueba de vacío.* En 11:0 concuerda con la prueba de parejas.
 
-**6. 11:0, el taller nuevo** (R18348, R18349). La dirección más empinada con D = F = 0 tiene cinco campos y media −0,028. Dos son (4,1,2). Quedan 66 raíces de 78; de las nuestras, las ocho de SU(3) × SU(2). Quedan también U(1) de más.
+**6. 11:0, el taller nuevo** (R18348, R18349). *(Corregido en la sección 684: es la más empinada solo entre los neutros; un trío con color baja más, −0,040.)* La dirección más empinada con D = F = 0 tiene cinco campos y media −0,028. Dos son (4,1,2). Quedan 66 raíces de 78; de las nuestras, las ocho de SU(3) × SU(2). Quedan también U(1) de más.
 
 - *Fallos:* un (6,1,1) a −0,022 y −0,027 sin pareja de tres campos; restos de los (4,1,2) hasta −0,065, en parte comidos por las fuerzas; cuatro Higgs negativos; V = −0,025 M_s⁴; tres familias escalares de sobra.
-- Ninguna suma de cargas impide curar el color con un término D.
+- Ninguna suma de cargas impide curar el color con un término D. *(Corregido en la sección 684: faltaban los (4,1,2); con ellos sí la hay.)*
 - Los números de campo son los de `build_choose`. Otros programas numeran de otro modo.
 
 **7. S⁴ como segundo escalón** (R18376 a R18381).
@@ -11915,11 +11915,81 @@ El examen se fijó antes, sobre 9:0 y 10:0. Signos: pasa. Coseno pedido, 0,95: 1
 - *Apartada para orden tres.* Orden dos, imposible en 9:0. Cuatro y nueve, sin mirar.
 - **R18381** (`symbolic`, apoyado en R18373, `heuristic`): con SU(4) × SU(2) × SU(2) y un solo Higgs ligero, top, bottom y tau son un mismo choque. Pesan igual en M_R si el d y la L de esa familia no cambian de sitio. En N30 la L no cambia.
 
-**8. Estados.** 9:0 y 10:0, *apartadas como vacíos*, con sus puntos (N30, N32, P28 y los 23 campos); quedan como laboratorios de cargas. 11:0, *abierta, taller*. 11:9 y 9:20, *abiertas*, sin masas ni prueba con varios campos. S0, S1, S2 y las demás volteadas, *apartadas*. (112, 9, 5), *apartada*.
+**8. Estados.** 9:0 y 10:0, *apartadas como vacíos*, con sus puntos (N30, N32, P28 y los 23 campos); quedan como laboratorios de cargas. 11:0, *abierta, taller*. 11:9 y 9:20, *abiertas*, sin masas ni prueba con varios campos. *(Cambiado en la sección 684: 11:0 cerrada, 11:9 apartada.)* S0, S1, S2 y las demás volteadas, *apartadas*. (112, 9, 5), *apartada*.
+
+## 684. Cuatro cuerdas sin caída clásica; quién se enciende primero; top solo sin fuerza de la derecha (R18382 a R18488)
+
+Informes `build-nofall`, `build-eleven`, `build-base` y `build-topgap`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. Nada es candidato. La ley sigue congelada.*
+
+**1. De dónde sale la caída** (R18446 a R18449). Con los escalares de la división apagados, los choques de árbol de los corrientes son los de la cuerda madre: V = D² + F² ≥ 0 (`symbolic`, cerca del punto vacío). Los escalares sin masa de la división nacen solo en los sectores girados impares, 1, 3 y 5 (`numerical`). Un giro de orden tres usa 0, 2 y 4. De 444 cuerdas, 0 están libres de ellos; el mínimo es 16 reales.
+
+**2. Las que no caen** (R18460 a R18463, R18469). Programa entero cerrado sobre Σ K φ² con D = 0 y sin dos campos de un mismo producto de tres.
+
+| | cuerdas |
+|---|---:|
+| candado y fuerza de la derecha | 68, 34 distintas |
+| ninguna dirección plana baja | 6, más 1:8 y 15:13 sin decidir |
+| y ninguna pareja cae | 4: 8:20, 9:18, 10:19, 15:1 |
+
+- *Hueco:* direcciones donde dos productos de F se cancelan, salvo en 15:1, que pasa solo con D = 0.
+- *Dos números en 9:18:* la búsqueda abierta de `build_choose.py fall` da ocho multipletes que caen; la cerrada, ninguno. Tiene razón la cerrada: los ocho valen de −1,0 a −1,15 por 10⁻⁶, redondeo de K en el umbral.
+
+**3. Regla de suma a un lazo** (R18452, R18453). Si un grupo de campos tiene carga total cero y suma de masas² negativa, ningún D lo cura: alguno baja. Para un grupo así,
+
+    media de 48π² · m² ÷ g² = 2 (C + P − F) + parte de la división
+
+con C = 2 más las raíces que mueven el campo, P sus productos de tres y F las parejas de fermiones que une. Con supercompañeras F = C + P y da cero. *Regla de diseño:* en todo grupo neutro con color o carga, suma de F ≤ suma de C + P.
+
+**4. 11:0, cerrada como vacío propio** (R18451, R18454 a R18456). La dirección más empinada es un trío de color, con masas² −0,0441, −0,0441 y −0,0320, media −0,040. Rompe SU(3). Su producto está prohibido hasta orden 12.
+
+- *Dos números:* −0,028 es la media más empinada entre neutros; −0,040, entre todos. Manda la segunda.
+- Con los cinco neutros encendidos a mano, medio (6,1,1) no tiene pareja a ningún orden. Otros neutros no están mirados.
+- En 18 de 21 cuerdas cae primero algo con carga. 11:9 entre ellas, por la regla de contar.
+
+**5. Una columna o dos** (R18480, R18481). Para un (4,1,2) solo, con u y v los cuadrados de sus dos columnas y un sexteto con choque y · g:
+
+    V ÷ g² = −m² (u + v) + ½ [u² + v² − (3 ÷ 8)(u + v)²] + y² u v
+
+| | V mínima ÷ g² | color |
+|---|---:|---|
+| una columna | −(4 ÷ 5) m⁴ | entero |
+| dos columnas iguales | −4 m⁴ ÷ (1 + 4 y²) | roto |
+
+La segunda columna tiene masa² (y² − 1) g² u sobre la primera. Hace falta y > 1. Un sexteto de primer orden da y = 1, empate; hacen falta dos. Con supercompañeras D = 0 lo escondía. *Derivado otra vez a mano al integrar: coincide.*
+
+**6. 10:19, apartada como base** (R18430, R18431, R18433, R18482 a R18488).
+
+- Masas² exactas: el que rompe −0,033; dos Higgs −0,053; dos parejas de neutros −0,041; el 28 de SU(8) +0,039. La regla de contar daba −0,031, −0,042 y −0,017: valen las exactas.
+- Con color suelto las dos columnas salen iguales, 0,0071 y 0,0071, con tope 0,02. Con dobletes sueltos se rompe la débil.
+- El sexteto existe solo desde orden seis. En los 34 contenidos, ningún (4,1,2) corriente lo tiene consigo mismo a primer orden. 8:0, 9:0 y 14:0 unen dos distintos.
+- *Fuerzas:* fallo 0,0 con parejas libres, 1,9 con una Q pesada por el que rompe, 6,1 en la dirección plana. Los tres valen para lo que dicen; para su descenso, 1,9.
+- Medias cargas: todas pueden pesar con el 28 y de uno a tres neutros más; el 28 no se enciende solo.
+- Familias 2 + 1 entre las dos mitades: sin un neutro de la división encendido, una no se mezcla.
+- *Recuento:* once H_u con top, cinco corrientes y seis de la división. Los «diez corrientes» son cinco de 10:19 y cinco de 9:18.
+
+**7. Top solo** (R18382 a R18389, R18432, R18434). Una fuerza visible que cambie u por d, con un Higgs ligero, da bottom = top mientras viva. Se apoya en R18373, `heuristic`. De 444 cuerdas 392 la tienen; 26, con 12 contenidos, tienen el candado y no la tienen.
+
+| órdenes en x | up | down | leptón | cae en Σ φ² |
+|---|---|---|---|---:|
+| 12:0 | 0, 3, 3 | 3, 5, 5 | 3, 3, 4 | 0,056 |
+| 13:0 | 0, 2, 3 | 2, 5, 5 | 2, 2, 4 | 0,066 |
+
+- 12:0: bottom 0,014 pide x = 0,24; tau 0,020, x = 0,27 (`heuristic`). Las otras seis masas, de 3 a 3000 veces mal.
+- SU(5) volteada: el top sigue a orden 0 en 37 de 51 casos con todo encendido. Ningún H_d da a la vez bottom y tau de su familia: 0 de 56. Las trece siguen apartadas.
+- 12:1: ninguna pareja cae. Solo pesa el top, y quedan fuerzas de más.
+- Por lazos (`heuristic`): 0,0023 por estado como mucho; 6 para el bottom, 9 para el tau; las sumas guardadas, de 7 a 30, darían de 0,005 a 0,022.
+
+**8. 9:20** (R18457 a R18459). Siete multipletes de color entre +0,011 y +0,077; uno de tres Higgs a −0,0054, que da masa a un up a primer orden; V = +0,0169 M_s⁴. *En contra:* los que romperían la derecha, +0,022 y +0,037; medias cargas a −0,023; color claro solo hasta φ² = 0,05; la débil se rompe a 0,43 con el Higgs frenado a mano; falla la prueba plana con campos ciegos a nuestras fuerzas. Fuerzas sin calcular.
+
+**9. Candado = división, orden tres** (R18464 a R18468). Sobre A₇² D₅² menos una A₂, el signo del candado quita las supercompañeras sin romper fuerzas. 54 de 984 giros dan tres familias con k_Y = 5/3, en tres contenidos. Q1: fuerzas, 6,1. Q2: rompe la débil. Q3: cae con color, *apartada*. Q1 y Q2, *en reserva*. Una sola red mirada.
+
+**10. Estados.** *Abiertas:* 9:20; el grupo sin fuerza de la derecha, 26 cuerdas, con 12:1 por probar. *Cerrada:* 11:0 como vacío propio. *Apartadas:* 10:19, 9:18, 8:20, 15:1 y 11:9 como bases; 12:0 y 13:0 por su caída, 12:0 guardada como patrón de masas. Que algo no se haya encontrado no prueba que sea imposible.
 
 ## Siguiente paso
 
-**Lo primero.** El color de 11:0 (sección 683, punto 6). *Pregunta exacta:* con sus cinco campos encendidos, ¿qué producto más corto da pareja al (6,1,1) negativo? Si existe a orden cuatro, su masa clásica gana a −0,03 con campos pequeños; si no existe a ningún orden, 11:0 se cierra. Lo mira `build-eleven`. Después, 11:9 con las dos pruebas de `build-choose`, y 9:20 si falla. En marcha y sin conclusiones aquí: `build-eleven`, `build-ladder` (qué fuerza visible separa top de bottom y tau) y `build-quiet`. *Abiertas:* 11:0, 11:9 y 9:20. *Apartadas:* 9:0, 10:0 y las trece volteadas. *Sin calcular:* el fondo de 9:0; las fuerzas de 11:0 con las masas de sus escalares; el segundo lazo. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** La cuerda 12:1 (sección 684, punto 7). *Pregunta exacta:* con todos sus campos sueltos, ¿cuál se enciende primero, y lleva color? Después, las 26 cuerdas con candado y sin fuerza de la derecha, por tres condiciones y en este orden: las tres familias en la misma mitad; ninguna caída a cuarto orden; un primer campo sin color. Lo mira `build-noright`. En marcha y sin conclusiones aquí: `build-noright`, `build-onetest` y `build-oneturn`. *Abiertas:* 9:20 y ese grupo. *En reserva:* la clase de orden tres, Q1 y Q2. *Sin calcular:* las fuerzas de 9:20; el lazo del bottom y del tau con su propia suma; el fondo de 9:0. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (1 de enero de 2027, cuarta entrada): **Lo primero.** El color de 11:0 (sección 683, punto 6). *Pregunta exacta:* con sus cinco campos encendidos, ¿qué producto más corto da pareja al (6,1,1) negativo? Si existe a orden cuatro, su masa clásica gana a −0,03 con campos pequeños; si no existe a ningún orden, 11:0 se cierra. Lo mira `build-eleven`. Después, 11:9 con las dos pruebas de `build-choose`, y 9:20 si falla. En marcha y sin conclusiones aquí: `build-eleven`, `build-ladder` (qué fuerza visible separa top de bottom y tau) y `build-quiet`. *Abiertas:* 11:0, 11:9 y 9:20. *Apartadas:* 9:0, 10:0 y las trece volteadas. *Sin calcular:* el fondo de 9:0; las fuerzas de 11:0 con las masas de sus escalares; el segundo lazo. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 684: con esos cinco campos, medio (6,1,1) no tiene pareja a ningún orden; y antes que ellos se enciende un trío con color. 11:0, cerrada como vacío propio; 11:9, apartada.)*
 
 Anteriores (1 de enero de 2027, tercera entrada): **Lo primero.** El vacío propio de 9:0 (sección 682, puntos 2 y 3). *Pregunta exacta:* con los seis campos y los cuatro dobletes (1,2,1;8) 264, 280, 296 y 312 encendidos a la vez, D y F incluidas, ¿dónde se para la energía, y qué queda de la fuerza débil y del color? Lo responde `build-own`, cerrado al abrir esta entrega y por integrar en la 120. En marcha y sin conclusiones aquí: `build-step4` (el segundo escalón de las masas) y `build-choose` (el signo del lazo en otras cuerdas); en espera, `build-onelaw`. *Base:* 9:0, sin ningún punto candidato. *Abiertos:* N30, P28, 11:0 y S0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* los 35 campos de 9:0 y las seis SU(5) cerradas. *Sin calcular:* el segundo lazo; la masa del 446 más allá del primer orden. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 683: la energía no se para hasta el tamaño de la cuerda; el color se rompe y la fuerza débil se ata a la oculta. El fondo no está calculado.)*
 

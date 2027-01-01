@@ -1,0 +1,652 @@
+# build-sixsplit: output of scripts/build_sixsplit.py, one section per command; unit of mass^2 g^2 M_s^2 unless said
+## counts (strings with the second shift; the trivial one left out)
+8 2 strings 36 tachyon 20 gravitino only 1 clean 15 | SU(6) cut to SU(3)xSU(2): all 0 clean 0 of them three fam in that block 0 | three families in a block: all 31 clean 13
+8 3 strings 365 tachyon 305 gravitino only 0 clean 60 | SU(6) cut to SU(3)xSU(2): all 120 clean 4 of them three fam in that block 0 | three families in a block: all 75 clean 35
+5 2 strings 73 tachyon 52 gravitino only 1 clean 20 | SU(6) cut to SU(3)xSU(2): all 0 clean 0 of them three fam in that block 0 | three families in a block: all 37 clean 16
+5 3 strings 365 tachyon 284 gravitino only 0 clean 81 | SU(6) cut to SU(3)xSU(2): all 120 clean 14 of them three fam in that block 28 | three families in a block: all 120 clean 54
+6 2 strings 65 tachyon 52 gravitino only 1 clean 12 | SU(6) cut to SU(3)xSU(2): all 0 clean 0 of them three fam in that block 0 | three families in a block: all 29 clean 10
+6 3 strings 220 tachyon 176 gravitino only 0 clean 44 | SU(6) cut to SU(3)xSU(2): all 0 clean 0 of them three fam in that block 0 | three families in a block: all 89 clean 32
+## cancel 8 2
+STRING 8 block 2 | weak inside SU(6) | singlet entries (hand, (6 x weight under SU(6), 2 T3)): number {('odd', ((0, 0, 0, 0, 0, 0), -1)): 24, ('odd', ((0, 0, 0, 0, 0, 0), 1)): 24, ('field', ((1, 1, 1, 1, 1, -5), -1)): 4, ('field', ((1, 1, 1, 1, 1, -5), 1)): 4, ('field', ((-2, -2, -2, 4, 4, -2), 0)): 3, ('field', ((-1, -1, -1, -1, -1, 5), -1)): 1, ('field', ((-1, -1, -1, -1, -1, 5), 1)): 1}
+   can be on with D = 0 of SU(6) (field, exact mass^2, weight): [(72, -0.0042, (1, 1, 1, 1, 1, -5), -1), (75, -0.0042, (1, 1, 1, 1, 1, -5), 1), (100, -0.0042, (1, 1, 1, 1, 1, -5), -1), (103, -0.0042, (1, 1, 1, 1, 1, -5), 1), (140, 0.0253, (1, 1, 1, 1, 1, -5), -1), (143, 0.0253, (1, 1, 1, 1, 1, -5), 1), (379, 0.0228, (-1, -1, -1, -1, -1, 5), -1), (382, 0.0228, (-1, -1, -1, -1, -1, 5), 1), (399, -0.0532, (1, 1, 1, 1, 1, -5), -1), (402, -0.0532, (1, 1, 1, 1, 1, -5), 1)] | rank taken off SU(6): 1
+STRING 8 block 2 | weak outside | singlet entries (hand, (6 x weight under SU(6), 2 T3)): number {('field', ((-2, -2, -2, -2, 4, 4), 0)): 3, ('field', ((-2, -2, -2, 4, 4, -2), 0)): 3, ('field', ((-2, -2, -2, 4, -2, 4), 0)): 3}
+   can be on with D = 0 of SU(6) (field, exact mass^2, weight): [] | rank taken off SU(6): 0
+## cancel 8 3
+STRING 8 block 3 | weak inside SU(6) | singlet entries (hand, (6 x weight under SU(6), 2 T3)): number {('odd', ((0, 0, 0, 0, 0, 0), 1)): 24, ('odd', ((0, 0, 0, 0, 0, 0), -1)): 24, ('field', ((-1, -1, -1, -1, -1, 5), -1)): 4, ('field', ((-1, -1, -1, -1, -1, 5), 1)): 4, ('field', ((2, 2, 2, -4, -4, 2), 0)): 3, ('field', ((1, 1, 1, 1, 1, -5), 1)): 1, ('field', ((1, 1, 1, 1, 1, -5), -1)): 1}
+   can be on with D = 0 of SU(6) (field, exact mass^2, weight): [(60, -0.0042, (-1, -1, -1, -1, -1, 5), -1), (62, -0.0042, (-1, -1, -1, -1, -1, 5), 1), (88, -0.0042, (-1, -1, -1, -1, -1, 5), -1), (90, -0.0042, (-1, -1, -1, -1, -1, 5), 1), (128, 0.0253, (-1, -1, -1, -1, -1, 5), -1), (130, 0.0253, (-1, -1, -1, -1, -1, 5), 1), (362, 0.0228, (1, 1, 1, 1, 1, -5), 1), (372, 0.0228, (1, 1, 1, 1, 1, -5), -1), (387, -0.0532, (-1, -1, -1, -1, -1, 5), -1), (389, -0.0532, (-1, -1, -1, -1, -1, 5), 1)] | rank taken off SU(6): 1
+STRING 8 block 3 | weak outside | singlet entries (hand, (6 x weight under SU(6), 2 T3)): number {('field', ((2, 2, 2, -4, -4, 2), 0)): 3, ('field', ((2, 2, 2, 2, -4, -4), 0)): 3, ('field', ((2, 2, 2, -4, 2, -4), 0)): 3}
+   can be on with D = 0 of SU(6) (field, exact mass^2, weight): [] | rank taken off SU(6): 0
+## pieces 8 2
+(1, 2) odd 38 box 1 | forces, products, trace, odd [10.0, 0.0, 4.3, 3.2] sum 17.5 without trace 13.2 | rule 17.0 exact 17.8 | trace charge of the block False
+(1, 2) odd 46 box 1 | forces, products, trace, odd [10.0, 0.0, 4.3, 3.2] sum 17.5 without trace 13.2 | rule 17.0 exact 17.8 | trace charge of the block False
+(6, 2) field 70 box 2 | forces, products, trace, odd [-4.0, 2.0, 4.7, -2.7] sum -0.0 without trace -4.7 | rule -0.0 exact -2.0 | trace charge of the block False
+(6, 2) field 98 box 2 | forces, products, trace, odd [-4.0, 2.0, 4.7, -2.7] sum -0.0 without trace -4.7 | rule -0.0 exact -2.0 | trace charge of the block False
+(1, 2) odd 114 box 3 | forces, products, trace, odd [8.0, 0.0, -5.7, 7.3] sum 9.7 without trace 15.3 | rule 27.7 exact 29.7 | trace charge of the block False
+(6, 2) field 138 box 4 | forces, products, trace, odd [-4.0, 0.0, 18.7, -1.3] sum 13.3 without trace -5.3 | rule 13.3 exact 12.0 | trace charge of the block False
+(15, 1) field 167 box 4 | forces, products, trace, odd [4.0, 0.0, 18.7, 4.0] sum 26.7 without trace 8.0 | rule 26.7 exact 27.4 | trace charge of the block False
+(15, 1) field 217 box 4 | forces, products, trace, odd [4.0, -6.0, 13.3, 2.7] sum 14.0 without trace 0.7 | rule 14.0 exact 12.0 | trace charge of the block False
+(15, 1) field 270 box 4 | forces, products, trace, odd [4.0, -6.0, 13.3, 2.7] sum 14.0 without trace 0.7 | rule 14.0 exact 12.0 | trace charge of the block False
+(1, 2) odd 293 box 5 | forces, products, trace, odd [8.0, 0.0, -11.7, 7.3] sum 3.7 without trace 15.3 | rule 34.7 exact 36.1 | trace charge of the block False
+(6, 2) field 373 box 6 | forces, products, trace, odd [-4.0, 0.0, 18.0, 0.0] sum 14.0 without trace -4.0 | rule 14.0 exact 10.8 | trace charge of the block False
+(6, 2) field 397 box 6 | forces, products, trace, odd [-4.0, 0.0, -18.0, 0.0] sum -22.0 without trace -4.0 | rule -22.0 exact -25.2 | trace charge of the block False
+(1, 2) odd 417 box 7 | forces, products, trace, odd [8.0, 0.0, 11.7, 7.3] sum 27.0 without trace 15.3 | rule 34.7 exact 36.1 | trace charge of the block False
+(1, 2) odd 596 box 9 | forces, products, trace, odd [8.0, 0.0, 5.7, 7.3] sum 21.0 without trace 15.3 | rule 27.7 exact 29.7 | trace charge of the block False
+(1, 2) odd 660 box 11 | forces, products, trace, odd [10.0, 0.0, -4.3, 3.2] sum 8.8 without trace 13.2 | rule 17.0 exact 17.8 | trace charge of the block False
+(1, 2) odd 668 box 11 | forces, products, trace, odd [10.0, 0.0, -4.3, 3.2] sum 8.8 without trace 13.2 | rule 17.0 exact 17.8 | trace charge of the block False
+## content 8 3 187 A2,A4
+forces [('A1', 1), ('A1', 0), ('A2', 0), ('A2', 3), ('A4', 2)]
+fields that are on: charge under each force [0.0, 1.0, 1.0, 0.0, 0.0] still there [True, True, True, True, True, True, True, True, True, True]
+fermions [('A2', 0), ('A2', 3), ('A4', 2)]
+    (((0, 0), (0, 0), (0, 0, 0, 1)), (), 6, (10, 2)) 1
+    (((0, 0), (0, 0), (0, 0, 1, 0)), (), -18, (0, 0)) 1
+    (((0, 0), (0, 0), (0, 0, 1, 0)), (), 6, (10, 0)) 2
+    (((0, 0), (0, 0), (0, 0, 1, 0)), (), 6, (6, 0)) 1
+    (((0, 0), (0, 0), (0, 1, 0, 0)), (), -18, (0, 0)) 1
+    (((0, 0), (0, 0), (0, 1, 0, 0)), (), 6, (6, 0)) 1
+    (((0, 0), (0, 0), (0, 1, 0, 0)), (), 6, (8, 1)) 1
+    (((0, 0), (0, 0), (1, 0, 0, 0)), (), 6, (8, 0)) 2
+    (((0, 0), (0, 1), (0, 0, 0, 0)), ('A1',), 6, (8, 0)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), -6, (1, 2)) 2
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), -6, (3, 1)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), -6, (7, 1)) 2
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), -6, (9, 2)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), 6, (0, 2)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), 6, (8, 0)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), 6, (8, 1)) 2
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 6, (8, 1)) 1
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 6, (8, 2)) 2
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 6, (8, 0)) 1
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 6, (8, 1)) 2
+    (((0, 1), (0, 1), (0, 0, 0, 0)), (), -18, (0, 1)) 1
+    (((0, 1), (0, 1), (0, 0, 0, 0)), (), 6, (6, 1)) 1
+    (((0, 1), (1, 0), (0, 0, 0, 0)), (), 6, (10, 1)) 2
+    (((0, 1), (1, 0), (0, 0, 0, 0)), (), 6, (10, 2)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), ('A1',), 6, (8, 0)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), -6, (1, 1)) 2
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), -6, (3, 2)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), -6, (7, 2)) 2
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), -6, (9, 1)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), 6, (0, 2)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), 6, (8, 0)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), 6, (8, 1)) 2
+    (((1, 0), (1, 0), (0, 0, 0, 0)), (), -18, (0, 0)) 1
+    (((1, 0), (1, 0), (0, 0, 0, 0)), (), 6, (6, 0)) 1
+scalars [('A2', 0), ('A2', 3), ('A4', 2)]
+    (((0, 0), (0, 0), (0, 0, 0, 1)), (), -12, (6, 0)) 1
+    (((0, 0), (0, 0), (0, 0, 0, 1)), (), -12, (8, 0)) 2
+    (((0, 0), (0, 0), (0, 0, 0, 1)), (), -12, (8, 1)) 1
+    (((0, 0), (0, 0), (0, 0, 0, 1)), (), 12, (2, 0)) 2
+    (((0, 0), (0, 0), (0, 0, 0, 1)), (), 12, (2, 1)) 1
+    (((0, 0), (0, 0), (0, 0, 0, 1)), (), 12, (6, 0)) 1
+    (((0, 0), (0, 0), (1, 0, 0, 0)), (), -12, (10, 0)) 2
+    (((0, 0), (0, 0), (1, 0, 0, 0)), (), -12, (10, 2)) 1
+    (((0, 0), (0, 0), (1, 0, 0, 0)), (), -12, (6, 0)) 1
+    (((0, 0), (0, 0), (1, 0, 0, 0)), (), 12, (4, 0)) 2
+    (((0, 0), (0, 0), (1, 0, 0, 0)), (), 12, (4, 2)) 1
+    (((0, 0), (0, 0), (1, 0, 0, 0)), (), 12, (6, 0)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), ('A1',), -12, (8, 0)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), -12, (0, 2)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), -12, (10, 0)) 2
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), -12, (10, 1)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), -12, (8, 0)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), -12, (8, 1)) 2
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), 0, (1, 2)) 2
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), 0, (3, 1)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), 0, (7, 1)) 2
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), 0, (9, 2)) 1
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), 12, (4, 0)) 2
+    (((0, 0), (0, 1), (0, 0, 0, 0)), (), 12, (4, 1)) 1
+    (((0, 0), (1, 0), (0, 0, 0, 0)), ('A1',), 12, (4, 1)) 1
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), -12, (8, 0)) 2
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), -12, (8, 2)) 1
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 0, (11, 1)) 2
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 0, (3, 1)) 1
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 0, (5, 2)) 2
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 0, (9, 2)) 1
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 12, (0, 1)) 1
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 12, (2, 0)) 2
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 12, (2, 2)) 1
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 12, (4, 0)) 1
+    (((0, 0), (1, 0), (0, 0, 0, 0)), (), 12, (4, 2)) 2
+    (((0, 1), (0, 0), (0, 0, 0, 0)), ('A1',), 12, (4, 2)) 1
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), -12, (8, 0)) 2
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), -12, (8, 2)) 1
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 0, (11, 0)) 2
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 0, (3, 0)) 1
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 0, (5, 2)) 2
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 0, (9, 2)) 1
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 12, (0, 2)) 1
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 12, (2, 0)) 2
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 12, (2, 2)) 1
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 12, (4, 0)) 2
+    (((0, 1), (0, 0), (0, 0, 0, 0)), (), 12, (4, 1)) 1
+    (((0, 1), (0, 1), (0, 0, 0, 0)), (), -12, (6, 0)) 1
+    (((0, 1), (0, 1), (0, 0, 0, 0)), (), 12, (6, 0)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), ('A1',), -12, (8, 0)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), -12, (0, 2)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), -12, (10, 1)) 2
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), -12, (10, 2)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), -12, (8, 0)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), -12, (8, 1)) 2
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), 0, (1, 1)) 2
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), 0, (3, 2)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), 0, (7, 2)) 2
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), 0, (9, 1)) 1
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), 12, (4, 1)) 2
+    (((1, 0), (0, 0), (0, 0, 0, 0)), (), 12, (4, 2)) 1
+    (((1, 0), (1, 0), (0, 0, 0, 0)), (), -12, (6, 1)) 1
+    (((1, 0), (1, 0), (0, 0, 0, 0)), (), 12, (6, 1)) 1
+## hyper 8 3 187
+string 3 187 forces left [('A1', 1, 1), ('A1', 3, 1), ('A2', 3, 2), ('A4', 2, 4)] | U(1) left 4 | trace of the U(1) left [-4.152, 3.499, 1.549, 21.139]
+colour 3 weak 1 numbers {'32': 0, '3b2': 0, '3': 18, '3b': 18, '2': 28, '1': 204}
+colour 3 weak 3 numbers {'32': 5, '3b2': 2, '3': 8, '3b': 14, '2': 15, '1': 230}
+   pairings with a solution 1 | equations of rank {4} of 4
+   least charge with that Q: k 1.4291 net content {(0, 0, 0, 0.001): -1, (0, 0, 0, 0.004): -10, (0, 0, 0, 0.128): -1, (0, 0, 0, 0.129): -3, (0, 0, 0, 0.13): 3, (0, 0, 0, 0.136): 4, (0, 0, 0, 0.137): -9, (0, 0, 0, 0.257): -1, (0, 0, 0, 0.258): 2, (0, 0, 0, 0.297): 4, (0, 0, 0, 0.426): 1, (0, 0, 0, 0.427): 1, (0, 0, 0, 0.446): -1, (0, 0, 0, 0.574): -2, (0, 0, 0, 0.703): 3, (0, 0, 1, 0.055): 1, (0, 0, 1, 0.203): -1, (0, 0, 1, 0.242): -1, (0, 0, 1, 0.371): -2, (0, 0, 1, 0.372): 3, (0, 0, 1, 0.501): -2, (0, 0, 1, 0.63): -1, (1, 0, 0, -0.462): -1, (1, 0, 0, -0.334): -2, (1, 0, 0, -0.333): 3, (1, 0, 0, -0.205): 3, (1, 0, 0, -0.204): -2, (1, 0, 0, -0.075): -1, (1, 0, 0, -0.037): -1, (1, 0, 0, -0.036): -1, (1, 0, 0, 0.111): -1, (1, 0, 0, 0.37): -3, (1, 0, 1, 0.167): 3}
+   hypercharges with three families: 0
+## position: forces the same fields leave, every clean string
+STRING 8 order 2 9 s
+   A1+A1+A1+A2+A5+A5 456 | the fields leave A1+A1+A1+A5+A5 all still there True | net three (3,2) in (colour in, weak in, same force) (('A5', 'A1', False), ('A5', 'A5', True)) | strings 13 [1, 2, 4, 5, 8, 10, 20, 22]
+   A1+A1+A1+A1+A1+A2+D4+D6 546 | the fields leave A1+D4+D6 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 1 [12]
+   A1+A2+D5+D5 498 | the fields leave A1+D5+D5 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 1 [17]
+STRING 8 order 3 51 s
+   A1+A1+A1+A2+A5+A5 456 | the fields leave A1+A1+A1+A5+A5 all still there True | net three (3,2) in (colour in, weak in, same force) (('A5', 'A1', False), ('A5', 'A5', True)) | strings 39 [1, 2, 7, 8, 9, 10, 31, 32]
+   A1+A2+D5+D5 498 | the fields leave A1+D5+D5 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 4 [13, 22, 52, 60]
+   A1+A1+A1+A1+A1+A2+D4+D6 546 | the fields leave A1+D4+D6 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 4 [27, 51, 104, 113]
+   A1+A1+A1+A1+A1+A1+A1+A2+D8 630 | the fields leave A1+A1+A1+D8 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 2 [3, 40]
+   A1+A1+A1+A1+D3+D3 352 | the fields leave A1+A1+A1+A1+D3+D3 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 2 [138, 265]
+   A1+A1+A1+A1+A1+A2+D3 344 | the fields leave A1+A1+A1+A1+A1+A2+D3 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 2 [142, 342]
+   A1+A1+A2+A2+A4 368 | the fields leave A1+A1+A2+A4 all still there True | net three (3,2) in (colour in, weak in, same force) (('A2', 'A1', False),) | strings 2 [187, 198]
+   A1+A1+A1+A1+A4+D3 386 | the fields leave A1+A1+A1+A4+D3 all still there True | net three (3,2) in (colour in, weak in, same force) (('A4', 'A4', True),) | strings 2 [213, 290]
+   A1+A2+D3+D4+D8 726 | the fields leave A1+A2+A2+D8 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 2 [316, 327]
+   A1+A1+A1+A1+A1+A1+D3+D3 372 | the fields leave A1+A1+A1+A1+A1+D3+D3 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 1 [347]
+STRING 5 order 2 13 s
+   A1+A1+A1+A2+A5+A5 464 | the fields leave A1+A1+A1+A5+A5 all still there True | net three (3,2) in (colour in, weak in, same force) (('A5', 'A1', False), ('A5', 'A5', True)) | strings 16 [1, 2, 4, 5, 8, 10, 20, 22]
+   A1+A2+A7+D3+D3 482 | the fields leave A1+A1+A1+A7+D3 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 2 [29, 42]
+   A1+A1+A1+A1+A1+A2+D4+D6 562 | the fields leave A1+A1+D4+D6 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 1 [12]
+   A1+A2+D5+D5 498 | the fields leave A1+D5+D5 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 1 [17]
+STRING 5 order 3 77 s
+   A1+A1+A1+A2+A5+A5 464 | the fields leave A1+A1+A1+A5+A5 all still there True | net three (3,2) in (colour in, weak in, same force) (('A5', 'A1', False), ('A5', 'A5', True)) | strings 61 [1, 2, 7, 8, 9, 10, 31, 32]
+   A1+A2+D5+D5 498 | the fields leave A1+D5+D5 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 6 [13, 22, 52, 60, 127, 158]
+   A1+A1+A1+A1+A1+A2+D4+D6 562 | the fields leave A1+A1+D4+D6 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 6 [27, 51, 104, 113, 207, 289]
+   A1+A2+A7+D3+D3 482 | the fields leave A1+A1+A1+A7+D3 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 4 [133, 178, 188, 275]
+   A1+A1+A1+A1+A1+A1+A1+A2+D8 630 | the fields leave A1+A1+A1+A1+D8 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 2 [3, 40]
+   A1+A2+D3+D4+D8 758 | the fields leave A1+A2+D3+D8 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 2 [316, 327]
+STRING 6 order 2 5 s
+   A1+A1+A1+A2+A5+A5 496 | the fields leave A1+A2+A5+D3 all still there True | net three (3,2) in (colour in, weak in, same force) (('A5', 'A1', False), ('A5', 'A5', True)) | strings 10 [1, 2, 3, 4, 6, 9, 20, 22]
+   A1+A1+A1+A2+D4+D6 562 | the fields leave A2+D3+D6 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 1 [11]
+   A1+A1+A1+A2+D5+D5 562 | the fields leave A2+D4+D5 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 1 [18]
+STRING 6 order 3 22 s
+   A1+A1+A1+A2+A5+A5 496 | the fields leave A1+A2+A5+D3 all still there True | net three (3,2) in (colour in, weak in, same force) (('A5', 'A1', False), ('A5', 'A5', True)) | strings 36 [1, 2, 3, 4, 9, 12, 17, 38]
+   A1+A1+A1+A2+D5+D5 562 | the fields leave A2+D4+D5 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 3 [23, 26, 149]
+   A1+A1+A1+A2+D4+D6 562 | the fields leave A2+D3+D6 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 3 [34, 135, 183]
+   A1+A1+A1+A2+D3+D8 694 | the fields leave A2+D8 all still there True | net three (3,2) in (colour in, weak in, same force) () | strings 2 [7, 160]
+finished
+## clean 5
+string 5 itself (464, 692, 'A1+A1+A1+A2+A5+A5')
+string 5 itself (464, 692, 'A1+A1+A1+A2+A5+A5')
+A1+A1+A1+A2+A5+A5 fermions 464 scalars 692 | strings 77 [(2, 1), (2, 2), (2, 4)] | THE SAME STRING | colour in + weak in, net (3,2), net (3bar,1): places {('A5 + A5 same', 3, 6): 1440, ('A5 + A1', 3, 6): 480, ('A2 + A1', 3, 6): 12} others [(0, 0)]
+A1+A1+A1+A1+A1+A2+D4+D6 fermions 562 scalars 832 | strings 7 [(2, 12), (3, 27), (3, 51)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (4, 8)]
+A1+A2+D5+D5 fermions 498 scalars 728 | strings 7 [(2, 17), (3, 13), (3, 22)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (4, 8)]
+A1+A2+A7+D3+D3 fermions 482 scalars 696 | strings 6 [(2, 29), (2, 42), (3, 133)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (2, 4), (4, 8)]
+A1+A1+A1+A1+A1+A1+A1+A2+D8 fermions 630 scalars 904 | strings 2 [(3, 3), (3, 40)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (6, 12)]
+A1+A2+D3+D4+D8 fermions 758 scalars 1112 | strings 2 [(3, 316), (3, 327)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (6, 12)]
+## scan 5 2
+order 2 done 74 of 74 24 s
+A1+A1+A1+A2+A5+A5 464 692 no tachyon gravitini 0 | strings 16 [1, 2, 4, 5, 8, 10] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 16, 240): 2, ('A1+A5', 'A1+A1+D3', 240, 16): 2, ('A1+A1+D3', 'A1+A5', 4, 240): 1, ('A1+A5', 'A1+A1+D3', 240, 4): 1, ('A1+A1+D3', 'A1+A1+D3', 4, 4): 1} | cubes True
+A1+A5+D3+E6 552 908 tachyon gravitini 0 | strings 2 [3, 65] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 60, 240): 1, ('A1+A5', 'A1+A5', 240, 60): 1} | cubes True
+A1+A1+A1+A1+D3+D5 400 652 tachyon gravitini 0 | strings 2 [6, 11] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 4): 1, ('A1+A1+D3', 'A1+A1+D3', 4, 0): 1} | cubes True
+A1+A2+D5+E6 536 868 tachyon gravitini 0 | strings 2 [7, 63] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 60, 4): 1, ('A1+A1+D3', 'A1+A5', 4, 60): 1} | cubes True
+A1+A2+A2+A6 384 628 tachyon gravitini 0 | strings 2 [9, 14] | kept, number of readings with three families (block 2; 3) {('A4', 'A2+A2', 0, 6): 1, ('A2+A2', 'A4', 6, 0): 1} | cubes True
+A1+A5+D3+D4 432 700 tachyon gravitini 0 | strings 2 [13, 62] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 60, 0): 1, ('A1+A1+D3', 'A1+A5', 0, 60): 1} | cubes True
+A1+A1+D3+D3+D4 368 604 tachyon gravitini 0 | strings 2 [18, 25] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 4, 0): 1, ('A1+A1+D3', 'A1+A1+D3', 0, 4): 1} | cubes True
+A1+A1+A1+A5+D5 424 668 tachyon gravitini 0 | strings 2 [19, 21] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 60, 0): 1, ('A1+A1+D3', 'A1+A5', 0, 60): 1} | cubes True
+A1+A5+D3+D5 464 796 tachyon gravitini 0 | strings 2 [28, 59] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 240, 4): 1, ('A1+A1+D3', 'A1+A5', 4, 240): 1} | cubes True
+A1+A2+A7+D3+D3 482 696 no tachyon gravitini 0 | strings 2 [29, 42] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 0, 0): 1, ('A1+A5', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A5+D3 360 588 tachyon gravitini 0 | strings 2 [30, 36] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 0, 0): 1, ('A1+A5', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A5+A5+D3 312 636 tachyon gravitini 0 | strings 2 [31, 70] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 0, 0): 2} | cubes True
+A1+A1+A1+A2+A5+A5 416 660 tachyon gravitini 0 | strings 2 [32, 39] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 240, 240): 1, ('A1+A1+D3', 'A1+A1+D3', 16, 16): 1} | cubes True
+A1+A1+A1+A1+D3+D3+D3 336 556 tachyon gravitini 0 | strings 2 [33, 40] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A2+A5+A5 428 652 tachyon gravitini 0 | strings 2 [34, 73] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A5', 'A1+A5', 0, 0): 1} | cubes True
+A1+A2+A4+A4 352 580 tachyon gravitini 0 | strings 2 [38, 43] | kept, number of readings with three families (block 2; 3) {('A4', 'A2+A2', 0, 0): 1, ('A2+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A5+D3 320 572 tachyon gravitini 0 | strings 2 [41, 72] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D4+D6 498 768 tachyon gravitini 0 | strings 2 [46, 66] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A5+D3 368 604 tachyon gravitini 0 | strings 2 [47, 56] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A5+A5 376 652 tachyon gravitini 0 | strings 2 [50, 68] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A2+A9 452 764 tachyon gravitini 0 | strings 2 [51, 57] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 0, 0): 1, ('A1+A5', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D3+D3 392 636 tachyon gravitini 0 | strings 2 [54, 67] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D4+D6 562 832 no tachyon gravitini 0 | strings 1 [12] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A9 510 784 tachyon gravitini 0 | strings 1 [15] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 1} | cubes True
+A1+A1+A2+A9 510 792 tachyon gravitini 0 | strings 1 [16] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 1} | cubes True
+A1+A2+D5+D5 498 728 no tachyon gravitini 0 | strings 1 [17] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A2+E6+E6 456 644 tachyon gravitini 0 | strings 1 [23] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 60, 60): 1} | cubes True
+A1+A2+D5+D5 424 708 tachyon gravitini 0 | strings 1 [26] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 4, 4): 1} | cubes True
+A1+A2+A7+D3+D3 396 684 tachyon gravitini 0 | strings 1 [35] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A5+A5 432 660 tachyon gravitini 0 | strings 1 [37] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A2+A2', 0, 0): 1} | cubes True
+A1+A2+D5+D5 464 724 tachyon gravitini 0 | strings 1 [44] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 20, 20): 1} | cubes True
+A1+A1+A1+A1+A7+D3 320 652 tachyon gravitini 0 | strings 1 [49] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 320 652 tachyon gravitini 0 | strings 1 [52] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A11+A2+D3 356 860 tachyon gravitini 0 | strings 1 [53] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 484 732 tachyon gravitini 0 | strings 1 [55] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1} | cubes True
+A4+E6+E6 818 1308 no tachyon gravitini 1 | strings 1 [58] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 396 684 tachyon gravitini 0 | strings 1 [71] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 0, 0): 1} | cubes True
+## scan 5 3
+order 3 done 366 of 366 127 s
+A1+A1+A1+A2+A5+A5 464 692 no tachyon gravitini 0 | strings 61 [1, 2, 7, 8, 9, 10] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 240, 240): 4, ('A1+A1+D3', 'A1+A1+D3', 16, 16): 4, ('A1+A2+A2', 'A1+A2+A2', 0, 0): 3, ('A1+A2+A2', 'A1+A5', 24, 240): 2, ('D3', 'A2+A2', 0, 6): 2} | cubes True
+A1+A2+A2+A6 384 628 tachyon gravitini 0 | strings 12 [15, 33, 35, 36, 45, 65] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+D3', 6, 0): 1, ('A2+A2', 'A2+A2', 0, 6): 1, ('A5', 'A2+A2', 0, 6): 1, ('A2+A2', 'A2+A2', 6, 0): 1, ('D3', 'A1+A1+A1', 0, 0): 1} | cubes True
+A1+A2+A4+A4 352 580 tachyon gravitini 0 | strings 12 [157, 162, 171, 174, 187, 192] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A2', 0, 0): 2, ('A4', 'A1+A1+A2', 0, 0): 1, ('A1+D3', 'A1+A2', 0, 0): 1, ('A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A9 510 784 tachyon gravitini 0 | strings 10 [14, 29, 66, 71, 90, 99] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 1, ('D3', 'A2+A2', 0, 0): 1, ('A2+A2', 'D3', 0, 0): 1, ('A5', 'D3', 0, 0): 1, ('D3', 'A5', 0, 0): 1} | cubes True
+A1+A2+D5+D5 464 724 tachyon gravitini 0 | strings 10 [148, 168, 180, 198, 202, 203] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 20, 20): 2, ('A4', 'A1+A1+A2', 20, 1): 1, ('A1+D3', 'A1+A2', 0, 1): 1, ('A1+A4', 'A1+A2', 10, 1): 1, ('A1+D3', 'A4', 0, 20): 1} | cubes True
+A1+A1+A1+A1+D3+D5 400 652 tachyon gravitini 0 | strings 8 [11, 46, 50, 75, 105, 112] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 4): 1, ('D3', 'A1+A1+A1', 0, 0): 1, ('A1+A2+A2', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A1+A1+A1', 'A1+A2+A2', 0, 0): 1, ('A1+A1+A1', 'D3', 0, 0): 1} | cubes True
+A1+A1+A2+A9 510 792 tachyon gravitini 0 | strings 8 [16, 26, 64, 69, 91, 102] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 1, ('D3', 'A2+A2', 0, 0): 1, ('A2+A2', 'D3', 0, 0): 1, ('A5', 'D3', 0, 0): 1, ('D3', 'A5', 0, 0): 1} | cubes True
+A1+A1+D3+D3+D4 368 604 tachyon gravitini 0 | strings 8 [24, 43, 53, 62, 80, 116] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A2+A2', 4, 0): 1, ('A1+A1+A1+A1', 'A1+A1+A1', 0, 0): 1, ('A1+A1+A1', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A2+A2', 'D3', 0, 0): 1, ('D3', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A5+D3 368 604 tachyon gravitini 0 | strings 8 [123, 125, 141, 169, 258, 269] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+A2', 0, 0): 2, ('A1+A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A4', 'A1+A1+D3', 0, 0): 1, ('A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A5+A5 416 660 tachyon gravitini 0 | strings 8 [132, 177, 201, 212, 217, 272] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 20, 16): 2, ('A1+A1+D3', 'A4', 16, 20): 2, ('A1+A1+A2', 'A1+A2', 1, 1): 1, ('A1+A2', 'A1+A1+D3', 1, 16): 1, ('A1+A2', 'A1+A1+A2', 1, 1): 1} | cubes True
+A1+A1+A1+A2+A5+A5 428 652 tachyon gravitini 0 | strings 8 [146, 149, 160, 218, 230, 252] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+D3', 0, 0): 2, ('A1+D3', 'A1+A4', 0, 0): 2, ('A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A2+D5+D5 498 728 no tachyon gravitini 0 | strings 6 [13, 22, 52, 60, 127, 158] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 1, ('A1+A1+A1+A1', 'A2+A2', 0, 0): 1, ('A2+A2', 'A1+A1+A1+A1', 0, 0): 1, ('A1+D3', 'D3', 0, 0): 1, ('A1+A2', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D4+D6 562 832 no tachyon gravitini 0 | strings 6 [27, 51, 104, 113, 207, 289] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 0): 1, ('A1+D3', 'A1+A1+A1+A1', 0, 0): 1, ('A2+A2', 'D3', 0, 0): 1, ('A1+A1+A1+A1', 'A1+D3', 0, 0): 1, ('A1+A1+A2', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A5+D3+D4 432 700 tachyon gravitini 0 | strings 6 [30, 56, 211, 330, 336, 362] | kept, number of readings with three families (block 2; 3) {('A5', 'A2+A2', 60, 0): 1, ('A1+A2+A2', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A4', 'A1+A1+D3', 10, 0): 1, ('A1+A1+A1+A1', 'A1+A2+A2', 0, 0): 1, ('A2+A2', 'A5', 0, 60): 1} | cubes True
+A1+A2+D5+D5 424 708 tachyon gravitini 0 | strings 6 [42, 79, 103, 118, 254, 276] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A1+A1', 0, 0): 1, ('A1+A1+A1', 'A1+A2+A2', 0, 0): 1, ('A1+D3', 'D3', 4, 0): 1, ('D3', 'A1+D3', 0, 4): 1, ('A1+A1+A2', 'A1+D3', 1, 0): 1} | cubes True
+A1+A2+D5+E6 536 868 tachyon gravitini 0 | strings 6 [67, 83, 143, 328, 337, 360] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A2+A2', 0, 0): 2, ('A5', 'D3', 60, 0): 1, ('A1+A4', 'A1+A1+A2', 10, 1): 1, ('D3', 'A5', 0, 60): 1, ('A1+A1+A2', 'A1+A4', 1, 10): 1} | cubes True
+A1+A1+A1+A2+A5+A5 432 660 tachyon gravitini 0 | strings 6 [145, 163, 164, 182, 229, 278] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A2', 0, 0): 2, ('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+D3', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+D3+D3+D3 336 556 tachyon gravitini 0 | strings 6 [153, 173, 179, 214, 219, 274] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+A1+D3', 'A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A9 452 764 tachyon gravitini 0 | strings 6 [227, 237, 240, 259, 288, 310] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 2, ('A1+A4', 'A1+A4', 0, 0): 2, ('A1+A1+A2', 'A1+A4', 0, 0): 1, ('A1+A4', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D5 424 668 tachyon gravitini 0 | strings 4 [19, 61, 77, 86] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+D3', 60, 0): 1, ('A1+A2+A2', 'D3', 0, 0): 1, ('D3', 'A1+A2+A2', 0, 0): 1, ('A1+D3', 'A5', 0, 60): 1} | cubes True
+A1+A4+A6 364 636 tachyon gravitini 0 | strings 4 [81, 82, 101, 107] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A2+A2', 0, 0): 2, ('A1+A2+A2', 'D3', 0, 0): 2} | cubes True
+A1+A5+D3+D5 464 796 tachyon gravitini 0 | strings 4 [111, 119, 319, 324] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'D3', 240, 0): 1, ('A2+A2', 'A1+D3', 6, 4): 1, ('D3', 'A1+A5', 0, 240): 1, ('A1+D3', 'A2+A2', 4, 6): 1} | cubes True
+A1+A2+A7+D3+D3 482 696 no tachyon gravitini 0 | strings 4 [133, 178, 188, 275] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A2', 0, 0): 1, ('A1+A1+A2', 'A4', 0, 0): 1, ('A4', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A5+D3 360 588 tachyon gravitini 0 | strings 4 [138, 152, 189, 220] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A4', 0, 0): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D4+D6 498 768 tachyon gravitini 0 | strings 4 [140, 166, 295, 342] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+A2', 0, 0): 1, ('A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A4', 0, 0): 1, ('A1+A1+A2', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A5+D3 320 572 tachyon gravitini 0 | strings 4 [181, 215, 306, 350] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A2', 0, 0): 1, ('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A2', 'A1+A4', 0, 0): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A2+D5+E6 498 792 tachyon gravitini 0 | strings 4 [200, 233, 245, 296] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A4', 0, 0): 1, ('A4', 'A1+D3', 0, 0): 1, ('A4', 'A1+A4', 0, 0): 1, ('A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D3+D3 392 636 tachyon gravitini 0 | strings 4 [265, 266, 300, 343] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+D3', 'A4', 0, 0): 1, ('A1+A1+A2', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A1+A2+D8 630 904 no tachyon gravitini 0 | strings 2 [3, 40] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1', 'A1+A5', 0, 0): 1, ('A1+A5', 'A1+A1+A1', 0, 0): 1} | cubes True
+A1+A1+D3+D6 434 688 tachyon gravitini 0 | strings 2 [4, 59] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1, ('A1+A5', 'D3', 0, 0): 1} | cubes True
+A1+A4+A6 390 624 tachyon gravitini 0 | strings 2 [12, 21] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+D3', 0, 0): 1, ('A1+D3', 'A2+A2', 0, 0): 1} | cubes True
+A1+A4+A6 412 668 tachyon gravitini 0 | strings 2 [18, 23] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+D3', 0, 0): 1, ('A1+D3', 'A2+A2', 0, 0): 1} | cubes True
+A1+A2+A8 424 724 tachyon gravitini 0 | strings 2 [37, 92] | kept, number of readings with three families (block 2; 3) {('A5', 'A2+A2', 0, 0): 1, ('A2+A2', 'A5', 0, 0): 1} | cubes True
+A1+A5+D3+E6 552 908 tachyon gravitini 0 | strings 2 [38, 340] | kept, number of readings with three families (block 2; 3) {('A5', 'A2+A2', 60, 6): 1, ('A2+A2', 'A5', 6, 60): 1} | cubes True
+A1+A2+A8 402 680 tachyon gravitini 0 | strings 2 [39, 95] | kept, number of readings with three families (block 2; 3) {('A5', 'A2+A2', 0, 0): 1, ('A2+A2', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A1+A2+D8 482 864 tachyon gravitini 0 | strings 2 [55, 333] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A1+A1+A1', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A1+A1+A1+A1+D6 466 744 tachyon gravitini 0 | strings 2 [57, 317] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A1+A1+A1', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A2+D3+E7 654 1032 tachyon gravitini 0 | strings 2 [84, 315] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A2+A2', 0, 0): 1, ('A1+A2+A2', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D4+E7 654 1016 tachyon gravitini 0 | strings 2 [85, 321] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A2+A2', 0, 0): 1, ('A1+A2+A2', 'A1+A5', 0, 0): 1} | cubes True
+A1+A2+D9 530 920 tachyon gravitini 0 | strings 2 [93, 110] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 0): 1, ('A5', 'D3', 0, 0): 1} | cubes True
+A1+A5+D6 408 732 tachyon gravitini 0 | strings 2 [96, 341] | kept, number of readings with three families (block 2; 3) {('A5', 'A5', 60, 0): 1, ('A5', 'A5', 0, 60): 1} | cubes True
+A1+A1+D3+D6 360 668 tachyon gravitini 0 | strings 2 [120, 335] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+D3', 0, 4): 1, ('A1+D3', 'A5', 4, 0): 1} | cubes True
+A1+A1+D3+D3+D4 368 604 tachyon gravitini 0 | strings 2 [126, 176] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+D3', 1, 0): 1, ('A1+A1+D3', 'A1+A2', 0, 1): 1} | cubes True
+A1+A1+A1+A5+D4 370 592 tachyon gravitini 0 | strings 2 [128, 190] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A5+D3 360 588 tachyon gravitini 0 | strings 2 [130, 280] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D4+D6 490 752 tachyon gravitini 0 | strings 2 [131, 263] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D4+D6 466 768 tachyon gravitini 0 | strings 2 [136, 353] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D3+D3 370 592 tachyon gravitini 0 | strings 2 [139, 299] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A2+A4+A4 348 572 tachyon gravitini 0 | strings 2 [144, 159] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A9 502 768 tachyon gravitini 0 | strings 2 [147, 292] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+D3+D3+D4 340 580 tachyon gravitini 0 | strings 2 [151, 255] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A5+D3 340 580 tachyon gravitini 0 | strings 2 [156, 349] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A2+A2+A6 352 596 tachyon gravitini 0 | strings 2 [172, 250] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+D3+D5 368 620 tachyon gravitini 0 | strings 2 [175, 294] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A2+A2+A6 356 604 tachyon gravitini 0 | strings 2 [184, 226] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A5+A5+D3 312 636 tachyon gravitini 0 | strings 2 [191, 308] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A4', 0, 0): 1, ('A4', 'A1+A4', 0, 0): 1} | cubes True
+A1+A4+A6 388 652 tachyon gravitini 0 | strings 2 [204, 224] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A4', 0, 0): 1, ('A4', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A5+A5 378 632 tachyon gravitini 0 | strings 2 [205, 301] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A1+A1+A1+A1+D4+D4 402 648 tachyon gravitini 0 | strings 2 [206, 344] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A1+A1+A1+A2+D8 562 896 tachyon gravitini 0 | strings 2 [210, 311] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A5+D3+D5 464 796 tachyon gravitini 0 | strings 2 [213, 359] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 20, 16): 1, ('A1+A1+D3', 'A4', 16, 20): 1} | cubes True
+A1+A1+A1+A5+D5 396 644 tachyon gravitini 0 | strings 2 [221, 244] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+D3', 0, 0): 1, ('A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D4 364 612 tachyon gravitini 0 | strings 2 [225, 264] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A5+A5 376 652 tachyon gravitini 0 | strings 2 [236, 345] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A4', 0, 0): 1, ('A1+A4', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D5 380 676 tachyon gravitini 0 | strings 2 [241, 363] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A4', 0, 0): 2} | cubes True
+A1+A4+A6 380 636 tachyon gravitini 0 | strings 2 [247, 298] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A4', 0, 10): 1, ('A1+A4', 'A4', 10, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A9 440 740 tachyon gravitini 0 | strings 2 [248, 282] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A4', 0, 0): 1, ('A1+A4', 'A1+A2', 0, 0): 1} | cubes True
+A1+A4+A6 352 612 tachyon gravitini 0 | strings 2 [249, 358] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A4', 0, 0): 1, ('A1+A4', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D3+D3 344 604 tachyon gravitini 0 | strings 2 [251, 351] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A4', 0, 0): 1, ('A1+A4', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D4 324 596 tachyon gravitini 0 | strings 2 [257, 309] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+D3', 0, 0): 1, ('A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+D3+D3+D5 396 660 tachyon gravitini 0 | strings 2 [271, 361] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A2+A4+A4 328 564 tachyon gravitini 0 | strings 2 [273, 279] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A2+A2+A6 360 612 tachyon gravitini 0 | strings 2 [277, 291] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+A2', 0, 1): 1, ('A1+A1+A2', 'A4', 1, 0): 1} | cubes True
+A1+A2+D5+E6 400 788 tachyon gravitini 0 | strings 2 [313, 357] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A4', 20, 10): 1, ('A1+A4', 'A4', 10, 20): 1} | cubes True
+A1+A2+D3+D4+D8 758 1112 no tachyon gravitini 0 | strings 2 [316, 327] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A5', 0, 0): 1, ('A1+A5', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+D6+D6 602 912 tachyon gravitini 0 | strings 2 [346, 365] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 434 688 tachyon gravitini 0 | strings 1 [5] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A7+D3 434 696 tachyon gravitini 0 | strings 1 [6] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 408 700 tachyon gravitini 0 | strings 1 [17] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A7+D3 386 664 tachyon gravitini 0 | strings 1 [20] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A5+A5 406 656 tachyon gravitini 0 | strings 1 [25] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A5+A5 428 692 tachyon gravitini 0 | strings 1 [28] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A2+A2', 0, 0): 1} | cubes True
+A1+A1+A11 318 720 tachyon gravitini 0 | strings 1 [94] | kept, number of readings with three families (block 2; 3) {('A5', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A11 340 756 tachyon gravitini 0 | strings 1 [97] | kept, number of readings with three families (block 2; 3) {('A5', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 434 688 tachyon gravitini 0 | strings 1 [98] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'D3', 0, 0): 1} | cubes True
+A1+A1+A7+D3 434 696 tachyon gravitini 0 | strings 1 [108] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 460 740 tachyon gravitini 0 | strings 1 [114] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A7+D3 438 704 tachyon gravitini 0 | strings 1 [115] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 396 684 tachyon gravitini 0 | strings 1 [150] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 320 652 tachyon gravitini 0 | strings 1 [154] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 396 684 tachyon gravitini 0 | strings 1 [161] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A5+D3 364 596 tachyon gravitini 0 | strings 1 [183] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 484 732 tachyon gravitini 0 | strings 1 [186] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 316 644 tachyon gravitini 0 | strings 1 [234] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 320 652 tachyon gravitini 0 | strings 1 [239] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 484 732 tachyon gravitini 0 | strings 1 [261] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 484 732 tachyon gravitini 0 | strings 1 [267] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 484 732 tachyon gravitini 0 | strings 1 [270] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 484 732 tachyon gravitini 0 | strings 1 [284] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D3+D3 396 644 tachyon gravitini 0 | strings 1 [285] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A7 392 652 tachyon gravitini 0 | strings 1 [287] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 484 732 tachyon gravitini 0 | strings 1 [302] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A7 392 652 tachyon gravitini 0 | strings 1 [303] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A9+D3 356 660 tachyon gravitini 0 | strings 1 [305] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A4', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 396 684 tachyon gravitini 0 | strings 1 [307] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 408 700 tachyon gravitini 0 | strings 1 [332] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A5', 0, 0): 1} | cubes True
+A1+A1+A7+D3 386 664 tachyon gravitini 0 | strings 1 [334] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A5', 0, 0): 1} | cubes True
+A1+A2+A7+D3+D3 396 684 tachyon gravitini 0 | strings 1 [348] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+## clean 6
+string 6 itself (496, 756, 'A1+A1+A1+A2+A5+A5')
+string 6 itself (496, 756, 'A1+A1+A1+A2+A5+A5')
+A1+A1+A1+A2+A5+A5 fermions 496 scalars 756 | strings 46 [(2, 1), (2, 2), (2, 3)] | THE SAME STRING | colour in + weak in, net (3,2), net (3bar,1): places {('A5 + A5 same', 3, 6): 1440, ('A5 + A1', 3, 6): 480, ('A2 + A1', 3, 6): 12} others [(0, 0)]
+A1+A1+A1+A2+D4+D6 fermions 562 scalars 840 | strings 4 [(2, 11), (3, 34), (3, 135)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (4, 8)]
+A1+A1+A1+A2+D5+D5 fermions 562 scalars 848 | strings 4 [(2, 18), (3, 23), (3, 26)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (4, 8)]
+A1+A1+A1+A2+D3+D8 fermions 694 scalars 1024 | strings 2 [(3, 7), (3, 160)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (6, 12)]
+## scan 6 2
+order 2 done 66 of 66 19 s
+A1+A1+A1+A2+A5+A5 496 756 no tachyon gravitini 0 | strings 10 [1, 2, 3, 4, 6, 9] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 16, 240): 2, ('A1+A5', 'A1+A1+D3', 240, 16): 2, ('A1+A1+D3', 'A1+A5', 4, 240): 1, ('A1+A5', 'A1+A1+D3', 240, 4): 1, ('A1+A1+D3', 'A1+A1+D3', 4, 4): 1} | cubes True
+A1+A2+A2+A6 380 620 tachyon gravitini 0 | strings 2 [7, 8] | kept, number of readings with three families (block 2; 3) {('A4', 'A2+A2', 0, 6): 2} | cubes True
+A1+A2+A2+A6 384 628 tachyon gravitini 0 | strings 2 [12, 15] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A4', 6, 0): 2} | cubes True
+A1+A1+A1+A1+A2+A9 546 856 tachyon gravitini 0 | strings 2 [13, 17] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 2} | cubes True
+A1+A1+A2+A9 546 864 tachyon gravitini 0 | strings 2 [14, 16] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 2} | cubes True
+A1+A1+A2+A2+A2+A5 402 652 tachyon gravitini 0 | strings 2 [27, 60] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+A5', 0, 0): 2} | cubes True
+A1+A1+A1+A4+A5 398 652 tachyon gravitini 0 | strings 2 [28, 62] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A5', 20, 0): 2} | cubes True
+A1+A1+A1+A4+A5 390 668 tachyon gravitini 0 | strings 2 [29, 61] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A5', 20, 0): 2} | cubes True
+A1+A1+A1+A2+A2+D3 346 552 tachyon gravitini 0 | strings 2 [30, 51] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A2+A4+D3 350 568 tachyon gravitini 0 | strings 2 [31, 52] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A2+A4+D3 350 568 tachyon gravitini 0 | strings 2 [32, 53] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A2+A2+A2+D3 342 564 tachyon gravitini 0 | strings 2 [36, 45] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A4+D3 352 624 tachyon gravitini 0 | strings 2 [37, 46] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A4+D3 360 608 tachyon gravitini 0 | strings 2 [38, 47] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A2+A2+A5 282 648 tachyon gravitini 0 | strings 2 [48, 63] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+A5', 0, 0): 2} | cubes True
+A1+A2+A4+A5 270 696 tachyon gravitini 0 | strings 2 [49, 65] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A5', 0, 0): 2} | cubes True
+A1+A2+A4+A5 302 632 tachyon gravitini 0 | strings 2 [50, 64] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A5', 0, 0): 2} | cubes True
+A1+A1+A1+A1+D3+D5 400 652 tachyon gravitini 0 | strings 1 [5] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 4): 1} | cubes True
+A1+A1+A1+A1+D3+D5 392 636 tachyon gravitini 0 | strings 1 [10] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 4, 0): 1} | cubes True
+A1+A1+A1+A2+D4+D6 562 840 no tachyon gravitini 0 | strings 1 [11] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A2+D5+D5 562 848 no tachyon gravitini 0 | strings 1 [18] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+D3+D3+D4 368 604 tachyon gravitini 0 | strings 1 [19] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 4, 0): 1} | cubes True
+A1+A1+A1+A5+D5 432 684 tachyon gravitini 0 | strings 1 [21] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 0, 60): 1} | cubes True
+A1+A1+D3+D3+D4 368 604 tachyon gravitini 0 | strings 1 [24] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 4): 1} | cubes True
+A1+A2+D5+D5 464 788 tachyon gravitini 0 | strings 1 [25] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 4, 4): 1} | cubes True
+A1+A5+D3+D5 432 732 tachyon gravitini 0 | strings 1 [26] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 240, 4): 1} | cubes True
+A1+A1+A2+A2+A2+D3 338 560 tachyon gravitini 0 | strings 1 [33] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A2+D3 318 560 tachyon gravitini 0 | strings 1 [34] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A2+A2', 0, 0): 1} | cubes True
+A1+A1+A2+A2+A5 366 624 tachyon gravitini 0 | strings 1 [35] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+D3 384 608 tachyon gravitini 0 | strings 1 [39] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A2+A2+A4+D3 358 560 tachyon gravitini 0 | strings 1 [40] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A2+A4+A5 386 624 tachyon gravitini 0 | strings 1 [41] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+D3 384 608 tachyon gravitini 0 | strings 1 [42] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A1+A2+A4+D3 350 584 tachyon gravitini 0 | strings 1 [43] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A2+A2+A4+A5 394 600 tachyon gravitini 0 | strings 1 [44] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A4', 0, 0): 1} | cubes True
+A4+E6+E6 818 1308 no tachyon gravitini 1 | strings 1 [54] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 0, 0): 1} | cubes True
+A1+A5+D3+D5 424 716 tachyon gravitini 0 | strings 1 [55] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 4, 240): 1} | cubes True
+A1+A5+D3+D4 416 668 tachyon gravitini 0 | strings 1 [57] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 0, 60): 1} | cubes True
+A1+A2+D5+E6 496 788 tachyon gravitini 0 | strings 1 [58] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 4, 60): 1} | cubes True
+A1+A5+D3+E6 512 828 tachyon gravitini 0 | strings 1 [59] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 240, 60): 1} | cubes True
+## scan 6 3
+order 3 done 221 of 221 57 s
+A1+A1+A1+A2+A5+A5 496 756 no tachyon gravitini 0 | strings 36 [1, 2, 3, 4, 9, 12] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 6): 3, ('A2+A2', 'D3', 6, 0): 3, ('A1+A5', 'A1+A5', 240, 240): 2, ('A1+A2+A2', 'A1+A5', 0, 240): 2, ('A1+A5', 'A1+A2+A2', 240, 24): 2} | cubes True
+A1+A2+A2+A6 384 628 tachyon gravitini 0 | strings 12 [16, 42, 72, 74, 75, 105] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'D3', 6, 0): 4, ('A2+A2', 'A1+D3', 6, 0): 2, ('A2+A2', 'A2+A2', 6, 0): 2, ('A1+A1+A1', 'D3', 0, 0): 2, ('A2+A2', 'A5', 6, 0): 2} | cubes True
+A1+A2+A2+A6 380 620 tachyon gravitini 0 | strings 8 [39, 40, 47, 48, 53, 58] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 6): 4, ('D3', 'A1+A1+A1', 0, 0): 2, ('D3', 'A1+A2+A2', 0, 0): 2} | cubes True
+A1+A1+A2+A9 546 864 tachyon gravitini 0 | strings 6 [14, 37, 107, 146, 180, 210] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 2, ('D3', 'A2+A2', 0, 0): 2, ('D3', 'A5', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A2+A9 546 856 tachyon gravitini 0 | strings 6 [20, 31, 102, 133, 174, 218] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 2, ('D3', 'A2+A2', 0, 0): 2, ('D3', 'A5', 0, 0): 2} | cubes True
+A1+A2+D5+D5 464 788 tachyon gravitini 0 | strings 6 [51, 93, 113, 128, 139, 189] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1', 'A1+A2+A2', 0, 0): 2, ('D3', 'A1+D3', 0, 4): 2, ('A1+A2+A2', 'A1+A1+A1', 0, 0): 1, ('A1+D3', 'D3', 4, 0): 1} | cubes True
+A1+A1+D3+D3+D4 368 604 tachyon gravitini 0 | strings 5 [49, 98, 141, 143, 194] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A2+A2', 0, 0): 2, ('D3', 'A1+D3', 0, 4): 2, ('A1+A1+A1+A1', 'A1+A1+A1', 0, 0): 1} | cubes True
+A1+A5+D3+D5 424 716 tachyon gravitini 0 | strings 5 [155, 156, 157, 170, 172] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1', 'A1+A5', 0, 240): 2, ('D3', 'A1+A5', 0, 240): 2, ('A1+D3', 'A2+A2', 4, 6): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A5 320 552 tachyon gravitini 0 | strings 4 [6, 92, 159, 191] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1', 'A1+A5', 0, 0): 2, ('A1+A1+A1', 'A1+A2+A2', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A1+A2+A5 320 552 tachyon gravitini 0 | strings 4 [8, 91, 161, 190] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1', 'A1+A5', 0, 0): 2, ('A1+A1+A1', 'A1+A2+A2', 0, 0): 2} | cubes True
+A1+A1+D3+D3+D4 368 604 tachyon gravitini 0 | strings 4 [28, 68, 69, 71] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A2+A2', 4, 0): 1, ('A1+A1+A1', 'A1+A1+A1+A1', 0, 0): 1, ('A1+D3', 'D3', 4, 0): 1, ('A1+A2+A2', 'D3', 0, 0): 1} | cubes True
+A1+A2+A5+D3 336 576 tachyon gravitini 0 | strings 4 [32, 111, 182, 217] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 0): 2, ('D3', 'A5', 0, 0): 2} | cubes True
+A1+A2+A5+D3 336 576 tachyon gravitini 0 | strings 4 [33, 109, 184, 216] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 0): 2, ('D3', 'A5', 0, 0): 2} | cubes True
+A1+A1+A1+A1+D3+D5 392 636 tachyon gravitini 0 | strings 4 [63, 64, 116, 126] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+A1+A1', 4, 0): 1, ('A1+A2+A2', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A1+A1', 'D3', 0, 0): 1, ('A1+D3', 'A1+D3', 4, 0): 1} | cubes True
+A1+A4+A6 368 644 tachyon gravitini 0 | strings 4 [90, 97, 192, 193] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A2+A2', 0, 0): 4} | cubes True
+A1+A2+A6+D3 348 608 tachyon gravitini 0 | strings 4 [127, 129, 138, 140] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 4): 4} | cubes True
+A2+A5+A6 388 656 tachyon gravitini 0 | strings 4 [201, 202, 207, 208] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 60): 4} | cubes True
+A1+A1+A1+A1+D3+D5 400 652 tachyon gravitini 0 | strings 3 [18, 57, 94] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1+A1', 'A1+D3', 0, 4): 1, ('D3', 'A1+A1+A1', 0, 0): 1, ('A1+A1+A1+A1', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+D5+D5 562 848 no tachyon gravitini 0 | strings 3 [23, 26, 149] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 2, ('A1+A1+A1+A1', 'A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+D4+D6 562 840 no tachyon gravitini 0 | strings 3 [34, 135, 183] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 0): 2, ('A1+A1+A1+A1', 'A1+D3', 0, 0): 1} | cubes True
+A1+A5+D3+D5 432 732 tachyon gravitini 0 | strings 3 [59, 125, 130] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+A1', 240, 0): 1, ('A1+A5', 'D3', 240, 0): 1, ('A2+A2', 'A1+D3', 6, 4): 1} | cubes True
+A1+A1+A1+A2+A2+A2+A5 340 576 tachyon gravitini 0 | strings 3 [151, 165, 187] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A5', 0, 0): 2, ('A1+A2+A2', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A2+A2+A5 340 576 tachyon gravitini 0 | strings 3 [152, 164, 186] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A5', 0, 0): 2, ('A1+A2+A2', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A5+D3+D4 416 668 tachyon gravitini 0 | strings 3 [185, 204, 205] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 60): 2, ('A1+A1+A1+A1', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A2+D5+E6 496 788 tachyon gravitini 0 | strings 3 [188, 203, 209] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 60): 2, ('A1+A2+A2', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+D3+D8 694 1024 no tachyon gravitini 0 | strings 2 [7, 160] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1', 'A1+A5', 0, 0): 2} | cubes True
+A1+A1+A1+A1+D3+D6 466 744 tachyon gravitini 0 | strings 2 [11, 163] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 2} | cubes True
+A1+A4+D3+D3 318 548 tachyon gravitini 0 | strings 2 [13, 145] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 2} | cubes True
+A1+A4+D3+D3 318 548 tachyon gravitini 0 | strings 2 [15, 144] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 2} | cubes True
+A1+A4+D3+D3 318 548 tachyon gravitini 0 | strings 2 [19, 132] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 2} | cubes True
+A1+A4+D3+D3 318 548 tachyon gravitini 0 | strings 2 [21, 131] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 2} | cubes True
+A1+A1+A6+D3 352 592 tachyon gravitini 0 | strings 2 [22, 148] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 2} | cubes True
+A1+A1+A6+D3 352 592 tachyon gravitini 0 | strings 2 [24, 147] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A1+A2+A5 320 552 tachyon gravitini 0 | strings 2 [25, 199] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1+A1', 'A2+A2', 0, 0): 1, ('A1+A1+A1+A1', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A5 320 552 tachyon gravitini 0 | strings 2 [27, 197] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1+A1', 'A2+A2', 0, 0): 1, ('A1+A1+A1+A1', 'A5', 0, 0): 1} | cubes True
+A1+A2+A5+D3 330 564 tachyon gravitini 0 | strings 2 [29, 173] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 0): 2} | cubes True
+A1+A2+A5+D3 330 564 tachyon gravitini 0 | strings 2 [30, 175] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 0): 2} | cubes True
+A1+A2+A5+D3 330 564 tachyon gravitini 0 | strings 2 [35, 179] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 0): 2} | cubes True
+A1+A2+A5+D3 330 564 tachyon gravitini 0 | strings 2 [36, 181] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 0): 2} | cubes True
+A2+A2+A2+D6 400 680 tachyon gravitini 0 | strings 2 [44, 45] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 6): 2} | cubes True
+A1+A1+A1+A1+A1+D5 332 568 tachyon gravitini 0 | strings 2 [54, 55] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1', 'A1+A1+A1', 0, 0): 2} | cubes True
+A1+A1+A2+A2+A2+D5 352 616 tachyon gravitini 0 | strings 2 [65, 67] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+A1+A1+A1', 6, 0): 2} | cubes True
+A1+A1+A1+A2+A2+E6 332 680 tachyon gravitini 0 | strings 2 [81, 82] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A2+A2', 0, 0): 2} | cubes True
+A1+A1+A1+A2+A2+D5 348 584 tachyon gravitini 0 | strings 2 [87, 89] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1', 'A1+A2+A2', 0, 0): 2} | cubes True
+A1+A1+A1+A5+D5 432 684 tachyon gravitini 0 | strings 2 [96, 99] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A2+A2', 0, 0): 1, ('A1+A1+A1+A1', 'A5', 0, 60): 1} | cubes True
+A1+A8+D3 322 668 tachyon gravitini 0 | strings 2 [103, 219] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 0): 2} | cubes True
+A1+A8+D3 322 668 tachyon gravitini 0 | strings 2 [104, 220] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 0): 2} | cubes True
+A1+A8+D3 322 668 tachyon gravitini 0 | strings 2 [106, 211] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 0): 2} | cubes True
+A1+A8+D3 322 668 tachyon gravitini 0 | strings 2 [108, 212] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 0): 2} | cubes True
+A1+A1+A1+A2+D9 586 1024 tachyon gravitini 0 | strings 2 [110, 215] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 0): 2} | cubes True
+A1+A2+A6+D3 348 608 tachyon gravitini 0 | strings 2 [112, 114] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'D3', 4, 0): 2} | cubes True
+A1+A4+A6 364 636 tachyon gravitini 0 | strings 2 [115, 121] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'D3', 0, 0): 2} | cubes True
+A2+A2+A2+D6 392 664 tachyon gravitini 0 | strings 2 [122, 123] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'D3', 6, 0): 2} | cubes True
+A1+A5+D3+E6 512 828 tachyon gravitini 0 | strings 2 [195, 214] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A2+A2', 240, 0): 1, ('A2+A2', 'A5', 6, 60): 1} | cubes True
+A1+A1+A7+D3 434 696 tachyon gravitini 0 | strings 1 [5] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 434 688 tachyon gravitini 0 | strings 1 [10] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A5 316 544 tachyon gravitini 0 | strings 1 [50] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A1+A1', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A5 316 544 tachyon gravitini 0 | strings 1 [52] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A1+A1', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A2+E6 332 680 tachyon gravitini 0 | strings 1 [84] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A2+E6 332 680 tachyon gravitini 0 | strings 1 [85] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A6 344 584 tachyon gravitini 0 | strings 1 [136] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1+A1', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A6 344 584 tachyon gravitini 0 | strings 1 [137] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1+A1', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A1+A1+D6 434 688 tachyon gravitini 0 | strings 1 [150] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1+A1', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A2+D3+D3+E7 662 1040 tachyon gravitini 0 | strings 1 [153] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A7+D3 434 696 tachyon gravitini 0 | strings 1 [158] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 434 688 tachyon gravitini 0 | strings 1 [162] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D3+E7 662 1056 tachyon gravitini 0 | strings 1 [166] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A5+E7 554 808 tachyon gravitini 0 | strings 1 [167] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A5+E7 650 1008 tachyon gravitini 0 | strings 1 [168] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A2+A2+A2+D5 344 600 tachyon gravitini 0 | strings 1 [178] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1+A1', 'A2+A2', 0, 6): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D8 498 904 tachyon gravitini 0 | strings 1 [198] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1+A1', 'A5', 0, 0): 1} | cubes True
+A1+A1+D3+D6 368 684 tachyon gravitini 0 | strings 1 [200] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A5', 4, 0): 1} | cubes True
+## scan 8 3
+order 3 done 366 of 366 127 s
+A1+A1+A1+A2+A5+A5 456 676 no tachyon gravitini 0 | strings 39 [1, 2, 7, 8, 9, 10] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 240, 240): 4, ('A1+A2+A2', 'A1+A2+A2', 0, 0): 3, ('A1+A2+A2', 'A1+A5', 24, 240): 2, ('D3', 'A2+A2', 0, 6): 2, ('A2+A2', 'D3', 6, 0): 2} | cubes True
+A1+A2+A2+A6 380 620 tachyon gravitini 0 | strings 10 [15, 33, 35, 36, 45, 65] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+D3', 6, 0): 1, ('A2+A2', 'A2+A2', 0, 6): 1, ('A5', 'A2+A2', 0, 6): 1, ('A2+A2', 'A2+A2', 6, 0): 1, ('D3', 'A1+A1+A1', 0, 0): 1} | cubes True
+A1+A1+A1+A1+D3+D5 392 636 tachyon gravitini 0 | strings 6 [11, 46, 50, 75, 105, 112] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 4): 1, ('D3', 'A1+A1+A1', 0, 0): 1, ('A1+A2+A2', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A1+A1+A1', 'A1+A2+A2', 0, 0): 1, ('A1+A1+A1', 'D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A9 510 784 tachyon gravitini 0 | strings 6 [14, 29, 66, 71, 90, 99] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 1, ('D3', 'A2+A2', 0, 0): 1, ('A2+A2', 'D3', 0, 0): 1, ('A5', 'D3', 0, 0): 1, ('D3', 'A5', 0, 0): 1} | cubes True
+A1+A1+A2+A9 510 792 tachyon gravitini 0 | strings 6 [16, 26, 64, 69, 91, 102] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 1, ('D3', 'A2+A2', 0, 0): 1, ('A2+A2', 'D3', 0, 0): 1, ('A5', 'D3', 0, 0): 1, ('D3', 'A5', 0, 0): 1} | cubes True
+A1+A1+D3+D3+D4 368 604 tachyon gravitini 0 | strings 6 [24, 43, 53, 62, 80, 116] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A2+A2', 4, 0): 1, ('A1+A1+A1+A1', 'A1+A1+A1', 0, 0): 1, ('A1+A1+A1', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A2+A2', 'D3', 0, 0): 1, ('D3', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A2+D5+D5 498 728 no tachyon gravitini 0 | strings 4 [13, 22, 52, 60] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+D3', 0, 0): 1, ('A1+A1+A1+A1', 'A2+A2', 0, 0): 1, ('A2+A2', 'A1+A1+A1+A1', 0, 0): 1, ('A1+D3', 'D3', 0, 0): 1} | cubes True
+A1+A1+A1+A5+D5 376 572 tachyon gravitini 0 | strings 4 [19, 61, 77, 86] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+D3', 60, 0): 1, ('A1+A2+A2', 'D3', 0, 0): 1, ('D3', 'A1+A2+A2', 0, 0): 1, ('A1+D3', 'A5', 0, 60): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D4+D6 546 800 no tachyon gravitini 0 | strings 4 [27, 51, 104, 113] | kept, number of readings with three families (block 2; 3) {('D3', 'A2+A2', 0, 0): 1, ('A1+D3', 'A1+A1+A1+A1', 0, 0): 1, ('A2+A2', 'D3', 0, 0): 1, ('A1+A1+A1+A1', 'A1+D3', 0, 0): 1} | cubes True
+A1+A5+D3+D4 416 668 tachyon gravitini 0 | strings 4 [30, 56, 330, 336] | kept, number of readings with three families (block 2; 3) {('A5', 'A2+A2', 60, 0): 1, ('A1+A2+A2', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A1+A1+A1', 'A1+A2+A2', 0, 0): 1, ('A2+A2', 'A5', 0, 60): 1} | cubes True
+A1+A2+D5+D5 432 724 tachyon gravitini 0 | strings 4 [42, 79, 103, 118] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A1+A1', 0, 0): 1, ('A1+A1+A1', 'A1+A2+A2', 0, 0): 1, ('A1+D3', 'D3', 4, 0): 1, ('D3', 'A1+D3', 0, 4): 1} | cubes True
+A1+A2+D5+E6 512 820 tachyon gravitini 0 | strings 4 [67, 83, 328, 337] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A2+A2', 0, 0): 2, ('A5', 'D3', 60, 0): 1, ('D3', 'A5', 0, 60): 1} | cubes True
+A1+A4+A6 368 644 tachyon gravitini 0 | strings 4 [81, 82, 101, 107] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A2+A2', 0, 0): 2, ('A1+A2+A2', 'D3', 0, 0): 2} | cubes True
+A1+A5+D3+D5 464 796 tachyon gravitini 0 | strings 4 [111, 119, 319, 324] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'D3', 240, 0): 1, ('A2+A2', 'A1+D3', 6, 4): 1, ('D3', 'A1+A5', 0, 240): 1, ('A1+D3', 'A2+A2', 4, 6): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D3 290 540 tachyon gravitini 0 | strings 4 [130, 268, 278, 343] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A1+D3', 'A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+D3 352 600 tachyon gravitini 0 | strings 4 [136, 216, 302, 348] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A4', 'A1+A1+D3', 10, 0): 1, ('A1+A1+D3', 'A1+A4', 0, 10): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A1+A2+D8 630 904 no tachyon gravitini 0 | strings 2 [3, 40] | kept, number of readings with three families (block 2; 3) {('A1+A1+A1', 'A1+A5', 0, 0): 1, ('A1+A5', 'A1+A1+A1', 0, 0): 1} | cubes True
+A1+A1+D3+D6 434 688 tachyon gravitini 0 | strings 2 [4, 59] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1, ('A1+A5', 'D3', 0, 0): 1} | cubes True
+A1+A4+A6 390 624 tachyon gravitini 0 | strings 2 [12, 21] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+D3', 0, 0): 1, ('A1+D3', 'A2+A2', 0, 0): 1} | cubes True
+A1+A4+A6 412 668 tachyon gravitini 0 | strings 2 [18, 23] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A1+D3', 0, 0): 1, ('A1+D3', 'A2+A2', 0, 0): 1} | cubes True
+A1+A2+A8 424 724 tachyon gravitini 0 | strings 2 [37, 92] | kept, number of readings with three families (block 2; 3) {('A5', 'A2+A2', 0, 0): 1, ('A2+A2', 'A5', 0, 0): 1} | cubes True
+A1+A5+D3+E6 496 796 tachyon gravitini 0 | strings 2 [38, 340] | kept, number of readings with three families (block 2; 3) {('A5', 'A2+A2', 60, 6): 1, ('A2+A2', 'A5', 6, 60): 1} | cubes True
+A1+A2+A8 402 680 tachyon gravitini 0 | strings 2 [39, 95] | kept, number of readings with three families (block 2; 3) {('A5', 'A2+A2', 0, 0): 1, ('A2+A2', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A1+A2+D8 498 896 tachyon gravitini 0 | strings 2 [55, 333] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A1+A1+A1', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A1+A1+A1+A1+D6 458 728 tachyon gravitini 0 | strings 2 [57, 317] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+A1+A1', 0, 0): 1, ('A1+A1+A1+A1', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A2+D3+E7 654 1032 tachyon gravitini 0 | strings 2 [84, 315] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A2+A2', 0, 0): 1, ('A1+A2+A2', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D4+E7 654 1016 tachyon gravitini 0 | strings 2 [85, 321] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A2+A2', 0, 0): 1, ('A1+A2+A2', 'A1+A5', 0, 0): 1} | cubes True
+A1+A2+D9 530 920 tachyon gravitini 0 | strings 2 [93, 110] | kept, number of readings with three families (block 2; 3) {('D3', 'A5', 0, 0): 1, ('A5', 'D3', 0, 0): 1} | cubes True
+A1+A5+D6 400 716 tachyon gravitini 0 | strings 2 [96, 341] | kept, number of readings with three families (block 2; 3) {('A5', 'A5', 60, 0): 1, ('A5', 'A5', 0, 60): 1} | cubes True
+A1+A1+D3+D6 368 684 tachyon gravitini 0 | strings 2 [120, 335] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+D3', 0, 4): 1, ('A1+D3', 'A5', 4, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D3+D3 374 612 tachyon gravitini 0 | strings 2 [122, 217] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A2+A2+D3 278 540 tachyon gravitini 0 | strings 2 [123, 289] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A2+D3 310 484 tachyon gravitini 0 | strings 2 [124, 277] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+D3 306 508 tachyon gravitini 0 | strings 2 [125, 253] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+D3+D3 360 592 tachyon gravitini 0 | strings 2 [126, 175] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A4+D3 364 608 tachyon gravitini 0 | strings 2 [127, 190] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D3+D3 312 628 tachyon gravitini 0 | strings 2 [128, 256] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A2+D3 316 556 tachyon gravitini 0 | strings 2 [129, 185] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A2+D3 340 564 tachyon gravitini 0 | strings 2 [131, 176] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A4+D3 376 604 tachyon gravitini 0 | strings 2 [132, 299] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A2+D3+D3 274 556 tachyon gravitini 0 | strings 2 [133, 218] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A4+D3 326 548 tachyon gravitini 0 | strings 2 [134, 311] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A4+D3 358 656 tachyon gravitini 0 | strings 2 [137, 359] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+D3+D3 352 552 no tachyon gravitini 0 | strings 2 [138, 265] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A4+D3 380 620 tachyon gravitini 0 | strings 2 [139, 205] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 10, 0): 1, ('A1+A1+D3', 'A4', 0, 10): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A2+D3 304 620 tachyon gravitini 0 | strings 2 [140, 207] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D3 344 544 no tachyon gravitini 0 | strings 2 [142, 342] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A2+A2 274 500 tachyon gravitini 0 | strings 2 [143, 267] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+A2', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A1+A2+A4 300 480 tachyon gravitini 0 | strings 2 [144, 237] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A2+A4 256 608 tachyon gravitini 0 | strings 2 [145, 360] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A2 252 508 tachyon gravitini 0 | strings 2 [146, 159] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D3 290 528 tachyon gravitini 0 | strings 2 [147, 219] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A2+A2 286 540 tachyon gravitini 0 | strings 2 [148, 279] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+D3 344 616 tachyon gravitini 0 | strings 2 [149, 292] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A2 258 504 tachyon gravitini 0 | strings 2 [150, 177] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A2 310 504 tachyon gravitini 0 | strings 2 [151, 158] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A2+D3 318 528 tachyon gravitini 0 | strings 2 [152, 350] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A4+D3 294 528 tachyon gravitini 0 | strings 2 [153, 354] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D3 248 540 tachyon gravitini 0 | strings 2 [154, 349] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A2+A2+A4 286 532 tachyon gravitini 0 | strings 2 [155, 355] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D3 278 500 tachyon gravitini 0 | strings 2 [156, 255] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A2+A2+A4 302 548 tachyon gravitini 0 | strings 2 [157, 189] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A2+D3 290 536 tachyon gravitini 0 | strings 2 [160, 211] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A4 296 508 tachyon gravitini 0 | strings 2 [161, 247] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A2+A2+A4 290 524 tachyon gravitini 0 | strings 2 [162, 194] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A2+D3 304 512 tachyon gravitini 0 | strings 2 [163, 229] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A2 306 500 tachyon gravitini 0 | strings 2 [164, 180] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A2', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A2+D3 278 504 tachyon gravitini 0 | strings 2 [165, 224] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A2 254 500 tachyon gravitini 0 | strings 2 [166, 169] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A2', 0, 0): 2} | cubes True
+A1+A1+A1+A2+A4 292 536 tachyon gravitini 0 | strings 2 [167, 297] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D3 250 496 tachyon gravitini 0 | strings 2 [170, 259] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A4 324 584 tachyon gravitini 0 | strings 2 [171, 294] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D3 310 528 tachyon gravitini 0 | strings 2 [172, 226] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A4 308 624 tachyon gravitini 0 | strings 2 [173, 199] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A4 316 540 tachyon gravitini 0 | strings 2 [174, 306] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A2+A2 310 528 tachyon gravitini 0 | strings 2 [178, 272] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A4 270 592 tachyon gravitini 0 | strings 2 [179, 242] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A4 282 544 tachyon gravitini 0 | strings 2 [181, 196] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D3 282 496 tachyon gravitini 0 | strings 2 [182, 228] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A4 276 532 tachyon gravitini 0 | strings 2 [184, 309] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+D3 262 576 tachyon gravitini 0 | strings 2 [186, 258] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A2', 0, 0): 1, ('A1+A2', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A2+A2+A4 368 576 no tachyon gravitini 0 | strings 2 [187, 198] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A2', 0, 0): 1, ('A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A4 338 576 tachyon gravitini 0 | strings 2 [188, 270] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A4', 0, 0): 1, ('A4', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A4+A4 302 564 tachyon gravitini 0 | strings 2 [191, 307] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A4', 0, 0): 1, ('A4', 'A1+A4', 0, 0): 1} | cubes True
+A2+A4+A4 362 640 tachyon gravitini 0 | strings 2 [192, 201] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 2} | cubes True
+A1+A1+A1+A4+D3 294 512 tachyon gravitini 0 | strings 2 [193, 261] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A4', 0, 0): 1, ('A4', 'A1+D3', 0, 0): 1} | cubes True
+A1+A2+A4+D3 284 584 tachyon gravitini 0 | strings 2 [195, 235] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A4', 0, 0): 1, ('A4', 'A1+D3', 0, 0): 1} | cubes True
+A1+A2+A4+D3 356 552 tachyon gravitini 0 | strings 2 [200, 233] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A4', 0, 10): 1, ('A4', 'A1+D3', 10, 0): 1} | cubes True
+A1+A1+A1+A2+A4+D3 382 604 tachyon gravitini 0 | strings 2 [202, 231] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A4', 0, 0): 1, ('A4', 'A1+D3', 0, 0): 1} | cubes True
+A1+A2+A4+A4 354 676 tachyon gravitini 0 | strings 2 [203, 295] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 2} | cubes True
+A1+A1+A1+A4+A4 322 584 tachyon gravitini 0 | strings 2 [204, 240] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A4', 0, 0): 1, ('A4', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A2+A2+D3 336 624 tachyon gravitini 0 | strings 2 [206, 284] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A1+D3+D3 328 676 tachyon gravitini 0 | strings 2 [208, 344] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A2+A4+D3 296 612 tachyon gravitini 0 | strings 2 [209, 362] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+D3+D3 314 488 tachyon gravitini 0 | strings 2 [210, 280] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+D3+D3 306 524 tachyon gravitini 0 | strings 2 [212, 353] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+D3 386 604 no tachyon gravitini 0 | strings 2 [213, 290] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 10, 0): 1, ('A1+A1+D3', 'A4', 0, 10): 1} | cubes True
+A1+A1+A1+A1+A4+D3 270 564 tachyon gravitini 0 | strings 2 [214, 220] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A4+D3 266 492 tachyon gravitini 0 | strings 2 [215, 356] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D3 232 552 tachyon gravitini 0 | strings 2 [221, 273] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+D3', 0, 0): 1, ('A1+D3', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+D3 160 672 tachyon gravitini 0 | strings 2 [222, 243] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+D3', 0, 0): 1, ('A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A2+A4+D3 302 552 tachyon gravitini 0 | strings 2 [223, 250] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+D3', 0, 0): 1, ('A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A4+D3 348 588 tachyon gravitini 0 | strings 2 [227, 300] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+D3', 0, 0): 1, ('A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A1+A2+D3+D3 284 532 tachyon gravitini 0 | strings 2 [230, 262] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+D3+D3 242 564 tachyon gravitini 0 | strings 2 [232, 260] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A2+A4 302 504 tachyon gravitini 0 | strings 2 [236, 287] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A4', 0, 0): 1, ('A1+A4', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A4+D3 334 532 tachyon gravitini 0 | strings 2 [238, 345] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A4', 0, 0): 1, ('A1+A4', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+A4 228 600 tachyon gravitini 0 | strings 2 [239, 363] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A4', 0, 0): 2} | cubes True
+A1+A1+A2+A2+A4+D3 274 628 tachyon gravitini 0 | strings 2 [241, 264] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A4', 0, 10): 1, ('A1+A4', 'A1+D3', 10, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A4 228 548 tachyon gravitini 0 | strings 2 [244, 282] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A4', 0, 0): 1, ('A1+A4', 'A1+A2', 0, 0): 1} | cubes True
+A1+A2+A4+A4 278 668 tachyon gravitini 0 | strings 2 [245, 298] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A4', 0, 0): 1, ('A1+A4', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A4 322 532 tachyon gravitini 0 | strings 2 [246, 283] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A4', 0, 0): 1, ('A1+A4', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A4+D3 312 516 tachyon gravitini 0 | strings 2 [248, 352] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A4', 0, 10): 1, ('A1+A4', 'A1+D3', 10, 0): 1} | cubes True
+A1+A1+A2+A4+A5 408 624 tachyon gravitini 0 | strings 2 [249, 293] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A4', 0, 0): 1, ('A1+A4', 'A4', 0, 0): 1} | cubes True
+A1+A2+A4+A4 298 596 tachyon gravitini 0 | strings 2 [251, 357] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A4', 0, 0): 1, ('A1+A4', 'A4', 0, 0): 1} | cubes True
+A1+A1+A2+A4+A4 370 576 tachyon gravitini 0 | strings 2 [252, 305] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A4', 10, 0): 1, ('A1+A4', 'A1+A4', 0, 10): 1} | cubes True
+A1+A1+A1+A1+A2+A2+D3 338 532 tachyon gravitini 0 | strings 2 [254, 271] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+D3', 0, 0): 1, ('A1+D3', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+D3 316 504 tachyon gravitini 0 | strings 2 [257, 308] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+D3', 0, 0): 1, ('A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A4+D3 268 576 tachyon gravitini 0 | strings 2 [263, 296] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+D3', 0, 0): 1, ('A1+D3', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A2 282 536 tachyon gravitini 0 | strings 2 [266, 286] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+A2', 0, 0): 2} | cubes True
+A1+A1+A1+A1+A1+A2+A4 234 556 tachyon gravitini 0 | strings 2 [269, 361] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A2 268 492 tachyon gravitini 0 | strings 2 [274, 281] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A2+A2+A4 350 548 tachyon gravitini 0 | strings 2 [275, 291] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A2+A4 326 528 tachyon gravitini 0 | strings 2 [276, 304] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A4 268 564 tachyon gravitini 0 | strings 2 [288, 303] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+A2', 0, 0): 1, ('A1+A1+A2', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A2+A4+D3 322 496 tachyon gravitini 0 | strings 2 [312, 351] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+A4', 0, 0): 1, ('A1+A4', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A4+A5 324 508 tachyon gravitini 0 | strings 2 [313, 358] | kept, number of readings with three families (block 2; 3) {('A4', 'A1+A4', 0, 0): 1, ('A1+A4', 'A4', 0, 0): 1} | cubes True
+A1+A2+D3+D4+D8 726 1048 no tachyon gravitini 0 | strings 2 [316, 327] | kept, number of readings with three families (block 2; 3) {('A1+A2+A2', 'A1+A5', 0, 0): 1, ('A1+A5', 'A1+A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A4+D3 256 696 tachyon gravitini 0 | strings 2 [346, 365] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A1+D3', 0, 0): 1, ('A1+A1+D3', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 434 688 tachyon gravitini 0 | strings 1 [5] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A7+D3 434 696 tachyon gravitini 0 | strings 1 [6] | kept, number of readings with three families (block 2; 3) {('D3', 'A1+A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 412 708 tachyon gravitini 0 | strings 1 [17] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A7+D3 390 672 tachyon gravitini 0 | strings 1 [20] | kept, number of readings with three families (block 2; 3) {('A5', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A5+A5 402 648 tachyon gravitini 0 | strings 1 [25] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A2+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A5+A5 424 684 tachyon gravitini 0 | strings 1 [28] | kept, number of readings with three families (block 2; 3) {('A2+A2', 'A2+A2', 0, 0): 1} | cubes True
+A1+A1+A11 362 808 tachyon gravitini 0 | strings 1 [94] | kept, number of readings with three families (block 2; 3) {('A5', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A11 384 844 tachyon gravitini 0 | strings 1 [97] | kept, number of readings with three families (block 2; 3) {('A5', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 434 688 tachyon gravitini 0 | strings 1 [98] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'D3', 0, 0): 1} | cubes True
+A1+A1+A7+D3 434 696 tachyon gravitini 0 | strings 1 [108] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 448 716 tachyon gravitini 0 | strings 1 [114] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A7+D3 426 680 tachyon gravitini 0 | strings 1 [115] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A1+D3+D3 270 480 tachyon gravitini 0 | strings 1 [135] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A2+A2 320 512 tachyon gravitini 0 | strings 1 [141] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+A2+A2 302 540 tachyon gravitini 0 | strings 1 [168] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A2+A2 260 500 tachyon gravitini 0 | strings 1 [183] | kept, number of readings with three families (block 2; 3) {('A1+A2', 'A1+A2', 0, 0): 1} | cubes True
+A1+A1+A1+A4+A4 270 480 tachyon gravitini 0 | strings 1 [197] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 1} | cubes True
+A1+A1+A2+A2+D3+D3 346 532 tachyon gravitini 0 | strings 1 [225] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+D3+D3 286 480 tachyon gravitini 0 | strings 1 [234] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A2+A2 252 492 tachyon gravitini 0 | strings 1 [285] | kept, number of readings with three families (block 2; 3) {('A1+A1+A2', 'A1+A1+A2', 0, 0): 1} | cubes True
+A1+A1+A4+A4 350 628 tachyon gravitini 0 | strings 1 [301] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 1} | cubes True
+A1+A1+A1+A4+A4 290 456 tachyon gravitini 0 | strings 1 [310] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A4', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A7+D3 412 708 tachyon gravitini 0 | strings 1 [332] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A5', 0, 0): 1} | cubes True
+A1+A1+A7+D3 390 672 tachyon gravitini 0 | strings 1 [334] | kept, number of readings with three families (block 2; 3) {('A1+D3', 'A5', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A1+A1+D3+D3 372 576 no tachyon gravitini 0 | strings 1 [347] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A2+A2+A4+A4 224 640 tachyon gravitini 0 | strings 1 [364] | kept, number of readings with three families (block 2; 3) {('A1+A4', 'A1+A4', 0, 0): 1} | cubes True
+## clean 8
+string 8 itself (456, 676, 'A1+A1+A1+A2+A5+A5')
+string 8 itself (456, 676, 'A1+A1+A1+A2+A5+A5')
+A1+A1+A1+A2+A5+A5 fermions 456 scalars 676 | strings 52 [(2, 1), (2, 2), (2, 4)] | THE SAME STRING | colour in + weak in, net (3,2), net (3bar,1): places {('A5 + A5 same', 3, 6): 1440, ('A5 + A1', 3, 6): 480, ('A2 + A1', 3, 6): 12} others [(0, 0)]
+A1+A1+A1+A1+A1+A2+D4+D6 fermions 546 scalars 800 | strings 5 [(2, 12), (3, 27), (3, 51)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (4, 8)]
+A1+A2+D5+D5 fermions 498 scalars 728 | strings 5 [(2, 17), (3, 13), (3, 22)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (4, 8)]
+A1+A1+A1+A1+A1+A1+A1+A2+D8 fermions 630 scalars 904 | strings 2 [(3, 3), (3, 40)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (6, 12)]
+A1+A1+A1+A1+D3+D3 fermions 352 scalars 552 | strings 2 [(3, 138), (3, 265)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (1, 2)]
+A1+A1+A1+A1+A1+A2+D3 fermions 344 scalars 544 | strings 2 [(3, 142), (3, 342)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (1, 2)]
+A1+A1+A2+A2+A4 fermions 368 scalars 576 | strings 2 [(3, 187), (3, 198)]  | colour in + weak in, net (3,2), net (3bar,1): places {('A2 + A2', 3, 6): 72} others [(0, 0), (1, 2)]
+A1+A1+A1+A1+A4+D3 fermions 386 scalars 604 | strings 2 [(3, 213), (3, 290)]  | colour in + weak in, net (3,2), net (3bar,1): places {('A4 + A4 same', 3, 6): 120} others [(0, 0), (1, 2)]
+A1+A2+D3+D4+D8 fermions 726 scalars 1048 | strings 2 [(3, 316), (3, 327)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (6, 12)]
+A1+A1+A1+A1+A1+A1+D3+D3 fermions 372 scalars 576 | strings 1 [(3, 347)]  | colour in + weak in, net (3,2), net (3bar,1): places {} others [(0, 0), (2, 4)]
+## scan 8 2
+order 2 done 37 of 37 3 s
+A1+A1+A1+A2+A5+A5 456 676 no tachyon gravitini 0 | strings 13 [1, 2, 4, 5, 8, 10] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A5', 16, 240): 2, ('A1+A5', 'A1+A1+D3', 240, 16): 2, ('A1+A1+D3', 'A1+A5', 4, 240): 1, ('A1+A5', 'A1+A1+D3', 240, 4): 1, ('A1+A1+D3', 'A1+A1+D3', 4, 4): 1} | cubes True
+A1+A5+D3+E6 496 796 tachyon gravitini 0 | strings 2 [3, 36] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 60, 240): 1, ('A1+A5', 'A1+A5', 240, 60): 1} | cubes True
+A1+A1+A1+A1+D3+D5 392 636 tachyon gravitini 0 | strings 2 [6, 11] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 4): 1, ('A1+A1+D3', 'A1+A1+D3', 4, 0): 1} | cubes True
+A1+A2+D5+E6 512 820 tachyon gravitini 0 | strings 2 [7, 34] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 60, 4): 1, ('A1+A1+D3', 'A1+A5', 4, 60): 1} | cubes True
+A1+A2+A2+A6 380 620 tachyon gravitini 0 | strings 2 [9, 14] | kept, number of readings with three families (block 2; 3) {('A4', 'A2+A2', 0, 6): 1, ('A2+A2', 'A4', 6, 0): 1} | cubes True
+A1+A5+D3+D4 416 668 tachyon gravitini 0 | strings 2 [13, 33] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 60, 0): 1, ('A1+A1+D3', 'A1+A5', 0, 60): 1} | cubes True
+A1+A1+D3+D3+D4 368 604 tachyon gravitini 0 | strings 2 [18, 25] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 4, 0): 1, ('A1+A1+D3', 'A1+A1+D3', 0, 4): 1} | cubes True
+A1+A1+A1+A5+D5 376 572 tachyon gravitini 0 | strings 2 [19, 21] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 60, 0): 1, ('A1+A1+D3', 'A1+A5', 0, 60): 1} | cubes True
+A1+A5+D3+D5 464 796 tachyon gravitini 0 | strings 2 [28, 30] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A1+D3', 240, 4): 1, ('A1+A1+D3', 'A1+A5', 4, 240): 1} | cubes True
+A1+A1+A1+A1+A1+A2+D4+D6 546 800 no tachyon gravitini 0 | strings 1 [12] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A1+A1+A1+A2+A9 510 784 tachyon gravitini 0 | strings 1 [15] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 1} | cubes True
+A1+A1+A2+A9 510 792 tachyon gravitini 0 | strings 1 [16] | kept, number of readings with three families (block 2; 3) {('A4', 'A4', 0, 0): 1} | cubes True
+A1+A2+D5+D5 498 728 no tachyon gravitini 0 | strings 1 [17] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 0, 0): 1} | cubes True
+A1+A2+E6+E6 448 628 tachyon gravitini 0 | strings 1 [23] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 60, 60): 1} | cubes True
+A1+A2+D5+D5 432 724 tachyon gravitini 0 | strings 1 [26] | kept, number of readings with three families (block 2; 3) {('A1+A1+D3', 'A1+A1+D3', 4, 4): 1} | cubes True
+A4+E6+E6 818 1308 no tachyon gravitini 1 | strings 1 [29] | kept, number of readings with three families (block 2; 3) {('A1+A5', 'A1+A5', 0, 0): 1} | cubes True

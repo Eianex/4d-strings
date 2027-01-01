@@ -218,7 +218,13 @@ def place(k, num):
         except StopIteration:
             continue
         return s, p
-    raise ValueError("no place")
+    print("   (no SU(8) lock with a right-handed force: first place with three families)")
+    return s, Place(s, R[s.three[0]])
+
+
+def strong(s):
+    """roots of the hidden forces of level two: SU(8), or SU(4) x SU(4)"""
+    return np.vstack([r for _, r, w in s.G if w == 2] or [np.zeros((1, 33))])
 
 
 def least(Q, m, N, most=400):
@@ -266,7 +272,7 @@ def order(*names):
             for z in pickle.load(open(f"local/loop20/masses_{k}_{num}_8_0.pkl", "rb")):
                 m[z["members"] + z["conj"]] = z["m2"]
         ch = np.round(2 * Q.p @ H.T).astype(int)
-        r8 = next((r for x, r, w in s.G if x == "A7" and w == 2), np.zeros((1, 33)))
+        r8 = strong(s)
         zero = (ch == 0).all(1) & (np.abs(Q.p @ r8.T).max(1) < 1e-6)
         kind, reps = {}, {}
         for c in {comp[i] for i in keep}:
@@ -359,7 +365,7 @@ def fall(*names):
         Q = Rule(s)
         _, comp = connected_components(Q.root)
         ch = np.round(2 * Q.p @ pl.S.T).astype(int)
-        r8 = next((r for x, r, w in s.G if x == "A7" and w == 2), np.zeros((1, 33)))
+        r8 = strong(s)
         N = np.flatnonzero((ch == 0).all(1) & (np.abs(Q.p @ r8.T).max(1) < 1e-6) & (Q.hand == 6))
         z = np.flatnonzero(Q.hand == 0)
         reps = [np.flatnonzero(comp == c) for c in sorted({comp[i] for i in z}) if c <= comp[Q.conj[np.flatnonzero(comp == c)[0]]]]
@@ -411,7 +417,7 @@ def roll(*names):
             for i in z["members"] + z["conj"]:
                 name[i] = z["name"]
         ch = np.round(2 * Q.p @ pl.S.T).astype(int)
-        r8 = next((r for x, r, w in s.G if x == "A7" and w == 2), np.zeros((1, 33)))
+        r8 = strong(s)
         zero = (ch == 0).all(1) & (np.abs(Q.p @ r8.T).max(1) < 1e-6)
         N = np.flatnonzero(zero & (Q.hand == 6))
         d = least(Q, m, N)

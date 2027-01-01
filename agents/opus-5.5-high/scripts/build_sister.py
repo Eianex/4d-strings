@@ -227,7 +227,7 @@ def cubic(k, num, which="0"):
 
 
 def contacts(k, num, p, I, J):
-    """c_ij of V = sum c_ij |f_i|^2 |f_j|^2 (one unit = g^2 of the gauge field with roots of norm 2) for i in I, j in J, from the four-scalar amplitude; nan where R_i.R_j and p_i.p_j are whole and another massless channel is open (none of the pairs used below)"""
+    """c_ij of V = sum c_ij |f_i|^2 |f_j|^2 (one unit = g^2 of the gauge field with roots of norm 2) for i in I, j in J, from the four-scalar amplitude A = -V: for two ordinary scalars it gives + p_i.p_j / 2, the D term (order sign checks it); nan where R_i.R_j and p_i.p_j are whole and another massless channel is open (none of the pairs used below)"""
     import build_copy23_flat as Q
     vec, pic = right_side(k, num, p)
     mp, memo, lab = Q.mp, {}, {}
@@ -245,9 +245,18 @@ def contacts(k, num, p, I, J):
                 else:
                     P, c = pic(j)
                     z = mp.mpf(10)**-6
-                    memo[q] = float(sum(mp.mpf(float(v)) * Q.integral(f(a), f(u), z, -z / 2) for u, v in zip(vec[i] @ P.T, np.abs(c)**2, strict=True)) - z * Q.integral(f(a), f(b), z, -z / 2)) if abs(a) > 1e-6 else 0.
+                    memo[q] = -float(sum(mp.mpf(float(v)) * Q.integral(f(a), f(u), z, -z / 2) for u, v in zip(vec[i] @ P.T, np.abs(c)**2, strict=True)) - z * Q.integral(f(a), f(b), z, -z / 2)) if abs(a) > 1e-6 else 0.
             out[x, y] = memo[q]
     return out
+
+
+def sign(k, num):
+    """control of the sign: ordinary scalars against ordinary scalars must give V = (sum p u)^2 / 4, that is c_ij = + p_i.p_j / 2"""
+    s, p, g = load(k, num, "0", 2)
+    on = list(g.on)
+    c, a = contacts(k, num, p, on, on), p.b[on] @ p.b[on].T
+    ok = ~np.isnan(c) & (np.abs(a) > 1e-6)
+    print("string", k, num, "| pairs", int(ok.sum()), "| largest |c - p.p / 2|", float(np.abs(c - a / 2)[ok].max().round(5)))
 
 
 def push(k, num, *points):
@@ -278,10 +287,10 @@ def push(k, num, *points):
     return
 
 
-def who(k, num):
+def who(k, num, which="0"):
     """19:5: which of the scalars without visible hand can be negative alone: for (4,1,2) < 0 as far as possible with (4,2,1) >= 0, and the other way round; and the matter by sector of the division"""
     from scipy.optimize import linprog
-    s, p, g = load(k, num, "0", 2)
+    s, p, g = load(k, num, which, 2)
     hel = p.br[:, 6:].sum(1)
     up = np.flatnonzero((hel == 0) & (p.b @ g.all.T > -1e-6).all(1))
     nm = {i: g.name(tuple(np.round(g.all @ p.b[i]).astype(int).tolist())) for i in up}
@@ -386,7 +395,8 @@ def rules(k, num, order="3", clock="300"):
             return None
         cc = c[:, [col[int(i)] for i in z]]
         cF, cB, m, P = cc[:len(hF)], cc[len(hF):], len(z), p.b[z]
-        r = linprog(cB.mean(0), A_ub=-cF, b_ub=np.zeros(len(cF)), A_eq=np.r_[P.T, np.ones((1, m))], b_eq=np.r_[np.zeros(33), 1], bounds=[(1e-4, None)] * m, method="highs")
+        rs = [linprog(u, A_ub=-cF, b_ub=np.zeros(len(cF)), A_eq=np.r_[P.T, np.ones((1, m))], b_eq=np.r_[np.zeros(33), 1], bounds=[(1e-4, None)] * m, method="highs") for u in cB]      # either member of the doublet may be the negative one
+        r = min((u for u in rs if u.x is not None), key=lambda u: u.fun, default=rs[0])
         return z, np.linalg.matrix_rank(np.vstack([base, P]), tol=1e-6), int((np.abs(s.roots @ np.vstack([P, p.b[hB[:1]]]).T).max(1) < 1e-6).sum()), None if r.x is None else round(r.fun, 4)
     for v in co:
         if time.time() - t0 > float(clock):
@@ -475,5 +485,112 @@ def point(k, num, order="3", want="0,0,3,0", show="2"):
             print(np.array2string(t, prefix="      ", max_line_width=150))
 
 
+def below(k, num, order="3", which="0", some="0"):
+    """every rule again, after the breaker too: charge q' = q + multiple of T3R that the breaker (4,1,2) of charge b leaves exact.  Exact statements, any number of fields: no pair of colour or weak charge without mass, and u, d, e of the three families with an allowed Yukawa product"""
+    from itertools import permutations
+
+    from build_nolock import kernel
+    from sixth_susy_parity import coordinates
+    N, n, out = int(order), C(), C()
+    s, p, g = load(k, num, which, 2)
+    A = np.vstack([p.f, p.b])
+    E_, f = coordinates(A, g.all)
+    if N == 6:                                                            # order two and order three together
+        K, K3 = kernel(f(g.all), len(E_), 2), kernel(f(g.all), len(E_), 3)
+        Q = np.c_[3 * (f(A) @ K.T % 2), 4 * (f(A) @ K3.T % 3)]
+        K = np.vstack([K, K3])
+    else:
+        K = kernel(f(g.all), len(E_), N)
+        Q = f(A) @ K.T % N
+    hel = p.br[:, 6:].sum(1)
+    up = np.flatnonzero((hel == 0) & (p.b @ g.all.T > -1e-6).all(1))
+    hB = [i for i in up if g.name(tuple(np.round(g.all @ p.b[i]).astype(int).tolist())) == "(4,1,2;1)"]
+    ix = {n_: [i for i, _ in g.by[x]] for x in g.by for n_ in [g.name(x)]}
+    names = ("(4b,2,1;1)", "(4,2,1;1)", "(4,1,2;1)", "(4b,1,2;1)", "(6,1,1;1)", "(1,2,2;1)")
+    flip = len(ix[names[0]]) < len(ix[names[1]])                            # families written with the opposite hand: the breaker is then the conjugate
+    if flip:
+        names = (names[1], names[0], names[3], names[2], *names[4:])
+    assert len(ix[names[0]]) - len(ix[names[1]]) == 3 == len(ix[names[2]]) - len(ix[names[3]])
+    _n, _r, T = p.tops()
+    hs = sorted({l for _, _, l in T})
+    if int(some):                                                          # a fixed sample, for orders with too many rules
+        co = np.random.default_rng(5).integers(0, N, (int(some), len(K)))
+    else:
+        co = np.array(list(np.ndindex(*(N,) * len(K))))
+        co = co[co[np.arange(len(co)), np.argmax(co != 0, 1)] <= 1]
+    good = []
+
+    def light(a, b):
+        """classes left without partner: (of the kind, of the opposite kind)"""
+        x, y = C([z % N for z in a]), C([-z % N for z in b])
+        return [q for q in range(N) for _ in range(max(x[q] - y[q], 0))], [q for q in range(N) for _ in range(max(y[q] - x[q], 0))]
+    for v in co:
+        n["rules"] += 1
+        q = Q @ v % N
+        qf, qb = q[:len(p.f)], q[len(p.f):]
+        bs = {int(x) for x in qb[hB]}
+        assert len(bs) == 1                                                 # the two breakers always have the same charge
+        b = bs.pop() * (-1 if flip else 1) % N
+        F, Fb, R, Rb, S6, H = (qf[ix[x]].tolist() for x in names)
+        typ = {"Q": light(F, Fb), "u": light([x - b for x in R], [x + b for x in Rb]), "d": light([x + b for x in R] + S6, [x - b for x in Rb] + S6),
+               "L": light(F + [x - b for x in H], Fb + [x + b for x in H]), "e": light([x + b for x in R], [x - b for x in Rb])}
+        bad = [x for x, (_, y) in typ.items() if y]
+        if bad:
+            n["a pair without mass at any order", "+".join(bad)] += 1
+            continue
+        n["all pairs can have mass"] += 1
+        ok = 0
+        for h in {int(x) for x in qb[hs]}:
+            yes = lambda a, c, z: any(all((a[i] + c[j] + z) % N == 0 for i, j in enumerate(o)) for o in permutations(range(3)))
+            hd = [h - b, -h - b]
+            if yes(typ["Q"][0], typ["u"][0], h + b) and any(yes(typ["Q"][0], typ["d"][0], z) for z in hd) and any(yes(typ["L"][0], typ["e"][0], z) for z in hd):
+                ok = 1
+        if not ok:
+            n["a quark or charged lepton without mass at any order"] += 1
+            continue
+        n["three families complete"] += 1
+        lf = [max(len(light(a, c)[0]), 0) for a, c in ((F, Fb), (R, Rb))]
+        l6, lh = len(light(S6, S6)[0]), len(light(H, H)[0])
+        out[lf[0] - 3, lf[1] - 3, l6, lh] += 1
+        good.append((v.tolist(), (lf[0] - 3, lf[1] - 3, l6, lh)))
+    pickle.dump(good, open(f"local/nolock/below_{k}_{num}_{N}.pkl", "wb"))
+    print("string", k, num, "order", N, "| charges left free", len(K))
+    for q, v in n.items():
+        print("   ", v, q)
+    for q, v in out.most_common():
+        print("    content that only the breaker can weigh (F, Fc, (6,1,1), (1,2,2)):", q, "rules", v, "| miss with free masses", best(q), "| and with MR above 1e16", best(q, right=(1e16, 2e17))[0])
+
+
+def cubes(k, num, which="0", some="0"):
+    """conditions added by build-pot20 and build-nu20: products of three fields on in W (left vectors 0; right labels of E6 0 and one unit in each plane), and the neutral fermions that could be the partner of nu^c: of the sector that fits nu^c . N . (4,1,2)"""
+    from build_loop20_forces import Hol
+    s, p, g = load(k, num, which, 2)
+    sets = {"all neutral fields": list(g.on)}
+    if some != "0":
+        sets |= {f"rule {i}, {len(z[1])} fields": z[1] for i, z in enumerate(pickle.load(open(some, "rb"))) if z[2] in ((0, 0, 0, 0), (0, 0, 3, 0)) and i < 400}
+    key = lambda v, r: tuple(np.round(72 * v).astype(int).tolist()) + tuple(np.round(r).astype(int).tolist())
+    done = set()
+    for nm, on in sets.items():
+        if tuple(on) in done:
+            continue
+        done.add(tuple(on))
+        at, W = {key(p.b[i], p.br[i]): i for i in on}, set()
+        for x, i in enumerate(on):
+            for j in on[x:]:
+                l = at.get(key(-p.b[i] - p.b[j], np.r_[np.zeros(6), 6, 6, 6] - p.br[i] - p.br[j]))
+                if l is not None:
+                    W.add(tuple(sorted((int(i), int(j), int(l)))))
+        alone = [i for i in on if sum(i in w for w in W) == 1]
+        print("string", k, num, nm, "| products of three in W:", len(W), "| fields whose F has one single term (F = 0 impossible with all on):", len(alone))
+    f0 = [i for i in range(len(p.f)) if np.abs(p.f[i] @ g.all.T).max() < 1e-6]
+    sec = s.out["f"][2][:, 2]
+    O = Hol(p.b[g.on], p.br[g.on], 3)
+    for c in (0, 1):
+        J = [i for i in f0 if sec[i] == c]
+        t = np.array([[(O.least(p.f[i] + p.f[j], p.fr[i] + p.fr[j]) if (p.fr[i] + p.fr[j])[6:].sum() == 6 else O.least(-p.f[i] - p.f[j], -p.fr[i] - p.fr[j])) for j in J] for i in J]) if J else np.zeros((0, 0))
+        m = (t < 9) * np.random.default_rng(1).normal(size=t.shape)
+        print("   neutral fermions of sector", c, ":", len(J), C(p.fr[J, 6:].sum(1).astype(int).tolist()), "| mass matrix up to three fields: rank", int(np.linalg.matrix_rank(m + m.T)) if len(J) else 0)
+
+
 if __name__ == "__main__":
-    {"table": table, "hand": hand, "cubic": cubic, "push": push, "who": who, "pairs": pairs, "rules": rules, "point": point}[sys.argv[1]](*sys.argv[2:])
+    {"table": table, "hand": hand, "cubic": cubic, "push": push, "sign": sign, "who": who, "pairs": pairs, "rules": rules, "point": point, "below": below, "cubes": cubes}[sys.argv[1]](*sys.argv[2:])

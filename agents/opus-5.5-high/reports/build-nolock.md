@@ -2,6 +2,8 @@
 **Qué predicción cambia:** no hay supercompañeras que buscar. M_R sale, no se pone: 4 · 10¹¹ a 1,3 · 10¹² GeV. Los neutrinos derechos pesan de 3 · 10¹¹ a 1,5 · 10¹² GeV. Los campos de color de más pesan 10⁴ GeV o más, según el tamaño x.
 **Qué es nuevo y qué es comprobación:** nuevo, que *un solo paso de orden dos hace cuatro trabajos* (separa las fuerzas, deja 6 ÷ 2 = 3 familias, ata la media carga y quita las supercompañeras), y el punto con todos los filtros a la vez. Comprobación: anomalías cero y el mismo contenido que la cuerda con supercompañeras cuando se quita el signo.
 
+> **Corregido el 1 de enero de 2027 (integración 117).** El fallo de 0,12 del punto de 48 campos no vale: dejaba que un conjugado diera masa a nivel árbol. Con la regla buena sale de 0,7 a 0,8 (R18239, R18276). D20 sigue abierta en otro punto, 42 campos, con 0,21 y 0,10. Las cifras de 9:0 (0,12) y 11:0 (0,78) llevan la misma regla antigua; 9:0 está rehecha en `build-loop20.md` y 11:0 no. Falta además un fermión 70 de SU(8), que pesa solo (`build-end8.md`).
+
 # build-nolock: sin supercompañeras y con la media carga atada
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R18230 a R18249, solo propuestas. Un autor, sin lector, nivel árbol y un lazo. La sección A se escribió y se subió antes de hacer ninguna lista (486de377) y no se ha tocado.

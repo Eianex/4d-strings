@@ -11655,9 +11655,56 @@ Informes `build-twosizes`, `build-four27`, `build-colour`, `build-six2`, `build-
 - Dos tamaños: x = (m/M)^(1/(n−2)) (R18081). (29, 90, 254, 0, 445) y M72, búsqueda completa, nada bajo 0,5 (R18082, R18083): la primera, *apartada*. (69, 31, 24, 2, 3) pasa de 3,8 a 0,76 (R18085); sigue descartada por el protón.
 - (49, 29, 5) y (16, 47, 5) sí tienen paridad exacta; 4,1 y 3,7 (R18172, *sustituye a R18139*).
 
+## 680. W · (−1)^F: un paso de orden dos sin supercompañeras; D20 a un lazo; sus familias; S y Sp(8); (8, 5, 4) con el mismo paso y la mano oculta (R18192 a R18305)
+
+Informes `build-odd3`, `build-nolock`, `build-loop20`, `build-end8`, `build-fam20`, `build-one4`, `build-copy23` y `build-anti`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. La ley sigue congelada.* M = 5 · 10¹⁷ GeV; x, tamaño de los campos grandes; fallo = mitad de la separación en 1/α. Un lazo, sin umbrales de la cuerda.
+
+**1. El paso** (R18230 a R18234). V de orden seis, W de orden dos, división por W · (−1)^F. Separa las fuerzas, 6 ÷ 2 = 3 familias, conserva el candado de SU(8) y quita los gravitinos.
+
+- 20 contenidos de los 94: 70 648 divisiones, 8844 sin taquión, 524 con tres familias, 444 sin gravitino, 164 con candado. En 80 de las 524 las supercompañeras vuelven en los sectores nuevos.
+- D20 = 10:0, V = (10, 21, 37), línea (108, 233, 100, 1): 444 fermiones, 764 escalares, 78 raíces. Mueren 14:0 y 15:0 (ochos con fuerza débil, *heuristic*) y 8:0 (fuerzas, 2,99, con la regla antigua).
+
+**2. Un lazo** (R18235 a R18237). El giro es un desplazamiento de la red: m² de cualquier escalar es una integral exacta. En la madre sale el término D anómalo, 4π²/3, al 0,1 % de media y 0,2 % como mucho.
+
+- V = −0,0247 M_s⁴, igual en 8:0, 9:0, 10:0 y 11:0. El dilatón rueda.
+- En g² M_s²: (6,1,1) de 0,036 a 0,077; (1,2,2) de −0,048 a −0,006; (4,2,1) dos en −0,0155, dos en 0,000 ± 0,001; S en +0,034. Al menos tres (4,2,1) no encuentran pareja en ningún punto. *El desplazamiento D que los haría positivos existe, y no está calculado.*
+- De los 42 encendidos, 8 tienen m² < 0.
+
+**3. Fuerzas con los choques heredados** (R18238, R18239, R18276). Una masa de dos fermiones de materia usa campos, nunca conjugados, a nivel árbol. Conjugados: factor 0,0023 (*heuristic*).
+
+| Punto | Campos | x = 0,3 | x = 0,6 |
+|---|---:|---:|---:|
+| 10:0 | 42 | 0,21 | 0,10 |
+| 10:0, D = 0 en todas las direcciones | 35 | 0,21 | 0,10 |
+| 10:0, el de `build-nolock` | 48 | 0,80 (fam20: 0,67) | 0,79 (fam20: 0,73) |
+| 10:0, el de `build-end8`, sin S | 31 | 0,73 | 0,76 |
+| 9:0, D = 0 en todas las direcciones | 30 | 0,18 | 0,05 |
+
+*Quién tiene razón.* El 0,12 (R18233) usaba conjugados a nivel árbol: cae. El 0,41 a 0,47, y la muerte del punto de 48, cortaban productos: retirados; en el de 42 tenía razón `build-fam20`. En el de 48, 0,7 a 0,8, con dos diferencias conocidas y sin comparar término a término. La primera pasada por los tipos de puntos se hizo con productos cortados: *un tipo descartado podría cerrar.*
+
+**4. Familias** (R18272 a R18279). Siete Higgs de 21 dan el top. Con ellos, b y τ a un lazo: m_b/m_t de 1/200 a 1/1800 con x = 0,6; hace falta 1/70. m_b = m_τ en M_R deja m_b un 48 % alto.
+
+- u ligeros en dos clases de la carga de orden tres, {64, 403} y {98, 122}: charm en 10⁻⁹ del top. *El punto de 42 es candidato solo para las fuerzas.*
+- **Condición para un punto:** los tres u ligeros, y los tres d, con el mismo número.
+- Quarks nuevos tipo d, libres: 3 · 10⁷ a 10⁹ GeV, 10⁻¹⁴ s o menos. 9:0, punto 2893: nueve masas; fuerzas 3,1 con x = 0,3 y 1,07 con x = 0,6.
+
+**5. S y Sp(8)** (R18220 a R18225). S = v J, 63 − 27 = 36. Los antiochos pesan S x³ M, el 28 por 28 · 70 · S y el 70 solo: Sp(8) sin materia. El final de SU(8) solo no está decidido en la literatura (arXiv:2104.10171, 2101.02601, 2410.14598, 2106.06402).
+
+- S tan grande como los demás: cinco puntos bajo 1, todos con un neutrino de más de 1 eV. S = 0,01 M: el mayor de 0,007 a 0,4 eV, el segundo cerca de 10⁻⁶ donde hacen falta 0,009. *Números con la regla antigua, sin rehacer.* S es una elección.
+
+**6. Con supercompañeras** (R18192 a R18199, R18253 a R18259, R18270, R18271). Carga exacta que protege al Higgs, μ: los tripletes suman 3μ y los dobletes de más, 2μ. De ahí los dos dobletes de (10, 21, 37). Las 94, *apartadas como decisión de trabajo*; quedan paridades y casos sin cerrar.
+
+- Con un paso de orden dos, de los cinco dieces sin torcer los impares son un número par: dos familias opuestas no bastan. Con orden tres, (13, 26, 31) las tiene en 62 de 3584 lugares, 16 con SU(8). Cada pareja Q tiene las cargas de una u y una e: 1,6 con todo; 3,4 con top. Orden seis, *en reserva*.
+
+**7. El mismo paso en (8, 5, 4): apartada** (R18263 a R18266, R18269, R18300 a R18305). 5760 divisiones → 2262 → 50 → 34 → 32. Los R18267 y R18268, con fallo 1,28, están **retirados**. Con el 28 encendido queda exacta 2c + n módulo 4 (c, sector de la división; n, índices de SU(8)): dos ochos se unen solo si c + c' es impar (*symbolic*). Pesa una de las cuatro parejas de medias cargas, no tres: 1/α = 19,3, 25,8, 29,5, fallo **5,1** (*numerical*).
+
+*Mano oculta.* Un escalar con c = 1 no tiene mano. El choque de cuatro da −h_i h_j (p_i·p_j)/2 con h = ±1: 481 064 parejas de 481 064 en la copia 13, y lo mismo en la 14. En las copias 23 y 1 el signo depende de la pareja y el potencial no es un cuadrado. Con esas manos ninguna de 16 693 cargas u convive con el 28 y D = 0 (R18303). Encendiendo 37 neutros y el 28 pesa todo menos tres familias, con fallo 6,7 (R18304). En las 108 cuerdas con este paso no caben a la vez candado y fuerza de la derecha (R18305, a mano). *La S de D20 también nace sin mano: su signo está sin mirar, y R18222 a R18224 dependen de él.*
+
 ## Siguiente paso
 
-**Lo primero.** Una cuerda para la regla de orden seis (sección 679, punto 4). *Pregunta exacta:* entre todas las cuerdas de tres familias ya guardadas, ¿cuáles traen, con una paridad de materia exacta, dos Q̄ impares libres o más y al menos tres o cuatro d̄ impares, una vez descontadas las que se come una fuerza al romperse? Se lee en la lista de campos, antes de buscar valores: Q̄ en total, cuatro si la fuerza visible es SO(10), tres si es SU(5) volteada, dos si ya están separadas. Después, la regla de orden seis y el puente. En marcha y sin conclusiones aquí: `build-odd3`, `build-anti` y `build-nolock`. *Por mirar otra vez:* (46, 56, 5). *Abierta:* (10, 21, 37). *En reserva:* las tres SU(3) iguales, sin cuerda. *Cerradas o apartadas:* (8, 5, 4), (13, 5, 5), las madres E₆ de (1, 2, 3)/6 y (29, 90, 254, 0, 445). La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** El potencial de D20 en el punto de 35 campos (sección 680, puntos 2 y 3). *Pregunta exacta:* con los choques heredados de la cuerda con supercompañeras y las masas de un lazo ya calculadas, ¿dónde queda el mínimo en las direcciones de D = 0, y qué desplazamiento D da a las U(1)? Decide dos cosas: si algo enciende esos campos y si los tres (4,2,1) sin pareja salen positivos. *Segundo:* la mano oculta de D20 (`build_copy23_flat.py hand` sobre su red): si la S y los que la compensan tienen el signo bueno, el punto de 31 campos queda más firme; si no, hay que rehacerlo. En marcha y sin conclusiones aquí: `build-pot20` (el potencial, R18330 a R18349), `build-nu20` y `build-point20`. *Abiertas:* D20 (10:0), 9:0 y 11:0; las fuerzas de 11:0, sin rehacer. *Apartada:* (8, 5, 4). *En reserva:* la regla de orden seis y (13, 26, 31). *Apartadas:* las 94 con supercompañeras. *Por mirar otra vez:* (46, 56, 5); los tipos de puntos descartados con productos cortados; las parejas de M74 que se comen sus bosones. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (31 de diciembre, vigésima séptima entrada): **Lo primero.** Una cuerda para la regla de orden seis (sección 679, punto 4). *Pregunta exacta:* entre todas las cuerdas de tres familias ya guardadas, ¿cuáles traen, con una paridad de materia exacta, dos Q̄ impares libres o más y al menos tres o cuatro d̄ impares, una vez descontadas las que se come una fuerza al romperse? Se lee en la lista de campos, antes de buscar valores: Q̄ en total, cuatro si la fuerza visible es SO(10), tres si es SU(5) volteada, dos si ya están separadas. Después, la regla de orden seis y el puente. En marcha y sin conclusiones aquí: `build-odd3`, `build-anti` y `build-nolock`. *Por mirar otra vez:* (46, 56, 5). *Abierta:* (10, 21, 37). *En reserva:* las tres SU(3) iguales, sin cuerda. *Cerradas o apartadas:* (8, 5, 4), (13, 5, 5), las madres E₆ de (1, 2, 3)/6 y (29, 90, 254, 0, 445). La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 680: (13, 26, 31) las trae, y fallan sus fuerzas.)*
 
 Anteriores (31 de diciembre, vigésima sexta entrada): **Lo primero.** El color de (10, 21, 37) (sección 678, punto 2). *Pregunta exacta:* con x entre 0,20 y 1 y una paridad de materia exacta, ¿qué parejas de más de esa cuerda, o de las 58 de la lista sin contar, bajan 1/α del color de 30,4 hasta quedar a menos de 1 de las otras tres, sin dejar ligero el triplete de (6, 1, 1)? En marcha y sin conclusiones aquí: `build-twosizes`, `build-six2` y `build-colour`; en cola, `build-four27` (cuatro 27 y una opuesta). *Antes de cualquier cuerda:* un solo x para lo pesado y lo ligero, contado con la regla de momento derecho plano a plano (R18096). *En reserva:* las tres SU(3) iguales. *Apartadas:* M74, (10, 15, 52) y (29, 90, 254, 0, 445), con su fuerza de leptones guardada como pieza. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 679: tres tripletes impares pueden quedar ligeros, pero vienen con dos dobletes de más y las fuerzas fallan por 2,75.)*
 

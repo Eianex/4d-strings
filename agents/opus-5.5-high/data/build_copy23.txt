@@ -1,0 +1,166 @@
+# build_copy23.py and build_copy23_flat.py outputs, M=9,1,0,3
+## parity 23 (point of build-one4)
+other simple force broken by the fields: 2 simple roots
+## fields of charge 0 and the 28 | fields on 12
+   Q pairs 2 allowed by u 0 allowed by every charge 0
+   d pairs 7 allowed by u 4 allowed by every charge 4
+   L pairs 7 allowed by u 6 allowed by every charge 5
+   half charges +1/2 (index, c, u, partners allowed) [(77, 1, 0.0, [76]), (85, 1, 0.0, [76]), (93, 1, 0.0, [76]), (182, 0, 2.0, [])] | -1/2 [(61, 1, -2.0), (76, 1, 0.0), (101, 1, 0.0), (320, 0, -4.0)] | pairs that can weigh 1 of 4
+   SO(8) (0, 0, 0, 1) [(303, 0, -1.0), (304, 0, -1.0), (305, 0, -1.0)] own or mutual masses []
+   SO(8) (0, 1, 0, 0) [(213, 1, 2.0), (284, 0, -2.0), (292, 0, 4.0)] own or mutual masses []
+   SO(8) (1, 0, 0, 0) [(130, 1, 0.0), (131, 1, 0.0), (132, 1, 0.0)] own or mutual masses [(130, 130), (130, 131), (130, 132), (131, 131), (131, 132), (132, 132)]
+## without the 28 | fields on 12
+   Q pairs 2 allowed by u 0 allowed by every charge 0
+   d pairs 7 allowed by u 4 allowed by every charge 4
+   L pairs 7 allowed by u 6 allowed by every charge 5
+   half charges +1/2 (index, c, u, partners allowed) [(77, 1, 0.0, [76]), (85, 1, 0.0, [76]), (93, 1, 0.0, [76]), (182, 0, 2.0, [])] | -1/2 [(61, 1, -2.0), (76, 1, 0.0), (101, 1, 0.0), (320, 0, -4.0)] | pairs that can weigh 1 of 4
+   SO(8) (0, 0, 0, 1) [(303, 0, -1.0), (304, 0, -1.0), (305, 0, -1.0)] own or mutual masses []
+   SO(8) (0, 1, 0, 0) [(213, 1, 2.0), (284, 0, -2.0), (292, 0, 4.0)] own or mutual masses []
+   SO(8) (1, 0, 0, 0) [(130, 1, 0.0), (131, 1, 0.0), (132, 1, 0.0)] own or mutual masses [(130, 130), (130, 131), (130, 132), (131, 131), (131, 132), (132, 132)]
+## forces of that point
+before [(0.001, 0.49, '1e+04', '1e+14', [25.5, 24.5, 25.5]), (0.01, 0.49, '5e+04', '1e+14', [25.7, 25.6, 26.6]), (0.1, 0.86, '2e+05', '8e+13', [26.0, 26.7, 27.7]), (1, 1.28, '1e+06', '6e+13', [26.3, 27.8, 28.8]), (10, 1.7, '4e+06', '5e+13', [26.5, 29.0, 29.9]), (100, 2.13, '2e+07', '4e+13', [26.8, 30.1, 31.0])]
+now [(0.001, 3.72, '3e+04', '2e+14', [18.8, 22.1, 26.3]), (0.01, 4.18, '1e+05', '2e+14', [19.0, 23.3, 27.3]), (0.1, 4.63, '6e+05', '1e+14', [19.2, 24.5, 28.4]), (1, 5.09, '2e+06', '9e+13', [19.3, 25.8, 29.5]), (10, 5.55, '1e+07', '6e+13', [19.5, 27.0, 30.6]), (100, 6.01, '4e+07', '5e+13', [19.6, 28.2, 31.6])]
+now, half charges all heavy [(0.001, 2.57, '7e+03', '1e+14', [25.9, 20.7, 25.1]), (0.01, 2.18, '3e+04', '9e+13', [26.3, 21.9, 26.1]), (0.1, 2.03, '1e+05', '6e+13', [26.7, 23.1, 27.2]), (1, 1.96, '4e+05', '5e+13', [27.1, 24.3, 28.2]), (10, 1.89, '2e+06', '4e+13', [27.5, 25.5, 29.2]), (100, 1.81, '7e+06', '3e+13', [27.9, 26.6, 30.3])]
+## redo, hand 0 free: 13 (complete); 23 and 1 (complete)
+## copy 13 | hand of the 28 0.0 | neutral of hand 6, 0: 10 54 | lines 34 | dimension 7 | hand 0 free {'charges u': 16245, 'a new force': 1292, 'judged': 3157, 'above 2': 3070, 'another U(1) left': 3732, 'fewer than two pairs Q by u': 8064, '1 to 2': 87} 418 s
+   miss 1.03 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 4, 1, 0), 2, 7, 0) | [25.0, 27.1, 25.1] m 4e+05 L 4e+13 | on 14 Counter({1: 14}) | u [0.145, 0.099, 0.022, -0.122, 0.0, -0.915, -0.342]
+   miss 1.03 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 4, 1, 0), 2, 7, 0) | [25.0, 27.1, 25.1] m 4e+05 L 4e+13 | on 14 Counter({1: 14}) | u [0.145, 0.099, 0.022, -0.122, 0.0, 0.915, -0.342]
+   miss 1.03 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 4, 1, 0), 2, 7, 0) | [25.0, 27.1, 25.1] m 4e+05 L 4e+13 | on 14 Counter({1: 14}) | u [0.145, 0.099, 0.022, 0.061, -0.106, -0.915, -0.342]
+   miss 1.03 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 4, 1, 0), 2, 7, 0) | [25.0, 27.1, 25.1] m 4e+05 L 4e+13 | on 14 Counter({1: 14}) | u [0.145, 0.099, 0.022, 0.061, -0.106, 0.915, -0.342]
+   miss 1.03 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 4, 1, 0), 2, 7, 0) | [25.0, 27.1, 25.1] m 4e+05 L 4e+13 | on 14 Counter({1: 14}) | u [0.145, 0.099, 0.022, 0.061, 0.106, -0.915, -0.342]
+## copy 23 | neutral of hand 6, 0: 24 26 | lines 34 | dimension 7 | hand 0 in D {'charges u': 18190, 'a new force': 595, 'fewer than two pairs Q by u': 8850, 'the 28 is off': 8744, 'judged': 1, 'above 2': 1} 24 s
+   miss 5.09 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 3, 2, 0), 6, 6, 0) | [19.3, 25.8, 29.5] m 2e+06 L 9e+13 | on 12 Counter({0: 12}) | u [0.166, 0.098, 0.628, 0.0, 0.0, -0.437, -0.614]
+## copy 13 | hand of the 28 0.0 | neutral of hand 6, 0: 10 27 | lines 34 | dimension 7 | hidden hands {'charges u': 16693, 'a new force': 1271, 'the 28 is off': 6979, 'fewer than two pairs Q by u': 8443} 20 s
+## control
+centraliser 6 | turn [ 0.          0.16666667  0.33333333 -0.5       ] | norms of R Counter({1.0: 768})
+sector of s, hand (0, -6.0) | (terms, norm, mean vector) {(3, 1.0, 0.0): 22, (5, 1.0, 3e-06): 72, (3, 1.0, 3e-06): 48, (5, 1.0, 0.0): 16}
+sector of s, hand (0, 6.0) | (terms, norm, mean vector) {(3, 1.0, 0.0): 22, (5, 1.0, 0.0): 16, (3, 1.0, 3e-06): 48, (5, 1.0, 3e-06): 72}
+sector of s, hand (1, 0.0) | (terms, norm, mean vector) {(6, 1.0, 0.0): 56, (5, 1.0, 0.0): 120, (5, 1.0, 3e-06): 276}
+## flat 13
+## 6-6 | classes 6
+   p.p -1.3333 R.R 0.6667 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 12 (511, 527) | s, t -> 0: [0.6666672805584798, 0.6666666672805579]
+   p.p -0.3333 R.R 0.6667 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 36 (0, 527) | s, t -> 0: [0.1666671326400249, 0.16666666713263947]
+   p.p 0.6667 R.R 0.6667 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 18 (0, 511) | s, t -> 0: [-0.33333451528112373, -0.33333333451527897]
+   p.p 1.0 R.R 1.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 18 (511, 516) | s, t -> 0: [0.50000025000025, 0.50000000025]
+   p.p 1.6667 R.R 0.6667 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 6 (527, 544) | s, t -> 0: [-0.833335413200363, -0.8333333354131974]
+   p.p 2.0 R.R 1.0 | (R.P, weight) ((0.0, 1.0),) | pairs 10 (0, 0) | s, t -> 0: [0.9999997500005, 0.99999999975]
+## 0-0 | classes 35
+   p.p -2.0 R.R -1.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 54 (44, 85) | s, t -> 0: [0.9999997500005, 0.99999999975]
+   p.p -2.0 R.R 1.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 12 (44, 53) | s, t -> 0: [0.9999997500005, 0.99999999975]
+   p.p -1.6667 R.R -0.6667 | (R.P, weight) ((-0.66667, 0.33333), (0.33333, 0.66667)) | pairs 16 (177, 744) | s, t -> 0: [-0.833335413200363, -0.8333333354131974]
+   p.p -1.5 R.R -0.5 | (R.P, weight) ((-0.5, 0.5), (0.5, 0.5)) | pairs 36 (44, 730) | s, t -> 0: [-0.7500010794426518, -0.7500000010794415]
+   p.p -1.5 R.R 0.5 | (R.P, weight) ((-0.5, 0.5), (0.5, 0.5)) | pairs 48 (44, 180) | s, t -> 0: [0.7500010794426518, 0.7500000010794415]
+   p.p -1.3333 R.R 0.6667 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 40 (160, 180) | s, t -> 0: [0.6666672805584798, 0.6666666672805579]
+   p.p -1.1667 R.R -0.1667 | (R.P, weight) ((-0.16667, 0.83333), (0.83333, 0.16667)) | pairs 40 (60, 180) | s, t -> 0: [-0.5833337065819506, -0.5833333337065816]
+   p.p -1.0 R.R -1.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 72 (44, 81) | s, t -> 0: [0.50000025000025, 0.50000000025]
+   p.p -1.0 R.R 0.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 96 (44, 69) | s, t -> 0: [-0.50000025000025, -0.50000000025]
+   p.p -1.0 R.R 1.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 64 (44, 49) | s, t -> 0: [0.50000025000025, 0.50000000025]
+   p.p -0.8333 R.R 0.1667 | (R.P, weight) ((-0.83333, 0.16667), (0.16667, 0.83333)) | pairs 44 (60, 729) | s, t -> 0: [0.41666936185284525, 0.416666669361844]
+   p.p -0.6667 R.R -0.6667 | (R.P, weight) ((-0.66667, 0.33333), (0.33333, 0.66667)) | pairs 100 (60, 558) | s, t -> 0: [-0.33333451528112373, -0.33333333451527897]
+   p.p -0.5 R.R -0.5 | (R.P, weight) ((-0.5, 0.5), (0.5, 0.5)) | pairs 192 (44, 738) | s, t -> 0: [-0.25000069314814144, -0.2500000006931472]
+   p.p -0.5 R.R 0.5 | (R.P, weight) ((-0.5, 0.5), (0.5, 0.5)) | pairs 168 (44, 172) | s, t -> 0: [0.25000069314814144, 0.2500000006931472]
+   p.p -0.3333 R.R 0.6667 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 228 (60, 264) | s, t -> 0: [0.1666671326400249, 0.16666666713263947]
+   p.p -0.1667 R.R -0.1667 | (R.P, weight) ((-0.16667, 0.83333), (0.83333, 0.16667)) | pairs 192 (60, 163) | s, t -> 0: [-0.08333367236915536, -0.0833333336723688]
+   p.p -0.0 R.R -1.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 8 (394, 480) | s, t -> 0: [2.5000025000025e-07, 2.5000000025e-10]
+   p.p -0.0 R.R -0.0 | (R.P, weight) ((0.0, 1.0),) | pairs 96 (44, 61) | s, t -> 0: [-2.5000025000025e-07, -2.5000000025e-10]
+   p.p 0.0 R.R 1.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 8 (394, 436) | s, t -> 0: [2.5000025000025e-07, 2.5000000025e-10]
+   p.p 0.1667 R.R 0.1667 | (R.P, weight) ((-0.83333, 0.16667), (0.16667, 0.83333)) | pairs 192 (60, 738) | s, t -> 0: [-0.08333367236915536, -0.0833333336723688]
+   p.p 0.3333 R.R -0.6667 | (R.P, weight) ((-0.66667, 0.33333), (0.33333, 0.66667)) | pairs 228 (60, 592) | s, t -> 0: [0.1666671326400249, 0.16666666713263947]
+   p.p 0.5 R.R -0.5 | (R.P, weight) ((-0.5, 0.5), (0.5, 0.5)) | pairs 168 (44, 394) | s, t -> 0: [0.25000069314814144, 0.2500000006931472]
+   p.p 0.5 R.R 0.5 | (R.P, weight) ((-0.5, 0.5), (0.5, 0.5)) | pairs 192 (44, 163) | s, t -> 0: [-0.25000069314814144, -0.2500000006931472]
+   p.p 0.6667 R.R 0.6667 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 100 (60, 263) | s, t -> 0: [-0.33333451528112373, -0.33333333451527897]
+   p.p 0.8333 R.R -0.1667 | (R.P, weight) ((-0.16667, 0.83333), (0.83333, 0.16667)) | pairs 44 (60, 160) | s, t -> 0: [0.41666936185284525, 0.416666669361844]
+   p.p 1.0 R.R -1.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 64 (44, 77) | s, t -> 0: [0.50000025000025, 0.50000000025]
+   p.p 1.0 R.R -0.0 | (R.P, weight) ((0.0, 1.0),) | pairs 96 (44, 60) | s, t -> 0: [-0.50000025000025, -0.50000000025]
+   p.p 1.0 R.R 1.0 | (R.P, weight) ((-0.0, 1.0),) | pairs 72 (44, 45) | s, t -> 0: [0.50000025000025, 0.50000000025]
+   p.p 1.1667 R.R 0.1667 | (R.P, weight) ((-0.83333, 0.16667), (0.16667, 0.83333)) | pairs 40 (60, 754) | s, t -> 0: [-0.5833337065819506, -0.5833333337065816]
+   p.p 1.3333 R.R -0.6667 | (R.P, weight) ((-0.66667, 0.33333), (0.33333, 0.66667)) | pairs 40 (160, 754) | s, t -> 0: [0.6666672805584798, 0.6666666672805579]
+   p.p 1.5 R.R -0.5 | (R.P, weight) ((-0.5, 0.5), (0.5, 0.5)) | pairs 48 (44, 754) | s, t -> 0: [0.7500010794426518, 0.7500000010794415]
+   p.p 1.5 R.R 0.5 | (R.P, weight) ((-0.5, 0.5), (0.5, 0.5)) | pairs 36 (44, 160) | s, t -> 0: [-0.7500010794426518, -0.7500000010794415]
+## 0-6 | classes 11
+   p.p -1.6667 R.R 0.3333 | (R.P, weight) ((-0.66667, 0.33333), (0.33333, 0.66667)) | pairs 16 (60, 517) | s, t -> 0: [0.833335413200363, 0.8333333354131974]
+   p.p -1.3333 R.R -0.3333 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 15 (65, 527) | s, t -> 0: [-0.6666672805584798, -0.6666666672805579]
+   p.p -1.0 R.R -0.0 | (R.P, weight) ((0.0, 1.0),) | pairs 56 (44, 517) | s, t -> 0: [-0.50000025000025, -0.50000000025]
+   p.p -0.6667 R.R 0.3333 | (R.P, weight) ((-0.66667, 0.33333), (0.33333, 0.66667)) | pairs 53 (60, 511) | s, t -> 0: [0.33333451528112373, 0.33333333451527897]
+   p.p -0.3333 R.R -0.3333 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 75 (65, 535) | s, t -> 0: [-0.1666671326400249, -0.16666666713263947]
+   p.p -0.0 R.R -0.0 | (R.P, weight) ((0.0, 1.0),) | pairs 110 (44, 511) | s, t -> 0: [-2.5000025000025e-07, -2.5000000025e-10]
+   p.p 0.3333 R.R 0.3333 | (R.P, weight) ((-0.66667, 0.33333), (0.33333, 0.66667)) | pairs 75 (60, 527) | s, t -> 0: [-0.1666671326400249, -0.16666666713263947]
+   p.p 0.6667 R.R -0.3333 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 53 (65, 516) | s, t -> 0: [0.33333451528112373, 0.33333333451527897]
+   p.p 1.0 R.R 0.0 | (R.P, weight) ((0.0, 1.0),) | pairs 56 (44, 0) | s, t -> 0: [-0.50000025000025, -0.50000000025]
+   p.p 1.3333 R.R 0.3333 | (R.P, weight) ((-0.66667, 0.33333), (0.33333, 0.66667)) | pairs 15 (60, 535) | s, t -> 0: [-0.6666672805584798, -0.6666666672805579]
+   p.p 1.6667 R.R -0.3333 | (R.P, weight) ((-0.33333, 0.66667), (0.66667, 0.33333)) | pairs 16 (65, 511) | s, t -> 0: [0.833335413200363, 0.8333333354131974]
+## hand
+copy 13 | hidden hands of the scalars of hand 0 Counter({-1: 226, 1: 226}) | check of all pairs {'pairs agree': 481064} | values of -2 c / p.p [-1.0, 1.0] | the 28 [(400, '28 opposite', 1), (454, '28', -1)]
+   neutral scalars of hand 0 with hidden hand 1, -1: 27 27 | left vector of each with its opposite 54
+copy 23 | hidden hands of the scalars of hand 0 Counter({0: 448, -1: 16, 1: 16}) | check of all pairs {('no single hand', 2): 448, 'pairs agree': 105720} | values of -2 c / p.p [-1.0, 1.0] | the 28 [(359, '28', 0), (637, '28 opposite', 0)]
+   neutral scalars of hand 0 with hidden hand 1, -1: 0 0 | left vector of each with its opposite 26
+## sign of the quartic by sectors
+23 rows/cols [(((0, 0, 0), -6.0), 28), (((0, 0, 0), 6.0), 28), (((0, 0, 1), 0.0), 48), (((0, 1, 1), 0.0), 38), (((1, 0, 0), -6.0), 49), (((1, 1, 0), -6.0), 40), (((1, 1, 1), 0.0), 53), (((2, 0, 0), -6.0), 19), (((2, 0, 0), 6.0), 19), (((2, 0, 1), 0.0), 8), (((2, 1, 1), 0.0), 107), (((3, 0, 0), -6.0), 13), (((3, 0, 0), 6.0), 13), (((3, 1, 0), -6.0), 8), (((3, 1, 0), 6.0), 8), (((3, 1, 1), 0.0), 58), (((4, 0, 0), -6.0), 19), (((4, 0, 0), 6.0), 19), (((4, 0, 1), 0.0), 8), (((4, 1, 1), 0.0), 107), (((5, 0, 0), 6.0), 49), (((5, 1, 0), 6.0), 40), (((5, 1, 1), 0.0), 53)]
+((0, 0, 0), -6.0) . . . . + + * + - * * + - + - * + - * * - - *
+((0, 0, 0), 6.0) . . . . - - * - + * * - + - + * - + * * + + *
+((0, 0, 1), 0.0) . . . * * * * * * * * * * * * * * * * * * * *
+((0, 1, 1), 0.0) . . * . * * * * * * * * * * * * * * * * * * *
+((1, 0, 0), -6.0) + - * * + + * + - - * + - + - * + - + * - - *
+((1, 1, 0), -6.0) + - * * + + - + - + * + - + - * + - - * - - +
+((1, 1, 1), 0.0) * * * * * - + + - * * * * - + * + - * * * + -
+((2, 0, 0), -6.0) + - * * + + + + - - - + - + - * + - + + - - -
+((2, 0, 0), 6.0) - + * * - - - - + - - - + - + * - + + + + + +
+((2, 0, 1), 0.0) * * * * - + * - - . + * * + - * + + . - + - *
+((2, 1, 1), 0.0) * * * * * * * - - + * * * * * * + + - * * * *
+((3, 0, 0), -6.0) + - * * + + * + - * * . . + - . + - * * - - *
+((3, 0, 0), 6.0) - + * * - - * - + * * . . - + . - + * * + + *
+((3, 1, 0), -6.0) + - * * + + - + - + * + - . . . + - - * - - +
+((3, 1, 0), 6.0) - + * * - - + - + - * - + . . . - + + * + + -
+((3, 1, 1), 0.0) * * * * * * * * * * * . . . . * * * * * * * *
+((4, 0, 0), -6.0) + - * * + + + + - + + + - + - * + - - - - - -
+((4, 0, 0), 6.0) - + * * - - - - + + + - + - + * - + - - + + +
+((4, 0, 1), 0.0) * * * * + - * + + . - * * - + * - - . + - + *
+((4, 1, 1), 0.0) * * * * * * * + + - * * * * * * - - + * * * *
+((5, 0, 0), 6.0) - + * * - - * - + + * - + - + * - + - * + + *
+((5, 1, 0), 6.0) - + * * - - + - + - * - + - + * - + + * + + -
+((5, 1, 1), 0.0) * * * * * + - - + * * * * + - * - + * * * - +
+## redo 1, 14 with hidden hands, rules 13
+## copy 14 | hand of the 28 0.0 | neutral of hand 6, 0: 10 27 | lines 34 | dimension 7 | hidden hands {'charges u': 16693, 'a new force': 1271, 'the 28 is off': 6979, 'fewer than two pairs Q by u': 8443} 22 s
+## copy 13 | order 1 | fields 37 {'rules': 1, 'points': 1} | different 1 | pairs Q left {0: 1} 4 s
+   miss 98 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((0, 0, 0, 0, 0), 0, 0, 0) [0.0, 0.0, 0.0] | on 37
+## copy 13 | order 2 | fields 37 {'rules': 1023, 'points': 255, 'the 28 breaks the rule': 512, 'the 28 is off': 112, 'a U(1) left': 144} | different 16 | pairs Q left {0: 4, 1: 8, 2: 4} 5 s
+   miss 98 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((0, 0, 0, 0, 0), 0, 0, 0) [0.0, 0.0, 0.0] | on 37
+   miss 98 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((0, 0, 0, 0, 0), 0, 0, 0) [0.0, 0.0, 0.0] | on 25
+   miss 98 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((0, 0, 0, 0, 0), 0, 0, 0) [0.0, 0.0, 0.0] | on 15
+## copy 13 | order 3 | fields 37 {'rules': 1093, 'the 28 breaks the rule': 729, 'the 28 is off': 198, 'a U(1) left': 92, 'points': 74} | different 74 | pairs Q left {2: 6, 1: 20, 0: 48} 6 s
+   miss 2.85 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 2, 0, 0), 4, 3, 0) [25.7, 30.4, 31.3] | on 12
+   miss 2.85 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 2, 0, 0), 4, 3, 0) [25.7, 30.4, 31.3] | on 12
+   miss 2.85 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 2, 0, 0), 4, 3, 0) [25.7, 30.4, 31.3] | on 12
+order 2
+   (1, 0, 0, 1, 0) half charges 0 light eights 0 sets 2 | least miss for any common mass (4.58, '1e+03')
+   (1, 0, 3, 0, 0) half charges 4 light eights 0 sets 6 | least miss for any common mass (7.33, '1e+03')
+   (2, 0, 4, 0, 0) half charges 4 light eights 0 sets 1 | least miss for any common mass (2.77, '3e+04')
+   (2, 0, 0, 2, 0) half charges 0 light eights 0 sets 3 | least miss for any common mass (4.39, '5e+09')
+order 3
+   (2, 0, 2, 0, 0) half charges 4 light eights 3 sets 6 | least miss for any common mass (0.92, '1e+03')
+   (1, 0, 3, 3, 0) half charges 2 light eights 6 sets 6 | least miss for any common mass (4.84, '1e+03')
+   (1, 0, 4, 0, 0) half charges 4 light eights 6 sets 2 | least miss for any common mass (8.05, '1e+03')
+   (1, 0, 0, 1, 0) half charges 0 light eights 0 sets 12 | least miss for any common mass (4.58, '1e+03')
+order 1 ((0, 0, 0, 0, 0), 0, 0, 0) 1/alpha [35.4 47.9 48.8] 6.73
+## tree 13
+copy 13 | all orders ((0, 0, 0, 0, 0), 0, 0, 0) miss 98 | orders of the pairs (10 + n: loop; 20: none up to 4) {'Q': [3, 13], 'd': [1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3], 'L': [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 13]} | x; miss, 1/alpha with the 20 left to the condensate; the same with the allowed ones at six fields [(0.3, 5.39, [32.5, 41.2, 43.3], 5.39, [32.5, 41.2, 43.3]), (0.45, 5.71, [33.3, 42.6, 44.7], 5.71, [33.3, 42.6, 44.7]), (0.6, 5.94, [33.9, 43.5, 45.7], 5.94, [33.9, 43.5, 45.7])] | on 37 hand 6: 10
+copy 13 | all orders ((2, 0, 2, 0, 0), 4, 3, 0) miss 2.85 | orders of the pairs (10 + n: loop; 20: none up to 4) {'Q': [20, 20], 'd': [1, 1, 1, 1, 1, 1, 3, 20, 20, 20, 20], 'L': [1, 1, 1, 1, 1, 1, 1, 1, 20, 20, 20, 20]} | x; miss, 1/alpha with the 20 left to the condensate; the same with the allowed ones at six fields [(0.3, 4.96, [18.9, 23.2, 28.8], 3.57, [22.9, 27.7, 30.0]), (0.45, 4.96, [19.1, 23.4, 29.0], 3.33, [23.8, 28.6, 30.5]), (0.6, 4.96, [19.3, 23.5, 29.2], 3.16, [24.5, 29.2, 30.8])] | on 12 hand 6: 3
+## redo 23, hand 0 free (complete)
+## copy 23 | hand of the 28 0.0 | neutral of hand 6, 0: 24 26 | lines 34 | dimension 7 | hand 0 free {'charges u': 18190, 'a new force': 595, 'fewer than two pairs Q by u': 8850, 'another U(1) left': 8300, 'judged': 445, '1 to 2': 11, 'above 2': 434} 46 s
+   miss 1.96 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 3, 2, 0), 2, 7, 0) | [24.5, 24.2, 28.1] m 4e+05 L 5e+13 | on 13 Counter({0: 7, 1: 6}) | u [0.08, 0.005, 0.59, -0.243, -0.14, -0.611, -0.44]
+   miss 1.96 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 3, 2, 0), 2, 7, 0) | [24.5, 24.2, 28.1] m 4e+05 L 5e+13 | on 13 Counter({0: 7, 1: 6}) | u [0.08, 0.005, 0.59, -0.243, -0.14, -0.611, -0.44]
+   miss 1.96 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 3, 2, 0), 2, 7, 0) | [24.5, 24.2, 28.1] m 4e+05 L 5e+13 | on 13 Counter({0: 7, 1: 6}) | u [0.08, 0.005, 0.59, 0.0, 0.28, -0.611, -0.44]
+   miss 1.96 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 3, 2, 0), 2, 7, 0) | [24.5, 24.2, 28.1] m 4e+05 L 5e+13 | on 13 Counter({0: 7, 1: 6}) | u [0.08, 0.005, 0.59, 0.243, -0.14, -0.611, -0.44]
+   miss 1.96 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 3, 2, 0), 2, 7, 0) | [24.5, 24.2, 28.1] m 4e+05 L 5e+13 | on 13 Counter({0: 7, 1: 6}) | u [0.08, 0.005, 0.59, 0.243, -0.14, -0.611, -0.44]
+## redo 1, hand 0 free
+## copy 1 | hand of the 28 6.0 | neutral of hand 6, 0: 19 36 | lines 34 | dimension 7 | hand 0 free {'charges u': 18067, 'a new force': 494, 'the 28 is off': 8535, 'fewer than two pairs Q by u': 9029, 'judged': 9, 'above 2': 9} 24 s
+   miss 4.47 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 5, 3, 0), 6, 6, 3) | [17.1, 25.1, 26.1] m 2e+07 L 2e+14 | on 7 Counter({0: 5, 1: 2}) | u [0.313, -0.47, -0.777, 0.0, 0.0, 0.266, -0.08]
+   miss 6.01 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 5, 3, 0), 8, 6, 3) | [14.6, 25.6, 26.6] m 4e+07 L 2e+14 | on 13 Counter({1: 8, 0: 5}) | u [0.016, -0.853, -0.325, 0.0, 0.0, 0.376, 0.159]
+   miss 6.01 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 5, 3, 0), 8, 6, 3) | [14.6, 25.6, 26.6] m 4e+07 L 2e+14 | on 7 Counter({0: 5, 1: 2}) | u [0.29, 0.802, -0.293, 0.0, 0.0, -0.295, -0.318]
+   miss 6.01 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 5, 3, 0), 8, 6, 0) | [14.6, 25.6, 26.6] m 4e+07 L 2e+14 | on 7 Counter({0: 5, 1: 2}) | u [0.419, -0.121, -0.865, 0.0, 0.0, 0.134, -0.208]
+   miss 6.01 | (Q, u, d, L, e), half charges, light eights of SO(8), pairs not reached ((2, 0, 5, 3, 0), 8, 6, 0) | [14.6, 25.6, 26.6] m 4e+07 L 2e+14 | on 7 Counter({0: 5, 1: 2}) | u [0.419, -0.121, -0.865, 0.0, 0.0, 0.134, -0.208]
+## hand 14, 1
+copy 14 | hidden hands of the scalars of hand 0 Counter({-1: 290, 1: 290}) | check of all pairs {'pairs agree': 481064} | values of -2 c / p.p [np.float64(-1.0), np.float64(1.0)] | the 28 [(400, '28 opposite', 1), (454, '28', -1)]
+   neutral scalars of hand 0 with hidden hand 1, -1: 27 27 | left vector of each with its opposite 54
+copy 1 | hidden hands of the scalars of hand 0 Counter({0: 468}) | check of all pairs {('no single hand', 2): 468, 'pairs agree': 103800} | values of -2 c / p.p [np.float64(-1.0), np.float64(1.0)] | the 28 [(5, '28 opposite', 1)]
+   neutral scalars of hand 0 with hidden hand 1, -1: 0 0 | left vector of each with its opposite 36

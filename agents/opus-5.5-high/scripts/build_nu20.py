@@ -51,7 +51,7 @@ def pictures(d, n):
     return (d[:, 6:] >= 0).all(1) & (d[:, 6:].sum(1) == 6 * n) & (np.abs(k @ E6 - d[:, :6]).max(1) < 1e-6)
 
 
-MASSES = pickle.load(open("local/loop20/masses_10_0_8_0.pkl", "rb"))
+MASSES = pickle.load(open(f"local/loop20/masses_{Z.K0}_0_8_0.pkl", "rb"))
 K, uo = B.KIND, np.array([-1, 0, 1, 0])
 H8 = np.abs(p.f @ g.H.T).max(1) < 1e-6
 at = lambda w: np.flatnonzero((p.lf == 2 * np.array(w)).all(1) & H8)

@@ -31,6 +31,7 @@ class Matter:
         import build_oneturn as T
         from build_choose import right
         from build_nolock import Place
+        T.other("E6E6E6A2A2")                                                # lattice of the list
         s = O.One(vb=[v[T.OFF[i]:T.OFF[i + 1]] for i in range(len(T.TYPES))]).spectrum()
         p = self.p = Place(s, place)
         self.P, self.box = p.f, s.out["f"][2][:, 0]

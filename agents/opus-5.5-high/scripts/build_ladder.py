@@ -58,7 +58,7 @@ class Ladder:
         from build_loop20_forces import Hol
         from build_onesix import zero
         self.s, self.p = s, p
-        self.A4 = next(x for m, x, w in s.G if m == "A4" and w == 1)
+        self.A4 = next((x for m, x, w in s.G if m == "A4" and w == 1), p.S[[0, 1, 3]])      # SU(5), or our colour and weak roots
         self.perp = np.eye(33) - np.linalg.pinv(self.A4) @ self.A4
         self.al, _ = p.neutral()
         one = np.abs(p.b[self.al] @ self.A4.T).max(1) < 1e-6
@@ -211,7 +211,7 @@ def vacuum(x, clock=60., must=1, off=()):
     from build_onesix import tenkind
     from scipy.sparse import coo_matrix
     p, al = x.p, x.al
-    col, T, m = np.array([tenkind(p, x.A4, b) for b in p.b[al]]), cubic(p, al), len(al)
+    col, T, m = np.array([tenkind(p, x.A4, b) for b in p.b[al]]) if must else None, cubic(p, al), len(al)
     F = collections.defaultdict(set)
     for t in T:
         for q in range(3):
@@ -273,14 +273,21 @@ def seesaw(LL, Y, ZZ):
 
 
 def matrices(which, x0="0.3", clock="60", fields="", nus="0"):
-    """string S WHICH: a set of fields with D = F = 0 (or FIELDS), what it leaves, and the orders of the nine masses and of the heavy pairs for every H_u with a top; nothing is fitted"""
+    """string S WHICH (or K_NUM of direct()): a set of fields with D = F = 0 (or FIELDS), what it leaves, and the orders of the nine masses and of the heavy pairs for every H_u with a top; nothing is fitted"""
     from build_loop20_forces import Hol
     from build_onesix import strings5
-    s, p = next((s, p) for n, (_a, s, p) in enumerate(strings5("10")) if n == int(which))
+    if "_" in which:
+        k, num = which.split("_")
+        M = Mother(int(k))
+        _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[int(num)]
+        s = NoSusy(M, d, *e).spectrum()
+        p = Place(s, readings(s)[three[next(i for i, q in enumerate(places(s, three)) if q[4] and not q[2])]])
+    else:
+        s, p = next((s, p) for n, (_a, s, p) in enumerate(strings5("10")) if n == int(which))
     x = Ladder(s, p)
     x.w, x.memo = np.random.default_rng(5).integers(1, 2**50, 33, dtype=np.int64), {}
     x.r = next(r for r in s.roots if (np.round(2 * p.g * r @ p.S.T).astype(int) == (0, 0, -2, 4)).all())
-    on = np.array([int(z) for z in fields.split(",")]) if fields else vacuum(x, float(clock))
+    on = np.array([int(z) for z in fields.split(",")]) if fields else vacuum(x, float(clock), must="_" not in which)
     if on is None:
         return print("   no set")
     A7 = next(r for m, r, w in s.G if m == "A7" and w == 2)
@@ -305,25 +312,27 @@ def matrices(which, x0="0.3", clock="60", fields="", nus="0"):
         for a, i in enumerate(I):
             for b, j in enumerate(J):
                 u, r = p.f[i] + p.f[j], p.fr[i] + p.fr[j]
-                if r[6:].sum() == -6:
+                if (h := -np.sign(r[6:].sum())) == fam and r[6:].sum() == -6 * h:
                     for l, c in H.items():
-                        if c < t[a, b] and (k := O.after(-(u + p.b[l]), -(r + p.br[l]), 1)) < 9:
+                        if c < t[a, b] and (k := O.after(-h * (u + p.b[l]), -h * (r + p.br[l]), 1)) < 9:
                             t[a, b] = min(t[a, b], k + c)
         return t
     F = p.F
+    secQ = s.out["f"][2][F["Q"], 2]
+    fam = 1 if (secQ == 0).sum() > (secQ == 1).sum() else -1                # hand that gives mass to the families: fields, or conjugates when they come from sector 1
     M = {"QQ": mass(F["Q"], F["~Q"]), "uu": mass(F["~u"], F["u"]), "dd": mass(F["~d"], F["d"]), "LL": mass(F["L"], F["~L"]), "ee": mass(F["~e"], F["e"]).T}
     for q, t in M.items():
         print("   pairs", q, t.shape, "orders (99: none up to 4)", dict(C(t.ravel().astype(int).tolist())))
-    tops = sorted({l for i, j, l in x.T["up"] if x.who(j) in {x.who(k) for k in F["L"]}})
-    U = [l for l in x.H["u"] if p.br[l, 6:].sum() == 6]
-    DN = [l for l in x.H["d"] if p.br[l, 6:].sum() == 6]
+    tops = sorted({l for i, j, l in x.T["up"] if "_" in which or x.who(j) in {x.who(k) for k in F["L"]}})
+    U = [l for l in x.H["u"] if p.br[l, 6:].sum() == 6 * fam]
+    DN = [l for l in x.H["d"] if p.br[l, 6:].sum() == 6 * fam]
 
     def same(a, c):
         """fields that turn H_u number A into C (charges only)"""
         return 0 if a == c else x.both(a, next(b for b in x.H["d"] if np.abs(p.b[c] + p.b[b] + x.r).max() < 1e-6), "on") or 1
     X = float(x0)
     sec = s.out["f"][2][:, 2]
-    Z = np.flatnonzero((p.lf == 0).all(1) & (np.abs(p.f @ A7.T).max(1) < 1e-6) & (sec == 0))
+    Z = np.flatnonzero((p.lf == 0).all(1) & (np.abs(p.f @ A7.T).max(1) < 1e-6) & (sec == (0 if fam == 1 else 1)))
     ZZ = mass(Z, Z) if nus == "1" else None
     for a in tops:
         hu, hd = {l: same(a, l) for l in U}, {l: x.both(a, l, "on") for l in DN}
@@ -333,12 +342,52 @@ def matrices(which, x0="0.3", clock="60", fields="", nus="0"):
         alone = ladder(M["QQ"], M["uu"], yuk(F["Q"], F["u"], {a: 0}))
         dn = ladder(M["QQ"], M["dd"], yuk(F["Q"], F["d"], hd))
         le = ladder(M["LL"], M["ee"].T, yuk(F["L"], F["e"], hd))
-        tr = [l for l in DN if x.mu(a, l, O) < 8]
+        tr = [l for l in DN if x.mu(a, l, O) < 8] if fam == 1 else []
         print("   H_u", int(a), "| mixes: H_u", dict(C(hu.values())), "H_d", dict(C(hd.values())), "| masses H_u H_d of one hand", dict(C(x.mu(a, l, O) for l in tr)), "\n      orders: heavy, then light from the heaviest: up", up, "(only this H_u)", alone, "| down", dn, "| lepton", le)
         if ZZ is not None:
             print("      light neutrinos: orders in units of (top mass)^2 / M_s", seesaw(M["LL"], yuk(F["L"], Z, hu) - up[1], ZZ))
         rel = lambda v, up=up: ["%.1e" % X**(z - up[1]) if z < 50 else "0" for z in v[1:]]
         print("      over the top with every field", x0, ": up", rel(up), "down", rel(dn), "lepton", rel(le), flush=True)
+
+
+def weak8(*ks):
+    """the strings K_NUM of direct() : sectors and right labels of the hidden eights with weak force, and the least number of fields on (D = 0) that gives them a mass"""
+    from build_loop20_forces import Hol
+    for z in ks:
+        k, num = z.split("_")
+        M = Mother(int(k))
+        _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[int(num)]
+        s = NoSusy(M, d, *e).spectrum()
+        w = next(i for i, q in enumerate(places(s, three)) if q[4] and not q[2])
+        p = Place(s, readings(s)[three[w]])
+        r = next(r for r in s.roots if (np.round(2 * p.g * r @ p.S.T).astype(int) == (0, 0, -2, 4)).all())
+        A7 = next(r for m, r, w in s.G if m == "A7" and w == 2)
+        on = p.flat()[0]
+        O, up = Hol(p.b[on], p.br[on], 4), lambda x, A7=A7: (x @ A7.T > -1e-6).all(1) & (np.abs(x @ A7.T).max(1) > 1e-6)
+        I = np.flatnonzero((np.abs(p.f @ r - 1) < 1e-6) & up(p.f))
+        J = np.flatnonzero((np.abs(p.f @ r + 1) < 1e-6) & up(-p.f))
+        print("string", z, "| (2;8) highest weights", [(int(s.out["f"][2][i, 2]), p.fr[i][6:].tolist(), np.round(p.f[i] @ A7.T).astype(int).tolist(), np.round(2 * p.g * p.f[i] @ p.S.T).astype(int).tolist()) for i in I])
+        for i in I:
+            row = []
+            for j in J:
+                u, q = p.f[i] + p.f[j], p.fr[i] + p.fr[j]
+                h = q[6:].sum()
+                row.append((O.least(-u, -q) if h == -6 else O.least(u, q) if h == 6 else "sectors") if np.abs(u @ A7.T).max() < 1e-6 else "-")
+            print("    orders with its mirrors", row, flush=True)
+        h8 = np.abs(p.f @ A7.T).max(1) > 1e-6
+        S28 = np.flatnonzero((p.lb == 0).all(1) & (np.abs(p.b @ A7.T).max(1) > 1e-6))
+        X = p.terms(np.flatnonzero(h8 & (np.abs(p.f @ r - 1) < 1e-6)), np.flatnonzero(h8 & (np.abs(p.f @ r + 1) < 1e-6)), S28)
+        lab = C(tuple(np.round(p.b[i] @ A7.T).astype(int).tolist()) for i in S28 if (p.b[i] @ A7.T > -1e-6).all())
+        far = C()
+        for i in np.flatnonzero(h8 & (np.abs(p.f @ r - 1) < 1e-6)):
+            for j in np.flatnonzero(h8 & (np.abs(p.f @ r + 1) < 1e-6)):
+                for l in S28:
+                    for c in {-np.sign((p.fr[i] + p.fr[j])[6:].sum())}:     # the hand of the fields on, as in matrices()
+                        u, q = c * (p.f[i] + p.f[j]) + p.b[l], c * (p.fr[i] + p.fr[j]) + p.br[l]
+                        if np.abs(u @ A7.T).max() < 1e-6 and q[6:].sum() == 0:
+                            far[tuple(p.fr[i].tolist()) == tuple(p.fr[j].tolist()) and "same right label" or "different", O.after(-u, -q, 1)] += 1
+        print("    with more neutral fields: orders (9: none up to 4)", dict(far))
+        print("    neutral scalars with SU(8):", len(S28), "highest weights", dict(lab), "| first-order masses (2;8)(2;8) S:", len(X), "different eights", len({i for i, _, _ in X}), "of", int((h8 & (np.abs(p.f @ r - 1) < 1e-6)).sum()), flush=True)
 
 
 if __name__ == "__main__":

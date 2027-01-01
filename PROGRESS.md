@@ -4,6 +4,127 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 1 de enero de 2027 (segunda entrada) · Un punto de la cuerda 9:0 junta las fuerzas y da neutrinos ligeros; fallan las masas de los quarks
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Ayer elegíamos qué campos de D20 están encendidos mirando una sola condición. Hay dos, y *con la segunda cae el mejor punto de D20*. Su gemela, la cuerda 9:0, sí las cumple. **Desde hoy 9:0 es la base.**
+
+> **Lo mejor de hoy.** En 9:0 hay un punto, **N30**, con 30 campos encendidos. Con x = 0,8 las fuerzas fallan solo por 0,02 a 0,10 y los dos neutrinos mayores salen en 0,02 a 0,07 eV y 0,002 a 0,006 eV. *Fallan el charm, el bottom y el tau, y un campo con color puede romperlo todo.*
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido y ningún vacío está resuelto.** El fallo de las fuerzas se mide en 1/α, y el límite es 0,5.
+
+### Lo nuevo
+
+**1. Dos condiciones, D y F** (R18330 a R18332).
+
+Encender un campo cuesta energía salvo que se cumplan dos cosas:
+
+1. *D = 0:* las cargas de los campos encendidos se compensan.
+2. *F = 0:* si tres campos chocan entre sí, encender dos ya cuesta. Hay que evitarlo, o que los costes se cancelen.
+
+La segunda no la había mirado nadie en estas dos cuerdas. Hemos escrito la energía de sus 318 campos con los signos exactos (*por código*). Resultado:
+
+| Cuerda y punto | Campos | Parte con D = F = 0 | Fallo de las fuerzas, x = 0,3 / 0,6 |
+|---|---:|---:|---:|
+| D20, el mejor de ayer | 42 o 35 | 25 | 2,9 / 2,6 |
+| D20, otro | 31 | 23 | 1,0 / 0,9 |
+| **9:0** | 45 | **35** | **0,20 / 0,10** |
+
+x es el tamaño de los campos, medido con la escala de la cuerda.
+
+El de 35 campos dura poco: su neutrino mayor pesa más de 90 000 eV. *Queda apartado.* Lo que hacía falta era elegir también por el neutrino.
+
+**2. ¿Se quedan encendidos solos? No** (R18333 y R18334).
+
+La regla es sencilla. D y F solo empujan hacia dentro. Para que los campos sigan encendidos, algo tiene que empujar hacia fuera: *la media de su masa al cuadrado debe ser negativa*. Con la primera corrección cuántica sale
+
+- en D20: +0,031
+- en 9:0: +0,008
+
+Las dos son positivas, así que los campos se apagan. En 9:0 falta cuatro veces menos, y en su mejor dirección solo +0,0012. Por eso x sigue siendo un número elegido.
+
+Si se dejan libres los campos neutros, D20 cae a un sitio donde tres campos con color tienen masa al cuadrado negativa. *Ahí se rompe el color.* En 9:0 queda uno dudoso, que puede tener pareja.
+
+**3. El charm, explicado con cargas** (R18310 a R18313).
+
+Los campos encendidos dejan una carga que vale 0, 1 o 2, y cada choque tiene que sumar un múltiplo de tres.
+
+1. El quark up usa el Higgs y el down usa su conjugado, de carga contraria. Para servir a los dos, **el Higgs tiene que llevar 0**.
+2. Entonces las familias derechas llevan la carga opuesta a las izquierdas. Si además la anomalía se anula, la suma de las tres familias es múltiplo de tres.
+3. En ese caso los quarks nuevos sin pareja son **0, 3, 6…**
+
+En el punto de 42 campos, el Higgs del top no cumplía el primer paso. *El charm fallaba por su carga, no por mala suerte.* Y sin quarks nuevos ligeros las fuerzas fallan siempre, por 4,5 o más.
+
+*Un aviso:* la condición de las familias la cumplen 4279 de 29 524 reglas en D20, y con cargas al azar serían 4442. Por sí sola no es ninguna señal.
+
+**4. Los neutrinos** (R18226 a R18229, R18280).
+
+El neutrino derecho del top necesita una pareja oculta. Si la pareja ya pesa por su cuenta, el neutrino que vemos sale muy pesado. Si una carga le prohíbe pesar sola, sale ligero. Hacen falta 0,05 eV para el mayor.
+
+| Punto | Fallo de las fuerzas | Neutrino mayor |
+|---|---:|---:|
+| D20, 35 campos | 0,02 a 0,36 | más de 600 000 eV |
+| D20, los 241 tipos de la lista vieja | menos de 0,6 | ninguno por debajo de 1000 eV |
+| D20, el punto nuevo P28 | 0,50 a 0,60 | 20 a 30 eV |
+| 9:0, 28 campos, F sin mirar | 0,77 a 1,0 | 0,06 a 30 eV |
+| 9:0, los 35 campos limpios | 0,03 a 0,32 | más de 90 000 eV |
+| **9:0, N30** | **0,02 a 0,10** | **0,02 a 0,07 eV** |
+
+**5. Cómo se ha encontrado N30** (R18281 a R18289).
+
+*La cuenta que lo permite.* Llamemos v a la escala donde se rompe la fuerza derecha, medida en unidades de la cuerda:
+
+1. El neutrino derecho se une a su pareja con una fuerza proporcional a v.
+2. La pareja, si una carga la protege, solo pesa v².
+3. El neutrino ligero queda como v² ÷ (v · v). **La v desaparece**, y con ella la necesidad de ajustarla.
+
+Tienen que sobrar parejas para las tres familias. Con esa regla se filtra antes de calcular:
+
+| Condición, en orden | Quedan |
+|---|---:|
+| nueve masas permitidas | 89 |
+| pareja para el top | 55 |
+| pareja para las tres familias | 33 |
+| los tres d ligeros son los buenos | **6** |
+
+Los 6 son un mismo conjunto en tres copias. En él sobran **nueve parejas, tres por familia**. *Por azar esperaríamos unos 7: no es ninguna señal, pero la solución existe.* La regla acierta en 14 de 18 puntos ya calculados; es necesaria y no basta.
+
+*Lo que N30 cumple, con x = 0,8:* D = 0 y F = 0, solo nuestras fuerzas y SU(8), las fuerzas juntas si S está encendido, los dos neutrinos del tamaño debido (hacen falta 0,05 y 0,009 eV) y un protón que vive 10³⁷ años o más (*estimación*).
+
+*Lo que falla.* Las nueve masas existen, con la escalera mal. Con x de 0,6 a 0,8:
+
+- el charm sale de 50 a 170 veces pesado;
+- el bottom, de 7 a 35 veces ligero, y el tau parecido;
+- la mezcla del top con el bottom vale 0,7 y debería ser casi 1.
+
+*Lo que puede matarlo.* Un campo con color, el número 99, tiene masa al cuadrado −0,019 y ninguna pareja. Si nada lo empuja, rompe el color. Tampoco N30 se sostiene solo: su media es +0,015.
+
+**6. P28, un punto de D20 con casi todo a la vez** (R18314 a R18319).
+
+- *Pasa:* D = 0 y F = 0, solo nuestras fuerzas y SU(8), un top que va con su bottom, y el protón a salvo por el camino calculado (*estimación*).
+- *En el límite:* las fuerzas, 0,50 o 0,60.
+- *Falla:* el strange y el down salen de 250 a 1600 veces ligeros. El quark ligero resulta ser el primo nuevo, que apenas toca el Higgs. El neutrino sobra por unas 400 veces. Tampoco se sostiene solo.
+
+En la otra hermana, 11:0, las fuerzas dan 0,06 a 0,10 si no se cuentan las masas de sus escalares, y 0,51 a 0,72 con las de sus gemelas. *Hasta calcularlas no se puede presumir del 0,06.*
+
+**7. Las hermanas, en breve** (R18350 a R18354).
+
+De 444 cuerdas limpias con tres familias quedan 8 contenidos que tienen lo bueno de D20. La más prometedora, 19:5, no arrastra escalares de sobra, pero sus fuerzas fallan por 3,3. Los dos campos que rompen la fuerza derecha son gemelos, con las mismas cargas, y eso deja quarks sin masa o nada a energías intermedias. *Regla para la próxima cuerda: dos campos que rompan, con cargas distintas.*
+
+### Correcciones del día
+
+- **La S de D20.** Publicamos que nace con el paso, sin mano a la vista. Falso: es un campo corriente, con mano +1. La condición D = 0 estaba bien hecha.
+- **Los puntos de D20 con 42, 35 y 31 campos, y el de 9:0 con 30,** no son vacíos.
+- **El neutrino de 0,05 eV** del final de SU(8) queda retirado (R18224), y su fallo 0,54 pasa a 0,87.
+- **«Ninguno por debajo de 1000 eV»** vale para la lista vieja. P28 está fuera de ella.
+
+**Comprobaciones, aparte.** La energía no cambia al girar los campos con las fuerzas de la cuerda, y las cuatro sumas de cargas coinciden en las tres cuerdas.
+
+**Elegido y reproducido.** Elegidos: la cuerda, qué campos se encienden, x, el tamaño de S y el Higgs ligero. Reproducido: ningún número medido. Las fuerzas juntas y el tamaño de los neutrinos salen *con x elegido*.
+
+**Cómo quedan.** N30 de 9:0, *candidato y base*. P28 y 11:0, *abiertos*. D20 con 23 campos y el punto N32 de 9:0, *en reserva*. D20 con 42, 9:0 con 35, y las cuerdas 19:5, 19:6, 10:19 y 9:18, *apartados*.
+
+**Qué viene.** Primero, la masa del campo 99 con los 30 de N30 encendidos: decide si el punto vive. Después, las nueve masas con el valor verdadero de cada campo, que cambia hasta 7 veces de uno a otro. En marcha, sin conclusiones: `build-phi4` (el término siguiente de la energía en 9:0) y `build-onesix` (un solo paso de orden seis).
+
 ## 1 de enero de 2027 (primera entrada) · Una media vuelta que hace cuatro trabajos: D20, una cuerda sin supercompañeras, con su primera corrección cuántica ya calculada
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Tenemos una cuerda sin supercompañeras en la que las tres fuerzas se juntan. La llamamos **D20**. *En el punto donde cierran las fuerzas falta la masa del quark charm.* Es una candidata para las fuerzas, no todavía para el resto.
@@ -58,7 +179,7 @@ El punto viejo de 48 campos queda entre 0,7 y 0,8. La cuerda hermana 9:0, con 30
 
 Los artículos no se ponen de acuerdo sobre el final de SU(8), y uno de los finales posibles deja partículas cargadas ligeras que se habrían visto. La cuerda trae una salida: un campo neutro, S. Si se enciende, SU(8) baja a una fuerza menor, Sp(8), toda su materia pesa y las medias cargas siguen atadas.
 
-*Encender S, y su tamaño, lo elegimos nosotros.* El lazo no lo enciende. El neutrino mayor puede caer cerca de 0,05 eV, pero el segundo sale unas diez mil veces ligero. Esas cuentas llevan la regla vieja de las masas: sin S, las fuerzas de ese punto fallan por 0,73 o 0,76, no por 0,54. Con S están por rehacer. Además S nace con el paso, sin mano a la vista: falta comprobar que su signo oculto permita encenderlo.
+*Encender S, y su tamaño, lo elegimos nosotros.* El lazo no lo enciende. El neutrino mayor puede caer cerca de 0,05 eV, pero el segundo sale unas diez mil veces ligero. Esas cuentas llevan la regla vieja de las masas: sin S, las fuerzas de ese punto fallan por 0,73 o 0,76, no por 0,54. Con S están por rehacer. *Corregido el 1 de enero (segunda entrada): aquí poníamos que S nace con el paso y sin mano a la vista. Es falso. Es un campo corriente, con mano +1, y encenderlo no pide nada más.*
 
 **6. Otras tres piezas, en breve.**
 

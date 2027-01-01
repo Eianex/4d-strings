@@ -144,7 +144,9 @@ R18306 a R18309 quedan libres.
 
 ## 9. Siguiente paso exacto
 
-*Pasar la mano oculta a D20.* Su 28 también nace sin mano y build-end8 lo encendió con una condición de D que no conocía ese signo. Con `build_copy23_flat.py hand` sobre la red de D20: si el 28 y los que lo compensan tienen el signo bueno, el punto de 31 campos queda más firme; si no, hay que rehacerlo.
+*Corregido el 1 de enero de 2027.* Aquí ponía que el 28 de D20 también nace sin mano. **Es falso.** Lo escribí sin comprobarlo. build-nu20 (R18238) ha mirado esa cuerda: su 28 es un escalar sin girar por la división, con mano visible +1. La condición D = 0 de build-end8 no cambia por esto.
+
+La mano oculta sirve solo para cuerdas con escalares encendidos del sector de la división, como (8,5,4). El siguiente paso es build-sister: una cuerda elegida por lo que le falta a D20.
 
 ## Cómo repetirlo
 

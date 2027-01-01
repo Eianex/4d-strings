@@ -1,6 +1,150 @@
 # Divulgación: Opus
 
-## Lo último (1 de enero, primera entrada): una sola media vuelta hace cuatro trabajos, y el Higgs sale con el signo bueno
+## Lo último (1 de enero, segunda entrada): un punto donde las fuerzas se juntan y los neutrinos salen ligeros
+
+**En una frase.** En una cuerda gemela de D20, la 9:0, hemos encontrado un punto donde las tres fuerzas casi se juntan y los neutrinos pesan tan poco como deben. *Todavía falla la escalera de masas de los quarks, y ningún número medido sale reproducido.*
+
+### 1. Qué es encender un campo
+
+Un campo es algo que tiene un valor en cada punto del espacio, como la temperatura de una habitación. Casi todos valen cero en el vacío. El Higgs no: está **encendido**, y por eso las partículas que lo tocan pesan.
+
+D20 y 9:0 son cuerdas sin *supercompañeras*, las parejas que la supersimetría añade a cada partícula. Cada una tiene 318 campos parecidos al Higgs. Elegir cuáles se encienden es elegir qué partículas pesan y qué fuerzas quedan.
+
+Pero un vacío de verdad está en el fondo del cuenco. *Si encender un campo cuesta energía, el campo se apaga.*
+
+### 2. Las dos condiciones
+
+**Paso 1: las cargas se compensan.** Si enciendes un campo de carga +1, enciende también uno de −1:
+
+> (+1) + (−1) = 0
+
+Los físicos la llaman D = 0. Esa ya la mirábamos.
+
+**Paso 2: los tríos no se encienden a medias ni enteros.** Hay tríos de campos que chocan entre sí. Llamémoslos a, b y c. Su coste es, más o menos,
+
+> (a × b)² + (b × c)² + (c × a)²
+
+Con a = 1, b = 0 y c = 0 sale 0: gratis. Con a = 1, b = 1 y c = 0 sale 1: ya cuesta. Con los tres encendidos sale 3. Es la condición F = 0. A veces dos tríos se cancelan entre sí, y también vale.
+
+*Esta segunda no la habíamos mirado.* En el mejor punto de D20 hay 11 tríos con los tres encendidos, así que no es un vacío. Al quitar lo que sobra, las fuerzas dejan de juntarse.
+
+¿Cómo se mide eso? La intensidad de una fuerza se da con 1/α, y muy arriba las tres deberían valer casi lo mismo. El *fallo* es la mitad de la distancia entre la mayor y la menor. Queremos menos de 0,5.
+
+| Cuerda | Antes | Con las dos condiciones |
+|---|---:|---:|
+| D20 | 0,10 | 2,6 |
+| su gemela 9:0, el primero limpio, con 35 campos | 0,05 | **0,10** |
+
+Son los mejores casos, con campos de tamaño 0,6 en unidades de la cuerda. *Calculado por ordenador, a la primera aproximación.*
+
+### 3. ¿Se queda la bola arriba?
+
+Que encender salga gratis no basta: algo tiene que empujar. Ese empuje es la masa al cuadrado, m², que dan las partículas que aparecen y desaparecen en el vacío.
+
+> m² negativo: el campo se enciende solo
+> m² positivo: el campo se apaga
+
+Con muchos campos hay una regla corta: **la media tiene que ser negativa**. Sale
+
+> D20: +0,031
+> 9:0: +0,008
+
+Positivas las dos. *Los campos se apagan, y el tamaño que usamos lo seguimos eligiendo nosotros.* A 9:0 le falta cuatro veces menos, porque 0,031 ÷ 0,008 ≈ 4.
+
+D20 tiene además un problema propio. Si dejas rodar sus campos neutros, tres campos con color acaban con m² negativo. Se encenderían y romperían la fuerza que sujeta los protones.
+
+### 4. Por qué fallaba el charm
+
+El charm es el hermano mediano del top, y en D20 salía un millón de veces ligero. Ahora sabemos por qué.
+
+Los campos encendidos dejan a cada partícula un número: 0, 1 o 2. Un choque solo vale si la suma es múltiplo de tres.
+
+**Paso 1.** El quark up choca con el Higgs. El down choca con su imagen, que lleva el número contrario. Si el Higgs lleva 1, la imagen lleva −1, que en este reloj de tres horas es 2:
+
+> 1 ≠ 2, así que lo que le sirve a uno no le sirve al otro
+> 0 = −0, y entonces sirve a los dos
+
+**El Higgs tiene que llevar 0.** En aquel punto, el que daba masa al top no lo llevaba.
+
+**Paso 2.** Una regla de consistencia, la de las *anomalías*, obliga a que las cargas de todas las fuerzas cuadren. Cuando esa suma común es cero, los quarks nuevos sin pareja van de tres en tres:
+
+> 0, 0 + 3 = 3, 3 + 3 = 6…
+
+*¿Es una señal de que vamos bien?* No todavía. De 29 524 reglas posibles, 4279 cumplen la condición de las familias en D20. Con números al azar la cumplen 4442. Casi igual.
+
+### 5. El neutrino y su pareja
+
+Los neutrinos pesan poquísimo. El mayor debería rondar 0,05 eV, una diez millonésima de lo que pesa un electrón. La explicación más conocida es un balancín: cada neutrino tiene un compañero *derecho*, muy pesado, y
+
+> masa ligera = (masa parecida a la del top)² ÷ masa del derecho
+
+Cuanto más pesa uno, más ligero es el otro. Con 120 GeV arriba hace falta un derecho de 3 · 10¹⁴ GeV.
+
+En nuestras cuerdas el derecho necesita unirse a otra partícula neutra, su pareja. Hay dos casos:
+
+1. *La pareja ya pesa mucho sola.* Entonces apenas le deja masa al derecho, y el neutrino sale muy pesado.
+2. *Una carga le prohíbe pesar sola.* Entonces se unen del todo, y el neutrino sale ligero.
+
+| Punto | Caso | Neutrino mayor |
+|---|---|---:|
+| D20, 35 campos | 1 | más de 600 000 eV |
+| 9:0, 28 campos | 2 | de 0,06 a 30 eV |
+| 9:0, los 35 del apartado 2 | 1 | más de 90 000 eV |
+
+El de 28 campos parece el bueno, pero sus fuerzas fallan por 0,77 o más. *Las fuerzas pedían un punto y los neutrinos otro.* Así que empezamos al revés: primero la pareja protegida, después lo demás.
+
+### 6. El punto N30
+
+¿Por qué es tan buena una pareja protegida? Llamemos v a la escala donde se rompe una fuerza que hoy no vemos, medida en unidades de la cuerda. Es un número pequeño.
+
+> unión del derecho con su pareja: v
+> masa propia de la pareja: v × v
+> neutrino ligero: (v × v) ÷ (v × v) = 1
+
+La v se cancela. Da igual que valga 0,001 o 0,00001: el neutrino sale del mismo tamaño. *No hay que ajustarla.*
+
+Con esa idea hemos filtrado los juegos de campos de 9:0 que ya teníamos:
+
+> 89 → 55 → 33 → 6
+
+Los 6 son el mismo, repetido. Al quitarle los campos que costaban energía quedan 30, y por eso lo llamamos N30. ¿Es una señal? No: al azar esperaríamos unos 7. Pero la solución está ahí.
+
+| | N30 | Hace falta |
+|---|---:|---:|
+| fallo de las fuerzas | 0,02 a 0,10 | menos de 0,5 |
+| neutrino mayor | 0,02 a 0,07 eV | 0,05 eV |
+| segundo neutrino | 0,002 a 0,006 eV | 0,009 eV |
+| vida del protón (*estimación*) | 10³⁷ años o más | más de 6 · 10³³ años |
+
+El tamaño de los campos, 0,8, lo elegimos nosotros. Los neutrinos no los ajustó nadie después.
+
+**Lo que falla.** Los nueve quarks y leptones cargados pesan, pero con los peldaños mal puestos. El charm sale de 50 a 170 veces pesado. El bottom, de 7 a 35 veces ligero. Y el tau acompaña al bottom.
+
+**Lo que puede tumbarlo.** Un campo con color tiene m² negativo, −0,019. Por la regla del apartado 3, querría encenderse solo y rompería la fuerza que sujeta los protones. *Falta calcular su masa con los otros 30 encendidos.* Ese número decide.
+
+### 7. P28, lo mejor que queda en D20
+
+D20 no está cerrada. Filtrando por cargas ha salido un punto con 28 campos, P28, que cumple las dos condiciones.
+
+- *Lo que pasa:* un solo quark muy pesado, emparejado con su bottom como en la naturaleza. Y el protón dura de sobra por el camino que hemos calculado.
+- *Lo que está justo:* las fuerzas, con un fallo de 0,50.
+- *Lo que falla:* el strange y el down salen entre 250 y 1600 veces demasiado ligeros, y el neutrino mayor pesa de 20 a 30 eV.
+
+¿Por qué el strange y el down? En la cuerda hay quarks nuevos, primos del down, con la misma carga y el mismo color. En P28 se cambian los papeles: el que queda ligero es el primo, que casi no toca el Higgs.
+
+### 8. ¿Y otras cuerdas?
+
+Partimos de 444 cuerdas con tres familias y quedan 8 tipos con las virtudes de D20. Una, la 19:5, parecía más limpia. No cierra: los dos campos que deben romper una fuerza de más son gemelos, con las mismas cargas.
+
+> carga de uno − carga del otro = 0
+
+Lo que una carga protege sigue protegido, y hay quarks que no pesan nunca. *Pista para la siguiente: los dos tienen que ser distintos.*
+
+Ahora toca N30: el campo con color, y las nueve masas con el tamaño verdadero de cada campo en lugar de uno común. También calculamos el siguiente término de la energía, por si los campos se quedan encendidos solos.
+
+Todo es de un solo autor por resultado, sin que nadie más lo haya revisado.
+
+## 1 de enero (primera entrada): una sola media vuelta hace cuatro trabajos, y el Higgs sale con el signo bueno
 
 **En una frase.** Tenemos una cuerda sin supercompañeras, con tres familias, en la que las tres fuerzas casi coinciden; su primera corrección cuántica empuja en la dirección que rompe la fuerza débil. *Todavía no da el quark charm, su vacío no está quieto y ningún número medido sale de ella.* La llamamos D20.
 
@@ -82,7 +226,7 @@ Así siguen atadas, y todo lo peligroso gana masa. *Pero encender S lo decidimos
 ### 6. Qué nos llevamos
 
 - El mismo truco funciona en otra cuerda, la (8, 5, 4): también da tres familias y ningún taquión. Pero sus fuerzas fallan por 5,1 y el límite era 1. Habíamos calculado 1,28, y era un error: contamos como pesadas unas partículas que una regla exacta deja ligeras. **Queda apartada.**
-- De ahí nos llevamos una pista. Encender un campo cuesta energía según su signo, +1 o −1, y los campos nuevos no lo llevaban a la vista. Lo llevan escondido, y ya sabemos leerlo en esa cuerda. *Falta leerlo en D20, en la llave S.*
+- De ahí nos llevamos una pista. Encender un campo cuesta energía según su signo, +1 o −1, y los campos nuevos no lo llevaban a la vista. Lo llevan escondido, y ya sabemos leerlo en esa cuerda. *Corregido el 1 de enero (segunda entrada): decíamos que faltaba leerlo en la llave S de D20. No hace falta: S es un campo corriente, con su signo +1 a la vista.*
 - El plano de ayer pedía cinco familias menos dos contrarias. Hemos encontrado cuerdas que lo cumplen, y sus fuerzas no se juntan. Queda en reserva.
 
 Ahora buscamos un punto de D20 donde las fuerzas y las tres familias salgan a la vez. Y falta la pregunta más seria: *qué enciende los campos, y si el color sobrevive.*

@@ -10,6 +10,8 @@ table K:NUM ...     : every ordinary scalar multiplet that feels our forces, or 
 fields K:NUM ...    : multiplets of the scalars, ordinary and of the division, by forces
 close K:NUM,K:NUM   : who turns on first, closed
 chain K:NUM ...     : what the neutral fields with D = 0 leave of the force that holds colour
+state K:NUM ...     : families, extra pairs, right-handed force, heavy quarks per Higgs
+exact K:NUM         : exact masses beside the rule; "close K:NUMe" uses them
 file FIRST STEP SEC : all the strings on file with the lock: the worst coloured, weak and electric scalar, by pieces; to local/safe/
 """
 import collections
@@ -128,14 +130,40 @@ def table(*names):
             print("   ", v, *k[:4], "|", *k[4:8], "|", k[8], flush=True)
 
 
-def close(names, limit="20", kinds="neutral,ours"):
-    """who turns on first, closed by an integer program (that of build_thirteen.py close, without the numeric potential): shares u >= 0, sum 1, all charges zero, no two fields of a product of three or joined by a root; "ours": at least a fifth with colour, weak or electric charge"""
+def masses(nm):
+    """exact one-loop masses, written by build_loop20.py masses K NUM"""
+    return pickle.load(open("local/loop20/masses_{}_{}_8_0.pkl".format(*nm.split(":")), "rb"))
+
+
+def exact(*names):
+    """exact masses beside the rule, units of the rule"""
     from build_choose import Rule
+    for nm in names:
+        s, p = string(nm)
+        Q, S, H, d = Rule(s), np.array(p.S), np.vstack([r for _, r, w in s.G if w == 2]), []
+        for z in masses(nm):
+            i, v = z["i"], z["members"]
+            L = np.round(2 * Q.p[v] @ S.T).astype(int)
+            L[:, 2] = L[:, 2] * (~L[:, [0, 1, 3]].any(1))
+            what = "no charge of ours" if not L.any() else "holds a neutral one" if (L == 0).all(1).any() else "ours only"
+            d.append((round(z["m2"] * 48 * np.pi**2, 2), round(Q.mass(i)[0] * 48 * np.pi**2, 2), "ordinary" if Q.hand[i] else "division", what, "*" if np.abs(Q.p[v] @ H.T).max() > 1e-6 else "", feels(s, Q.p[v]), len(v)))
+        e = np.array([(x[0], x[1]) for x in d])
+        print(nm, "multiplets", len(d), "| exact - rule: mean", round(float((e[:, 0] - e[:, 1]).mean()), 2), "spread", round(float((e[:, 0] - e[:, 1]).std()), 2), "largest", round(float(np.abs(e[:, 0] - e[:, 1]).max()), 2))
+        for x in sorted(d):
+            print("   ", *x)
+
+
+def close(names, limit="20", kinds="neutral,ours"):
+    """who turns on first, closed by an integer program (that of build_thirteen.py close, without the numeric potential): shares u >= 0, sum 1, all charges zero, no two fields of a product of three or joined by a root; "ours": at least a fifth with colour, weak or electric charge; "break": neutral fields only, at least a fifth that feel the force that holds colour; "whole": neutral, and every root of that force outside colour feels at least 1/50 of the share; "locked": the same without fields of the SU(8)"""
+    from build_choose import Rule
+    from build_noexo_string import where as where_
+    from nosusy_z3_class import algebra
     from scipy.optimize import Bounds, LinearConstraint, milp
     from scipy.sparse import csr_matrix, eye, hstack
     from scipy.sparse.csgraph import connected_components
     out = {}
-    for nm in names.split(","):
+    for full in names.split(","):
+        nm = full.rstrip("e")
         s, p = string(nm)
         Q, S = Rule(s), np.array(p.S)
         o = np.flatnonzero(Q.hand == 6)
@@ -143,8 +171,14 @@ def close(names, limit="20", kinds="neutral,ours"):
         for i in o:
             if comp[i] not in m:
                 m[comp[i]] = Q.mass(i)[0] * 48 * np.pi**2
+        if full != nm:
+            m |= {comp[j]: z["m2"] * 48 * np.pi**2 for z in masses(nm) for j in (*z["members"], *z["conj"])}
         mu, n = np.array([m[comp[i]] for i in o]), len(o)
         H = np.vstack([r for _, r, w in s.G if w == 2])
+        hold = next(r for _, r, _ in s.G if (np.abs(S[:2] @ r.T) > 1e-6).any())
+        brk = np.abs(Q.p[o] @ hold.T).max(1) > 1e-6
+        al = s.roots[np.abs(s.roots - s.roots @ np.linalg.pinv(hold) @ hold).max(1) < 1e-6]
+        al = al[np.abs(al - al @ np.linalg.pinv(S[:2]) @ S[:2]).max(1) > 1e-6]
         ours, hid = np.round(2 * Q.p[o] @ S.T).astype(int).any(1), np.abs(Q.p[o] @ H.T).max(1) > 1e-6
         I, J = np.nonzero(np.triu((Q.N[np.ix_(o, o)] > 0) | Q.root[np.ix_(o, o)], 1))
         q = np.arange(len(I))
@@ -155,15 +189,19 @@ def close(names, limit="20", kinds="neutral,ours"):
         line = [f"single least {single}"]
         for w in kinds.split(","):
             up = np.ones(2 * n)
-            if w == "neutral":
+            if w != "ours":
                 up[:n][ours] = 0
             con = [LinearConstraint(hstack([csr_matrix(P), csr_matrix(P.shape)]), 0, 0), LinearConstraint(np.r_[np.ones(n), np.zeros(n)][None], 1, 1), LinearConstraint(hstack([eye(n), -eye(n)]), -np.inf, 0), LinearConstraint(hstack([csr_matrix(E.shape), E]), -np.inf, 1)]
-            if w == "ours":
-                con.append(LinearConstraint(np.r_[ours.astype(float), np.zeros(n)][None], .2, np.inf))
+            if w == "locked":
+                up[:n][hid] = 0
+            if w in ("whole", "locked"):
+                con.append(LinearConstraint(np.hstack([(np.abs(al @ Q.p[o].T) > 1e-6).astype(float), np.zeros((len(al), n))]), .02, np.inf))
+            elif w != "neutral":
+                con.append(LinearConstraint(np.r_[(ours if w == "ours" else brk & ~ours).astype(float), np.zeros(n)][None], .2, np.inf))
             r = milp(np.r_[mu, np.zeros(n)], constraints=con, integrality=np.r_[np.zeros(n), np.ones(n)], bounds=Bounds(0, up), options=dict(time_limit=float(limit)))
-            line.append(f"{w} none (status {r.status}: 2 none exists, 1 clock)" if r.x is None else f"{w} {r.fun:.2f}" + (f" (bound {r.mip_dual_bound:.2f})" if r.fun - r.mip_dual_bound > .01 else "") + f" {[(round(float(mu[i]), 1), round(float(r.x[i]), 2), 'ours' if ours[i] else 'SU(8)' if hid[i] else 'neutral') for i in np.flatnonzero(r.x[:n] > 1e-6)]}")
+            line.append(f"{w} none (status {r.status}: 2 none exists, 1 clock)" if r.x is None else f"{w} {r.fun:.2f}" + (f" (bound {r.mip_dual_bound:.2f})" if r.fun - r.mip_dual_bound > .01 else "") + f" {[(round(float(mu[i]), 1), round(float(r.x[i]), 2), 'ours' if ours[i] else 'SU(8)' if hid[i] else 'breaks' if brk[i] else 'neutral') for i in np.flatnonzero(r.x[:n] > 1e-6)]}" + ("" if w == "ours" else " leaves " + "+".join(sorted(f"{g[0]}@{where_(g[1])}" for g in algebra(s.roots[np.abs(s.roots @ Q.p[o][r.x[:n] > 1e-6].T).max(1) < 1e-6]))) + f" and {22 - int(np.linalg.matrix_rank(Q.p[o][r.x[:n] > 1e-6], tol=1e-6))} charges in all"))
         out[nm] = line
-        print(nm, *line, sep=" | ", flush=True)
+        print(full, *line, sep=" | ", flush=True)
     return out
 
 
@@ -187,6 +225,26 @@ def chain(*names):
         x = P[r.x[m:] > .5] if m else P
         k, x = len(x), x if len(x) else np.zeros((1, 33))
         print(nm, f"colour in {len(al)} roots", f"neutral fields that feel it {int((zero & brk & (Q.hand == 6)).sum())} ordinary, {int((zero & brk & (Q.hand == 0)).sum())} division, least {least}", f"{k} of {m} can be on with D = 0", f"colour force left {len(al[np.abs(al @ x.T).max(1) < 1e-6])} roots", f"our block {'+'.join(sorted(g[0] for g in algebra(block[np.abs(block @ x.T).max(1) < 1e-6])))}", sep=" | ", flush=True)
+
+
+def state(*names):
+    """net families by half of the division, extra pairs and the rank that neutral ordinary fields give them at first order, right-handed force, products Q u H_u and heavy up quarks for each Higgs"""
+    from build_noright import RIGHT
+    for nm in names:
+        s, p = string(nm)
+        sec, H = s.out["f"][2][:, 2], np.vstack([r for _, r, w in s.G if w == 2])
+        net = {q: tuple(int((sec[p.F[q]] == z).sum() - (sec[p.F["~" + q]] == z).sum()) for z in (0, 1)) for q in "QudLe"}
+        N = np.flatnonzero((p.lb == 0).all(1) & (np.abs(p.b @ H.T).max(1) < 1e-6) & (p.br[:, 6:].sum(1) != 0))
+        pair = {}
+        for q in "QudLe":
+            A, B = [[int(i) for i in v if np.abs(p.f[i] @ H.T).max() < 1e-6] for v in (p.F[q], p.F["~" + q])]
+            m = np.zeros((len(A), len(B)))
+            for k, (i, j, _) in enumerate(p.terms(A, B, N)):
+                m[A.index(i), B.index(j)] += np.sqrt(2 + k)
+            pair[q] = f"{len(A)}-{len(B)}, rank {np.linalg.matrix_rank(m) if m.size else 0}"
+        n, rank, _ = p.tops()
+        right = [f"{g}@{w}" for g, r, w in s.G if any((np.round(2 * np.array(x) @ np.array(p.S).T).astype(int) == w_).all() for x in s.roots[np.abs(s.roots - s.roots @ np.linalg.pinv(r) @ r).max(1) < 1e-6] for w_ in RIGHT)]
+        print(nm, f"net by half {net}", f"extra pairs {pair}", f"right-handed force {right or 'none'}", f"Q u H {n}, Higgs fields {len(p.B['H_u'])}, heavy up quarks per Higgs {rank}", sep=" | ", flush=True)
 
 
 def onfile():
@@ -219,4 +277,4 @@ def file(first="0", step="1", seconds="100"):
 
 
 if __name__ == "__main__":
-    {"fields": fields, "table": table, "file": file, "close": close, "chain": chain}[sys.argv[1]](*sys.argv[2:])
+    {"fields": fields, "table": table, "file": file, "close": close, "chain": chain, "state": state, "exact": exact}[sys.argv[1]](*sys.argv[2:])

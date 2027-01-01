@@ -944,9 +944,15 @@
 ~trassumados|traspuente|por qué hace falta
 ~tras2137|d20|el paso le quita las supercompañeras
 ~tras854|tras854sin|el mismo paso
-~trasmanooculta|d20sp8|falta leer el signo de S
 ~trasnueve31|tras5menos2|la misma cuerda de partida
 ~trassumatrip|tras2137|explica los dobletes de más
 ~trassinderecha|tras854sin|le falta para juntar las fuerzas
 ~trasocho0|trasochos|ochos con fuerza débil
 ~d20familias|trasreglatres|los mismos números de orden tres
+~trasparejan|trasn30|la regla que lo elige
+~trasdf|trasn30|las dos condiciones que cumple
+~trasdf|d20cuarentaydos|cuesta energía
+~trascargafam|d20familias|explica por qué falla el charm
+~trasparejan|trasnuevelimpio|su pareja pesa sola
+~d20sp8|trasn30|el campo S junta las fuerzas
+~trascargafam|d20p28|el filtro que lo encuentra

@@ -11698,11 +11698,77 @@ Informes `build-odd3`, `build-nolock`, `build-loop20`, `build-end8`, `build-fam2
 
 **7. El mismo paso en (8, 5, 4): apartada** (R18263 a R18266, R18269, R18300 a R18305). 5760 divisiones → 2262 → 50 → 34 → 32. Los R18267 y R18268, con fallo 1,28, están **retirados**. Con el 28 encendido queda exacta 2c + n módulo 4 (c, sector de la división; n, índices de SU(8)): dos ochos se unen solo si c + c' es impar (*symbolic*). Pesa una de las cuatro parejas de medias cargas, no tres: 1/α = 19,3, 25,8, 29,5, fallo **5,1** (*numerical*).
 
-*Mano oculta.* Un escalar con c = 1 no tiene mano. El choque de cuatro da −h_i h_j (p_i·p_j)/2 con h = ±1: 481 064 parejas de 481 064 en la copia 13, y lo mismo en la 14. En las copias 23 y 1 el signo depende de la pareja y el potencial no es un cuadrado. Con esas manos ninguna de 16 693 cargas u convive con el 28 y D = 0 (R18303). Encendiendo 37 neutros y el 28 pesa todo menos tres familias, con fallo 6,7 (R18304). En las 108 cuerdas con este paso no caben a la vez candado y fuerza de la derecha (R18305, a mano). *La S de D20 también nace sin mano: su signo está sin mirar, y R18222 a R18224 dependen de él.*
+*Mano oculta.* Un escalar con c = 1 no tiene mano. El choque de cuatro da −h_i h_j (p_i·p_j)/2 con h = ±1: 481 064 parejas de 481 064 en la copia 13, y lo mismo en la 14. En las copias 23 y 1 el signo depende de la pareja y el potencial no es un cuadrado. Con esas manos ninguna de 16 693 cargas u convive con el 28 y D = 0 (R18303). Encendiendo 37 neutros y el 28 pesa todo menos tres familias, con fallo 6,7 (R18304). En las 108 cuerdas con este paso no caben a la vez candado y fuerza de la derecha (R18305, a mano). *Corregido el 1 de enero de 2027 (sección 681): aquí ponía que la S de D20 también nace sin mano. Es falso: S (campos 67, 70, 78 y 87) está en el sector sin girar ni dividir, con mano visible +1, y su D = 0 vale.*
+
+## 681. D = 0 y F = 0 en D20 y 9:0; la pareja del neutrino derecho; N30 de 9:0; P28 y las hermanas (R18226 a R18354)
+
+Informes `build-nu20`, `build-pot20`, `build-nine`, `build-point20` y `build-sister`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. La ley sigue congelada.* Unidades y fallo, como en la sección 680. Corrige la 680: la S de D20 no nace con el paso; es un escalar sin girar ni dividir, mano +1.
+
+**1. El potencial** (R18330 a R18334). V ÷ g² = ¼ |Σ p u|² + Σ |F|² + Σ μ u, con u = |φ|², 416 productos de tres en 10:0 y 346 en 9:0, signos del cociclo. Invariante bajo las 39 raíces que mueven campos (10⁻¹⁷). El tamaño g de cada producto está argumentado, no comprobado con una amplitud de cuatro.
+
+| Punto | Energía mínima ÷ g² t² | Parte con D = F = 0 | Fallo, x = 0,3 / 0,6 |
+|---|---:|---:|---:|
+| 10:0, 42 | 2,62 | 25 | 2,9 / 2,6 |
+| 10:0, 35 | 2,06 | — | — |
+| 10:0, 31 | 1,51 | 23 | 0,97 / 0,86 |
+| 9:0, 30 | 1,77 | — | — |
+| 9:0, 45 | — | **35** | **0,20 / 0,10** |
+
+- *Equilibrio* (`symbolic`): 4V₄ + 2Σμu = 0, luego Σμu ≤ 0. Medias: +0,031 (10:0) y +0,008 (9:0). Seis campos de 9:0 (568, 635, 636, 674, 675, 679): +0,0012 ± 0,0005, extrapolado.
+- *Neutros sueltos:* en 10:0, tres (4,2,1) en −0,02 a −0,04 con pared en 0,03, 0,1 y 0,3; en 9:0, un (6,1,1) en −0,015 a −0,021. Siete pares de Higgs negativos en las dos.
+- Límites: búsquedas cortas de ceros, masas del punto vacío, sin productos de cuatro, el mismo x para todos.
+
+**2. Neutrinos** (R18226 a R18229, R18280). Si la pareja n de νᶜ tiene masa propia, m ≥ m_top² M/M_R² (*heuristic*). Si una carga se la prohíbe, m no depende de S ni de M_R.
+
+- 10:0, 35 campos: fallo 0,02 a 0,36 en 30 parejas (x, S); mayor ≥ 6 · 10⁵ eV. Lista de orden tres: 2003 puntos, 241 clases, un punto por clase; 11 bajo 0,6, 9 con top, ninguno bajo 1000 eV.
+- 9:0, 28 campos, D = 0, F sin mirar: 0,77 a 1,00; mayor 0,06 a 30 eV, segundo ≤ 4 · 10⁻⁵.
+- **Al integrar:** los 35 campos limpios de 9:0 son el mismo conjunto que el punto de 35 de `build-nu20`, con los mismos cinco que rompen. Su mayor es de 9 · 10⁴ a 10⁹ eV. *Apartado como modelo; sus fuerzas, 0,20 y 0,10, repetidas al integrar.*
+- De `build-end8`: 0,54 pasa a 0,87, y el neutrino de 0,05 eV queda retirado (R18224).
+
+**3. Familias por cargas de orden tres** (R18310 a R18313, R18317). Nueve masas sin v piden q(H) = 0 y q(F) = −q(Fᶜ) dos a dos. Con la anomalía universal, Σq(F) = Σq(S6) = A; si A = 0, los (6,1,1) sin pareja son 0, 3, 6… Las cuatro sumas coinciden en los 30 generadores.
+
+- Reglas que la cumplen: 4279, 4576 y 4333 de 29 524 en 10:0, 9:0 y 11:0; al azar, 4442. *Sin señal.* Sin (6,1,1) ligeros, el fallo es 4,47 o más (estimación a x = 1).
+- Un resto de orden tres que da masa a S6 con dos v permite siempre S6 · Fᶜ con un número impar; un signo lo prohíbe. No se ha mirado si la cuerda lo tiene.
+
+**4. P28 y 11:0** (R18314 a R18316, R18318, R18319). Con D = F = 0 quedan 70 de 92 conjuntos de 10:0 y 20 de 20 de 11:0 (ocho comienzos por conjunto).
+
+- P28: 28 campos, rompen 615 y 667, Higgs 327. Fallo 0,50 (x = 0,45) y 0,60 (x = 0,6); V_tb = 1; neutrino mayor 20 a 30 eV, de 0,1 a 2000 según las tiradas. Strange y down, 1600 y 250 veces ligeros: su parte derecha es S6. V_us y V_cs, mal. Media de μ, +0,037. Protón por SU(4), más de 10⁴⁶ años (*heuristic*; escalares con color, sin contar).
+- 11:0, 41 campos: 0,06 a 0,10 sin masas de escalares, 0,51 a 0,72 con las de sus gemelas.
+- N46c: nueve masas a un factor 25 y fallo 0,21, pero F no es cero. Apartado.
+
+**5. N30 de 9:0, base desde ahora** (R18281 a R18289).
+
+- *Regla* (`symbolic`): unión νᶜ n φ ∝ v, masa propia n n φ φ' ∝ v², m = (m_top² ÷ M) b' ÷ a², sin v. Pide q(φ) ≠ 0, q(n) = −q(φ) y N(−q) − N(+q) ≥ 1 por cada familia que toca el Higgs. Acierta en 14 de 18; las cuatro que fallan dicen sí y eran malas.
+- *Filtro:* 89 → 55 → 33 → 6, un conjunto en tres copias, con nueve n de más; al azar, 33 · 18 ÷ 89 = 6,7. De la lista entera de 2623 quedan 233, y 227 empiezan con fallo 3,3 o más.
+- *N30:* 30 campos, rompen 11 y 451, S 61, 64, 72 y 81, Higgs 170 o 196. V ÷ g² de 10⁻¹⁷ a 9 · 10⁻¹⁶, también con S y los que rompen, recolocando los demás. 64 raíces.
+
+| x | Sin S | S = 0,03 | S = 0,3 | Neutrinos mayores, eV |
+|---:|---:|---:|---:|---|
+| 0,4 | 2,23 | 0,72 | 0,06 | 0,01; 10⁻⁵ |
+| 0,6 | 1,12 | 0,11 | 0,04 | 0,02; 3 a 6 · 10⁻⁴ |
+| 0,8 | 0,39 | 0,10 | 0,02 | 0,02 a 0,07; 0,002 a 0,006 |
+
+- *Falla:* charm ÷ top, 0,2 a 0,6 frente a 0,0035; bottom ÷ top, 0,0004 a 0,002 frente a 0,014; tau igual que el bottom; V_tb y V_us, 0,7. El charm baja como x⁴ y el bottom como x⁵.
+- *Color:* el (4,2,1) 99 está en −0,019 en el punto vacío, sin pareja por carga; el (4̄,2,1) 669, en −0,020, con pareja pero no a nivel árbol. Media de μ, +0,015.
+- *Protón* por SU(4), 2 · 10³⁷ a 6 · 10⁴¹ años (`heuristic`). Elegidos: cuerda, campos, x, S y Higgs.
+- N32, 32 campos: neutrinos 0,04 y 0,002 eV con x = 0,6, fallo 1,2 porque S no da masa a los ochos. En reserva.
+
+**6. Las hermanas** (R18350 a R18354). 444 → 164 con candado → 68 con fuerza de la derecha → 16, en 8 contenidos, con medias cargas ciegas. En 8:0, 9:0, 10:0 y 11:0 sobran tres (4,2,1) escalares; en 1:9, 7:6, 19:5 y 19:6, ninguno.
+
+- 19:5: V = −0,012 M_s⁴. Sus dos campos que rompen llevan la misma carga b: S6² lleva 2s, y F · S6 · H · B* también; ninguno de los dos es 0. En 31 573 reglas de orden dos y tres, 3,28 o más. El 0,39 usaba masas libres.
+- Los 128 escalares de la división reciben de los neutros una masa a nivel árbol de cualquier signo: +0,035 g² Σφ² como mucho en los 35 campos de 9:0, y −0,074 en la dirección de seis, que solo gana al lazo con Σφ² > 1,2 M_s².
+
+**7. Dos informes, dos números.**
+
+- *Los 35 campos de 10:0 sin S:* 0,21 / 0,10 en `build-loop20` y 0,02 / 0,15 en `build-nu20`. Sin comparar término a término; no decide nada, porque el punto no es un vacío.
+- *N46c:* 0,21 aquí y 0,11 con el código de `build-nu20`. Los dos valen: el suelo de los quarks nuevos es 2 TeV en uno y 1 TeV en el otro.
+- *R18228 y P28:* no se contradicen. P28 no estaba en aquella lista, que venía de productos cortados. Vale P28 para D20 entera.
 
 ## Siguiente paso
 
-**Lo primero.** El potencial de D20 en el punto de 35 campos (sección 680, puntos 2 y 3). *Pregunta exacta:* con los choques heredados de la cuerda con supercompañeras y las masas de un lazo ya calculadas, ¿dónde queda el mínimo en las direcciones de D = 0, y qué desplazamiento D da a las U(1)? Decide dos cosas: si algo enciende esos campos y si los tres (4,2,1) sin pareja salen positivos. *Segundo:* la mano oculta de D20 (`build_copy23_flat.py hand` sobre su red): si la S y los que la compensan tienen el signo bueno, el punto de 31 campos queda más firme; si no, hay que rehacerlo. En marcha y sin conclusiones aquí: `build-pot20` (el potencial, R18330 a R18349), `build-nu20` y `build-point20`. *Abiertas:* D20 (10:0), 9:0 y 11:0; las fuerzas de 11:0, sin rehacer. *Apartada:* (8, 5, 4). *En reserva:* la regla de orden seis y (13, 26, 31). *Apartadas:* las 94 con supercompañeras. *Por mirar otra vez:* (46, 56, 5); los tipos de puntos descartados con productos cortados; las parejas de M74 que se comen sus bosones. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** El campo 99 de N30. *Pregunta exacta:* ¿qué masa al cuadrado de un lazo tiene el (4,2,1) 99 de 9:0 con los 30 campos de N30 encendidos en su cero de D y F, con S y los que rompen? Con el cálculo de `build-phi4`. Si sale negativa, el color se rompe y N30 cae. *Segundo, si es positiva:* las nueve masas con los valores de verdad de los 30 campos en lugar de un x común. *Tercero:* la matriz 2 × 2 de masas de cada pareja de ochos, con el término cruzado. En marcha y sin conclusiones aquí: `build-phi4` y `build-onesix`. *Candidato y base:* N30 de 9:0. *Abiertos:* P28 y 11:0. *En reserva:* 10:0 con 23 campos y N32. *Apartados:* 10:0 con 42, 9:0 con 35, N46c, 19:5, 19:6, 10:19 y 9:18. *Sin mirar:* SU(5) y SO(10) volteadas. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (1 de enero de 2027, primera entrada): **Lo primero.** El potencial de D20 en el punto de 35 campos (sección 680, puntos 2 y 3). *Pregunta exacta:* con los choques heredados de la cuerda con supercompañeras y las masas de un lazo ya calculadas, ¿dónde queda el mínimo en las direcciones de D = 0, y qué desplazamiento D da a las U(1)? Decide dos cosas: si algo enciende esos campos y si los tres (4,2,1) sin pareja salen positivos. *Segundo (corregido: partía de una frase falsa, la S tiene mano visible +1):* la mano oculta de D20. En marcha y sin conclusiones aquí: `build-pot20` (el potencial, R18330 a R18349), `build-nu20` y `build-point20`. *Abiertas:* D20 (10:0), 9:0 y 11:0; las fuerzas de 11:0, sin rehacer. *Apartada:* (8, 5, 4). *En reserva:* la regla de orden seis y (13, 26, 31). *Apartadas:* las 94 con supercompañeras. *Por mirar otra vez:* (46, 56, 5); los tipos de puntos descartados con productos cortados; las parejas de M74 que se comen sus bosones. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 681: esos 35 campos no son un vacío, F no es cero, y nada los enciende; con los neutros sueltos, los tres (4,2,1) salen negativos.)*
 
 Anteriores (31 de diciembre, vigésima séptima entrada): **Lo primero.** Una cuerda para la regla de orden seis (sección 679, punto 4). *Pregunta exacta:* entre todas las cuerdas de tres familias ya guardadas, ¿cuáles traen, con una paridad de materia exacta, dos Q̄ impares libres o más y al menos tres o cuatro d̄ impares, una vez descontadas las que se come una fuerza al romperse? Se lee en la lista de campos, antes de buscar valores: Q̄ en total, cuatro si la fuerza visible es SO(10), tres si es SU(5) volteada, dos si ya están separadas. Después, la regla de orden seis y el puente. En marcha y sin conclusiones aquí: `build-odd3`, `build-anti` y `build-nolock`. *Por mirar otra vez:* (46, 56, 5). *Abierta:* (10, 21, 37). *En reserva:* las tres SU(3) iguales, sin cuerda. *Cerradas o apartadas:* (8, 5, 4), (13, 5, 5), las madres E₆ de (1, 2, 3)/6 y (29, 90, 254, 0, 445). La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 680: (13, 26, 31) las trae, y fallan sus fuerzas.)*
 

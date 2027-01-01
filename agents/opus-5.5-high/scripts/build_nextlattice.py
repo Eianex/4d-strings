@@ -336,26 +336,58 @@ def quiet(seconds="100"):
 
 
 @functools.lru_cache(None)
+def seven():
+    """the E7 block in the coordinates of SU(3) x SU(6) (3 + 6): there 72 p is whole, as the old programs need"""
+    r = roots("E7")
+    a = r[0]
+    b = r[np.abs(r @ a + 1) < 1e-6][0]
+    (_, s), = algebra(r[np.abs(r @ np.array([a, b]).T).max(1) < 1e-6])
+    s = list(s)
+    ch = [next(p for p in s if sum(abs(p @ q) > 1e-6 for q in s) == 2)]
+    while len(ch) < 5:
+        ch.append(next(p for p in s if abs(p @ ch[-1] + 1) < 1e-6 and not any(p is q for q in ch)))
+    new = np.zeros((7, 9))
+    for i, (j, k) in enumerate([(0, 1), (1, 2), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8)]):
+        new[i, j], new[i, k] = 1, -1
+    M = np.linalg.pinv(np.vstack([a, b, *ch])) @ new
+    assert np.abs((r @ M) @ (r @ M).T - r @ r.T).max() < 1e-9
+    return M
+
+
+def wide(ty, x):
+    return np.pad(x, ((0, 0), (0, 8))) if ty == "A5" else x @ seven() if ty == "E7" else x
+
+
+def blocks(z):
+    return [wide(ty, alcove(ty)[1][[i]])[0] for ty, i in zip(TY, z, strict=True)]
+
+
+def moved(x):
+    """vectors kept in files in the first coordinates (10 + 8 + 6 + 9 zeros)"""
+    x = np.atleast_2d(x)
+    return np.hstack([x[:, :10], x[:, 10:18] @ seven(), x[:, 18:24], np.zeros((len(x), 8))])
+
+
+@functools.lru_cache(None)
 def engine():
     """the old programs (build_oneturn, build_twelve) on this lattice"""
     import types
 
+    import build_onetest12  # noqa: F401  (it sets the old lattice when it is read: before ours)
     import build_oneturn as T
     import build_twelve as W
-    pad = lambda ty, x: np.pad(x, ((0, 0), (0, 9))) if ty == "A5" else x
     T.L = types.SimpleNamespace(star=WORD, words={w for w, k in WORD if k == 0})
-    T.TYPES, T.OFF = TY, np.array([0, 10, 18, 33])
-    T.ROOT = [np.pad(pad(ty, roots(ty)), ((0, 0), (T.OFF[i], 33 - T.OFF[i + 1]))) for i, ty in enumerate(TY)]
+    T.TYPES, T.OFF = TY, np.array([0, 10, 19, 33])
+    T.ROOT = [np.pad(wide(ty, roots(ty)), ((0, 0), (T.OFF[i], 33 - T.OFF[i + 1]))) for i, ty in enumerate(TY)]
     T.R = np.vstack(T.ROOT)
-    T.B.short = lambda ty, g, s: pad(ty, vecs(ty, g, s[:6] if ty == "A5" else s))
+    T.B.short = lambda ty, g, s: wide(ty, vecs(ty, g, s[:6] if ty == "A5" else s @ seven().T if ty == "E7" else s))
     T.BLOCK.clear()
     return T, W, W.engine("twelve")
 
 
 def string(z):
     T, W, R = engine()
-    V = [alcove(ty)[1][i] for ty, i in zip(TY, z, strict=True)]
-    return W.Gen([V[0], V[1], np.r_[V[2], np.zeros(9)]], 12, R)
+    return W.Gen(blocks(z), 12, R)
 
 
 def triples(s, f, R):
@@ -410,8 +442,9 @@ def exact(part="0", of="1", seconds="100"):
 def readall():
     """the closed search of build_readall.py (branch build-excess: every colour and weak force, every Y with three families, way out, lock) on this lattice"""
     import build_readall as RA
-    T, W, R = engine()
-    RA.FW.vb = lambda z: [alcove("D10")[1][z[0]], alcove("E7")[1][z[1]], np.r_[alcove("A5")[1][z[2]], np.zeros(9)]]
+    engine()
+    RA.solve = solve
+    RA.FW.vb = blocks
     return RA
 
 
@@ -432,23 +465,25 @@ def kinds(seconds="100"):
     print("clean", len(L), "done", len(D), "spectra", len({x[1] for x in D.values()}), "with net three in the E7 block", len({x[1] for x in D.values() if x[4]}), "extra vectors", C(x[5] for x in D.values()), round(time.time() - t0), "s", flush=True)
 
 
-def read(seconds="100", clock="5"):
+def read(seconds="100", clock="5", first="1"):
     """one string of each spectrum, first those with net three in the E7 block: every reading"""
     RA = readall()
-    path, t0 = DIR + "read.pkl", time.time()
+    path, t0 = DIR + ("read1.pkl" if ONLY_U1 else "read.pkl"), time.time()
     D = pickle.load(open(DIR + "kinds.pkl", "rb"))
     one = {}
     for z, x in sorted(D.items(), key=lambda y: not y[1][4]):
         one.setdefault(x[1], z)
     F = pickle.load(open(path, "rb")) if os.path.exists(path) else {}
+    one = {h: z for h, z in one.items() if D[z][4]} if first else one
     for h, z in one.items():
         if h in F:
             continue
         if time.time() - t0 > float(seconds):
             break
         F[h] = z, RA.reading(z, clock=float(clock))
-        if len(F) % 20 == 0:
-            pickle.dump(F, open(path, "wb"))
+        pickle.dump(F, open(path, "wb"))
+        _, n, res, cut = F[h][1]
+        print(len(F), z, round(time.time() - t0), "s", {k[1:]: v for k, v in n.items() if k[0] == "net three"}, "answers", n["answers"], "cut" if cut else "", "OUT" if any(x["out"] is not None and x["out"][0] for x in res) else "", flush=True)
     pickle.dump(F, open(path, "wb"))
     print("spectra", len(one), "done", len(F), round(time.time() - t0), "s", flush=True)
 
@@ -462,6 +497,187 @@ def anomalies(step="40"):
         s = string(z)
         m.append(cubic(s.fermions()[0], [(a, r) for a, r, _ in s.G if a[0] == "A"]))
     print("strings", len(m), "largest anomaly", max(m))
+
+
+ONLY_U1, MEMO = os.environ.get("ONLY_U1", "") == "1", {}
+
+
+def solve(K, U, most=5 / 3 + .005, clock=20.):
+    """build_readall.solve with a better order: at each step the multiplet with the fewest possible charges, and branches dropped when what is fixed can no longer be balanced;
+    the four sums of charges (doublets of colour 1/2, 3bar -1, weak doublets -3/2, singlets 3) are imposed first; k_Y up to 5/3"""
+    import build_readall as RA
+    if ONLY_U1 and MEMO.get("K") is K:                                    # second call for the same place: Y with a part in a hidden SU(2)
+        return [], False
+    MEMO["K"] = K
+    G = [RA.group(W_ @ U.T, m, t > 1) for t, (W_, m) in enumerate(K)]
+    d, t0 = len(U), time.time()
+    A = np.array([m @ W_ @ U.T if len(W_) else np.zeros(d) for W_, m in K])
+    r = np.array([.5, -1., -1.5, 3.])
+    y0 = np.linalg.pinv(A, 1e-9) @ r
+    if np.abs(A @ y0 - r).max() > 1e-6:
+        return [], False
+    _, sv, vt = np.linalg.svd(A)
+    seen, out, todo = set(), [], [(y0, vt[(sv > 1e-7).sum():])]
+    while todo:
+        y0, B = todo.pop()
+        if time.time() - t0 > clock:
+            return out, True
+        if 2 * y0 @ y0 > most + 1e-6:
+            continue
+        best, bad, free = None, False, False
+        for t, (u, n) in enumerate(G):
+            v = np.c_[u @ y0, u @ B.T] if len(u) else np.zeros((0, 1 + len(B)))
+            v, n = RA.group(v, n, t > 1)
+            fix = np.abs(v[:, 1:]).max(1, initial=0) < 1e-4
+            have = {round(float(x), 4): int(k) for x, k in zip(v[fix, 0], n[fix], strict=True) if t < 2 or abs(x) > 1e-4}
+            want = {round(x, 4): k for x, k in RA.WANT[t].items()}
+            if t > 1:
+                have, want = ({abs(x): k * (1 if x > 0 else -1) for x, k in z.items()} for z in (have, want))
+            gap = {x: want.get(x, 0) - have.get(x, 0) for x in {*want, *have}}
+            if fix.all():
+                if any(gap.values()):
+                    bad = True
+                    break
+                continue
+            free = True
+            up, dn = int(n[~fix & (n > 0)].sum()), -int(n[~fix & (n < 0)].sum())
+            if t < 2 and (sum(g for g in gap.values() if g > 0) > up or -sum(g for g in gap.values() if g < 0) > dn):
+                bad = True
+                break
+            if t > 1 and sum(abs(g) for g in gap.values()) > up + dn:
+                bad = True
+                break
+            nb = (v[:, 1:]**2).sum(1)
+            nb[fix] = np.inf
+            for i in np.argsort(-np.abs(n) * (~fix) + 1e-3 * np.where(fix, 1e6, nb))[:4]:
+                if fix[i]:
+                    continue
+                E = [np.r_[v[i, 0] - x, v[i, 1:]] for x in RA.WANT[t]]
+                if t > 1:
+                    E += [np.r_[v[i, 0] + x, v[i, 1:]] for x in RA.WANT[t]] + [v[i]]
+                E += [v[i] - v[j] for j in range(len(v)) if j != i and n[i] * n[j] < 0]
+                if t > 1:
+                    E += [v[i] + v[j] for j in range(len(v)) if j != i and n[i] * n[j] > 0]
+                E = np.array(E)
+                g = (E[:, 1:]**2).sum(1)
+                ok = (g > 1e-8) & (2 * (y0 @ y0 + E[:, 0]**2 / np.maximum(g, 1e-8)) <= most + 1e-6)
+                if best is None or ok.sum() < len(best):
+                    best = E[ok]
+        if bad:
+            continue
+        if not free:
+            out.append((y0, B))
+            continue
+        for e in best:
+            g = e[1:]
+            y = y0 - e[0] / (g @ g) * (g @ B)
+            C_ = np.linalg.svd(g[None])[2][1:] @ B
+            y = y - (y @ C_.T) @ C_
+            if 2 * y @ y > most + 1e-6:
+                continue
+            k = (tuple(RA.KEY(y)), tuple(RA.KEY(C_.T @ C_).ravel()))
+            if k not in seen:
+                seen.add(k)
+                todo.append((y, C_))
+    return out, False
+
+
+def rule(z):
+    """string with its spectrum, counting rule of order twelve, mass^2 of every scalar by the rule, multiplets"""
+    import build_onetest12 as T12
+    s = string(z).spectrum()
+    s.raw = list(s.G)
+    Q = T12.Rule12(s)
+    return s, Q, *T12.O.rule_masses(s, Q)
+
+
+def yukawas(s, x):
+    """first-order products of the net kinds: {kind: [(Q, other fermion, Higgs)]}, as multiplets by their weights without our part"""
+    f, sc = s.out["f"], s.out["s"]
+    X = np.array([x["a"], x["b"], x["c"]])
+    l, y = -np.round(f[0] @ X.T).astype(int), -f[0] @ x["Y"]
+    key = lambda w, r: tuple(np.round(72 * w).astype(int).tolist()) + tuple(r.tolist())
+    at = {key(p, r): i for i, (p, r) in enumerate(zip(sc[0], sc[1], strict=True))}
+    O = np.linalg.qr(np.vstack([X, x["Y"]]).T)[0].T
+    off = lambda p: tuple((np.round(p - p @ O.T @ O, 3) + 0.).tolist())
+    pick = lambda w, q: np.flatnonzero((l == w).all(1) & (np.abs(y - q) < 1e-4))
+    assert all(len(pick((-1, 0, 0), q)) == len(pick((0, 1, 0), q)) for q in (-2 / 3, 1 / 3))  # any component of the antitriplet gives the same multiplets
+    out = {}
+    for name, A, B_ in (("top", pick((1, 0, 1), 1 / 6), pick((-1, 0, 0), -2 / 3)), ("bottom", pick((1, 0, 1), 1 / 6), pick((-1, 0, 0), 1 / 3)), ("tau", pick((0, 0, 1), -1 / 2), pick((0, 0, 0), 1))):
+        L = []
+        for i in A:
+            for j in B_:
+                h = at.get(key(-f[0][i] - f[0][j], -f[1][i] - f[1][j]))
+                if h is not None:
+                    L.append(((off(f[0][i]), tuple(f[1][i].tolist())), (off(f[0][j]), tuple(f[1][j].tolist())), h, (int(f[2][i, 0]), int(f[2][j, 0]), int(sc[2][h, 0]))))
+        out[name] = L
+    return out
+
+
+def twins(s, Q, x):
+    """as build_readall.twins with the partner taken with the sign of the left-handed field (charge - p, labels 6 - r): {kind: {(box, kinds of the twins and their value without the trace): number}}"""
+    from build_coloursafe import Pairs, four
+    f = s.out["f"]
+    P, X = Pairs(f), np.array([x["a"], x["b"], x["c"], x["Y"]])
+    O = np.linalg.qr(X.T)[0].T
+    off = lambda p: tuple((np.round(p - p @ O.T @ O, 3) + 0.).tolist())
+    at, memo = collections.defaultdict(list), {}
+    for i in np.flatnonzero(Q.hand == 6):
+        if np.abs(Q.p[i] @ X.T).max() > 1e-6:
+            at[off(Q.p[i]), tuple(Q.r[i].tolist())].append(int(i))
+
+    def rest(i):
+        if i not in memo:
+            v, l, y = four(Q, None, i, P), np.round(Q.p[i] @ X[:3].T).astype(int), float(Q.p[i] @ X[3])
+            name = {(1, 1): "Q", (1, 0): "u" if abs(abs(y) - 2 / 3) < 1e-3 else "d" if abs(abs(y) - 1 / 3) < 1e-3 else "colour?", (0, 1): "L" if abs(abs(y) - .5) < 1e-3 else "weak?", (0, 0): "e" if abs(abs(y) - 1) < 1e-3 else "charge?"}[int(l[:2].any()), int(l[2] != 0)]
+            memo[i] = name, round(v[0] + v[1] + v[3], 1)
+        return memo[i]
+    l, y = -np.round(f[0] @ X[:3].T).astype(int), -f[0] @ X[3]
+    one, out = np.array([0] * 6 + [6] * 3), {}
+    for kind, w, q in (("Q", (1, 0, 1), 1 / 6), ("u", (0, 1, 0), -2 / 3), ("d", (0, 1, 0), 1 / 3), ("L", (0, 0, 1), -1 / 2), ("e", (0, 0, 0), 1)):
+        out[kind] = C((int(f[2][j, 0]), *sorted({rest(k) for k in at.get((off(-f[0][j]), tuple((one - f[1][j]).tolist())), [])})) for j in np.flatnonzero((l == w).all(1) & (np.abs(y - q) < 1e-4)))
+    return out
+
+
+def least(Q, m, far):
+    """least mean mass^2 with D = 0 only, products of three left out: a bound from below for the first group"""
+    g = np.flatnonzero((Q.hand == 6) & ~far)
+    r = linprog(m[g], A_eq=np.vstack([Q.p[g].T, np.ones(len(g))]), b_eq=np.r_[np.zeros(33), 1.], bounds=(0, None), method="highs")
+    return (None, ()) if r.x is None else (round(float(r.fun), 4), g[r.x > 1e-7])
+
+
+def who(seconds="100", old="1", limit="20", *pick):
+    """readings that pass: first group by the rule, the same neutral for us, twins without the trace, odd scalars, products of top, bottom and tau"""
+    RA, t0 = readall(), time.time()
+    path = DIR + "who.pkl"
+    F, D = pickle.load(open(DIR + "read1.pkl", "rb")), pickle.load(open(path, "rb")) if os.path.exists(path) else {}
+    for z, (g, _, res, _) in F.values():
+        good = [x for x in res if x["out"] is not None and x["out"][0]]
+        if not good or z in D or pick and str(z[0]) not in pick:
+            continue
+        if time.time() - t0 > float(seconds):
+            break
+        s, Q, m, comp = rule(z)
+        good = [{**x, **{k: moved(x[k])[0] for k in ("a", "b", "c", "Y")}} if old else x for x in good]
+        R = []
+        no = np.zeros(len(m), bool)
+        first = RA.group_of(Q, m, no, limit=float(limit)) or (9., 9., (), ())
+        print("STRING", z, g, "| odd scalars, least", round(float(m[Q.hand == 0].min(initial=9)), 4), "| trace", round(float(np.linalg.norm(s.out["f"][0].sum(0))), 3), "| first group", [round(float(v), 4) for v in first[:2]], "fields", len(first[2]), "| bound with D = 0 only", least(Q, m, no)[0], "| fermions, scalars", len(s.out["f"][0]), len(s.out["s"][0]), flush=True)
+        for x in good:
+            S = np.array([x["a"], x["b"], x["c"], x["Y"]])
+            feel = np.abs(Q.p @ S.T).max(1) > 1e-5
+            own = RA.group_of(Q, m, feel, limit=float(limit))
+            tw = twins(s, Q, x)
+            yu = yukawas(s, x)
+            on = first[2]
+            what = C("neutral" if not feel[i] else "colour" if np.abs(Q.p[i] @ S[:2].T).max() > 1e-5 else "weak" if abs(Q.p[i] @ S[2]) > 1e-5 else "electric" for i in on)
+            tb = {q for q, _, _, _ in yu["top"]} & {q for q, _, _, _ in yu["bottom"]}
+            r = dict(x=x, own=own, twins=tw, yuk={k: C(b for *_, b in v) for k, v in yu.items()}, same=len(tb), what=what)
+            R.append(r)
+            print("   ", x["place"], "k_Y", x["kY"], "lock", x["out"][1], "| the first group is", dict(what), "| best neutral group", None if own is None else [round(float(v), 4) for v in own[:2]], "bound with D = 0 only", least(Q, m, feel)[0], "| twins without trace (box, twins)", {k: {str(a).replace('np.float64', ''): n for a, n in w.items()} for k, w in tw.items()}, flush=True)
+            print("        products by boxes", r["yuk"], "| Q with both top and bottom", len(tb), flush=True)
+        D[z] = dict(first=first, readings=R, odd=float(m[Q.hand == 0].min(initial=9)))
+        pickle.dump(D, open(path, "wb"))
 
 
 if __name__ == "__main__":

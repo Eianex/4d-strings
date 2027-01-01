@@ -12206,9 +12206,77 @@ Es la primera de orden doce cuyo primer grupo es neutro con masas exactas. Rompe
 
 **9. Estados.** *Resultado:* las ocho cuerdas de la red nueva; qué marca el color; la ley del espejo. *Abiertas:* N24 (de trabajo), 70, 15:2, 6:1 y 17:20. *Abierta, en reserva:* 1:0. *Apartada:* 4:1. *Por mirar:* 19:5 y 13:4. *Cerrados en el origen:* los 35 sitios. Los informes llaman «candidatas» a 1:0 y 15:2: aquí no lo son. Buscar y no encontrar no prueba que sea imposible.
 
+## 688. La regla de las familias cruzadas; N34, modelo y no vacío; un Higgs ligero arrastra una pareja d; N8 dentro de una SU(6); 15:2 y 70, apartadas (R18605 a R18741)
+
+Informes `build-exact24`, `build-vac24`, `build-free70`, `build-vac34` y `build-fallen`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. Ningún vacío resuelto. Nada es candidato. La ley sigue congelada.* Masas en g² M_s², salvo donde se diga «unidades»: g² M_s² ÷ 48π² = 0,00211.
+
+**Nombres.** N24, N34, N8, N5, N6, N0, N26 y N30 son cuerdas de la red nueva, N(E6⁴) menos SU(3); los informes escriben a veces 24, 34, 8. «Cuerda 70» es de las 115 de E8 × E8 × E6.
+
+**1. Masas exactas de las ocho** (R18605 a R18607, R18680).
+
+| cuerda | primer grupo | mejor neutro | diferencia | impar más bajo |
+|---|---:|---:|---:|---:|
+| N24 | −0,0205, color y débil | −0,0178 | 0,0027 | +0,0013 |
+| N30 | −0,0205, color y débil | −0,0178 | 0,0027 | +0,0012 |
+| N0 | −0,0214, color y débil | −0,0178 | 0,0035 | −0,0011 |
+| N34 | −0,0273, débil | −0,0188 | 0,0084 | +0,0072 |
+| N6 | −0,0287, débil y eléctrico | −0,0173 | 0,011 | +0,0064 |
+| N8 | −0,0292, los tres | −0,0152 | 0,014 | +0,0376 |
+| N26 | −0,0315, débil y eléctrico | −0,0168 | 0,015 | −0,0063 |
+| N5 | −0,0334, los tres | −0,0152 | 0,018 | −0,0013 |
+
+*Ninguna pasa* en la lectura original; el listón, 0,002, se fijó antes. En N24 la diferencia va de 0,0026 a 0,0029 con las masas de los dos grupos completas, y de 0,0025 a 0,0030 si se cuentan las mallas con parte de los campos. Tras el primer grupo, N24, N30, N0, N34 y N26 no conservan ninguna pareja SU(3), SU(2) con neto tres en (3,2).
+
+**2. N8 en otra lectura, abierta** (R18608, R18609). En N8, N5 y N6 el primer grupo deja entera una SU(6) que llamábamos oculta. Dentro: tres familias netas, k_Y = 5/3 y ninguna carga fraccionaria entre los estados sin masa (456 fermiones y 676 escalares en N8). Contado con dos programas. Contenido en N8: cinco 15, tres (6,2) y un (20,2). *Precio:* no hay adjunta; los escalares neutros para nosotros que rompen la SU(6) son solo seises (−0,053, −0,004, +0,023, +0,025), y dejan SU(5). Color y débil siguen unidos. No está excluida otra Y′ que se rompa con un 15. *El top en esta lectura no está mirado.* Elegido: cuál de las dos SU(6) es la nuestra.
+
+**3. Un H_u ligero arrastra una pareja d** (R18666; `symbolic`, con la ley de los gemelos). Un campo neutro no siente la raíz que cambia color por débil, así que no distingue a los gemelos. Las matrices de (H_u, H_d) y de (~d, d) son la misma, de rango r. En N24, 8 × 11:
+
+    H_u ligeros = 8 − r        parejas d de más = 8 − r        H_d ligeros = 3 + (8 − r)
+
+Lo mismo en N34 (6 × 9) y N8 (5 × 8). Ninguna acaba en exactamente nuestro contenido *a nivel árbol*. Un lazo, o los escalares de los cajones impares, sí distinguen a los gemelos. *La masa de la pareja d no está calculada.*
+
+**4. N24, en reserva** (R18667 a R18669, R18690, R18691). Con once campos, D = F = 0 hasta seis escalares y el candado entero, quedan un H_u (el del top), cuatro H_d, una pareja d y una L; el mínimo no está demostrado. Con doce: top 1, charm e, bottom 1, strange e, tau y muon e, primera familia 0. *Defecto contra el experimento:* el top va con el strange y el charm con el bottom; el solape top–bottom es cero hasta siete campos.
+
+**5. La regla de las familias cruzadas** (R18692, R18694 a R18697). Con el giro (1,7,4)/12, un producto de tres es 0+0+0 con tres planos distintos, 0+6+6 con el plano 3, 2+4+6 o 4+4+4. Con F = (d, H_d):
+
+    bottom de la Q del top:  Q · (d_i H_j − d_j H_i),  i ≠ j,  F_i y F_j ligeros los dos
+
+En N24 solo hay un par, F₀ y F₁. Con los dos libres y las dos Q casadas, una U(1) prohíbe los cuatro campos que dan masa al charm: *charm o bottom, no los dos*. De las ocho, solo N34 tiene un top, charm a orden e y el bottom en la Q del top; su Q admite tres pares.
+
+**6. N34: buen modelo, mal vacío** (R18698, R18699, R18711 a R18714, R18740, R18741). Dirección de once campos, *elegida por nosotros*, con un H_u y un H_d: top 1, charm e, bottom 1, strange e, solapes top–bottom y charm–strange 1. Tau a orden e y sin muon; con una mezcla de dos H_d salen los dos a orden e. Sobran dos parejas d, una L y un H_u. Son potencias, no masas.
+
+| gemelo, unidades | fuerzas | productos | traza | impares | exacta | lo más alto con cualquier D |
+|---|---:|---:|---:|---:|---:|---:|
+| del top, con color | 0 | −4 | −18 | 0 | −24,8 | +4,9 |
+| del charm, eléctrico | −8 | 0 | 0 | −13,3 | −22,6 | **−11,1** |
+
+- *La traza se absorbe.* En un punto en reposo, m² + p·D = 0 en cada campo encendido; si las U(1) de la traza están rotas, esa pieza desaparece de todos los escalares a la vez (`symbolic`).
+- *El resto, no.* Ninguna D sube el gemelo eléctrico del charm de −0,023, y ningún producto lo cura mientras esa Q sea ligera. Programa lineal con certificado, con los neutros en −8,9 unidades o más.
+- El gemelo con color del top queda entre −0,004 y −0,019 en las direcciones probadas: *sin decidir*.
+- La energía no tiene mínimo por debajo de Σφ² = 0,89 M_s²; en el reparto preferido un escalar impar cae en 0,061 (`heuristic`).
+- Las fuerzas fallan por 6,1 en 1/α, o por 1,9 con una pareja Q ligera; con dos parejas Q y dos d se cruzan. Masas elegidas.
+
+*Condición para la siguiente, sin integrales* (`heuristic`): fuerzas + productos + impares > 0 en el gemelo de cada fermión ligero, empezando por los eléctricos.
+
+**7. 15:2, 19:5 y 13:4, apartadas** (R18700 a R18706). En 15:2 fallan dos de cinco condiciones escritas antes de calcular. Lo que rompería SU(4) está a +0,014 y sube con la caída: +0,024 en Σφ² = 0,1 y +0,054 en 0,4. El Higgs sigue en −0,10 porque K = 0, y se enciende entre 0,06 y 0,17 M_s. Queda un producto permitido a cuarto orden que bajaría el bottom sin tocar top ni tau, con coeficiente sin calcular y necesitado de un campo que no se enciende. En 19:5 un sexteto de color está a −0,087, por debajo de los neutros integrados, −0,063. En 13:4 *solo lo dice la regla*: −0,0186 con un Higgs contra −0,0169. **Común a las tres:** el primer grupo neutro no comparte producto con nuestros escalares inestables. Son 3 de 108 miradas, de 444.
+
+**8. La 70, apartada** (R18693, R18710). Su SU(6) solo la sienten, sin romper la débil, tres 15 de la misma orientación; con D = 0 no pueden encenderse. De 63 sitios de las 115 con el color en SU(6), 55 no lo liberan con campos ordinarios.
+
+**9. Correcciones.**
+
+- *`build_readafter.py` puede perder soluciones sin decirlo.* En el origen de N0 y N34 no encuentra la Y de siempre, que vale. Llevan la nota «en comprobación» R18628, R18629, R18640 y R18646. Lo que encuentra sigue valiendo.
+- *La regla falla hacia los dos lados en los neutros*, de −0,036 a +0,029 (R18706): R18647 no es general.
+- *La dirección de N34 empieza sola* para parte de los repartos: media de −0,0077 a +0,0040 con masas exactas.
+- R18604 vale solo con los dos gemelos del bottom ligeros, y entonces no hay charm.
+- Curiosidad sin explicar: N24 y la 73 dan la misma Z en todas las cifras impresas, en un punto y sus imágenes (R18681).
+
+**10. Estados.** *Abiertas:* N8 (en su SU(6)), 6:1 y 17:20. *En reserva:* N24, N5, N6 y 1:0. *Apartada como vacío y guardada como modelo:* N34. *Apartadas:* N0, N26, N30, 15:2, 19:5, 13:4 y 70. Los informes llaman «candidata» a N34 en algún punto: aquí no lo es. Buscar y no encontrar no prueba que sea imposible.
+
 ## Siguiente paso
 
-**Lo primero.** ¿Quién se enciende primero en N24? (sección 687, punto 2). *Cálculo exacto:* las masas a un lazo de sus dos Higgs del cajón 6, del Higgs del top, del campo con color más bajo y de los neutros del grupo de −0,0106, con dos mallas y mirando el «pole». Si va primero un neutro, sigue el descenso; si no, lo mismo en las cuerdas 8 y 34 de su lista. En la 70, antes de bajar nada: *¿hay algún neutro que rompa su SU(6) con D = F = 0?* En la 15:2: la masa² del Higgs con los cuatro neutros encendidos, y la malla. En marcha y sin conclusiones aquí: `build-exact24`, `build-vac24` y `build-fallen`. *Sin calcular:* las masas de strange y muon en N24; el cuarto orden de 1:0. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** Partir la SU(6) de N8 (sección 688, punto 2). *Pregunta exacta:* ¿hay una segunda operación, desplazamiento de orden dos o tres que conmuta con la primera, que deje SU(3) × SU(2) × U(1)², conserve las tres familias y los impares positivos, y no toque los campos encendidos? Lista cerrada; lo mira `build-sixsplit`. A cualquier cuerda nueva, tres cuentas de segundos antes de integrar: la regla de las familias cruzadas, la condición sin integrales de los gemelos ligeros, empezando por los eléctricos, y si el Higgs comparte producto con lo que cae. En marcha y sin conclusiones aquí: `build-sixsplit`, `build-stopfall` y `build-higgslift`. *En comprobación:* las soluciones que pierde `build_readafter.py`. *Sin calcular:* la masa de la pareja d que arrastra un Higgs ligero; el top de N8 en su SU(6); N34 con otra elección de las tres Q ligeras. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (1 de enero de 2027, octava entrada):  **Lo primero.** ¿Quién se enciende primero en N24? (sección 687, punto 2). *Cálculo exacto:* las masas a un lazo de sus dos Higgs del cajón 6, del Higgs del top, del campo con color más bajo y de los neutros del grupo de −0,0106, con dos mallas y mirando el «pole». Si va primero un neutro, sigue el descenso; si no, lo mismo en las cuerdas 8 y 34 de su lista. En la 70, antes de bajar nada: *¿hay algún neutro que rompa su SU(6) con D = F = 0?* En la 15:2: la masa² del Higgs con los cuatro neutros encendidos, y la malla. En marcha y sin conclusiones aquí: `build-exact24`, `build-vac24` y `build-fallen`. *Sin calcular:* las masas de strange y muon en N24; el cuarto orden de 1:0. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 688: en N24 va primero un grupo con color y fuerza débil, por 0,0027; en la 70 no hay ningún neutro que rompa su SU(6) con D = 0; en la 15:2 el Higgs sigue en −0,10. Las tres dejan de estar abiertas.)*
 
 Anteriores (1 de enero de 2027, séptima entrada): **Lo primero.** Poner la condición al principio (sección 686, puntos 2 y 7). *Pregunta exacta:* ¿qué cuerdas no tienen ningún escalar con color ni con carga eléctrica más negativo que su neutro más negativo? Primero la regla y el programa cerrado `build_thirteen.py close` en 4:1, 6:1, 9:20 y 17:20; después, masas exactas solo de los campos que deciden. En orden doce, además, ningún t^m puede cambiar el color por otra fuerza (`build_exact73.py swap`). En marcha y sin conclusiones aquí: `build-coloursafe`, `build-noswap` y `build-freeweak`. *Abiertas:* 4:1, 6:1, 17:20, las 113 y la 73 lejos del origen. *Sin calcular:* qué rompe la SU(6) de 4:1; la vida de la 73 con el estado intercambiado como campo propio; la razón de las 8 unidades. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 687: 4:1 no tiene quien rompa su SU(6) y se aparta; 1:0 no tiene nada cargado negativo, pero empata; en orden doce pasa la 70, y el espejo solo existe con dos mitades iguales. 6:1 y 17:20, con la búsqueda cerrada y la regla, quedan dentro del error.)*
 

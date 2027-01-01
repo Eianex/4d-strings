@@ -265,8 +265,8 @@ def partners(st):
     return match(st.o.p.F["~d"], U), match(st.o.p.F["d"], D)
 
 
-def lifts(n, extra="3"):
-    """Yukawa products with up to EXTRA neutral fields (any of them, free of D and F by themselves): {(row, column, H)} order by order; H_u only that of the top"""
+def lifts(n, extra="3", higgs="1"):
+    """Yukawa products with up to EXTRA neutral fields (any of them, free of D and F by themselves): {(row, column, H)} order by order; HIGGS: how many H_u are tried, from the first (in string 24 the first is the top's); 0 = all"""
     st = Str(int(n))
     F, c, N = st.o.p.F, st.o.p.g * st.S[3], [int(a) for a in st.neutral]
     bad = {frozenset(x) for x in K3.twins(st, N) + K3.small(st, N)}
@@ -274,7 +274,7 @@ def lifts(n, extra="3"):
     wp, h = np.round(72 * st.p).astype(np.int64), np.random.default_rng(3).integers(-2**40, 2**40, 33)
     born = lambda i: st.born((12 - int(st.o.s.out["f"][2][i, 0])) % 12, st.fz[i])
     print("Q", [born(i) for i in F["Q"]], "u", [born(i) for i in F["u"]], "L", [born(i) for i in F["L"]], "e", [born(i) for i in F["e"]])
-    for w, A, B, H, sa, sh in (("up", F["Q"], F["u"], Ht[:1], 0., 0.), ("down", F["Q"], F["d"], Dt, c, 0.), ("lepton", F["L"], F["e"], Dt, 0., c)):
+    for w, A, B, H, sa, sh in (("up", F["Q"], F["u"], Ht[:int(higgs) or None], 0., 0.), ("down", F["Q"], F["d"], Dt, c, 0.), ("lepton", F["L"], F["e"], Dt, 0., c)):
         T = [(a, b, x, np.round(72 * (st.fp[i] - sa + st.fp[j] + st.p[k] - sh)).astype(np.int64) @ h, np.array([st.fz[i], st.fz[j], st.z[k]])) for a, i in enumerate(A) for b, j in enumerate(B) for x, k in enumerate(H)]
         for m in range(int(extra) + 1):
             s = np.array(list(itertools.combinations_with_replacement(N, m))).astype(int) if m else np.zeros((1, 0), int)

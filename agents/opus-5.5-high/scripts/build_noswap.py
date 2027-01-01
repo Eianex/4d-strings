@@ -153,7 +153,7 @@ def scene(s, Q, m, most=80):
     two = () if im is None else (np.any(charged(V.P, im), 0),)
     free, out = np.zeros_like(bad), {}
     tag = lambda i: ("colour " if col[i] else "") + ("weak " if weak[i] else "") + ("electric " if el[i] else "") + ("hidden " if V.hid[i] else "")
-    for nm, al, needs, no in (("N", V.neutral & ~el, (), bad), ("N bound", V.neutral & ~el, (), free), ("X", ok, (col | weak | el, *two), bad), ("X no colour", ~col, (weak | el, *two), bad), ("X colour", ok, (col, *two), bad)):
+    for nm, al, needs, no in (("N", V.neutral & ~el, (), bad), ("N bound", V.neutral & ~el, (), free), ("any", ok, (), bad), ("X", ok, (col | weak | el, *two), bad), ("X no colour", ~col, (weak | el, *two), bad), ("X colour", ok, (col, *two), bad)):
         r, cut = steepest(V, no, V.mu, al, needs, most=most)
         out[nm] = None if r is None else (round(float(r[0]), 4), "cut" if cut else "", [f"{tag(i)}{g[i]}:{V.mu[i]:+.3f}:{w:.2f}" for i, w in zip(r[1], r[2], strict=True)])
     return out

@@ -130,9 +130,21 @@ def table(*names):
             print("   ", v, *k[:4], "|", *k[4:8], "|", k[8], flush=True)
 
 
-def masses(nm):
-    """exact one-loop masses, written by build_loop20.py masses K NUM"""
-    return pickle.load(open("local/loop20/masses_{}_{}_8_0.pkl".format(*nm.split(":")), "rb"))
+def masses(nm, n1=8, n2=9):
+    """exact one-loop masses, written by build_loop20.py masses K NUM.  Their error falls as 1 / n^2 with the grid of z (checked with n = 8, 9, 12): fields that are also in the file of grid n2, and those with the same sector, name and mass, are taken to the limit"""
+    import os
+    get = lambda n: pickle.load(open("local/loop20/masses_{}_{}_{}_0.pkl".format(*nm.split(":"), n), "rb"))
+    Z = get(n1)
+    if os.path.exists("local/loop20/masses_{}_{}_{}_0.pkl".format(*nm.split(":"), n2)):
+        at, done = {z["i"]: z["m2"] for z in Z}, []
+        for y in get(n2):
+            d = (y["m2"] - at[y["i"]]) * n2**2 / (n2**2 - n1**2)
+            done.append((y["sector"], y["name"], at[y["i"]], d))
+        for z in Z:
+            c = [d for s, n, m, d in done if s == z["sector"] and n == z["name"] and abs(m - z["m2"]) < 1e-4]
+            z["m2"] += c[0] if c else 0
+            z["limit"] = bool(c)
+    return Z
 
 
 def exact(*names):
@@ -146,7 +158,7 @@ def exact(*names):
             L = np.round(2 * Q.p[v] @ S.T).astype(int)
             L[:, 2] = L[:, 2] * (~L[:, [0, 1, 3]].any(1))
             what = "no charge of ours" if not L.any() else "holds a neutral one" if (L == 0).all(1).any() else "ours only"
-            d.append((round(z["m2"] * 48 * np.pi**2, 2), round(Q.mass(i)[0] * 48 * np.pi**2, 2), "ordinary" if Q.hand[i] else "division", what, "*" if np.abs(Q.p[v] @ H.T).max() > 1e-6 else "", feels(s, Q.p[v]), len(v)))
+            d.append((round(z["m2"] * 48 * np.pi**2, 2), round(Q.mass(i)[0] * 48 * np.pi**2, 2), "ordinary" if Q.hand[i] else "division", what, "*" if np.abs(Q.p[v] @ H.T).max() > 1e-6 else "", feels(s, Q.p[v]), len(v), "limit" if z.get("limit") else ""))
         e = np.array([(x[0], x[1]) for x in d])
         print(nm, "multiplets", len(d), "| exact - rule: mean", round(float((e[:, 0] - e[:, 1]).mean()), 2), "spread", round(float((e[:, 0] - e[:, 1]).std()), 2), "largest", round(float(np.abs(e[:, 0] - e[:, 1]).max()), 2))
         for x in sorted(d):

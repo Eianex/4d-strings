@@ -1,5 +1,5 @@
 **Qué se ha construido:** la masa de un escalar como suma de cuatro piezas, en una función; las 80 cuerdas distintas con cerradura leídas con ella; y la cuerda **1:0**, con sus 45 masas de un lazo integradas.
-**Qué cambia:** *la próxima cuerda base puede salir de la 1:0.* Ningún campo con color o carga eléctrica es negativo por sí solo, y sus campos neutros pueden dejar el color en SU(3). Queda sin decidir un empate entre dos grupos de campos.
+**Qué cambia:** *la 1:0 entra como candidata, aún sin decidir.* Ningún campo con color o carga eléctrica es negativo por sí solo, y sus campos neutros pueden dejar el color en SU(3). Pero a un lazo el vacío casi no empuja hacia ningún lado: no está probado que elija el camino bueno.
 **Nuevo:** la causa (la otra mitad de la división, no la fuerza), la cuerda 1:0 y la forma de romper su SU(6). **Comprobación:** la regla de contar frente a masas integradas, que sale peor de lo que se creía.
 
 # build-coloursafe: qué mantiene entero el color
@@ -36,11 +36,17 @@ Línea opus-5.5-high (Opus 5.6), 1 de enero de 2027. IDs R18660 a R18669, solo p
 - Seis Higgs que dan masa a un solo quark pesado cada uno.
 - La fuerza oculta SU(8), que es la cerradura.
 
-**Paso 8. Las masas de verdad.** La cuenta rápida dejaba su campo con color más bajo en −0,7, dentro del error. Integrado sale **+6,1**. Ningún campo con color o carga eléctrica es negativo.
+**Paso 8. Las masas de verdad.** La cuenta rápida dejaba su campo con color más bajo en −0,7, dentro del error. Integrado, ese campo sale +10,3, y el más bajo de todos los que llevan color o carga es otro, con **+7,4**. Ningún campo con color o carga eléctrica es negativo.
 
-**Paso 9. Lo que falta.** Los campos no se encienden solos, sino en grupos cuyas cargas suman cero. El mejor grupo neutro vale −1,15. El mejor grupo con color vale −1,19. *Es un empate*, porque el error es de unas 0,3. En la cuerda 13:3 la misma cuenta rápida da −14; aquí casi nada empuja.
+**Paso 9. Lo que falta.** Los campos no se encienden solos, sino en grupos cuyas cargas suman cero. Integrados, los tres que importan valen:
 
-**Paso 10. Qué decisión permite tomar.** La 1:0 pasa a candidata. Lo decide el término siguiente de la energía, el de cuarto grado, a lo largo de esos dos grupos.
+- el mejor grupo neutro, −0,2;
+- el mejor grupo con color, −0,3;
+- el que rompe SU(6) hasta nuestro color, +0,3.
+
+*Es un empate casi en cero.* El error de cada masa es de varias décimas. En la 13:3 la cuenta rápida da −14; aquí casi nada empuja, ni para mal ni para bien.
+
+**Paso 10. Qué decisión permite tomar.** La 1:0 pasa a candidata para el cálculo siguiente, no a cuerda base. Lo decide el término de cuarto grado de la energía a lo largo de esos tres grupos.
 
 ## A. A mano, antes de calcular
 
@@ -159,42 +165,52 @@ Lo cumplen **22 de las 34**. Las otras 12 podrían lograrlo con cancelaciones; n
 
 **Los que rompen SU(6).** Dos tipos de campo tiran en sentidos opuestos:
 
-- los dos (2, 15), con masa integrada +9,9;
-- el (2, 15*), con +13,4.
+- los dos (2, 15), con masa integrada +10,3;
+- el (2, 15*), con +14,0.
 
-Con ellos y los neutros que equilibran las cargas quedan, de nuestra parte, **SU(3) × SU(2)**. La fuerza derecha, que estaba dentro de SU(6), se rompe a la vez.
+Con ellos y los neutros que equilibran las cargas quedan, de nuestra parte, **SU(3) × SU(2)** y factores U(1). La fuerza derecha, que estaba dentro de SU(6), se rompe a la vez.
 
-**Las 45 masas integradas.** Los valores más bajos:
+**Las masas integradas.** Son 45 multipletes. Los valores más bajos, ya en el límite de malla fina (sección 5):
 
 | campo | regla | integrada |
 |---|---:|---:|
-| neutro solo | −29,3 | −25,9 |
-| neutro (2, 2) | −22,7 | −14,5 |
-| cuatro neutros dobles | −26,0 | −12,3 |
-| dos neutros dobles | −15,3 | −8,9 |
-| color y débil (2, 20), dos | +12,0 | **+6,1** |
-| color (2, 15), dos | −0,7 | +9,9 |
-| 28 de SU(8) | +11,3 | +10,6 |
-| color (2, 15*) | +2,7 | +13,4 |
-| color (15) | +5,3 | +16,5 |
+| neutro solo | −29,3 | −25,4 |
+| neutro (2, 2) | −22,7 | −13,9 |
+| cuatro neutros dobles | −26,0 | −12,1 |
+| dos neutros dobles | −15,3 | −8,1 |
+| color y débil (2, 20), dos | +12,0 | **+7,4** |
+| color (2, 15), dos | −0,7 | +10,3 |
+| 28 de SU(8) | +11,3 | +12,1 |
+| color (2, 15*) | +2,7 | +14,0 |
+| color (15) | +5,3 | +18,0 |
 
 **Quién va primero.** Es un programa entero cerrado. Cada valor es la media de las masas de un grupo con cargas a cero:
 
-| grupo | regla | integrada |
-|---|---:|---:|
-| mejor neutro | −5,1 | −1,15 |
-| mejor con al menos 1/5 de color o carga | −4,6 | −1,19 |
-| neutro que rompe toda la SU(6) | −4,9 | −0,63 |
-| lo mismo sin tocar SU(8) | −0,9 | +7,1 |
+| grupo | regla | integrada, n = 8 | integrada, límite |
+|---|---:|---:|---:|
+| mejor neutro | −5,1 | −1,15 | −0,18 |
+| mejor con al menos 1/5 de color o carga | −4,6 | −1,19 | −0,32 |
+| neutro que rompe toda la SU(6) | −4,9 | −0,63 | +0,31 |
+| lo mismo sin tocar SU(8) | −0,9 | +7,1 | +7,3 |
 
-- El empate es 0,04 y el error es 0,3: **sin decidir**.
-- El grupo neutro y el que rompe SU(6) encienden el 28. *Eso parte SU(8) en SU(2)⁴ y quita la cerradura.* Conservarla cuesta +7,1. Es el segundo problema abierto de la 1:0.
+- La diferencia entre los dos primeros es 0,14, menor que el error de las masas: **sin decidir**. Tampoco es seguro el signo.
+- En el grupo que rompe SU(6), los campos que la rompen entran con la parte mínima que les pido, 1/50. *El vacío los deja encenderse casi gratis, pero no los empuja.*
+- El mejor grupo neutro y el que rompe SU(6) encienden el 28. *Eso parte SU(8) en SU(2)⁴ y quita la cerradura.* Conservarla cuesta +7,3. Es el segundo problema abierto de la 1:0.
 
 ## 5. Cuánto se equivoca la regla
 
-Frente a las 45 masas de la 1:0: media +5,6, dispersión 7,9, fallo mayor 18,9. En la 13:3 (build-thirteen) el fallo mayor fue 0,050 g² M_s², unas 24 unidades. *El margen de 3 unidades es demasiado optimista; 8 es más justo, y hay fallos de 20.* `numerical`
+Frente a las 45 masas de la 1:0: media +5,8, dispersión 7,9, fallo mayor 18,9. En la 13:3 (build-thirteen) el fallo mayor fue 0,050 g² M_s², unas 24 unidades. *El margen de 3 unidades es demasiado optimista; 8 es más justo, y hay fallos de 20.* `numerical`
 
-@@FOUR1@@
+**Aviso sobre la integral.** El programa coge una malla de n × 2n puntos en la posición de un vértice. Su error baja como 1 ÷ n². Lo comprobé en la 1:0 con tres mallas:
+
+| campo | n = 8 | n = 9 | n = 12 | límite |
+|---|---:|---:|---:|---:|
+| color y débil (2, 20) | 0,01287 | 0,01346 | 0,01442 | 0,0157 |
+| neutro solo | −0,05456 | −0,05436 | −0,05403 | −0,0536 |
+
+El límite sale de n = 8 y 12, y predice el valor de n = 9 con las cuatro cifras. Las masas de la sección 4 son límites de n = 8 y 9 en los campos que deciden.
+
+**En la 4:1 la malla de 8 no sirve.** El mismo campo (6, 2) da 0,370 con n = 8 y 0,168 con n = 12. El límite es 0,007, unas 3 unidades, pero apoyado en solo dos mallas muy lejanas. *No doy masas integradas de la 4:1.* Otras masas de cuerdas de dos operaciones hechas solo con n = 8 piden esta prueba antes de usarse.
 
 ## 6. Las cuerdas en las que va primero un neutro
 
@@ -213,7 +229,7 @@ Las 14 en las que nada con carga es negativo, más la 1:0. Todas tienen tres fam
 
 | cuerda | familias por mitad, Q · u | quarks pesados por Higgs | primero (regla) | ¿rompe a SU(3)? |
 |---|---|---|---|---|
-| 1:0 | 0+3 · 0+3 | uno, en 6 Higgs | empate, integrado | sí |
+| 1:0 | 0+3 · 0+3 | uno, en 6 Higgs | empate casi en cero, integrado | sí, sin empuje |
 | 4:1 | 0+3 · 0+3 | uno, en 6 | neutro con SU(8), por 2 | no |
 | 4:0 | 0+3 · 0+3 | uno, en 6 | nada | no |
 | 18:0 | 0+3 · 0+3 | uno, en 8 | con carga, por 3 | a medias |
@@ -240,6 +256,7 @@ Las otras que pedía el coordinador (mejor grupo neutro y mejor con carga): 6:1,
 - En la 1:0 los de la otra mitad son todos positivos, de +32 a +44.
 - Es la pendiente en el origen. Falta el cuarto grado.
 - F = 0 está mirado a primer orden.
+- Llevé al límite de malla fina 16 de los 45 multipletes, entre ellos todos los de la tabla; el resto está con n = 8.
 - No hay comprobación de las 32 frases. Las que fallan hoy en la 1:0: cerradura conservada y parejas de d pesadas.
 - Las masas integradas usan el programa de build-loop20 sin lector independiente.
 
@@ -248,11 +265,11 @@ Las otras que pedía el coordinador (mejor grupo neutro y mejor con carga): 6:1,
 - **R18660** `numerical`: en las 80 cuerdas de dos operaciones con cerradura, la pieza que separa los escalares con color positivos de los negativos es la división (correlación 0,70), no la fuerza (0,28).
 - **R18661** `symbolic`: en la 4:1 ningún conjunto de escalares ordinarios neutros con D = 0 rompe su SU(6).
 - **R18662** `numerical`: de las 14 cuerdas sin escalares con carga negativos en la regla, ninguna llega a SU(3) × SU(2) con campos neutros, D = 0 y F = 0 sin cancelaciones. De las 80, lo hacen 22.
-- **R18663** `numerical`: la cuerda 1:0 tiene tres familias exactas, cerradura, y todos sus escalares con color o carga eléctrica son positivos a un lazo; el menor vale 0,0129 g² M_s² (0,0135 con otra malla).
-- **R18664** `numerical`: en la 1:0 el mejor grupo neutro y el mejor con color empatan a −0,0024 y −0,0025 g² M_s².
-- **R18665** `numerical`: la regla de contar falla en la 1:0 con media +5,6 y dispersión 7,9 unidades; el margen de 3 no se sostiene.
+- **R18663** `numerical`: la cuerda 1:0 tiene tres familias exactas, cerradura, y todos sus escalares con color o carga eléctrica son positivos a un lazo; el menor vale 0,0157 g² M_s² (límite de mallas de 8, 9 y 12).
+- **R18664** `numerical`: en la 1:0 el mejor grupo neutro y el mejor con color empatan a −0,0004 y −0,0007 g² M_s²; el orden y el signo quedan sin decidir.
+- **R18665** `numerical`: la regla de contar falla en la 1:0 con media +5,8 y dispersión 7,9 unidades; el margen de 3 no se sostiene.
 
 ## 9. Siguiente paso exacto
 
-El término de cuarto grado a un lazo en la 1:0, a lo largo de dos direcciones: el grupo neutro con el 28 y el grupo con color de la sección 4. Después, las tres parejas de d con productos de cuatro y cinco campos.
+El término de cuarto grado a un lazo en la 1:0, a lo largo de tres direcciones: los tres primeros grupos de la sección 4. Después, las tres parejas de d con productos de cuatro y cinco campos.
 
